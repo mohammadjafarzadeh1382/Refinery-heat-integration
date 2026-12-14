@@ -1,54 +1,106 @@
 # Dataset and source register
 
-## 1. PINCHCO Case 24 – Crude Fractionation Unit
-- Source PDF (21 pages): https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf
-- Source table: Table 24.1, PDF page 1.
-- 11 hot and 2 cold process streams.
-- Repository files: `datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv` and `processed/utilities.csv`.
-- Fields: supply/target temperature, duty, shift, corrected U*f, heat-capacity flow rate, utilities and cost assumptions.
-- Source reports pinch at 210 °C (MCR), heating 20,375 kW, cooling 8,593.98 kW, and criss-cross area 12,943.94 m².
-- Status: complete Table 24.1 transcription committed; validation/reproduction pending; original PDF binary not committed.
+## A. Plant-oriented refinery / petrochemical studies
 
-## 2. PINCHCO Case 23 – Bandar Imam Aromatics Plant
-- Source PDF (13 pages): https://www.pinchco.com/images/site/case23-benchmarksolutionforthebandarimamaromaticsplant.pdf
-- Source table: Table 23.1, PDF page 1.
-- 6 hot and 10 cold process streams.
-- Repository files: `datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv` and `processed/utilities.csv`.
-- Utilities: flue gas, steam and cooling water.
-- Source describes the existing Bandar Imam plant case as studied as a grass-roots project with simplifying assumptions.
-- Status: complete Table 23.1 transcription committed; validation/reproduction pending; original PDF binary not committed.
+### 1. PINCHCO Case 24 – Crude Fractionation Unit
+- PDF: https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf
+- Source: Table 24.1, PDF page 1; 11 hot and 2 cold streams.
+- Repository: `datasets/PINCHCO-Case-24-Crude-Fractionation/`.
+- Source-reported targets: pinch at 210 °C (MCR), heating 20,375 kW, cooling 8,593.98 kW, crisscross area 12,943.94 m², total annual cost 3,285.36 k$/year.
+- Status: full stream/utility table transcription and preliminary balance report stored; source PDF binary not mirrored.
 
-## 3. Swedish oil refinery – 212 thermal streams
+### 2. PINCHCO Case 23 – Bandar Imam Aromatics Plant
+- PDF: https://www.pinchco.com/images/site/case23-benchmarksolutionforthebandarimamaromaticsplant.pdf
+- Source: Table 23.1, PDF page 1; 6 hot and 10 cold streams.
+- Repository: `datasets/PINCHCO-Case-23-Bandar-Imam/`.
+- The source presents the existing Bandar Imam plant study as a grass-roots project with simplifying assumptions; do not call it raw historian data.
+- Status: full stream/utility transcription and balance report stored. C10 has an unresolved ~13.044% energy-balance discrepancy; original source value preserved. PDF binary not mirrored.
+
+### 3. Refinery preheat-train fouling and cleaning (2020)
+- Paper: Federico Lozano Santamaria and Sandro Macchietto, “Stability of Optimal Closed-Loop Cleaning Scheduling and Control with Application to Heat Exchanger Networks under Fouling,” *Processes*, 8(12), 1623 (2020). DOI: https://doi.org/10.3390/pr8121623
+- Article: https://www.mdpi.com/2227-9717/8/12/1623
+- Industrial case: 5 physical exchanger units represented as 9 modeled exchanger sections. Article reports daily measured flow/temperature averages over 1,240 days; the row-level series is shown graphically but not supplied as a downloadable table.
+- Repository: `datasets/refinery-preheat-train-2020/`: 9 rows of exchanger geometry and fouling/cleaning parameters, plus economic/furnace parameters transcribed from Appendix A Tables A2/A3.
+- License: CC BY 4.0 (per article).
+
+### 4. Refinery CDU fouling data-driven study (2025)
+- Paper: “Data-Driven Fouling Detection in Refinery Preheat Train Heat Exchangers Using Neural Networks and Gradient Boosting,” *Sensors*, 25(16), 4936 (2025). DOI: https://doi.org/10.3390/s25164936
+- Article: https://www.mdpi.com/1424-8220/25/16/4936
+- Reports 61,170 observations sampled every five minutes and six process variables. Data Availability Statement says raw data are available on request from corresponding authors.
+- Repository: `datasets/refinery-fouling-2025/`: published variable summaries, crude-oil blend property summaries and exchanger geometry only. Raw series is not archived.
+
+### 5. Swedish oil refinery – 212 thermal streams
 - Paper: https://www.mdpi.com/1996-1073/13/4/958
-- Reported: 90 cold + 122 hot streams. Most exchanger temperatures and heat loads were collected in 2008 with refinery process engineers. Aggregate cold load 1,226 MW; hot load 1,372 MW.
-- Status: article identified; complete machine-readable 212-row table has not been verified or committed.
+- Reports 122 hot and 90 cold streams across refinery units; stream data were collected in 2008 with process engineers. Aggregate hot-side load 1,372 MW and cold-side load 1,226 MW.
+- Status: paper-level summary only; no complete machine-readable 212-row stream table has been verified or committed.
 
-## 4. EU28 Industrial Process and Waste Heat Data (Mendeley/TNO)
-- Landing page: https://data.mendeley.com/datasets/gyxjmvzbx8/1
-- DOI: https://doi.org/10.17632/gyxjmvzbx8.1
-- Public file identified: Dataset_Industrial_Process_and_Waste_Heat.xlsx, 81.4 KB.
-- Mendeley reports SHA-256: c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e; license CC BY 4.0.
-- Workbook covers paper, chemical, refinery and food sectors and includes references.
-- Status: public XLSX verified on landing page, but binary has not yet been committed.
-
-## 5. Refinery preheat-train fouling time series (2025)
-- Paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC12390047/
-- DOI: https://doi.org/10.3390/s25164936
-- Paper reports 61,170 historian observations sampled at five-minute intervals and six core temperature/flow variables.
-- Status: raw public 61,170-row download not verified.
-
-## 6. CDU preheat-train topology and data reconciliation
+### 6. CDU preheat-train data reconciliation
 - DOI: https://doi.org/10.1016/j.applthermaleng.2018.10.081
-- Status: industrial measurements described in paper; raw public file not verified.
+- Status: paper identified; downloadable underlying measurement data not verified.
 
-## 7. Crude-oil preheat train with exchanger geometry
-- Research record: https://www.research.manchester.ac.uk/portal/en/publications/data-reconciliation-and-gross-error-detection-in-crude-oil-preheat-trains-undergoing-shellside-and-tubeside-fouling-deposition(62399225-f144-412d-8ae6-423c30b7a4bd).html
-- Status: paper identified; exact data tables and redistribution rights need checking.
+## B. PINCHCO literature benchmarks and transcribed tables
 
-## 8. 10SP1 benchmark
-- Original reference: https://doi.org/10.1002/aic.690190615
-- PINCHCO downloads page: https://pinchco.org/en/pinch-analyse/downloads.aspx
-- Status: reference identified; structured extraction pending.
+Central index: `datasets/PINCHCO-Benchmarks/README.md`. These CSV files are source-table transcriptions, not source binaries, and the download catalogue does not assign a blanket open-data license. Keep source attribution and check reuse terms.
 
-## Acquisition policy
-A paper URL is not the same as a raw dataset. Verify licenses and checksums before committing third-party binaries. Do not redistribute PDFs unless publisher/author terms permit.
+| Source case | Data / stream count | Source URL |
+|---|---:|---|
+| Case 14 – multiple utilities (Shenoy) | 3 process streams (2 hot, 1 cold) + 3 hot utilities + 1 cold utility | https://pinchco.com/images/site/case14-examplemultipleutilities-2015_11_23.pdf |
+| Case 15 – 9SP aromatics revisited | 9 process streams (4 hot, 5 cold) | https://pinchco.com/images/site/case15-improvedtick-offprocedure(9sp-aromaticsplantrevisited)v2.pdf |
+| Case 16 – Björk & Pettersson revisited | 15 streams (8 hot, 7 cold) | https://pinchco.com/images/site/case16-theimportanceofdrivingforcesinheatexhangernetworkdesign.pdf |
+| Case 17 – 10SP1 | 10 streams (5 hot, 5 cold) | https://www.pinchco.com/images/site/case17-newbenchmarkforthe10sp1case2015_06_12.pdf |
+| Case 18 – Ahmad 10-stream | 10 streams (6 hot, 4 cold) | https://www.pinchco.com/images/site/case18-the10streamsliteraturecaseofahmad(1985)-2015_09_13.pdf |
+| Case 19 – Ahmad small | 5 streams (3 hot, 2 cold) | https://www.pinchco.com/images/site/case19-examplefromahmad&al-smalll-2015_06_08.pdf |
+| Case 20 – Problem 1 | 6 streams (3 hot, 3 cold) | https://www.pinchco.com/images/site/case20-synthesisofheatexchangernetworks-acomparisonofmethods-2016_09_23_v3.pdf |
+| Case 20 – Problem 3 | 10 streams (7 hot, 3 cold) | same Case 20 PDF |
+| Case 21 – Shenoy | 4 streams (2 hot, 2 cold) | https://www.pinchco.com/images/site/case21-smartoptimisationprocedures2019_01_25.pdf |
+| Case 25 – Faria | 9 streams (4 hot, 5 cold) | https://www.pinchco.com/images/site/case25-theimportanceoftargetinginheatexchangernetworksynthesis-examplefromfaria-bagajewicz-v2.pdf |
+| Case 26 – Example 1 | 7 streams (3 hot, 4 cold) | https://www.pinchco.com/images/site/case26-thepowerofcrisscrossoptimisationpriortodesignforheatexchangernetworksynthesis.pdf |
+| Case 26 – Example 2 | 20 streams (13 hot, 7 cold) | same Case 26 PDF |
+
+- These 12 added PINCHCO transcriptions contain 108 process-stream records (60 hot, 48 cold).
+- Case 15 revisits the 9SP aromatics benchmark; it is a separate table/method comparison, not another refinery.
+- Case 16 revisits Björk and Pettersson; it overlaps a literature case in OpenHENS.
+- Case 27 repeats the Case 14 multiple-utility case and is not separately counted.
+- Case 15 heat-unit header appears inconsistent with table magnitudes and mCp; CSV records magnitudes as kW based on dimensional consistency and the unit issue is flagged.
+- Case 25 utility-cost values are highly unusual and source says origin is unknown.
+- Case 26 Example 1 includes isothermal condensing/evaporating streams, so mCp is not available in the ordinary sensible-heat sense.
+
+## C. Algorithmic HEN benchmarks
+
+### 1. OpenHENS
+- Repository: https://github.com/waikato-ahuora-smart-energy-systems/OpenHENS
+- Paper: Hall, K.K.; Nemet, A.; Kravanja, Z.; Walmsley, T.G. (2026), “OpenHENS: An open-source tool for heat exchanger network synthesis,” *Computers & Chemical Engineering*, 205, 109429. DOI: https://doi.org/10.1016/j.compchemeng.2025.109429
+- Archived: 18 CSV cases, one XLSX practice workbook, manifest and upstream MIT license in `datasets/OpenHENS-benchmarks/`.
+- Parsed count: 213 process-stream records (123 hot, 90 cold). Some examples are dairy/food and spray-drying, not refinery cases. Overlaps with existing literature benchmarks are possible.
+
+### 2. Minimum number of matches / utility-cost benchmark suite
+- Repository: https://github.com/cog-imperial/min_matches_heuristics
+- Paper: Letsios, D.; Kouyialis, G.; Misener, R. (2018), “Heuristics with Performance Guarantees for the Minimum Number of Matches Problem in Heat Recovery Network Design,” *Computers & Chemical Engineering*, 113, 57–85. DOI: https://doi.org/10.1016/j.compchemeng.2018.03.002
+- Archived in `datasets/min-matches-benchmarks/`: 51 minimum-utility-cost `.dat` cases, 54 derived minimum-number-of-matches instances and 18 GAMS source files.
+- The Furman–Sahinidis instances are manually digitized from literature; Grossmann-random instances are generated using fixed seeds. Derived MNM files are not new independent stream datasets.
+- Upstream README, Apache 2.0 license and Furman–Sahinidis reference mapping are preserved.
+
+## D. Sector-level heat and energy datasets
+
+### 1. EU28 Industrial Process and Waste Heat (Mendeley Data, 2020)
+- Authors: Andrew Marina, Simon Spoelstra, Herbert Zondag, Anton Wemmers.
+- DOI: https://doi.org/10.17632/gyxjmvzbx8.1
+- Dataset: https://data.mendeley.com/datasets/gyxjmvzbx8/1
+- CC BY 4.0; file: `Dataset_Industrial_Process_and_Waste_Heat.xlsx` (81.4 kB).
+- Scope: paper, chemical, refinery and food sector process/waste heat up to 200°C. Refinery/chemical heat data focus on distillation-column reboilers and condensers, not full hot/cold process stream lists.
+- Archive: aggregate sector totals from the public file preview only. Binary XLSX not yet committed.
+
+### 2. IndustryHeat-EU (Zenodo, 2026)
+- Authors: Vladimir Gjorgievski, Snezana Cundeva, Natasa Markovska, Neven Duić.
+- DOI: https://doi.org/10.5281/zenodo.22728673
+- Record: https://zenodo.org/records/22728673
+- CC BY 4.0; listed file: `industry_heat_eu_v1.2.0.zip` (79.5 kB).
+- Covers EU27/member-state final and useful energy demand by industrial subsector and temperature band; based on JRC-IDEES 2023.
+- Archive: metadata only; ZIP binary not yet committed. It is macro-sector data, not refinery HEN stream data.
+
+## E. Acquisition / validation rules
+- A public paper or landing page is not the same as a downloaded raw file.
+- Keep raw source files separate from normalized/processed versions.
+- Preserve missing values as blank; do not infer missing utility duties, mCp or historian records.
+- Run sensible-heat balance checks only where applicable; treat latent-heat and phase-change streams separately.
+- Separate measured plant data, published transcriptions, derived benchmark cases and synthetic scenarios in all analysis and papers.
