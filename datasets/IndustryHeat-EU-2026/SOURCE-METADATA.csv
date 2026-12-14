@@ -1,0 +1,15 @@
+field,value
+title,"IndustryHeat-EU: Harmonized Dataset of Industrial Final and Useful Energy Demand by Temperature Level for EU27 and Member States"
+authors,"Vladimir Gjorgievski; Snezana Cundeva; Natasa Markovska; Neven Duić"
+version,1.2.0
+publication_date,2026-09-12
+DOI,10.5281/zenodo.22728673
+record_url,https://zenodo.org/records/22728673
+archive_file,industry_heat_eu_v1.2.0.zip
+archive_size_kB,79.5
+license,CC-BY-4.0
+source_basis,"JRC-IDEES 2023; methodology of Madeddu et al. (2020)"
+geographic_coverage,"EU27 aggregate and individual Member States"
+industrial_subsectors,12
+temperature_groups,"<100 C; 100-400 C; 400-1000 C; >1000 C; steam and electricity categories"
+binary_status,not_archived
