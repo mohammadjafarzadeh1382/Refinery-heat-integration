@@ -1,0 +1,7 @@
+variant,utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,currency,capital_cost_formula,annuity,notes
+Table_8_1_base,Heating,180,179,605,0.2,120,source_units,"30000 + 750*Area^0.81",0.3221,"Original Shenoy case as transcribed; source says overall DTmin 20 K."
+Table_8_1_base,Cooling,15,25,525,0.2,10,source_units,"30000 + 750*Area^0.81",0.3221,"Original Shenoy case as transcribed."
+Table_8_2_modified,Heating,180,179,200,5.0,110,source_units,"1200*Area^0.574",,"Modified stream-specific U*f case; Table 8.2."
+Table_8_2_modified,Cooling,15,25,120,2.5,10,source_units,"1200*Area^0.574",,"Modified stream-specific U*f case; Table 8.2."
+Table_8_3_crisscross_185kW,Heating,180,179,185,5.0,110,source_units,"1200*Area^0.574",,"Crisscross optimization targeted at 185 kW heating; shifts are in streams-table8-3.csv."
+Table_8_3_crisscross_185kW,Cooling,15,25,105,2.5,10,source_units,"1200*Area^0.574",,"Crisscross optimization result; source Table 8.3."
