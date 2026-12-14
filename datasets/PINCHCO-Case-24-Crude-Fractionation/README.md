@@ -2,14 +2,18 @@
 
 **Source PDF:** https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf
 
-**Dataset type:** published steady-state HEN benchmark.
+**Dataset type:** published steady-state HEN benchmark. The PDF contains 21 pages.
 
-**Scope:** 11 hot streams, 2 cold streams, plus heating/cooling utility assumptions. The published material reports stream temperatures, duties, heat-capacity flow rates, corrected heat-transfer coefficients and cost assumptions.
+## Files
+- `processed/streams.csv`: all 13 process streams transcribed from Table 24.1 (11 hot, 2 cold).
+- `processed/utilities.csv`: heating and cooling utility records and unit cost assumptions.
+- Original PDF is linked above; its binary is not yet committed.
 
-**Purpose:** primary case for pinch targeting and HEN optimization.
+## Units
+Temperatures °C; heat duties kW; shift values K; corrected (U f) in kW/(m² K); heat-capacity flow rate kW/K. Cost assumptions USD/(kW·year). HEX-unit cost: 25,000 + 55.0 × Area USD/year.
 
-**Known source-summary examples:** VR1 (360 to 290 °C, 2,786.7 kW, 39.81 kW/K), VR2 (290 to 115 °C, 6,966.8 kW, 39.81 kW/K), HVGO (250.6 to 90 °C, 21,231.3 kW, 132.2 kW/K), Kerosene (170.1 to 60 °C, 3,735.7 kW, 33.93 kW/K), Crude 1 (30 to 130 °C, 20,248 kW, 202.48 kW/K), Crude 2 (130 to 350 °C, 63,782.4 kW, 289.92 kW/K). These are selected illustrative values, not the complete stream table.
+## Source-reported benchmark
+Pinch at 210 °C (MCR); heating 20,375 kW; cooling 8,593.98 kW; criss-cross area 12,943.94 m²; annual total cost 3,285.36 thousand USD/year. These are source-reported values, not independently reproduced results.
 
-**Current status:** source identified; complete source PDF and complete CSV extraction not yet committed.
-
-**Next steps:** archive PDF if permitted; extract every table row verbatim; include PDF page/table references; validate (Qapprox dot m C_p Delta T); reproduce published benchmark targets before using the case for new optimization.
+## Status
+Table 24.1 transcription committed; independent energy-balance validation and benchmark reproduction pending. Preserve source values and document rounding discrepancies rather than silently correcting them.
