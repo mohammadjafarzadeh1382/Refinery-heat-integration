@@ -5,7 +5,7 @@ The repository contains different classes of evidence. Do not combine their coun
 | Dataset group | Files / records currently archived | Type | Important limitation |
 |---|---:|---|---|
 | PINCHCO Case 23 and 24 | 29 process streams across two cases | Published refinery/petrochemical case tables | Case 23 C10 energy balance unresolved; source PDFs not mirrored |
-| PINCHCO additional cases 14–22, 25 and 26 | 121 process streams across 14 case directories | Literature benchmarks and source-table transcriptions | Some cases repeat older literature examples; not all industrial |
+| PINCHCO additional cases 13–22, 25 and 26 | 126 process streams across 15 case directories | Literature benchmarks and source-table transcriptions | Some cases repeat older literature examples; not all industrial |
 | OpenHENS | 18 CSV files, 213 process stream rows, one XLSX | HEN algorithm benchmarks | Includes non-refinery examples and overlapping cases |
 | Imperial MUC instances | 51 .dat files | Published and synthetic benchmark inputs | Includes synthetic random cases; not plant historian records |
 | Imperial MNM instances | 54 .dat files | Derived network-matching/temperature-interval instances | Derived from underlying cases; not 54 new stream datasets |
