@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,annual_cost_per_kW_year,currency,area_cost_formula,notes
+Heating,354,354,4906,2.50,2.50,100,USD,"379.5*Area^0.65 USD/year","Heating load selected after crisscross optimization."
+Cooling,30,42,1646.6,1.00,1.00,10,USD,"379.5*Area^0.65 USD/year","Source notes latent heat for isothermal process streams; small temperature differences may be used for numerical analysis."
