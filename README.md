@@ -73,7 +73,7 @@ Likewise, a scenario in which the overall heat-transfer coefficient (U) is reduc
 
 ## Initial project status
 
-This is the initial repository documentation and dataset register. Complete source PDFs, full-row CSV extracts, and executable analysis code have **not** yet been added. The links and summary values in the source register are discovery records, not a claim that the full datasets have already been downloaded and validated.
+This is the initial repository documentation and dataset register. The complete stream and utility tables for PINCHCO Case 24 and Case 23 have now been transcribed into CSV files, with preliminary energy-balance check reports. Case 24 is consistent with rounded source values; Case 23 contains unresolved discrepancies in C4, C8, and especially C10. The original PDF binaries, EU28 workbook binary, and other not-yet-verified raw datasets have not yet been committed. See `datasets/DOWNLOAD-STATUS.md` for the exact status. No unverified data have been fabricated.
 
 ## License
 
