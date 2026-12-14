@@ -13,3 +13,4 @@ Case-26-Example-1-isothermal,7,2,2,0.000000,partial_pass,"Only H1 and C1 have se
 Case-26-Example-2-20-stream,20,0,0,,not_checkable,"The source table does not report mCp; do not infer it."
 Case-22-Example-1-Gundersen-Grossmann,6,0,0,,not_checkable,"Source table does not report mCp; utility and aggregate energy/capital targets are documented separately."
 Case-22-Example-2-Colberg-Morari,7,0,0,,not_checkable,"Source table does not report mCp; do not infer it."
+Case-13-Ahmad-Mid-Size,5,0,0,,not_checkable,"Source table reports heat duty and temperatures but not mCp; do not infer it."
