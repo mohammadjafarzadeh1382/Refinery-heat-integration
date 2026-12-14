@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,currency,notes
+Heating,280,279,50,0.4,110,source_units,"Transcribed from Table 11.1; verify currency notation against original source."
+Cooling,30,80,60,0.4,12.2,source_units,"Transcribed from Table 11.1; verify currency notation against original source."
