@@ -1,29 +1,57 @@
 # Dataset acquisition status
 
-Updated after source review and benchmark-table extraction.
+Updated 15 December 2026.
 
-## Files successfully added
-- PINCHCO Case 24: all 13 process stream rows and utility assumptions from Table 24.1 are in CSV form.
-- PINCHCO Case 23: all 16 process stream rows and utility assumptions from Table 23.1 are in CSV form.
-- Energy-balance check reports are included for both cases.
+## Successfully archived structured files
 
-## Important validation findings
-- Case 24 stream heat duties agree with (mC_p |\Delta T|) to the precision expected from rounded source values.
-- Case 23 contains discrepancies that must be resolved against the original PDF and/or its underlying cited source before using affected rows: C4 (~0.117%), C8 (~0.380%), and especially C10 (~13.044%). The source values have been preserved exactly as transcribed; they have not been silently "fixed".
-- For Case 23, do not treat C10 as validated until the discrepancy is explained.
+### PINCHCO
+- Original Case 23 – Bandar Imam: 16 process streams plus utilities and preliminary energy-balance check.
+- Original Case 24 – Crude Fractionation: 13 process streams plus utilities and preliminary energy-balance check.
+- Additional Cases 14, 15, 16, 17, 18, 19, 20 Problem 1, 20 Problem 3, 21, 25, 26 Example 1 and 26 Example 2: 108 transcribed process-stream rows across 12 case directories, plus utility/economic tables where reported.
+- Case 15 is a revisiting of the 9SP aromatics benchmark. Case 27 is a repeat of the multiple-utility Case 14 example and was not counted as a separate case directory.
+- Central guide: `datasets/PINCHCO-Benchmarks/README.md`.
+- Original PDF binaries have not been mirrored. Source links and table/page provenance are documented in the central README.
 
-## Binary source files not yet stored in this repository
-- PINCHCO Case 23 PDF: https://www.pinchco.com/images/site/case23-benchmarksolutionforthebandarimamaromaticsplant.pdf
-- PINCHCO Case 24 PDF: https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf
-- EU28 Mendeley workbook: https://data.mendeley.com/datasets/gyxjmvzbx8/1
+### OpenHENS
+- 18 CSV benchmark case files archived unchanged.
+- Original `Pinch Practice Problem.xlsx` archived.
+- Case manifest, README, source citation and MIT license file included.
+- 213 process-stream records by source-file parsing (123 hot, 90 cold); these are benchmark records, not 213 independent plants.
 
-The Case 23 and Case 24 PDF contents were readable through the research source, allowing complete transcription of their main stream tables. The binary downloads could not be transferred into the GitHub repository in this execution. The EU28 workbook is listed as an openly licensed CC BY 4.0 dataset (verify its live record before redistribution), but its binary file has not been committed.
+### Imperial minimum-match benchmark archive
+- 51 minimum-utility-cost input `.dat` files.
+- 54 derived minimum-number-of-matches `.dat` files.
+- 18 GAMS model source files.
+- Upstream README, Apache 2.0 license, references for the Furman–Sahinidis cases, and upstream revision metadata included.
+- Random Grossmann cases are synthetic benchmark instances; matching files are derived representations.
 
-## Sources that are papers rather than confirmed open raw datasets
-- Swedish refinery: 212 streams are reported in the paper, but a complete downloadable 212-row machine-readable source file has not been verified.
-- Refinery fouling study: the paper reports 61,170 time-series observations, but a public raw-data file has not been verified.
-- CDU preheat-train reconciliation study: raw data availability has not been verified.
-- 10SP1: benchmark reference identified; complete data extraction remains pending.
+### Industrial fouling engineering data
+- 2020 refinery preheat train: nine exchanger-section rows of geometry/fouling/cleaning data and five economic/furnace parameters, transcribed from Appendices A2/A3.
+- 2025 refinery fouling paper: six process-variable summary rows (61,170 observations each), crude properties and exchanger geometry.
 
-## No fabrication policy
-No missing source data have been invented. Any future reconstruction or generated scenario must be labelled as reconstructed or synthetic and must include its assumptions and provenance.
+### Sector-level context datasets
+- EU28 Mendeley 2020: aggregate sector totals transcribed from the public file preview.
+- IndustryHeat-EU 2026: metadata and source description archived; original ZIP is not stored.
+
+## Validation warnings / limitations
+- Case 24 stream heat duties agree with mCp·|ΔT| to the precision expected from rounded source values.
+- Case 23 has discrepancies in C4 (~0.117%), C8 (~0.380%) and especially C10 (~13.044%). The source values are preserved as transcribed; C10 must not be treated as validated until the discrepancy is explained.
+- Case 25 utility costs are unusually high; the source itself says the origin is unknown. Do not use these as ordinary economic assumptions without sensitivity analysis.
+- Case 18 utility duties are not explicitly listed in Table 18.1.
+- Case 26 Example 1 includes condensing/evaporating isothermal process streams; do not calculate sensible-heat mCp from zero temperature change.
+- Case 15 table heat-unit header appears inconsistent with the heat-duty magnitudes and mCp values. The recorded values are retained in kW based on dimensional consistency; review against the source before numerical use.
+- Case 14 and Case 27 describe the same multiple-utility benchmark and are not independent.
+- PINCHCO source documents are publicly accessible, but their tabulated data are not assigned an explicit blanket open-data license on the download page. Verify reuse rights before redistributing beyond research use.
+
+## Raw binaries / row-level records not yet stored
+- PINCHCO Case 23 and Case 24 source PDFs.
+- Other PINCHCO individual PDF source files.
+- EU28 Mendeley 2020 workbook: `Dataset_Industrial_Process_and_Waste_Heat.xlsx`, 81.4 kB, CC BY 4.0; binary transfer endpoint inaccessible in this session. Only aggregate preview values are stored.
+- IndustryHeat-EU 2026 ZIP: `industry_heat_eu_v1.2.0.zip`, 79.5 kB, CC BY 4.0; Zenodo record metadata accessible but ZIP transfer endpoint inaccessible.
+- Swedish refinery complete 212-row machine-readable table: not verified.
+- 2020 refinery preheat train 1,240-day row-level operating series: shown in paper figures, but downloadable CSV not found.
+- 2025 refinery fouling 61,170-row series: paper says available on request from corresponding authors.
+- CDU preheat-train reconciliation raw measurements: availability not verified.
+
+## No-fabrication rule
+Do not fill unavailable raw time series by generating values from summary statistics or graph images. Mark any later synthetic uncertainty/fouling scenarios clearly as synthetic and keep them separate from measured or published source data.
