@@ -4,30 +4,31 @@ This archive contains structured transcriptions of stream/utility tables from pu
 
 ## Included cases
 
-The archive now includes 14 additional case transcriptions (121 process-stream records: 66 hot and 55 cold). The two original PINCHCO refinery/petrochemical cases 23 and 24 are stored in their dedicated folders. In total, 16 distinct PINCHCO case directories are represented when the original Case 23 and Case 24 datasets are included. Case 15 revisits the 9SP Aromatics case; Case 27 repeats Case 14 and is not counted as a separate dataset.
+The archive now includes **15 additional case transcriptions** (126 process-stream records: 69 hot and 57 cold). The two original PINCHCO refinery/petrochemical cases 23 and 24 are stored in their dedicated folders. In total, 17 PINCHCO case directories are represented when Cases 23 and 24 are included. Case 13 is a mid-size variant related to Case 19 small; Case 15 revisits the 9SP Aromatics case; Case 16 revisits Björk–Pettersson; and Case 27 repeats the Case 14 multiple-utility example. These related variants are not independent industrial plants.
 
 | Directory | Process streams | Hot | Cold | Source table |
-| `Case-22-Example-1-Gundersen-Grossmann` | 6 | 3 | 3 | Case 22, Table 1 |
-| `Case-22-Example-2-Colberg-Morari` | 7 | 3 | 4 | Case 22, Table 4 |
+|---|---:|---:|---:|---|
+| `Case-13-Ahmad-Mid-Size` | 5 | 3 | 2 | Case 13, Table 13.1 |
 | `Case-14-Multiple-Utilities` | 3 | 2 | 1 | Case 14, Table 14.1 (plus 3 hot and 1 cold utilities) |
 | `Case-15-9SP-Aromatics-Revisited` | 9 | 4 | 5 | Case 15, Table 15.1 |
 | `Case-16-Bjork-Pettersson-15-stream` | 15 | 8 | 7 | Case 16, Table 16.1 |
-|---|---:|---:|---:|---|
 | `Case-17-10SP1` | 10 | 5 | 5 | Case 17, Table 17.1 |
 | `Case-18-Ahmad-10-stream` | 10 | 6 | 4 | Case 18, Table 18.1 |
 | `Case-19-Ahmad-small` | 5 | 3 | 2 | Case 19, Table 19.1 |
 | `Case-20-Problem-1` | 6 | 3 | 3 | Case 20, Table 20.1 |
 | `Case-20-Problem-3` | 10 | 7 | 3 | Case 20, Table 20.3 |
 | `Case-21-Shenoy-4-stream` | 4 | 2 | 2 | Case 21, Table 1 |
+| `Case-22-Example-1-Gundersen-Grossmann` | 6 | 3 | 3 | Case 22, Table 1 |
+| `Case-22-Example-2-Colberg-Morari` | 7 | 3 | 4 | Case 22, Table 4 |
 | `Case-25-Faria-9-stream` | 9 | 4 | 5 | Case 25, Table 25.1 |
 | `Case-26-Example-1-isothermal` | 7 | 3 | 4 | Case 26, Table 26.1 |
 | `Case-26-Example-2-20-stream` | 20 | 13 | 7 | Case 26, Table 26.3 |
 
-Total: **81 process-stream rows** across nine benchmark transcriptions (46 hot and 35 cold). These are not nine independent industrial plants: several are literature test problems, alternate versions, or cases with overlapping benchmark ancestry.
+Total: **126 process-stream rows** across 15 transcriptions (69 hot, 57 cold). These are literature benchmarks and case-study variants, not 15 independent industrial plants. Across the two additional refinery/petrochemical source cases, Case 23 and 24, another 29 process-stream rows are archived separately.
 
 ## Validation summary
 
-The Case 22 examples do not report mCp and are therefore not included in sensible-heat balance checks. The validation file `validation/energy-balance-summary.csv` records the independent sensible-heat checks. For the transcribed cases that report both heat duty and mCp, 49 stream rows were checked. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with rounding. Cases 16, 17, 19, 21 and 26 Example 2 do not supply mCp in the source stream tables, so no balance check is possible without additional assumptions. Case 26 Example 1 has only two sensible streams with mCp; isothermal phase-change streams are excluded.
+Cases 13 and 22 do not report mCp and are therefore not included in sensible-heat balance checks. The validation file `validation/energy-balance-summary.csv` records the independent sensible-heat checks. For the transcribed cases that report both heat duty and mCp, 49 stream rows were checked. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with rounding. Cases 16, 17, 19, 21 and 26 Example 2 do not supply mCp in the source stream tables, so no balance check is possible without additional assumptions. Case 26 Example 1 has only two sensible streams with mCp; isothermal phase-change streams are excluded.
 
 ## Provenance and source links
 
