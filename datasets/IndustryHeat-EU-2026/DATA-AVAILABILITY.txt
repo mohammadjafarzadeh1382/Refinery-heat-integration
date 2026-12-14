@@ -1,0 +1,3 @@
+The Zenodo landing record is public and the record lists industry_heat_eu_v1.2.0.zip (79.5 kB), license CC BY 4.0. In this execution, the record page was readable, but the Zenodo ZIP download endpoint was not accessible to the file-transfer tools. The binary archive is therefore not included. No numeric tables have been invented or reconstructed.
+DOI: 10.5281/zenodo.22728673
+URL: https://zenodo.org/records/22728673
