@@ -1,0 +1,2 @@
+dataset,stream_rows,streams_with_reported_mCp_and_Q,checked_streams,max_relative_difference_percent,status,notes
+Case-10-Wu-Xiao-20-stream,20,20,20,0.000000,pass,"All 20 process-stream duties match reported mCp and temperature changes; both shift methods retained separately."
