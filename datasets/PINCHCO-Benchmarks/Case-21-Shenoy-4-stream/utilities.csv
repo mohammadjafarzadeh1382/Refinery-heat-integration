@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,currency,area_cost_formula,annual_cost_factor,interest_rate_percent,project_lifetime_years,notes
+Heating,180,179,360,0.2,120,source_units,"30000 + 750*Area^0.81",0.3221,10,5,"Source says the annual cost factor is arbitrary and retained for literature comparison."
+Cooling,15,25,280,0.2,10,source_units,"30000 + 750*Area^0.81",0.3221,10,5,"Source says the annual cost factor is arbitrary and retained for literature comparison."
