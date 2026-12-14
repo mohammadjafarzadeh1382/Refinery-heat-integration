@@ -1,0 +1,4 @@
+Mendeley Data record is publicly accessible and lists the original workbook as CC BY 4.0. The file is Dataset_Industrial_Process_and_Waste_Heat.xlsx (81.4 kB), SHA-256 c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e. Binary transfer endpoints were inaccessible in this session. Only aggregate values in the public file preview were transcribed to sector-summary-preview.csv. The binary workbook is not in this repository and no process-level records have been inferred.
+Dataset URL: https://data.mendeley.com/datasets/gyxjmvzbx8/1
+DOI: 10.17632/gyxjmvzbx8.1
+License: CC BY 4.0
