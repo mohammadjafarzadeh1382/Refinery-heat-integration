@@ -1,0 +1,7 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_source_value,U_f_source_value,stream_type,mCp_kW_K_derived_from_Q_dT,notes
+H1,500,320,1080,2,hot,6.0,"Source table header labels heat MW and U*f MW/(m2 K), but narrative and design figures report kW-scale utility and mCp; stored numeric source values unchanged and units flagged."
+H2,480,380,400,2,hot,4.0,"Source units require review; mCp derived from Q/|ΔT|."
+H3,460,360,600,2,hot,6.0,"Source units require review; mCp derived from Q/|ΔT|."
+H4,380,360,400,2,hot,20.0,"Source units require review; mCp derived from Q/|ΔT|."
+H5,380,320,720,2,hot,12.0,"Source units require review; mCp derived from Q/|ΔT|."
+C1,290,660,6660,2,cold,18.0,"Source units require review; mCp derived from Q/|ΔT|."
