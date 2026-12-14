@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,annual_cost_currency,area_cost_formula,notes
+Heating,200,198,,0.05,100,source_units,"60*Area (m2)/year","Table 18.1 gives utility temperature and U*f but no utility duty. The reported selected trade-off point is 20,255.5 kW heating and 14,650 kW cooling; see README."
+Cooling,15,20,,0.05,15,source_units,"60*Area (m2)/year","Table 18.1 gives utility temperature and U*f but no utility duty. The selected trade-off point is noted in README."
