@@ -44,6 +44,11 @@ Central index: `datasets/PINCHCO-Benchmarks/README.md`. These CSV files are sour
 
 | Source case | Data / stream count | Source URL |
 |---|---:|---|
+| Case 6 – MAGNETS User Manual | 6 streams (5 hot, 1 cold) | https://pinchco.com/images/site/case6-s-examplemagnetsusermanual.pdf |
+| Case 7 – Ciric and Floudas, modified by Bochenek | 6 streams (3 hot, 3 cold) | https://pinchco.com/images/site/case7-examplefromciricetal-2015_09_24.pdf |
+| Case 8 – Shenoy (3 variants of 2H/2C) | 4 distinct streams | https://pinchco.com/images/site/case8-examplefromshenoymodifiedbyfrausto-hernandez_v2.pdf |
+| Case 9 – Castillo threshold problem | 11 streams (6 hot, 5 cold) | https://pinchco.com/images/site/case9-examplefromcastillo-2014_09_18.pdf |
+| Case 10 – Wu–Xiao | 20 streams (10 hot, 10 cold) | https://pinchco.com/images/site/case10-examplefromwuxiaoetal-2014_09_21.pdf |
 | Case 13 – Ahmad mid-size | 5 streams (3 hot, 2 cold) | https://pinchco.com/images/site/case13-examplefromahmadzamorarevfonioserna&al-2015_06_06.pdf |
 | Case 14 – multiple utilities (Shenoy) | 3 process streams (2 hot, 1 cold) + 3 hot utilities + 1 cold utility | https://pinchco.com/images/site/case14-examplemultipleutilities-2015_11_23.pdf |
 | Case 15 – 9SP aromatics revisited | 9 process streams (4 hot, 5 cold) | https://pinchco.com/images/site/case15-improvedtick-offprocedure(9sp-aromaticsplantrevisited)v2.pdf |
@@ -60,9 +65,10 @@ Central index: `datasets/PINCHCO-Benchmarks/README.md`. These CSV files are sour
 | Case 26 – Example 1 | 7 streams (3 hot, 4 cold) | https://www.pinchco.com/images/site/case26-thepowerofcrisscrossoptimisationpriortodesignforheatexchangernetworksynthesis.pdf |
 | Case 26 – Example 2 | 20 streams (13 hot, 7 cold) | same Case 26 PDF |
 
-- These 15 added PINCHCO transcriptions contain 126 process-stream records (69 hot, 57 cold).
+- The 20 additional PINCHCO case folders contain 173 process-stream rows (95 hot, 78 cold) before deduplicating related variants. Cases 23 and 24 in their separate folders add 29 more source-case rows.
+- Case 8 and Case 21 use the same underlying 2H/2C process-stream temperatures and duties, with different utility/economic and optimization settings; they are not independent stream systems.
 - Case 13 mid-size and Case 19 small share the same five-stream structure, with roughly tenfold difference in heat duties; treat them as scale variants, not independent processes.
-- Case 15 revisits the 9SP aromatics benchmark; it is a separate table/method comparison, not another refinery.
+- Case 15 revisits the 9SP aromatics benchmark; Case 16 revisits Björk–Pettersson; both are established literature tests, not additional industrial refineries.
 - Case 16 revisits Björk and Pettersson; it overlaps a literature case in OpenHENS.
 - Case 27 repeats the Case 14 multiple-utility case and is not separately counted.
 - Case 15 heat-unit header appears inconsistent with table magnitudes and mCp; CSV records magnitudes as kW based on dimensional consistency and the unit issue is flagged.
