@@ -1,0 +1,22 @@
+# Literature register
+
+This folder tracks papers and technical references relevant to refinery heat integration. Store bibliographic metadata and links here; archive full texts only when permitted.
+
+## Core references
+
+1. *Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery*. Energies, 2020. https://www.mdpi.com/1996-1073/13/4/958
+2. *Data-Driven Fouling Detection in Refinery Preheat Train Heat Exchangers Using Neural Networks and Gradient Boosting*. Sensors, 2025. https://doi.org/10.3390/s25164936
+3. *An environment for topology analysis and data reconciliation of the pre-heat train in an industrial refinery*. Applied Thermal Engineering, 2019 (verify final bibliographic year/issue from publisher record). https://doi.org/10.1016/j.applthermaleng.2018.10.081
+4. Pho and Lapidus (1973), HEN benchmark reference. https://doi.org/10.1002/aic.690190615
+5. HEN superstructure optimization study, Frontiers in Sustainability (2022). https://doi.org/10.3389/frsus.2022.976717
+6. HENS Unchained, Bandar Imam case study, Energies (2023). https://www.mdpi.com/1996-1073/16/12/4732
+
+## Software and modeling references
+
+- DWSIM documentation and tutorials: https://dwsim.org/tutorials/en/index.html
+- IDAES flowsheet examples: https://idaes.github.io/examples-pse/latest/Examples/Flowsheets/index.html
+- PINCHCO benchmark downloads: https://pinchco.org/en/pinch-analyse/downloads.aspx
+
+## Bibliographic quality
+
+Before citing a source in a manuscript, verify authors, exact title, journal, volume, issue, pages/article number, publication date, DOI, and the exact claim supported. The register is a discovery-stage bibliography, not a finalized reference list.
