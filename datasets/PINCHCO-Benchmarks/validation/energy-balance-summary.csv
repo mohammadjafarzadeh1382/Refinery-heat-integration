@@ -17,3 +17,5 @@ Case-13-Ahmad-Mid-Size,5,0,0,,not_checkable,"Source table reports heat duty and 
 Case-8-Shenoy-2H2C,4,4,4,0.000000,pass,"mCp values are independently printed later in Table 8.5; the three stream tables are variants of the same four process streams."
 Case-9-Castillo-11-stream,11,11,11,0.014451,pass_with_rounding,"Maximum deviation 0.0145%; values are consistent with reported rounding. Case includes three utility/steam-recovery rows separately."
 Case-10-Wu-Xiao-20-stream,20,20,20,0.000000,pass,"All 20 process-stream duties match mCp and temperature changes; both Wu Xiao and Declercq shift columns retained separately."
+Case-6-MAGNETS-6-stream,6,0,0,,not_checkable,"Original Table 6.1 does not report mCp; derived values are stored separately and source has unresolved MW/kW header inconsistency."
+Case-7-Ciric-Floudas-6-stream,6,0,0,,not_checkable,"Table 7.1 does not report mCp; derived mCp values are not an independent source check."
