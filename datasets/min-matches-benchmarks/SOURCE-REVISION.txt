@@ -1,0 +1,4 @@
+Upstream repository: https://github.com/cog-imperial/min_matches_heuristics
+Branch: master
+Commit inspected: 669fd082c747f886c949aacc427f00e80d0c5291
+Primary citation: Letsios, D.; Kouyialis, G.; Misener, R. (2018). Heuristics with Performance Guarantees for the Minimum Number of Matches Problem in Heat Recovery Network Design. Computers & Chemical Engineering, 113, 57–85. DOI: 10.1016/j.compchemeng.2018.03.002
