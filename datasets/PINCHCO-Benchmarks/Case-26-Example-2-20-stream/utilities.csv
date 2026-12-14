@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,notes
+Heating,927,927,1831.07,-46,5.00,"As shown in Table 26.3."
+Cooling,9,17,,-,1.00,"Cooling utility temperature range is reported; duty is not specified in Table 26.3."
