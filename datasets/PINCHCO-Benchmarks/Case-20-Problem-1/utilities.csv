@@ -1,0 +1,3 @@
+utility_id,temperature_C,temperature_range_C,heat_duty_kW,annual_cost_per_kW_year,currency,area_cost_formula,project_lifetime_years,discount_rate_percent,notes
+Heating,200,,,"130",source_units,"8600 + 670*Area^0.83",10,15,"Utility prices and exchanger-cost specification as printed below Table 20.1."
+Cooling,,10-15,,"30",source_units,"8600 + 670*Area^0.83",10,15,"Utility prices and exchanger-cost specification as printed below Table 20.1."
