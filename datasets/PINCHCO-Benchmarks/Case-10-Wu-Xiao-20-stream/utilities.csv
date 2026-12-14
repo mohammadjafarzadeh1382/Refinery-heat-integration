@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,currency,capital_cost_formula,notes
+Heating,325,325,8750,1.00,70,source_units,"8000 + 800*Area^0.8","Source Table 10.1; utility is isothermal."
+Cooling,25,40,4600,2.00,10,source_units,"8000 + 800*Area^0.8","Source Table 10.1."
