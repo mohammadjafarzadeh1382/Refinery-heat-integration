@@ -7,8 +7,8 @@ Updated 15 December 2026.
 ### PINCHCO
 - Original Case 23 – Bandar Imam: 16 process streams plus utilities and preliminary energy-balance check.
 - Original Case 24 – Crude Fractionation: 13 process streams plus utilities and preliminary energy-balance check.
-- Additional Cases 14, 15, 16, 17, 18, 19, 20 Problems 1 and 3, 21, 22 Examples 1 and 2, 25, 26 Examples 1 and 2: 121 transcribed process-stream rows across 14 case directories, plus utility/economic tables where reported.
-- Case 15 revisits the 9SP aromatics benchmark; Case 16 revisits Björk–Pettersson; and Case 27 repeats the Case 14 multiple-utility example. These are not independent industrial plants.
+- Additional Cases 13, 14, 15, 16, 17, 18, 19, 20 Problems 1 and 3, 21, 22 Examples 1 and 2, 25, 26 Examples 1 and 2: 126 transcribed process-stream rows across 15 case directories, plus utility/economic tables where reported.
+- Case 13 mid-size is a scale variant related to Case 19 small; Case 15 revisits the 9SP aromatics benchmark; Case 16 revisits Björk–Pettersson; and Case 27 repeats the Case 14 multiple-utility example. These are not independent industrial plants.
 - Central guide: `datasets/PINCHCO-Benchmarks/README.md`.
 - Original PDF binaries have not been mirrored. Source links and table/page provenance are documented in the central README.
 
@@ -24,6 +24,10 @@ Updated 15 December 2026.
 - 18 GAMS model source files.
 - Upstream README, Apache 2.0 license, references for the Furman–Sahinidis cases, and upstream revision metadata included.
 - Random Grossmann cases are synthetic benchmark instances; matching files are derived representations.
+
+### Additional industrial process case notes
+- PINCHCO Case 11: industrial carpet-manufacturing retrofit; only qualitative process/temperature diagrams are available, no complete numerical stream table.
+- PINCHCO Case 12: industrial distillation case comparing heat integration, CHP, vapor recompression/heat pump and distillation sequencing; no complete process-stream CSV available.
 
 ### Industrial fouling engineering data
 - 2020 refinery preheat train: nine exchanger-section rows of geometry/fouling/cleaning data and five economic/furnace parameters, transcribed from Appendices A2/A3.
