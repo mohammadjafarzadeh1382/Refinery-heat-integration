@@ -1,0 +1,7 @@
+The paper reports real plant measurements of flow rates and inlet-stream temperatures as daily averages over 1240 days. These values are shown graphically (Figure 15) and described as the historical operating data used in the industrial case study. The article does not provide a downloadable row-level time-series file in the accessible publication text. Therefore the 1240-day time series is not included in this repository. No values were digitized from the plot or synthetically reconstructed.
+
+The article's exchanger design/fouling/cleaning data (Table A2) and cost/furnace parameters (Table A3) are transcribed in processed/. The case contains five heat exchangers, four double-shell units, represented as nine exchangers overall (E01A, E01B, E02A, E02B, E03A, E03B, E04, E05A, E05B).
+
+Source: Lozano Santamaria, F.; Macchietto, S. (2020). Stability of Optimal Closed-Loop Cleaning Scheduling and Control with Application to Heat Exchanger Networks under Fouling. Processes, 8(12), 1623. DOI: 10.3390/pr8121623.
+Article: https://www.mdpi.com/2227-9717/8/12/1623
+License: CC BY 4.0 (as stated by the publisher).
