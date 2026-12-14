@@ -4,9 +4,11 @@ This archive contains structured transcriptions of stream/utility tables from pu
 
 ## Included cases
 
-The archive now includes 12 additional case transcriptions (108 process-stream records: 60 hot and 48 cold). The two original PINCHCO refinery/petrochemical cases 23 and 24 are stored in their dedicated folders. In total, 14 distinct PINCHCO case directories are currently represented in the repository. Case 15 revisits the 9SP Aromatics case; Case 27 repeats Case 14 and is not counted as a separate dataset.
+The archive now includes 14 additional case transcriptions (121 process-stream records: 66 hot and 55 cold). The two original PINCHCO refinery/petrochemical cases 23 and 24 are stored in their dedicated folders. In total, 16 distinct PINCHCO case directories are represented when the original Case 23 and Case 24 datasets are included. Case 15 revisits the 9SP Aromatics case; Case 27 repeats Case 14 and is not counted as a separate dataset.
 
 | Directory | Process streams | Hot | Cold | Source table |
+| `Case-22-Example-1-Gundersen-Grossmann` | 6 | 3 | 3 | Case 22, Table 1 |
+| `Case-22-Example-2-Colberg-Morari` | 7 | 3 | 4 | Case 22, Table 4 |
 | `Case-14-Multiple-Utilities` | 3 | 2 | 1 | Case 14, Table 14.1 (plus 3 hot and 1 cold utilities) |
 | `Case-15-9SP-Aromatics-Revisited` | 9 | 4 | 5 | Case 15, Table 15.1 |
 | `Case-16-Bjork-Pettersson-15-stream` | 15 | 8 | 7 | Case 16, Table 16.1 |
@@ -25,7 +27,7 @@ Total: **81 process-stream rows** across nine benchmark transcriptions (46 hot a
 
 ## Validation summary
 
-The validation file `validation/energy-balance-summary.csv` records the independent sensible-heat checks. For the transcribed cases that report both heat duty and mCp, 49 stream rows were checked. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with rounding. Cases 16, 17, 19, 21 and 26 Example 2 do not supply mCp in the source stream tables, so no balance check is possible without additional assumptions. Case 26 Example 1 has only two sensible streams with mCp; isothermal phase-change streams are excluded.
+The Case 22 examples do not report mCp and are therefore not included in sensible-heat balance checks. The validation file `validation/energy-balance-summary.csv` records the independent sensible-heat checks. For the transcribed cases that report both heat duty and mCp, 49 stream rows were checked. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with rounding. Cases 16, 17, 19, 21 and 26 Example 2 do not supply mCp in the source stream tables, so no balance check is possible without additional assumptions. Case 26 Example 1 has only two sensible streams with mCp; isothermal phase-change streams are excluded.
 
 ## Provenance and source links
 
@@ -33,6 +35,7 @@ The validation file `validation/energy-balance-summary.csv` records the independ
 - Case 15: https://pinchco.com/images/site/case15-improvedtick-offprocedure(9sp-aromaticsplantrevisited)v2.pdf
 - Case 16: https://pinchco.com/images/site/case16-theimportanceofdrivingforcesinheatexhangernetworkdesign.pdf
 - Case 17: https://www.pinchco.com/images/site/case17-newbenchmarkforthe10sp1case2015_06_12.pdf
+- Case 22 (Examples 1 and 2): https://pinchco.com/images/site/case22-pinchanalysiswithcrisscrossoptimisation-2019_05_21.pdf
 - Case 18: https://www.pinchco.com/images/site/case18-the10streamsliteraturecaseofahmad(1985)-2015_09_13.pdf
 - Case 19: https://www.pinchco.com/images/site/case19-examplefromahmad&al-smalll-2015_06_08.pdf
 - Case 20: https://www.pinchco.com/images/site/case20-synthesisofheatexchangernetworks-acomparisonofmethods-2016_09_23_v3.pdf
