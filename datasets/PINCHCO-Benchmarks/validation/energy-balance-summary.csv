@@ -1,0 +1,13 @@
+dataset,stream_rows,streams_with_reported_mCp_and_Q,checked_streams,max_relative_difference_percent,status,notes
+Case-14-Multiple-Utilities,3,3,3,0.000000,pass,"Process streams only; utility rows are not part of sensible stream balance."
+Case-15-9SP-Aromatics-Revisited,9,9,9,0.000000,pass,"Source table header heat unit is ambiguous; recorded as kW because values equal mCp*DeltaT."
+Case-16-Bjork-Pettersson-15-stream,15,0,0,,not_checkable,"The source table does not report mCp; Q and temperature ranges are transcribed."
+Case-17-10SP1,10,0,0,,not_checkable,"Source table does not report mCp; do not infer it."
+Case-18-Ahmad-10-stream,10,10,10,0.000000,pass,"All ten sensible process stream duties match reported mCp and temperature changes."
+Case-19-Ahmad-small,5,0,0,,not_checkable,"Source stream table reports heat duty and temperatures but not mCp."
+Case-20-Problem-1,6,6,6,0.000000,pass,"All six process stream duties match reported mCp and temperature changes."
+Case-20-Problem-3,10,10,10,0.057143,pass_with_rounding,"Maximum deviation is 0.0572%; consistent with rounded reported values."
+Case-21-Shenoy-4-stream,4,0,0,,not_checkable,"Source table does not report mCp; do not infer it."
+Case-25-Faria-9-stream,9,9,9,0.002069,pass,"Temperatures are in K; all nine stream duties match mCp*DeltaT to source precision."
+Case-26-Example-1-isothermal,7,2,2,0.000000,partial_pass,"Only H1 and C1 have sensible-heat mCp. Phase-change/isothermal streams are excluded from mCp*DeltaT."
+Case-26-Example-2-20-stream,20,0,0,,not_checkable,"The source table does not report mCp; do not infer it."
