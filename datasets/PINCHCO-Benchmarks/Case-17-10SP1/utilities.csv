@@ -1,0 +1,2 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,annual_cost_currency,area_cost_formula,notes
+Cooling,38,82,1878.96,1.704,18.12,EUR,145.63*Area^0.60 EUR/year,"One cold utility is specified; no hot utility is listed in Table 17.1."
