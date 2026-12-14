@@ -4,10 +4,12 @@ This archive contains structured transcriptions of process-stream and utility ta
 
 ## Coverage
 
-There are **18 additional PINCHCO case folders** in this archive, containing **161 process-stream rows when related variants are counted once per case folder**. The original refinery/petrochemical Cases 23 and 24 remain in their separate folders and add another 29 process-stream rows. Across these source-case entries, there are 190 stream rows before deduplication of repeated stream definitions.
+There are **20 additional PINCHCO case folders** in this archive, containing **173 process-stream rows when related variants are counted once per case folder**. The original refinery/petrochemical Cases 23 and 24 remain in their separate folders and add another 29 process-stream rows. Across these source-case entries, there are 190 stream rows before deduplication of repeated stream definitions.
 
 | Case folder | Process streams | Hot | Cold | Source |
 |---|---:|---:|---:|---|
+| `Case-6-MAGNETS-6-stream` | 6 | 5 | 1 | Case 6, Table 6.1 |
+| `Case-7-Ciric-Floudas-6-stream` | 6 | 3 | 3 | Case 7, Table 7.1 |
 | `Case-8-Shenoy-2H2C` | 4 | 2 | 2 | Case 8, Tables 8.1–8.3 (3 versions of the same four streams) |
 | `Case-9-Castillo-11-stream` | 11 | 6 | 5 | Case 9, Table 9.1 |
 | `Case-10-Wu-Xiao-20-stream` | 20 | 10 | 10 | Case 10, Table 10.1 |
@@ -27,11 +29,11 @@ There are **18 additional PINCHCO case folders** in this archive, containing **1
 | `Case-26-Example-1-isothermal` | 7 | 3 | 4 | Case 26, Table 26.1 |
 | `Case-26-Example-2-20-stream` | 20 | 13 | 7 | Case 26, Table 26.3 |
 
-**Counting caveats:** Case 8 is stored as three variants of the same four streams; it is counted once in the table above. The process-stream temperatures and duties in Case 8 and Case 21 describe the same 2H/2C stream system, but have different utility/optimization context, so those rows are repeated across source case folders. Case 13 mid-size and Case 19 small are scale variants of a related stream structure. Case 15 revisits the 9SP Aromatics benchmark; Case 16 revisits Björk–Pettersson; and Case 27 repeats Case 14 and is not included as another folder. None of these should be presented as separate operating refineries.
+**Counting caveats:** Case 6 has unresolved source unit labels (Table 6.1 says MW while design narrative and diagrams use kW-scale values); use only after resolving the primary-source unit inconsistency. Case 7 stream mCp values are derived from Q/|ΔT| because Table 7.1 does not report mCp. Case 8 is stored as three variants of the same four streams; it is counted once in the table above. The process-stream temperatures and duties in Case 8 and Case 21 describe the same 2H/2C stream system, but have different utility/optimization context, so those rows are repeated across source case folders. Case 13 mid-size and Case 19 small are scale variants of a related stream structure. Case 15 revisits the 9SP Aromatics benchmark; Case 16 revisits Björk–Pettersson; and Case 27 repeats Case 14 and is not included as another folder. None of these should be presented as separate operating refineries.
 
 ## Validation summary
 
-The file `validation/energy-balance-summary.csv` records sensible-heat checks. The reported `mCp` and heat-duty values permit 84 checks across the transcribed cases. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with source rounding. Case 9's maximum difference is 0.0145%; Case 10 matches exactly for all 20 streams. Case 8 `mCp` values are printed in the later Table 8.5 and match the original stream duties.
+The file `validation/energy-balance-summary.csv` records sensible-heat checks. The independently reported `mCp` and heat-duty values permit 84 checks across the transcribed cases. Cases 6 and 7 are not independently balance-checked because their original input tables omit mCp; derived mCp values are labelled as such. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with source rounding. Case 9's maximum difference is 0.0145%; Case 10 matches exactly for all 20 streams. Case 8 `mCp` values are printed in the later Table 8.5 and match the original stream duties.
 
 Cases 13, 16, 17, 19, 21, 22 examples, and Case 26 Example 2 do not supply `mCp` values in their source stream tables; no balance check is possible without assumptions. Case 26 Example 1 contains isothermal/phase-change streams, so only its two sensible streams are checked.
 
