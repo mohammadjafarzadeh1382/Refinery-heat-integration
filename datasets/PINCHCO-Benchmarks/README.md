@@ -4,7 +4,12 @@ This archive contains structured transcriptions of stream/utility tables from pu
 
 ## Included cases
 
+The archive now includes 12 additional case transcriptions (108 process-stream records: 60 hot and 48 cold). The two original PINCHCO refinery/petrochemical cases 23 and 24 are stored in their dedicated folders. In total, 14 distinct PINCHCO case directories are currently represented in the repository. Case 15 revisits the 9SP Aromatics case; Case 27 repeats Case 14 and is not counted as a separate dataset.
+
 | Directory | Process streams | Hot | Cold | Source table |
+| `Case-14-Multiple-Utilities` | 3 | 2 | 1 | Case 14, Table 14.1 (plus 3 hot and 1 cold utilities) |
+| `Case-15-9SP-Aromatics-Revisited` | 9 | 4 | 5 | Case 15, Table 15.1 |
+| `Case-16-Bjork-Pettersson-15-stream` | 15 | 8 | 7 | Case 16, Table 16.1 |
 |---|---:|---:|---:|---|
 | `Case-17-10SP1` | 10 | 5 | 5 | Case 17, Table 17.1 |
 | `Case-18-Ahmad-10-stream` | 10 | 6 | 4 | Case 18, Table 18.1 |
@@ -18,8 +23,15 @@ This archive contains structured transcriptions of stream/utility tables from pu
 
 Total: **81 process-stream rows** across nine benchmark transcriptions (46 hot and 35 cold). These are not nine independent industrial plants: several are literature test problems, alternate versions, or cases with overlapping benchmark ancestry.
 
+## Validation summary
+
+The validation file `validation/energy-balance-summary.csv` records the independent sensible-heat checks. For the transcribed cases that report both heat duty and mCp, 49 stream rows were checked. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with rounding. Cases 16, 17, 19, 21 and 26 Example 2 do not supply mCp in the source stream tables, so no balance check is possible without additional assumptions. Case 26 Example 1 has only two sensible streams with mCp; isothermal phase-change streams are excluded.
+
 ## Provenance and source links
 
+- Case 14: https://pinchco.com/images/site/case14-examplemultipleutilities-2015_11_23.pdf
+- Case 15: https://pinchco.com/images/site/case15-improvedtick-offprocedure(9sp-aromaticsplantrevisited)v2.pdf
+- Case 16: https://pinchco.com/images/site/case16-theimportanceofdrivingforcesinheatexhangernetworkdesign.pdf
 - Case 17: https://www.pinchco.com/images/site/case17-newbenchmarkforthe10sp1case2015_06_12.pdf
 - Case 18: https://www.pinchco.com/images/site/case18-the10streamsliteraturecaseofahmad(1985)-2015_09_13.pdf
 - Case 19: https://www.pinchco.com/images/site/case19-examplefromahmad&al-smalll-2015_06_08.pdf
