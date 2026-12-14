@@ -1,0 +1,12 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,mCp_kW_K,stream_type,notes
+H1,840,40,3991.52,1.5,4.9894,hot,
+H2,76,45,145.20,1.5,4.6840,hot,
+H3,50,40,7.72,1.5,0.7720,hot,
+H4,180,77,62.80,1.5,0.6097,hot,
+H5,180,179,292.70,0.8,292.70,hot,"Small temperature change; verify against primary literature if treating as sensible heat."
+H6,90,45,137.97,1.5,3.0660,hot,
+C1,24,25,329.80,0.8,329.80,cold,"Small temperature change; verify against primary literature if treating as sensible heat."
+C2,25,70,24.22,1.5,0.5383,cold,
+C3,35,122,324.25,1.5,3.7270,cold,
+C4,90,180,54.87,1.5,0.6097,cold,
+C5,180,181,2581.10,0.8,2581.1,cold,"Small temperature change; verify against primary literature if treating as sensible heat."
