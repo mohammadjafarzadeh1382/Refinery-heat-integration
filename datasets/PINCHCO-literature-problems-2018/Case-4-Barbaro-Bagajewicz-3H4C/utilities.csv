@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_MJ_per_h,deltaT_shift_K,U_f_source_unit,heat_duty_kW_calculated,U_f_source_unit_text
+Heating,180,179,3780,,0.4,1050.000,"MJ/(h m2 K)"
+Cooling,10,20,0,,1.0,0.000,"MJ/(h m2 K)"
