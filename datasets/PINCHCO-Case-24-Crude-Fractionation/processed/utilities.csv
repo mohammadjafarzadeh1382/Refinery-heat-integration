@@ -1,0 +1,3 @@
+dataset_id,utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_times_f_kW_m2K,unit_cost_USD_per_kW_year,source_pdf_page,source_table
+PINCHCO_CASE24,Heating,500.0,499.0,20375.0,0.53,100.0,1,24.1
+PINCHCO_CASE24,Cooling,20.0,40.0,8593.98,0.53,10.0,1,24.1
