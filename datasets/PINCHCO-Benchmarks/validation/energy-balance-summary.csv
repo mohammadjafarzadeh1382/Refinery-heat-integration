@@ -11,3 +11,5 @@ Case-21-Shenoy-4-stream,4,0,0,,not_checkable,"Source table does not report mCp; 
 Case-25-Faria-9-stream,9,9,9,0.002069,pass,"Temperatures are in K; all nine stream duties match mCp*DeltaT to source precision."
 Case-26-Example-1-isothermal,7,2,2,0.000000,partial_pass,"Only H1 and C1 have sensible-heat mCp. Phase-change/isothermal streams are excluded from mCp*DeltaT."
 Case-26-Example-2-20-stream,20,0,0,,not_checkable,"The source table does not report mCp; do not infer it."
+Case-22-Example-1-Gundersen-Grossmann,6,0,0,,not_checkable,"Source table does not report mCp; utility and aggregate energy/capital targets are documented separately."
+Case-22-Example-2-Colberg-Morari,7,0,0,,not_checkable,"Source table does not report mCp; do not infer it."
