@@ -1,0 +1,17 @@
+dataset_id,stream_id,source_heat_duty_kW,calculated_mCp_deltaT_kW,absolute_difference_kW,relative_difference_percent,status
+PINCHCO_CASE23,H1,29721.3,29721.26,0.04,0.000,consistent_with_rounding
+PINCHCO_CASE23,H2,567108.1,567108.08,0.02,0.000,consistent_with_rounding
+PINCHCO_CASE23,H3,18926.0,18926.00,0.00,0.000,consistent
+PINCHCO_CASE23,H4,18275.9,18276.05,0.15,0.001,minor_difference_review
+PINCHCO_CASE23,H5,32401.6,32402.28,0.68,0.002,minor_difference_review
+PINCHCO_CASE23,H6,70296.0,70296.00,0.00,0.000,consistent
+PINCHCO_CASE23,C1,42280.5,42280.50,0.00,0.000,consistent
+PINCHCO_CASE23,C2,71070.6,71070.60,0.00,0.000,consistent
+PINCHCO_CASE23,C3,31744.4,31744.44,0.04,0.000,consistent_with_rounding
+PINCHCO_CASE23,C4,54642.5,54706.63,64.13,0.117,review_source_values
+PINCHCO_CASE23,C5,22060.9,22060.90,0.00,0.000,consistent
+PINCHCO_CASE23,C6,27530.0,27530.00,0.00,0.000,consistent
+PINCHCO_CASE23,C7,19739.0,19739.00,0.00,0.000,consistent
+PINCHCO_CASE23,C8,12857.5,12808.64,48.86,0.380,review_source_values
+PINCHCO_CASE23,C9,46646.3,46646.28,0.02,0.000,consistent_with_rounding
+PINCHCO_CASE23,C10,4594.3,3995.00,599.30,13.044,major_discrepancy_do_not_use_without_review
