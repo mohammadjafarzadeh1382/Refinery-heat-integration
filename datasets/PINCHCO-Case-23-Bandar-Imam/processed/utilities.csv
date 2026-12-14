@@ -1,0 +1,4 @@
+dataset_id,utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_times_f_kW_m2K,unit_cost_USD_per_kW_year,source_pdf_page,source_table
+PINCHCO_CASE23,Flue gas,1800,800,8700.0,1.200,35.0,1,23.1
+PINCHCO_CASE23,Steam,236,236,0.0,1.000,27.0,1,23.1
+PINCHCO_CASE23,Cooling water,38,82,412262.9,1.000,2.1,1,23.1
