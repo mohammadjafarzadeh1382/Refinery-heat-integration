@@ -1,0 +1,4 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,annual_cost_per_kW_year,currency,role,notes
+Cooling,20,40,1323.64,0.8,15,source_units,cold_utility,"Source identifies this as the cooling utility."
+BFW,50,230,250.80,1.0,110,source_units,heat_recovery_sink,"Boiler-feed-water heating / steam generation opportunity."
+Steam,230,240,591.06,1.5,110,source_units,steam_credit,"30 bar steam generation; source reports steam credit for enthalpy above 230°C."
