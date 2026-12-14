@@ -1,0 +1,8 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,mCp_kW_K,stream_type,phase_note
+H1,230,35,12948,8.0,0.81,66.4,hot,sensible
+H2,152,152,33020,0.2,1.78,,hot,condensing_isothermal
+H3,108,108,12870,1.6,1.62,,hot,condensing_isothermal
+C1,50,230,8838,0,0.72,49.1,cold,sensible
+C2,135,135,18413.10,-10.1,1.91,,cold,evaporating_isothermal
+C3,118,118,18498.4,-4.8,1.76,,cold,evaporating_isothermal
+C4,80,80,16347.9,-0.6,1.84,,cold,evaporating_isothermal
