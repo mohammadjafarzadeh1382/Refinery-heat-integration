@@ -1,0 +1,8 @@
+metric,value,unit,configuration
+energy_cost,140,kUSD/year,both designs
+capital_cost,195.68,kUSD/year,classic_pinch_design
+capital_cost,157.56,kUSD/year,optimized_design
+heat_exchanger_area,674.07,m2,classic_pinch_design
+heat_exchanger_area,494.36,m2,optimized_design
+heating_target,1000,kW,both designs
+cooling_target,1000,kW,both designs
