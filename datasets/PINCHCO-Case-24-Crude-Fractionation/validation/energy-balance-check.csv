@@ -1,0 +1,14 @@
+dataset_id,stream_id,source_heat_duty_kW,calculated_mCp_deltaT_kW,absolute_difference_kW,relative_difference_percent,status
+PINCHCO_CASE24,VR1,2786.7,2786.70,0.00,0.000,consistent_with_rounding
+PINCHCO_CASE24,VR2,6966.8,6966.75,0.05,0.001,consistent_with_rounding
+PINCHCO_CASE24,LCR,7848.3,7848.33,0.03,0.000,consistent_with_rounding
+PINCHCO_CASE24,SR-Quench,1952.6,1952.59,0.01,0.001,consistent_with_rounding
+PINCHCO_CASE24,HVGO,21231.3,21231.32,0.02,0.000,consistent_with_rounding
+PINCHCO_CASE24,LGO,4415.2,4415.23,0.03,0.001,consistent_with_rounding
+PINCHCO_CASE24,HGO,3812.4,3812.36,0.04,0.001,consistent_with_rounding
+PINCHCO_CASE24,MCR,5440.7,5440.72,0.02,0.000,consistent_with_rounding
+PINCHCO_CASE24,Kerosene,3735.7,3735.69,0.01,0.000,consistent_with_rounding
+PINCHCO_CASE24,TCR,10724.6,10724.55,0.05,0.000,consistent_with_rounding
+PINCHCO_CASE24,LVGO,3335.1,3335.14,0.04,0.001,consistent_with_rounding
+PINCHCO_CASE24,Crude 1,20248.0,20248.00,0.00,0.000,consistent_with_rounding
+PINCHCO_CASE24,Crude 2,63782.4,63782.40,0.00,0.000,consistent_with_rounding
