@@ -7,8 +7,8 @@ Updated 15 December 2026.
 ### PINCHCO
 - Original Case 23 – Bandar Imam: 16 process streams plus utilities and preliminary energy-balance check.
 - Original Case 24 – Crude Fractionation: 13 process streams plus utilities and preliminary energy-balance check.
-- Additional Cases 14, 15, 16, 17, 18, 19, 20 Problem 1, 20 Problem 3, 21, 25, 26 Example 1 and 26 Example 2: 108 transcribed process-stream rows across 12 case directories, plus utility/economic tables where reported.
-- Case 15 is a revisiting of the 9SP aromatics benchmark. Case 27 is a repeat of the multiple-utility Case 14 example and was not counted as a separate case directory.
+- Additional Cases 14, 15, 16, 17, 18, 19, 20 Problems 1 and 3, 21, 22 Examples 1 and 2, 25, 26 Examples 1 and 2: 121 transcribed process-stream rows across 14 case directories, plus utility/economic tables where reported.
+- Case 15 revisits the 9SP aromatics benchmark; Case 16 revisits Björk–Pettersson; and Case 27 repeats the Case 14 multiple-utility example. These are not independent industrial plants.
 - Central guide: `datasets/PINCHCO-Benchmarks/README.md`.
 - Original PDF binaries have not been mirrored. Source links and table/page provenance are documented in the central README.
 
