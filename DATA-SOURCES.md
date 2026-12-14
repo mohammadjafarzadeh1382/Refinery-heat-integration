@@ -53,11 +53,13 @@ Central index: `datasets/PINCHCO-Benchmarks/README.md`. These CSV files are sour
 | Case 20 – Problem 1 | 6 streams (3 hot, 3 cold) | https://www.pinchco.com/images/site/case20-synthesisofheatexchangernetworks-acomparisonofmethods-2016_09_23_v3.pdf |
 | Case 20 – Problem 3 | 10 streams (7 hot, 3 cold) | same Case 20 PDF |
 | Case 21 – Shenoy | 4 streams (2 hot, 2 cold) | https://www.pinchco.com/images/site/case21-smartoptimisationprocedures2019_01_25.pdf |
+| Case 22 – Example 1 (Gundersen–Grossmann) | 6 streams (3 hot, 3 cold) | https://pinchco.com/images/site/case22-pinchanalysiswithcrisscrossoptimisation-2019_05_21.pdf |
+| Case 22 – Example 2 (Colberg–Morari) | 7 streams (3 hot, 4 cold) | same Case 22 PDF |
 | Case 25 – Faria | 9 streams (4 hot, 5 cold) | https://www.pinchco.com/images/site/case25-theimportanceoftargetinginheatexchangernetworksynthesis-examplefromfaria-bagajewicz-v2.pdf |
 | Case 26 – Example 1 | 7 streams (3 hot, 4 cold) | https://www.pinchco.com/images/site/case26-thepowerofcrisscrossoptimisationpriortodesignforheatexchangernetworksynthesis.pdf |
 | Case 26 – Example 2 | 20 streams (13 hot, 7 cold) | same Case 26 PDF |
 
-- These 12 added PINCHCO transcriptions contain 108 process-stream records (60 hot, 48 cold).
+- These 14 added PINCHCO transcriptions contain 121 process-stream records (66 hot, 55 cold).
 - Case 15 revisits the 9SP aromatics benchmark; it is a separate table/method comparison, not another refinery.
 - Case 16 revisits Björk and Pettersson; it overlaps a literature case in OpenHENS.
 - Case 27 repeats the Case 14 multiple-utility case and is not separately counted.
