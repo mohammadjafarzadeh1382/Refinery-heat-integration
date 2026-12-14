@@ -1,0 +1,12 @@
+parameter,value,unit,notes
+heating_requirement_after_heat_pump,76.2,kW,"Reduced from 1068.7 kW in source study."
+cooling_requirement_after_heat_pump,982.1,kW,"Reduced from 1900.0 kW."
+compressor_capacity,90,kW_motor,
+compressor_load,89.4,kW,
+compressor_efficiency,75,percent,
+drive_efficiency,90,percent,
+condensate_subcooling,50,kW,
+heat_pump_COP,12.2,dimensionless,
+heat_pump_investment,90,kUSD,"90 kW motor, VSD and compressor."
+annuity,25,percent,
+annual_network_cost_with_heat_pump,112.41,kUSD_per_year,
