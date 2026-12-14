@@ -1,0 +1,3 @@
+utility_id,supply_temperature_K,target_temperature_K,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,annual_cost_per_kW_year,currency,annual_area_cost_formula,notes
+Heating,544.15,422.15,,5,0.06,566167,source_units,"5291.9 + 77.8*Area $/year","The source prints the heating utility cost as 566 167 $/kW,year; the origin is explicitly said to be unknown/unexplained and it is ~2500x normal."
+Cooling,311.15,355.15,,5,0.06,53349,source_units,"5291.9 + 77.8*Area $/year","The source prints the cooling utility cost as 53 349 $/kW,year; preserve the unusual reported value with caution."
