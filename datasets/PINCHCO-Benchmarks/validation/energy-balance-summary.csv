@@ -14,3 +14,6 @@ Case-26-Example-2-20-stream,20,0,0,,not_checkable,"The source table does not rep
 Case-22-Example-1-Gundersen-Grossmann,6,0,0,,not_checkable,"Source table does not report mCp; utility and aggregate energy/capital targets are documented separately."
 Case-22-Example-2-Colberg-Morari,7,0,0,,not_checkable,"Source table does not report mCp; do not infer it."
 Case-13-Ahmad-Mid-Size,5,0,0,,not_checkable,"Source table reports heat duty and temperatures but not mCp; do not infer it."
+Case-8-Shenoy-2H2C,4,4,4,0.000000,pass,"mCp values are independently printed later in Table 8.5; the three stream tables are variants of the same four process streams."
+Case-9-Castillo-11-stream,11,11,11,0.014451,pass_with_rounding,"Maximum deviation 0.0145%; values are consistent with reported rounding. Case includes three utility/steam-recovery rows separately."
+Case-10-Wu-Xiao-20-stream,20,20,20,0.000000,pass,"All 20 process-stream duties match mCp and temperature changes; both Wu Xiao and Declercq shift columns retained separately."
