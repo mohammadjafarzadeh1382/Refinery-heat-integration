@@ -1,0 +1,5 @@
+metric,value,unit,notes
+targeted_area,147.19,m2,"Source target."
+minimum_heat_exchanger_units,6,count,"Assuming one single system."
+design_area_after_band_reduction,149.54,m2,"Four-band reduced design, 13 units."
+design_energy_cost,8.85,source_units,"Reported energy component for one design in Fig. 7.1."
