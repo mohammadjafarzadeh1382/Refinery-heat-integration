@@ -1,0 +1,10 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,mCp_kW_K,stream_type
+H1,327,40,28700,1,0.500,100,hot
+H2,220,160,9600,2,0.400,160,hot
+H3,220,60,9600,12,0.140,60,hot
+H4,160,45,46000,4,0.300,400,hot
+C1,100,300,20000,4,0.350,100,cold
+C2,35,164,9030,1,0.700,70,cold
+C3,85,138,18550,2,0.500,350,cold
+C4,60,170,6600,12,0.140,60,cold
+C5,140,300,32000,0,0.600,200,cold
