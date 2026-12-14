@@ -44,6 +44,7 @@ Central index: `datasets/PINCHCO-Benchmarks/README.md`. These CSV files are sour
 
 | Source case | Data / stream count | Source URL |
 |---|---:|---|
+| Case 13 – Ahmad mid-size | 5 streams (3 hot, 2 cold) | https://pinchco.com/images/site/case13-examplefromahmadzamorarevfonioserna&al-2015_06_06.pdf |
 | Case 14 – multiple utilities (Shenoy) | 3 process streams (2 hot, 1 cold) + 3 hot utilities + 1 cold utility | https://pinchco.com/images/site/case14-examplemultipleutilities-2015_11_23.pdf |
 | Case 15 – 9SP aromatics revisited | 9 process streams (4 hot, 5 cold) | https://pinchco.com/images/site/case15-improvedtick-offprocedure(9sp-aromaticsplantrevisited)v2.pdf |
 | Case 16 – Björk & Pettersson revisited | 15 streams (8 hot, 7 cold) | https://pinchco.com/images/site/case16-theimportanceofdrivingforcesinheatexhangernetworkdesign.pdf |
@@ -59,13 +60,28 @@ Central index: `datasets/PINCHCO-Benchmarks/README.md`. These CSV files are sour
 | Case 26 – Example 1 | 7 streams (3 hot, 4 cold) | https://www.pinchco.com/images/site/case26-thepowerofcrisscrossoptimisationpriortodesignforheatexchangernetworksynthesis.pdf |
 | Case 26 – Example 2 | 20 streams (13 hot, 7 cold) | same Case 26 PDF |
 
-- These 14 added PINCHCO transcriptions contain 121 process-stream records (66 hot, 55 cold).
+- These 15 added PINCHCO transcriptions contain 126 process-stream records (69 hot, 57 cold).
+- Case 13 mid-size and Case 19 small share the same five-stream structure, with roughly tenfold difference in heat duties; treat them as scale variants, not independent processes.
 - Case 15 revisits the 9SP aromatics benchmark; it is a separate table/method comparison, not another refinery.
 - Case 16 revisits Björk and Pettersson; it overlaps a literature case in OpenHENS.
 - Case 27 repeats the Case 14 multiple-utility case and is not separately counted.
 - Case 15 heat-unit header appears inconsistent with table magnitudes and mCp; CSV records magnitudes as kW based on dimensional consistency and the unit issue is flagged.
 - Case 25 utility-cost values are highly unusual and source says origin is unknown.
 - Case 26 Example 1 includes isothermal condensing/evaporating streams, so mCp is not available in the ordinary sensible-heat sense.
+
+## B.1 Additional PINCHCO industrial application notes
+
+### Case 11 – Carpet manufacturing retrofit
+- Source: https://pinchco.com/images/site/case%2011-industrialcase-retrofitcarpetmanufacturingplant.pdf
+- Industrial retrofit of a carpet dyeing/coating plant; approximately 2,500 h/year utilization. The report says crisscross analysis identified a design recovering 80% of maximum potential with a limited number of economic measures.
+- Repository: `datasets/industrial-case-studies/PINCHCO-Case-11-Carpet-Retrofit/`.
+- No complete machine-readable stream table or numerical duty dataset is published in the short case note.
+
+### Case 12 – Distillation, CHP and heat pumps
+- Source: https://pinchco.com/images/site/case12-chp-heatpumps-distillationsequencing-2012_06_20.pdf
+- Industrial distillation example with 21 t/h base steam consumption; reported alternatives include about 1 t/h savings from feed preheating, 11 t/h steam plus 350 kW power with vapor recompression, and 7 t/h steam after a new distillation sequence.
+- Repository: `datasets/industrial-case-studies/PINCHCO-Case-12-Distillation-CHP-HeatPumps/`.
+- No complete machine-readable hot/cold stream table is provided; this is a process-integration case note.
 
 ## C. Algorithmic HEN benchmarks
 
