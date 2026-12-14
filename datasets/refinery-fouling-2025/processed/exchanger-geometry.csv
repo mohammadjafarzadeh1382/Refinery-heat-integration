@@ -1,0 +1,16 @@
+parameter,value,unit
+exchanger_type,AES,-
+orientation,Horizontal,-
+hot_side_medium,Atmospheric residue,-
+cold_side_medium,Reduced crude,-
+heat_transfer_area,207,m2
+tube_length,4877,mm
+number_of_tubes,556,count
+tube_diameter,25.4,mm
+shell_diameter,940,mm
+shell_passes,1,count
+tube_passes,2,count
+shell_material,Carbon steel,-
+tube_material,Carbon steel,-
+number_of_baffles,13,count
+baffle_spacing,250,mm
