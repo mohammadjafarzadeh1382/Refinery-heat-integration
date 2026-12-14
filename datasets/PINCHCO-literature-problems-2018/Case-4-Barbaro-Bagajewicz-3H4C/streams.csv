@@ -1,0 +1,8 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_MJ_per_h,deltaT_shift_K,U_f_MJ_per_h_m2_K,stream_type,heat_duty_kW_calculated,U_f_kW_m2_K_calculated
+H1,100,30,13020,5,0.4,hot,3616.667,0.111111
+H2,75,30,7560,5,0.4,hot,2100.000,0.111111
+H3,50,30,480,5,0.4,hot,133.333,0.111111
+C1,20,100,16800,5,0.4,cold,4666.667,0.111111
+C2,20,75,4620,5,0.4,cold,1283.333,0.111111
+C3,20,40,1680,5,0.4,cold,466.667,0.111111
+C4,40,67,1740,5,0.4,cold,483.333,0.111111
