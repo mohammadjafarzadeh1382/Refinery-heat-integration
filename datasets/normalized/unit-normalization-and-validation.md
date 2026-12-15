@@ -164,3 +164,8 @@ For the other seven rows, differences are small and consistent with displayed pr
 The eight PFD-derived Table 1 streams are normalized from source units of million kJ/h and million kJ/(h K) to kW and kW/K using the factor 1000000/3600. Original source values and shifted temperatures at the initial DeltaTmin of 10 degrees C are retained in the source transcription.
 
 The article explicitly defines enthalpy change as CP multiplied by the temperature difference. Thus the source Q values are formula-dependent. The eight CP·DeltaT residuals (all below 0.34 percent) are arithmetic consistency checks only and must not be reported as independent duty validation. No timestamped historian rows, tags, uncertainty intervals or measurement-versus-estimate flags are published.
+
+
+## 11. Kaduna audit correction — 16 December 2026
+
+The previous Kaduna VDU QA transcription contained a column-mapping error: shifted temperatures for the paper's initial DeltaTmin exercise were used where original source CP/enthalpy fields were required. The source stream table and canonical table preserve the original source values. The corrected row-level audit and `Kaduna-refinery-VDU-pinch-2021/validation/stream-duty-reconciliation.csv` now use original Table 1 CP values and unshifted supply/target endpoints. The largest recalculated arithmetic residual is approximately 0.3341%. All eight rows remain formula-derived/non-independent because the article defines enthalpy change from CP and endpoint temperatures. Shifted temperatures must be used only for pinch targeting, not for stream energy-balance checks. See `ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md`.
