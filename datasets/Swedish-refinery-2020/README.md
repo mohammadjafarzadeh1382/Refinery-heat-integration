@@ -1,0 +1,34 @@
+# Swedish oil refinery – site-wide heat integration case (2020)
+
+## Source
+Elin Svensson, Matteo Morandin, Simon Harvey and Stavros Papadokonstantakis (2020), "Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery," Energies, 13(4), 958.
+- DOI: https://doi.org/10.3390/en13040958
+- Article: https://www.mdpi.com/1996-1073/13/4/958
+- Open-access article; cite the source paper and comply with the publisher's CC BY terms.
+
+## Industrial site
+The paper studies a complex refinery on the west coast of Sweden with a crude-processing capacity of 11.4 million tonnes per year. It comprises 16 process units in seven process areas.
+
+## Thermal stream information
+The authors report 212 thermal streams in total: 122 hot and 90 cold. Temperatures and heat loads for most refinery heat exchangers were collected in 2008 with help from process engineers. The detailed 212-row stream table is not supplied as a machine-readable supplementary data file in the accessible article. No individual stream rows have been reconstructed or fabricated here.
+
+## Archived data
+- processed/site-summary.csv: site-level measured/reported heat totals and existing utilities.
+- processed/energy-targets-table1.csv: transcription of the article's Table 1, including 28 aggregation / DeltaTmin scenarios and four utility configurations where reported.
+- DATA-AVAILABILITY.txt: documents the missing machine-readable 212-stream file.
+
+## Source-reported site totals
+- Total cold-stream heat demand: 1,226 MW.
+- Total hot-stream cooling demand: 1,372 MW.
+- Current hot utility demand: 434 MW, comprising 409 MW furnace heat and 25 MW high-pressure steam utility boiler input.
+- Steam network delivers 167 MW to process heating.
+- Direct process-to-process recovery is estimated at 650 MW.
+- The paper also discusses steam required for direct injection, tracing, tank heating and turbine drives, which is not included in the stated process heat demand.
+
+## Interpretation and limitations
+This is the strongest site-wide refinery case currently identified in the repository, but it is an energy-targeting/system-aggregation case rather than a fully published stream-level HEN design benchmark. It is suitable for validating aggregate energy targeting, process-unit restrictions, total-site integration and steam-system interactions. It is not suitable for reconstructing or independently validating each of the 212 stream-level balances without access to the underlying stream table.
+
+The paper finds that theoretical hot utility targets depend strongly on permitted process-to-process heat exchange and utility aggregation. It reports unrestricted complete-site targeting between 116 and 224 MW across the considered DeltaTmin range of 0–30°C; practical scenarios with restrictions yield higher targets. See the archived Table 1 transcription.
+
+## Citation and reproducibility
+Always cite Svensson et al. (2020). Keep the site-level aggregate results separate from stream-level CSV benchmark inputs. A public paper summary does not establish that the 212 detailed stream values are publicly available.
