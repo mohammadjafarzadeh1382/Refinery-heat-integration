@@ -183,3 +183,12 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 
 ### وضعیت کلی
 این Gate فقط برای این دیتاست بسته می‌شود. Phase 1 در سطح کل مخزن IN_PROGRESS باقی می‌ماند؛ سایر پوشه‌ها و شکاف‌های Historian باید جداگانه ممیزی شوند.
+
+
+### راستی‌آزمایی نهایی CI دیتاست Canadian FCC
+- GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183 — SUCCESS.
+- Job: FCC source-table and energy-target QA — completed success.
+- Commit آزموده‌شده: 1524373066f5e9de0e7d451c43875927dc08292f.
+- Artifact گزارش CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382 (ID: 16944232382).
+- CI تمام 15 ردیف Table 1، داده‌های Table 2/3/4/5، تجمیع utility، split-feed، نتایج retrofit و فایل‌های audit را کنترل کرد. residualهای گردکردن و اختلاف‌های منبع در خروجی REVIEW حفظ شدند.
+- پوشه بعدی در ترتیب الفبایی: continuous-distillation-miniplant-2025. Phase 1 کل مخزن همچنان IN_PROGRESS است.
