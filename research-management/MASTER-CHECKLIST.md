@@ -194,3 +194,18 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] 10SP1-D10 ثبت پذیرش محدود: قابل استفاده برای HEN benchmark/regression؛ غیرقابل معرفی به‌عنوان داده صنعتی یا اعتبارسنجی fouling.
   
 **Gate دیتاست 10SP1: CLOSED FOR BENCHMARK USE.** این رکورد فقط پرونده همین دیتاست را می‌بندد؛ P1-01 تا P1-09 و Gate 1 در سطح کل مخزن همچنان باز و مستقل هستند.
+
+## رکورد ممیزی دیتاست دوم — Aramco-Yanbu-VDU-B1001-2022 — 2026-12-16
+- [x] YANBU-D01 شناسایی دو مقاله مکمل و تثبیت اینکه هر دو یک VDU/یک مطالعه هستند.
+- [x] YANBU-D02 تفکیک provenance واقعی مطالعه از availability فایل خام: مطالعه بر historian بنا شده، اما historian در مخزن دریافت نشده است.
+- [x] YANBU-D03 تکمیل 23 شاخص aggregate با configuration و source type.
+- [x] YANBU-D04 استخراج و بایگانی 6 ردیف context واحد از مقاله Part 1.
+- [x] YANBU-D05 استخراج 43 مشاهده دمایی روایی از توصیف HEN با حفظ endpointهای منبع و بدون ساخت duty/flow/Cp.
+- [x] YANBU-D06 کنترل split گرمایش 35.8 + 21.5 = 57.3 Gcal/h و درصدهای گزارش‌شده.
+- [x] YANBU-D07 تفکیک ΔTmin پایه 34، optimum اقتصادی 25 و retrofit انتخابی 22°C و کنترل اختلاف utility targetها.
+- [x] YANBU-D08 کنترل جمع MP/LP steam heat برابر 4.6 Gcal/h و جلوگیری از دوباره‌شماری fuel savings.
+- [x] YANBU-D09 ثبت missing Table 1، محدودیت licence و آماده‌سازی request draft با وضعیت NOT SENT.
+- [x] YANBU-D10 ایجاد validator استاندارد و CI اختصاصی برای داده‌های موجود؛ نتیجه run در EV-024 نهایی می‌شود.
+- [x] YANBU-D11 ثبت disposition محدود: قابل استفاده در industrial case-study aggregate context، غیرقابل استفاده به‌عنوان stream-level HEN benchmark.
+  
+**Gate دیتاست Aramco Yanbu: CLOSED FOR AGGREGATE CASE-STUDY USE.** جدول کامل جریان‌های Table 1 و historian در دسترس نیستند؛ این بخش علمی/داده‌ای blocked می‌ماند و نباید با داده تخمینی پر شود. این محدودیت با گزارش و درخواست خارجی ثبت شده و مانع شروع ممیزی پوشه الفبایی بعدی نیست.
