@@ -1,0 +1,48 @@
+name: Validate Canadian FCC refinery Pinch dataset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/Canadian-FCC-refinery-2012/processed/**"
+      - "datasets/Canadian-FCC-refinery-2012/validation/**"
+      - "datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py"
+      - ".github/workflows/validate-canadian-fcc.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: canadian-fcc-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-canadian-fcc:
+    name: FCC source-table and energy-target QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Run deterministic FCC validation
+        run: |
+          set -o pipefail
+          python datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py | tee "${RUNNER_TEMP}/canadian-fcc-validation.log"
+      - name: Add QA result to job summary
+        if: always()
+        run: |
+          if [ -f "${RUNNER_TEMP}/canadian-fcc-validation.log" ]; then
+            cat "${RUNNER_TEMP}/canadian-fcc-validation.log" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+      - name: Archive validation log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: canadian-fcc-validation-log
+          path: ${{ runner.temp }}/canadian-fcc-validation.log
+          if-no-files-found: warn
