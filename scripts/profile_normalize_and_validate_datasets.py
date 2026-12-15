@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import csv, gzip, io, json, math, zipfile
+import csv, gzip, io, json, math, zipfile, hashlib
 from itertools import chain
 from pathlib import Path
 from collections import Counter
@@ -166,11 +166,21 @@ def main():
  write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
  shard_size=1000000
  fields=list(obs[0]) if obs else []
+ shard_manifest=[]
  for start in range(0,len(obs),shard_size):
   shard=obs[start:start+shard_size]
   shard_path=OUT/("normalized-observations-long-part-%03d.csv.gz"%(start//shard_size+1))
   with gzip.open(shard_path,"wt",newline="",encoding="utf-8-sig",compresslevel=9) as f:
    w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(shard)
+  digest=hashlib.sha256(shard_path.read_bytes()).hexdigest()
+  shard_manifest.append({"file":shard_path.name,"first_observation_index":start+1,
+   "last_observation_index":start+len(shard),"data_rows":len(shard),
+   "compressed_bytes":shard_path.stat().st_size,"sha256":digest})
+ manifest={"format":"gzip-compressed UTF-8 CSV shards","encoding":"utf-8-sig",
+  "shard_size_target":shard_size,"total_data_rows":len(obs),
+  "columns":fields,"shards":shard_manifest,
+  "reconstruction":"Concatenate decompressed shard CSVs, keeping the header from the first shard only."}
+ (OUT/"normalized-observations-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
  write_csv(OUT/"source-qa-log.csv",qa)
  audit=[]; src=ROOT/"datasets/normalized/core-streams-canonical-v1.csv"
  if src.exists():
