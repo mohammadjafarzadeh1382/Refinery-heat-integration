@@ -17,3 +17,8 @@ The study concerns a real CDU preheat-train exchanger and real plant operating d
 
 ## Potential research use
 This source can support method design for fouling-aware modeling, selection of measured variables, realistic scale and variability checks, and exchanger geometry context. It cannot yet serve as a row-level time-series training/validation dataset.
+
+## Time-series variable dictionary and acquisition protocol
+- `processed/time-series-variable-dictionary.csv` records the six published channels, units, role, count and five-minute interval. Exact absolute timestamps and timezone are not present in the publicly available article tables.
+- `RAW-DATA-REQUEST-SPECIFICATION.md` defines the required raw/preprocessed files, sensor metadata, event flags, timestamp conventions and intake checks.
+- The row-level 61,170-observation series remains author-request-only. The dictionary is a schema/provenance aid and contains no fabricated readings.
