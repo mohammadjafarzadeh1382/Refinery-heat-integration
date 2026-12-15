@@ -49,3 +49,17 @@ A field-by-field source matrix is archived at datasets/normalized/THERMOPHYSICAL
 
 ## EPA public file locator update
 The official EPA landing page links were followed to record specific public docket IDs. The full component-by-component artifact index is now stored in `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`. It includes the Component 1 and 2 memoranda, Component 3 memo/workbook, all eight Component 4 unit-level source-testing summaries, and the 0064–0069 facility submission range. Original binaries remain unmirrored.
+
+## Primary-source binary pass (15 December 2026)
+A GitHub Actions run (run ID `49439098957`) successfully downloaded and signature-checked ten original public binaries, including:
+- EPA Component 1 non-CBI ACCDB;
+- EPA Component 2 all-pollutants ZIP, HEM inputs ZIP, and refinery map ZIP;
+- Preem LYR 2013 full-report PDF and separate 2015 HCU thesis PDF;
+- Swedish refinery 2020 paper, Suez ADU 2023 paper, and 2020 refinery fouling paper PDFs;
+- TUM continuous-distillation laboratory ZIP (ancillary, non-refinery).
+
+Total verified source bytes: 144,738,852 (10 source files). The compressed Actions artifact is 88,709,758 bytes; manifest contains the HTTP result, byte count and SHA-256 for each source. ZIP archives passed integrity tests, PDFs passed signature/page-count checks, the Access file identifies as a Microsoft Access database, and the TUM ZIP MD5 matches the Zenodo publisher metadata.
+
+The first `git push` was rejected because `main` moved forward during the workflow. It was a stale-ref race, not a file/download failure. The archive is preserved in the Actions artifact; a subsequent workflow revision will rebase on latest `main` and retry. Do not mark the binaries as committed until the repository tree confirms them.
+
+Outstanding binary failures/limits: EPA docket PDF downloads returned 403; the first PMC request for Rijeka returned HTML instead of PDF; the first Taylor & Francis PDF endpoint returned 403; an incorrect guessed Imperial thesis API URL returned 404. The direct MDPI/Spiral URLs have now been corrected in the download script for a clean retry. The full EPA Component 2 ACCDBs (569.78 MB and 220.07 MB) are over the per-file threshold and were not committed.
