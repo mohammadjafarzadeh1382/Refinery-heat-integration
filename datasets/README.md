@@ -12,10 +12,17 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot process streams, crude feed in sequential heating stages, 19 exchanger records, energy targets and retrofit outcomes | Crude CP values are segment averages derived from reported enthalpy and temperature |
 | `Canadian-FCC-refinery-2012` | 15 exchanger service rows, operating/economic inputs, utility targets | Simplified plant-based case; mCp not published; non-commercial reproduction with attribution |
 | `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
+| `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
 | `Swedish-refinery-2020` | Site energy totals and 28 aggregation/ΔTmin scenarios | Study reports 212 streams, but the detailed stream table is unavailable |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
 | `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
 | `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties and exchanger geometry | Raw time series available on request, not stored |
+
+## Other industrial process case (not a refinery)
+
+| Folder | Archived status | Limitation |
+|---|---|---|
+| `Oilfield-treatment-stabilization-2026` | Published aggregate energy-saving and payback results | Oil-field facility, not refinery; stream data available from authors on request |
 
 ## Academic HEN / Pinch benchmark archives
 
