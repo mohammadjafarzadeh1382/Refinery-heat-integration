@@ -1,0 +1,8 @@
+comparison,metric,base_value,scenario_1_value,scenario_2_value,unit,interpretation,provenance
+HEN_destruction_change,change_from_base,0,-0.167,0.047,MW,"S1 lowers HEN destruction by 0.167 MW; S2 raises HEN destruction by 0.047 MW","Calculated from source Table 5"
+heater_duty_change,change_from_base,0,0,-1.01,MW,"S2 reduces fired-heater duty by 1.01 MW; S1 leaves it unchanged","Calculated from source Table 5"
+heater_destruction_change,change_from_base,0,0,-0.854,MW,"S2 reduces heater exergy destruction by 0.854 MW","Calculated from source Table 5"
+total_system_destruction_change,change_from_base,0,-0.160,-0.833,MW,"S2 gives the largest reported system-level decrease; base/S1 component-sum mismatch remains unresolved","Calculated from source Table 5"
+overall_system_exergy_efficiency_change,change_from_base,0,0.16,0.84,percentage_points,"S2 raises reported overall efficiency from 44.98% to 45.82%","Calculated from source Table 5"
+base_E1_share_of_HEN_destruction,base_share,53.86,, ,percent,"E-1 contributes 2.774/5.154 of source-reported base HEN exergy destruction","Calculated from Table 4"
+base_top_three_exchanger_share,base_share,81.82,, ,percent,"E-1 + E-4 + E-6 contribute (2.774+0.802+0.641)/5.154 of source-reported base HEN destruction","Calculated from Table 4"
