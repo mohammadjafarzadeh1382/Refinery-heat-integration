@@ -20,6 +20,7 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 | Kuwait 2021 | CDU crude-oil preheat train | 8 hot streams, sequential crude-feed heating stages, 19 exchanger records, targets and retrofit economics | Real CDU retrofit; segment-average CP derived from enthalpy/temperature |
 | Canadian FCC 2012 | Fluid catalytic cracking unit | 15 exchanger-service rows and utility targets | Existing FCC heat recovery; process and utility matches distinguished |
 | Azzawiya 2026 | CDU crude preheat train, Libya | 6 exchanger matches, crude CP, temperature intervals and exergy performance for 3 scenarios | Industrial rematching and integrated HEN/fired-heater exergy |
+| Aramco/Luberef Yanbu VDU 2022 | Vacuum distillation unit B-1001 | Published aggregate targets and retrofit economics | Stream table is image-only and not yet reliably transcribed |
 | Swedish refinery 2020 | 16 units / 7 process areas | Site totals and utility-target scenarios; paper reports 212 streams | Site-wide energy targeting; individual 212-stream table not archived |
 | Classic 6H1C preheat train | Literature case reproduced in 2022 | Stream CP, exchanger duties/areas, utility loads | Useful reproducible benchmark; not counted as a new independent plant |
 
