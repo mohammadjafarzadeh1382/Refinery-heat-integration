@@ -21,8 +21,8 @@ The source expresses heat-capacity flow and enthalpy change in million kJ/(h K) 
 
 ## Data quality and provenance
 
-1. All eight published enthalpy changes closely match CP times the absolute temperature interval. The largest relative difference is about 0.334 percent.
-2. The article explicitly defines enthalpy change as CP times the temperature difference and describes the heat duties as estimated from the PFD-derived stream data. These are source-formula values, not independent calorimetric measurements.
+1. After correction of the audit column mapping, all eight published enthalpy changes match CP times the absolute interval within 0.3341% (maximum). The check uses original, unshifted endpoints and original source CP. Shifted temperatures are reserved for DeltaTmin targeting.
+2. The article explicitly defines enthalpy change as CP times the temperature difference and describes the heat duties as estimated from the PFD-derived stream data. These values are formula-dependent, not independent duty measurements. These are source-formula values, not independent calorimetric measurements.
 3. All eight records are marked as derived/non-independent in the canonical audit summary. The small residuals are arithmetic consistency checks only.
 4. Row-level historian tags, timestamps, uncertainty bounds, compositions and measured-versus-estimated flags are not published.
 5. No explicit open-data licence was identified in the paper. Cite the work and verify reuse permission before redistribution beyond the research archive.
