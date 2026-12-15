@@ -1,0 +1,8 @@
+metric,value,unit,configuration
+minimum_DTmin,14.27,K,pinch analysis
+integration_bands,13,count,LP initial grid
+minimum_single_system_units,8,count,tradeoff optimum
+network_cost,105.42,kUSD_per_year,reported evolved optimum
+network_cost,105.48,kUSD_per_year,alternative evolved network
+network_cost,105.77,kUSD_per_year,near-optimum evolved network
+network_cost,111.70,kUSD_per_year,another evolved network
