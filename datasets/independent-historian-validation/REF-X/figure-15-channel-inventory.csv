@@ -1,0 +1,11 @@
+stream,variable,unit,source_figure,source_status,notes
+Crude,flow_rate,kg/s,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+BPA,flow_rate,kg/s,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+SS4,flow_rate,kg/s,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+SS5,flow_rate,kg/s,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+RS,flow_rate,kg/s,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+Crude,inlet_temperature,K,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+BPA,inlet_temperature,K,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+SS4,inlet_temperature,K,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+SS5,inlet_temperature,K,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
+RS,inlet_temperature,K,Processes_2020_Figure_15,measured_series_plotted_only,Underlying 1240 daily values not published as CSV
