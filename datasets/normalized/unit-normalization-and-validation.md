@@ -119,3 +119,14 @@ Source-specific exceptions:
 - The canonical heat-capacity-flow field is calculated as published mass flow × published specific heat. It is not a directly reported CP measurement. The separate `Nynas-refinery-2011/streams/duty-reconciliation.csv` is a table-consistency screen only; it is not proof of independent measurement validation.
 
 Do not revise source values to force the energy balance. Keep raw Table 5 values, derived CP and reconciliation results separate.
+
+
+## 9. Zawiya Unit 10 CDU — published 2026 stream-table version
+
+The nine hot/cold streams reported in Table 1 of Ali et al. (2026) are included in the canonical table. The article explicitly says the data refer to the same crude atmospheric-distillation unit previously studied by Rahouma et al. (2022).
+
+- Table 1 reports supply/target temperatures, CP and enthalpy-change magnitude. The canonical table applies a hot-negative/cold-positive sign convention without altering the source table.
+- All nine CP·|ΔT| checks pass at the printed precision. C-1 and C-2 have differences of 0.006 and 0.008 kW, attributed by the authors to displayed CP rounding.
+- This is a source-table arithmetic consistency check, not validation against independent historian measurements.
+- The paper reports a 374.4 kW lower hot-utility target than the earlier Rahouma et al. version, while cold-utility targets are nearly identical. This points to an unresolved data-version discrepancy. Preserve both publications separately and do not average them.
+- No timestamped historian file, row-level measurement/estimate status, stream composition, mass flow, exchanger area, U-value or fouling history is supplied in this source.
