@@ -62,3 +62,13 @@ The nine Table 1 streams from the September 2026 Zawiya atmospheric-distillation
 - CP and enthalpy changes are both reported in Table 1. All nine `CP·|ΔT|` arithmetic checks pass at printed precision; C-1 and C-2 differ by 0.006 and 0.008 kW, respectively, and the authors attribute these to rounding.
 - The article identifies this as the same Zawiya CDU studied by Rahouma et al. (2022); it reports a 374.4 kW difference in hot-utility target versus the earlier data version. Treat this as a second published version of the same unit, not an independent refinery/site. Do not merge the two source datasets until their stream definitions and balances are crosswalked.
 - The source data are published case-study values, not a historian export or an independent raw instrument campaign.
+
+
+## Zawiya CDU 2026 — second published stream-data version
+
+The nine Table 1 streams from the September 2026 Zawiya atmospheric-distillation paper are included in the canonical table as `ZAWIYA_CDU_2026_SUPERSTRUCTURE`. The source table remains separately preserved under `../Zawiya-refinery-CDU-2026/`.
+
+- Six source-hot rows are assigned negative signed duty and three source-cold rows positive signed duty solely to follow the canonical sign convention; original enthalpy-change magnitudes and source types remain intact in the source CSV.
+- CP and enthalpy changes are both reported in Table 1. All nine `CP·|ΔT|` arithmetic checks pass at printed precision; C-1 and C-2 differ by 0.006 and 0.008 kW, respectively, and the authors attribute these to displayed CP rounding.
+- The article identifies this as the same Zawiya CDU studied by Rahouma et al. (2022); it reports a 374.4 kW difference in hot-utility target versus the earlier data version. Treat this as a second published version of the same unit, not an independent refinery/site. Do not merge the two versions until their stream definitions and balances are crosswalked.
+- The source data are published case-study values, not a historian export or an independent raw instrument campaign.
