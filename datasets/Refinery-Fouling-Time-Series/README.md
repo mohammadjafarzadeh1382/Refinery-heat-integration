@@ -20,6 +20,6 @@ The article specifies:
 - Temperatures are presented in Kelvin and mass flows in kg/s in the published statistical table.
 - The paper says missing values were replaced using local-window means and the time-series trends were examined; some event-like transitions are described as genuine operating dynamics, not outliers.
 - Crude blends are anonymized as A–D. Associated laboratory summaries include density, basic sediments and water, asphaltene, nitrogen, salt and water content.
-- Data Availability Statement: records are available on request from the corresponding authors. Corresponding author: Nikola Rimac (nrimac@fkit.unizg.hr); coauthor Željka Ujević Andrijić (zuj evic@fkit.unizg.hr—correct printed address: zujevic@fkit.unizg.hr).
+- Data Availability Statement: records are available on request from the corresponding authors. Corresponding author: Nikola Rimac (nrimac@fkit.unizg.hr); coauthor Željka Ujević Andrijić (zujevic@fkit.unizg.hr).
 
 When the data are received, request both source/original and preprocessed files, the imputation/outlier log, timestamps or relative time index, sensor metadata, and the crude laboratory data. Do not mistake the published means/standard deviations for the raw series.
