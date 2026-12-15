@@ -1,0 +1,16 @@
+equipment_id,equipment_service,duty_MW,hot_stream_name,hot_supply_C,hot_target_C,cold_stream_name,cold_supply_C,cold_target_C,hot_side_class,cold_side_class,process_or_utility,source_table
+E1A,Mixed Feed Preheater A,11.46,Bottom Pumparound,343,281,Hot Feed,182,274,process,process,process_to_process,Table 1
+E1B,Mixed Feed Preheater B,11.28,Bottom Pumparound,343,281,Tank Feed,125,274,process,process,process_to_process,Table 1
+H1,Feed Heater,20.34,Fired Heater,427,427,Mixed Feed,274,360,utility,process,hot_utility,Table 1
+E2,17 barg Steam Generator,16.88,Bottom Pumparound,281,232,17 barg Steam Generator,152,208,process,utility,process_to_utility,Table 1
+E3,Slurry Product Cooler,1.82,Slurry Product,343,121,Air,43,43,process,utility,process_to_utility,Table 1
+E4,Heavy Cycle Oil Cooler,1.23,Heavy Cycle Oil,263,49,Cooling Water,27,27,process,utility,process_to_utility,Table 1
+E5,Tank Feed Preheater 1,2.05,Light Cycle Oil,202,97,Tank Feed,51,76,process,process,process_to_process,Table 1
+E6,Light Cycle Oil Cooler,1.23,Light Cycle Oil,97,49,Cooling Water,27,27,process,utility,process_to_utility,Table 1
+E7,Tank Feed Preheater 2,4.04,Mid Pumparound,254,193,Tank Feed,76,125,process,process,process_to_process,Table 1
+E8,Boiler Feed Water Preheater 1,0.80,Mid Pumparound,193,179,Boiler Feed Water,107,154,process,utility,process_to_utility,Table 1
+E9,Mid Pumparound Cooler,5.77,Mid Pumparound,179,77,Cooling Water,27,27,process,utility,process_to_utility,Table 1
+E10,Boiler Feed Water Preheater 2,0.75,Top Pumparound,163,157,Boiler Feed Water,107,150,process,utility,process_to_utility,Table 1
+E11,Top Pumparound Cooler,14.04,Top Pumparound,157,49,Cooling Water,27,27,process,utility,process_to_utility,Table 1
+E12,Tower Overhead Cooler 1,18.17,Tower Overhead,111,60,Air,43,43,process,utility,process_to_utility,Table 1
+E13,Tower Overhead Cooler 2,5.25,Tower Overhead,60,37,Cooling Water,27,27,process,utility,process_to_utility,Table 1
