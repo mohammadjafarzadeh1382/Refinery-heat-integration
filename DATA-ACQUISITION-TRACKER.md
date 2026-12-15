@@ -81,3 +81,12 @@ The earlier archive and recovery manifests are separate:
 
 ### Still genuinely blocked
 The complete Preem LYR workbook, full 212-row Swedish source (until crosswalked to Preem), Rijeka 61,170-row time series, REF-X 1,240-day historian series, and Suez detailed confidential stream table have not been received. The EPA Component 3/4 spreadsheets remain linked on the official EPA page but their docket attachment downloads are blocked in the current acquisition route. No external email or data request has been sent; drafts are stored in `requests/`.
+
+
+## Added public source version: Zawiya atmospheric-distillation Unit 10 (2026)
+
+Nine published Table 1 stream records (six hot, three cold) have been transcribed and added to `datasets/normalized/core-streams-canonical-v1.csv` under `ZAWIYA_CDU_2026_SUPERSTRUCTURE`. The canonical table now contains **199 stream/segment records from 17 selected source files**. All nine source-table CP·ΔT arithmetic checks pass to the displayed precision.
+
+This is not a new independent refinery dataset: the 2026 article explicitly says it analyzes the same Unit 10 CDU studied by Rahouma et al. (2022), and documents a 374.4 kW hot-utility-target difference. Keep the 2026 stream table as a separate version and reconcile the source data before combining them.
+
+It remains a published table transcription, not a historian export. The missing full Preem, Rijeka, REF-X and Suez data remain access-gated; the EPA companion spreadsheets remain uncollected through the currently blocked docket attachment endpoints.
