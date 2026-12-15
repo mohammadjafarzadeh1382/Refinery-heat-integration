@@ -2,7 +2,7 @@
 
 ## Files
 
-The canonical v1 file contains **206 normalized stream/segment records from 18 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
+The canonical v1 file contains **215 normalized stream/segment records from 19 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
 - `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
@@ -79,3 +79,13 @@ The nine Table 1 streams from the September 2026 Zawiya atmospheric-distillation
 Seven stream rows from Khorshidi et al. (2016) have been added to the canonical table as `SHIRAZ_REFINERY_2016`. The source's Table I provides reported FCP and endpoint temperatures, but the authors explicitly say stream heat duty was calculated from operating temperatures/flow data. Therefore the seven Q values are marked `derived_by_authors_from_operating_data` and are **not counted as independent duty measurements** in the audit summary. The six-exchanger existing network from Table III is preserved separately in `../Shiraz-refinery-distillation-2016/processed/existing-network-exchangers.csv`.
 
 The Table I `h` column's printed unit is ambiguous and is preserved literally in the source transcription; it is not mislabelled as overall U. Table III's overall U values are retained in a separate exchanger schedule.
+
+
+## Zawiya CDU 2022 original published version
+
+Nine stream records from Rahouma et al. (2022) have been added as `ZAWIYA_CDU_2022_RAHOUMA`, separately from the 2024/2026 version. The 2022 source states Q is calculated from CP and endpoint temperatures, so all nine Q fields are classified as derived/non-independent in the audit summary.
+
+- C-1: 17,296.8 kW published vs 19,308.096 kW from CP·ΔT (11.629%).
+- C-2: 53,915.2 kW published vs 51,529.608 kW from CP·ΔT (4.426%).
+- The 2024 table and the repository's 2026 version use CP·ΔT-consistent values for these streams. Other seven 2022 rows differ only slightly due to rounding.
+- All three publications concern the same Zawiya CDU; they are source versions, not independent refinery sites. Do not merge or average without an author-confirmed correction or original process heat-balance workbook.
