@@ -1,0 +1,10 @@
+Source values and derivations
+Source: Mahadzir & Maghtuf (2026), Table 1, Section 2, Tables 4–5.
+- Reported: crude 15→223°C, crude heat-capacity flow 215.49 kW/K, total HEN recovery 44.823 MW.
+- Reported Table 1 crude intervals per exchanger: 15–90, 90–116, 116–130, 130–164, 164–176, 176–223°C.
+- Reported Table 1 hot stream intervals: TPA177–78; Residue(1A)188–114; LGO215–130; BPA265–184; HGO277–178; Residue(1)321–188°C.
+- Per-exchanger Q values in the CSV are calculated using Q=215.49*deltaT_crude. E3 (3.017MW) and E4 (7.327MW) also appear in extracted Table 1 text. Other per-match duties are therefore derived, not independently transcribed.
+- Hot-side CP = Q/deltaT_hot is derived and is not reported by the article as an individual measured parameter.
+- Total per-exchanger derived Q = 44.82192MW. Article total = 44.823MW (rounding).
+- Base/S1/S2 exergy-destruction values are directly reported in Table 4. Global scenario results directly reported in Table 5.
+- No synthetic data or missing measurements have been inserted.
