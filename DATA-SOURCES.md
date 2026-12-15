@@ -94,6 +94,12 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Industrial distillation case note; reports steam demand and integration/heat-pump options, but no complete numeric stream table.
 - Repository: `datasets/industrial-case-studies/PINCHCO-Case-12-Distillation-CHP-HeatPumps/`.
 
+### Oil-field treatment and stabilization unit retrofit (2026) – not a refinery case
+- Kaldybayeva et al. (2026), “Energy-Efficient Retrofit of Heat Exchange Networks for Oil Treatment and Stabilization Units at Oil Fields,” *Energies*, 19(3), 685. DOI: https://doi.org/10.3390/en19030685.
+- Article: https://www.mdpi.com/1996-1073/19/3/685
+- Repository: \`datasets/Oilfield-treatment-stabilization-2026/\`.
+- Abstract-level outcomes archived; stream table is image-only and the supporting data are available from the corresponding author on request. Keep separate from refinery evidence.
+
 ## 4. Academic benchmark archives
 
 ### PINCHCO Cases 6–10 and 13–26
