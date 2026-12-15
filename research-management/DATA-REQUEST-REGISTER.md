@@ -12,6 +12,7 @@
 | REQ-06 | نویسندگان Swedish refinery | 212 stream rows، mapping واحدها، منشأ و مجوز | جدول کامل machine-readable تأیید نشده | بررسی lineage با Preem و درخواست crosswalk |
 | REQ-07 | EORC/Esfahan authors or data owner | داده تکمیلی عملیاتی، نمونه‌ها و mapping شناسه | داده منتشرشده بخشی موجود؛ ارسال مکاتبه تأیید نشده | رفع اختلاف label و درخواست metadata |
 | REQ-08 | Preem/US study authors or data owner | historian temperature/flow/pressure و cleaning logs | داده خام دریافت نشده | بررسی دسترسی و مجوز |
+| REQ-09 | Farooq/Almutairi or authorized Aramco/Luberef data owner | High-resolution OGJ Table 1 or authorized machine-readable/anonymized B-1001 hot/cold stream data, flows, properties, basis and reuse terms | DRAFT؛ مقاله فقط تصویر غیرقابل‌خواندن با اطمینان در دسترس دارد؛ هیچ درخواستی ارسال نشده | مسیر تماس رسمی و گیرنده را تأیید کن؛ پس از تأیید کاربر ارسال و رسید را ثبت کن |
 
 ## فیلدهای اجباری برای هر درخواست
 تاریخ draft، تاریخ واقعی ارسال، گیرنده، روش ارسال و رسید، تاریخ پاسخ، وضعیت دسترسی، فایل‌های دریافت‌شده و hash، licence/consent، محدودیت انتشار، follow-up date و اقدام بعدی.
