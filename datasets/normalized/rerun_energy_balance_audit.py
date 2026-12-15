@@ -11,7 +11,7 @@ import argparse, csv, math
 from collections import Counter
 from pathlib import Path
 
-DIRECT = {"reported_Q_and_CP"}
+DIRECT = {"reported_Q_and_CP", "reported_Q_and_CP_cross_source_table"}
 
 def f(x):
     if x is None or str(x).strip() == "":
