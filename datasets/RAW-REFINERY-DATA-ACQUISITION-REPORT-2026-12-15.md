@@ -105,3 +105,12 @@ The Table 1 arithmetic audit passes for all nine rows at printed precision. The 
 Khorshidi, Zare and Khademi (2016), *Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery*, was reviewed. The authors describe real operating data and provide seven preheat-section streams (five hot, two cold) in Table I and six existing exchanger records in Table III. The machine-readable source transcription, exchanger schedule and QA/provenance file are archived under `datasets/Shiraz-refinery-distillation-2016/`.
 
 The authors state that temperatures and flow data were extracted from operating data and stream heat duties were calculated. Accordingly, the canonical table marks Q as source-derived, and the audit classifies all seven Q fields as non-independent. The source Table I's `h` unit is preserved as printed because it is ambiguous; Table III overall-U values are kept separately. No historian time series or row-level measurement flags are published.
+
+
+## Additional named-refinery stream table — Kaduna VDU (2021)
+
+Bello and Zangeri (2021), *Pinch Analysis of Vacuum Distillation Unit of Kaduna Refinery and Petrochemical Company*, was reviewed from the publisher PDF, including Table 1 on printed page 21. It reports eight process streams (four hot, four cold) derived from the KRPC VDU PFD, with actual and shifted temperatures, heat-capacity flow rates and estimated enthalpy changes.
+
+The original values are archived under `datasets/Kaduna-refinery-VDU-pinch-2021/`. The source units are million kJ/h and million kJ/(h K); the canonical table converts them to kW and kW/K using 1000000/3600. The source explicitly defines enthalpy change from CP and endpoint temperatures, so Q is formula-dependent. All eight records are classified as derived/non-independent; residuals below 0.34 percent are only source-table arithmetic checks.
+
+This is a named refinery published VDU case, but not a raw historian export or a direct duty-measurement validation set.
