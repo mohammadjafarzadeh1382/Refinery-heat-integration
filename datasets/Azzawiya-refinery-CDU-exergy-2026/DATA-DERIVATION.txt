@@ -1,10 +1,24 @@
-Source values and derivations
-Source: Mahadzir & Maghtuf (2026), Table 1, Section 2, Tables 4–5.
-- Reported: crude 15→223°C, crude heat-capacity flow 215.49 kW/K, total HEN recovery 44.823 MW.
-- Reported Table 1 crude intervals per exchanger: 15–90, 90–116, 116–130, 130–164, 164–176, 176–223°C.
-- Reported Table 1 hot stream intervals: TPA177–78; Residue(1A)188–114; LGO215–130; BPA265–184; HGO277–178; Residue(1)321–188°C.
-- Per-exchanger Q values in the CSV are calculated using Q=215.49*deltaT_crude. E3 (3.017MW) and E4 (7.327MW) also appear in extracted Table 1 text. Other per-match duties are therefore derived, not independently transcribed.
-- Hot-side CP = Q/deltaT_hot is derived and is not reported by the article as an individual measured parameter.
-- Total per-exchanger derived Q = 44.82192MW. Article total = 44.823MW (rounding).
-- Base/S1/S2 exergy-destruction values are directly reported in Table 4. Global scenario results directly reported in Table 5.
-- No synthetic data or missing measurements have been inserted.
+Source values, extraction limits and derivations
+Source: Mahadzir & Maghtuf (2026), Section 2, Table 1, Eqs. (1)–(9), Tables 2, 4 and 5.
+DOI: https://doi.org/10.61762/pajevol10iss2art002
+
+DIRECTLY SOURCE-REPORTED
+- Industrial case: Azzawiya Oil Refining Company (ARC), Libya; mixed-crude CDU, approximately 312,500 kg/h.
+- Base HEN crude-side temperature interval: 15 to 223 °C; fired-heater outlet/column feed about 330 °C.
+- Base HEN heat recovery: 44.823 MW.
+- Crude heat-capacity flowrate used in calculations: 215.49 kW/K. The article explains this value was obtained from the steady-state plant heat balance using total recovered heat and the 15→223 °C interval; it is therefore a balance-derived case parameter, not an independent sensor measurement.
+- Table 1 exchanger temperature intervals: crude side 15–90, 90–116, 116–130, 130–164, 164–176, 176–223 °C; hot side TPA 177–78, Residue (1A) 188–114, LGO 215–130, BPA 265–184, HGO 277–178, Residue (1) 321–188 °C.
+- The extracted Table 1 text explicitly exposes E-3 = 3.017 MW and E-4 = 7.327 MW. Both match the derived values at the printed 0.001 MW precision. The other four individual duty values are not separately transcribed as independent source measurements in this repository; their archived duties remain calculated.
+- Table 4 per-exchanger exergy destruction and Table 5 integrated scenario results are source-reported and preserved separately.
+- Environmental reference temperature T0 = 298.15 K; fuel-gas LHV = 11,850 kcal/kg; furnace thermal efficiency = 0.76.
+
+DERIVED FIELDS
+- Crude-side exchanger duty: Q_i = CP_crude × (T_crude,out − T_crude,in). The archived six duties are derived values, not six independent Q measurements.
+- Hot-side heat-capacity flow: CP_hot,i = Q_i / (T_hot,in − T_hot,out). The individual hot-side CP values are derived; they are not reported as independently measured stream CP values.
+- The six derived duties total 44.82192 MW. The article reports 44.823 MW, a 0.00108 MW (0.00241%) difference consistent with rounded CP and temperatures.
+- Exergy recalculation in validation/exergy-destruction-recalculation.csv uses ΔEx = mCp[(T2−T1) − T0 ln(T2/T1)] with absolute temperatures in kelvin. For each exchanger, E_D = exergy lost by the hot stream − exergy gained by crude. This is a calculation from rounded source temperatures and derived CPs, compared with Table 4; it is not raw meter validation.
+
+SOURCE-REPORTING / EXTRACTION LIMIT
+- The source article landing page and searchable full-text rendering were reviewed. The publisher PDF endpoint did not load in the available retrieval tool, so no page-image screenshot or independent visual re-transcription of every Table 1 cell was possible in this pass.
+- The Table 1 duties E-3 and E-4 are retained as source-reported where the searchable text exposes them; the other match duties stay explicitly derived. Do not silently fill source-reported duty fields for E-1, E-2, E-5 or E-6.
+- No synthetic values or missing measurements have been inserted.
