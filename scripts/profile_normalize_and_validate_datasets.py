@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+import csv, io, json, math, zipfile
+from pathlib import Path
+from collections import Counter
+from datetime import datetime
+from openpyxl import load_workbook
+
+ROOT=Path(".")
+OUT=ROOT/"datasets/processed/quality-and-normalization"
+OUT.mkdir(parents=True,exist_ok=True)
+SOURCES=[
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx"),
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx"),
+("heat_pump_experimental","datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx"),
+("heat_exchanger_experimental","datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx"),
+("refinery_context","datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx"),
+("refinery_real","datasets/normalized/core-streams-canonical-v1.csv")]
+DLR_ZIPS=[
+"datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip",
+"datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip",
+"datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip"]
+
+def write_csv(path,rows):
+ rows=list(rows); fields=list(rows[0]) if rows else []
+ with path.open("w",newline="",encoding="utf-8-sig") as f:
+  w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(rows)
+def clean(v):
+ if v is None:return ""
+ if isinstance(v,datetime):return v.isoformat()
+ if isinstance(v,float) and not math.isfinite(v):return ""
+ return str(v).strip()
+def classify(n):
+ s=str(n).lower()
+ for label,keys in [
+ ("temperature",["temp","temperature","tin","tout"]),
+ ("pressure",["press","pressure","delta_p"," dp"]),
+ ("mass_flow",["mass flow","mass_flow","mdot"]),
+ ("volume_flow",["volume flow","volumetric","m3/h","l/min"]),
+ ("heat_duty_or_power",["heat","duty","power","capacity"]),
+ ("energy",["energy","kwh","mwh"]),
+ ("time",["time","date","timestamp","datetime"]),
+ ("speed_or_frequency",["speed","rpm","hz","frequency"]),
+ ("valve_or_control",["valve","position","opening","control"]),
+ ("thermophysical_property",["density","viscos","conduct","enthalpy","cp","heat capacity"])]:
+  if any(k in s for k in keys):return label
+ return "unclassified"
+def unit_hint(n):
+ s=str(n).lower()
+ for u in ["°c","degc","°f","bar","kpa","mpa","pa","kg/s","kg/h","m3/h","l/min","kw","mw","kwh","rpm","hz","%"]:
+  if u in s:return u
+ return "not_stated_in_header"
+def parse_xlsx(data,label,file_name,inv,cols,obs,qa):
+ try: wb=load_workbook(io.BytesIO(data),read_only=True,data_only=True)
+ except Exception as e:
+  qa.append({"dataset_class":label,"file":file_name,"sheet":"","status":"workbook_read_error","details":str(e)}); return
+ for ws in wb.worksheets:
+  it=ws.iter_rows(values_only=True); preview=[]
+  for _ in range(8):
+   try:preview.append(next(it))
+   except StopIteration:break
+  hi=next((i for i,r in enumerate(preview) if any(v is not None and str(v).strip() for v in r)),0)
+  hdr=[clean(v) or "column_"+str(i+1) for i,v in enumerate(preview[hi])] if preview else []
+  seen=Counter(); headers=[]
+  for h in hdr:
+   seen[h]+=1; headers.append(h if seen[h]==1 else h+"__"+str(seen[h]))
+  data_rows=preview[hi+1:]+list(it); n=0; numeric=0; nonempty=0; missing=0
+  for ri,row in enumerate(data_rows,start=hi+2):
+   vals=list(row)
+   if not any(v is not None and str(v).strip() for v in vals):continue
+   n+=1
+   for ci,v in enumerate(vals):
+    if ci>=len(headers):continue
+    if v is None or str(v).strip()=="":missing+=1; continue
+    nonempty+=1
+    if isinstance(v,(int,float)) and not isinstance(v,bool):numeric+=1
+    obs.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,"source_row":ri,
+      "source_column":headers[ci],"variable_class":classify(headers[ci]),"unit_from_header":unit_hint(headers[ci]),
+      "raw_value":clean(v),"normalization_status":"raw_value_preserved_unit_unverified"})
+  inv.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,"max_row_reported":ws.max_row,
+   "max_column_reported":ws.max_column,"header_row_detected":hi+1,"data_rows_nonempty":n,
+   "columns_detected":len(headers),"numeric_cells":numeric,"nonempty_cells":nonempty,
+   "missing_cells_in_nonempty_rows":missing,"read_status":"read"})
+  for h in headers:cols.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,
+   "column_name":h,"variable_class":classify(h),"unit_from_header":unit_hint(h)})
+  qa.append({"dataset_class":label,"file":file_name,"sheet":ws.title,"status":"profiled",
+   "details":f"{n} nonempty rows; {len(headers)} columns; numeric cells={numeric}"})
+ wb.close()
+def parse_csv_bytes(data,label,name,inv,obs,qa):
+ text=data.decode("utf-8-sig",errors="replace"); rd=csv.DictReader(io.StringIO(text)); rows=list(rd); fields=rd.fieldnames or []
+ inv.append({"dataset_class":label,"source_file":name,"sheet":"CSV","max_row_reported":len(rows)+1,
+  "max_column_reported":len(fields),"header_row_detected":1,"data_rows_nonempty":len(rows),
+  "columns_detected":len(fields),"numeric_cells":"","nonempty_cells":"","missing_cells_in_nonempty_rows":"","read_status":"read"})
+ for i,row in enumerate(rows,start=2):
+  for k,v in row.items():
+   if v is None or str(v).strip()=="":continue
+   obs.append({"dataset_class":label,"source_file":name,"sheet":"CSV","source_row":i,
+    "source_column":k,"variable_class":classify(k),"unit_from_header":unit_hint(k),
+    "raw_value":clean(v),"normalization_status":"raw_value_preserved_unit_unverified"})
+ qa.append({"dataset_class":label,"file":name,"sheet":"CSV","status":"profiled","details":f"{len(rows)} rows; {len(fields)} columns"})
+def main():
+ inv=[]; cols=[]; obs=[]; qa=[]
+ for label,path in SOURCES:
+  p=ROOT/path
+  if not p.exists():qa.append({"dataset_class":label,"file":path,"sheet":"","status":"missing_source","details":"Path not found"});continue
+  if p.suffix.lower()==".xlsx":parse_xlsx(p.read_bytes(),label,path,inv,cols,obs,qa)
+  elif p.suffix.lower()==".csv":
+   with p.open(encoding="utf-8-sig",newline="") as f: rows=list(csv.DictReader(f))
+   for i,row in enumerate(rows,start=2):
+    for k,v in row.items():
+     if v is not None and str(v).strip():
+      obs.append({"dataset_class":label,"source_file":path,"sheet":"CSV","source_row":i,"source_column":k,
+       "variable_class":classify(k),"unit_from_header":unit_hint(k),"raw_value":clean(v),
+       "normalization_status":"canonical_source_value_preserved"})
+   inv.append({"dataset_class":label,"source_file":path,"sheet":"CSV","max_row_reported":len(rows)+1,
+    "max_column_reported":len(rows[0]) if rows else 0,"header_row_detected":1,"data_rows_nonempty":len(rows),
+    "columns_detected":len(rows[0]) if rows else 0,"numeric_cells":"","nonempty_cells":"",
+    "missing_cells_in_nonempty_rows":"","read_status":"read"})
+   qa.append({"dataset_class":label,"file":path,"sheet":"CSV","status":"profiled","details":f"{len(rows)} rows"})
+ for zpath in DLR_ZIPS:
+  zp=ROOT/zpath
+  if not zp.exists():qa.append({"dataset_class":"process_dynamic_experimental","file":zpath,"sheet":"","status":"missing_source","details":"ZIP not found"});continue
+  with zipfile.ZipFile(zp) as zf:
+   for name in zf.namelist():
+    if name.endswith("/"):continue
+    try:
+     data=zf.read(name); full=zpath+"::"+name; low=name.lower()
+     if low.endswith((".xlsx",".xlsm")):parse_xlsx(data,"process_dynamic_experimental",full,inv,cols,obs,qa)
+     elif low.endswith(".csv"):parse_csv_bytes(data,"process_dynamic_experimental",full,inv,obs,qa)
+     else:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
+    except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
+ write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
+ write_csv(OUT/"normalized-observations-long.csv",obs);write_csv(OUT/"source-qa-log.csv",qa)
+ audit=[]; src=ROOT/"datasets/normalized/core-streams-canonical-v1.csv"
+ if src.exists():
+  with src.open(encoding="utf-8-sig",newline="") as f:
+   for r in csv.DictReader(f):
+    try:
+     ts=float(r["supply_temperature_C"]);tt=float(r["target_temperature_C"]);q=float(r["heat_duty_kW"]);cp=float(r["cp_kW_per_K"])
+     calc=cp*abs(tt-ts);err=abs(calc-q)/max(abs(q),1e-12)*100
+     status="pass" if err<=1 else ("review" if err<=5 else "fail")
+     audit.append({"dataset_id":r["dataset_id"],"site":r["site"],"stream_id":r["stream_id"],
+      "source_heat_duty_kW":q,"cp_kW_per_K":cp,"supply_C":ts,"target_C":tt,
+      "recomputed_cp_deltaT_kW":round(calc,6),"relative_error_percent":round(err,6),
+      "audit_status":status,"source_file":r["source_file"]})
+    except Exception:audit.append({"dataset_id":r.get("dataset_id",""),"site":r.get("site",""),
+      "stream_id":r.get("stream_id",""),"audit_status":"not_testable","source_file":r.get("source_file","")})
+ write_csv(OUT/"refinery-stream-energy-balance-audit.csv",audit)
+ summary=[]
+ for label in sorted(set(x["dataset_class"] for x in inv)):
+  ss=[x for x in inv if x["dataset_class"]==label]
+  summary.append({"dataset_class":label,"sheets_or_tables":len(ss),
+   "nonempty_data_rows":sum(int(x.get("data_rows_nonempty") or 0) for x in ss),
+   "columns_across_sheets":sum(int(x.get("columns_detected") or 0) for x in ss)})
+ write_csv(OUT/"dataset-summary.csv",summary)
+ st=Counter(x["audit_status"] for x in audit)
+ report=["# Data profiling, normalization staging and QA report","",
+ "Generated from the raw files present in this repository.","",
+ "## Scope and limitations","",
+ "- Source Excel/CSV values are preserved in a long-form staging table with file, sheet, row and column provenance.",
+ "- Units are recorded only when explicitly stated in column headers; no unit conversion is guessed.",
+ "- DLR ZIP tabular members are profiled; non-tabular members remain preserved in the original ZIP and are logged.",
+ "- Non-refinery heat-pump, CO2 and DLR data remain separate from refinery operating data.",
+ "- The EU28 workbook is industrial waste-heat context, not refinery stream data.",
+ "- This is a reproducible staging normalization, not yet a physically harmonized engineering dataset.","",
+ "## Source profile","","| Dataset class | Sheets/tables | Nonempty rows | Columns |","|---|---:|---:|---:|"]
+ for x in summary:report.append(f"| {x['dataset_class']} | {x['sheets_or_tables']} | {x['nonempty_data_rows']} | {x['columns_across_sheets']} |")
+ report += ["","## Existing refinery stream energy-balance audit","",
+ f"- Rows audited: {len(audit)}",f"- Pass (≤1%): {st.get('pass',0)}",
+ f"- Review (1–5%): {st.get('review',0)}",f"- Fail (>5%): {st.get('fail',0)}",
+ f"- Not testable: {st.get('not_testable',0)}","",
+ "The source-reported duty is never overwritten. Discrepancies are recorded alongside independently recomputed Cp·ΔT values.","",
+ "## Outputs","",
+ "- source-sheet-inventory.csv: workbook/sheet/table dimensions and nonempty row counts.",
+ "- column-dictionary.csv: original column names, conservative variable classes and header-based unit hints.",
+ "- normalized-observations-long.csv: source row/column/value records with provenance.",
+ "- source-qa-log.csv: parsing errors, missing sources and file notes.",
+ "- refinery-stream-energy-balance-audit.csv: independent Cp·ΔT checks.",
+ "- dataset-summary.csv: source-class coverage.","",
+ "## Remaining engineering work","",
+ "Before model fitting, manually verify unit systems, timestamps, sensor corrections, outliers, fluid identity and boundary conditions. Do not combine data across different physical systems without explicit conversion and domain labels."]
+ (OUT/"REPORT.md").write_text("\n".join(report)+"\n",encoding="utf-8")
+ print(json.dumps({"sheets":len(inv),"columns":len(cols),"long_observations":len(obs),"qa_rows":len(qa),
+  "refinery_balance_rows":len(audit),"audit_statuses":dict(st)},ensure_ascii=False))
+if __name__=="__main__":main()
