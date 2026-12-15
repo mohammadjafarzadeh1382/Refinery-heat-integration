@@ -1,0 +1,14 @@
+metric,value,unit,configuration,source
+existing_DeltaTmin,34,degC,base_VDU_HEN,Article narrative
+existing_hot_utility_target,21.53,Gcal_per_h,base_VDU_HEN,Article narrative
+existing_cold_utility_target,17.13,Gcal_per_h,base_VDU_HEN,Article narrative
+total_crude_heating_requirement,57.3,Gcal_per_h,storage_to_T1001,Article narrative
+B1001_preheater_share,35.8,Gcal_per_h,base,Article narrative
+furnace_share,21.5,Gcal_per_h,base,Article narrative
+potential_heating_duty_reduction,6.6,Gcal_per_h,retrofit_potential,Article narrative
+furnace_duty_reduction,2.0,Gcal_per_h,selected_modifications,Article narrative
+feed_temperature_increase,21.2,degC,selected_modifications,Article narrative
+vacuum_residue_heat_available_for_steam,4.6,Gcal_per_h,MP_LP_steam_generation,Article narrative
+fuel_gas_demand_reduction,21.7,MMBtu_per_h,all_three_retrofits,Article narrative
+net_present_value,9.1,million_USD,all_three_retrofits,Article narrative
+average_internal_rate_of_return,11,percent,all_three_retrofits,Article narrative
