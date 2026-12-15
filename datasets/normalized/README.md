@@ -111,3 +111,5 @@ A column-mapping error was found in the earlier reconciliation: shifted temperat
 
 - [180-row energy-balance audit rerun](ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): all 180 archived rows recalculated; 137 direct CP/Q checks, 42 derived/non-independent and 1 missing/other prerequisite.
 - Case 15 CP is cross-referenced to PINCHCO Case 4 Table 4.1; Case 22 CP is cross-referenced to Case 20 Table 20.1 Problem 1. See the two `PRIMARY-SOURCE-REVIEW.md` files in their source folders.
+
+- [Recalculated 180-row audit CSV](stream-energy-balance-audit-rerun-2026-12-16.csv) and [dataset-level rerun summary](stream-energy-balance-audit-rerun-summary-2026-12-16.csv) are the machine-readable outputs of the rerun.
