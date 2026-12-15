@@ -8,7 +8,7 @@ https://bura.brunel.ac.uk/bitstream/2438/18231/1/FullText.pdf
 
 is **not** the 2013 paper “A field study of fouling in CDU preheaters at Esfahan refinery.” It is a different article:
 
-Behranvand et al., “Cross Sectional Examination of a Fouled Tube Removed from a Crude Oil Preheat Exchanger.” Full text hosted at Brunel. The PDF identifies the removed tube as E155X, from the post-desalter/pre-flash-drum section of an Iranian refinery, after approximately four years of operation on a crude feed of SG 0.86.
+Behranvand et al., “Cross Sectional Examination of a Fouled Tube Removed from a Crude Oil Preheat Exchanger.” Industrial & Engineering Chemistry Research 58(22), 9651–9664 (2019), DOI https://doi.org/10.1021/acs.iecr.9b01202. Full text hosted at Brunel. The PDF identifies the removed tube as E155X, from the post-desalter/pre-flash-drum section of an Iranian refinery, after approximately four years of operation on a crude feed of SG 0.86.
 
 Do not cite that PDF as the 2013 field-study article. The 2013 article's DOI is https://doi.org/10.1016/j.applthermaleng.2012.08.025 and its publisher page is https://www.sciencedirect.com/science/article/abs/pii/S1359431112005480.
 
