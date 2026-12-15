@@ -1,0 +1,10 @@
+stream_id,stream_type,deltaT_K,source_CP_kW_per_K,source_deltaH_signed_kW,recalculated_signed_CP_deltaT_kW,absolute_difference_kW,relative_difference_percent,screening_status,interpretation
+H-1,Hot,239,68.711,-16421.8,-16421.929,0.129,0.000786,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
+H-2,Hot,251,27.347,-6864.16,-6864.097,0.063,0.000918,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
+H-3,Hot,69,95.13,-6564.07,-6563.970,0.100,0.001523,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
+H-4,Hot,184,34.421,-6333.44,-6333.464,0.024,0.000379,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
+H-5,Hot,139,41.29,-5739.63,-5739.310,0.320,0.005575,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
+H-6,Hot,73,229.595,-16760.4,-16760.435,0.035,0.000209,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
+C-1,Cold,96,201.126,17296.8,19308.096,2011.296,11.628139,MAJOR_SOURCE_TABLE_INCONSISTENCY,"Source Q=17,296.8 kW but CP·ΔT=19,308.096 kW. 2024/2026 published versions use approximately 19,308.09 kW."
+C-2,Cold,216,238.563,53915.2,51529.608,2385.592,4.424711,MAJOR_SOURCE_TABLE_INCONSISTENCY,"Source Q=53,915.2 kW but CP·ΔT=51,529.608 kW. 2024/2026 published versions use approximately 51,529.60 kW."
+C-3,Cold,19,22.097,419.8,419.843,0.043,0.010243,MINOR_ROUNDING_DIFFERENCE,Small difference at source precision.
