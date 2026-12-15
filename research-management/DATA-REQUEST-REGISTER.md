@@ -1,0 +1,20 @@
+# رجیستر درخواست داده و مکاتبات
+
+**قاعده:** draft به معنی ارسال‌شده نیست. فقط مدرک ارسال/پاسخ می‌تواند وضعیت را به SENT/RESPONDED تغییر دهد.
+
+| ID | منبع/دارنده | داده مورد درخواست | وضعیت شناخته‌شده در 2026-12-16 | اقدام بعدی |
+|---|---|---|---|---|
+| REQ-01 | CIT / Preem LYR | workbook کامل Pinch Analysis at LYR، worksheetها، metadata و مجوز | پیش‌نویس موجود؛ ارسال تأیید نشده | بازبینی و ارسال رسمی؛ ثبت رسید |
+| REQ-02 | نویسندگان Rijeka 2025 | 61,170 ردیف زمانی، شش کانال، timestamp، data dictionary، cleaning events و terms | پیش‌نویس موجود؛ ارسال تأیید نشده | ارسال به corresponding author و ثبت پاسخ |
+| REQ-03 | نویسندگان REF-X | 1,240 روز × 22 کانال و metadata | پیش‌نویس موجود؛ ارسال تأیید نشده | تأیید نویسنده/سایت و دریافت فایل |
+| REQ-04 | EPA / docket custodians | فایل‌های public non-CBI و crosswalkهای مفقود | بخشی دریافت؛ برخی endpointها ناموفق/محدود | تکمیل فقط از مسیر رسمی و مجاز |
+| REQ-05 | نویسندگان Suez / plant owner | Table S1 تفصیلی و مجوز | محرمانه/دریافت‌نشده؛ پیش‌نویس درخواست گزارش شده | درخواست extract مجاز و anonymized |
+| REQ-06 | نویسندگان Swedish refinery | 212 stream rows، mapping واحدها، منشأ و مجوز | جدول کامل machine-readable تأیید نشده | بررسی lineage با Preem و درخواست crosswalk |
+| REQ-07 | EORC/Esfahan authors or data owner | داده تکمیلی عملیاتی، نمونه‌ها و mapping شناسه | داده منتشرشده بخشی موجود؛ ارسال مکاتبه تأیید نشده | رفع اختلاف label و درخواست metadata |
+| REQ-08 | Preem/US study authors or data owner | historian temperature/flow/pressure و cleaning logs | داده خام دریافت نشده | بررسی دسترسی و مجوز |
+
+## فیلدهای اجباری برای هر درخواست
+تاریخ draft، تاریخ واقعی ارسال، گیرنده، روش ارسال و رسید، تاریخ پاسخ، وضعیت دسترسی، فایل‌های دریافت‌شده و hash، licence/consent، محدودیت انتشار، follow-up date و اقدام بعدی.
+
+## وضعیت‌ها
+DRAFT / READY_TO_SEND / SENT / ACKNOWLEDGED / PENDING / PARTIALLY_RECEIVED / RECEIVED / DENIED / CLOSED.
