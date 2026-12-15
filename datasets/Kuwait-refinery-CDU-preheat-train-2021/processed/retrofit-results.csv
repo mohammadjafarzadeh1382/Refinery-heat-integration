@@ -1,0 +1,4 @@
+scenario,hot_utility_MW,annual_operating_cost_savings_USD,capital_investment_USD,payback_years,notes,source
+current_operation,93.0,,,,"Fired heater duty; reported current cooling duty totals 75.5 MW.",Section 3.1
+limited_modification,89.0,783360,443763,0.57,"One exchanger relocated and one new exchanger installed; Train 1 focus.",Sections 3.4 and conclusion
+extensive_modification,82.62,2032819,1774598,0.87,"10.38 MW furnace savings (11.2%); adds four exchangers, splits crude stream and relocates E1.",Section 3.5
