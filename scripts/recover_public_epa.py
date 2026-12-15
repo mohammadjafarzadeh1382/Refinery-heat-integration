@@ -17,7 +17,7 @@ SOURCES=[
 ("component4-wastewater-summary.xlsx","https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0082/content.xlsx",False),
 ("refx-phd-thesis.pdf","https://files.core.ac.uk/download/511316852.pdf",False),
 ("eu28-industrial-process-waste-heat.xlsx","https://data.mendeley.com/public-files/datasets/gyxjmvzbx8/files/f0125906-8741-472c-87be-d39d749b845c/file_downloaded?download=1",False)]
-lines=["# EPA public-file recovery attempt","","HTTP results from the GitHub Actions runner. Only signature-validated original XLSX/ACCDB responses count as downloads.",""]
+lines=["# EPA public-file recovery attempt","","HTTP results from the GitHub Actions runner. Only signature-validated original XLSX/PDF/ACCDB responses count as downloads.",""]
 csv=["filename,status,url,http_status,bytes,sha256,content_type,notes"]
 for name,url,large in SOURCES:
  status="failed"; code=""; size=0; digest=""; ctype=""; note=""
@@ -40,6 +40,6 @@ for name,url,large in SOURCES:
  lines.append(f"- **{name}**: {status}; HTTP {code or 'no response'}; {size:,} bytes; SHA256 {digest or 'n/a'}. {note}")
  time.sleep(1)
 (OUT/"manifest.csv").write_text("\n".join(csv)+"\n",encoding="utf-8")
-lines += ["","Only valid original XLSX/ACCDB files are accepted. Large ACCDB files are staged for a GitHub Release, not committed as ordinary Git blobs."]
+lines += ["","Only valid original XLSX/PDF/ACCDB files are accepted. Large ACCDB files are staged for a GitHub Release, not committed as ordinary Git blobs."]
 Path("datasets/RECOVERY-ATTEMPT-REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
 print("\n".join(lines))
