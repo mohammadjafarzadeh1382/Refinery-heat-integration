@@ -105,3 +105,9 @@ Eight Table 1 streams (four hot, four cold) from Kaduna Refinery and Petrochemic
 ## Kaduna audit correction (16 December 2026)
 
 A column-mapping error was found in the earlier reconciliation: shifted temperatures used for the paper's DeltaTmin=10°C targeting exercise had been read as CP/enthalpy values. The source stream table and canonical normalized values preserve the original source CP and enthalpy. The two Kaduna QA files have now been corrected using original, unshifted endpoints and original source CP. The corrected arithmetic residuals are all below 0.34% (maximum approximately 0.3341%). Since the paper defines Q from CP·|DeltaT|, all eight remain NOT_INDEPENDENT_DERIVED_Q. This is not independent measured-duty validation. Shifted temperatures remain reserved for pinch targeting.
+
+
+## Full audit rerun
+
+- [180-row energy-balance audit rerun](ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): all 180 archived rows recalculated; 137 direct CP/Q checks, 42 derived/non-independent and 1 missing/other prerequisite.
+- Case 15 CP is cross-referenced to PINCHCO Case 4 Table 4.1; Case 22 CP is cross-referenced to Case 20 Table 20.1 Problem 1. See the two `PRIMARY-SOURCE-REVIEW.md` files in their source folders.
