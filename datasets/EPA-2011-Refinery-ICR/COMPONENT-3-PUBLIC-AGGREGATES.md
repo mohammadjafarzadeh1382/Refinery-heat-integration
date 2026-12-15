@@ -29,3 +29,5 @@ The official landing page lists non-CBI Component 1, Component 2, Component 3 an
 
 ## Citation
 Bouchard, A. (2012). *Summary of Distillation Feed Composition Analysis*. U.S. Environmental Protection Agency, EPA-HQ-OAR-2010-0682-0078, 30 March 2012.
+
+The full public-file acquisition route is indexed in `EPA-DOCKET-ITEM-CROSSWALK.csv`, including exact Component 1, 2 and 4 docket item IDs. The index does not claim that the original binaries were downloaded.
