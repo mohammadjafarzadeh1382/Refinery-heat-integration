@@ -63,3 +63,8 @@ Total verified source bytes: 144,738,852 (10 source files). The compressed Actio
 The first `git push` was rejected because `main` moved forward during the workflow. It was a stale-ref race, not a file/download failure. The archive is preserved in the Actions artifact; a subsequent workflow revision will rebase on latest `main` and retry. Do not mark the binaries as committed until the repository tree confirms them.
 
 Outstanding binary failures/limits: EPA docket PDF downloads returned 403; the first PMC request for Rijeka returned HTML instead of PDF; the first Taylor & Francis PDF endpoint returned 403; an incorrect guessed Imperial thesis API URL returned 404. The direct MDPI/Spiral URLs have now been corrected in the download script for a clean retry. The full EPA Component 2 ACCDBs (569.78 MB and 220.07 MB) are over the per-file threshold and were not committed.
+
+## Final verified public-binary status (15 December 2026)
+A successful GitHub Actions run committed 22 original source files to `main` (total 163,089,033 bytes). The exact paths, sizes, HTTP codes and SHA-256 hashes are in `datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv`. The mirror contains 15 EPA binaries (four public data packages plus 11 docket PDFs), six refinery research PDFs and one clearly separated ancillary TUM laboratory ZIP.
+
+The Component 3 workbook, separate Component 4 summary spreadsheets, two oversized Component 2 ACCDB files, REF-X 2020 thesis PDF and 2022 dynamic-fouling article PDF remain unmirrored. Two PDF downloads failed (HTTP 530 and 403 respectively); oversized files were excluded by the repository limit. These limitations do not change the author/owner access requirements for private plant historian data.
