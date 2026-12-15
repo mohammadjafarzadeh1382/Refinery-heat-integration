@@ -11,10 +11,12 @@ Updated 15 December 2026.
 - **Kuwait CDU preheat train 2021:** 8 hot streams, four serial crude-feed temperature segments, 19 existing exchanger records, energy targets and retrofit economics. Derived crude CP and segment definitions are explicitly labelled. CC BY 4.0.
 - **Canadian FCC 2012:** 15 equipment/service rows, utility targets, furnace efficiency, on-stream hours and energy prices. Process-to-process and process-to-utility services remain distinct. Non-commercial reproduction conditions documented.
 - **Azzawiya CDU 2026:** six exchanger matches, hot/crude temperature intervals, crude CP, base/S1/S2 exergy destruction and system-level performance. Per-match duties and individual hot-side CP values are derived from published rounded data and labelled derived. CC BY 4.0.
+- **Suez ADU 2023:** Table 3/4 scenario data and source-conflict register committed. Actual unit data were supplied by SOPC, but the source says the data are confidential and the supplementary Table S1 stream dataset was not obtained.
 - **Aramco/Luberef Yanbu VDU 2022:** aggregate utility targets and retrofit economics saved. Table 1 is image-based and was not reliably transcribed.
-- **Classic 6H1C preheat train:** CP, temperatures, exchanger duties and areas, utility prices, temperature segments and balance check. Source paper states it is adopted from earlier literature; not counted as a new independent plant.
+- **Classic 6H1C preheat train:** CP, temperatures, exchanger duties/areas, utility prices, temperature segments and balance check. Source paper states it is adopted from earlier literature; not counted as a new independent plant.
 - **Swedish refinery 2020:** site totals and Table 1 energy-target scenarios committed. Paper reports 212 streams (122 hot/90 cold); detailed stream rows are not supplied as a machine-readable file.
 - **2020 fouling/cleaning industrial case:** nine exchanger sections with geometry and deposition/removal parameters, cleaning times/costs and economics.
+- **2022 dynamic refinery fouling paper:** source/provenance and licence note committed. The publisher page provides original CSV downloads for its Tables 3 and 4; they were not copied because CC BY-NC-ND 4.0 prohibits derivatives. Its 1,240-day raw time series is not publicly downloadable.
 - **2025 refinery fouling study:** published summary statistics for six process variables based on 61,170 observations each, crude properties and exchanger geometry. Raw time series not included.
 
 ### B. Other industrial process data (not refinery)
@@ -23,7 +25,7 @@ Updated 15 December 2026.
 ### C. Academic benchmark data
 - PINCHCO Cases 6–10, 13–22, 25 and 26: 20 additional case folders and 173 process-stream rows (counting Case 8 once despite three stream-table variants). The original Case 23/24 directories add 29 rows.
 - PINCHCO small HEN examples: ten distinct 2H/2C systems with 40 stream records. Duplicate/related examples are described in the folder README.
-- PINCHCO literature problem examples: multiple stream cases including Björk–Westerlund, Barbaro, Ziyatdinov, Ciric–Floudas and an enriched Castillo nitric-acid case. Some mCp values are reported; others are derived and marked.
+- PINCHCO literature problem examples: seven folders with 46 rows from the source tables, including Björk–Westerlund, Barbaro, Ziyatdinov and Ciric–Floudas; some mCp values are reported, others are derived and marked.
 - OpenHENS: 18 CSV cases and one XLSX practice workbook; 213 stream records (123 hot, 90 cold).
 - Imperial minimum-matches: 51 MUC input files, 54 derived MNM instances and 18 GAMS source files. Synthetic/random instances and derivative files are identified separately.
 
@@ -32,7 +34,8 @@ Updated 15 December 2026.
 - IndustryHeat-EU 2026: metadata only; ZIP binary not transferred.
 - OIL-019 synthetic refinery sample: metadata only; files not transferred; publisher identifies it as synthetic and discloses major limitations.
 - Swedish refinery detailed 212-stream source table: not obtained.
-- Zawia/Aramco/OPSU additional article tables with inaccessible images or request-only data: metadata/provenance may be recorded, but no unseen numeric values are invented.
+- Suez CDU supplementary Table S1: mentioned by the paper as containing flow, temperature, duty and CP data, but the data availability statement says confidential; not obtained.
+- Zawia/Azzawiya source PDF binaries are not mirrored; structured data/metadata are stored from accessible article text and tables.
 
 ## Validation / data-quality flags
 - Case 23 C10: ~13.044% preliminary energy-balance mismatch. Preserve source value; do not treat as validated.
@@ -46,6 +49,7 @@ Updated 15 December 2026.
 - Azzawiya 2026 exergy case: hot-side CP and individual Q values are derived from Table 1 temperature intervals and the reported crude CP; source assumptions include constant CP, negligible heat loss and pressure drop.
 - Kuwait refinery: crude-feed stages are sequential intervals along one physical feed, not independent crude streams.
 - Canadian FCC: equipment table includes process-to-utility and utility-to-process rows; maintain classifications.
+- Suez ADU: Table 3/4 and article prose have numerical discrepancies for some base/target cold and hot duties; see `source-consistency-notes.csv`. Do not collapse these into one unique target without resolving the source.
 
 ## Missing source binaries / data that were not downloaded
 - PINCHCO Case 23/24 PDFs and other PINCHCO PDFs: public links documented, source binary not mirrored.
@@ -53,10 +57,12 @@ Updated 15 December 2026.
 - IndustryHeat-EU 2026 ZIP: `industry_heat_eu_v1.2.0.zip`, 79.5 kB, CC BY 4.0; metadata only.
 - Swedish refinery 212-row table: paper says 212 streams, no verified public machine-readable table.
 - 2020 refinery fouling 1,240-day row-level measurement series: described/figured, not published as downloadable rows.
+- 2022 dynamic model paper: publisher CSV downloads exist for Tables 3 and 4; download originals from the publisher and preserve unmodified (CC BY-NC-ND 4.0).
 - 2025 fouling study 61,170-row time series: authors provide on request.
 - OPSU field oil preparation/stabilization stream table: image-based, supporting data available on request; aggregate result only.
 - Aramco/Luberef Yanbu VDU B-1001 Table 1: source confirms real historian-based hot/cold stream extraction, but the table is a low-resolution image that could not be reliably transcribed. Aggregate utility and retrofit numbers are stored.
-- Zawia/Azzawiya source PDF binaries are not mirrored; structured data/metadata are stored from the accessible article text and tables.
+- Zawia/Azzawiya source PDF binaries are not mirrored; structured data/metadata are stored from accessible article text and tables.
+- Suez CDU Table S1: article refers to supplementary hot/cold stream data but states “The data that has been used is confidential”; no public file was verified.
 
 ## No-fabrication rule
 Do not synthesize missing raw records from summary statistics, graphs or incomplete figures. Future stochastic fouling/operating scenarios must be labelled synthetic and placed in a separate `scenarios/` or `synthetic/` folder.
