@@ -1,0 +1,64 @@
+Licence
+=======
+
+This dataset ("Plant-level energy demand, production and carbon dioxide
+emissions for European industry in 2023", version 2023_20261003-1738) is
+released under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Berchiche M., Brigode S., Affonso Nobrega P., Abdelouadoud Y.,
+Girard R. — MINES Paris - PSL, PERSEE.
+
+Third-party notices
+===================
+
+The dataset is DERIVED from public sources; no third-party table is
+redistributed as such. Per-source terms (full inventory in sources.csv):
+
+- Eurostat (energy balances, PRODCOM, regional accounts, GISCO NUTS
+  geometries): EU open data, re-use with attribution.
+- EUTL / EU-ETS via euets.info: CC BY 4.0.
+- E-PRTR / Industrial Emissions Portal: EEA standard re-use policy.
+- Climate TRACE: CC BY 4.0.
+- Global Energy Monitor trackers (steel, cement, chemicals): CC BY 4.0.
+- CGFI / Spatial Finance Initiative databases (ethylene, pulp & paper):
+  CC BY 4.0.
+- JRC-IDEES: CC BY 4.0 (used for validation only; not an input).
+- USGS: US public domain. FAOSTAT: CC BY 4.0.
+- UK sources (UK ETS registry, DUKES, DESNZ Energy Consumption in the UK,
+  ONS regional gross value added and Local Authority boundaries, DESNZ
+  sub-national electricity statistics): Open Government Licence v3.0.
+- Swiss Federal Office of Energy (BFE/OFEN) ENSTAT survey of energy
+  consumption in industry and the services sector: re-use PERMITTED in
+  writing (2026-09-08) as publicly available official statistics, on
+  condition that the source is cited as "Swiss Federal Office of Energy
+  SFOE, Energy consumption in industry and the services sector, 2023,
+  https://pubdb.bfe.admin.ch/de/publication/download/11817". Used to anchor
+  the Swiss national branch totals, which Eurostat does not publish; no
+  ENSTAT table is redistributed. BFE notes that not all carriers are
+  extrapolated to the full population — wood and district heat in
+  particular are reported, not extrapolated — so the Swiss biomass and heat
+  anchors are lower bounds; see the Usage Notes of the accompanying Data
+  Descriptor.
+- World Steel Association (worldsteel): re-use PERMITTED in writing
+  (2026-09-07), on condition that the source is acknowledged at each
+  instance of use and the data is not changed or misrepresented. Cited
+  throughout as "Source: World Steel Association". Only nationally
+  aggregated totals are used, as calibration anchors and as reported
+  electric-arc route shares; no worldsteel table is reproduced.
+- Other industry-association statistics (CEMBUREAU, CEPI, Glass Alliance
+  Europe, EuLA, EUROFER, Petrochemicals Europe, European Aluminium,
+  Fertilizers Europe, Euro Chlor): only nationally aggregated totals were
+  used as calibration anchors; no tables are reproduced. Attribution
+  confirmations requested 2026-08-17, unanswered at the time of writing.
+- Light Metal Age aluminium plant directories: re-use PERMITTED in writing
+  (2026-09-12) by R. P. Pawlek, compiler of the directories, on behalf of
+  Light Metal Age, for free publication of the derived subset used here.
+  Light Metal Age is cited as the source of aluminium plant identity and of
+  the primary/secondary process attribution; no Light Metal Age table is
+  reproduced in full.
+- Concawe refineries map: refinery identity fields derived from this source
+  are included pending written permission (requested 2026-08-17, unanswered
+  at the time of writing). Should permission be declined, the affected
+  identity fields will be blanked in a subsequent version and the derived
+  estimates retained.

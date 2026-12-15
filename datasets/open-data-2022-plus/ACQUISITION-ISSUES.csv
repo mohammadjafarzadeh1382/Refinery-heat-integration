@@ -1,3 +1,1 @@
 ﻿record_id,filename,issue
-18755474,,HTTPError: 504 Server Error: Gateway Time-out for url: https://zenodo.org/api/records/18755474/files/2024_11_Raw_data_TS_pressure%20drop_long-term.xlsx/content
-14059681,,"HTTPError: 504 Server Error: Gateway Time-out for url: https://zenodo.org/api/records/14059681/files/The%20plant-level,%20process%20unit-based%20carbon%20emission%20data%20for%20global%20refineries.xlsx/content"
