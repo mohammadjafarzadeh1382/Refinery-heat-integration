@@ -1,0 +1,54 @@
+# Zawiya refinery CDU — published nine-stream data set (2026)
+
+## Primary source
+
+Areej Masoud Ali, Rabeeah Husayn Sultan Husayn, Najib Meftah Almukhtar Omar and Abduelaged Al-Bashir Abdullah (2026), “Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery: A Comparison of Pinch Analysis and a Simplified Superstructure Approach,” *Alqalamalmoner Journal of Humanities and Applied Sciences*, Vol. 2, Issue 2, September 2026.
+
+- Official article PDF: https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/download/181/170/311
+- Published: 2 September 2026.
+- Source table: Table 1, printed pages 157–158.
+- Process boundary: Atmospheric distillation Unit 10 at Zawiya Refinery, Libya.
+- The paper states six hot streams (H-1 to H-6) and three cold streams (C-1 to C-3).
+
+## Archived data
+
+- `streams/published-stream-table.csv`: exact Table 1 transcription of stream IDs/type, supply and target temperatures, heat-capacity flow rates and absolute enthalpy changes. The source reports enthalpy-change magnitudes; it does not use a signed hot-negative/cold-positive convention.
+- `validation/stream-energy-balance-check.csv`: non-destructive arithmetic screen of each row using (Q=CP\,|T_s-T_t|). Source values are not modified.
+
+## Source-reported balances
+
+- Total hot-stream duty: 58,683.205 kW.
+- Total cold-stream duty: 71,257.533 kW.
+- Net process heat deficit: 12,574.328 kW.
+- Minimum hot utility target: 23,457.156 kW.
+- Minimum cold utility target: 10,882.814 kW.
+- Pinch temperatures: 126 °C hot / 106 °C cold, at (\Delta T_{min}=20\ ^\circ C).
+- The source reports a 0.014 kW difference between the utility-target balance and the stream-data balance; it attributes this to rounding of the displayed cold-stream CP values.
+- The row-level check agrees exactly to printed precision for all hot rows and C-3; C-1 differs by 0.006 kW and C-2 by 0.008 kW, exactly as discussed by the authors.
+
+## Relationship to earlier Zawiya CDU work
+
+The paper explicitly identifies its case as the same crude-distillation unit studied by Rahouma et al. (2022). It reports a hot-utility target 374.4 kW lower than the earlier value, while the cold-utility targets are nearly identical. The authors attribute the discrepancy to differences in stream data/net heat balance and state that underlying stream data need reconciliation.
+
+Therefore:
+- This table is a second published data version for the same Zawiya CDU, not a second independent refinery or independent operating campaign.
+- Keep this source's 9-stream table separate from the earlier study's source data.
+- Do not average or merge the two versions until the stream definitions, process boundary and values are reconciled.
+
+## Limitations
+
+This is a published process-stream table, not a raw PI/historian export. The article does not provide a row-level measurement/estimate flag, source timestamps, stream compositions, mass-flow rates, exchanger areas, U-values, fouling history or the underlying data workbook. The authors also state that the TAC curve cannot be independently reproduced because cost and annualization assumptions are not itemized, and exchanger areas/operability data are unavailable.
+
+The paper's enthalpy changes are tabulated as magnitudes. The normalized archive assigns negative signed duty to hot streams and positive signed duty to cold streams, but the original values and types remain unchanged in the transcription.
+
+No explicit open-data licence was identified in the article. Cite the work and verify reuse permission before redistribution beyond this research archive.
+
+## Recommended research use
+
+Suitable for:
+- reproducing nine-stream pinch targeting and energy balances;
+- testing composite-curve / GCC and HEN-synthesis implementations;
+- comparing published stream-data versions for the same Zawiya CDU;
+- assessing how small changes in stream inputs alter utility targets.
+
+Not suitable as an independent refinery validation site or as an operating historian time series.
