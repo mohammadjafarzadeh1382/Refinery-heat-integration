@@ -10,3 +10,7 @@ Priority order:
 5. Suez SOPC authors: permission for confidential CDU supplementary stream table.
 
 The requests explicitly ask for non-confidential/anonymized data, data dictionary, source/provenance notes, licence and publication/redistribution terms. They do not request confidential business information or imply that access has been granted.
+
+
+## Additional request
+6. Swedish refinery site-wide stream inventory (2020 paper): `06_SWEDISH_212_STREAM_DATA_REQUEST.md`. This asks for the reported 212 stream rows, process-unit mapping, original property basis, provenance and publication/reuse permission.
