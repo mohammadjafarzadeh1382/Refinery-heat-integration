@@ -21,7 +21,7 @@ The normalized table is a long-form stream/segment table. Each row represents a 
 | post_HEN_cold_utility_duty_kW | Utility cooler duty where explicitly available |
 | cp_kW_per_K | Heat-capacity flow, not specific heat Cp |
 | cp_basis | `reported_in_source_table`, `reported_in_source_figure`, `derived_from_enthalpy_and_deltaT`, etc. |
-| U_kW_m2_K | Overall heat-transfer coefficient or U·F value when published |
+| U_or_UF_kW_m2_K | Overall heat-transfer coefficient or U·F value when published |
 | mass_flow_kg_s | Mass flow, normalized when source values exist |
 | phase_or_service | Sensible, isothermal/phase change, utility-related, or other source service |
 | temperature_source_unit | Original temperature unit before normalization |
