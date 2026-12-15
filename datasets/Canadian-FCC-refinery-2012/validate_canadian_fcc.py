@@ -208,9 +208,9 @@ def main():
 
     _, savings = read_rows(VALIDATION / "energy-savings-reproduction.csv")
     savings_map = {r["check_id"]: r for r in savings}
-    close(float(savings_map["ANNUAL_FUEL_SAVING"]["calculated_CAD_per_year"]), 1636517.65, 0.01, "Annual fuel-saving reproduction")
-    close(float(savings_map["ANNUAL_COST_RATE"]["calculated_CAD_per_year"]), 1637600.0, 0.01, "Annual utility-cost reproduction")
-    close(float(savings_map["ON_STREAM_HOURS"]["calculated_CAD_per_year"]), 8409.6, 1e-9, "Annual on-stream hour reproduction")
+    close(float(savings_map["ANNUAL_FUEL_SAVING"]["calculated_value"]), 1636517.65, 0.01, "Annual fuel-saving reproduction")
+    close(float(savings_map["ANNUAL_COST_RATE"]["calculated_value"]), 1637600.0, 0.01, "Annual utility-cost reproduction")
+    close(float(savings_map["ON_STREAM_HOURS"]["calculated_value"]), 8409.6, 1e-9, "Annual on-stream hour reproduction")
 
     _, conflicts = read_rows(VALIDATION / "source-label-conflicts.csv")
     require({r["conflict_id"] for r in conflicts} == {"LABEL-01","LABEL-02","LABEL-03"},
