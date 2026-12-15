@@ -38,3 +38,11 @@ This file is the current evidence-based status of the eight requested acquisitio
 
 ## Property-field completeness
 A field-by-field source matrix is archived at datasets/normalized/THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv. It records source-reported, derived, partial, aggregate-only and unavailable fields without filling gaps with assumed values.
+
+## Additional verification and deposited material (15 December 2026)
+- The nine facility-level Component 3 examples in the EPA paired-table CSV were checked against the public memorandum Tables IV-1A and IV-1B.
+- Three new machine-readable EPA Component 3 sector-level tables were committed: Table V-1 equal-weight averages/ranges (16 component rows), Table V-2 throughput-weighted averages and estimated annual throughputs (16 rows), and Table V-3 analyte-range facility counts (24 rows). These are public non-CBI aggregate results, not raw process-stream data.
+- A six-variable Rijeka raw-time-series dictionary and an explicit acquisition/QA specification were added. The existing six-variable summary statistics and exchanger/crude metadata remain the only numerical Rijeka data in the repository; the 61,170 timestamped observations have not been received.
+- EPA Component 3 structure and grouped totals can be checked with `datasets/EPA-2011-Refinery-ICR/validate_component3_public_extracts.py`.
+
+**The overall acquisition is still incomplete.** No new author/refinery-owner datasets or original binary PDF/XLSX/ACCDB/ZIP files were received in this session. No access requests were sent.
