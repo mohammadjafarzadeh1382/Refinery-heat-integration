@@ -54,3 +54,12 @@
 - محدودیت: mCp مشتق‌شده است؛ PDF منبع mirror نشده؛ بازبینی انسانی نفر دوم انجام نشده؛ الگوریتم سنتز/اثبات optimality مستقلاً بازاجرا نشده است.
 - اثر: پرونده دیتاست برای شروع ممیزی مورد بعدی بسته است؛ محدودیت‌ها باید هنگام استفاده علمی حفظ شوند.
 - وضعیت: ACTIVE
+
+## DEC-009 — Aramco Yanbu B-1001 aggregate-only disposition
+- تاریخ: 2026-12-16
+- تصمیم: پرونده به‌عنوان منبع صنعتی aggregate/narrative برای case-study و مقایسه targetها پذیرفته شود؛ به‌عنوان stream-level HEN benchmark یا historian validation پذیرفته نشود.
+- شواهد: دو مقاله مکمل Farooq و Almutairi در OGJ (2022-01-03 و 2022-02-07)، 23 aggregate metrics، 6 unit-context rows و 43 narrative temperature observations؛ گزارش QA و CI اختصاصی.
+- دلیل: article-based public evidence permits internal arithmetic and temperature-direction checks, but Table 1 image is not readable at reliable quality and row-level historian data are absent.
+- محدودیت: no complete stream IDs/duties/flow/Cp; no independent raw energy-balance validation; publisher redistribution licence not established; author request remains unsent draft.
+- اثر: dataset review closes for aggregate case-study use. Reproducible Pinch curves, stream-level targeting and full HEN optimization remain blocked until an authorized readable Table 1/source extract is obtained.
+- وضعیت: ACTIVE
