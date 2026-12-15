@@ -46,3 +46,6 @@ A field-by-field source matrix is archived at datasets/normalized/THERMOPHYSICAL
 - EPA Component 3 structure and grouped totals can be checked with `datasets/EPA-2011-Refinery-ICR/validate_component3_public_extracts.py`.
 
 **The overall acquisition is still incomplete.** No new author/refinery-owner datasets or original binary PDF/XLSX/ACCDB/ZIP files were received in this session. No access requests were sent.
+
+## EPA public file locator update
+The official EPA landing page links were followed to record specific public docket IDs. The full component-by-component artifact index is now stored in `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`. It includes the Component 1 and 2 memoranda, Component 3 memo/workbook, all eight Component 4 unit-level source-testing summaries, and the 0064–0069 facility submission range. Original binaries remain unmirrored.
