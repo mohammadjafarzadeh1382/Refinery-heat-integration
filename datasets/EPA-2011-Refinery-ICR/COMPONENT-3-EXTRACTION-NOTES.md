@@ -42,3 +42,11 @@ The EPA overview page lists the public non-CBI Component 1 and Component 2 binar
 
 ## Citation
 Bouchard, A. (2012). Summary of Distillation Feed Composition Analysis. U.S. Environmental Protection Agency, EPA-HQ-OAR-2010-0682-0078, 30 March 2012.
+
+## Additional verified public aggregates (15 December 2026)
+The nine facility-level examples in the selected CSV were checked against the corresponding printed ICR_ID rows in Tables IV-1A and IV-1B of the official PDF. Three further CSVs now hold direct transcriptions of the non-CBI sector summaries:
+- Table V-1: unweighted facility-average mean, median, minimum and maximum for 16 feed components.
+- Table V-2: throughput-weighted values and estimated sectorwide annual throughput for 13 analytes, plus HHV, density and API gravity in their own units.
+- Table V-3: facility counts in published analyte ranges for API gravity, sulfur, chlorine, mercury, lead and nickel.
+
+See `COMPONENT-3-PUBLIC-AGGREGATES.md` for interpretation and limitations. The values in these tables are not refinery process-stream Cp, pressure, composition, enthalpy or historian records.
