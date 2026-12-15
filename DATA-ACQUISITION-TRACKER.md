@@ -127,3 +127,7 @@ Natural Resources Canada / CanmetENERGY, *Energy Recovery at a Fluid Catalytic C
 Key missing items remain missing: mCp, mass flows, Cp, U/area, pressure/composition, fouling and cleaning records, pressure drop, equipment tags and time-series Historian. The publication does not state per-row measured/test/simulation/design provenance. Do not add these service rows blindly to the canonical stream table or infer missing heat-capacity-flow values.
 
 Source-internal label differences and 0.1 MW scope/rounding residuals are archived in the dataset validation folder. Crown copyright is recorded; no CC BY/OGL licence is assumed. The request to clarify rights for adapted CSV transcriptions is REQ-11, draft/not sent. This addition does not close the outstanding Historian acquisition blockers elsewhere in the project.
+
+
+### Canadian FCC final CI verification — 16 December 2026
+The dedicated validation workflow completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183. The tested commit is 1524373066f5e9de0e7d451c43875927dc08292f; QA log artifact ID 16944232382 is archived at https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382. The workflow confirms deterministic source transcription and internal arithmetic checks, not historian validation. The next dataset in alphabetical directory order is continuous-distillation-miniplant-2025.
