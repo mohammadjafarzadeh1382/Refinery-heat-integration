@@ -1,0 +1,8 @@
+stream_id,stream_type,source_heat_duty_kW,CP_kW_per_K,temperature_change_K,calculated_Q_from_CP_deltaT_kW,relative_difference_percent,status
+H1,hot,645.003,7.9636,81,645.0516,0.00753,pass_rounding
+H2,hot,2794.29,19.9592,140,2794.288,0.000072,pass
+H3,hot,4670.9,19.4621,240,4670.904,0.000086,pass
+C1,cold,254.906,10.6211,24,254.9064,0.000157,pass
+C2,cold,805.628,5.518,146,805.628,0.000000,pass
+C3,cold,5909.68,40.7565,145,5909.6925,0.000212,pass_rounding
+C4,cold,1657.28,22.097,75,1657.275,0.000302,pass_rounding
