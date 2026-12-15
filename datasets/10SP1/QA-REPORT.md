@@ -97,11 +97,11 @@ The current handling decision is restricted to the private research repository. 
 Dedicated workflow: `.github/workflows/validate-10sp1.yml`
 
 Latest successful validation run on the dataset package:
-- Run ID: `49670934397`
-- Commit tested: `07b6473c81aed39a34c020a2ad1e74e49e8ce0c7`
+- Run ID: `49671126468`
+- Commit tested: `4e4cf8e8432437e1bcf1cc167dd052da52e8e403`
 - Result: **success**
-- Run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49670934397
-- Archived log artifact ID: `16941580722`
+- Run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49671126468
+- Archived log artifact ID: `16941171827`
 
 The run executed on Python 3.12 and passed:
 1. 11 source records and the 5 + 5 + 1 classification.
