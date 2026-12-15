@@ -107,3 +107,6 @@ There is no blanket licence for all third-party content. Each source retains its
 - [EPA public component and docket crosswalk](datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv) lists the Component 1–4 non-CBI file types and exact public docket document IDs, with a binary-mirror status for each item.
 
 - [Swedish refinery steam-header and unit metadata](datasets/Swedish-refinery-2020/processed/utility-system-conditions.csv) and [process-unit abbreviation legend](datasets/Swedish-refinery-2020/processed/process-unit-abbreviation-legend.csv) add published site/utility context; these do not substitute for the missing 212 stream-level rows.
+
+- [REF-X 1,240-day measurement evidence and channel structure](datasets/refinery-preheat-train-dynamic-model-2022/1240-DAY-PRIMARY-SOURCE-EVIDENCE.md) documents the source-reported 1,240 daily points, five flow channels and seventeen temperature channels (27,280 point-values), plus preprocessing and the absence of the raw historian file.
+- [Original public source binaries](datasets/raw-public-binaries/README.md) are stored without modification; their SHA-256 manifest is committed alongside the files when the acquisition workflow completes.
