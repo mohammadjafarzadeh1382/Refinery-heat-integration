@@ -16,7 +16,7 @@ The canonical v1 file contains **149 normalized stream/segment records from 14 s
 | Temperature | °C | K → °C: subtract 273.15 |
 | Heat duty / enthalpy rate | kW | MW → kW: multiply by 1,000; MJ/h → kW: divide by 3.6 |
 | Heat-capacity flow | kW/K | MW/K → kW/K: multiply by 1,000 |
-| Overall U or U·F | kW/(m²·K) | W/(m²·K) → kW/(m²·K): divide by 1,000 |
+| Overall U or U·F (`U_or_UF_kW_m2_K`) | kW/(m²·K) | W/(m²·K) → kW/(m²·K): divide by 1,000; retain whether the source value is U or U·F in the source note |
 | Mass flow | kg/s | t/h → kg/s: multiply by 1,000/3,600 |
 | Area | m² | unchanged |
 
