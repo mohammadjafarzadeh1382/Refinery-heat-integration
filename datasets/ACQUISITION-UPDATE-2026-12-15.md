@@ -59,3 +59,6 @@ The official EPA landing page was rechecked and direct docket identifiers were c
 
 ## Transfer limitations tested
 Direct binary retrieval was attempted for the EPA Component 3 memorandum PDF and the Swedish refinery 2020 article PDF, but both transfers failed in this runtime. The Zenodo mini-plant ZIP is publicly listed (3.6 MB, CC BY 4.0, MD5 `9d57e894374486e130ff9885cd741f7e`) but the file transfer also failed. These files remain source-linked, not archived binaries. The mini-plant is laboratory distillation data and not a refinery data substitute.
+
+## Additional Swedish refinery source extraction
+The full MDPI article page was rechecked. The article explicitly reports 16 process units in seven areas, 122 hot and 90 cold streams (212 total), with the majority of stream temperatures and heat loads collected in 2008. It also reports four existing steam-header pressure levels: HP 40, IP 22.4, MP 11.6 and LP 4.6 bar(a); turbine admission superheat temperatures are 390 °C at HP and 300 °C at IP. Machine-readable transcriptions of the article's process-unit abbreviation legend and steam-system conditions are now stored under `datasets/Swedish-refinery-2020/processed/`. This still does not provide the 212-row stream table.
