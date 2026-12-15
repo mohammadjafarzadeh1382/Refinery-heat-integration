@@ -20,14 +20,14 @@ Generated from the raw files present in this repository.
 | heat_pump_experimental | 2 | 183 | 64 |
 | process_dynamic_experimental | 3 | 61994 | 800 |
 | refinery_context | 45 | 59704 | 686 |
-| refinery_real | 1 | 190 | 25 |
+| refinery_real | 1 | 223 | 25 |
 
 ## Existing refinery stream energy-balance audit
 
-- Rows audited: 190
-- Pass (≤1%): 178
-- Review (1–5%): 7
-- Fail (>5%): 5
+- Rows audited: 223
+- Pass (≤1%): 209
+- Review (1–5%): 8
+- Fail (>5%): 6
 - Not testable: 0
 
 The source-reported duty is never overwritten. Discrepancies are recorded alongside independently recomputed Cp·ΔT values.

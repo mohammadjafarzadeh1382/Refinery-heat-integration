@@ -189,3 +189,36 @@ NYNAS_2011,"Nynas AB refinery, Gothenburg",12,166.0,2.1,110.0,30.0,168.0,1.20481
 NYNAS_2011,"Nynas AB refinery, Gothenburg",13,718.0,5.838,10.0,133.0,718.074,0.010306,pass,datasets/Nynas-refinery-2011/streams/published-stream-table.csv
 NYNAS_2011,"Nynas AB refinery, Gothenburg",14,252.0,3.024,50.0,133.0,250.992,0.4,pass,datasets/Nynas-refinery-2011/streams/published-stream-table.csv
 NYNAS_2011,"Nynas AB refinery, Gothenburg",15,73.0,0.882,50.0,133.0,73.206,0.282192,pass,datasets/Nynas-refinery-2011/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",H-1,16421.929,68.711,319.0,80.0,16421.929,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",H-2,6864.097,27.347,298.0,47.0,6864.097,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",H-3,6563.97,95.13,261.0,192.0,6563.97,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",H-4,6333.464,34.421,231.0,47.0,6333.464,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",H-5,5739.31,41.29,173.0,34.0,5739.31,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",H-6,16760.435,229.595,126.0,53.0,16760.435,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",C-1,19308.09,201.126,20.0,116.0,19308.096,3.1e-05,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",C-2,51529.6,238.563,116.0,332.0,51529.608,1.6e-05,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+ZAWIYA_CDU_2026_SUPERSTRUCTURE,"Zawiya Oil Refinery, Libya",C-3,419.843,22.097,80.0,99.0,419.843,0.0,pass,datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",C1,12574.2,133.2,26.6,121.0,12574.08,0.000954,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",C2,13239.2,153.76,118.3,204.4,13238.736,0.003505,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",H1,3016.9,22.63,182.2,48.9,3016.579,0.01064,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",H2,2929.0,81.14,193.3,157.2,2929.154,0.005258,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",H3,2674.2,21.39,251.6,126.6,2673.75,0.016827,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",H4,10705.4,80.98,273.9,141.7,10705.556,0.001457,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+SHIRAZ_REFINERY_2016,"Shiraz Oil Refinery, Iran",H5,6487.7,44.9,398.9,254.4,6488.05,0.005395,pass,datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",H-1,16421.8,68.711,319.0,80.0,16421.929,0.000786,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",H-2,6864.16,27.347,298.0,47.0,6864.097,0.000918,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",H-3,6564.07,95.13,261.0,192.0,6563.97,0.001523,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",H-4,6333.44,34.421,231.0,47.0,6333.464,0.000379,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",H-5,5739.63,41.29,173.0,34.0,5739.31,0.005575,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",H-6,16760.4,229.595,126.0,53.0,16760.435,0.000209,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",C-1,17296.8,201.126,20.0,116.0,19308.096,11.628139,fail,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",C-2,53915.2,238.563,116.0,332.0,51529.608,4.424711,review,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+ZAWIYA_CDU_2022_RAHOUMA,"Zawia Oil Refining Plant, Libya",C-3,419.8,22.097,80.0,99.0,419.843,0.010243,pass,datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Cold 1,12769.444444,9122.222222,287.6,289.0,12771.111111,0.013052,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Cold 2,12769.444444,89.722222,151.0,293.0,12740.555524,0.226235,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Cold 3,1233.333333,72.5,289.0,306.0,1232.5,0.067568,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Cold 4,1233.333333,77.222222,293.0,309.0,1235.555552,0.18018,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Hot 1,9616.666667,71.666667,309.0,175.0,9603.333378,0.138648,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Hot 2,9616.666667,97.222222,309.0,210.0,9624.999978,0.086655,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Hot 3,1163.888889,24.166667,354.0,306.0,1160.000016,0.334128,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
+KADUNA_VDU_2021,"Kaduna Refinery and Petrochemical Company, Nigeria",Hot 4,1163.888889,25.833333,354.0,309.0,1162.499985,0.119333,pass,datasets/Kaduna-refinery-VDU-pinch-2021/streams/published-stream-table.csv
