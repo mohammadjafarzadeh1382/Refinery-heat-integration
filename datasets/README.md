@@ -89,3 +89,8 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Additional Zawiya CDU source version (2026)
 
 - `Zawiya-refinery-CDU-2026/`: nine published streams (six hot, three cold) for atmospheric-distillation Unit 10; includes the Table 1 transcription and non-destructive CP·ΔT audit. The article identifies the same CDU as Rahouma et al. (2022), so it is a second published data version, not an independent refinery. Do not merge versions before stream-level reconciliation.
+
+
+## Additional Zawiya CDU source version (2026)
+
+- `Zawiya-refinery-CDU-2026/`: nine published Table 1 streams (six hot, three cold) for atmospheric-distillation Unit 10; includes the source transcription and non-destructive CP·ΔT audit. The article identifies the same CDU as Rahouma et al. (2022), so this is a second published data version, not an independent refinery. Do not merge the versions before reconciling stream definitions and targets.
