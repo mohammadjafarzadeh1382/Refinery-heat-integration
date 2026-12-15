@@ -1,0 +1,3 @@
+utility_id,supply_temperature_C,target_temperature_C,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,annual_cost_per_kW_year,currency,capital_cost_formula,annuity,notes
+Heating,376,376,10050,0,1.00,110,source_units,"8600 + 670*Area^0.83",0.3221,"The source notes 376°C exceeds the hottest process stream; this utility temperature is unusual and utility type is unclear."
+Cooling,15,30,7800,0,0.60,10,source_units,"8600 + 670*Area^0.83",0.3221,"Cost currency is not explicitly identified in this table."
