@@ -7,7 +7,7 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 - Never describe a paper-based benchmark as a raw plant historian dataset.
 - Keep source values unchanged in `raw/` or clearly named transcription files; label every calculated field as derived.
 - Preserve missing values as blank. Do not invent mCp, utility loads, pressure drops or time-series rows.
-- Check energy balances with (Q=dot m C_pDelta T) only where the stream is sensible heat and the required values are genuinely reported.
+- Check energy balances with Q = CP × |ΔT| only where the stream is sensible heat and the required values are genuinely reported.
 - Record units, original source, table/page, source revision, licence and reuse limitations.
 
 ## Principal industrial refinery cases
