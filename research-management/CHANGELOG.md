@@ -46,3 +46,14 @@
 - به‌روزرسانی README، QA report، master dataset register، evidence register، decision log، checklist و current status.
 - وضعیت نهایی دیتاست: CLOSED FOR HEN BENCHMARK / REGRESSION USE؛ not for industrial historian or fouling validation.
 - محدودیت‌های باقی‌مانده: human second-person review، عدم mirror به‌دلیل نبود مجوز روشن، عدم بازاجرای solver/اثبات optimality. این موارد مانع عبور به دیتاست بعدی نیستند و به‌عنوان limitation ثبت شده‌اند.
+
+## 2026-12-16 — ممیزی دیتاست دوم: Aramco-Yanbu-VDU-B1001-2022
+- تعیین ترتیب الفبایی پوشه‌ها در snapshot شاخه main؛ مورد دوم پس از 10SP1 برابر Aramco-Yanbu-VDU-B1001-2022 است.
+- بررسی دو مقاله مکمل Farooq و Almutairi در OGJ (2022-01-03 و 2022-02-07)؛ یک VDU/یک مطالعه، نه دو دیتاست مستقل.
+- تکمیل 23 aggregate metrics؛ افزودن 6 unit-context rows و 43 narrative temperature observations به‌صورت source-reported.
+- ثبت کنترل‌های داخلی: base heating split 35.8 + 21.5 = 57.3 Gcal/h؛ سهم‌ها 62.478%/37.522%؛ utility target deltaها هرکدام 2.03 Gcal/h؛ MP + LP steam heat = 4.6 Gcal/h.
+- افزودن SOURCE-REVIEW.md، QA-REPORT.md، REUSE-AND-LICENCE-REVIEW.md، DATA-AVAILABILITY.txt به‌روزشده و validator `validate_aramco_yanbu.py`.
+- افزودن CI اختصاصی `.github/workflows/validate-aramco-yanbu.yml`; run `49673558658` موفق روی commit `f9b7975dbbb0ea2e7cd90c5dc82261bb87669a37`؛ artifact `16941692840`.
+- آماده‌سازی request draft شماره 08 برای Table 1/stream data؛ وضعیت DRAFT / NOT SENT.
+- ثبت disposition: CLOSED_FOR_AGGREGATE_CASE_STUDY_USE؛ Table 1 و historian در دسترس نیستند، بنابراین stream-level Pinch/HEN reproduction مسدود است.
+- به‌روزرسانی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DATA-REQUEST-REGISTER، DECISION-LOG، MASTER-CHECKLIST و CURRENT-STATUS.
