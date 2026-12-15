@@ -58,3 +58,25 @@ The same recovery run did **not** obtain the EPA Component 3 workbook or Compone
 No full Preem, Rijeka, Swedish 212-stream or REF-X historian file was received in this session. These remain access-gated. No confidential records were bypassed, and no data were synthesized to fill the gaps.
 
 **Updated completion decision:** the EU28 public workbook is now archived. The primary raw refinery operating/stream datasets remain incomplete. The next step requiring external access is obtaining the original EPA docket spreadsheet/document attachments and receiving the author/owner data packages for the named refinery cases.
+
+
+## Follow-up public-source recovery — Nynas refinery stream table
+
+A further public refinery source has now been converted into a traceable machine-readable transcription:
+
+- Dataset: `datasets/Nynas-refinery-2011/`
+- Source: Gunnarsson & Magnusson (2011), Chalmers University of Technology, *Pinch analysis of Nynas refinery — an energy efficiency study*.
+- Exact source location: Table 5, printed page 22.
+- Archived: all 22 published stream rows (15 Hot, 7 Cold) with stream labels, start/target temperatures, mass flow, heat capacity and signed published duty.
+- An independent (\dot m C_p\Delta T) screening file is included. It flags the Cold/temperature-direction conflict in stream 9 and relative-duty discrepancies above 5% in rows 10C, 11A, 11B and 11C; source values have not been changed.
+- Boundary: this is a published transcription for the Nynas distillation section, not raw historian data or a full-refinery stream inventory. It does not resolve any access-gated dataset below.
+
+The following primary gaps remain unresolved because the underlying data are not openly downloadable or require permission:
+- Preem LYR full-site stream workbook (CIT/Preem-held).
+- Swedish 212-row refinery stream table (not in the paper or a verified public supplement).
+- Rijeka CDU 61,170-row chronological historian series (corresponding-author request).
+- REF-X 1,240-day, 22-channel historian series (author/plant-owner request).
+- Suez ADU confidential stream-level supplement (owner permission).
+- EPA Component 3 and Component 4 spreadsheet attachments: public docket references are confirmed, but the prior guessed XLSX download endpoints returned HTTP 403. No file is marked downloaded without a valid binary and hash check.
+
+No synthetic or reverse-engineered records were used to fill these gaps.
