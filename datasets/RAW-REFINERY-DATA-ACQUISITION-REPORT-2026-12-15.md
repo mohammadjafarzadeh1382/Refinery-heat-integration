@@ -114,3 +114,19 @@ Bello and Zangeri (2021), *Pinch Analysis of Vacuum Distillation Unit of Kaduna 
 The original values are archived under `datasets/Kaduna-refinery-VDU-pinch-2021/`. The source units are million kJ/h and million kJ/(h K); the canonical table converts them to kW and kW/K using 1000000/3600. The source explicitly defines enthalpy change from CP and endpoint temperatures, so Q is formula-dependent. All eight records are classified as derived/non-independent; residuals below 0.34 percent are only source-table arithmetic checks.
 
 This is a named refinery published VDU case, but not a raw historian export or a direct duty-measurement validation set.
+
+
+## EPA Component 3 — additional exact attachment lead found, binary still unavailable
+
+The official EPA page states that the submitted Component 3 distillation-feed results were consolidated into a public non-CBI spreadsheet, with a separate aggregate tab covering CBI submissions. The 2011 EPA memorandum for docket item 0078 describes 130 submissions, five workbook tabs and the Non-CBI Raw Data tab. The EPA page's link resolves to the docket memo rather than a directly downloadable spreadsheet.
+
+A second route was identified in the OMB.report mirror of the 2011 ICR:
+- ICR record: https://omb.report/icr/201102-2060-003
+- Candidate document record: https://omb.report/icr/201102-2060-003/doc/23802001
+- Candidate original XLS: https://omb.report/icr/201102-2060-003/doc/original/23802001.xls
+- Display title: "Component 3 Table 3"; OMB.report metadata records an original spreadsheet (application/octet-stream) modified 18 March 2011.
+- The OMB.report record is an unofficial mirror sourced from public federal records. It does not expose a readable workbook preview. The direct XLS download failed in the current acquisition environment.
+
+This is an exact attachment lead, not a verified copy of EPA's final five-tab compiled dataset. It has not been added to the binary archive, and it is not marked downloaded. The next verification step is to obtain a direct copy from EPA or retrieve the XLS and confirm its sheet names, facility IDs, row count and whether it is the public compiled raw-data workbook rather than a template or another supporting table.
+
+The Component 3 feed-chemistry workbook, even when obtained, is refinery-derived characterization data, not a hot/cold HEN stream table. The Component 4 summary spreadsheets likewise concern source testing/emissions, not full stream enthalpy balances.
