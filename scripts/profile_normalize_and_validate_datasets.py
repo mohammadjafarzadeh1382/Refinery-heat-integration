@@ -136,7 +136,7 @@ def main():
  for label,path in SOURCES:
   p=ROOT/path
   if not p.exists():qa.append({"dataset_class":label,"file":path,"sheet":"","status":"missing_source","details":"Path not found"});continue
-  if p.suffix.lower()==".xlsx":parse_xlsx(p.read_bytes(),label,path,inv,cols,obs,qa)
+  if p.suffix.lower()==".xlsx":parse_xlsx(p.read_bytes(),label,path,inv,cols,obs,qa,sample_limit=5000)
   elif p.suffix.lower()==".csv":
    with p.open(encoding="utf-8-sig",newline="") as f: rows=list(csv.DictReader(f))
    for i,row in enumerate(rows,start=2):
