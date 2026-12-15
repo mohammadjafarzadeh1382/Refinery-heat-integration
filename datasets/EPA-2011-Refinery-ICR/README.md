@@ -31,3 +31,7 @@ For questions about the petroleum refining sector, EPA lists Brenda Shine:
 - +1 919-541-3608
 
 A draft request for a field crosswalk and confirmation of process variables in the public files is available in `requests/03_EPA_REFINERY_ICR_CROSSWALK_REQUEST.md`. Only publicly releasable non-CBI data should be used.
+
+
+## Official component-level register
+See [COMPONENT-REGISTER.md](COMPONENT-REGISTER.md) for the current EPA Component 1–4 file list, sizes, data scope, CBI boundaries and repository download status.
