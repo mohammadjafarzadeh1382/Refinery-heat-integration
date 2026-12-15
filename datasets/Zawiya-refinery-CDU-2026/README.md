@@ -52,3 +52,13 @@ Suitable for:
 - assessing how small changes in stream inputs alter utility targets.
 
 Not suitable as an independent refinery validation site or as an operating historian time series.
+
+
+## Provenance cross-check against the 2022 and 2024 publications
+
+The same Zawiya CDU stream table appears in three publications:
+- Rahouma et al. (2022), *International Science and Technology Journal*, Table 1. Its C-1/C-2 duties differ materially from its reported CP and temperatures.
+- Rashed et al. (2024), *Journal of Applied Science*, Issue 13, Table 1. It reports C-1 ≈ 19,308.09 kW and C-2 ≈ 51,529.60 kW, consistent with CP·ΔT.
+- Ali et al. (2026), this source's Table 1, reproduces the same nine stream values as the 2024 table.
+
+The 2022, 2024 and 2026 publications concern the same Zawiya crude-distillation unit. Treat them as source/data versions, not three independent refineries. The 2024 and 2026 stream values match at published precision; the 2022 C-1/C-2 values remain preserved in `../Zawiya-refinery-CDU-2022-Rahouma/`. Do not replace the 2022 transcription or merge versions without a primary-source correction.
