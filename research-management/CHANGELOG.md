@@ -57,3 +57,19 @@
 - آماده‌سازی request draft شماره 08 برای Table 1/stream data؛ وضعیت DRAFT / NOT SENT.
 - ثبت disposition: CLOSED_FOR_AGGREGATE_CASE_STUDY_USE؛ Table 1 و historian در دسترس نیستند، بنابراین stream-level Pinch/HEN reproduction مسدود است.
 - به‌روزرسانی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DATA-REQUEST-REGISTER، DECISION-LOG، MASTER-CHECKLIST و CURRENT-STATUS.
+
+## 2026-12-16 — ممیزی دیتاست سوم: Azzawiya-refinery-CDU-exergy-2026
+- انتخاب مورد سوم با ترتیب الفبایی پس از 10SP1 و Aramco Yanbu.
+- بررسی منبع Mahadzir & Maghtuf (2026), PAJE 10(2), DOI 10.61762/pajevol10iss2art002؛ مجوز CC BY 4.0 طبق سیاست رسمی PAJE ثبت شد.
+- شش match exchanger و case-basis از نتایج سناریو جدا شدند؛ مقادیر سناریو دیگر دمای base-case 223°C را به‌عنوان مقدار ثابت S2 حمل نمی‌کنند.
+- Q شش match از crude CP×ΔT بازحساب شد؛ 44.82192 MW در برابر 44.823 MW source (0.00108 MW / 0.00241%).
+- hot-side CPها از Q/ΔT_hot مشتق شدند؛ E-3/E-4 source values separately retained.
+- رابطه physical exergy ثابت-mCp با T0=298.15K برای شش مبدل پیاده‌سازی شد؛ کل محاسبات 5.152968MW در برابر Table4=5.154MW. E-2 discrepancy -0.001697MW ثبت شد.
+- جمع Table4 با Table5 HEN destruction در Base/S1/S2 دقیق است. Table5 total system destruction در Base و S1 با HEN+heater components به‌ترتیب 0.026 و 0.033MW اختلاف دارد؛ هیچ مقدار source اصلاح نشد.
+- ایجاد case-basis.csv، exergy-destruction-recalculation.csv، scenario-total-exergy-consistency.csv و scenario-comparison-audit.csv.
+- افزودن SOURCE-REVIEW.md، RELATED-CASE-CROSSWALK.md، QA-REPORT.md، DATA-AVAILABILITY.txt، REUSE-AND-LICENCE-REVIEW.md و LICENSE-AND-ATTRIBUTION.txt.
+- افزودن validator `validate_azzawiya_exergy.py` و CI `.github/workflows/validate-azzawiya-exergy.yml`; run `49675070984` SUCCESS؛ tested commit `8058559b9531888c9922c693bdcf06d66879980b`؛ artifact `16941659146`.
+- request draft 09 برای full precision/source clarification آماده شد؛ NOT SENT.
+- ثبت anti-duplication crosswalk با Zawiya CDU 2022 و Zawia catalytic reforming 2026.
+- همگام‌سازی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DECISION-LOG، MASTER-CHECKLIST، DATA-REQUEST-REGISTER، DATA-SOURCES، acquisition tracker، master QA log و CURRENT-STATUS.
+- disposition: CLOSED FOR INDUSTRIAL HEN/EXERGY CASE-STUDY WITH DISCLOSED SOURCE RESIDUALS؛ not raw Historian/fouling data.
