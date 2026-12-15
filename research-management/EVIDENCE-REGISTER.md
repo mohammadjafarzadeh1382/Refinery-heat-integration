@@ -96,5 +96,5 @@
 | EV-041 | بازبینی duty utility | validation/utility-reconciliation.csv و validation/target-scope-audit.csv | بازحساب و ثبت اختلاف‌های گردکردن و 0.1 MW scope |
 | EV-042 | بازبینی cross-pinch و saving | validation/cross-pinch-reconciliation.csv و validation/energy-savings-reproduction.csv | جمع ردیف‌ها و بازتولید اقتصادی؛ residualهای گردکردن محفوظ |
 | EV-043 | ناسازگاری‌های نام‌گذاری منبع | validation/source-label-conflicts.csv | E11، E6 و reference پروژه 2 به‌صورت صریح ثبت شدند |
-| EV-044 | validator و CI | datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py؛ .github/workflows/validate-canadian-fcc.yml | کنترل قطعی تمام CSVها؛ run و artifact پس از اجرا در همین ردیف تکمیل می‌شود |
+| EV-044 | validator و CI | datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py؛ .github/workflows/validate-canadian-fcc.yml؛ https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183 | SUCCESS؛ tested commit 1524373066f5e9de0e7d451c43875927dc08292f؛ artifact 16944232382 |
 | EV-045 | حقوق و دسترسی داده | REUSE-AND-LICENCE-REVIEW.md؛ DATA-AVAILABILITY.txt؛ requests/11_NRCan_Canadian_FCC_adapted_data_permission.md | Crown copyright؛ raw historian موجود نیست؛ request حقوقی DRAFT / NOT SENT |
