@@ -140,14 +140,14 @@ CI success means the stored transcriptions, calculations and expected source dis
 Dedicated workflow: `.github/workflows/validate-azzawiya-exergy.yml`  
 Validator: `validate_azzawiya_exergy.py`
 
-Latest successful GitHub Actions run at the time of this report:
-- Run ID: `49675070984`
-- Commit tested: `8058559b9531888c9922c693bdcf06d66879980b`
+Latest hardened GitHub Actions run (validates source tables and archived audit outputs):
+- Run ID: `49675694865`
+- Commit tested: `564c839257f184d5a18abab0745d402583e0251b`
 - Result: **success**
-- Run URL: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984
-- Archived log artifact ID: `16941659146`
+- Run URL: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675694865
+- Archived log artifact ID: `16944295645`
 
-The run passed the six exchanger and hot/cold temperature checks, derived duty and hot-side CP calculations, E-3/E-4 source-value comparison, the constant-mCp exergy calculation within the declared 0.002 MW review band, Table 4 row sums, case-basis validation and scenario deltas. The log separately reports:
+The run passed the six exchanger and hot/cold temperature checks, derived duty and hot-side CP calculations, E-3/E-4 source-value comparison, the constant-mCp exergy calculation within the declared 0.002 MW review band, all six Table 4 exchanger values in all scenarios, all Table 5 source metrics in all scenarios, comparison of the archived exergy recalculation CSV to the deterministic calculations, Table 4 row sums, case-basis validation and all seven archived scenario-comparison rows. The log separately reports:
 - E-2 exergy residual −0.001697 MW as REVIEW.
 - Table 5 Base and S1 component-sum discrepancies +0.026 and +0.033 MW as REVIEW.
 - The 0.00108 MW aggregate heat residual and the fact that crude mCp is back-calculated from the same overall balance as LIMITATIONS.
