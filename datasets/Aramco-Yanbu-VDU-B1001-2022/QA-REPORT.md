@@ -123,11 +123,11 @@ The missing Table 1 and historian inputs are an external data-access limitation,
 Dedicated workflow: `.github/workflows/validate-aramco-yanbu.yml`
 
 Successful GitHub Actions run:
-- Run ID: `49673558658`
-- Commit tested: `f9b7975dbbb0ea2e7cd90c5dc82261bb87669a37`
+- Run ID: `49673709574`
+- Commit tested: `daaff2c8d21fc0dd4a3c000047e5aa2bb0670242`
 - Result: **success**
-- Run URL: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49673558658
-- Archived validation artifact ID: `16941692840`
+- Run URL: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49673709574
+- Archived validation artifact ID: `16941403500`
 
 The run passed 23 aggregate-metric checks, the heating split and percentages, base-to-retrofit utility target deltas, the MP/LP steam heat sum, six unit-context checks, and 43 narrative temperature observations with 21 consistent paired endpoint groups. The log explicitly records that stream duties, flow rates and Cp were not inferred.
 
