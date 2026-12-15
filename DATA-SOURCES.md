@@ -171,3 +171,14 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 
 ## 6. Source-use caution
 A paper, abstract, data-availability statement or image preview is not equivalent to a downloaded raw dataset. The repository records when source data are unavailable and does not invent missing rows. For each research claim, cite the source paper and state whether its data are measured, transcribed, derived, modelled or synthetic.
+
+
+## Additional Preem HCU source (2015)
+
+- Cristina Murcia Mayo (2015), *Process Stream Data Analysis: Data Reconciliation and Gross Error Detection for Process Integration Studies*, Master's thesis, Chalmers University of Technology. Public source: https://upcommons.upc.edu/server/api/core/bitstreams/836b6916-707b-453f-8fed-86b033e67bb4/content.
+- The abstract and Appendix 9.1 describe Preem Lysekil Hydrocracker Unit data supplied by Preem. Table 9.1 contains 19 stream records; Table 9.2 contains 32 temperature measurements with lower/upper bounds.
+- Repository transcription: `datasets/Preem-LYR-HCU-2015-transcription/`. This is a limited HCU subset, not the full refinery inventory. The source contains an FCP unit-label inconsistency and some highlighted estimated measurements; the transcription preserves source literals and does not infer unavailable highlight flags.
+- © Cristina Murcia Mayo 2015; the repository links to the thesis rather than mirroring the PDF.
+
+## Dataset acquisition tracker
+See [DATA-ACQUISITION-TRACKER.md](DATA-ACQUISITION-TRACKER.md) for a current source-by-source status, and [literature/PRIMARY-SOURCE-BINARY-REGISTER.md](literature/PRIMARY-SOURCE-BINARY-REGISTER.md) for original PDF/Excel binary status and reuse constraints.
