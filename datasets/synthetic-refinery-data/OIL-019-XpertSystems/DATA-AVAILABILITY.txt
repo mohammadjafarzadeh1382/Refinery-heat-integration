@@ -1,0 +1,3 @@
+OIL-019 sample has 8 CSV files and 210,820 rows (publisher-reported). Its heat_exchanger_network.csv has 43,200 rows and 5 columns (publisher-reported; web preview confirms schema/rows). The dataset is explicitly tagged Synthetic and licensed CC-BY-NC-4.0. The Hugging Face download page was readable, but binary download failed because the execution environment could not resolve/reach huggingface.co. No source CSVs have been copied to this repo. Do not treat this metadata-only folder as the dataset itself.
+Source: https://huggingface.co/datasets/xpertsystems/oil019-sample
+Revision: a57667616d96ded1ea754097b08ae5c0871013b8
