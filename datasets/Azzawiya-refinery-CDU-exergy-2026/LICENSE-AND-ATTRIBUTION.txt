@@ -1,0 +1,9 @@
+Source article: Mahadzir, Shuhaimi and Maghtuf, Mohamed A Ali (2026), "Exergy-Based Rematching of a Crude Preheat-Train Heat Exchanger Network: An Industrial Refinery Case Study," Platform: A Journal of Engineering, 10(2), Article 2, pp. 12–21.
+DOI: https://doi.org/10.61762/pajevol10iss2art002
+Publisher: https://journal.utp.edu.my/paje/vol10/iss2/2/
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated in the article metadata and the PAJE journal policies: https://journal.utp.edu.my/paje/policies.html
+
+Required attribution:
+Mahadzir, S. and Maghtuf, M. A. A. (2026). "Exergy-Based Rematching of a Crude Preheat-Train Heat Exchanger Network: An Industrial Refinery Case Study." Platform: A Journal of Engineering, 10(2), Article 2, pp. 12–21. https://doi.org/10.61762/pajevol10iss2art002. CC BY 4.0.
+
+Repository files contain a mix of source-reported values and repository-derived calculations. Derived fields, corrections, and audit residuals are labelled in the relevant files. The publisher PDF binary and article figures are not mirrored in this folder.
