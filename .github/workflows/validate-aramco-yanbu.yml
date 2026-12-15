@@ -4,7 +4,10 @@ on:
   push:
     branches: [main]
     paths:
-      - "datasets/Aramco-Yanbu-VDU-B1001-2022/**"
+      - "datasets/Aramco-Yanbu-VDU-B1001-2022/processed/aggregate-results.csv"
+      - "datasets/Aramco-Yanbu-VDU-B1001-2022/processed/unit-context.csv"
+      - "datasets/Aramco-Yanbu-VDU-B1001-2022/processed/process-temperature-observations.csv"
+      - "datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py"
       - ".github/workflows/validate-aramco-yanbu.yml"
   workflow_dispatch:
 
