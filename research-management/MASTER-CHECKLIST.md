@@ -222,7 +222,7 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] AZZ-D09 محاسبه مقایسه S1/S2، سهم E-1 و سهم سه مبدل اولویت‌دار.
 - [x] AZZ-D10 بررسی مجوز CC BY 4.0 و ثبت attribution/محدودیت‌های PDF و third-party materials.
 - [x] AZZ-D11 crosswalk با Zawiya CDU 2022 و Zawia naphtha reforming 2026؛ جلوگیری از merge و double-counting.
-- [x] AZZ-D12 ساخت validator مستقل و CI؛ run 49675070984 موفق و artifact 16941659146 ذخیره شد.
+- [x] AZZ-D12 ساخت validator مستقل و CI؛ run 49675694865 موفق و artifact 16944295645 ذخیره شد؛ CI فایل‌های ممیزی ذخیره‌شده و تمام مقادیر مرجع Table 4/5 را نیز کنترل می‌کند.
 - [x] AZZ-D13 ثبت draft درخواست clarification برای E-2/Table 5/full precision؛ وضعیت NOT SENT.
 - [x] AZZ-D14 ثبت disposition محدود: قابل استفاده برای case-study/exergy comparison؛ غیرقابل معرفی به‌عنوان raw Historian/fouling data.
   
