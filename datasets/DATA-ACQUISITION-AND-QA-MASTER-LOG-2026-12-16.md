@@ -75,7 +75,7 @@ Do not sum these different counts or describe them as the number of independent 
 
 The consolidated audit is [ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md).
 
-Current row-level audit: 180 rows; 128 direct arithmetic checks, 51 derived/non-independent rows and 1 row with missing/other prerequisites. Updated status breakdown after the Case 15 correction: 125 pass at the current rounding screen, 2 review-small-mismatch, 1 major mismatch, 27 not independently checkable, 7 derived duty, 17 derived Q and 1 missing source CP. These are table-consistency checks, not independent validation against plant historian data.
+Current row-level audit: 180 rows; 137 direct arithmetic checks, 42 derived/non-independent rows and 1 row with missing/other prerequisites. Status breakdown: 134 pass at the current rounding screen, 2 review-small-mismatch, 1 major mismatch, 18 not independently checkable, 7 derived duty, 17 derived Q and 1 missing source CP. These are table-consistency checks, not independent validation against plant historian data.
 
 ### Main flagged source discrepancies
 
@@ -132,4 +132,14 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Corrected nine PINCHCO Case 15 rows: publisher Table 15.1 has Q and endpoint temperatures but no independent mCp. The repository mCp values were Q/|ΔT| derivatives, so they are no longer counted as direct validation.
 - Source PDFs directly inspected in this pass: PINCHCO Cases 8, 9, 10, 15, 20, 23, 24 and 25; Zawiya CDU 2022; Kaduna VDU 2021.
 - Fresh PDF/page-level re-transcription of all remaining source groups is still outstanding. The rerun is complete as an arithmetic recalculation of the 180 archived rows, not as full primary-source re-extraction or independent historian validation.
+- Reproducible script: [normalized/rerun_energy_balance_audit.py](normalized/rerun_energy_balance_audit.py); detailed report: [normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md).
+
+
+### 16 Dec 2026 — full 180-row arithmetic rerun and cross-source provenance
+
+- Recalculated all 180 archived row-level audit records using the recorded source-table inputs.
+- Direct source CP/Q checks total 137; derived/non-independent rows total 42; one row still lacks source CP/other prerequisites.
+- Verified cross-source CP provenance for PINCHCO Case 15 via Case 4 Table 4.1 and for Case 22 via Case 20 Table 20.1 Problem 1. The source CSV headers, canonical table and audit detail now identify those sources explicitly.
+- Publisher PDFs directly inspected in this pass: PINCHCO Cases 4, 8, 9, 10, 15, 20, 22, 23, 24 and 25; Zawiya CDU 2022; Kaduna VDU 2021.
+- Fresh PDF/page-level re-transcription of every remaining source group is still outstanding. The rerun is complete as an arithmetic recalculation of the 180 archived rows, not as full primary-source re-extraction or independent historian validation.
 - Reproducible script: [normalized/rerun_energy_balance_audit.py](normalized/rerun_energy_balance_audit.py); detailed report: [normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md).
