@@ -14,9 +14,9 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
 | `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
 | `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
-| `Swedish-refinery-2020` | Site energy totals, 28 aggregation/ΔTmin scenarios, and a structured 212-stream aggregate evidence CSV | Study reports 212 streams, but the detailed stream table is unavailable; aggregate evidence is not a 212-row stream table |
+| `Swedish-refinery-2020` | Site energy totals, 28 aggregation/ΔTmin scenarios, and a structured 212-stream aggregate evidence CSV | Study reports 212 streams, but no detailed row-level file is published; its citation of Preem LYR 2013 indicates a possible shared source that needs a crosswalk |
 | `Nynas-refinery-2011` | 22 published stream rows transcribed from Table 5 for the Nynas distillation section, with a duty-reconciliation QA file | Published table transcription, not a raw historian export; source reuse licence not explicit |
-| `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed |
+| `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed; possible source overlap with 2020 Swedish 212-stream paper must be checked |
 | `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
 | `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
@@ -75,3 +75,12 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Additional public refinery stream transcription
 
 - `Nynas-refinery-2011/`: 22 published stream records from the Nynas refinery distillation section (Chalmers thesis, Table 5, page 22), with original values preserved and duty-reconciliation flags. This is separate from the still-unavailable full Preem and Swedish stream inventories.
+
+
+## Additional real-refinery source table transcription
+
+- `Nynas-refinery-2011/`: 22 Table 5 rows from the Nynas distillation section (15 hot, 7 cold), plus non-destructive `mCpΔT` reconciliation flags. Source values are unchanged. This is a published-table transcription and not a historian export.
+
+## Recovered original public workbook
+
+- `recovered-public/eu28-industrial-process-waste-heat.xlsx`: original 83,341-byte Mendeley XLSX recovered and SHA-256 verified. Its refinery entries are reboiler/condenser aggregates, not full stream rows.
