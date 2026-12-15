@@ -30,7 +30,7 @@ for name,url,large in SOURCES:
     with tmp.open("wb") as f:
      for chunk in r.iter_content(1024*1024):
       if chunk: f.write(chunk); h.update(chunk); size+=len(chunk)
-    head=tmp.read_bytes()[:16]
+    with tmp.open("rb") as fh: head=fh.read(16)
     valid = head.startswith(b"PK") if name.endswith(".xlsx") else head.startswith(b"%PDF-") if name.endswith(".pdf") else head.startswith(bytes.fromhex("d0cf11e0a1b11ae1"))
     if not valid: note="HTTP 200 but file signature is not expected XLSX/PDF/ACCDB; discarded"; tmp.unlink(missing_ok=True)
     else:
