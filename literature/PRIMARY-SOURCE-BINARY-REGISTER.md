@@ -16,3 +16,7 @@ This register records where original publications and supplementary data can be 
 
 ## Scope
 Only original files with verified redistribution rights should be committed to this public repository. Where permission is unclear, store bibliographic metadata, provenance, source URLs and acquisition correspondence instead of copying the binary. Never commit confidential plant historian exports or credentials.
+
+
+## Exact source download index
+See [SOURCE-BINARY-DOWNLOAD-INDEX.csv](SOURCE-BINARY-DOWNLOAD-INDEX.csv) for verified official URLs and sizes of the public refinery reports, EPA non-CBI files, and the precise mirror status. The index distinguishes a PDF/report link from an original data workbook and does not treat an unmirrored link as an archived file.
