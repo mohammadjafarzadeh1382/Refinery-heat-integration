@@ -2,7 +2,7 @@
 
 ## Files
 
-The canonical v1 file contains **215 normalized stream/segment records from 19 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
+The canonical v1 file contains **223 normalized stream/segment records from 20 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; the canonical table now contains 223 records.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
 - `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
@@ -89,3 +89,14 @@ Nine stream records from Rahouma et al. (2022) have been added as `ZAWIYA_CDU_20
 - C-2: 53,915.2 kW published vs 51,529.608 kW from CP·ΔT (4.426%).
 - The 2024 table and the repository's 2026 version use CP·ΔT-consistent values for these streams. Other seven 2022 rows differ only slightly due to rounding.
 - All three publications concern the same Zawiya CDU; they are source versions, not independent refinery sites. Do not merge or average without an author-confirmed correction or original process heat-balance workbook.
+
+
+## Kaduna Refinery VDU (2021) added
+
+Eight Table 1 streams (four hot, four cold) from Kaduna Refinery and Petrochemical Company are now included under `KADUNA_VDU_2021`.
+
+- The source units are million kJ/h and million kJ/(h K). Original values are preserved; normalized values are converted to kW and kW/K by multiplying by 1000000/3600.
+- Shifted temperatures at the paper's initial DeltaTmin of 10 degrees C are retained in the source CSV.
+- The article defines enthalpy change from CP and endpoint temperatures. The eight Q values are formula-dependent and are marked derived/non-independent in the audit summary.
+- The maximum arithmetic residual is below 0.34 percent. It is a consistency check, not independent duty validation.
+- The article does not provide row-level historian records, timestamps or measured-versus-estimated flags.
