@@ -109,3 +109,11 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Additional named refinery data source — Kaduna VDU (2021)
 
 - `Kaduna-refinery-VDU-pinch-2021/`: 8 PFD-derived Table 1 streams (4 hot, 4 cold), with original million-kJ/h values, normalized kW/kW-K values and a separate source-formula QA file. The paper defines Q from CP and endpoint temperatures, so Q is not an independent duty measurement.
+
+
+## Energy-balance audit update (16 December 2026)
+
+- [Consolidated energy-balance control and data-quality audit](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md) documents the formulas, evidence classes, row-level status counts, source inconsistencies and corrected Kaduna audit.
+- The current detail contains 180 rows: 137 direct arithmetic checks, 42 derived/non-independent rows and 1 missing/other prerequisite. These are not independent plant-historian validations.
+- Kaduna VDU's earlier reconciliation had a column-mapping error involving shifted temperatures. Both the normalized row audit and source-specific QA CSV were corrected using original CP and unshifted endpoints. All eight Q values remain derived by the source formula.
+- PINCHCO Case 23 C10 (13.0444%) and Zawiya CDU 2022 C-1/C-2 (approximately 11.63% and 4.42%) remain flagged; no source values were silently changed.
