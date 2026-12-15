@@ -1,7 +1,6 @@
 unit_code,unit_name_as_reported,relationship_or_note,source
 ARU,Amine recovery,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
 SRU,Sulphur recovery,Includes TGTU according to Figure 2 legend,Svensson et al. 2020 Figure 2 legend
-TGTU,Tall Gas Treatment Unit,Shown as included within SRU in Figure 2 legend; not counted as an independent process unit in this extract,Svensson et al. 2020 Figure 2 legend
 CDU,Crude distillation,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
 VDU,Vacuum distillation,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
 ISO,Isomerization,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
