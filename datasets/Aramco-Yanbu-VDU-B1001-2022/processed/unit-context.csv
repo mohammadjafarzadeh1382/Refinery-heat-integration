@@ -1,0 +1,7 @@
+metric,value,unit,scope,source_article,source_section,provenance
+VDU_throughput,40000,barrel_per_day,Yanbu_VDU,"Farooq and Almutairi, OGJ 2022-01-03","VDU configuration","source_reported"
+feed_temperature_at_storage_exit,65,degC,crude_feed_to_HEN,"Farooq and Almutairi, OGJ 2022-01-03","VDU configuration","source_reported"
+feed_temperature_at_HEN_exit,318,degC,crude_feed_before_B1001,"Farooq and Almutairi, OGJ 2022-01-03","VDU configuration","source_reported"
+feed_temperature_after_B1001,418,degC,crude_feed_to_T1001,"Farooq and Almutairi, OGJ 2022-01-03","VDU configuration","source_reported"
+existing_heat_exchanger_count,17,count,Yanbu_VDU_HEN,"Farooq and Almutairi, OGJ 2022-01-03","VDU configuration","source_reported; in addition to several air coolers"
+VDU_column_pressure,42,mmHg,Yanbu_VDU_column,"Farooq and Almutairi, OGJ 2022-01-03","VDU configuration","source_reported_low_pressure"
