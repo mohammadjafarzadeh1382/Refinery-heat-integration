@@ -1,0 +1,21 @@
+Canadian FCC 2012 case - provenance and derived quantities
+Review date: 2026-12-16
+
+Source: Natural Resources Canada, CanmetENERGY, Energy Recovery at a Fluid Catalytic Cracking (FCC) Unit (2012). Official PDF URL is recorded in README.md.
+
+Source-reported and transcribed:
+- Table 1: 15 equipment-service rows, including process/process matches and process/utility duties.
+- Table 2: utility temperature segments, steam enthalpy changes and marginal utility cost rates.
+- Table 3: typical and selected DeltaTmin assumptions.
+- Table 4: existing and target utility duties, scopes and reported annual furnace-fuel saving.
+- Table 5: equipment cross-pinch contributions and pinch totals.
+- Operating/economic inputs and the selected retrofit project outcomes.
+
+Derived checks:
+- Utility duty sums from Table 1 are grouped by their utility destinations and compared with rounded Table 4 values.
+- Process-to-process equipment duty sum is 28.83 MW; split-feed E1A plus E1B is 22.74 MW.
+- Table 5 rounded cross-pinch contributions are summed independently.
+- Annual saving is recomputed using the reported 8,400 h/y, 85% furnace efficiency and 5 CAD/GJ fuel price, and separately from the reported annual marginal cost rate.
+- On-stream factor multiplied by 8,760 h/y is compared with the rounded 8,400 h/y source value.
+
+No missing mCp, mass-flow, Cp, U, area, pressure, composition, fouling resistance, pressure-drop or time-series values were inferred. The source does not disclose row-level measured/test/simulation/design lineage for every tabulated value. No row is represented as raw historian measurement or as a directly measured heat-capacity-flow rate.
