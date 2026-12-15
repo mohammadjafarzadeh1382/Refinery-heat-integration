@@ -1,0 +1,4 @@
+exchanger_group,effective_area_per_shell_m2,clean_overall_heat_transfer_coefficient_W_m2K,crude_side_surface_temperature_C,surface_shear_stress_Pa,source_table,source_doi,provenance
+E45,730,150-300,220-260,5-15,Table 2,10.1080/01457632.2018.1522072,Published operating ranges; not raw time-series
+E5AB,405,80-200,180-240,0.1-5,Table 2,10.1080/01457632.2018.1522072,Published operating ranges; not raw time-series
+E50ABC,260,100-500,160-235,0.1-4,Table 2,10.1080/01457632.2018.1522072,Published operating ranges; not raw time-series
