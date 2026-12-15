@@ -32,3 +32,7 @@ The paper finds that theoretical hot utility targets depend strongly on permitte
 
 ## Citation and reproducibility
 Always cite Svensson et al. (2020). Keep the site-level aggregate results separate from stream-level CSV benchmark inputs. A public paper summary does not establish that the 212 detailed stream values are publicly available.
+
+
+## Detailed stream-level data acquisition
+The article reports 212 streams (122 hot and 90 cold) and says temperatures/heat loads for most exchangers were collected in 2008, but the accessible article does not provide the complete 212-row machine-readable source table. A targeted author request is prepared in `requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md`. Until the source is supplied with permission, no stream rows are inferred from the aggregate site totals or targeting table.
