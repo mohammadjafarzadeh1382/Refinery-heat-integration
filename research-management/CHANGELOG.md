@@ -40,7 +40,7 @@
 - افزودن `reference-case1-exchangers.csv` از 8 exchanger process و 2 cooling exchanger شکل 17.4.
 - بازسازی duty تمام جریان‌های گرم و سرد؛ residual هر stream و کل شبکه صفر.
 - محاسبه مجدد area و annual cost: 242.25 m² در برابر 242.24 m² چاپی؛ سرمایه 9,269.50، انرژی 34,046.76 و جمع 43,316.25 EUR/y؛ هر اختلاف نسبت به اعداد چاپی کمتر از 1 EUR/y.
-- گسترش `validate_10sp1.py` و افزودن CI اختصاصی `.github/workflows/validate-10sp1.yml` با trigger تغییرات پوشه 10SP1 و اجرای دستی؛ اجرای موفق run ID `49670934397` روی commit `07b6473c81aed39a34c020a2ad1e74e49e8ce0c7`.
+- گسترش `validate_10sp1.py` و افزودن CI اختصاصی `.github/workflows/validate-10sp1.yml` با trigger تغییرات پوشه 10SP1 و اجرای دستی؛ اجرای موفق run ID `49671330332` روی commit `79286d8c1ef2dceff76a15e665a9975c4c78d150`؛ artifact ID `16940178484`.
 - به‌روزرسانی GitHub Actions به نسخه‌های جاری Node 24 سازگار در تاریخ بررسی.
 - افزودن `SOURCE-RECHECK.md`, `BENCHMARK-REPRODUCTION.md`, `REUSE-AND-LICENCE-REVIEW.md` و ثبت تصمیم source PDF non-mirroring.
 - به‌روزرسانی README، QA report، master dataset register، evidence register، decision log، checklist و current status.
