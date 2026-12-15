@@ -110,3 +110,6 @@ There is no blanket licence for all third-party content. Each source retains its
 
 
 - `datasets/Zawiya-refinery-CDU-2026/`: nine published streams for Zawiya atmospheric-distillation Unit 10 (2026 paper), kept as a separate data version from Rahouma et al. (2022) because the source reports different hot-utility targeting on the same CDU.
+
+
+- `datasets/Zawiya-refinery-CDU-2026/`: nine published streams for Zawiya atmospheric-distillation Unit 10 (2026 paper), kept as a separate version from Rahouma et al. (2022) because the source reports different hot-utility targeting on the same CDU.
