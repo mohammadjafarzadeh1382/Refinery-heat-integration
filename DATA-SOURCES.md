@@ -33,12 +33,15 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Repository: `datasets/Canadian-FCC-refinery-2012/`.
 - Real plant-based 35,000 BPD FCC study, simplified engineering case. 15 equipment service rows and utility targets. Data table does not report mCp. Non-commercial reproduction requires proper attribution; commercial reproduction requires written permission.
 
-### Azzawiya Oil Refining Company CDU – exergy-based rematching (2026)
+### Azzawiya Oil Refining Company CDU — exergy-based rematching (2026)
 - Mahadzir, S. and Maghtuf, M.A.A. (2026), “Exergy-Based Rematching of a Crude Preheat-Train Heat Exchanger Network: An Industrial Refinery Case Study,” *Platform: A Journal of Engineering*, 10(2), Article 2, pp.12–21. DOI: https://doi.org/10.61762/pajevol10iss2art002.
-- Publisher: https://journal.utp.edu.my/paje/vol10/iss2/2/
-- Full-text copy inspected: https://www.academia.edu/172255751/EXERGY_BASED_REMATCHING_OF_A_CRUDE_PREHEAT_TRAIN_HEAT_EXCHANGER_NETWORK_AN_INDUSTRIAL_REFINERY_CASE_STUDY
+- Publisher: https://journal.utp.edu.my/paje/vol10/iss2/2/; searchable full-text: https://www.academia.edu/172255751/EXERGY_BASED_REMATCHING_OF_A_CRUDE_PREHEAT_TRAIN_HEAT_EXCHANGER_NETWORK_AN_INDUSTRIAL_REFINERY_CASE_STUDY.
 - Repository: `datasets/Azzawiya-refinery-CDU-exergy-2026/`.
-- CDU throughput approx. 312,500 kg/h; crude 15→223°C in HEN, 6 matches, 44.823 MW recovered heat. Exergy destruction values for base/S1/S2 are stored. Per-match duties and individual hot-side CP fields are derived from reported CP and temperature intervals, not directly reported. CC BY 4.0.
+- ARC CDU, Libya; approx. 312,500 kg/h mixed crude; base crude 15→223°C through six matches; source-reported base HEN recovery 44.823 MW.
+- Per-match Q is recalculated from reported crude CP and intervals; hot-side CP is derived from Q/hot temperature drop. Independent constant-mCp exergy recalculation is in validation files. E-2 retains 0.001697 MW residual vs Table 4.
+- Table 5 has an internal component-sum mismatch in Base (+0.026 MW) and S1 (+0.033 MW); S2 sums exactly. Published values are preserved.
+- PAJE policy identifies CC BY 4.0; retain attribution. Raw Historian and fouling histories are not published in the repository.
+- Related-source warning: possible broader-site overlap with `datasets/Zawiya-refinery-CDU-2022-Rahouma/` is unconfirmed at asset/unit level; do not merge or count as independently verified refinery sites without crosswalk. `datasets/Zawia-refinery-2026/` is a catalytic reforming unit and remains separate.
 
 ### Canadian FCC and Kuwait CDU are separate industrial sources; the Azzawiya 2026 CDU and Zawia catalytic reformer are also separate units/plants.
 
