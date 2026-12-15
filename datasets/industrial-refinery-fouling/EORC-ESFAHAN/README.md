@@ -16,6 +16,10 @@ This is one industrial data lineage across several papers, not three independent
    - Full author manuscript: https://bura.brunel.ac.uk/bitstream/2438/18832/1/FullText.pdf
 4. Diaz-Bejarano et al. (2019), “Organic and Inorganic Fouling in Heat Exchangers: Industrial Case Study Analysis of Fouling Rate.” Industrial & Engineering Chemistry Research 58, 228–246. DOI https://doi.org/10.1021/acs.iecr.8b05810
    - Reuses the E155AB/EORC data lineage to analyse apparent fouling rate and inorganic-to-organic ratio.
+5. Behranvand et al. (2018), “A comprehensive investigation of refinery preheaters foulant samples originated by heavy crude oil fractions as heating fluids.” Fuel 224, 529–536. DOI https://doi.org/10.1016/j.fuel.2018.03.077
+   - Open-access full text: https://bura.brunel.ac.uk/bitstream/2438/15994/3/FullText.pdf
+   - Seven VGO/VB deposit samples from the same Iranian refinery lineage; samples were collected at a major shutdown after a four-year operating period.
+   - Published Tables 1–3 are transcribed into the companion CSVs. These are deposit-sample/chemistry data, not a time-series Historian export.
 
 ## Dataset scope
 - Refinery: Esfahan Oil Refining Company (EORC), Iran.
@@ -23,8 +27,17 @@ This is one industrial data lineage across several papers, not three independent
 - Duration: 2015 paper describes an eight-year field investigation; 2017 paper describes 1,256 days of operating data for E155AB. Keep these duration statements distinct.
 - Variables reported across the lineage: flow rates, inlet/outlet temperatures, tube-side pressure drop, fouling resistance, operating/cleaning/shutdown events, and deposit composition from shutdown samples.
 
+## Published EORC deposit data now stored
+The open-access 2018 Fuel paper provides structured data for seven foulant samples. The following tables are transcribed exactly into companion CSVs:
+- eorc-foulant-sample-operating-context.csv — Table 1 sample/exchanger/fluid/tube-material/temperature context.
+- eorc-foulant-solvent-fractions.csv — Table 2 maltenes/asphaltenes/insoluble fractions.
+- eorc-foulant-elemental-analysis.csv — Table 3 elemental percentages and crystalline compounds.
+- additional-source-leads.md — two EORC thesis leads and a complementary field-study project.
+
+**Label inconsistency:** Table 1 calls the two VB samples VBTI-1 and VBTO-2, while Tables 2–3 call them VBTO-1 and VBTI-2. The CSVs preserve the labels as printed in each source table; do not merge until the authors confirm mapping.
+
 ## Important limitation
-The 1,256 days are described as available plant data used in the analysis, but the full 1,256-row primary-measurement CSV is not publicly linked. Published graphs and model-derived deposit profiles are not raw measurements. The 2013 paper describes scattered operational and maintenance data; do not assume regular cadence.
+The 1,256 days are described as available plant data used in the analysis, but the full 1,256-row primary-measurement CSV is not publicly linked. Published graphs and model-derived deposit profiles are not raw measurements. The 2013 paper describes scattered operational and maintenance data; do not assume regular cadence. The seven 2018 foulant sample records are deposit chemistry/context, not time-series operating records.
 
 ## Acquisition
 Request from Mohammad Reza Mozdianfard and Elaheh Behranvand:
