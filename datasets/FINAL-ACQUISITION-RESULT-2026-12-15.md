@@ -107,3 +107,8 @@ The canonical table has therefore expanded from 190 to **206 rows across 18 sele
 Eight PFD-derived streams (four hot, four cold) from the 2021 Kaduna Refinery and Petrochemical Company VDU paper have been archived and normalized. Source units were converted to kW and kW/K, with original values retained. Because the paper defines Q from CP and endpoint temperatures, these eight duties are marked formula-derived and are excluded from independent duty-validation counts.
 
 The canonical table now contains **223 stream/segment records from 20 selected source files**. This expands the published refinery case coverage but does not close the access-gated historian-data gaps.
+
+
+## Additional EPA Component 3 acquisition lead
+
+The OMB.report ICR listing identifies an original XLS attachment named “Component 3 Table 3” (record 23802001; uploaded March 2011). Its record and direct original-file URL are now recorded in the acquisition report and EPA request draft. The OMB mirror describes the file as a spreadsheet, but its contents were not accessible from the current environment; therefore it is not counted among downloaded files and is not assumed to be the five-tab final dataset until EPA confirms or the file is inspected. The official EPA page continues to identify the public non-CBI Component 3 spreadsheet and Component 4 unit summary spreadsheets.
