@@ -27,6 +27,10 @@ This is one industrial data lineage across several papers, not three independent
 - Duration: 2015 paper describes an eight-year field investigation; 2017 paper describes 1,256 days of operating data for E155AB. Keep these duration statements distinct.
 - Variables reported across the lineage: flow rates, inlet/outlet temperatures, tube-side pressure drop, fouling resistance, operating/cleaning/shutdown events, and deposit composition from shutdown samples.
 
+## Published EORC operating/deposit data now stored
+- e155x-intact-tube-published-summary.csv — E155X tube geometry, four-year operating context, reported process changes and inorganic-content comparison.
+- source-link-audit.md — corrects the identity of the Brunel PDF URL and documents the E155X/E155AB overlap.
+
 ## Published EORC deposit data now stored
 The open-access 2018 Fuel paper provides structured data for seven foulant samples. The following tables are transcribed exactly into companion CSVs:
 - eorc-foulant-sample-operating-context.csv — Table 1 sample/exchanger/fluid/tube-material/temperature context.
