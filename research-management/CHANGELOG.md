@@ -68,7 +68,7 @@
 - جمع Table4 با Table5 HEN destruction در Base/S1/S2 دقیق است. Table5 total system destruction در Base و S1 با HEN+heater components به‌ترتیب 0.026 و 0.033MW اختلاف دارد؛ هیچ مقدار source اصلاح نشد.
 - ایجاد case-basis.csv، exergy-destruction-recalculation.csv، scenario-total-exergy-consistency.csv و scenario-comparison-audit.csv.
 - افزودن SOURCE-REVIEW.md، RELATED-CASE-CROSSWALK.md، QA-REPORT.md، DATA-AVAILABILITY.txt، REUSE-AND-LICENCE-REVIEW.md و LICENSE-AND-ATTRIBUTION.txt.
-- افزودن validator `validate_azzawiya_exergy.py` و CI `.github/workflows/validate-azzawiya-exergy.yml`; run `49675070984` SUCCESS؛ tested commit `8058559b9531888c9922c693bdcf06d66879980b`؛ artifact `16941659146`.
+- افزودن validator `validate_azzawiya_exergy.py` و CI `.github/workflows/validate-azzawiya-exergy.yml`; run `49675694865` SUCCESS؛ tested commit `564c839257f184d5a18abab0745d402583e0251b`؛ artifact `16944295645`.
 - request draft 09 برای full precision/source clarification آماده شد؛ NOT SENT.
 - ثبت anti-duplication crosswalk با Zawiya CDU 2022 و Zawia catalytic reforming 2026.
 - همگام‌سازی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DECISION-LOG، MASTER-CHECKLIST، DATA-REQUEST-REGISTER، DATA-SOURCES، acquisition tracker، master QA log و CURRENT-STATUS.
