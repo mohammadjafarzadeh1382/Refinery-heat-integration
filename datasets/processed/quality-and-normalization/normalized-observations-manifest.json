@@ -2,7 +2,7 @@
   "format": "gzip-compressed UTF-8 CSV shards",
   "encoding": "utf-8-sig",
   "shard_size_target": 1000000,
-  "total_data_rows": 16705727,
+  "total_data_rows": 16705742,
   "columns": [
     "dataset_class",
     "source_file",
@@ -20,136 +20,136 @@
       "first_observation_index": 1,
       "last_observation_index": 1000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9003539,
-      "sha256": "674e203a1e288384f12d32b8eb05bb357ca18def9d389f30bd3bed2267f0d7ec"
+      "compressed_bytes": 9003806,
+      "sha256": "fbe04d5cd2fecfe9bd88623e43f851c08967e96661dfe731561b6e98aac081b3"
     },
     {
       "file": "normalized-observations-long-part-002.csv.gz",
       "first_observation_index": 1000001,
       "last_observation_index": 2000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9952917,
-      "sha256": "b107fce0cd3c304bacc5eb4ec67ce715633cc841c72c7995208031ada007fd78"
+      "compressed_bytes": 9952790,
+      "sha256": "fcd2d250233b993aa474f35555c9ca6534348f692dd62c901e7dc9ce051f9382"
     },
     {
       "file": "normalized-observations-long-part-003.csv.gz",
       "first_observation_index": 2000001,
       "last_observation_index": 3000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9940910,
-      "sha256": "02a88a0a6ca7b6edc7888dc759c36000c7a54236b80f9ab84e402c3d5cc029cc"
+      "compressed_bytes": 9941117,
+      "sha256": "c7c7b85a90c28266650f089eadd5febb7c9da1aaf7eb966af10a88035477737a"
     },
     {
       "file": "normalized-observations-long-part-004.csv.gz",
       "first_observation_index": 3000001,
       "last_observation_index": 4000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9921059,
-      "sha256": "4ab0db1845dd274dc1f1d2e272fc496bc167d2424106c4dd7823e7b2eaa8f0b8"
+      "compressed_bytes": 9920995,
+      "sha256": "e981ed5a185ee23b4f08ffbfb03664fbb2d744c6d238575a3c6a7e917c78b583"
     },
     {
       "file": "normalized-observations-long-part-005.csv.gz",
       "first_observation_index": 4000001,
       "last_observation_index": 5000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9925613,
-      "sha256": "651f9d9d8c712b765e613f39dd448eb7d8cd4004b86a58236c20ce7378618215"
+      "compressed_bytes": 9925651,
+      "sha256": "0d1c42749c42929c3539dd564af7a10e8b538aeeda649a49dcae27a19fc7312f"
     },
     {
       "file": "normalized-observations-long-part-006.csv.gz",
       "first_observation_index": 5000001,
       "last_observation_index": 6000000,
       "data_rows": 1000000,
-      "compressed_bytes": 8749305,
-      "sha256": "515c1e482a3eab8e94062b275f88ebbedbe156030977e507d7f7d9362d2b78ac"
+      "compressed_bytes": 8749331,
+      "sha256": "c39fa3533de9179cd69ce25cc74f269209aa48ce98fda0b58249b4520f937383"
     },
     {
       "file": "normalized-observations-long-part-007.csv.gz",
       "first_observation_index": 6000001,
       "last_observation_index": 7000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9870616,
-      "sha256": "abe6b5f98e26cbc7706fe5f03efeb22ab022cfe80d5b01dfada548b980352de6"
+      "compressed_bytes": 9870418,
+      "sha256": "e4aea37cb8bc82b37284d7cf793b7f2559a743acfde27fd042735bdd6c037e85"
     },
     {
       "file": "normalized-observations-long-part-008.csv.gz",
       "first_observation_index": 7000001,
       "last_observation_index": 8000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9984459,
-      "sha256": "ac834395b54aaadbcec4dbc5646b1439626a71bcab4abee8b8491644a8b20f78"
+      "compressed_bytes": 9984742,
+      "sha256": "f48751576e144041adb84f1b12a0ffb46757795afd5586a8b1672af1c35be7d7"
     },
     {
       "file": "normalized-observations-long-part-009.csv.gz",
       "first_observation_index": 8000001,
       "last_observation_index": 9000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9962699,
-      "sha256": "0671fa1c91e770863f40a5a65567a3868d0b0eca20f640290b20e1315a3455d6"
+      "compressed_bytes": 9962663,
+      "sha256": "2c0e12994469c14af2314e166cf1b53d16a3841d4b3cf6a000b316e8bc9b2090"
     },
     {
       "file": "normalized-observations-long-part-010.csv.gz",
       "first_observation_index": 9000001,
       "last_observation_index": 10000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9975330,
-      "sha256": "c54140b3f68c1d2bcbe72d2a7255535c8d1b661539bb6a18127eadd2abd0ea89"
+      "compressed_bytes": 9975145,
+      "sha256": "17343cb419acec52573441f5816fc377fd7e17fa65cc517b7db0ae34187711d3"
     },
     {
       "file": "normalized-observations-long-part-011.csv.gz",
       "first_observation_index": 10000001,
       "last_observation_index": 11000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9977074,
-      "sha256": "461c0b7dfbe45aa0432b00129e5634da397a9438ce989d8eb48b805694158415"
+      "compressed_bytes": 9977319,
+      "sha256": "8de471da776370a79cb0e3bc5d02afa12522f18f11ee232d147d31658b8991ba"
     },
     {
       "file": "normalized-observations-long-part-012.csv.gz",
       "first_observation_index": 11000001,
       "last_observation_index": 12000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9643591,
-      "sha256": "44f1a220667f82762d9fc30264e06bdb98f3ece91d810b32c16be7b1f18dc717"
+      "compressed_bytes": 9643613,
+      "sha256": "4059014f4ff57abd45f8693d977d827433cf792b19de5d62976f220eff9d1684"
     },
     {
       "file": "normalized-observations-long-part-013.csv.gz",
       "first_observation_index": 12000001,
       "last_observation_index": 13000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9373958,
-      "sha256": "35f51769123a15a5ed9147df8ca78a305470662c7a078f02e8949345e85ceb6f"
+      "compressed_bytes": 9373858,
+      "sha256": "ef7c80f942516a94beca44a7282d7d16ca2c1cd088e13ee4f523e43dcf965887"
     },
     {
       "file": "normalized-observations-long-part-014.csv.gz",
       "first_observation_index": 13000001,
       "last_observation_index": 14000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9872166,
-      "sha256": "851b3984fed27781057364f0b6505546022efc6c11dfff9d70022ba3cd6ee4c5"
+      "compressed_bytes": 9872195,
+      "sha256": "0a027d7cde9813de6013c4e4e49fe7cc218fa393eaf3af6b963f26aaa53cfdfe"
     },
     {
       "file": "normalized-observations-long-part-015.csv.gz",
       "first_observation_index": 14000001,
       "last_observation_index": 15000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9895685,
-      "sha256": "3d72cf01f53610ef67810b52844aa16697004a47ddbd808a7c7b91cffb24d25a"
+      "compressed_bytes": 9895711,
+      "sha256": "5f40235c4dc1d7f39bd2e728f981ffaa4d96e33d186464bc958cc33715b9256b"
     },
     {
       "file": "normalized-observations-long-part-016.csv.gz",
       "first_observation_index": 15000001,
       "last_observation_index": 16000000,
       "data_rows": 1000000,
-      "compressed_bytes": 9921202,
-      "sha256": "ff5fc6a20ebd3c985461fc9550af364da85a5a11aaab358c48d2368efe7e89cb"
+      "compressed_bytes": 9921147,
+      "sha256": "5773709a8904518886361fad769273046625ee0e54ec3181e2cde6891fe08b22"
     },
     {
       "file": "normalized-observations-long-part-017.csv.gz",
       "first_observation_index": 16000001,
-      "last_observation_index": 16705727,
-      "data_rows": 705727,
-      "compressed_bytes": 6881061,
-      "sha256": "e71466f86b86da17c8d59e1f180b5ba61bcc54e3d226509f6d215f75daf3efc3"
+      "last_observation_index": 16705742,
+      "data_rows": 705742,
+      "compressed_bytes": 6881270,
+      "sha256": "20fc779571f369d48e0b1df68b87fd63c787a4d8cc4f6bd6bec7d2b5c853cbdc"
     }
   ],
   "reconstruction": "Concatenate decompressed shard CSVs, keeping the header from the first shard only."
