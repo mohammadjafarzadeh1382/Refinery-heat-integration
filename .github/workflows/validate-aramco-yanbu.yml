@@ -1,0 +1,46 @@
+name: Validate Aramco Yanbu VDU B-1001 dataset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/Aramco-Yanbu-VDU-B1001-2022/**"
+      - ".github/workflows/validate-aramco-yanbu.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aramco-yanbu-b1001-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-yanbu:
+    name: Aggregate, context and temperature QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Run deterministic Yanbu dataset validation
+        run: |
+          set -o pipefail
+          python datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py | tee "${RUNNER_TEMP}/aramco-yanbu-validation.log"
+      - name: Add QA result to job summary
+        if: always()
+        run: |
+          if [ -f "${RUNNER_TEMP}/aramco-yanbu-validation.log" ]; then
+            cat "${RUNNER_TEMP}/aramco-yanbu-validation.log" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+      - name: Archive validation log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: aramco-yanbu-b1001-validation-log
+          path: ${{ runner.temp }}/aramco-yanbu-validation.log
+          if-no-files-found: warn
