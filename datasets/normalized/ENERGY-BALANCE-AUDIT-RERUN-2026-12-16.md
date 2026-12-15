@@ -1,0 +1,54 @@
+# 180-row energy-balance audit rerun — 16 December 2026
+
+## Scope and method
+
+All 180 rows in `stream-energy-balance-audit-detail.csv` were recalculated from the archived source-table values. For rows with independently reported source CP and source Q, the check is:
+
+`Qcalc = CP × abs(Ts − Tt)`
+
+`relative difference (%) = 100 × abs(Qcalc − Qsource) / abs(Qsource)`
+
+Rows with CP or Q derived from the same quantities were not numerically “validated” by multiplying the same values back together. The original source values were preserved. Thresholds remain screening thresholds only: ≤0.1% rounding-level pass; >0.1% to 1% review; >1% major discrepancy.
+
+## Critical provenance correction found
+
+The source-PDF review of PINCHCO Case 15 found that publisher Table 15.1 reports Q and endpoint temperatures but no independent mCp column. The nine mCp values in the repository were exactly Q/abs(ΔT). They were incorrectly treated as independently reported CP in the prior audit. All nine Case 15 rows have now been reclassified as derived/non-independent; no source Q or temperature was changed. See [Case 15 primary-source review](../PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/PRIMARY-SOURCE-REVIEW.md).
+
+## Recalculated 180-row result
+
+| Classification | Rows |
+|---|---:|
+| Direct source CP/Q arithmetic checks | 128 |
+| Derived/non-independent (including Case 15 correction) | 51 |
+| Missing/other prerequisites | 1 |
+| Total | 180 |
+
+Direct-check result breakdown:
+- PASS_ROUNDING: 125
+- REVIEW_SMALL_MISMATCH: 2
+- FAIL_MAJOR_MISMATCH: 1
+
+Non-direct statuses:
+- NOT_INDEPENDENTLY_CHECKABLE: 27
+- NOT_INDEPENDENT_DERIVED_DUTY: 7
+- NOT_INDEPENDENT_DERIVED_Q: 17
+- NOT_CHECKABLE_SOURCE_CP_MISSING: 1
+
+The three source-table discrepancy records remain:
+- PINCHCO Case 23 C4: 0.1173629%.
+- PINCHCO Case 23 C8: 0.3800117%.
+- PINCHCO Case 23 C10: 13.0444246% (major discrepancy; retain source values and quarantine from validated results pending source clarification).
+
+Other previously documented cases remain unchanged:
+- Zawiya CDU 2022 C-1: approximately 11.63%; C-2: approximately 4.43%. These are formula-dependent source Q values and are classified non-independent.
+- Kaduna VDU 2021: eight Q values are formula-dependent on CP and endpoints; corrected source-column mapping uses unshifted endpoints and original CP. Maximum arithmetic residual remains approximately 0.3341%, not independent duty validation.
+
+## Primary-source verification coverage
+
+Publisher/source PDFs were directly inspected for PINCHCO Cases 8, 9, 10, 15, 20, 23, 24 and 25, and the 2022 Zawiya CDU and 2021 Kaduna VDU papers. The publisher tables confirm the Case 23/24/9/10/15/8/20/25 transcription scope; the Zawiya and Kaduna source papers confirm their reported source equations and table provenance.
+
+The remaining source groups in the 180-row register have not all been re-extracted line-by-line from their original PDFs in this pass. Some source binaries are linked but not mirrored, and two PINCHCO PDF endpoints (Cases 18 and 22) were not accessible through the current retrieval route. Consequently, this is a complete recalculation of the 180 archived audit rows and a targeted primary-source verification pass—not a claim that every one of the 180 rows has undergone fresh PDF transcription.
+
+## Scientific interpretation
+
+This audit is a source-table arithmetic and provenance screen. It is not independent validation against plant historian data, calorimetric measurements, or independently measured exchanger duties. Benchmark cases, published refinery tables, derived quantities and historian data must remain separate evidence classes.
