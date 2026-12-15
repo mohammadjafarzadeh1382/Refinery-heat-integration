@@ -1,0 +1,13 @@
+stream_id,stream_name,side,stage,source_temperature_C,target_temperature_C,enthalpy_change_MW,heat_capacity_flow_MW_per_K_derived,heat_capacity_flow_status,source_table
+H1,Tower top vapours,hot,process,101,40,40.77,0.66836,derived_from_enthalpy_deltaT,Table A3
+H2,Residue,hot,process,349,82,94.46,0.35378,derived_from_enthalpy_deltaT,Table A3
+H3,Top pump-around,hot,process,145,62,38.54,0.46434,derived_from_enthalpy_deltaT,Table A3
+H4,Kerosene,hot,process,167,40,3.88,0.03055,derived_from_enthalpy_deltaT,Table A3
+H5,Heavy gas oil pump-around,hot,process,320,221,13.19,0.13323,derived_from_enthalpy_deltaT,Table A3
+H6,Heavy gas oil,hot,process,305,60,8.68,0.03543,derived_from_enthalpy_deltaT,Table A3
+H7,Light gas oil pump-around,hot,process,241,182,15.47,0.26220,derived_from_enthalpy_deltaT,Table A3
+H8,Light gas oil,hot,process,226,60,21.24,0.12810,derived_from_enthalpy_deltaT,Table A3
+C1-HEN1,Crude oil feed,cold,HEN1,27,128,58.60,0.57921,derived_from_enthalpy_deltaT,Table A3
+C1-HEN2,Crude oil feed,cold,HEN2,123,226,75.07,0.72883,derived_from_enthalpy_deltaT,Table A3
+C1-HEN3,Crude oil feed after flash drum,cold,HEN3,226,265,26.94,0.69077,derived_from_enthalpy_deltaT,Table A3
+C1-Furnace,Crude oil feed,cold,fired_furnace,265,365,93.06,0.93060,derived_from_enthalpy_deltaT,Table A3
