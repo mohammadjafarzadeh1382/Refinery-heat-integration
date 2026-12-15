@@ -34,3 +34,7 @@ This file is the current evidence-based status of the eight requested acquisitio
 3. Keep measured, estimated, calculated, reconciled, imputed and simulated values in separate provenance fields.
 4. Require the data dictionary, source units, sensor IDs, timestamp basis and quality flags before normalizing time-series data.
 5. Run independent stream energy balances and unit checks before adding rows to datasets/normalized/core-streams-canonical-v1.csv.
+
+
+## Property-field completeness
+A field-by-field source matrix is archived at datasets/normalized/THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv. It records source-reported, derived, partial, aggregate-only and unavailable fields without filling gaps with assumed values.
