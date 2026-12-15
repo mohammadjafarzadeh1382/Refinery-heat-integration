@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: acquire-public-source-binaries
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   acquire:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,6 +26,14 @@ jobs:
           persist-credentials: true
       - name: Download and verify publicly linked source files
         run: python3 scripts/acquire_public_source_binaries.py
+      - name: Preserve downloaded files as a workflow artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: refinery-public-source-binaries
+          path: datasets/raw-public-binaries/
+          if-no-files-found: warn
+          retention-days: 90
       - name: Commit only successfully verified original files
         env:
           GH_TOKEN: ${{ github.token }}
