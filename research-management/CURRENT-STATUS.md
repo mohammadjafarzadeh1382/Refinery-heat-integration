@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | فایل‌های کنترل ایجاد شده و README پیوند داده شده؛ تطبیق رجیسترها باقی است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | دیتاست 10SP1 بسته شد؛ inventory و QA سایر دیتاست‌ها همچنان انجام نشده است |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | 10SP1 بسته شد؛ Aramco Yanbu برای aggregate case-study بسته شد؛ inventory و QA باقی دیتاست‌ها ادامه دارد |
 | 2 | مرور نظام‌مند ادبیات | NOT_STARTED | منابع پراکنده موجود؛ پروتکل نظام‌مند لازم است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -109,4 +109,24 @@
 
 ### وضعیت کلی پژوهش
 بسته‌شدن 10SP1 به معنی تکمیل Phase 1 یا کل inventory مخزن نیست. Phase 0 همچنان به تطبیق رجیسترها و ثبت baseline/مسئولیت‌ها نیاز دارد و Phase 1 همچنان برای سایر دیتاست‌ها، lineage، normalization و QA باز است. از این تاریخ می‌توان ممیزی دیتاست بعدی را بدون بازگشت به پرونده 10SP1 آغاز کرد.
+
+## بسته‌شدن ممیزی دیتاست دوم — Aramco-Yanbu-VDU-B1001-2022 — 2026-12-16
+
+**وضعیت: CLOSED FOR AGGREGATE CASE-STUDY USE.** این پرونده از نظر منابع عمومی در دسترس، رونویسی، کنترل‌های حسابی و مستندسازی تکمیل شده است؛ اما stream-level HEN benchmark نیست.
+
+### خروجی‌های تثبیت‌شده
+- تطبیق دو مقاله مکمل OGJ مورخ 3 January و 7 February 2022 به‌عنوان یک مطالعه/یک VDU.
+- 23 شاخص تجمیعی در `datasets/Aramco-Yanbu-VDU-B1001-2022/processed/aggregate-results.csv`.
+- 6 شاخص زمینه‌ای واحد در `processed/unit-context.csv`.
+- 43 مشاهده دمایی روایی در `processed/process-temperature-observations.csv`.
+- گزارش source review، QA، availability و reuse/licence.
+- validator: `validate_aramco_yanbu.py`.
+- CI: run `49673558658` موفق؛ commit آزموده‌شده `f9b7975dbbb0ea2e7cd90c5dc82261bb87669a37`؛ artifact `16941692840`.
+- QA: 57.3 = 35.8 + 21.5 Gcal/h؛ سهم‌ها 62.478%/37.522%؛ utility target delta برابر 2.03 Gcal/h برای هر دو سمت؛ MP+LP steam heat برابر 4.6 Gcal/h؛ 21 گروه endpoint دارای جهت دمای سازگار.
+
+### محدودیت حیاتی
+Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌صورت تصویر تعبیه شده و نسخه قابل دسترسی برای استخراج قابل اعتماد نیست. هیچ historian خام، دبی، duty یا Cp stream-level در مخزن موجود نیست. 43 مشاهده دمایی از روایت مقاله اول جایگزین Table 1 نیستند. درخواست نویسندگان در `requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md` فقط draft است و ارسال نشده.
+
+### نتیجه مدیریتی
+از پرونده فعلی می‌توان برای case-study تجمیعی، مقایسه اهداف published و زمینه صنعتی استفاده کرد؛ برای بازتولید composite curves، heat cascade، pinch یا HEN optimization عددی استفاده نشود. دریافت Table 1 در آینده یک مرحله توسعه جدید برای همین dataset ID خواهد بود. این محدودیت external data-access است و مانع شروع ممیزی پوشه الفبایی بعدی نیست.
 
