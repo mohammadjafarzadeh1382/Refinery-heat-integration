@@ -105,3 +105,17 @@ The canonical table includes 19 HCU stream records transcribed from Table 9.1 of
 - Pressure, mass flow, composition, phase details and exchanger matches are not supplied in these two appendix tables and remain blank/unspecified in the canonical table.
 - The separate 32-row temperature-measurement table is preserved as measurement-level data; it is not expanded into additional independent process streams.
 - This is a numeric transcription and standardization, not independent field validation or a complete Preem refinery dataset.
+
+
+## 8. Nynas refinery 2011 transcription — source-specific QA boundary
+
+The canonical table includes the 22 stream segments from Gunnarsson and Magnusson (2011), Table 5, for the Nynas distillation section. The source describes PI ProcessBook data supplemented by energy/mass balances, simulations and site measurements; average process data cover May–August 2010 and the common operating mode 160/220. It explicitly states that some stream data were assumed when no measurement was available or the measurement range was too wide. No row-level measured/estimated flags are available.
+
+Source-specific exceptions:
+- Streams 5A/5B/5C represent a condensing stream modelled using Aspen HYSYS. The 5B segment is the condensation interval; do not apply a simple sensible CP·ΔT check to 5B.
+- Streams 10A/10B/10C and 11A/11B/11C represent steam streams condensed between ejectors. The 10B and 11B segments are the condensation intervals; exclude them from sensible CP·ΔT checks. Adjacent A/C segments are simulation-based.
+- Stream 8 is multi-component condensing; the thesis says its specific heating value was solved through an energy balance over the stream. Treat its CP as source-derived, not independent.
+- Stream 9 is labelled Cold in Table 5, but Figure 14 depicts stream 9 in red/hot; its temperature falls from 110 to 45 °C and its source duty is negative. The canonical role is provisionally hot, but the original table's Cold label is preserved in the raw transcription and the discrepancy requires source clarification.
+- The canonical heat-capacity-flow field is calculated as published mass flow × published specific heat. It is not a directly reported CP measurement. The separate `Nynas-refinery-2011/streams/duty-reconciliation.csv` is a table-consistency screen only; it is not proof of independent measurement validation.
+
+Do not revise source values to force the energy balance. Keep raw Table 5 values, derived CP and reconciliation results separate.
