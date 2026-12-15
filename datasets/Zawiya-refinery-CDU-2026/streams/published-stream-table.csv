@@ -1,0 +1,10 @@
+stream_id,stream_type,supply_temperature_C,target_temperature_C,heat_capacity_flow_kW_per_K,enthalpy_change_magnitude_kW,source_table
+H-1,Hot,319,80,68.711,16421.929,"Table 1, printed pp.157–158"
+H-2,Hot,298,47,27.347,6864.097,"Table 1, printed pp.157–158"
+H-3,Hot,261,192,95.13,6563.97,"Table 1, printed pp.157–158"
+H-4,Hot,231,47,34.421,6333.464,"Table 1, printed pp.157–158"
+H-5,Hot,173,34,41.29,5739.31,"Table 1, printed pp.157–158"
+H-6,Hot,126,53,229.595,16760.435,"Table 1, printed pp.157–158"
+C-1,Cold,20,116,201.126,19308.09,"Table 1, printed pp.157–158"
+C-2,Cold,116,332,238.563,51529.6,"Table 1, printed pp.157–158"
+C-3,Cold,80,99,22.097,419.843,"Table 1, printed pp.157–158"
