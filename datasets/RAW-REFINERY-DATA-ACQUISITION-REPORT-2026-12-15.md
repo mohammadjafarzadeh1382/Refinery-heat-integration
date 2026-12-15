@@ -130,3 +130,12 @@ A second route was identified in the OMB.report mirror of the 2011 ICR:
 This is an exact attachment lead, not a verified copy of EPA's final five-tab compiled dataset. It has not been added to the binary archive, and it is not marked downloaded. The next verification step is to obtain a direct copy from EPA or retrieve the XLS and confirm its sheet names, facility IDs, row count and whether it is the public compiled raw-data workbook rather than a template or another supporting table.
 
 The Component 3 feed-chemistry workbook, even when obtained, is refinery-derived characterization data, not a hot/cold HEN stream table. The Component 4 summary spreadsheets likewise concern source testing/emissions, not full stream enthalpy balances.
+
+
+## Energy-balance audit correction and status — 16 December 2026
+
+The normalized stream audit has been reviewed and the Kaduna VDU (2021) reconciliation corrected. The prior QA mapping accidentally used shifted temperatures (for DeltaTmin targeting) in fields intended for source CP/enthalpy. The corrected calculations use the original Table 1 CP and unshifted supply/target temperatures. All eight duties remain formula-derived/non-independent; corrected arithmetic differences are below 0.34%. See `datasets/normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md`.
+
+The 180-row audit summary currently contains 137 direct arithmetic-check rows, 42 derived/non-independent rows and one row with missing/other prerequisites. This is a source-table consistency inventory, not independent historian validation. PINCHCO Case 23 C10 and Zawiya CDU 2022 C-1/C-2 remain unresolved source-table discrepancies.
+
+**EU28 superseding acquisition note:** the earlier 15 December status paragraph stating that the XLSX was not downloaded is superseded by the verified recovery recorded in `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx` (83,341 bytes; SHA-256 verified; CC BY 4.0). The workbook contains aggregate reboiler/condenser information, not a complete refinery stream table.
