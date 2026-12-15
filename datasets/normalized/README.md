@@ -2,7 +2,7 @@
 
 ## Files
 
-The canonical v1 file contains **190 normalized stream/segment records from 16 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
+The canonical v1 file contains **199 normalized stream/segment records from 17 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
 - `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
@@ -52,3 +52,13 @@ The canonical table now includes 22 rows from the Nynas distillation-section Tab
 - Streams 5A/5C and 10A/10C and 11A/11C are model/simulation-based pre-/post-condensation segments.
 - Stream 9 is normalized provisionally as hot based on Figure 14, its falling temperature and negative duty, while Table 5 labels it Cold. The original Table 5 label remains unchanged in the source transcription.
 - The thesis uses average data from May–August 2010 (operating mode 160/220) and states that some stream data were assumed or simulation-derived; row-level measurement/estimate flags are not available. The associated mCpΔT screen must therefore not be described as independent historian-data validation.
+
+
+## Zawiya CDU 2026 — second published stream-data version
+
+The nine Table 1 streams from the September 2026 Zawiya atmospheric-distillation paper are included in the canonical table as `ZAWIYA_CDU_2026_SUPERSTRUCTURE`. The source table remains separately preserved under `../Zawiya-refinery-CDU-2026/`.
+
+- Six source-hot rows are assigned negative signed duty and three source-cold rows positive signed duty solely to follow the canonical sign convention; original absolute enthalpy changes and source types remain intact in the source CSV.
+- CP and enthalpy changes are both reported in Table 1. All nine `CP·|ΔT|` arithmetic checks pass at printed precision; C-1 and C-2 differ by 0.006 and 0.008 kW, respectively, and the authors attribute these to rounding.
+- The article identifies this as the same Zawiya CDU studied by Rahouma et al. (2022); it reports a 374.4 kW difference in hot-utility target versus the earlier data version. Treat this as a second published version of the same unit, not an independent refinery/site. Do not merge the two source datasets until their stream definitions and balances are crosswalked.
+- The source data are published case-study values, not a historian export or an independent raw instrument campaign.
