@@ -116,8 +116,46 @@ def main():
     close(float(utility_by_id["Fired Heater"][0]["marginal_cost_CAD_per_MW_year"]), 178000, 1e-12, "Furnace marginal cost")
     close(float(utility_by_id["17 barg Steam Generation"][0]["marginal_cost_CAD_per_MW_year"]), -157000, 1e-12, "Steam-generation marginal cost")
 
+    _, target_summary = read_rows(PROCESSED / "target-summary.csv")
+    require(len(target_summary) == 6, "Expected six Table 4 target-summary rows")
+    target_summary_map = {r["target_id"]: r for r in target_summary}
+    expected_summary = {
+        "HOT_TOTAL": ("20.3","11.1","9.2",""),
+        "COLD_TOTAL": ("65.9","56.7","9.2",""),
+        "FURNACE": ("20.3","11.1","9.2","1641000"),
+        "STEAM": ("18.4","18.4","0.0","0"),
+        "AIR": ("20.0","32.0","-12.0","0"),
+        "COOLING_WATER": ("27.5","6.3","21.3","0"),
+    }
+    for key, expected in expected_summary.items():
+        row = target_summary_map[key]
+        actual_values = (row["existing_duty_MW"],row["target_duty_MW"],row["source_scope_MW"],row["savings_CAD_per_year"])
+        require(actual_values == expected, f"Table 4 target summary mismatch for {key}")
+
     _, cross = read_rows(PROCESSED / "cross-pinch-summary.csv")
     require(len(cross) == 15, "Expected 15 Table 5 equipment rows")
+    expected_cross = {
+        "E1A":("Mixed Feed Preheater A","Bottom Pumparound","Hot Feed","","",""),
+        "E1B":("Mixed Feed Preheater B","Bottom Pumparound","Tank Feed","","0.66",""),
+        "H1":("Feed Heater","Fired Heater","Mixed Feed","9.2","",""),
+        "E2":("17 barg Steam Generator","Bottom Pumparound","17 barg Steam Generator","","0.04",""),
+        "E3":("Slurry Product Cooler","Slurry Product","Air","","1.5",""),
+        "E4":("Heavy Cycle Oil Cooler","Heavy Cycle Oil","Cooling Water","","0.57","1.2"),
+        "E5":("Tank Feed Preheater 1","Light Cycle Oil","Tank Feed","","0.76",""),
+        "E6":("Light Cycle Oil Cooler","Light Cycle Oil","Cooling Feed","","","1.0"),
+        "E7":("Tank Feed Preheater 2","Mid Pumparound","Tank Feed","","4.0",""),
+        "E8":("Boiler Feed Water Preheater 1","Mid Pumparound","Boiler Feed Water","","0.78",""),
+        "E9":("Mid Pumparound Cooler","Mid Pumparound","Cooling Water","","0.91","5.8"),
+        "E10":("Boiler Feed Water Preheater 2","Top Pumparound","Boiler Feed Water","","",""),
+        "E11":("Top Pumparound Cooler","Top Pumparound","Cooling Water","","","12.9"),
+        "E12":("Tower Overhead Cooler 1","Tower Overhead","Air","","",""),
+        "E13":("Tower Overhead Cooler 2","Tower Overhead","Cooling Water","","","0.46"),
+    }
+    require({r["equipment_id"] for r in cross} == set(expected_cross), "Table 5 equipment ID inventory mismatch")
+    for row in cross:
+        expected = expected_cross[row["equipment_id"]]
+        actual = (row["equipment_name"],row["hot_stream"],row["cold_stream"],row["process_pinch_MW"],row["steam_pinch_MW"],row["air_pinch_MW"])
+        require(actual == expected, f"Table 5 source transcription mismatch for {row['equipment_id']}")
     pinch_sums = {
         "process_pinch_MW": sum(num(r,"process_pinch_MW") for r in cross),
         "steam_pinch_MW": sum(num(r,"steam_pinch_MW") for r in cross),
@@ -146,6 +184,7 @@ def main():
     close(total_cold, 65.94, 1e-9, "Total cold utility sum")
     p2p = sum(float(r["duty_MW"]) for r in services if r["process_or_utility"] == "process_to_process")
     close(p2p, 28.83, 1e-9, "Process-to-process duty sum")
+    close(sum(float(r["duty_MW"]) for r in services), 115.11, 1e-9, "All Table 1 service duty sum")
     close(float(services[0]["duty_MW"])+float(services[1]["duty_MW"]), 22.74, 1e-9, "Split-feed E1A plus E1B")
 
     _, scope_audit = read_rows(VALIDATION / "target-scope-audit.csv")
@@ -167,6 +206,12 @@ def main():
     close(float(projects["PROJECT_1"]["annual_saving_CAD"])+float(projects["PROJECT_2"]["annual_saving_CAD"]), 1077000, 1e-9,
           "Project annual saving sum")
 
+    _, savings = read_rows(VALIDATION / "energy-savings-reproduction.csv")
+    savings_map = {r["check_id"]: r for r in savings}
+    close(float(savings_map["ANNUAL_FUEL_SAVING"]["calculated_CAD_per_year"]), 1636517.65, 0.01, "Annual fuel-saving reproduction")
+    close(float(savings_map["ANNUAL_COST_RATE"]["calculated_CAD_per_year"]), 1637600.0, 0.01, "Annual utility-cost reproduction")
+    close(float(savings_map["ON_STREAM_HOURS"]["calculated_CAD_per_year"]), 8409.6, 1e-9, "Annual on-stream hour reproduction")
+
     _, conflicts = read_rows(VALIDATION / "source-label-conflicts.csv")
     require({r["conflict_id"] for r in conflicts} == {"LABEL-01","LABEL-02","LABEL-03"},
             "Source-label conflict register incomplete")
@@ -179,7 +224,8 @@ def main():
 
     print("PASS: all 15 Table 1 equipment-service rows exactly match the archived source-reviewed rows")
     print("PASS: operating/economic inputs, Table 2 utility segments and Table 3 DeltaTmin assumptions")
-    print("PASS: all Table 4 utility targets and Table 5 cross-pinch source rows")
+    print("PASS: all Table 4 utility targets and all 15 Table 5 cross-pinch source rows")
+    print("PASS: target summary and archived annual-savings/on-stream calculations")
     print(f"PASS: Table 1 utility aggregation and process-match checks; total cold utility = {total_cold:.2f} MW")
     print(f"PASS: process-to-process duties = {p2p:.2f} MW; split-feed E1A+E1B = 22.74 MW")
     print("PASS: Table 4 target-scope and Table 5 cross-pinch audit files agree with deterministic calculations")
