@@ -1,0 +1,12 @@
+record_id,stream_id,stream_class,supply_temperature_C,target_temperature_C,heat_duty_kW,U_times_f_kW_per_m2_K,derived_mCp_kW_per_K,mCp_status,source_location
+10SP1-H1,H1,hot_process,160,93,588.93,1.704,8.79,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-H2,H2,hot_process,249,138,1171.05,1.704,10.55,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-H3,H3,hot_process,271,149,1532.32,1.704,12.56,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-H4,H4,hot_process,227,66,2377.97,1.704,14.77,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-H5,H5,hot_process,199,66,2358.09,1.704,17.73,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-C1,C1,cold_process,82,177,1641.60,1.704,17.28,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-C2,C2,cold_process,93,205,1556.80,1.704,13.90,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-C3,C3,cold_process,38,221,1544.52,1.704,8.44,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-C4,C4,cold_process,60,160,762.00,1.704,7.62,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-C5,C5,cold_process,116,222,644.48,1.704,6.08,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1"
+10SP1-CU1,CU1,cold_utility,38,82,1878.96,1.704,42.7036363636,derived_from_Q_over_abs_deltaT,"Declercq Case 17 Table 17.1, PDF page 1; cooling utility"
