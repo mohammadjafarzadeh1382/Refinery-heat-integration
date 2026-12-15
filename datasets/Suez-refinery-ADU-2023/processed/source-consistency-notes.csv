@@ -1,0 +1,12 @@
+source_section,metric,value,unit,interpretation
+Table_3,mode1_base_hot_utility,23.94,MW,Table 3
+Table_3,mode1_base_cold_utility,25.816,MW,Table 3
+Section_3_1_mode1_existing_cold_load,mode1_existing_cold_utility,26.09,MW,Prose sums water and air coolers; differs from Table 3 total by 0.274 MW
+Conclusion_mode1,mode1_cold_energy_target,22.86,MW,Conclusion
+Table_3,mode1_graphical_cold_utility,22.80,MW,Table 3
+Table_4,mode2_base_hot_utility,28.24,MW,Table 4
+Conclusion_mode2,mode2_existing_hot_utility,28.28,MW,Conclusion; 0.04 MW higher than Table 4
+Table_4,mode2_graphical_without_HP_steam_hot_utility,22.2743,MW,Table 4
+Section_3_2_3_2,mode2_graphical_hot_utility,22.937,MW,Prose; differs from Table 4 by 0.6627 MW
+Table_4,mode2_graphical_without_HP_steam_cold_utility,24.412,MW,Table 4
+Conclusion_mode2,mode2_cold_energy_target,24.35,MW,Conclusion; differs from Table 4 by 0.062 MW
