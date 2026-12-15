@@ -53,3 +53,9 @@ When third-party data arrives:
 
 ## Bottom line
 The repository now contains additional checked public EPA aggregate data and a more precise Rijeka intake specification. The full requested acquisition is **not complete**: the largest missing items are private/permission-gated refinery source datasets and source binaries that could not be transferred in this environment.
+
+## Additional EPA docket indexing
+The official EPA landing page was rechecked and direct docket identifiers were captured for the linked public component documents. The new `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv` records 19 artifact rows: Component 1 memo 0074, Component 2 data-quality memo 0076, Component 3 memo 0078, eight Component 4 unit reports 0079–0086, the 56.75 MB Component 1 ACCDB, Component 2 ZIP/ACCDB/HEM/map binaries, Component 3 workbook, and raw submission docket items 0064–0069. Binary status remains explicitly `not_mirrored` where no original file was deposited.
+
+## Transfer limitations tested
+Direct binary retrieval was attempted for the EPA Component 3 memorandum PDF and the Swedish refinery 2020 article PDF, but both transfers failed in this runtime. The Zenodo mini-plant ZIP is publicly listed (3.6 MB, CC BY 4.0, MD5 `9d57e894374486e130ff9885cd741f7e`) but the file transfer also failed. These files remain source-linked, not archived binaries. The mini-plant is laboratory distillation data and not a refinery data substitute.
