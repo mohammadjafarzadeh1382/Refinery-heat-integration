@@ -53,7 +53,7 @@
 - تکمیل 23 aggregate metrics؛ افزودن 6 unit-context rows و 43 narrative temperature observations به‌صورت source-reported.
 - ثبت کنترل‌های داخلی: base heating split 35.8 + 21.5 = 57.3 Gcal/h؛ سهم‌ها 62.478%/37.522%؛ utility target deltaها هرکدام 2.03 Gcal/h؛ MP + LP steam heat = 4.6 Gcal/h.
 - افزودن SOURCE-REVIEW.md، QA-REPORT.md، REUSE-AND-LICENCE-REVIEW.md، DATA-AVAILABILITY.txt به‌روزشده و validator `validate_aramco_yanbu.py`.
-- افزودن CI اختصاصی `.github/workflows/validate-aramco-yanbu.yml`; run `49673558658` موفق روی commit `f9b7975dbbb0ea2e7cd90c5dc82261bb87669a37`؛ artifact `16941692840`.
+- افزودن CI اختصاصی `.github/workflows/validate-aramco-yanbu.yml`; run `49673709574` موفق روی commit `daaff2c8d21fc0dd4a3c000047e5aa2bb0670242`؛ artifact `16941403500`.
 - آماده‌سازی request draft شماره 08 برای Table 1/stream data؛ وضعیت DRAFT / NOT SENT.
 - ثبت disposition: CLOSED_FOR_AGGREGATE_CASE_STUDY_USE؛ Table 1 و historian در دسترس نیستند، بنابراین stream-level Pinch/HEN reproduction مسدود است.
 - به‌روزرسانی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DATA-REQUEST-REGISTER، DECISION-LOG، MASTER-CHECKLIST و CURRENT-STATUS.
