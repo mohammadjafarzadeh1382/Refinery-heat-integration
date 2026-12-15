@@ -1,0 +1,17 @@
+unit_code,unit_name_as_reported,relationship_or_note,source
+ARU,Amine recovery,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+SRU,Sulphur recovery,Includes TGTU according to Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+TGTU,Tall Gas Treatment Unit,Shown as included within SRU in Figure 2 legend; not counted as an independent process unit in this extract,Svensson et al. 2020 Figure 2 legend
+CDU,Crude distillation,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+VDU,Vacuum distillation,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+ISO,Isomerization,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+MEROX,Mercaptan oxidation,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+CRU,Catalytic cracking reforming,Description reproduced from Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+NHTU,Naphtha hydrotreating,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+SS,Synsat,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+MHC,Mild hydro cracker,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+VBU,Visbreaker,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+FCC,Fluid catalytic cracker,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+POLY,Polymerisation,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+ICR,Hydrocracking,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
+HPU,Hydrogen production,Process-unit abbreviation shown in Figure 2 legend,Svensson et al. 2020 Figure 2 legend
