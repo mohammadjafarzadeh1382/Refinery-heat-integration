@@ -90,3 +90,13 @@ A second published version of the Zawiya Unit 10 atmospheric-distillation stream
 The paper identifies this as the same CDU studied by Rahouma et al. (2022), and reports a 374.4 kW difference in hot-utility target from that earlier version. This has been preserved as a second published data version, not counted as an independent refinery or independent operating campaign. The canonical table is now 199 rows from 17 selected source files. The source folder explicitly identifies the lack of historian data, row-level measurement flags and full exchanger design/economic details.
 
 Repository path: `datasets/Zawiya-refinery-CDU-2026/`.
+
+
+## Additional public stream records now archived
+
+Two further source tables have been added to the repository:
+
+1. **Zawiya CDU (2026):** 9 streams, 6 hot and 3 cold, with source temperatures, CP and enthalpy changes. All nine source-table arithmetic checks pass. This is a second published version of the same Unit 10 CDU studied by Rahouma et al. (2022), not a new independent refinery.
+2. **Shiraz Oil Refinery (2016):** 7 streams and 6 existing exchanger records. The authors state that Q was calculated from operating temperatures and flow data; the seven duties are marked source-derived and excluded from independent duty-validation counts.
+
+The canonical table has therefore expanded from 190 to **206 rows across 18 selected source files**. Raw published tables, network/exchanger schedule data, and provenance-aware QA outputs are stored separately.
