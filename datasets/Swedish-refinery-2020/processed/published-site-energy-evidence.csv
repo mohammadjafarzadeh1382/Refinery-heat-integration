@@ -1,0 +1,14 @@
+metric,value,unit,scope,source_year,source_location,interpretation
+process_units,16,count,whole refinery,2008,Figure 2 / Section 2.2,Process units in seven geographical areas
+process_areas,7,count,whole refinery,2008,Figure 2 / Section 2.2,Areas separated by service roads
+cold_stream_count,90,count,whole refinery,2008,Section 2.2,Published inventory count; individual rows unavailable
+hot_stream_count,122,count,whole refinery,2008,Section 2.2,Published inventory count; individual rows unavailable
+total_stream_count,212,count,whole refinery,2008,Section 2.2,90 cold plus 122 hot
+cold_stream_total_heat_demand,1226,MW,whole refinery,2008,Section 2.2,Aggregate heat demand across cold streams
+hot_stream_total_cooling_demand,1372,MW,whole refinery,2008,Section 2.2,Aggregate cooling demand across hot streams
+process_furnace_heat,409,MW,whole refinery,2008,Section 2.2,Heat supplied to process streams by furnaces
+process_steam_heat,167,MW,whole refinery,2008,Section 2.2,Heat delivered to process by steam network
+direct_process_heat_recovery,650,MW,whole refinery,2008,Section 2.2,Derived in article as 817 MW less 167 MW; article-reported aggregate
+process_heat_supplied_by_recovery_and_steam,817,MW,whole refinery,2008,Section 2.2,1226 MW cold-stream heat demand less 409 MW furnace heat
+high_pressure_boiler_steam,25,MW,whole refinery,2008,Section 2.2,Additional HP steam produced in utility boilers
+current_total_hot_utility,434,MW,whole refinery,2008,Section 2.2,409 MW furnace heat plus 25 MW HP boiler steam
