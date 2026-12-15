@@ -5,7 +5,7 @@ Updated 15 December 2026.
 ## Successfully committed to GitHub
 
 ### New acquisition and quality-control work
-- Canonical unit-normalized table committed at `datasets/normalized/core-streams-canonical-v1.csv` (149 normalized stream/segment records from 14 selected source files).
+- Canonical unit-normalized table committed at `datasets/normalized/core-streams-canonical-v1.csv` (168 normalized stream/segment records from 15 selected source files, including 19 Preem HCU appendix stream records; HCU CP is explicitly derived and not treated as an independent measurement).
 - Row-level provenance-aware audit committed at `datasets/normalized/stream-energy-balance-audit-detail.csv`; summary v2 at `datasets/normalized/stream-energy-balance-audit-summary-v2.csv`.
 - System-boundary reconciliation committed for Azzawiya and the 6H1C crude-feed case at `datasets/normalized/system-boundary-reconciliation.csv`.
 - Data dictionary and conversion/validation rules committed in `datasets/normalized/unit-normalization-and-validation.md`; reproducible Python checker at `datasets/normalized/validate_normalized_streams.py`.
