@@ -110,3 +110,11 @@ Do not synthesize missing raw records from summary statistics, graphs or incompl
 - This EPA subset contains feed-level HHV, density, API gravity and trace-element analysis with detection-limit qualifiers. It does not provide complete process-stream Cp(T), pressure, enthalpy, flow or HEN connectivity.
 - Direct binary transfers for public PDF/XLSX/ACCDB/ZIP files were attempted from the session environment but the file-transfer path failed. The source URLs remain documented; no binary has been falsely marked as downloaded.
 - A consolidated eight-item status, including all author/plant-owner access blockers, is in datasets/ACQUISITION-STATUS-2026-12-15.md.
+
+## Additional public-source deposits (15 December 2026)
+- EPA Component 3 Tables V-1, V-2 and V-3 were transcribed from the official 30 March 2012 memorandum into three separate CSVs under `datasets/EPA-2011-Refinery-ICR/processed/`. Their units, weighting basis, count denominators, and data-quality limitations are documented in `COMPONENT-3-PUBLIC-AGGREGATES.md`.
+- The nine example facility-average rows from paired Tables IV-1A/IV-1B were checked against the published PDF. They remain a selected nine-row extract, not a complete reproduction of the Component 3 workbook.
+- A six-variable dictionary and a detailed raw-data intake/validation specification were added for the Rijeka study. Neither supplies or reconstructs the missing 61,170-observation series.
+- A structure/count/grouping validator was added for EPA Component 3 CSVs.
+
+These deposits improve public-source coverage but **do not close** the outstanding acquisition items. The 61,170-row Rijeka historian data, 1,240-day refinery series, full Preem workbook, Swedish 212-stream table and Suez detailed stream table remain unavailable without author/owner approval. Original primary binary files remain unmirrored.
