@@ -23,9 +23,10 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 | Suez 2023 | Atmospheric crude distillation unit, Egypt | Tables 3/4 aggregate utilities, savings, costs and payback for two operation modes | Real refinery case; detailed stream table S1 is confidential/unavailable |
 | Aramco/Luberef Yanbu 2022 | Vacuum distillation unit B-1001 | Published aggregate targets and retrofit economics | Stream table is image-only and not yet reliably transcribed |
 | Swedish refinery 2020 | 16 units / 7 process areas | Site totals and utility-target scenarios; paper reports 212 streams | Site-wide energy targeting; individual 212-stream table not archived |
+| Preem LYR 2013 | Whole refinery | Full-site stream inventory described; per-unit worksheets and calculation backgrounds held by CIT | Highest-priority request for detailed multi-unit refinery stream data |
 | Classic 6H1C preheat train | Literature case reproduced in 2022 | Stream CP, exchanger duties/areas, utility loads | Useful reproducible benchmark; not counted as a new independent plant |
 
-The 2020/2022 fouling studies add published engineering and model information. Their row-level 1,240-day measurement series is not publicly provided. The 2025 fouling study reports 61,170 observations but the raw series is available on request only.
+The 2020/2022 fouling studies add published engineering and model information. Their row-level 1,240-day measurement series is not publicly provided. The 2025 fouling study reports 61,170 observations but the raw series is available on request only. The official EPA 2011 refinery ICR provides non-CBI multi-refinery files, but it is not a guaranteed stream-level HEN dataset. A public TUM continuous-distillation mini-plant time-series archive is registered for supplementary time-series pipeline testing; it is not refinery/fouling data and its ZIP binary has not yet been mirrored.
 
 ## Algorithmic benchmark archives
 
@@ -41,6 +42,9 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - `datasets/refinery-preheat-train-2020/`: 9 exchanger sections, geometry, deposition/removal parameters, cleaning durations/costs and economics.
 - `datasets/refinery-preheat-train-dynamic-model-2022/`: bibliographic and licensing record for the complementary dynamic fouling paper. Publisher provides original CSV exports for Tables 3 and 4; they were not mirrored because the paper is CC BY-NC-ND 4.0. The 1,240-day raw series is not publicly downloadable.
 - `datasets/refinery-fouling-2025/`: six published variable summaries, each based on 61,170 observations, plus crude properties and exchanger geometry. Raw observations are available from the authors on request.
+- `datasets/Preem-LYR-2013/`: full-refinery PFD/process-computer stream extraction is described in the report; the workbook is held by CIT and needs permission.
+- `datasets/EPA-2011-Refinery-ICR/`: public non-CBI Component 1–4 source register and facility-docket acquisition route; not a stream-HEN table.
+- `datasets/continuous-distillation-miniplant-2025/`: open 30-second laboratory distillation time series on Zenodo (28 experiments, 630 hours); not a refinery or fouling dataset; ZIP not mirrored due download DNS failure.
 - `datasets/Swedish-refinery-2020/`: 212 streams reported; site-level energy data and Table 1 targets stored, detailed rows unavailable.
 - `datasets/synthetic-refinery-data/OIL-019-XpertSystems/`: provenance only; explicitly synthetic, with material limitations. Not industrial validation evidence.
 - `datasets/EU28-industrial-waste-heat-2020/` and `datasets/IndustryHeat-EU-2026/`: sector-level data provenance. Original binaries were not transferred in this acquisition.
@@ -66,6 +70,9 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - [PINCHCO benchmark index](datasets/PINCHCO-Benchmarks/README.md)
 - [OpenHENS archive](datasets/OpenHENS-benchmarks/README.md)
 - [Minimum-matches archive](datasets/min-matches-benchmarks/README.md)
+- [Canonical normalized stream data](datasets/normalized/core-streams-canonical-v1.csv)
+- [Row-level independent balance audit](datasets/normalized/stream-energy-balance-audit-detail.csv)
+- [Data acquisition requests](requests/README.md)
 
 ## Licence
 There is no blanket licence for all third-party content. Each source retains its own licence and restrictions. Some sources permit CC BY reuse, some CC BY-NC or non-commercial reproduction only, some prohibit derivatives, and some provide no explicit data licence. Review the per-dataset licence/provenance notes before redistribution or commercial use.
