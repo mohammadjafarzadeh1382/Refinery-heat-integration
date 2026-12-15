@@ -133,3 +133,15 @@ The public-binary acquisition workflow has completed a download/verification pas
 The verified archive is 88,709,758 bytes and its manifest records SHA-256 for each downloaded source. The workflow's first repository push hit a stale-branch race because a separate documentation commit advanced `main` during the download. The next workflow run is configured to rebase and retry before pushing; until that succeeds, the above files are preserved as a workflow artifact rather than represented as already committed in the repository.
 
 Not downloaded in this attempt: EPA docket PDFs (403 from downloads.regulations.gov), the Rijeka PDF via PMC endpoint (returned an HTML response; a direct MDPI PDF URL is now configured for retry), the 2022 Taylor & Francis PDF (403; a cleaner open-access direct URL is configured for retry), and the 2020 Imperial thesis (first guessed API URL returned 404; the correct Spiral bitstream URL is now configured for retry). The full EPA Component 2 ACCDB files exceed the GitHub 99 MB single-file threshold and were intentionally not included.
+
+## Final verified binary mirror — 15 December 2026
+The public source-binary archive has now been pushed to `main` and independently verified from the repository tree:
+- 22 original binary files, 163,089,033 bytes.
+- 15 EPA files: four public data packages and eleven docket memorandum PDFs (Component 1 0074, Component 2 0076, Component 3 0078, and Component 4 unit memos 0079–0086).
+- Six refinery research PDFs: Preem 2013 report, Preem HCU 2015 thesis, Swedish refinery 2020 article, refinery fouling 2020 article, Rijeka 2025 article and Suez ADU 2023 article.
+- One ancillary TUM continuous-distillation laboratory ZIP.
+- Manifest: 24 attempts, 22 downloaded and two failed. All successful entries have source URL, byte count, SHA-256 and HTTP status.
+- The full-size 569.78 MB and 220.07 MB EPA Component 2 ACCDB files are excluded due the repository's per-file limit. EPA Component 3 Excel and separate Component 4 source-test summary spreadsheets remain missing.
+- The 2020 Imperial PhD thesis binary (HTTP 530/rate limit) and 2022 Taylor & Francis PDF (HTTP 403) are not archived; their public pages remain referenced in the source index.
+
+This corrects the older transfer-status paragraphs above: the 22 verified binaries are committed, not merely held as workflow artifacts.
