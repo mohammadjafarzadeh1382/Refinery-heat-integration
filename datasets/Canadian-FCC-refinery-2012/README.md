@@ -45,3 +45,7 @@ The source tables were checked as rendered page images and are now archived sepa
 The validation folder contains utility duty aggregation, target-scope, cross-pinch and annual-savings recalculations, plus an explicit source-label-conflict register. Source values are not silently changed. The validator and path-triggered GitHub Actions workflow are validate_canadian_fcc.py and .github/workflows/validate-canadian-fcc.yml.
 
 The case is accepted for published industrial FCC case-study comparisons and cross-pinch reference only. Because the source does not provide mCp, flow/property basis or raw Historian data, it is not a full independently reproducible Pinch benchmark and cannot validate fouling or time-dependent operation.
+
+
+## Verified CI execution
+GitHub Actions validation completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183. Tested commit: 1524373066f5e9de0e7d451c43875927dc08292f. Archived QA log artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382 (ID 16944232382). The run validates transcription and internal reproducibility only; it does not change the dataset's no-Historian or no-independent-full-Pinch limitations.
