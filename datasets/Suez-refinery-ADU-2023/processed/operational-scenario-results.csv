@@ -1,0 +1,10 @@
+operational_mode,solution_type,hot_utility_MW,cold_utility_MW,crude_before_fired_heater_C,crude_before_reboiler_C,hot_energy_saving_percent,cold_energy_saving_percent,hot_utility_cost_saving_USD,cold_utility_cost_saving_USD,new_heat_exchanger_cost_USD,additional_area_cost_USD,repiping_resequencing_cost_USD,total_capital_cost_USD,operating_cost_saving_USD,payback_years,source
+Mode_1_without_naphtha_stabilizer,base_case,23.94,25.816,253,,,,,,,,,,,,"Table 3"
+Mode_1_without_naphtha_stabilizer,graphical_solution,20.71,22.8,266,,13.5,12.3,185257.48,239095.25,98316.66,175196.02,35000,337989.83,424718.85,0.8,"Table 3"
+Mode_1_without_naphtha_stabilizer,Aspen_HYSYS_base_case,23.6,23.15,253,,,,,,,,,,,,"Table 3"
+Mode_1_without_naphtha_stabilizer,Aspen_HYSYS_solution_1,20.8,20.3,268.9,,13.1,12.3,179657.28,248280.01,75482.2754,340188.16,0,455386.07,423453.07,1.08,"Table 3"
+Mode_2_with_naphtha_stabilizer,base_case,28.24,30.3941,253,170,,,,,,,,,,,,"Table 4"
+Mode_2_with_naphtha_stabilizer,manual_without_HP_steam,23.207,25.347,261,177.1,17.8,16.6,303070.64,374469.13,374311.5977,299112.59,105000,852799.49,677539.77,1.26,"Table 4"
+Mode_2_with_naphtha_stabilizer,manual_with_HP_steam,22.2743,,,,,,1828187.47,,,,,,2202656.60,0.39,"Table 4"
+Mode_2_with_naphtha_stabilizer,graphical_without_HP_steam,22.937,25.347,260.3,179.8,18.7,19.6,346039.07,479891.31,382686.4092,217145.72,140000,810520.12,825930.38,0.98,"Table 4"
+Mode_2_with_naphtha_stabilizer,graphical_with_HP_steam,22.937,24.412,,,,,,2452746.48,,,,,,2932637.79,0.28,"Table 4"
