@@ -20,7 +20,7 @@ This file is the current evidence-based status of the eight requested acquisitio
 1. EPA Component 3: a traceable nine-record paired extract from the official non-CBI facility-average tables in the EPA 2012 memorandum is in datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv; method and limits in COMPONENT-3-EXTRACTION-NOTES.md.
 2. Existing public refinery data were rechecked against their provenance: Preem HCU 2015 appendix, Swedish site summaries, Rijeka 2025 process summaries and exchanger geometry.
 3. Data requests 01–07 already exist under requests/. These are drafts only. No emails have been sent and no third-party data has been received during this pass.
-4. The EPA overview and public paper links are recorded. Original binary files were not imported.
+4. The EPA overview and public paper links are recorded. **This early-pass statement is superseded by the final verified binary archive section below:** 22 original binaries were subsequently committed and rechecked against the manifest.
 
 ## Exact boundary of what cannot be self-completed
 - Full Preem, Rijeka raw series, Swedish 212-stream rows, 1,240-day measurements and Suez Table S1 are not included as public machine-readable datasets in the primary sources reviewed. Access requires an author, refinery owner, or data administrator to supply the material and approve its research/reuse terms.
@@ -45,10 +45,10 @@ A field-by-field source matrix is archived at datasets/normalized/THERMOPHYSICAL
 - A six-variable Rijeka raw-time-series dictionary and an explicit acquisition/QA specification were added. The existing six-variable summary statistics and exchanger/crude metadata remain the only numerical Rijeka data in the repository; the 61,170 timestamped observations have not been received.
 - EPA Component 3 structure and grouped totals can be checked with `datasets/EPA-2011-Refinery-ICR/validate_component3_public_extracts.py`.
 
-**The overall acquisition is still incomplete.** No new author/refinery-owner datasets or original binary PDF/XLSX/ACCDB/ZIP files were received in this session. No access requests were sent.
+**The overall acquisition is still incomplete.** No new author/refinery-owner datasets were received in this pass. Original public binary acquisition was subsequently completed for 22 files, as detailed in the final verified archive section below. No access requests were sent.
 
 ## EPA public file locator update
-The official EPA landing page links were followed to record specific public docket IDs. The full component-by-component artifact index is now stored in `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`. It includes the Component 1 and 2 memoranda, Component 3 memo/workbook, all eight Component 4 unit-level source-testing summaries, and the 0064–0069 facility submission range. Original binaries remain unmirrored.
+The official EPA landing page links were followed to record specific public docket IDs. The full component-by-component artifact index is now stored in `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`. It includes the Component 1 and 2 memoranda, Component 3 memo/workbook, all eight Component 4 unit-level source-testing summaries, and the 0064–0069 facility submission range. At the time this intermediate docket-index update was written, original binaries were not yet mirrored. This statement is superseded by the final verified archive inventory below.
 
 ## Primary-source binary pass (15 December 2026)
 A GitHub Actions run (run ID `49439098957`) successfully downloaded and signature-checked ten original public binaries, including:
