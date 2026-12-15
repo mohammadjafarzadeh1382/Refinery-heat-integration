@@ -9,6 +9,8 @@ from __future__ import annotations
 import csv, hashlib, json, os, re, sys, time
 from pathlib import Path
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 ROOT = Path("datasets/open-data-2022-plus")
 RAW = ROOT / "raw"
@@ -30,6 +32,7 @@ RECORDS = [
     ("6405324", "2022", "three brazed-plate CO2 gas-cooler operating modes; pressure, temperature and mass-flow factors"),
     ("14059681", "2024", "plant-level refinery decarbonization pathways and process-unit emissions; contextual, not exchanger-stream data"),
     ("15862451", "2025", "DLR CoBra high-temperature heat-pump 1-Hz sensor data; representative tests only, non-refinery validation"),
+    ("23158813", "2026", "European plant-level 2023 energy demand, production and CO2 data; industrial context, refinery-sector subset to be checked"),
 ]
 
 def safe_name(name: str) -> str:
@@ -48,6 +51,10 @@ def main() -> int:
     rows = []
     failures = []
     session = requests.Session()
+    retry = Retry(total=5, connect=5, read=5, backoff_factor=3, status_forcelist=[429, 500, 502, 503, 504], allowed_methods=["GET"])
+    adapter = HTTPAdapter(max_retries=retry)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
     session.headers.update({"User-Agent": "Refinery-Heat-Integration-Research/1.0"})
     for record_id, year, use in RECORDS:
         try:
