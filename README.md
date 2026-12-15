@@ -84,3 +84,6 @@ There is no blanket licence for all third-party content. Each source retains its
 - [Preem HCU 2015 appendix transcription](datasets/Preem-LYR-HCU-2015-transcription/README.md) contains a limited 19-stream / 32-temperature appendix transcription; it is not the full refinery inventory.
 - [Additional Swedish 212-stream data request](requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md) is prepared for author review.
 
+
+- [EPA 2011 refinery ICR component register](datasets/EPA-2011-Refinery-ICR/COMPONENT-REGISTER.md) describes the official non-CBI files and their limits.
+- [Thermophysical-property request template](requests/07_STREAM_THERMOPHYSICAL_PROPERTY_DATA_DICTIONARY_REQUEST.md) standardizes missing property and sensor-metadata requests.
