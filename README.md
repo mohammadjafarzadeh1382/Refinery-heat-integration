@@ -48,7 +48,7 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - `datasets/continuous-distillation-miniplant-2025/`: open 30-second laboratory distillation time series on Zenodo (28 experiments, 630 hours); not a refinery or fouling dataset; original ZIP mirrored under `datasets/raw-public-binaries/Ancillary-lab-data/`.
 - `datasets/Swedish-refinery-2020/`: 212 streams reported; site-level energy data, Table 1 targets, utility conditions and a structured published aggregate-evidence CSV stored; detailed rows unavailable.
 - `datasets/synthetic-refinery-data/OIL-019-XpertSystems/`: provenance only; explicitly synthetic, with material limitations. Not industrial validation evidence.
-- `datasets/EU28-industrial-waste-heat-2020/` and `datasets/IndustryHeat-EU-2026/`: sector-level data provenance. Original binaries were not transferred in this acquisition.
+- `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx`: original EU28 multi-sector workbook recovered (83,341 bytes; SHA-256 verified); its refinery entries are distillation reboiler/condenser heat aggregates. `datasets/IndustryHeat-EU-2026/` remains metadata/source-register only; its ZIP binary has not been transferred.
 - `datasets/Oilfield-treatment-stabilization-2026/`: aggregate oil-field treatment results; not a refinery stream dataset.
 
 ## Research folders
@@ -86,7 +86,7 @@ There is no blanket licence for all third-party content. Each source retains its
 - [Data acquisition and completion tracker](DATA-ACQUISITION-TRACKER.md) summarizes each outstanding data request, public availability and next steps.
 - [Primary-source PDF/spreadsheet binary register](literature/PRIMARY-SOURCE-BINARY-REGISTER.md) distinguishes linked sources from binaries actually held in this repository.
 - [Preem HCU 2015 appendix transcription](datasets/Preem-LYR-HCU-2015-transcription/README.md) contains a limited 19-stream / 32-temperature appendix transcription; it is not the full refinery inventory.
-- [Additional Swedish 212-stream data request](requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md) is prepared for author review.
+- [Swedish 212-stream provenance clarification](requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md) is prepared; the 2020 paper cites the Preem LYR 2013 report, so cross-check the underlying source before counting it independently.
 - [EPA 2011 refinery ICR component register](datasets/EPA-2011-Refinery-ICR/COMPONENT-REGISTER.md) describes the official non-CBI files and their limits.
 - [Thermophysical-property request template](requests/07_STREAM_THERMOPHYSICAL_PROPERTY_DATA_DICTIONARY_REQUEST.md) standardizes missing property and sensor-metadata requests.
 
