@@ -40,3 +40,7 @@ Drafts exist for Preem LYR, Rijeka, the 1,240-day fouling series, EPA field cros
 - Mark all generated scenarios as synthetic/modelled and keep them outside measured datasets.
 - Retain source units even when suspect; add a separate documented conversion/interpretation field.
 - Every deposited file needs provenance, data dictionary, source locator, licence and a validation report.
+
+
+## Normalized HCU integration status
+The 19 HCU stream records from the 2015 appendix transcription have also been appended to datasets/normalized/core-streams-canonical-v1.csv. The canonical table now contains 168 stream/segment records from 15 selected source files. HCU heat-capacity flow values are explicitly derived from the published Q and endpoint temperatures; they are not treated as independently measured CP data.
