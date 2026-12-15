@@ -1,0 +1,169 @@
+﻿row_number_in_source,dataset_id,site,stream_id,source_file,flag_count,flags,review_status,source_values_modified
+2,PINCHCO_CASE23,Bandar Imam Aromatics Plant,H1,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+3,PINCHCO_CASE23,Bandar Imam Aromatics Plant,H2,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,3,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K;ROBUST_OUTLIER_CANDIDATE:heat_duty_kW;ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW,REVIEW_REQUIRED,no
+4,PINCHCO_CASE23,Bandar Imam Aromatics Plant,H3,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+5,PINCHCO_CASE23,Bandar Imam Aromatics Plant,H4,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+6,PINCHCO_CASE23,Bandar Imam Aromatics Plant,H5,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+7,PINCHCO_CASE23,Bandar Imam Aromatics Plant,H6,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+8,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C1,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+9,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C2,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+10,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C3,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+11,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C4,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+12,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C5,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+13,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C6,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,2,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K;ROBUST_OUTLIER_CANDIDATE:U_or_UF_kW_m2_K,REVIEW_REQUIRED,no
+14,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C7,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+15,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C8,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+16,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C9,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+17,PINCHCO_CASE23,Bandar Imam Aromatics Plant,C10,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+18,PINCHCO_CASE24,Crude fractionation benchmark,VR1,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+19,PINCHCO_CASE24,Crude fractionation benchmark,VR2,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+20,PINCHCO_CASE24,Crude fractionation benchmark,LCR,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+21,PINCHCO_CASE24,Crude fractionation benchmark,SR-Quench,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+22,PINCHCO_CASE24,Crude fractionation benchmark,HVGO,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,2,ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW;ROBUST_OUTLIER_CANDIDATE:heat_duty_kW,REVIEW_REQUIRED,no
+23,PINCHCO_CASE24,Crude fractionation benchmark,LGO,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+24,PINCHCO_CASE24,Crude fractionation benchmark,HGO,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+25,PINCHCO_CASE24,Crude fractionation benchmark,MCR,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+26,PINCHCO_CASE24,Crude fractionation benchmark,Kerosene,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+27,PINCHCO_CASE24,Crude fractionation benchmark,TCR,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+28,PINCHCO_CASE24,Crude fractionation benchmark,LVGO,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+29,PINCHCO_CASE24,Crude fractionation benchmark,Crude 1,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,3,ROBUST_OUTLIER_CANDIDATE:heat_duty_kW;ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW;ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+30,PINCHCO_CASE24,Crude fractionation benchmark,Crude 2,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv,4,ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW;ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K;ROBUST_OUTLIER_CANDIDATE:heat_duty_kW;ROBUST_OUTLIER_CANDIDATE:target_temperature_C,REVIEW_REQUIRED,no
+31,ZAWIA_2026,"Zawia Oil Refinery, Libya",H1,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+32,ZAWIA_2026,"Zawia Oil Refinery, Libya",H2,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+33,ZAWIA_2026,"Zawia Oil Refinery, Libya",H3,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+34,ZAWIA_2026,"Zawia Oil Refinery, Libya",C1,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+35,ZAWIA_2026,"Zawia Oil Refinery, Libya",C2,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+36,ZAWIA_2026,"Zawia Oil Refinery, Libya",C3,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+37,ZAWIA_2026,"Zawia Oil Refinery, Libya",C4,datasets/Zawia-refinery-2026/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+38,KUWAIT_CDU_2021,Kuwait refinery,H1,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+39,KUWAIT_CDU_2021,Kuwait refinery,H2,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+40,KUWAIT_CDU_2021,Kuwait refinery,H3,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+41,KUWAIT_CDU_2021,Kuwait refinery,H4,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+42,KUWAIT_CDU_2021,Kuwait refinery,H5,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+43,KUWAIT_CDU_2021,Kuwait refinery,H6,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+44,KUWAIT_CDU_2021,Kuwait refinery,H7,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+45,KUWAIT_CDU_2021,Kuwait refinery,H8,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+46,KUWAIT_CDU_2021,Kuwait refinery,C1-HEN1,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+47,KUWAIT_CDU_2021,Kuwait refinery,C1-HEN2,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+48,KUWAIT_CDU_2021,Kuwait refinery,C1-HEN3,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+49,KUWAIT_CDU_2021,Kuwait refinery,C1-Furnace,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+50,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-1_hot,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+51,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-1_crude,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+52,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-2_hot,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+53,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-2_crude,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+54,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-3_hot,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+55,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-3_crude,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+56,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-4_hot,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+57,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-4_crude,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+58,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-5_hot,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+59,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-5_crude,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+60,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-6_hot,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+61,AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-6_crude,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv,0,,NO_AUTOMATED_FLAG,no
+62,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H1,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+63,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H2,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+64,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H3,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+65,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H4,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+66,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H5,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+67,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H6,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+68,PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,C1,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv,0,,NO_AUTOMATED_FLAG,no
+69,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H1,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,4,ROBUST_OUTLIER_CANDIDATE:supply_temperature_C;ROBUST_OUTLIER_CANDIDATE:mass_flow_kg_s;ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW;ROBUST_OUTLIER_CANDIDATE:heat_duty_kW,REVIEW_REQUIRED,no
+70,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H2,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,0,,NO_AUTOMATED_FLAG,no
+71,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H3,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,0,,NO_AUTOMATED_FLAG,no
+72,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H4,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,0,,NO_AUTOMATED_FLAG,no
+73,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H5,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,2,ROBUST_OUTLIER_CANDIDATE:target_temperature_C;ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+74,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H6,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,0,,NO_AUTOMATED_FLAG,no
+75,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C1,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+76,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C2,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,0,,NO_AUTOMATED_FLAG,no
+77,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C3,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,1,ROBUST_OUTLIER_CANDIDATE:mass_flow_kg_s,REVIEW_REQUIRED,no
+78,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C4,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,1,ROBUST_OUTLIER_CANDIDATE:target_temperature_C,REVIEW_REQUIRED,no
+79,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C5,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,4,ROBUST_OUTLIER_CANDIDATE:target_temperature_C;ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K;ROBUST_OUTLIER_CANDIDATE:heat_duty_kW;ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW,REVIEW_REQUIRED,no
+80,PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,CW,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,2,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K;ROBUST_OUTLIER_CANDIDATE:mass_flow_kg_s,REVIEW_REQUIRED,no
+81,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H1,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+82,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H2,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+83,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H3,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+84,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H4,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+85,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H5,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+86,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H6,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+87,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H7,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+88,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H8,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+89,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H9,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+90,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H10,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+91,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C1,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+92,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C2,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+93,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C3,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+94,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C4,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+95,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C5,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+96,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C6,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+97,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C7,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+98,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C8,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+99,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C9,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+100,PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C10,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+101,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H1,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+102,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H2,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+103,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H3,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+104,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H4,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+105,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C1,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+106,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C2,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+107,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C3,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+108,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C4,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+109,PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C5,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv,0,,NO_AUTOMATED_FLAG,no
+110,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H1,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+111,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H2,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+112,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H3,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+113,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H4,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+114,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H5,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+115,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H6,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:supply_temperature_C,REVIEW_REQUIRED,no
+116,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C1,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+117,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C2,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+118,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C3,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,2,ROBUST_OUTLIER_CANDIDATE:heat_duty_kW;ROBUST_OUTLIER_CANDIDATE:target_temperature_C,REVIEW_REQUIRED,no
+119,PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C4,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:target_temperature_C,REVIEW_REQUIRED,no
+120,PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,H1,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv,0,,NO_AUTOMATED_FLAG,no
+121,PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,H2,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv,0,,NO_AUTOMATED_FLAG,no
+122,PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,H3,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv,0,,NO_AUTOMATED_FLAG,no
+123,PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,C1,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv,0,,NO_AUTOMATED_FLAG,no
+124,PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,C2,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv,0,,NO_AUTOMATED_FLAG,no
+125,PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,C3,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv,0,,NO_AUTOMATED_FLAG,no
+126,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H1,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:U_or_UF_kW_m2_K,REVIEW_REQUIRED,no
+127,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H2,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+128,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H3,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+129,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H4,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+130,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H5,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+131,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H6,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+132,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H7,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+133,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,C1,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,1,ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW,REVIEW_REQUIRED,no
+134,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,C2,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+135,PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,C3,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv,0,,NO_AUTOMATED_FLAG,no
+136,PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,H1,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,0,,NO_AUTOMATED_FLAG,no
+137,PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,H2,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,0,,NO_AUTOMATED_FLAG,no
+138,PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,H3,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,0,,NO_AUTOMATED_FLAG,no
+139,PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,C1,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,0,,NO_AUTOMATED_FLAG,no
+140,PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,C2,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,0,,NO_AUTOMATED_FLAG,no
+141,PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,C3,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,0,,NO_AUTOMATED_FLAG,no
+142,PINCHCO_CASE25_FARIA,Faria benchmark,H1,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+143,PINCHCO_CASE25_FARIA,Faria benchmark,H2,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+144,PINCHCO_CASE25_FARIA,Faria benchmark,H3,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+145,PINCHCO_CASE25_FARIA,Faria benchmark,H4,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+146,PINCHCO_CASE25_FARIA,Faria benchmark,C1,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+147,PINCHCO_CASE25_FARIA,Faria benchmark,C2,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+148,PINCHCO_CASE25_FARIA,Faria benchmark,C3,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+149,PINCHCO_CASE25_FARIA,Faria benchmark,C4,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+150,PINCHCO_CASE25_FARIA,Faria benchmark,C5,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv,0,,NO_AUTOMATED_FLAG,no
+151,PREEM_HCU_2015,Preem Lysekil refinery,810-1,source_table,0,,NO_AUTOMATED_FLAG,no
+152,PREEM_HCU_2015,Preem Lysekil refinery,810-2,source_table,1,ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW,REVIEW_REQUIRED,no
+153,PREEM_HCU_2015,Preem Lysekil refinery,810-3,source_table,0,,NO_AUTOMATED_FLAG,no
+154,PREEM_HCU_2015,Preem Lysekil refinery,810-4,source_table,2,ROBUST_OUTLIER_CANDIDATE:heat_duty_kW;ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW,REVIEW_REQUIRED,no
+155,PREEM_HCU_2015,Preem Lysekil refinery,810-5A,source_table,0,,NO_AUTOMATED_FLAG,no
+156,PREEM_HCU_2015,Preem Lysekil refinery,810-5B,source_table,0,,NO_AUTOMATED_FLAG,no
+157,PREEM_HCU_2015,Preem Lysekil refinery,810-6,source_table,0,,NO_AUTOMATED_FLAG,no
+158,PREEM_HCU_2015,Preem Lysekil refinery,810-7,source_table,0,,NO_AUTOMATED_FLAG,no
+159,PREEM_HCU_2015,Preem Lysekil refinery,810-8,source_table,1,ROBUST_OUTLIER_CANDIDATE:heat_duty_signed_kW,REVIEW_REQUIRED,no
+160,PREEM_HCU_2015,Preem Lysekil refinery,810-9,source_table,0,,NO_AUTOMATED_FLAG,no
+161,PREEM_HCU_2015,Preem Lysekil refinery,810-10,source_table,0,,NO_AUTOMATED_FLAG,no
+162,PREEM_HCU_2015,Preem Lysekil refinery,810-11,source_table,0,,NO_AUTOMATED_FLAG,no
+163,PREEM_HCU_2015,Preem Lysekil refinery,810-12,source_table,0,,NO_AUTOMATED_FLAG,no
+164,PREEM_HCU_2015,Preem Lysekil refinery,810-13,source_table,0,,NO_AUTOMATED_FLAG,no
+165,PREEM_HCU_2015,Preem Lysekil refinery,810-14,source_table,0,,NO_AUTOMATED_FLAG,no
+166,PREEM_HCU_2015,Preem Lysekil refinery,810-15,source_table,0,,NO_AUTOMATED_FLAG,no
+167,PREEM_HCU_2015,Preem Lysekil refinery,810-16,source_table,0,,NO_AUTOMATED_FLAG,no
+168,PREEM_HCU_2015,Preem Lysekil refinery,810-17,source_table,1,ROBUST_OUTLIER_CANDIDATE:cp_kW_per_K,REVIEW_REQUIRED,no
+169,PREEM_HCU_2015,Preem Lysekil refinery,810-18,source_table,0,,NO_AUTOMATED_FLAG,no
