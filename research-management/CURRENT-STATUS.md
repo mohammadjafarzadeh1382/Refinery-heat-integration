@@ -121,7 +121,7 @@
 - 43 مشاهده دمایی روایی در `processed/process-temperature-observations.csv`.
 - گزارش source review، QA، availability و reuse/licence.
 - validator: `validate_aramco_yanbu.py`.
-- CI: run `49673558658` موفق؛ commit آزموده‌شده `f9b7975dbbb0ea2e7cd90c5dc82261bb87669a37`؛ artifact `16941692840`.
+- CI: run `49673709574` موفق؛ commit آزموده‌شده `daaff2c8d21fc0dd4a3c000047e5aa2bb0670242`؛ artifact `16941403500`.
 - QA: 57.3 = 35.8 + 21.5 Gcal/h؛ سهم‌ها 62.478%/37.522%؛ utility target delta برابر 2.03 Gcal/h برای هر دو سمت؛ MP+LP steam heat برابر 4.6 Gcal/h؛ 21 گروه endpoint دارای جهت دمای سازگار.
 
 ### محدودیت حیاتی
