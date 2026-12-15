@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | فایل‌های کنترل ایجاد شده و README پیوند داده شده؛ تطبیق رجیسترها باقی است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | 10SP1 بسته شد؛ Aramco Yanbu برای aggregate case-study بسته شد؛ inventory و QA باقی دیتاست‌ها ادامه دارد |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | 10SP1 برای benchmark، Aramco Yanbu برای aggregate case-study و Azzawiya برای HEN/exergy case-study بررسی و ثبت شدند؛ inventory کل مخزن ادامه دارد |
 | 2 | مرور نظام‌مند ادبیات | NOT_STARTED | منابع پراکنده موجود؛ پروتکل نظام‌مند لازم است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -76,7 +76,7 @@
 - QA: `datasets/10SP1/QA-REPORT.md`؛ duty گرم 8028.36 kW، duty سرد فرایندی 6149.40 kW، utility سرمایش 1878.96 kW، باقیمانده حسابی صفر.
 - فایل ممیزی ماشین‌خوان: `datasets/10SP1/energy-balance-audit.csv`.
 - اسکریپت بازتولید کنترل‌ها: `datasets/10SP1/validate_10sp1.py`.
-- رجیستر مرکزی آغازین: `research-management/MASTER-DATASET-REGISTER.csv` (فعلاً یک رکورد؛ رجیستر کامل نیست).
+- رجیستر مرکزی جاری: `research-management/MASTER-DATASET-REGISTER.csv`؛ سه دیتاست ممیزی‌شده ثبت شده‌اند؛ inventory کل پوشه `datasets/` هنوز کامل نیست.
 - محدودیت: mCp مشتق‌شده است؛ PDF منبع mirror نشده و مجوز بازتوزیع عمومی احراز نشده؛ بازبین انسانی دوم اخذ نشده است. هر سه مورد در گزارش QA و یادداشت licence/reuse ثبت و برای استفاده benchmark محدود شده‌اند.
 - کاربرد مجاز فعلی: unit/regression tests برای Pinch targeting و HEN synthesis؛ نه اعتبارسنجی صنعتی و نه آموزش/اعتبارسنجی مدل Fouling.
 - وضعیت پذیرش: قابل استفاده برای آزمون الگوریتمی با محدودیت‌های ثبت‌شده.
@@ -129,4 +129,31 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 
 ### نتیجه مدیریتی
 از پرونده فعلی می‌توان برای case-study تجمیعی، مقایسه اهداف published و زمینه صنعتی استفاده کرد؛ برای بازتولید composite curves، heat cascade، pinch یا HEN optimization عددی استفاده نشود. دریافت Table 1 در آینده یک مرحله توسعه جدید برای همین dataset ID خواهد بود. این محدودیت external data-access است و مانع شروع ممیزی پوشه الفبایی بعدی نیست.
+
+## بسته‌شدن ممیزی دیتاست سوم — Azzawiya-refinery-CDU-exergy-2026 — 2026-12-16
+
+**وضعیت: CLOSED FOR INDUSTRIAL CDU HEN/EXERGY CASE-STUDY COMPARISON WITH DISCLOSED SOURCE RESIDUALS.**
+
+### خروجی‌های تثبیت‌شده
+- منبع: Mahadzir & Maghtuf (2026), PAJE 10(2), Article 2, DOI 10.61762/pajevol10iss2art002؛ مجوز CC BY 4.0 و الزام attribution ثبت شد.
+- شش match مبدل E-1 تا E-6 و جدول case-basis از نتایج سناریو جدا شد.
+- شش duty از crude CP×ΔT محاسبه شد: مجموع 44.82192 MW در برابر 44.823 MW منبع؛ residual برابر 0.00108 MW (0.00241%).
+- hot-side CPها مشتق‌شده و با همین برچسب ذخیره شدند؛ E-3 و E-4 منبع‌گزارش‌شده در text extraction جداگانه حفظ شدند.
+- بازحساب physical exergy برای شش مبدل انجام شد؛ جمع محاسباتی 5.152968 MW در برابر 5.154 MW Table 4. اختلاف E-2 برابر -0.001697 MW ثبت شد.
+- جمع شش ردیف Table 4 با HEN destruction در هر سه سناریو دقیقاً برابر است.
+- مغایرت Table 5: Base و S1 به‌ترتیب +0.026 و +0.033 MW اختلاف بین total system destruction و جمع HEN+heater دارند؛ مقادیر منبع بدون اصلاح حفظ شدند؛ S2 برابر است.
+- S1، S2 و سهم E-1 و سه مبدل اولویت‌دار بازحساب شد.
+- crosswalk با Zawiya CDU 2022 و Zawia naphtha reforming 2026 ثبت شد؛ هیچ پرونده‌ای ادغام نشد.
+- CI اختصاصی: run `49675070984` موفق؛ commit آزموده‌شده `8058559b9531888c9922c693bdcf06d66879980b`؛ artifact `16941659146`.
+- درخواست clarification شماره 09 در GitHub ذخیره شده ولی ارسال نشده است.
+
+### محدودیت‌ها
+- crude CP مقدار balance-derived است، نه مستقل از total heat balance.
+- hot CP و Qهای match-level مشتق شده‌اند.
+- داده raw Historian، fouling, cleaning, exchanger area, U و pressure drop موجود نیست.
+- publisher PDF در این pass دریافت/تصویرخوانی نشد؛ searchable full-text بررسی و این محدودیت ثبت شد.
+- Base/S1 Table 5 source arithmetic mismatch حل نشده است؛ E-2 exergy residual نیز به‌عنوان REVIEW باقی است.
+
+### وضعیت کلی و پوشه بعدی
+این پرونده برای استفاده case-study اگزرژی بسته شد، نه برای raw-data validation. بر اساس ترتیب الفبایی پوشه‌های مستقیم `datasets/`، دیتاست بعدی `Canadian-FCC-refinery-2012` است. Phase 1 در سطح کل مخزن همچنان IN_PROGRESS می‌ماند.
 
