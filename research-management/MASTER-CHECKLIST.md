@@ -1,0 +1,175 @@
+# چک‌لیست جامع و اتمی پژوهش
+
+**قاعده:** وضعیت فقط پس از بررسی شواهد تغییر می‌کند. تیک‌زدن بدون خروجی و لینک مدرک ممنوع است.  
+**وضعیت‌ها:** NOT_STARTED / IN_PROGRESS / BLOCKED / NEEDS_REVIEW / DONE / DEFERRED / NOT_APPLICABLE
+
+## PHASE 0 — راه‌اندازی مدیریت پژوهش
+- [x] P0-01 ایجاد پوشه مرکزی مدیریت پژوهش. مدرک: همین پوشه.
+- [x] P0-02 ایجاد نقشه راه، چک‌لیست و داشبورد اولیه.
+- [x] P0-03 تعریف وضعیت‌ها، معیار DONE و قواعد سلامت پژوهش.
+- [ ] P0-04 پیوند دادن اسناد مدیریتی به README اصلی مخزن.
+- [ ] P0-05 تطبیق اسناد موجود با رجیستر شواهد.
+- [ ] P0-06 تعیین مسئول و بازبین برای وظایف اصلی.
+- [ ] P0-07 ثبت baseline commit و commit ایجاد نظام مدیریت.
+Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شروع هر جلسه روشن باشد.
+
+## PHASE 1 — ممیزی و تثبیت داده‌ها
+### Inventory and provenance
+- [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
+- [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
+- [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
+- [ ] P1-04 ثبت تمام datasetها در master dataset register.
+- [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
+- [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
+- [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
+- [ ] P1-08 بررسی lineage و هم‌پوشانی مطالعات/پالایشگاه‌ها.
+- [ ] P1-09 تطبیق DATA-SOURCES، DATA-ACQUISITION-TRACKER، datasets/README و master log.
+### Source verification and extraction
+- [ ] P1-10 ساخت فهرست منابع اصلی نیازمند بازبینی PDF/Excel.
+- [ ] P1-11 بازاستخراج مستقل PINCHCO Case 23 و ثبت مغایرت‌ها.
+- [ ] P1-12 بازاستخراج مستقل PINCHCO Case 24.
+- [ ] P1-13 بازاستخراج منابع audit که در گزارش 16 Dec خط‌به‌خط بررسی نشده‌اند.
+- [ ] P1-14 تأیید crosswalkهای Case 15/Case 4 و Case 22/Case 20.
+- [ ] P1-15 تعیین تکلیف C10 در Case 23؛ تا آن زمان quarantine.
+- [ ] P1-16 تعیین تکلیف Zawiya CDU 2022 C-1/C-2 و عدم استقلال Q.
+- [ ] P1-17 بررسی برچسب‌های نمونه‌های Esfahan (VBTI/VBTO).
+- [ ] P1-18 بررسی واحدها، مبنای سطح، شرایط مرزی و precision چاپی.
+### Normalization and QA
+- [ ] P1-19 تثبیت schema و data dictionary بدون حذف فیلدهای منبع.
+- [ ] P1-20 ساخت source-to-normalized mapping برای هر متغیر.
+- [ ] P1-21 استانداردسازی واحدها با حفظ original_value و original_unit.
+- [ ] P1-22 تعریف قواعد کنترل دامنه، دما، دبی، CP، duty و nullها.
+- [ ] P1-23 اجرای QA غیرمخرب؛ داده خام خودکار اصلاح/حذف نشود.
+- [ ] P1-24 بازاجرای energy-balance audit و ثبت استقلال هر ردیف.
+- [ ] P1-25 ثبت مغایرت، علت احتمالی، وضعیت حل و اثر بر استفاده.
+- [ ] P1-26 ساخت dataset release manifest شامل نسخه، hash و licence.
+Gate 1: داده منتخب دارای provenance، واحد، نوع داده، QA، lineage و licence روشن باشد؛ موارد unresolved قرنطینه شوند.
+
+## PHASE 2 — مرور نظام‌مند ادبیات
+- [ ] P2-01 تعریف پروتکل جست‌وجو و سؤال‌های مرور.
+- [ ] P2-02 تعیین پایگاه‌ها و بازه زمانی.
+- [ ] P2-03 ثبت queryهای Pinch/HEN/Fouling/Data Reconciliation/Optimization/Cleaning/Uncertainty.
+- [ ] P2-04 اجرای جست‌وجو و ثبت تاریخ و تعداد نتایج.
+- [ ] P2-05 deduplication و ثبت DOI.
+- [ ] P2-06 غربالگری عنوان/چکیده و دلیل inclusion/exclusion.
+- [ ] P2-07 بررسی متن کامل مطالعات منتخب.
+- [ ] P2-08 استخراج ساختاریافته روش، داده، فرضیات، مدل، الگوریتم و نتایج.
+- [ ] P2-09 ساخت ماتریس مقایسه نزدیک‌ترین مطالعات.
+- [ ] P2-10 مستندسازی محدودیت روش‌های موجود.
+- [ ] P2-11 تدوین research gap با ارجاع.
+- [ ] P2-12 تدوین contributions و آزمایش اثبات‌کننده هر contribution.
+- [ ] P2-13 بررسی novelty claims و حذف ادعاهای اثبات‌نشده.
+Gate 2: شکاف و نوآوری با مقایسه مستند ادبیات پشتیبانی شوند.
+
+## PHASE 3 — مدل پایه مهندسی و محاسباتی
+- [ ] P3-01 تعریف مرز سیستم و قرارداد علامت hot/cold/duty.
+- [ ] P3-02 پیاده‌سازی sensible heat با Cp ثابت.
+- [ ] P3-03 پیاده‌سازی enthalpy/Cp(T) برای موارد لازم.
+- [ ] P3-04 تعریف مدیریت phase change و موارد خارج از مدل.
+- [ ] P3-05 پیاده‌سازی energy balance جریان و کل سیستم.
+- [ ] P3-06 پیاده‌سازی shifted temperatures و intervals.
+- [ ] P3-07 پیاده‌سازی heat cascade و utility targets.
+- [ ] P3-08 استخراج pinch temperature.
+- [ ] P3-09 رسم Composite Curves و Grand Composite Curve.
+- [ ] P3-10 پیاده‌سازی exchanger LMTD و correction factor.
+- [ ] P3-11 تعریف مقاومت‌های انتقال حرارت با مبنای سطح روشن.
+- [ ] P3-12 پیاده‌سازی baseline HEN representation.
+- [ ] P3-13 ساخت unit tests برای معادلات و edge cases.
+- [ ] P3-14 ساخت regression tests روی benchmarkهای ثابت.
+- [ ] P3-15 ثبت environment، solver، tolerance و runtime.
+Gate 3: مدل پایه با تست‌ها و مراجع انتخاب‌شده قابل بازتولید باشد.
+
+## PHASE 4 — مدل Fouling و عملکرد زمانی
+- [ ] P4-01 تعیین متغیر هدف و تعریف عملیاتی fouling.
+- [ ] P4-02 بررسی داده‌های قابل استفاده و استقلال آن‌ها.
+- [ ] P4-03 پیاده‌سازی Rf و رابطه U_clean/U_fouled با مبنای سازگار.
+- [ ] P4-04 بررسی مدل‌های linear، asymptotic و physics-informed در صورت توجیه.
+- [ ] P4-05 تعیین پارامترها و روش تخمین.
+- [ ] P4-06 پیاده‌سازی اثر fouling بر duty و outlet temperatures.
+- [ ] P4-07 بررسی pressure-drop model فقط با هندسه/داده کافی.
+- [ ] P4-08 مدل‌سازی cleaning/reset و اثر بازیابی.
+- [ ] P4-09 مقایسه با baseline ساده.
+- [ ] P4-10 اعتبارسنجی زمانی و گزارش خطا.
+- [ ] P4-11 تحلیل شرایط گذرا، خوراک متفاوت و cleaning.
+- [ ] P4-12 ثبت محدوده اعتبار و عدم‌قطعیت مدل.
+Gate 4: مدل فیزیکی/داده‌ای توجیه شده و محدوده اعتبارش روشن باشد.
+
+## PHASE 5 — Data Reconciliation و Uncertainty
+- [ ] P5-01 شناسایی متغیرهای اندازه‌گیری‌شده و مشخصات ابزار.
+- [ ] P5-02 ثبت bias، precision، covariance و missingness در صورت دسترسی.
+- [ ] P5-03 تعریف قیود جرم/انرژی و observability.
+- [ ] P5-04 پیاده‌سازی weighted least squares reconciliation.
+- [ ] P5-05 طراحی gross-error detection جدا از reconciliation.
+- [ ] P5-06 بررسی feasibility و identifiability.
+- [ ] P5-07 مقایسه raw و reconciled و حفظ هر دو.
+- [ ] P5-08 انتشار عدم‌قطعیت ورودی به خروجی.
+- [ ] P5-09 اجرای Monte Carlo و/یا Sobol با دامنه‌های مستند.
+- [ ] P5-10 گزارش فرض توزیع و تحلیل حساسیت به فرض‌ها.
+Gate 5: اصلاح داده قابل ردیابی و هر عدم‌قطعیت دارای مبنا باشد.
+
+## PHASE 6 — HEN و Cleaning Optimization
+- [ ] P6-01 تعریف مرز و نمایش شبکه.
+- [ ] P6-02 تعریف binary/continuous decision variables.
+- [ ] P6-03 تعریف utility, area, match, operating and feasibility constraints.
+- [ ] P6-04 تعریف CAPEX annualization و هزینه‌های OPEX.
+- [ ] P6-05 مستندسازی نرخ تنزیل، عمر، انرژی، cleaning و downtime.
+- [ ] P6-06 حل baseline design/targeting.
+- [ ] P6-07 حل fouling-aware operating optimization.
+- [ ] P6-08 تعریف cleaning threshold و scheduling formulation.
+- [ ] P6-09 مقایسه fixed, threshold-based و optimized cleaning.
+- [ ] P6-10 بررسی MILP/MINLP و انتخاب solver با توجیه.
+- [ ] P6-11 اجرای multi-objective/Pareto فقط در صورت ضرورت.
+- [ ] P6-12 ثبت infeasible runs، gap، runtime و solver settings.
+- [ ] P6-13 کنترل feasibility حرارتی، هیدرولیکی و عملیاتی.
+Gate 6: جواب‌ها feasible، اقتصادی با فرضیات شفاف و قابل تکرار باشند.
+
+## PHASE 7 — طراحی آزمایش و اعتبارسنجی
+- [ ] P7-01 تعریف benchmark development و held-out test sets.
+- [ ] P7-02 بازتولید Case 24.
+- [ ] P7-03 تعیین تکلیف Case 23 و سپس بازتولید.
+- [ ] P7-04 انتخاب و cross-check بنچمارک‌های OpenHENS/MUC/MNM/GAMS.
+- [ ] P7-05 طراحی سناریوهای fouling با برچسب simulated/published.
+- [ ] P7-06 اجرای ΔTmin sensitivity.
+- [ ] P7-07 اجرای fouling severity/rate sensitivity.
+- [ ] P7-08 اجرای cleaning strategy comparison.
+- [ ] P7-09 اجرای uncertainty propagation.
+- [ ] P7-10 اجرای ablation M0–M5 یا نسخه توجیه‌شده.
+- [ ] P7-11 اجرای repeated runs و ثبت seed.
+- [ ] P7-12 جلوگیری از source leakage و temporal leakage.
+- [ ] P7-13 اعتبارسنجی خارجی روی exchanger/site دیگر، در صورت داده مستقل.
+- [ ] P7-14 اعتبارسنجی صنعتی فقط با داده خام، مجوز و metadata کافی.
+- [ ] P7-15 ثبت نتایج منفی، شکست solver و موارد خارج از دامنه.
+Gate 7: آزمون‌ها، معیارها و نتایج قابل ممیزی باشند.
+
+## PHASE 8 — تحلیل نتایج و نگارش
+- [ ] P8-01 پاسخ به RQ1 تا RQ7 با شواهد.
+- [ ] P8-02 تحلیل انرژی و utility.
+- [ ] P8-03 تحلیل حرارتی و fouling.
+- [ ] P8-04 تحلیل اقتصادی و cleaning.
+- [ ] P8-05 تحلیل عدم‌قطعیت و robustness.
+- [ ] P8-06 مقایسه با نزدیک‌ترین مطالعات.
+- [ ] P8-07 تدوین limitations و threats to validity.
+- [ ] P8-08 آماده‌سازی جدول‌ها و شکل‌های مقاله.
+- [ ] P8-09 نگارش Introduction و Literature Review.
+- [ ] P8-10 نگارش Data and Methods.
+- [ ] P8-11 نگارش Results and Discussion.
+- [ ] P8-12 نگارش Conclusions and Future Work.
+- [ ] P8-13 نگارش Abstract/Keywords پس از تثبیت نتایج.
+- [ ] P8-14 کنترل citations، DOIها و source-to-claim links.
+- [ ] P8-15 ساخت supplementary/reproducibility package.
+Gate 8: هیچ ادعای بدون شاهد باقی نماند و manuscript از خروجی‌های ثابت ساخته شود.
+
+## PHASE 9 — آماده‌سازی ارسال
+- [ ] P9-01 انتخاب مجله و تطبیق scope.
+- [ ] P9-02 بررسی author guidelines و limits.
+- [ ] P9-03 بررسی ethics, authorship, conflicts and funding.
+- [ ] P9-04 بررسی data/code availability و licence.
+- [ ] P9-05 قالب‌بندی متن، جدول، شکل و مراجع.
+- [ ] P9-06 ممیزی علمی مستقل/داخلی.
+- [ ] P9-07 اجرای نهایی pipeline از نسخه ثابت.
+- [ ] P9-08 تهیه cover letter و submission files.
+- [ ] P9-09 ثبت نسخه ارسال‌شده، تاریخ و شناسه submission.
+Gate 9: بسته ارسال کامل و قابل دفاع باشد.
+
+## قانون ثبت هر فعالیت
+برای هر تغییر وضعیت باید ثبت شود: تاریخ و Task ID، اقدام واقعی، فایل‌های تغییرکرده، منابع و شواهد، روش و پارامترها، نتیجه و آزمون، محدودیت‌ها، وضعیت جدید و commit/PR.
