@@ -1,0 +1,4 @@
+conflict_id,source_location,first_source_literal,second_source_literal,assessment,handling
+LABEL-01,Table 1 versus Table 5 for E11,Mid Pumparound Cooler,Top Pumparound Cooler,Table 5 service label aligns with Top Pumparound hot stream and narrative; likely Table 1 service-label error,Preserve both table literals; do not silently overwrite
+LABEL-02,Table 1 versus Table 5 for E6 cold stream,Cooling Water,Cooling Feed,Table 1 says Cooling Water while Table 5 says Cooling Feed; likely typographic inconsistency,Preserve both table literals; do not silently overwrite
+LABEL-03,Project 2 retrofit narrative,steam generator E1,steam generator E2,Change list and equipment inventory identify E2; one sentence on printed p.24 says E1,Preserve source inconsistency and flag for author clarification if material
