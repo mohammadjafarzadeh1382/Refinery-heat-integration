@@ -1,0 +1,5 @@
+utility_id,utility_type,existing_duty_MW,target_duty_MW,scope_MW,cost_per_GJ_CAD,deltaTmin_C,source_table
+Fired Heater,hot_utility,20.3,11.1,9.2,5.00,30,Table 4
+17 barg Steam Generation,cold_sink_or_steam_export,18.4,18.4,0.0,5.20,10,Table 4
+Air Cooling,cold_utility,20.0,32.0,-12.0,,15,Table 4
+Cooling Water,cold_utility,27.5,6.3,21.3,,10,Table 4
