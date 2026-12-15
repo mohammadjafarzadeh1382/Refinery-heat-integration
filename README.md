@@ -14,34 +14,37 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 
 | Case | Plant / unit | Archived evidence | Research value |
 |---|---|---|---|
-| PINCHCO Case 23 | Bandar Imam aromatics plant | 16 hot/cold process streams and utility tables | Refinery/petrochemical HEN case; cold stream C10 balance still unresolved |
+| PINCHCO Case 23 | Bandar Imam aromatics plant | 16 hot/cold process streams and utility tables | Refinery/petrochemical HEN; cold stream C10 balance still unresolved |
 | PINCHCO Case 24 | Crude fractionation | 13 streams and utility tables | Refinery HEN and targeting |
 | Zawia 2026 | Catalytic naphtha reforming unit, Libya | 3 hot + 4 cold streams, mCp, targets, area and economics | Direct refinery case with independently checked stream balances |
 | Kuwait 2021 | CDU crude-oil preheat train | 8 hot streams, sequential crude-feed heating stages, 19 exchanger records, targets and retrofit economics | Real CDU retrofit; segment-average CP derived from enthalpy/temperature |
 | Canadian FCC 2012 | Fluid catalytic cracking unit | 15 exchanger-service rows and utility targets | Existing FCC heat recovery; process and utility matches distinguished |
 | Azzawiya 2026 | CDU crude preheat train, Libya | 6 exchanger matches, crude CP, temperature intervals and exergy performance for 3 scenarios | Industrial rematching and integrated HEN/fired-heater exergy |
-| Aramco/Luberef Yanbu VDU 2022 | Vacuum distillation unit B-1001 | Published aggregate targets and retrofit economics | Stream table is image-only and not yet reliably transcribed |
+| Suez 2023 | Atmospheric crude distillation unit, Egypt | Tables 3/4 aggregate utilities, savings, costs and payback for two operation modes | Real refinery case; detailed stream table S1 is confidential/unavailable |
+| Aramco/Luberef Yanbu 2022 | Vacuum distillation unit B-1001 | Published aggregate targets and retrofit economics | Stream table is image-only and not yet reliably transcribed |
 | Swedish refinery 2020 | 16 units / 7 process areas | Site totals and utility-target scenarios; paper reports 212 streams | Site-wide energy targeting; individual 212-stream table not archived |
 | Classic 6H1C preheat train | Literature case reproduced in 2022 | Stream CP, exchanger duties/areas, utility loads | Useful reproducible benchmark; not counted as a new independent plant |
 
-The Aramco/Luberef Yanbu VDU case has source-reported aggregate targets, but its stream table remains unreadable at accessible image resolution. The 2026 oil-field treatment/stabilization case is separately archived as a non-refinery application; its data are available on request. The 2020 and 2025 fouling studies add published engineering/summary information, but their row-level time-series files are not publicly included. See the dataset status document before using them.
+The 2020/2022 fouling studies add published engineering and model information. Their row-level 1,240-day measurement series is not publicly provided. The 2025 fouling study reports 61,170 observations but the raw series is available on request only.
 
 ## Algorithmic benchmark archives
 
-- `datasets/PINCHCO-Benchmarks/`: 20 additional PINCHCO case folders (173 process-stream rows before de-duplication) plus the original Case 23 and 24 folders (29 rows). Related variants and repeated stream systems are flagged in the case index.
+- `datasets/PINCHCO-Benchmarks/`: 20 additional case folders (173 process-stream rows before de-duplication) plus the original Case 23 and 24 folders (29 rows). Related variants and repeated stream systems are flagged in the case index.
 - `datasets/PINCHCO-small-network-benchmarks-2018/`: 10 distinct 2H/2C literature systems (40 stream rows); several overlap with existing PINCHCO cases or have shared literature ancestry.
-- `datasets/PINCHCO-literature-problems-2018/`: multiple 3–8 stream literature problems, including reported network results, phase-change cases and derived variables clearly labelled.
+- `datasets/PINCHCO-literature-problems-2018/`: 7 distinct literature problem folders (46 process-stream rows in the source tables), including reported network results, phase-change cases and derived variables clearly labelled.
 - `datasets/OpenHENS-benchmarks/`: 18 CSVs (213 stream records) and one XLSX practice file; mixed industrial sectors and academic tests.
 - `datasets/min-matches-benchmarks/`: 51 minimum-utility-cost input cases, 54 derived minimum-number-of-matches instances and 18 GAMS source files. Random cases are synthetic; MNM inputs are derived representations.
 
-These counts describe files/rows and are not counts of independent refineries. Benchmark overlap is explicitly noted in each directory.
+These counts describe rows and benchmark instances, not independent refineries. Benchmark overlap is explicitly noted in each directory.
 
 ## Industrial fouling and process-energy datasets
-- `datasets/refinery-preheat-train-2020/`: 9 exchanger sections, geometry, deposition/removal parameters, cleaning durations/costs and economics. The 1,240-day time series is described in the paper but not published as a row-level file.
+- `datasets/refinery-preheat-train-2020/`: 9 exchanger sections, geometry, deposition/removal parameters, cleaning durations/costs and economics.
+- `datasets/refinery-preheat-train-dynamic-model-2022/`: bibliographic and licensing record for the complementary dynamic fouling paper. Publisher provides original CSV exports for Tables 3 and 4; they were not mirrored because the paper is CC BY-NC-ND 4.0. The 1,240-day raw series is not publicly downloadable.
 - `datasets/refinery-fouling-2025/`: six published variable summaries, each based on 61,170 observations, plus crude properties and exchanger geometry. Raw observations are available from the authors on request.
 - `datasets/Swedish-refinery-2020/`: 212 streams reported; site-level energy data and Table 1 targets stored, detailed rows unavailable.
 - `datasets/synthetic-refinery-data/OIL-019-XpertSystems/`: provenance only; explicitly synthetic, with material limitations. Not industrial validation evidence.
 - `datasets/EU28-industrial-waste-heat-2020/` and `datasets/IndustryHeat-EU-2026/`: sector-level data provenance. Original binaries were not transferred in this acquisition.
+- `datasets/Oilfield-treatment-stabilization-2026/`: aggregate oil-field treatment results; not a refinery stream dataset.
 
 ## Research folders
 | Path | Contents |
@@ -65,4 +68,4 @@ These counts describe files/rows and are not counts of independent refineries. B
 - [Minimum-matches archive](datasets/min-matches-benchmarks/README.md)
 
 ## Licence
-There is no blanket licence for all third-party content. Each source retains its own licence and restrictions. Some sources permit CC BY reuse, some CC BY-NC or non-commercial reproduction only, and some provide no explicit data licence. Review the per-dataset licence/provenance notes before redistribution or commercial use.
+There is no blanket licence for all third-party content. Each source retains its own licence and restrictions. Some sources permit CC BY reuse, some CC BY-NC or non-commercial reproduction only, some prohibit derivatives, and some provide no explicit data licence. Review the per-dataset licence/provenance notes before redistribution or commercial use.
