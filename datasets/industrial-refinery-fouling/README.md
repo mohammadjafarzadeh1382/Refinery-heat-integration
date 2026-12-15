@@ -1,0 +1,61 @@
+# Industrial refinery fouling datasets — acquisition and evidence register
+
+**Audit conclusion:** the eight items initially grouped together are not eight independent downloadable datasets. Several publications reuse the same refinery records. No complete raw Historian export was found publicly downloadable for the principal cases in this audit. This folder stores verified source metadata and exact published summary statistics only; it does not fabricate time-series rows.
+
+## Dataset lineages
+
+| Lineage | Publications | Reported scope | Access |
+|---|---|---|---|
+| INA/MOL Rijeka, Croatia | Ujević Andrijić & Rimac 2025; Rimac et al. 2022 | 61,170 five-minute observations; six measured channels; one exchanger; slightly over seven months | Data available on request from corresponding authors |
+| REF-X / Imperial hot-end PHT | Lozano-Santamaria & Macchietto 2020/2022; Diaz-Bejarano et al. 2018 | 1,240 daily averages for network; 1,174 daily averages for E04 | No public raw file found |
+| EORC / Esfahan, Iran | Mozdianfard & Behranvand 2013/2015; Diaz-Bejarano et al. 2017/2019 | Eight-year field investigation; 1,256-day E155AB analysis | No public raw file found |
+| Preem Sweden + unnamed US refinery | Ishiyama et al. 2019/2020 | Preem temperatures, flow and gauge pressure; US temperatures, flow and cleaning logs | No public raw file found |
+| Brazilian CDU HEN | Apio et al. 2023 | Real refinery case; some unavailable measurements estimated by constrained Kalman filter | No public raw file found |
+| Petrobras FoulingTR | Gonçalves de Assis et al. 2024 | 18-year programme, 20+ distillation units, real-time flow/temperature and digital-twin KPIs | Conference description only; raw data not public |
+
+## Critical de-duplication
+
+1. Rijeka 2022 and 2025 both concern INA/MOL Rijeka. Do not assume independent records. The 2025 paper is the strongest acquisition target: 61,170 five-minute rows and explicit on-request availability.
+2. REF-X 1,240 days and E04 1,174 days share the hot-end refinery network context and E04/E02AB/E05AB identifiers. Treat them as potentially overlapping data windows until the authors confirm.
+3. Esfahan 2013, 2015, 2017 and 2019 are one EORC data lineage. The 2015 paper describes an eight-year field investigation; the 2017 E155AB analysis reports 1,256 operating days. These are not four datasets.
+4. Preem and US are two separate refinery cases inside one deposit-aging paper.
+5. Brazil 2023 distinguishes actual measurements from Kalman-estimated unavailable variables. Estimates are not raw Historian tags.
+6. Petrobras 18 years describes a monitoring programme across more than 20 units, not an openly released 18-year CSV.
+
+## What has been saved
+
+- Rijeka: exact published Table 1 exchanger geometry, Table 2 six-channel descriptive statistics, Table 3 crude laboratory summary statistics.
+- E04: published statement of 1,174 daily observations and measured channel classes.
+- E155AB/EORC: published statement of 1,256 operating days, flow/temperature/pressure-drop data and deposit chemistry.
+- Preem/US: measured variable classes and case-study identity.
+- Brazil: measured-vs-estimated data boundary.
+- Petrobras: monitoring duration, unit coverage and process/KPI descriptions.
+
+## Acquisition priority
+
+1. Rijeka 2025: Nikola Rimac (nrimac@fkit.unizg.hr), Željka Ujević Andrijić (zujevic@fkit.unizg.hr).
+2. EORC/Esfahan: Mohammad Reza Mozdianfard and Elaheh Behranvand; request the eight-year archive and 1,256-day E155AB records.
+3. REF-X/E04: Federico Lozano-Santamaria and Sandro Macchietto; ask whether the two reported windows overlap.
+4. Preem/US: Edward Ishiyama (edward.ishiyama@htri.net) and Erik Falkeman.
+5. Brazil: Andressa Apio (andressaapio@hotmail.com).
+6. Petrobras: authors and Petrobras CENPES.
+
+## Licensing and validation rules
+
+Do not redistribute author-supplied raw data unless the owner grants redistribution rights. Keep raw measurements separate from cleaned values, estimates, model outputs and graph-digitized approximations. A plot digitization is never to be labelled original Historian data.
+
+## Source-specific files
+
+- dataset-register.csv
+- published-summary/rijeka-2025-process-statistics.csv
+- published-summary/rijeka-2025-exchanger-geometry.csv
+- published-summary/rijeka-2025-crude-lab-statistics.csv
+- RIJEKA-2025/README.md
+- REFX-HOTEND/README.md
+- EORC-ESFAHAN/README.md
+- PREEM-US/README.md
+- BRAZIL-CDU/README.md
+- PETROBRAS-FOULINGTR/README.md
+- data-request-templates.md
+
+**Current status: no full raw refinery Historian dataset was downloaded in this audit.** Rijeka is the most concrete acquisition opportunity because its paper explicitly offers the data on request.
