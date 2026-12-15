@@ -1,0 +1,15 @@
+element_or_compound,unit,sample_VGTO_1,sample_VGTO_2,sample_VGTO_3,sample_VGTO_4,sample_VGTO_5,sample_VBTO_1,sample_VBTI_2,source_table,source_doi,provenance
+C,wt%,3.99,1.61,1.81,2.22,2.08,4.23,3.27,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+H,wt%,0.99,0.97,0.91,1.37,1.60,1.27,1.35,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+N,wt%,0.24,0.85,1.64,1.60,2.61,3.28,1.63,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+O,wt%,17.08,19.02,17.92,33.49,39.24,43.95,39.17,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+S,wt%,25.70,26.11,25.70,21.54,19.42,14.40,13.39,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Fe,wt%,51.10,50.58,50.61,39.02,34.53,29.10,39.61,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Na,wt%,0.00,0.01,0.23,0.00,0.00,2.07,0.87,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Mg,wt%,0.00,0.13,0.14,0.11,0.00,0.10,0.10,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Ca,wt%,0.25,0.25,0.28,0.25,0.23,0.21,0.12,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Si,wt%,0.27,0.04,0.19,0.14,0.13,0.44,0.26,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Cl,wt%,0.03,0.10,0.03,0.00,0.00,0.74,0.09,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+V,wt%,0.04,0.02,0.08,0.26,0.14,0.14,0.13,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+Ni,wt%,0.32,0.31,0.45,0.01,0.00,0.07,0.01,Table 3,10.1016/j.fuel.2018.03.077,Exact published values
+crystalline_compounds,text,FeS,FeS,FeS,"FeS; FeO(OH); S","FeO(OH); FeS; S",FeS,"FeS; FeO(OH)",Table 3,10.1016/j.fuel.2018.03.077,Exact qualitative compounds as printed
