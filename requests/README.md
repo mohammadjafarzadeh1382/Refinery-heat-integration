@@ -6,7 +6,7 @@ Priority order:
 1. Preem Lysekil (CIT): best path to a full-refinery stream inventory.
 2. INA/MOL Rijeka (2025 Sensors study): real 61,170-row five-minute refinery time series.
 3. Lozano-Santamaria/Macchietto (2022): 1,240-day refinery preheat-train operating series.
-4. EPA: access and field crosswalk for publicly releasable non-CBI refinery ICR data.
+4. EPA: access and field crosswalk for publicly releasable non-CBI refinery ICR data; exact OMB candidate XLS object 23802001 identified but not yet inspected.
 5. Suez SOPC authors: permission for confidential CDU supplementary stream table.
 
 The requests explicitly ask for non-confidential/anonymized data, data dictionary, source/provenance notes, licence and publication/redistribution terms. They do not request confidential business information or imply that access has been granted.
