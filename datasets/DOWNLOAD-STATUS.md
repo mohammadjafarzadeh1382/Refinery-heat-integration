@@ -69,7 +69,7 @@ Updated 15 December 2026.
 - IndustryHeat-EU 2026 ZIP: `industry_heat_eu_v1.2.0.zip`, 79.5 kB, CC BY 4.0; metadata only.
 - Swedish refinery 212-row table: paper says 212 streams, no verified public machine-readable table.
 - 2020 refinery fouling 1,240-day row-level measurement series: described/figured, not published as downloadable rows.
-- 2022 dynamic model paper: publisher CSV downloads exist for Tables 3 and 4; download originals from the publisher and preserve unmodified (CC BY-NC-ND 4.0).
+- 2022 dynamic model paper: publisher page shows a CSV download control for Table 3; Table 4 is displayed as HTML and a separate CSV export was not verified. Preserve any obtained source file unmodified (CC BY-NC-ND 4.0).
 - 2025 fouling study 61,170-row time series: authors provide on request.
 - OPSU field oil preparation/stabilization stream table: image-based, supporting data available on request; aggregate result only.
 - Aramco/Luberef Yanbu VDU B-1001 Table 1: source confirms real historian-based hot/cold stream extraction, but the table is a low-resolution image that could not be reliably transcribed. Aggregate utility and retrofit numbers are stored.
