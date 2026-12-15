@@ -43,7 +43,7 @@ Drafts exist for Preem LYR, Rijeka, the 1,240-day fouling series, EPA field cros
 
 
 ## Normalized HCU integration status
-The 19 HCU stream records from the 2015 appendix transcription have also been appended to datasets/normalized/core-streams-canonical-v1.csv. The canonical table now contains 168 stream/segment records from 15 selected source files. HCU heat-capacity flow values are explicitly derived from the published Q and endpoint temperatures; they are not treated as independently measured CP data.
+The 19 HCU stream records from the 2015 appendix transcription and 22 Nynas 2011 stream segments have been appended to datasets/normalized/core-streams-canonical-v1.csv. The canonical table now contains 190 stream/segment records from 16 selected source files. HCU heat-capacity flow values are explicitly derived from published Q and endpoint temperatures; Nynas heat-capacity flow is derived from published mass flow and specific heat. Neither is represented as a directly measured CP field.
 
 
 ## Consolidated acquisition review — 15 December 2026
