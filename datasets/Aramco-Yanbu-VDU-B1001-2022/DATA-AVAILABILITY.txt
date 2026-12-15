@@ -1,0 +1,2 @@
+The article indicates that Table 1 contains selected VDU hot/cold stream information extracted from plant data. In this acquisition, only the low-resolution image representation of Table 1 was accessible and individual table values could not be reliably read. No stream-level CSV is included. Aggregate numbers in processed/aggregate-results.csv are transcribed from the article narrative and are not substitutes for Table 1.
+Source: https://www.ogj.com/refining-processing/article/14233848/pinch-analysis-spots-design-retrofits-to-support-aramco-unit-upgrades
