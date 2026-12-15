@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register.
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر ایجاد شده و رکورد HEN-BENCH-10SP1 ثبت شده؛ پوشش کل مخزن هنوز ناقص است.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -173,3 +173,10 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 
 ## قانون ثبت هر فعالیت
 برای هر تغییر وضعیت باید ثبت شود: تاریخ و Task ID، اقدام واقعی، فایل‌های تغییرکرده، منابع و شواهد، روش و پارامترها، نتیجه و آزمون، محدودیت‌ها، وضعیت جدید و commit/PR.
+
+
+### ثبت پیشرفت ممیزی دیتاست‌ها — 2026-12-16
+- اولین مورد در ترتیب مسیرها: `datasets/10SP1/`.
+- مستندات و CSV رونویسی‌شده اضافه شده‌اند؛ QA عددی و disposition در `datasets/10SP1/QA-REPORT.md` ثبت شده است.
+- این اقدام آغاز P1-04 است و به معنی تکمیل inventory یا master register کل مخزن نیست.
+- موارد باز: اجرای اسکریپت در CI، بازبینی مستقل رونویسی، licence review و بازتولید نتیجه الگوریتمی.
