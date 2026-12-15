@@ -1,0 +1,46 @@
+name: Validate 10SP1 benchmark
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/10SP1/**"
+      - ".github/workflows/validate-10sp1.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: 10sp1-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-10sp1:
+    name: Source table and published HEN result QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run deterministic 10SP1 validation
+        run: |
+          set -o pipefail
+          python datasets/10SP1/validate_10sp1.py | tee "${RUNNER_TEMP}/10sp1-validation.log"
+      - name: Add QA result to job summary
+        if: always()
+        run: |
+          if [ -f "${RUNNER_TEMP}/10sp1-validation.log" ]; then
+            cat "${RUNNER_TEMP}/10sp1-validation.log" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+      - name: Archive validation log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: 10sp1-validation-log
+          path: ${{ runner.temp }}/10sp1-validation.log
+          if-no-files-found: warn
