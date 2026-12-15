@@ -42,7 +42,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 
 | Folder | Archived status | Limitation |
 |---|---|---|
-| `EU28-industrial-waste-heat-2020` | Aggregate values from public preview | Original CC BY 4.0 XLSX not transferred |
+| `EU28-industrial-waste-heat-2020` | Original CC BY 4.0 XLSX recovered (83,341 bytes; SHA-256 verified) plus preview aggregates | Refinery subset is distillation reboiler/condenser aggregate data, not full stream table |
 | `IndustryHeat-EU-2026` | Metadata and source register | CC BY 4.0 ZIP binary not transferred |
 | `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
 | `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
