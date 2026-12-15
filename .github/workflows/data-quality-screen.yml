@@ -1,0 +1,33 @@
+name: Non-destructive data quality screening
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/normalized/core-streams-canonical-v1.csv'
+      - 'scripts/screen_canonical_data_quality.py'
+      - '.github/workflows/data-quality-screen.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refinery-data-quality-screen
+  cancel-in-progress: true
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Screen without modifying source values
+        run: python scripts/screen_canonical_data_quality.py
+      - name: Commit screening output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/normalized/data-quality-flags.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Add non-destructive canonical data quality screening"
+            git push
+          fi
