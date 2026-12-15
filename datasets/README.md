@@ -129,3 +129,10 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows, with Case 15 and Case 22 CP cross-source provenance explicitly documented.
 
 - [Recalculated 180-row audit CSV](normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv) provide the machine-readable rerun outputs.
+
+
+## Independent refinery historian validation
+
+- [Historian validation acquisition status](independent-historian-validation/HISTORIAN-INDEPENDENT-VALIDATION-STATUS-2026-12-16.md): current result is blocked because no authorized raw timestamped historian panel has been received; no independent validation metrics are claimed.
+- [Execution protocol](independent-historian-validation/VALIDATION-PROTOCOL.md): intake, timestamp/tag QA, physical reconciliation, chronological testing and reporting requirements.
+- [Empty raw-data intake schema](independent-historian-validation/HISTORIAN-RAW-DATA-SCHEMA.csv): schema only; contains no fabricated records.
