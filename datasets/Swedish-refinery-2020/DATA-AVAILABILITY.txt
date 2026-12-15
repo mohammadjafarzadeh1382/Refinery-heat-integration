@@ -1,0 +1,6 @@
+The article reports 212 thermal streams (122 hot and 90 cold) from an operating Swedish oil refinery. Stream temperatures and heat loads of most exchangers were collected in 2008 with process engineers.
+The accessible article provides site totals and system-aggregation target scenarios, but no complete machine-readable 212-row stream table or supplementary CSV was found. Only article-published aggregate values and Table 1 targets are transcribed here. The underlying per-stream values are not invented or reconstructed.
+
+Source: Svensson et al. (2020), Energies 13(4), 958.
+DOI: 10.3390/en13040958
+URL: https://www.mdpi.com/1996-1073/13/4/958
