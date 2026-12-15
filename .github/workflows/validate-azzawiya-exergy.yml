@@ -1,0 +1,51 @@
+name: Validate Azzawiya CDU exergy dataset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv"
+      - "datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exergy-destruction-by-exchanger.csv"
+      - "datasets/Azzawiya-refinery-CDU-exergy-2026/processed/scenario-performance.csv"
+      - "datasets/Azzawiya-refinery-CDU-exergy-2026/processed/case-basis.csv"
+      - "datasets/Azzawiya-refinery-CDU-exergy-2026/validation/**"
+      - "datasets/Azzawiya-refinery-CDU-exergy-2026/validate_azzawiya_exergy.py"
+      - ".github/workflows/validate-azzawiya-exergy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: azzawiya-cdu-exergy-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-azzawiya:
+    name: Exchanger energy and exergy QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Run deterministic energy and exergy validation
+        run: |
+          set -o pipefail
+          python datasets/Azzawiya-refinery-CDU-exergy-2026/validate_azzawiya_exergy.py | tee "${RUNNER_TEMP}/azzawiya-exergy-validation.log"
+      - name: Add QA result to job summary
+        if: always()
+        run: |
+          if [ -f "${RUNNER_TEMP}/azzawiya-exergy-validation.log" ]; then
+            cat "${RUNNER_TEMP}/azzawiya-exergy-validation.log" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+      - name: Archive validation log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: azzawiya-cdu-exergy-validation-log
+          path: ${{ runner.temp }}/azzawiya-exergy-validation.log
+          if-no-files-found: warn
