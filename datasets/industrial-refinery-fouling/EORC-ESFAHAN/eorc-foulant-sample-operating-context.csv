@@ -1,0 +1,8 @@
+sample_label_as_printed,origin_fluid,exchanger_name,tube_material,max_bulk_temperature_range_C,source_table,source_doi,provenance
+VGTO-1,VGO,E1A,carbon steel,180-120,Table 1,10.1016/j.fuel.2018.03.077,Exact published sample label and metadata
+VGTO-2,VGO,E2B,carbon steel,254-200,Table 1,10.1016/j.fuel.2018.03.077,Exact published sample label and metadata
+VGTO-3,VGO,E2A,not stated,not stated,Table 1,10.1016/j.fuel.2018.03.077,Blank source cells preserved as not stated
+VGTO-4,VGO,E3B,1.25Cr-0.5Mo,300-230,Table 1,10.1016/j.fuel.2018.03.077,Exact published sample label and metadata
+VGTO-5,VGO,E3A,not stated,not stated,Table 1,10.1016/j.fuel.2018.03.077,Blank source cells preserved as not stated
+VBTI-1,VB,E4,carbon steel,230-190,Table 1,10.1016/j.fuel.2018.03.077,Sample label as printed in Table 1; conflicts with Table 2/3 label VBTI-2
+VBTO-2,VB,E5,5Cr-0.5Mo,280-250,Table 1,10.1016/j.fuel.2018.03.077,Sample label as printed in Table 1; conflicts with Table 2/3 label VBTO-1
