@@ -53,3 +53,7 @@ The selected core stream datasets have a canonical unit table and provenance-awa
 
 ## Important interpretation
 The number of CSV rows, benchmark instances, streams, exchanger matches and plants are different measures. Never add them together and report the sum as the number of independent industrial datasets. Use the README and source register in each directory to establish the correct data boundary, units, source and reuse rights.
+
+
+## Additional refinery data source transcription
+- [Preem HCU 2015 appendix transcription](Preem-LYR-HCU-2015-transcription/README.md): 19 Table 9.1 stream rows and 32 Table 9.2 temperature measurements. Limited historical HCU appendix data only; source caveats and unit ambiguity are documented.
