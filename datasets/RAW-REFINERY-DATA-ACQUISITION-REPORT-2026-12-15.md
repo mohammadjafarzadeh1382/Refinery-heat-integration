@@ -89,3 +89,12 @@ A source cross-check established that Svensson et al. (2020), *Energies* 13(4), 
 This is strong evidence of a shared underlying source, but it does not prove that the 212 rows exactly equal the 2013 workbook. The acquisition plan has therefore been consolidated: obtain the CIT/Preem workbook once, preserve all provenance and quality flags, then crosswalk the stream IDs, process-unit mapping, dates and row counts against the 2020 publication before requesting or counting a second dataset. The focused clarification email is retained at `requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md`.
 
 No additional raw data have been claimed from this provenance link alone.
+
+
+## Additional public published stream table — Zawiya CDU (September 2026)
+
+A public article by Ali et al. (2026), *Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery: A Comparison of Pinch Analysis and a Simplified Superstructure Approach*, was inspected, including the original PDF Table 1 on printed pages 157–158. The article supplies nine Unit 10 process streams (six hot, three cold), with source/target temperatures, CP and enthalpy-change magnitudes. The values and a non-destructive CP·ΔT check have been archived in `datasets/Zawiya-refinery-CDU-2026/` and added to the canonical table.
+
+The paper explicitly says the case is the same crude-distillation unit studied by Rahouma et al. (2022). It reports a hot-utility target 374.4 kW lower than the earlier value while the cold-utility targets are nearly identical, attributing the difference to stream-data/net-heat-balance differences rather than a different ΔTmin. The 2026 table must therefore be retained as a second published version of the same unit, not counted as another independent refinery.
+
+The Table 1 arithmetic audit passes for all nine rows at printed precision. The article says C-1 and C-2 residuals are 0.006 and 0.008 kW due to rounding of CP. This is an internal source-table check, not independent historian validation. The paper does not provide the raw historian file, exchanger areas, TAC parameter breakdown or row-level measured/estimated flags.
