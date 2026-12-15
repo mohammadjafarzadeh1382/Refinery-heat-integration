@@ -58,3 +58,14 @@
 | EV-017 | بررسی حقوق منبع | datasets/10SP1/REUSE-AND-LICENCE-REVIEW.md | PDF mirror نشده؛ محدودیت انتشار عمومی ثبت شده |
 | EV-018 | گزارش جامع پذیرش | datasets/10SP1/QA-REPORT.md | پذیرفته برای benchmark HEN؛ غیرقابل استفاده به‌عنوان historian صنعتی |
 
+## 7. شواهد بسته ممیزی Aramco-Yanbu-VDU-B1001-2022
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-019 | lineage دو مقاله مکمل | datasets/Aramco-Yanbu-VDU-B1001-2022/SOURCE-REVIEW.md؛ OGJ 2022-01-03 و 2022-02-07 | یک سایت/یک مطالعه؛ داده Historian خام در مخزن موجود نیست |
+| EV-020 | 23 شاخص تجمیعی | datasets/Aramco-Yanbu-VDU-B1001-2022/processed/aggregate-results.csv | مقادیر baseline، retrofit، بخار و اقتصاد با scope و provenance |
+| EV-021 | مشخصات زمینه‌ای واحد | datasets/Aramco-Yanbu-VDU-B1001-2022/processed/unit-context.csv | 6 مقدار گزارش‌شده؛ VDU برابر 40,000 b/d |
+| EV-022 | دماهای روایی HEN | datasets/Aramco-Yanbu-VDU-B1001-2022/processed/process-temperature-observations.csv | 43 مشاهده دما؛ فاقد duty/flow/Cp |
+| EV-023 | گزارش QA | datasets/Aramco-Yanbu-VDU-B1001-2022/QA-REPORT.md | split گرمایش، utility deltas، MP/LP و جهت دماها کنترل شده |
+| EV-024 | validator و CI | datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py؛ .github/workflows/validate-aramco-yanbu.yml | اجرای اختصاصی در حال ثبت؛ نتیجه نهایی پس از تکمیل run درج می‌شود |
+| EV-025 | missing Table 1 و مسیر درخواست | datasets/Aramco-Yanbu-VDU-B1001-2022/DATA-AVAILABILITY.txt؛ requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md | جدول جریان در تصویر غیرقابل‌خواندن؛ درخواست DRAFT / NOT SENT |
+
