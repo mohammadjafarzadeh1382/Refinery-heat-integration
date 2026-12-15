@@ -80,3 +80,12 @@ The following primary gaps remain unresolved because the underlying data are not
 - EPA Component 3 and Component 4 spreadsheet attachments: public docket references are confirmed, but the prior guessed XLSX download endpoints returned HTTP 403. No file is marked downloaded without a valid binary and hash check.
 
 No synthetic or reverse-engineered records were used to fill these gaps.
+
+
+## Provenance consolidation: Preem LYR and the Swedish 212-stream case
+
+A source cross-check established that Svensson et al. (2020), *Energies* 13(4), 958, cite Andersson et al. (2013), *Pinch Analysis at Preem LYR*, as reference 44. The 2020 paper reports 212 thermal streams whose temperatures and heat loads were collected in 2008 with process-engineer support. The 2013 report states that the detailed full-refinery stream workbook and supporting background are administered by CIT Industriell Energi.
+
+This is strong evidence of a shared underlying source, but it does not prove that the 212 rows exactly equal the 2013 workbook. The acquisition plan has therefore been consolidated: obtain the CIT/Preem workbook once, preserve all provenance and quality flags, then crosswalk the stream IDs, process-unit mapping, dates and row counts against the 2020 publication before requesting or counting a second dataset. The focused clarification email is retained at `requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md`.
+
+No additional raw data have been claimed from this provenance link alone.
