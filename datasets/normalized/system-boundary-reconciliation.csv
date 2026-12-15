@@ -1,0 +1,6 @@
+dataset_id,metric,source_value,calculated_value,unit,relative_difference_percent,independence_basis,status,notes
+AZZAWIYA_CDU_2026,total_HEN_heat_recovery,44.823,44.82192,MW,0.002409,reported_crude_CP_and_temperature_segments,CONSISTENT_WITH_ROUNDING,"Six segment duties are derived from the same reported crude CP and segment temperature intervals; this checks aggregate reconciliation to reported total, not six independent hot-side duties."
+PREHEAT_6H1C_LITERATURE,total_crude_feed_heating,192.400,192.400,MW,0.000000,reported_crude_CP_times_total_temperature_rise,CONSISTENT,"520 kW/K times (390-20) K equals 192400 kW."
+PREHEAT_6H1C_LITERATURE,process_HEN_recovery,111.980,111.980,MW,0.000000,reported_exchanger_duty_sum,REPORTED,"Sum of six process exchanger duties; this is not the total cold-feed duty."
+PREHEAT_6H1C_LITERATURE,fired_heater_contribution,80.418,80.418,MW,0.000000,reported_heater_duty,REPORTED,"Fired-heater contribution."
+PREHEAT_6H1C_LITERATURE,HEN_plus_fired_heater,192.398,192.400,MW,0.001040,reported_HEN_and_heater_vs_CP_deltaT,CONSISTENT_WITH_ROUNDING,"The 2 kW difference is consistent with source rounding. Earlier checks incorrectly compared HEN recovery alone with total crude-feed heating."
