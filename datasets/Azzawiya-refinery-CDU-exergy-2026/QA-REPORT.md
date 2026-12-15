@@ -134,3 +134,22 @@ CI success means the stored transcriptions, calculations and expected source dis
 | PDF binary mirrored and page-image re-transcribed | NO; searchable full-text was inspected, direct PDF endpoint was inaccessible in this review |
 
 **Final disposition:** ACCEPTED FOR INDUSTRIAL CDU HEN/EXERGY CASE-STUDY COMPARISON AND METHOD-LEVEL REPRODUCTION WITH LIMITATIONS. Do not label it raw historian or fouling validation data.
+
+## 9. Continuous integration evidence
+
+Dedicated workflow: `.github/workflows/validate-azzawiya-exergy.yml`  
+Validator: `validate_azzawiya_exergy.py`
+
+Latest successful GitHub Actions run at the time of this report:
+- Run ID: `49675070984`
+- Commit tested: `8058559b9531888c9922c693bdcf06d66879980b`
+- Result: **success**
+- Run URL: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984
+- Archived log artifact ID: `16941659146`
+
+The run passed the six exchanger and hot/cold temperature checks, derived duty and hot-side CP calculations, E-3/E-4 source-value comparison, the constant-mCp exergy calculation within the declared 0.002 MW review band, Table 4 row sums, case-basis validation and scenario deltas. The log separately reports:
+- E-2 exergy residual −0.001697 MW as REVIEW.
+- Table 5 Base and S1 component-sum discrepancies +0.026 and +0.033 MW as REVIEW.
+- The 0.00108 MW aggregate heat residual and the fact that crude mCp is back-calculated from the same overall balance as LIMITATIONS.
+
+CI success confirms reproducibility of the documented checks and expected source discrepancies; it is not raw plant data validation.
