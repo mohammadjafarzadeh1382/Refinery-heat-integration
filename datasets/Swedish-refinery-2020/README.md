@@ -13,7 +13,7 @@ The paper studies a complex refinery on the west coast of Sweden with a crude-pr
 The authors report 212 thermal streams in total: 122 hot and 90 cold. Temperatures and heat loads for most refinery heat exchangers were collected in 2008 with help from process engineers. The detailed 212-row stream table is not supplied as a machine-readable supplementary data file in the accessible article. No individual stream rows have been reconstructed or fabricated here.
 
 ## Archived data
-- processed/site-summary.csv: site-level measured/reported heat totals and existing utilities.
+- processed/site-summary.csv: site-level measured/reported heat totals and existing utilities.\n- processed/published-site-energy-evidence.csv: structured machine-readable aggregate figures for stream counts, heat totals, furnace/steam contributions and current hot utility. This is aggregate evidence, not the 212 individual stream records.
 - processed/energy-targets-table1.csv: transcription of the article's Table 1, including 28 aggregation / DeltaTmin scenarios and four utility configurations where reported.
 - DATA-AVAILABILITY.txt: documents the missing machine-readable 212-stream file.
 
