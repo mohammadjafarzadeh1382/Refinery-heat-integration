@@ -66,6 +66,6 @@
 | EV-021 | مشخصات زمینه‌ای واحد | datasets/Aramco-Yanbu-VDU-B1001-2022/processed/unit-context.csv | 6 مقدار گزارش‌شده؛ VDU برابر 40,000 b/d |
 | EV-022 | دماهای روایی HEN | datasets/Aramco-Yanbu-VDU-B1001-2022/processed/process-temperature-observations.csv | 43 مشاهده دما؛ فاقد duty/flow/Cp |
 | EV-023 | گزارش QA | datasets/Aramco-Yanbu-VDU-B1001-2022/QA-REPORT.md | split گرمایش، utility deltas، MP/LP و جهت دماها کنترل شده |
-| EV-024 | validator و CI | datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py؛ .github/workflows/validate-aramco-yanbu.yml | اجرای اختصاصی در حال ثبت؛ نتیجه نهایی پس از تکمیل run درج می‌شود |
+| EV-024 | validator و CI | datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py؛ .github/workflows/validate-aramco-yanbu.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49673709574 | موفق؛ commit daaff2c8d21fc0dd4a3c000047e5aa2bb0670242؛ artifact 16941403500 |
 | EV-025 | missing Table 1 و مسیر درخواست | datasets/Aramco-Yanbu-VDU-B1001-2022/DATA-AVAILABILITY.txt؛ requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md | جدول جریان در تصویر غیرقابل‌خواندن؛ درخواست DRAFT / NOT SENT |
 
