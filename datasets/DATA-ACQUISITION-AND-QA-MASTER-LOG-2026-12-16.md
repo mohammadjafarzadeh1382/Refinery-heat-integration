@@ -158,3 +158,19 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Critical missing source: Part 2 Table 1 hot/cold stream table is embedded as an image whose accessible rendition is not readable with confidence. Raw historian, complete stream flow/duty/Cp data and the simulation model are not in the repository.
 - Data request `requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md` is DRAFT / NOT SENT.
 - Disposition: CLOSED FOR AGGREGATE CASE-STUDY USE; NOT a stream-level HEN benchmark or raw historian validation dataset. Never infer stream-level duties or Cp from aggregate targets/temperature-only observations.
+
+
+## 2026-12-16 — Azzawiya CDU preheat-train exergy case (2026)
+
+- Alphabetical dataset review order after Aramco Yanbu: `Azzawiya-refinery-CDU-exergy-2026`.
+- Primary source: Mahadzir and Maghtuf (2026), PAJE 10(2), Article 2, DOI 10.61762/pajevol10iss2art002; publisher policy confirms CC BY 4.0.
+- Six hot-service/crude exchanger matches reviewed; case-basis separated from scenario outcomes to prevent treating Base/S1 crude temperature 223°C as an observed S2 temperature.
+- Q_i recalculated as crude mCp × crude-side ΔT; six derived duties total 44.82192 MW vs source 44.823 MW (difference 0.00108 MW / 0.00241%). E-3 and E-4 source duties are preserved separately and match at 0.001 MW precision; remaining match Q fields stay derived.
+- Hot-side CP recalculated as Q / hot-side temperature drop; these CP values remain labelled derived.
+- Physical exergy recalculated for six exchangers with constant-mCp formula and T0=298.15 K; total calculated 5.152968 MW vs Table 4 5.154 MW. E-2 remains a review residual of -0.001697 MW (-0.342%).
+- Table 4 exchanger values sum exactly to HEN totals in all three scenarios. Table 5 system total does not equal HEN + heater components for Base (+0.026 MW) and S1 (+0.033 MW); S2 sums exactly. No source values were altered.
+- Scenario analysis: S1 reduces HEN destruction by 0.167 MW but leaves heater duty at 23.10 MW; S2 raises HEN destruction by 0.047 MW but reduces heater duty by 1.01 MW and raises overall system efficiency by 0.84 percentage points. Source-reported system-total residuals are still disclosed.
+- Anti-duplication check: possible broader-site overlap with the Zawiya 2022 CDU source is unconfirmed; Zawia 2026 folder is a separate catalytic reforming unit. No data folders were merged.
+- CI: run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984 SUCCESS; commit 8058559b9531888c9922c693bdcf06d66879980b; artifact 16941659146.
+- Request 09 for full-precision inputs and Table 5 clarification is DRAFT / NOT SENT.
+- Disposition: ACCEPTED FOR INDUSTRIAL CDU HEN/EXERGY CASE-STUDY COMPARISON WITH DISCLOSED SOURCE RESIDUALS; NOT raw Historian or fouling validation data.
