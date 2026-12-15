@@ -1,0 +1,6 @@
+source,heating_kW,area_m2,units,splits,annual_cost_kUSD_per_year,notes
+Gundersen_et_al,10465.2,7178.63,8,3,1748.00,"Isothermal splits."
+Barbaro_et_al,10465.2,6994.35,8,3,1739.12,"Same large problem family, scaled source representation."
+Velazquez,12411.0,5455.16,8,1,1862.86,"Alternative design."
+This_study,10067.0,7948.23,9,2,1722.05,"Alternative network."
+This_study,10090.0,7988.61,8,3,1722.08,"Alternative network."
