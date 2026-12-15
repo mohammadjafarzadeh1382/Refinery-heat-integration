@@ -68,6 +68,12 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Repository: `datasets/refinery-preheat-train-2020/`.
 - Nine modelled exchanger sections, geometry, deposition/removal kinetics, cleaning duration/costs and economic values. Article reports 1,240 daily measurements but not a row-level downloadable time series.
 
+### Dynamic refinery preheat-train model under fouling (2022)
+- Lozano-Santamaria, F. and Macchietto, S. (2022), “Assessment of a Dynamic Model for the Optimization of Refinery Preheat Trains under Fouling,” *Heat Transfer Engineering*, 43(15–16), 1349–1364. DOI: https://doi.org/10.1080/01457632.2021.1963537.
+- Publisher page: https://www.tandfonline.com/doi/full/10.1080/01457632.2021.1963537
+- Repository folder: `datasets/refinery-preheat-train-dynamic-model-2022/`.
+- Publisher provides original CSV downloads for Table 3 (exchanger/fouling/cleaning) and Table 4 (stream specifications/properties). They were not adapted/copied because the article has CC BY-NC-ND 4.0; download and preserve the original publisher files unmodified. The 1,240-day row-level measurement series is not publicly downloadable. This appears to be the same nine-section hot-end refinery network described in the 2020 paper in this repository; do not double-count as a second industrial dataset.
+
 ### CDU fouling data-driven study (2025)
 - “Data-Driven Fouling Detection in Refinery Preheat Train Heat Exchangers Using Neural Networks and Gradient Boosting,” *Sensors*, 25(16), 4936 (2025). DOI: https://doi.org/10.3390/s25164936.
 - Article: https://www.mdpi.com/1424-8220/25/16/4936
