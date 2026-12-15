@@ -10,6 +10,9 @@ Ujević Andrijić, Ž. & Rimac, N. (2025). “Data-Driven Fouling Detection in R
 - Corresponding author: Nikola Rimac, nrimac@fkit.unizg.hr
 - Co-author: Željka Ujević Andrijić, zujevic@fkit.unizg.hr
 
+## Related earlier Rijeka study
+Ujević Andrijić, Bolf, Rimac & Brzović (2022), “Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models.” Heat Transfer Engineering 43(21), 1852–1866. DOI https://doi.org/10.1080/01457632.2021.2016149. The article confirms continuously measured temperatures and flow rates from the INA/MOL Rijeka plant history database, but the accessible publication record does not state a row count or provide the raw file. It is the same refinery but should not be assumed to be the exact same exchanger/time window as the 2025 dataset without author confirmation.
+
 ## Verified scope
 - Plant: INA/MOL Rijeka refinery, Croatia.
 - Equipment: one industrial shell-and-tube exchanger, TEMA AES.
