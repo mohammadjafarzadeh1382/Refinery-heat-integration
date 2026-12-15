@@ -34,3 +34,26 @@ EPA page lists Brenda Shine for questions about the petroleum-refining sector: s
 
 ## Component 3 table extraction (15 December 2026)
 The official EPA technical memorandum in docket document 0078 was reviewed. It describes the five-tab Excel workbook, 130 submissions, 30 CBI claims aggregated so they cannot be traced to an individual refiner, and EPA's BDL/DLL/ADL conventions. A selected nine-record join of the publicly printed non-CBI facility-average Tables IV-1A and IV-1B has been transcribed to processed/component3-feed-chemistry-selected-9-records.csv. See COMPONENT-3-EXTRACTION-NOTES.md for the source, QC warnings and limitations. The full Excel workbook remains unmirrored; this extract is partial and is not the complete Component 3 dataset.
+
+## Exact EPA public docket-item crosswalk
+
+The current EPA landing page was opened and each Component 4 link was followed to capture its docket document identifier. The crosswalk is stored in `EPA-DOCKET-ITEM-CROSSWALK.csv`.
+
+| Component | Docket item | EPA artifact |
+|---|---:|---|
+| 1 | 0074 | Non-confidential Component 1 compilation memorandum |
+| 2 | 0076 | Emissions Data Quality Memorandum and Development of the Risk Model Input File |
+| 3 | 0078 | Summary of Distillation Feed Composition Analysis |
+| 4 | 0086 | Fluid Catalytic Cracking Unit memo and summary table |
+| 4 | 0085 | Delayed Coker Unit memo and summary table |
+| 4 | 0084 | Catalytic Reformer Unit memo and summary table |
+| 4 | 0079 | Hydrogen Plant memo and summary table |
+| 4 | 0080 | Sulfur Recovery Unit memo and summary table |
+| 4 | 0083 | Cooling Water memo and summary table |
+| 4 | 0081 | Fuel Gas memo and summary table |
+| 4 | 0082 | Wastewater memo and summary table |
+| 1–4 | 0064–0069 | Individual facility submissions organized by Facility ICR ID |
+
+The EPA landing page pairs each Component 4 memo with a summary spreadsheet. Some component artifacts share the same docket record in the landing page. The CSV crosswalk explicitly marks all original files as `not_mirrored` unless the corresponding binary has been independently deposited. The crosswalk is a retrieval index, not a claim that the files have been acquired.
+
+Official EPA landing page: https://www.epa.gov/stationary-sources-air-pollution/comprehensive-data-collected-petroleum-refining-sector
