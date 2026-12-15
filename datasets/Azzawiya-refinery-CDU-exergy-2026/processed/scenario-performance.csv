@@ -1,0 +1,15 @@
+metric,unit,base,scenario_1,scenario_2,source
+HEN_heat_recovery,MW,44.823,44.823,44.823,Abstract/Section 3
+HEN_exergy_destruction,MW,5.154,4.987,5.201,Table 5
+HEN_exergy_efficiency,percent,66,67,66,Table 5
+fired_heater_duty,MW,23.10,23.10,22.09,Table 5
+heater_exergy_destruction,MW,19.800,19.800,18.946,Table 5
+total_system_exergy_destruction,MW,24.980,24.820,24.147,Table 5
+overall_system_exergy_efficiency,percent,44.98,45.14,45.82,Table 5
+crude_flowrate,kg_per_h,312500,312500,312500,Section 2
+crude_temperature_before_HEN_C,degC,15,15,15,Section 2
+crude_temperature_after_HEN_C,degC,223,223,223,Section 2
+crude_CP, kW_per_K,215.49,215.49,215.49,Section 2
+fuel_LHV,kcal_per_kg,11850,11850,11850,Section 2
+furnace_efficiency,dimensionless,0.76,0.76,0.76,Section 2
+environment_reference_temperature,K,298.15,298.15,298.15,Methodology
