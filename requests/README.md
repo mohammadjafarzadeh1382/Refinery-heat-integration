@@ -17,3 +17,5 @@ The requests explicitly ask for non-confidential/anonymized data, data dictionar
 
 
 7. Reusable stream-property request template: 07_STREAM_THERMOPHYSICAL_PROPERTY_DATA_DICTIONARY_REQUEST.md. Use it with each author/data owner to request missing flow, composition, pressure, phase, Cp(T), enthalpy, physical properties, exchanger geometry, sensor provenance and quality flags.
+
+8. Yanbu VDU B-1001 (Aramco/Luberef, 2022): `08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md`. This asks the study authors for a readable Table 1 or authorized machine-readable/anonymized hot/cold stream extract, flow/property basis, source flags and reuse terms. **Draft only; not sent.**
