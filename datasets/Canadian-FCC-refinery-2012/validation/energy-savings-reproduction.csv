@@ -1,4 +1,4 @@
-check_id,method,calculated_CAD_per_year,source_CAD_per_year,difference_calculated_minus_source_CAD,relative_difference_percent,status
-ANNUAL_FUEL_SAVING,9.2 MW x 8400 h/y x 3.6 GJ/MWh / 0.85 x 5 CAD/GJ,1636517.65,1641000,-4482.35,-0.273,REVIEW - source inputs and reported saving are rounded
-ANNUAL_COST_RATE,9.2 MW x 178000 CAD/(MW y),1637600,1641000,-3400,-0.207,REVIEW - source inputs and reported saving are rounded
-ON_STREAM_HOURS,0.96 x 8760 h/y,8409.6,8400,9.6,0.114,REVIEW - source reports rounded annual hours
+check_id,method,calculated_value,source_value,difference_calculated_minus_source,relative_difference_percent,unit,status
+ANNUAL_FUEL_SAVING,9.2 MW x 8400 h/y x 3.6 GJ/MWh / 0.85 x 5 CAD/GJ,1636517.65,1641000,-4482.35,-0.273,CAD_per_year,REVIEW - source inputs and reported saving are rounded
+ANNUAL_COST_RATE,9.2 MW x 178000 CAD/(MW y),1637600,1641000,-3400,-0.207,CAD_per_year,REVIEW - source inputs and reported saving are rounded
+ON_STREAM_HOURS,0.96 x 8760 h/y,8409.6,8400,9.6,0.114,hours_per_year,REVIEW - source reports rounded annual hours
