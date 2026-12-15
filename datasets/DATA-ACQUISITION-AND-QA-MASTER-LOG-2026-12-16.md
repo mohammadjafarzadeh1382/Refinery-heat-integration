@@ -143,3 +143,5 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Publisher PDFs directly inspected in this pass: PINCHCO Cases 4, 8, 9, 10, 15, 20, 22, 23, 24 and 25; Zawiya CDU 2022; Kaduna VDU 2021.
 - Fresh PDF/page-level re-transcription of every remaining source group is still outstanding. The rerun is complete as an arithmetic recalculation of the 180 archived rows, not as full primary-source re-extraction or independent historian validation.
 - Reproducible script: [normalized/rerun_energy_balance_audit.py](normalized/rerun_energy_balance_audit.py); detailed report: [normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md).
+
+- Machine-readable rerun output: [180-row recalculated CSV](normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv).
