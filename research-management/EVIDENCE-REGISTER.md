@@ -54,7 +54,7 @@
 | EV-013 | کنترل موازنه حسابی | datasets/10SP1/energy-balance-audit.csv؛ datasets/10SP1/validate_10sp1.py | residual = 0.00 kW؛ کنترل حسابی درون‌منبعی |
 | EV-014 | شبکه منتشرشده Case 1 | datasets/10SP1/reference-case1-exchangers.csv؛ Declercq, Figure 17.4, PDF p.5 | 10 واحد؛ بازسازی duty هر stream و هزینه/مساحت |
 | EV-015 | گزارش بازتولید شبکه | datasets/10SP1/BENCHMARK-REPRODUCTION.md | area delta 0.01 m²؛ هزینه‌ها با اختلاف کمتر از 1 EUR/y |
-| EV-016 | CI بازتولیدپذیر | .github/workflows/validate-10sp1.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49670934397 | موفق؛ لاگ و artifact در اجرای GitHub ثبت شده |
+| EV-016 | CI بازتولیدپذیر | .github/workflows/validate-10sp1.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49671126468 | موفق؛ لاگ و artifact در اجرای GitHub ثبت شده |
 | EV-017 | بررسی حقوق منبع | datasets/10SP1/REUSE-AND-LICENCE-REVIEW.md | PDF mirror نشده؛ محدودیت انتشار عمومی ثبت شده |
 | EV-018 | گزارش جامع پذیرش | datasets/10SP1/QA-REPORT.md | پذیرفته برای benchmark HEN؛ غیرقابل استفاده به‌عنوان historian صنعتی |
 
