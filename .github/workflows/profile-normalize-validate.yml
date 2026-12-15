@@ -40,6 +40,9 @@ jobs:
             echo "No output changes."
           else
             git commit -m "Add normalized data staging and independent QA audit"
-            git pull --rebase origin main
+            git fetch origin main
+            git reset --mixed origin/main
+            git add datasets/processed/quality-and-normalization
+            git commit -m "Refresh normalized data staging and independent QA audit" || echo "No output delta after sync."
             git push origin HEAD:main
           fi
