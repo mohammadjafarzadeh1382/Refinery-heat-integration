@@ -65,3 +65,17 @@ The full MDPI article page was rechecked. The article explicitly reports 16 proc
 
 ## Public binaries successfully downloaded and checked
 An acquisition run obtained ten original source files totaling 144,738,852 bytes: EPA Component 1 ACCDB; three EPA Component 2 ZIPs; Preem LYR 2013 report PDF; Preem HCU 2015 thesis PDF; Swedish refinery 2020 paper PDF; Suez 2023 paper PDF; 2020 refinery fouling paper PDF; and the ancillary TUM continuous-distillation dataset ZIP. The 88.7 MB workflow artifact contains a complete SHA-256 manifest. The files are not yet marked as committed in the main repository because a concurrent documentation commit caused the binary push to be rejected as a stale-ref update. A follow-up run will retry against the latest branch head with rebase.
+
+## Final binary acquisition result — 15 December 2026 (supersedes earlier transfer notes)
+
+GitHub Actions run [49439917028](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49439917028) completed successfully and pushed commit `26d4b1d` to `main`. The current tree and manifest were fetched again after the push.
+
+- **22 original binary files committed**, total `163,089,033` bytes.
+- Manifest: `datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv` (24 attempts; 22 downloaded; 2 failed).
+- EPA: Component 1 ACCDB; Component 2 all-pollutant ZIP, HEM input ZIP and refinery maps ZIP; all 11 docket PDFs for Components 1–4.
+- Papers: Preem LYR 2013 report, Preem HCU 2015 thesis, Swedish refinery 2020 paper, refinery fouling 2020 paper, Rijeka 2025 paper and Suez ADU 2023 paper.
+- Ancillary: TUM continuous distillation lab dataset ZIP (not a refinery dataset).
+
+The two failed original-PDF downloads are the REF-X 2020 Imperial PhD thesis (HTTP 530/rate-limited across the repository/CDN routes tried) and the 2022 Taylor & Francis article PDF (HTTP 403). The publisher HTML text for the 2022 paper was verified; Table 3 exposes a CSV control but no stable direct download URL was retrieved, while Table 4 is displayed as HTML. No table transcription was committed because the article is CC BY-NC-ND 4.0.
+
+The full Preem stream workbook, Rijeka 61,170-row data, Swedish 212-row stream table, REF-X 1,240-day historian export, Suez confidential Table S1 and complete stream thermophysical-property data remain unavailable without author/refinery-owner approval. No author requests were sent in this run.
