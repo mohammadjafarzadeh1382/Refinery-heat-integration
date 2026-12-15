@@ -122,44 +122,63 @@ def is_expected(path: Path, kind: str) -> bool:
 def download(rel: str, url: str, licence: str, kind: str) -> dict[str, str]:
     dest = OUT / rel
     dest.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(url, headers={"User-Agent": "RefineryHeatIntegrationResearch/1.0"})
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; RefineryHeatIntegrationResearch/1.0)",
+            "Accept": "application/pdf,application/zip,application/octet-stream,*/*",
+        },
+    )
     tmp = dest.with_suffix(dest.suffix + ".part")
-    try:
-        with urllib.request.urlopen(req, timeout=90) as response:
-            length = response.headers.get("Content-Length")
-            if length and int(length) > MAX_BYTES:
-                return {"path": rel, "status": "skipped_over_99MB", "source_url": url,
-                        "bytes": length, "sha256": "", "licence_or_reuse": licence,
-                        "http_status": str(response.status), "notes": "GitHub single-file limit; use external archive/artifact"}
-            total = 0
-            with tmp.open("wb") as out:
-                while True:
-                    block = response.read(1024 * 1024)
-                    if not block:
-                        break
-                    total += len(block)
-                    if total > MAX_BYTES:
-                        out.close()
-                        tmp.unlink(missing_ok=True)
-                        return {"path": rel, "status": "skipped_over_99MB", "source_url": url,
-                                "bytes": str(total), "sha256": "", "licence_or_reuse": licence,
-                                "http_status": str(response.status), "notes": "GitHub single-file limit"}
-                    out.write(block)
-            if total == 0 or not is_expected(tmp, kind):
-                tmp.unlink(missing_ok=True)
-                return {"path": rel, "status": "failed_invalid_or_empty", "source_url": url,
-                        "bytes": str(total), "sha256": "", "licence_or_reuse": licence,
-                        "http_status": str(response.status), "notes": "Unexpected content/signature"}
-            tmp.replace(dest)
-            return {"path": rel, "status": "downloaded", "source_url": url,
-                    "bytes": str(total), "sha256": digest(dest), "licence_or_reuse": licence,
-                    "http_status": str(response.status), "notes": "Original file unchanged"}
-    except Exception as exc:
-        tmp.unlink(missing_ok=True)
-        return {"path": rel, "status": "failed", "source_url": url, "bytes": "",
-                "sha256": "", "licence_or_reuse": licence, "http_status": "",
-                "notes": f"{type(exc).__name__}: {exc}"}
-
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as response:
+                length = response.headers.get("Content-Length")
+                if length and int(length) > MAX_BYTES:
+                    return {"path": rel, "status": "skipped_over_99MB", "source_url": url,
+                            "bytes": length, "sha256": "", "licence_or_reuse": licence,
+                            "http_status": str(response.status), "notes": "GitHub single-file limit"}
+                total = 0
+                with tmp.open("wb") as out:
+                    while True:
+                        block = response.read(1024 * 1024)
+                        if not block:
+                            break
+                        total += len(block)
+                        if total > MAX_BYTES:
+                            out.close()
+                            tmp.unlink(missing_ok=True)
+                            return {"path": rel, "status": "skipped_over_99MB", "source_url": url,
+                                    "bytes": str(total), "sha256": "", "licence_or_reuse": licence,
+                                    "http_status": str(response.status), "notes": "GitHub single-file limit"}
+                        out.write(block)
+                if total == 0 or not is_expected(tmp, kind):
+                    tmp.unlink(missing_ok=True)
+                    return {"path": rel, "status": "failed_invalid_or_empty", "source_url": url,
+                            "bytes": str(total), "sha256": "", "licence_or_reuse": licence,
+                            "http_status": str(response.status), "notes": "Unexpected content/signature"}
+                tmp.replace(dest)
+                return {"path": rel, "status": "downloaded", "source_url": url,
+                        "bytes": str(total), "sha256": digest(dest), "licence_or_reuse": licence,
+                        "http_status": str(response.status), "notes": "Original file unchanged"}
+        except urllib.error.HTTPError as exc:
+            tmp.unlink(missing_ok=True)
+            if exc.code in {429, 500, 502, 503, 504} and attempt < 2:
+                delay = 5 * (attempt + 1)
+                print(f"Transient HTTP {exc.code} for {rel}; retrying in {delay}s")
+                time.sleep(delay)
+                continue
+            return {"path": rel, "status": "failed", "source_url": url, "bytes": "",
+                    "sha256": "", "licence_or_reuse": licence, "http_status": str(exc.code),
+                    "notes": f"HTTPError: {exc}"}
+        except Exception as exc:
+            tmp.unlink(missing_ok=True)
+            return {"path": rel, "status": "failed", "source_url": url, "bytes": "",
+                    "sha256": "", "licence_or_reuse": licence, "http_status": "",
+                    "notes": f"{type(exc).__name__}: {exc}"}
+    return {"path": rel, "status": "failed", "source_url": url, "bytes": "",
+            "sha256": "", "licence_or_reuse": licence, "http_status": "",
+            "notes": "Retry limit exhausted"}
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     rows = []
