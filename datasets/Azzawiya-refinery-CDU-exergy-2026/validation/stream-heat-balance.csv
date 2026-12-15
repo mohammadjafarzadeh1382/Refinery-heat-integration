@@ -1,5 +1,5 @@
-check,value,unit,status,notes
-crude_CP_times_total_temperature_rise,44.822,MW,consistent,"215.49 kW/K * (223-15) K"
-paper_total_HEN_heat_recovery,44.823,MW,source_reported,"Article abstract and Section 3"
-sum_of_six_per_match_derived_duties,44.82192,MW,consistent_with_rounding,"Per-match values derived from crude-side temperature intervals and rounded CP"
-absolute_difference_from_reported_total,0.00108,MW,rounding_difference,"About 0.0024% of reported total"
+check,calculated_value,source_reported_value,unit,absolute_difference,relative_difference_percent,status,provenance_note
+crude_CP_times_total_temperature_rise,44.82192,44.823,MW,0.00108,0.00240948,CONSISTENT_WITH_REPORTED_ROUNDING,"215.49 kW/K times 208 K; crude CP is itself derived from the source total heat and total temperature interval, so this is not an independent plant balance"
+sum_of_six_per_match_derived_duties,44.82192,44.823,MW,0.00108,0.00240948,CONSISTENT_WITH_REPORTED_ROUNDING,"Six duties recalculated from rounded crude CP and each crude-side interval; compare with source-reported total HEN heat recovery"
+E-3_individual_duty,3.01686,3.017,MW,0.00014,0.004640,ROUNDING_MATCH,"Only the E-3 source duty is independently readable in the extracted Table 1 text; the derived value rounds to the printed three decimals"
+E-4_individual_duty,7.32666,7.327,MW,0.00034,0.004641,ROUNDING_MATCH,"Only the E-4 source duty is independently readable in the extracted Table 1 text; the derived value rounds to the printed three decimals"
