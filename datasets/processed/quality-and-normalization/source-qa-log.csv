@@ -14,19 +14,113 @@ heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental da
 heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,profiled,303 nonempty rows; 22 columns; numeric cells=3322
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,profiled,241 nonempty rows; 29 columns; numeric cells=991
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,profiled,30 nonempty rows; 10 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,profiled,3003 nonempty rows; 3 columns; numeric cells=3003
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,profiled,3954 nonempty rows; 3 columns; numeric cells=3954
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,profiled,4435 nonempty rows; 3 columns; numeric cells=4435
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,profiled,3622 nonempty rows; 3 columns; numeric cells=3622
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,profiled,3716 nonempty rows; 3 columns; numeric cells=3716
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,profiled,3495 nonempty rows; 3 columns; numeric cells=3495
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,profiled,2988 nonempty rows; 3 columns; numeric cells=2988
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,profiled,3390 nonempty rows; 3 columns; numeric cells=5340
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,profiled,3635 nonempty rows; 3 columns; numeric cells=6075
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,profiled,2882 nonempty rows; 3 columns; numeric cells=3816
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,profiled,3321 nonempty rows; 3 columns; numeric cells=5133
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,profiled,3129 nonempty rows; 3 columns; numeric cells=3843
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,profiled,3770 nonempty rows; 8 columns; numeric cells=26365
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,profiled,4204 nonempty rows; 132 columns; numeric cells=29401
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,profiled,424 nonempty rows; 8 columns; numeric cells=2954
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,profiled,362 nonempty rows; 8 columns; numeric cells=2527
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,profiled,362 nonempty rows; 8 columns; numeric cells=2527
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,profiled,278 nonempty rows; 8 columns; numeric cells=1939
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,profiled,2203 nonempty rows; 5 columns; numeric cells=2203
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,profiled,42 nonempty rows; 30 columns; numeric cells=183
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,profiled,54 nonempty rows; 7 columns; numeric cells=324
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,profiled,1062 nonempty rows; 9 columns; numeric cells=7434
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,profiled,52 nonempty rows; 43 columns; numeric cells=2150
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,profiled,13 nonempty rows; 18 columns; numeric cells=47
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,profiled,52 nonempty rows; 23 columns; numeric cells=1122
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,profiled,51 nonempty rows; 23 columns; numeric cells=1122
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,profiled,51 nonempty rows; 23 columns; numeric cells=1122
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,profiled,52 nonempty rows; 23 columns; numeric cells=1122
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,profiled,1062 nonempty rows; 4 columns; numeric cells=2124
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,profiled,129 nonempty rows; 3 columns; numeric cells=129
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,profiled,51 nonempty rows; 11 columns; numeric cells=550
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,profiled,129 nonempty rows; 3 columns; numeric cells=129
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,profiled,51 nonempty rows; 11 columns; numeric cells=550
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,profiled,129 nonempty rows; 4 columns; numeric cells=129
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,profiled,51 nonempty rows; 11 columns; numeric cells=550
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,profiled,129 nonempty rows; 4 columns; numeric cells=129
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,profiled,51 nonempty rows; 11 columns; numeric cells=550
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,profiled,4 nonempty rows; 20 columns; numeric cells=32
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,profiled,4 nonempty rows; 20 columns; numeric cells=32
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,profiled,4 nonempty rows; 20 columns; numeric cells=32
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,profiled,4 nonempty rows; 20 columns; numeric cells=32
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,profiled,4 nonempty rows; 20 columns; numeric cells=42
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,profiled,10 nonempty rows; 4 columns; numeric cells=30
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,profiled,6 nonempty rows; 3 columns; numeric cells=18
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,profiled,6 nonempty rows; 4 columns; numeric cells=24
 refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,profiled,168 rows
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,profiled,19010 rows; 1 columns; sample cells retained=38020
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,profiled,19010 rows; 266 columns; sample cells retained=5056660
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125_ExamplePlot.png,,non_tabular_member,731186 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/Experiment_description_CoBra20241125.pdf,,non_tabular_member,736544 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/protocol_CoBra20241125.pdf,,non_tabular_member,366330 bytes; preserved in source ZIP
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,profiled,24616 rows; 1 columns; sample cells retained=49232
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,profiled,24616 rows; 267 columns; sample cells retained=6572472
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217_ExamplePlot.png,,non_tabular_member,720971 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/Experiment_description_CoBra20250217.pdf,,non_tabular_member,903481 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/Protocol_CoBra20250217.pdf,,non_tabular_member,2535369 bytes; preserved in source ZIP
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,profiled,18368 rows; 1 columns; sample cells retained=36736
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,profiled,18368 rows; 267 columns; sample cells retained=4904256
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218_ExamplePlot.png,,non_tabular_member,719233 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/Experiment_description_CoBra20250218.pdf,,non_tabular_member,673850 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/Protocol_CoBra20250218.pdf,,non_tabular_member,1086959 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/qa_report.json,,non_tabular_member,24068 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/manifest.json,,non_tabular_member,89861 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/industry/out_of_scope.parquet,,non_tabular_member,28149 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/industry/sectors_national_by_route.parquet,,non_tabular_member,157528 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/industry/facilities.parquet,,non_tabular_member,1068146 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/industry/sectors_national.parquet,,non_tabular_member,123470 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/industry/sectors_nuts2.parquet,,non_tabular_member,71042 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/coal_nuts2.parquet,,non_tabular_member,46964 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/electricity_nuts2.parquet,,non_tabular_member,71078 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/methane_nuts2.parquet,,non_tabular_member,68988 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/biomass_nuts2.parquet,,non_tabular_member,55646 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/hydrogen_nuts2.parquet,,non_tabular_member,17254 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/oil_nuts2.parquet,,non_tabular_member,70004 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/oil_facility.parquet,,non_tabular_member,329362 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/methane_facility.parquet,,non_tabular_member,327857 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/heat_facility.parquet,,non_tabular_member,51339 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/waste_nuts2.parquet,,non_tabular_member,14523 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/coal_facility.parquet,,non_tabular_member,243070 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/recovered_gas_nuts2.parquet,,non_tabular_member,12656 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/waste_facility.parquet,,non_tabular_member,75124 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/recovered_gas_facility.parquet,,non_tabular_member,24717 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/heat_nuts2.parquet,,non_tabular_member,18965 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/biomass_facility.parquet,,non_tabular_member,226709 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/electricity_facility.parquet,,non_tabular_member,311145 bytes; preserved in source ZIP
+refinery_context,datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip::industryforge_2023_20261003-1738/carriers/hydrogen_facility.parquet,,non_tabular_member,29029 bytes; preserved in source ZIP

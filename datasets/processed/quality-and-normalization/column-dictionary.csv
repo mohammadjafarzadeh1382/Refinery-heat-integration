@@ -202,3 +202,925 @@ refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xl
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_8,unclassified,not_stated_in_header
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_9,unclassified,not_stated_in_header
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_10,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 7:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,Kanal 12:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 7:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,Kanal 12:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_9,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_10,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_11,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_12,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_13,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_14,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_15,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_16,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_17,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_18,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_19,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_20,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_21,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_22,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_23,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_24,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_25,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_26,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_27,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_28,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_29,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_30,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_31,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_32,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_33,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_34,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_35,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_36,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_37,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_38,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_39,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_40,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_41,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_42,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_43,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_44,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_45,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_46,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_47,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_48,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_49,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_50,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_51,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_52,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_53,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_54,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_55,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_56,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_57,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_58,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_59,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_60,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_61,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_62,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_63,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_64,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_65,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_66,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_67,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_68,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_69,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_70,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_71,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_72,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_73,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_74,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_75,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_76,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_77,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_78,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_79,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_80,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_81,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_82,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_83,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_84,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_85,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_86,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_87,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_88,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_89,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_90,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_91,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_92,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_93,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_94,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_95,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_96,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_97,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_98,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_99,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_100,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_101,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_102,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_103,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_104,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_105,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_106,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_107,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_108,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_109,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_110,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_111,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_112,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_113,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_114,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_115,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_116,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_117,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_118,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_119,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_120,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_121,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_122,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_123,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_124,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_125,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_126,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_127,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_128,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_129,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_130,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_131,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,column_132,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 7:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,Kanal 12:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 7:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,Kanal 12:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 7:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,Kanal 12:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 7:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,Kanal 12:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,column_4,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,radius,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,radius__2,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,ash 25,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,cement 25,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,cement 130,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_7,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_8,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_9,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_10,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_11,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_12,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_13,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_14,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_15,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_16,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_17,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_18,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_19,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_20,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_21,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_22,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_23,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_24,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_25,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_26,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_27,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_28,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_29,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,column_30,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,density,thermophysical_property,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,cap force,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,temperature,temperature,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,z0,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,Hamaker,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,speed,speed_or_frequency,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,Refinery number,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,Region,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,Configuration Type,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,CO2 emissions from furnace and boilers (kg/bbl),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,CO2 emissions from SMR (kg/bbl),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,CO2 emissions from FCC (kg/bbl),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,H2 produced by SMR (kg/bbl),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,Coke produced by FCC (kg/bbl),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,CO2 emissions from refinery fuel gas (RFG) (kg/bbl),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Bio-crude oil,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Post-combustion CCS at furnaces and biolers,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Oxy-comnistion CCS at furnaces and biolers,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Post-combustion CCS at FCC,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Oxy-combustion CCS at FCC,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_21,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Post-combustion CCS at SMR,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_23,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_24,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_25,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,eSMR,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_27,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_28,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_29,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Biomass gasification,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_31,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_32,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_33,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Solar photovoltaic electrolysis,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_35,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_36,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_37,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,SMR,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_39,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_40,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_41,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,Crude oil,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,column_43,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Number,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Number__2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Title,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Category,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Status,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Country,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Operational Date,time,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Facility Capture Rate (million tons),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Facility Type,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Facility Capture Type,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Cost (US$ per tCO2),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Transport Code,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Facility Storage Code,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Facility Short Description,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Ref1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,Ref2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,CO2 emissions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,CO2 emissions reductions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_21,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_22,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,column_23,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,CO2 emissions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,CO2 emissions reductions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_21,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_22,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,column_23,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,CO2 emissions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,CO2 emissions reductions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_21,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_22,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,column_23,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,CO2 emissions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,CO2 emissions reductions of oil refining industry by region (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_21,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_22,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,column_23,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,Refinery number,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,Country,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,Configuration,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,Cumulative CO2 emissions (Mt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,Country,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,Country Codes,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,Cumulvative CO2 Emissions Reduction (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,Cumulative Mitigation Cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,Variation of oil refining cost from 2021 to 2070 compared to baseline cost by type,unclassified,mpa
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,Country,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,Country Codes,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,Cumulvative CO2 Emissions Reduction (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,Cumulative Mitigation Cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,Variation of oil refining cost from 2021 to 2070 compared to baseline cost by type,unclassified,mpa
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,Country,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,Country Codes,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,Cumulvative CO2 Emissions Reduction (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,Cumulative Mitigation Cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,Variation of oil refining cost from 2021 to 2070 compared to baseline cost by type,unclassified,mpa
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,Country,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,Country Codes,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,Cumulvative CO2 Emissions Reduction (Gt),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,Cumulative Mitigation Cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,Variation of oil refining cost from 2021 to 2070 compared to baseline cost by type,unclassified,mpa
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,Cumulative mitigation cost (US$2020 billion),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_2,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,Oil refining costs (US$2020 per bbl crude oil),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,Figure 2(a),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,Figure 2(b),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,Figure 2(c),unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,post-combustion CCS,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,oxy-combustion CCS,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,post-combustion CCS,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,biomass gasification,unclassified,not_stated_in_header
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,SPV,unclassified,not_stated_in_header

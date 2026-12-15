@@ -15,11 +15,11 @@ Generated from the raw files present in this repository.
 
 | Dataset class | Sheets/tables | Nonempty rows | Columns |
 |---|---:|---:|---:|
-| fouling_experimental | 10 | 9755 | 78 |
+| fouling_experimental | 36 | 63109 | 353 |
 | heat_exchanger_experimental | 1 | 303 | 22 |
 | heat_pump_experimental | 2 | 183 | 64 |
-| process_dynamic_experimental | 3 | 61994 | 3 |
-| refinery_context | 2 | 271 | 39 |
+| process_dynamic_experimental | 3 | 61994 | 800 |
+| refinery_context | 45 | 59704 | 686 |
 | refinery_real | 1 | 168 | 25 |
 
 ## Existing refinery stream energy-balance audit
@@ -36,7 +36,7 @@ The source-reported duty is never overwritten. Discrepancies are recorded alongs
 
 - source-sheet-inventory.csv: workbook/sheet/table dimensions and nonempty row counts.
 - column-dictionary.csv: original column names, conservative variable classes and header-based unit hints.
-- normalized-observations-long.csv.gz: gzip-compressed source row/column/value records with provenance.
+- normalized-observations-long-part-*.csv.gz: gzip-compressed, one-million-row shards of source row/column/value records with provenance; concatenate after decompression if needed.
 - source-qa-log.csv: parsing errors, missing sources and file notes.
 - refinery-stream-energy-balance-audit.csv: independent Cp·ΔT checks.
 - dataset-summary.csv: source-class coverage.

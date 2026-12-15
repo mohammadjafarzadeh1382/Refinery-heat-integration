@@ -14,7 +14,76 @@ heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental da
 heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,304,22,1,303,22,3322,4243,2423,read
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,312,29,2,241,29,991,1827,5162,read
 refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,282,10,2,30,10,0,48,252,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,3004,3,1,3003,3,3003,9009,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,3955,3,1,3954,3,3954,11862,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,4436,3,1,4435,3,4435,13305,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,3623,3,1,3622,3,3622,10866,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,3717,3,1,3716,3,3716,11148,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,3496,3,1,3495,3,3495,10485,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,2989,3,1,2988,3,2988,8964,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,3391,3,1,3390,3,5340,10170,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,3636,3,1,3635,3,6075,10905,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,2883,3,1,2882,3,3816,8646,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,3322,3,1,3321,3,5133,9963,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,3132,3,1,3129,3,3843,9387,0,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,31238,8,1,3770,8,26365,30137,23,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,32543,132,1,4204,132,29401,33608,521320,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,15465,8,1,424,8,2954,3384,8,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,363,8,1,362,8,2527,2895,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,363,8,1,362,8,2527,2895,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,279,8,1,278,8,1939,2223,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,2204,5,1,2203,5,2203,6609,4406,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,65,30,4,42,30,183,219,1041,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,56,7,2,54,7,324,324,54,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,1063,9,1,1062,9,7434,9558,0,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,53,43,1,52,43,2150,2193,43,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,15,18,2,13,18,47,194,40,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,66,23,1,52,23,1122,1142,54,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,104,23,1,51,23,1122,1122,51,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,105,23,1,51,23,1122,1122,51,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,88,23,1,52,23,1122,1142,54,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,1063,4,1,1062,4,2124,4248,0,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,130,3,1,129,3,129,387,0,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,52,11,1,51,11,550,560,1,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,14055,3,1,14054,3,20141,20144,22018,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,130,3,1,129,3,129,387,0,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,52,11,1,51,11,550,560,1,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,14055,3,1,14054,3,20141,20144,22018,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,130,4,1,129,4,129,387,129,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,52,11,1,51,11,550,560,1,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,14055,3,1,14054,3,20141,20144,22018,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,130,4,1,129,4,129,387,129,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,52,11,1,51,11,550,560,1,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,14055,3,1,14054,3,20141,20144,22018,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,5,20,1,4,20,32,51,29,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,5,20,1,4,20,32,51,29,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,5,20,1,4,20,32,51,29,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,5,20,1,4,20,32,51,29,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,5,20,1,4,20,42,61,19,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,11,4,1,10,4,30,40,0,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,7,3,1,6,3,18,18,0,read
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,7,4,1,6,4,24,24,0,read
 refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,169,25,1,168,25,,,,read
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,19011,1,1,19010,1,,,,read
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,24617,1,1,24616,1,,,,read
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,18369,1,1,18368,1,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,19011,266,1,19010,266,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,24617,267,1,24616,267,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,18369,267,1,18368,267,,,,read
