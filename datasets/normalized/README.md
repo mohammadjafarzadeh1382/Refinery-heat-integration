@@ -36,3 +36,7 @@ A numerical equality is not an independent validation if one side was calculated
 
 ## Scope
 This is a research harmonization layer, not a replacement for the source CSVs. Always cite the source-specific README and retain the original table's units and classifications. Keep benchmarks, measured industrial data, calculated fields and synthetic data distinct.
+
+
+## Property completeness
+See [THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv](THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv) for the field-by-field completeness and provenance status of each industrial source. The matrix intentionally distinguishes properties present in source papers from properties actually archived in this repository.
