@@ -15,6 +15,8 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
 | `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
 | `Swedish-refinery-2020` | Site energy totals and 28 aggregation/ΔTmin scenarios | Study reports 212 streams, but the detailed stream table is unavailable |
+| `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets; underlying workbook not yet acquired | Stream database and supporting PFDs held by CIT; permission/request needed |
+| `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
 | `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
 | `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
@@ -43,6 +45,11 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `EU28-industrial-waste-heat-2020` | Aggregate values from public preview | Original CC BY 4.0 XLSX not transferred |
 | `IndustryHeat-EU-2026` | Metadata and source register | CC BY 4.0 ZIP binary not transferred |
 | `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
+| `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
+
+## Normalized research layer
+
+The selected core stream datasets have a canonical unit table and provenance-aware audit under `normalized/`. Temperatures are °C, heat duty kW, heat-capacity flow kW/K, U kW/(m²·K), and mass flow kg/s. Only independently reported Q, CP and temperature values are counted as direct energy-balance checks. See `normalized/README.md` and `normalized/stream-energy-balance-audit-summary-v2.csv`.
 
 ## Important interpretation
 The number of CSV rows, benchmark instances, streams, exchanger matches and plants are different measures. Never add them together and report the sum as the number of independent industrial datasets. Use the README and source register in each directory to establish the correct data boundary, units, source and reuse rights.
