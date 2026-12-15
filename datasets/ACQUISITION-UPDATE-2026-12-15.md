@@ -70,7 +70,7 @@ An acquisition run obtained ten original source files totaling 144,738,852 bytes
 
 GitHub Actions run [49439917028](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49439917028) completed successfully and pushed commit `26d4b1d` to `main`. The current tree and manifest were fetched again after the push.
 
-- **22 original binary files committed**, total `163,089,033` bytes.
+- **22 original binary files committed**, total `163,089,034` bytes (recomputed from all 22 `downloaded` rows in the committed manifest).
 - Manifest: `datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv` (24 attempts; 22 downloaded; 2 failed).
 - EPA: Component 1 ACCDB; Component 2 all-pollutant ZIP, HEM input ZIP and refinery maps ZIP; all 11 docket PDFs for Components 1–4.
 - Papers: Preem LYR 2013 report, Preem HCU 2015 thesis, Swedish refinery 2020 paper, refinery fouling 2020 paper, Rijeka 2025 paper and Suez ADU 2023 paper.
