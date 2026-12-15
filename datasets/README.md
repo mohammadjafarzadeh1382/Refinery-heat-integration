@@ -12,10 +12,12 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot process streams, crude feed in sequential heating stages, 19 exchanger records, energy targets and retrofit outcomes | Crude CP values are segment averages derived from reported enthalpy and temperature |
 | `Canadian-FCC-refinery-2012` | 15 exchanger service rows, operating/economic inputs, utility targets | Simplified plant-based case; mCp not published; non-commercial reproduction with attribution |
 | `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
+| `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
 | `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
 | `Swedish-refinery-2020` | Site energy totals and 28 aggregation/ΔTmin scenarios | Study reports 212 streams, but the detailed stream table is unavailable |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
 | `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
+| `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
 | `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties and exchanger geometry | Raw time series available on request, not stored |
 
 ## Other industrial process case (not a refinery)
@@ -30,7 +32,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 |---|---|---|
 | `PINCHCO-Benchmarks` | 20 additional case folders, 173 process-stream rows before de-duplication; plus Cases 23/24 elsewhere | Multiple versions, variants and source cases; not 20 industrial plants |
 | `PINCHCO-small-network-benchmarks-2018` | Ten 2H/2C benchmark systems, 40 process-stream rows | Secondary compilation; examples share literature ancestry and some duplicate existing cases |
-| `PINCHCO-literature-problems-2018` | Literature problems with 3–8 streams, results and utility information | Tables transcribed from secondary compilation; units vary and some fields are derived |
+| `PINCHCO-literature-problems-2018` | Seven problem folders with 46 process-stream rows | Secondary compilation; units vary and some fields are derived |
 | `OpenHENS-benchmarks` | 18 CSVs (213 process-stream records) and one XLSX practice workbook | Mixed sectors, including food/dairy/spray-drying; not refinery-only |
 | `min-matches-benchmarks` | 51 MUC inputs, 54 derived MNM instances, 18 GAMS models | MUC files include synthetic cases; MNM are derived network representations |
 
