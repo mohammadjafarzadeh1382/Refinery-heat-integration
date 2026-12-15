@@ -1,8 +1,10 @@
 # Canonical stream table and QA protocol
 
 ## Files
+
+The canonical v1 file contains **149 normalized stream/segment records from 14 selected source files**. The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 149-row canonical file.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
-- `core-streams-validation-summary.csv`: first-pass summary retained for history; superseded by v2.
+- `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
 - `stream-energy-balance-audit-summary-v2.csv`: per-dataset counts of direct checks, derived/non-independent values, phase-change exclusions and failures.
 - `unit-normalization-and-validation.md`: full data dictionary and rules.
