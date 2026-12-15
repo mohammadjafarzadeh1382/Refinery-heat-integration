@@ -14,13 +14,13 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
 | `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
 | `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
-| `Swedish-refinery-2020` | Site energy totals and 28 aggregation/ΔTmin scenarios | Study reports 212 streams, but the detailed stream table is unavailable |
-| `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets; underlying workbook not yet acquired | Stream database and supporting PFDs held by CIT; permission/request needed |
+| `Swedish-refinery-2020` | Site energy totals, 28 aggregation/ΔTmin scenarios, and a structured 212-stream aggregate evidence CSV | Study reports 212 streams, but the detailed stream table is unavailable; aggregate evidence is not a 212-row stream table |
+| `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed |
 | `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
 | `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
 | `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
-| `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties and exchanger geometry | Raw time series available on request, not stored |
+| `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties, exchanger geometry and a structured source metadata CSV | Raw time series available on request, not stored |
 
 ## Other industrial process case (not a refinery)
 
@@ -47,7 +47,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
 | `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
 
-## Normalized research layer
+## Newly structured published-source evidence (15 December 2026)\n\n- `Swedish-refinery-2020/processed/published-site-energy-evidence.csv`: machine-readable aggregate evidence for the 212-stream refinery case; explicitly not individual stream rows.\n- `refinery-fouling-2025/processed/published-source-metadata.csv`: six-channel/61,170-point scope and exchanger geometry metadata; not the chronological raw data.\n- `Preem-LYR-2013/processed/published-refinery-energy-context.csv`: published whole-refinery aggregate context; not the underlying workbook.\n- `ACQUISITION-STATUS-UPDATE-2026-12-15.md`: new primary-source verification and remaining access-gated items.\n\n## Normalized research layer
 
 The selected core stream datasets have a canonical unit table and provenance-aware audit under `normalized/`. Temperatures are °C, heat duty kW, heat-capacity flow kW/K, U kW/(m²·K), and mass flow kg/s. Only independently reported Q, CP and temperature values are counted as direct energy-balance checks. See `normalized/README.md` and `normalized/stream-energy-balance-audit-summary-v2.csv`.
 
