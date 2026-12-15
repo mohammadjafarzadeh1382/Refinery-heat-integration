@@ -1,0 +1,18 @@
+DATA AVAILABILITY - Canadian FCC refinery Pinch case (2012)
+Review date: 2026-12-16
+
+Available in the repository:
+- Source-transcribed Table 1 with 15 equipment service rows.
+- Source-transcribed operating/economic inputs and Table 2 utility data.
+- Table 3 selected DeltaTmin assumptions.
+- Table 4 utility targets and Table 5 cross-pinch contributions.
+- Selected retrofit outcome summary and deterministic QA outputs.
+
+Not available in the source/repository:
+- Original raw Historian export or timestamped operating series.
+- Equipment tag IDs, measurement timestamps, sensor quality flags or calibration history.
+- Row-level statement whether each source value was measured, tested, simulated or taken from design documents.
+- Mass flow, Cp, mCp, U, exchanger area, process pressure, composition, phase properties, fouling resistance, cleaning records or pressure drop.
+- Full original calculation workbook or machine-readable model.
+
+The publication is a simplified extended case based on an existing 35,000 BPD FCC unit. Its published stream/equipment data supports a plant-based published case study and cross-pinch reference, but not independent validation against plant historian data. Missing quantities remain missing.
