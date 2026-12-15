@@ -37,3 +37,12 @@ If granted, the file can provide full-refinery hot/cold stream data with unit an
 
 ## Additional public partial HCU source (2015)
 A separate Chalmers Master's thesis by Cristina Murcia Mayo (2015), *Process Stream Data Analysis: Data Reconciliation and Gross Error Detection for Process Integration Studies*, reproduces a Preem-provided HCU source dataset in Appendix 9.1. A 19-row Table 9.1 and 32-temperature Table 9.2 transcription are stored at `datasets/Preem-LYR-HCU-2015-transcription/`. This is a **partial HCU dataset**, not the all-site 2013 `Pinch Analysis at LYR-Data` workbook and not a time series. Its source-table unit ambiguities, slash-separated readings and text-extraction caveats are documented in the transcription README.
+
+
+## Link to the Swedish 212-stream case (2020)
+
+Svensson et al. (2020), *Energies* 13(4), 958, explicitly cite this 2013 Preem LYR report as reference 44 and state that most of the 212 hot/cold stream temperatures and heat loads were collected in 2008 with process-engineer support. The relationship strongly suggests a shared underlying Preem LYR stream-data source, but the public paper does not prove that the 212-row set is identical to the full `Pinch Analysis at LYR-Data` workbook.
+
+Acquisition consequence: prioritize one request to CIT for the full workbook and its version/history, then crosswalk stream IDs, process units, dates and row counts against the 2020 paper's 212-stream case. Do not count the 2013 and 2020 publications as two independent refinery datasets until that comparison is complete.
+
+2020 paper: https://www.mdpi.com/1996-1073/13/4/958
