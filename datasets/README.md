@@ -19,7 +19,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed; possible source overlap with 2020 Swedish 212-stream paper must be checked |
 | `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
-| `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
+| `refinery-preheat-train-2020` / `independent-historian-validation/REF-X` | Nine exchanger sections; verified 1,240-day measured-data evidence; Figure 15 channel inventory; source dossier and author-request draft | Exact raw/processed 1,240-day historian file remains unavailable; no synthetic reconstruction is substituted |
 | `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
 | `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties, exchanger geometry and a structured source metadata CSV | Raw time series available on request, not stored |
 
