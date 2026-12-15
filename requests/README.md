@@ -21,3 +21,6 @@ The requests explicitly ask for non-confidential/anonymized data, data dictionar
 8. Yanbu VDU B-1001 (Aramco/Luberef, 2022): `08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md`. This asks the study authors for a readable Table 1 or authorized machine-readable/anonymized hot/cold stream extract, flow/property basis, source flags and reuse terms. **Draft only; not sent.**
 
 9. Azzawiya CDU exergy case (2026): `09_AZZAWIYA_CDU_EXERGY_SOURCE_CLARIFICATION.md`. This asks the authors to clarify full-precision exchanger inputs, the small E-2 exergy residual, the Base/S1 Table 5 component-sum discrepancies, scenario-2 heater-inlet temperature and any authorized non-confidential workbook. **Draft only; not sent.**
+
+
+10. Canadian FCC refinery (Natural Resources Canada, 2012): 11_NRCan_Canadian_FCC_adapted_data_permission.md. This asks for clarification on attributed, restructured CSV transcriptions under Crown copyright terms. **Draft only; not sent; no permission granted.**
