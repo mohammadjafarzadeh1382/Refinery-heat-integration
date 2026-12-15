@@ -1,4 +1,4 @@
-stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,shift_ATM_K,shift_Crisscross_K,U_f_kW_m2_K,mCp_kW_K_reported,stream_type
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,shift_ATM_K,shift_Crisscross_K,U_f_kW_m2_K,mCp_kW_K_reported_in_Case20_Table20_1,stream_type
 H1,150,60,1800,18.67,17,0.05,20,hot
 H2,90,60,2400,6.60,0,0.40,80,hot
 H3,181,180,1075,4.17,0,1.00,1075,hot
