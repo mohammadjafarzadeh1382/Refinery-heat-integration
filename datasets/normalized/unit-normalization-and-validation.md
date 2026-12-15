@@ -1,0 +1,95 @@
+# Unit normalization and independent energy-balance validation
+
+## 1. Canonical schema
+
+The normalized table is a long-form stream/segment table. Each row represents a stream interval or a clearly identified exchanger-side segment, not necessarily a separate physical process stream.
+
+| Column | Meaning |
+|---|---|
+| dataset_id | Stable case identifier |
+| data_class | Industrial refinery case, petrochemical case, academic HEN benchmark, etc. |
+| site | Plant/site or published benchmark identity |
+| process_unit | CDU, reformer, aromatics, crude fractionation, etc. |
+| stream_id | Original source stream label or exchanger-side segment label |
+| stream_role | Hot/cold process stream, utility-related service or stream segment |
+| segment_or_match | Exchanger match/stage ID where appropriate |
+| supply_temperature_C / target_temperature_C | Temperatures normalized to °C |
+| heat_duty_kW | Positive heat-duty magnitude in kW |
+| heat_duty_signed_kW | Hot streams negative, cold streams positive under this archive convention |
+| process_HEN_recovery_kW | Process-to-process recovery separated from heater duty |
+| hot_utility_contribution_kW | Fired-heater / external hot-utility contribution where known |
+| post_HEN_cold_utility_duty_kW | Utility cooler duty where explicitly available |
+| cp_kW_per_K | Heat-capacity flow, not specific heat Cp |
+| cp_basis | `reported_in_source_table`, `reported_in_source_figure`, `derived_from_enthalpy_and_deltaT`, etc. |
+| U_kW_m2_K | Overall heat-transfer coefficient or U·F value when published |
+| mass_flow_kg_s | Mass flow, normalized when source values exist |
+| phase_or_service | Sensible, isothermal/phase change, utility-related, or other source service |
+| temperature_source_unit | Original temperature unit before normalization |
+| duty_basis | Whether duty is directly transcribed, converted from source units, or derived |
+| source_file / source_table / source_license | Provenance and reuse information |
+| validation_note | Specific limitations and interpretation notes |
+
+## 2. Conversion rules
+
+- (T_{°C}=T_K-273.15).
+- (Q_{kW}=1000 Q_{MW}).
+- (Q_{kW}=Q_{MJ/h}/3.6).
+- (CP_{kW/K}=1000 CP_{MW/K}).
+- (U_{kW/(m^2K)}=U_{W/(m^2K)}/1000).
+- (dot m_{kg/s}=dot m_{t/h}	imes1000/3600).
+
+Do not convert a value based only on a column heading if the source itself has conflicting units. Preserve the source number and create an explicit ambiguity note (e.g. PINCHCO Case 6 MAGNETS).
+
+## 3. Independent sensible-heat check
+
+For a single-phase sensible stream with independently reported heat-capacity flow, temperatures and heat duty:
+
+[
+Q_{calc}=CP,|T_s-T_t|
+]
+
+[
+epsilon_Q(%)=
+100rac{|Q_{calc}-Q_{source}|}{max(|Q_{source}|,arepsilon)}
+]
+
+The audit uses 0.1% as a **triage threshold**, not a universal scientific tolerance:
+- (epsilon_Qle0.1%): consistent with rounding for the cases reviewed.
+- (0.1%<epsilon_Qle1%): flag for review.
+- (epsilon_Q>1%): major inconsistency; trace the source table and units.
+
+The tolerance must be adapted to source precision, measurement uncertainty and study context before publication.
+
+## 4. When not to use CP·ΔT as independent validation
+
+Do **not** call the following independent checks:
+- CP was calculated from (Q/|Delta T|), then multiplied back by (|Delta T|).
+- Q was calculated from CP·ΔT, then compared to CP·ΔT.
+- Latent-heat / condensation / evaporation / isothermal streams for which sensible CP is not applicable.
+- Crude-feed total heating load compared against process exchanger recovery only.
+- An exchanger match's hot-side and cold-side duties when one side's duty was defined from the other side's rounded data.
+
+For those cases, record the algebraic consistency, source-derived basis and independent evidence still needed.
+
+## 5. System boundary and sign convention
+
+- Hot process streams: negative signed duty; cold process streams: positive signed duty.
+- Utility services are kept separate from process streams.
+- A cold feed that passes sequentially through multiple exchangers is represented as multiple temperature segments only when the source explicitly gives segment boundaries. The segments remain one physical stream path.
+- Process-to-process heat recovery, external hot utility (e.g. fired furnace), and post-HEN cooling are separate quantities.
+- Do not use a system-wide energy sum until all process/utility boundaries, bypasses, flash/separation loads, losses and steam export/import are reconciled.
+
+## 6. Source-level corrections are not authorized by mathematical mismatch alone
+
+A failed CP·ΔT check does not tell us which field is wrong. Possible causes include transcription error, rounded values, incorrect CP, temperature measured at a different point, phase change, or a source table error. Retain the source values and log the issue. Correct a value only when a primary-source correction or author confirmation is obtained.
+
+## 7. Known exceptions in this repository
+
+- **PINCHCO Case 23:** C4 0.1174%, C8 0.3800%, C10 13.0444%. C10 needs source-author clarification.
+- **PINCHCO Case 24:** maximum 0.00135%; consistent.
+- **Zawia 2026 reformer:** maximum 0.00753%; consistent with rounding.
+- **Kuwait CDU 2021:** CP fields are derived; not independent checks.
+- **Azzawiya CDU 2026:** source CP is reported for the crude side; six individual duties and hot-side CP are derived. Aggregate duty is consistent with the paper.
+- **6H1C preheat train:** six hot exchanger duties check against reported CP; full crude duty 192.4 MW equals 111.98 MW HEN recovery plus 80.418 MW fired-heater input (within rounding). Do not label 111.98 MW as the full cold-stream duty.
+- **Case 9 Castillo:** utility-related services are explicitly flagged. Keep them out of a pure process-stream HEN unless the model boundary includes utility heat recovery.
+- **Case 26 Example 1:** isothermal evaporation/condensation streams excluded from sensible-heat CP checks.
