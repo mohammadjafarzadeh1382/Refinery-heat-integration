@@ -90,3 +90,11 @@ Nine published Table 1 stream records (six hot, three cold) have been transcribe
 This is not a new independent refinery dataset: the 2026 article explicitly says it analyzes the same Unit 10 CDU studied by Rahouma et al. (2022), and documents a 374.4 kW hot-utility-target difference. Keep the 2026 stream table as a separate version and reconcile the source data before combining them.
 
 It remains a published table transcription, not a historian export. The missing full Preem, Rijeka, REF-X and Suez data remain access-gated; the EPA companion spreadsheets remain uncollected through the currently blocked docket attachment endpoints.
+
+
+## Added public refinery cases
+
+- **Zawiya Unit 10 CDU (2026):** 9 published streams added. This is a second published data version of the same CDU studied by Rahouma et al. (2022), not an independent refinery. All 9 CP·ΔT arithmetic checks pass at printed precision; C-1/C-2 rounding residuals are 0.006/0.008 kW. Keep the two versions separate pending reconciliation.
+- **Shiraz distillation preheat section (2016):** 7 published process streams and 6 existing exchanger records added. The authors calculate Q from operating temperatures/flow data; the canonical data and audit mark all seven Q values as non-independent/derived, not direct duty measurements.
+
+The normalized canonical table now contains **206 stream/segment records from 18 selected source files**. These additions increase the amount of machine-readable published refinery evidence but do not close the access-gated historian-data gaps.
