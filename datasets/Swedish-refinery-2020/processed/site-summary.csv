@@ -1,0 +1,13 @@
+metric,value,unit,source_note
+refinery_crude_capacity,11.4,million_tonnes_per_year,West coast Sweden refinery
+process_units,16,count,Section 2.2
+process_areas,7,count,Section 2.2
+hot_streams,122,count,Majority exchanger temperatures and heat loads collected in 2008 with process engineers
+cold_streams,90,count,Majority exchanger temperatures and heat loads collected in 2008 with process engineers
+total_hot_stream_cooling_demand,1372,MW,Sum of hot process-stream loads
+total_cold_stream_heat_demand,1226,MW,Sum of cold process-stream loads
+furnace_heat_to_process,409,MW,Current operation
+steam_network_heat_to_process,167,MW,Current operation
+direct_process_to_process_heat_recovery,650,MW,Reported by authors as difference between 817 MW non-furnace process heat and 167 MW steam-delivered heat
+high_pressure_steam_from_utility_boilers,25,MW,Current operation
+current_hot_utility_demand,434,MW,409 MW furnace heat plus 25 MW HP steam utility boiler input
