@@ -63,3 +63,14 @@
 - محدودیت: no complete stream IDs/duties/flow/Cp; no independent raw energy-balance validation; publisher redistribution licence not established; author request remains unsent draft.
 - اثر: dataset review closes for aggregate case-study use. Reproducible Pinch curves, stream-level targeting and full HEN optimization remain blocked until an authorized readable Table 1/source extract is obtained.
 - وضعیت: ACTIVE
+
+## DEC-010 — Azzawiya CDU exergy case disposition and source-residual handling
+- تاریخ: 2026-12-16
+- تصمیم: دیتاست Azzawiya CDU exergy 2026 برای industrial HEN/exergy case-study comparison و method-level reproduction پذیرفته شود؛ به‌عنوان raw Historian یا fouling time series پذیرفته نشود.
+- شواهد: Mahadzir & Maghtuf (2026), DOI 10.61762/pajevol10iss2art002؛ شش exchanger interval؛ Table 4/5؛ validator و CI run 49675070984.
+- روش: per-match Q با crude mCp×ΔT؛ hot-side CP با Q/ΔT_hot؛ physical exergy change با فرمول constant-mCp و T0=298.15 K؛ مقایسه با Table 4 و ممیزی جمع componentهای Table 5.
+- نتایج: duty derived total 44.82192 MW در برابر 44.823 MW source؛ maximum absolute per-exchanger exergy residual 0.001697 MW (E-2)؛ Table 4 row sums exact؛ Table 5 total-system residual در Base/S1 برابر 0.026/0.033 MW و در S2 صفر.
+- محدودیت: mCp crude از steady-state balance back-calculated؛ hot CP و Qهای match-level مشتق‌شده‌اند؛ no raw historian, area, U, DP, fouling or cleaning series؛ PDF binary در این pass mirror نشده؛ PDF page-image visual re-transcription انجام نشده.
+- رابطه منابع: احتمال همپوشانی سایت با Zawiya CDU 2022 وجود دارد اما same asset/campaign تأیید نشده؛ دو پرونده merge یا دو site مستقل محسوب نشوند تا crosswalk.
+- اثر: پرونده برای case-study بسته است؛ دو residual منبع حل‌نشده حفظ می‌شوند؛ request source clarification در وضعیت draft/not sent می‌ماند.
+- وضعیت: ACTIVE
