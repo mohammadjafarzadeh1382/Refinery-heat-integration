@@ -1,0 +1,7 @@
+target_id,utility_or_scope,existing_duty_MW,target_duty_MW,source_scope_MW,savings_CAD_per_year,source_table,notes
+HOT_TOTAL,Total hot demand,20.3,11.1,9.2,,Table 4,Published aggregate hot-utility target
+COLD_TOTAL,Total cold demand,65.9,56.7,9.2,,Table 4,Published aggregate cold-utility target
+FURNACE,Fired Heater,20.3,11.1,9.2,1641000,Table 4,Reported annual target saving
+STEAM,17 barg Steam Generation,18.4,18.4,0.0,0,Table 4,Already at target
+AIR,Air Cooling,20.0,32.0,-12.0,0,Table 4,Air-cooling target increases
+COOLING_WATER,Cooling Water,27.5,6.3,21.3,0,Table 4,Source-reported scope retained despite 0.1 MW arithmetic difference from displayed endpoints
