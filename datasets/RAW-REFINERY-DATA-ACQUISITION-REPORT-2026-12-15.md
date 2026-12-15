@@ -41,3 +41,20 @@ Zenodo record: https://zenodo.org/records/14059681
 5. **Synthetic/benchmark data:** useful for algorithm testing only; never claim industrial validation.
 
 The machine-readable companion is `RAW-REFINERY-DATA-PRIORITY-REGISTER.csv`.
+
+
+## Follow-up recovery result
+
+A second public-endpoint retry successfully recovered the original EU28 industrial process/waste-heat workbook:
+- File: `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx`
+- HTTP: 200
+- Size: 83,341 bytes
+- SHA-256: `c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e`
+- The XLSX signature was validated by the acquisition runner and the hash matches the publisher-reported hash.
+- This improves the public archive, but the refinery subset remains reboiler/condenser heat aggregates, not full hot/cold process-stream rows.
+
+The same recovery run did **not** obtain the EPA Component 3 workbook or Component 4 summary spreadsheets: the guessed `downloads.regulations.gov/.../content.xlsx` endpoints returned HTTP 403. The EPA landing page confirms that these spreadsheets exist, but its link resolves to the docket memorandum document, not a directly exposed spreadsheet URL. The EPA Component 3 memo says the workbook has five tabs and contains non-CBI raw distillation-feed sample results; it reports 130 facility submissions, of which 30 CBI submissions are included only in non-identifying aggregate form. The public raw tab is refinery-derived feed-characterization data, not a HEN stream table.
+
+No full Preem, Rijeka, Swedish 212-stream or REF-X historian file was received in this session. These remain access-gated. No confidential records were bypassed, and no data were synthesized to fill the gaps.
+
+**Updated completion decision:** the EU28 public workbook is now archived. The primary raw refinery operating/stream datasets remain incomplete. The next step requiring external access is obtaining the original EPA docket spreadsheet/document attachments and receiving the author/owner data packages for the named refinery cases.
