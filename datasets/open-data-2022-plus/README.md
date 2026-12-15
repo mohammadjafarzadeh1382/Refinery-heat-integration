@@ -1,0 +1,43 @@
+# Open thermal and process datasets (2022+)
+
+This collection supplements the refinery-specific public material already in this repository. Priority is given to datasets published from 2022 onward, with raw measurements and downloadable files rather than papers that only describe unavailable data.
+
+## Acquisition status
+
+Run **Acquire open thermal datasets (2022+)** from GitHub Actions, or push a change to the downloader/workflow. The workflow downloads selected Zenodo files, computes SHA-256, records the Zenodo checksum and metadata, and commits files smaller than 80 MiB to this private repository.
+
+Raw files are stored under `raw/<Zenodo-record-id>/`. The authoritative acquisition record is `ACQUISITION-MANIFEST.csv`; skipped or failed files are listed in `ACQUISITION-ISSUES.csv`.
+
+## Selected sources
+
+| Year | Dataset | What the raw data contain | Relevance to this project | Limitation |
+|---|---|---|---|---|
+| 2026 | [Heat Exchanger Design Framework for Particle-Contaminated Waste Heat](https://zenodo.org/records/18755474), DOI [10.5281/zenodo.18755474](https://doi.org/10.5281/zenodo.18755474) | Short- and long-term pressure-drop and temperature measurements, including shell-side/tube-side tests and sensitivity data | **High** — direct fouling / pressure-drop / heat-transfer evidence for fouling-model development | Experimental waste-heat test rig, not refinery historian data; paper status and exact operating conditions must be checked before combining |
+| 2024 | [Variable-capacity heat-pump refrigerant-charge experiments](https://zenodo.org/records/14258572), DOI [10.5281/zenodo.14258572](https://doi.org/10.5281/zenodo.14258572) | Raw data from 75 experiments: temperatures, gauge pressures, volumetric flow rates, compressor electric power and ambient pressure | **Medium-high** — thermodynamic consistency, flow/temperature response and model testing | Heat-pump system, not refinery service; source metadata identifies CC BY-NC 4.0, so retain attribution and non-commercial restrictions |
+| 2022 | [Supercritical CO2 tri-partite gas-cooler experiments](https://zenodo.org/records/6405324), DOI [10.5281/zenodo.6405324](https://doi.org/10.5281/zenodo.6405324) | Experimental data for three brazed-plate heat exchangers across DHW, space-heating and combined modes; inlet pressure, temperature and mass-flow effects | **High for exchanger calculations** — thermal duty, pressure/temperature and flow-response checks | CO2/water heat-pump application, not refinery fluids; license must be read from record metadata and cited |
+| 2024 | [Global oil-refinery plant-level decarbonization pathways](https://zenodo.org/records/14059681), DOI [10.5281/zenodo.14059681](https://doi.org/10.5281/zenodo.14059681) | Supporting spreadsheets, including process-unit-based carbon emissions and plant-level mitigation pathways | **Medium for refinery context** — benchmarking and energy/emissions context | Not stream-by-stream exchanger data; record page currently does not display a clear license, so do not redistribute beyond permitted research use |
+| 2025 | [DLR CoBra high-temperature heat-pump demonstrator](https://zenodo.org/records/15862451), DOI [10.82481/cobra.2025](https://doi.org/10.82481/cobra.2025) | 1-Hz sensor/actuator readings across 23 test days: temperatures, pressures, speeds, mass flows, valve positions and operating protocols | **Medium** — dynamic thermal-system and time-series validation methods | Not a refinery and not an exchanger-only dataset; selected representative test days only; apply the author's 2026 correction for sink mass-flow sensor BFB003 |
+
+## Research use and data separation
+
+Do **not** merge these datasets into one artificial refinery dataset. Keep separate source-level tables and labels:
+
+1. `refinery_real`: actual refinery evidence (EPA and other plant sources already in this repository).
+2. `fouling_experimental`: experimental fouling and pressure-drop measurements.
+3. `heat_exchanger_experimental`: non-refinery exchanger / heat-pump experiments.
+4. `process_dynamic_experimental`: high-frequency demonstrator measurements.
+5. `refinery_context`: refinery-level emissions and decarbonization context.
+6. `simulation_generated`: any synthetic or process-simulator-generated cases, clearly marked as simulated.
+
+Use non-refinery experimental datasets to test equations, numerical solvers, feature pipelines and dynamic methods—not as proof of refinery-wide field performance. Report validation separately by source and domain.
+
+## Licensing
+
+Open access is not automatically equivalent to an unrestricted redistribution license. The downloader records the license identifier returned by Zenodo. Preserve source attribution, DOI, checksums and any non-commercial/share-alike conditions. Before making this repository public or redistributing any file, confirm the specific record's license and terms. Files with missing license metadata must be treated conservatively.
+
+## Reproducibility
+
+- Downloader: `scripts/acquire_open_thermal_datasets.py`
+- Workflow: `.github/workflows/acquire-open-thermal-data.yml`
+- Manifest: `ACQUISITION-MANIFEST.csv`
+- Issues: `ACQUISITION-ISSUES.csv`
