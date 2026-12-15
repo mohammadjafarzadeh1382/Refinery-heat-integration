@@ -1,0 +1,33 @@
+# US EPA 2011 Petroleum Refinery Information Collection Request (ICR)
+
+## Official source
+US Environmental Protection Agency, *Comprehensive Data Collected from the Petroleum Refining Sector*:
+https://www.epa.gov/stationary-sources-air-pollution/comprehensive-data-collected-petroleum-refining-sector
+
+The 2011 ICR was sent to U.S. petroleum-refining facilities to collect:
+1. facility questionnaire on processing characteristics and controls;
+2. emissions inventories;
+3. distillation-feed sampling and analysis;
+4. source testing at selected refinery emission sources.
+
+The EPA publishes non-confidential (non-CBI) compiled data and identifies individual facility submissions in federal docket documents 0064–0069. Some data submitted by refineries were designated confidential business information (CBI) and are not public. This repository does not seek or include CBI.
+
+## Direct public files identified on EPA page
+- Component 1 non-confidential compiled database (Access): https://www.epa.gov/sites/default/files/2016-06/petroleumrefineryicr_component1_non-cbi_master_copy_to_post.accdb (56.75 MB).
+- Component 2 non-CBI final emission inventory (ZIP): https://www.epa.gov/sites/default/files/2016-07/petrefactualemissionshapcapotherthru20140131.zip (31.88 MB).
+- Component 3 distillation-feed composition analysis: EPA page links to the non-CBI consolidated spreadsheet and a separate aggregate file that incorporates CBI data without identifying facility-specific records.
+- Component 4 includes unit-specific source-test memoranda and spreadsheets for FCC, delayed coker, catalytic reformer, hydrogen plant, sulfur recovery, cooling water, fuel gas and wastewater.
+- The raw facility submissions are in Regulations.gov docket EPA-HQ-OAR-2010-0682, documents 0064–0069.
+
+## Relevance to HEN / refinery data
+This is a valuable multi-refinery data source for facility/unit mapping, process configuration, crude-feed chemistry, FCC/reformer/coker context, cooling systems, and some process/control questionnaire fields. It is **not guaranteed to include complete hot/cold HEN stream tables, exchanger-level inlet/outlet histories or fouling time series**. Use it as a cross-source and unit-context dataset until individual field names and coverage have been inspected.
+
+## Acquisition status
+The official landing page and direct public file URLs have been verified. The Access/ZIP binaries and docket attachments were not downloaded in this session because the execution environment could not resolve external download hosts. This folder contains source metadata and an acquisition plan, not those raw files.
+
+## Contact
+For questions about the petroleum refining sector, EPA lists Brenda Shine:
+- `shine.brenda@epa.gov`
+- +1 919-541-3608
+
+A draft request for a field crosswalk and confirmation of process variables in the public files is available in `requests/03_EPA_REFINERY_ICR_CROSSWALK_REQUEST.md`. Only publicly releasable non-CBI data should be used.
