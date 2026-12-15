@@ -1,0 +1,8 @@
+metric,value,unit,scope,source_year,source_location,interpretation
+process_units,18,count,whole refinery,2010-2011,Pinch Analysis at Preem LYR report,Service areas and tank farm excluded
+net_refinery_heat_demand,409,MW,whole refinery,2010-2011,Section 2.2,Studied operating case
+process_steam_used_for_heating,167,MW,whole refinery,2010-2011,Section 2.2,Internally generated steam used in process
+steam_expanded_or_other_uses,16.8,MW,whole refinery,2010-2011,Section 2.2,Reported approximate value
+unrestricted_minimum_heat_demand,199,MW,whole refinery,2010-2011,Section 4.1,Theoretical all-stream integration target
+unrestricted_theoretical_saving,210,MW,whole refinery,2010-2011,Section 4.1,Not an implementable retrofit estimate
+stream_inventory_workbook_available,0,boolean,whole refinery,2013,Section 2.1,Workbook administered by CIT; not public in the report
