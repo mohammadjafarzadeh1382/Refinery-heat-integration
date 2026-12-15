@@ -45,3 +45,16 @@
 - برای فایل بیرونی، DOI/URL و مجوز ثبت شود.
 - اگر محل دقیق تأیید نشده، «نیازمند بازبینی مسیر» درج شود.
 - مسیرهای نیازمند تأیید تا زمان snapshot قطعی تلقی نمی‌شوند.
+
+## 6. شواهد بسته‌شدن دیتاست 10SP1
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-011 | جدول منبع و رونویسی 10SP1 | datasets/10SP1/10sp1-source-transcription.csv؛ Declercq, Case 17, Table 17.1, PDF p.1 | 11 رکورد؛ تطبیق 44 سلول عددی |
+| EV-012 | بازبینی مجدد منبع | datasets/10SP1/SOURCE-RECHECK.md | تطبیق دوم‌مرحله‌ای دیداری؛ بازبین انسانی دوم اخذ نشده |
+| EV-013 | کنترل موازنه حسابی | datasets/10SP1/energy-balance-audit.csv؛ datasets/10SP1/validate_10sp1.py | residual = 0.00 kW؛ کنترل حسابی درون‌منبعی |
+| EV-014 | شبکه منتشرشده Case 1 | datasets/10SP1/reference-case1-exchangers.csv؛ Declercq, Figure 17.4, PDF p.5 | 10 واحد؛ بازسازی duty هر stream و هزینه/مساحت |
+| EV-015 | گزارش بازتولید شبکه | datasets/10SP1/BENCHMARK-REPRODUCTION.md | area delta 0.01 m²؛ هزینه‌ها با اختلاف کمتر از 1 EUR/y |
+| EV-016 | CI بازتولیدپذیر | .github/workflows/validate-10sp1.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49670778913 | موفق؛ لاگ و artifact در اجرای GitHub ثبت شده |
+| EV-017 | بررسی حقوق منبع | datasets/10SP1/REUSE-AND-LICENCE-REVIEW.md | PDF mirror نشده؛ محدودیت انتشار عمومی ثبت شده |
+| EV-018 | گزارش جامع پذیرش | datasets/10SP1/QA-REPORT.md | پذیرفته برای benchmark HEN؛ غیرقابل استفاده به‌عنوان historian صنعتی |
+
