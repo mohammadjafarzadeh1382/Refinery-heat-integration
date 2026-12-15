@@ -62,6 +62,14 @@ SOURCES = [
       ]
     ],
     # Open articles/data. The licence/conditions are recorded per item.
+    ("Papers/Preem-LYR-2013/Pinch-analysis-at-Preem-LYR-report.pdf",
+     "https://publications.lib.chalmers.se/records/fulltext/193621/193621.pdf",
+     "Andersson et al. 2013 Chalmers/CIT report; copyright terms not explicit in source register; preserve unchanged for private research use",
+     "pdf"),
+    ("Papers/Preem-HCU-2015/Preem-HCU-data-analysis-thesis.pdf",
+     "https://upcommons.upc.edu/server/api/core/bitstreams/836b6916-707b-453f-8fed-86b033e67bb4/content",
+     "Cristina Murcia Mayo 2015 thesis; copyright retained by author; preserve unchanged for private research use",
+     "pdf"),
     ("Papers/Swedish-refinery-2020/516933_Fulltext.pdf",
      "https://research.chalmers.se/publication/516933/file/516933_Fulltext.pdf",
      "Svensson et al. 2020; CC BY 4.0; open-access article",
