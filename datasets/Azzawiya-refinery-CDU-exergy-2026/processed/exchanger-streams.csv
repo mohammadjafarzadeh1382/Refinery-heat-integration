@@ -1,7 +1,7 @@
-exchanger_id,hot_stream,cold_stream,crude_in_C,crude_out_C,hot_in_C,hot_out_C,crude_CP_kW_K,heat_duty_MW_derived_from_crude_CP,hot_CP_kW_K_derived,hot_CP_status,source
-E-1,Top pump-around (TPA),Crude,15,90,177,78,215.49,16.16175,163.25,derived_from_Q_and_hot_deltaT,Table 1 and Eq. (1)
-E-2,Residue (1A),Crude,90,116,188,114,215.49,5.60274,75.71,derived_from_Q_and_hot_deltaT,Table 1 and Eq. (1)
-E-3,Light gas oil (LGO),Crude,116,130,215,130,215.49,3.01686,35.49,derived_from_Q_and_hot_deltaT,Table 1 and Eq. (1)
-E-4,Bottom pump-around (BPA),Crude,130,164,265,184,215.49,7.32666,90.45,derived_from_Q_and_hot_deltaT,Table 1 and Eq. (1)
-E-5,Heavy gas oil (HGO),Crude,164,176,277,178,215.49,2.58588,26.12,derived_from_Q_and_hot_deltaT,Table 1 and Eq. (1)
-E-6,Residue (1),Crude,176,223,321,188,215.49,10.12803,76.15,derived_from_Q_and_hot_deltaT,Table 1 and Eq. (1)
+exchanger_id,hot_stream,cold_stream,crude_in_C,crude_out_C,hot_in_C,hot_out_C,crude_CP_kW_K,heat_duty_MW_derived_from_crude_CP,hot_CP_kW_K_derived,hot_CP_status,source_reported_Q_MW_if_explicit,source_Q_comparison_status,source
+E-1,Top pump-around (TPA),Crude,15,90,177,78,215.49,16.16175,163.25,derived_from_Q_and_hot_deltaT,,not_separately_readable_in_text_extract,"Table 1; Eq. (1) derivation"
+E-2,Residue (1A),Crude,90,116,188,114,215.49,5.60274,75.71,derived_from_Q_and_hot_deltaT,,not_separately_readable_in_text_extract,"Table 1; Eq. (1) derivation"
+E-3,Light gas oil (LGO),Crude,116,130,215,130,215.49,3.01686,35.49,derived_from_Q_and_hot_deltaT,3.017,source_reported_matches_derived_at_0.001_MW_precision,"Table 1; Eq. (1) derivation"
+E-4,Bottom pump-around (BPA),Crude,130,164,265,184,215.49,7.32666,90.45,derived_from_Q_and_hot_deltaT,7.327,source_reported_matches_derived_at_0.001_MW_precision,"Table 1; Eq. (1) derivation"
+E-5,Heavy gas oil (HGO),Crude,164,176,277,178,215.49,2.58588,26.12,derived_from_Q_and_hot_deltaT,,not_separately_readable_in_text_extract,"Table 1; Eq. (1) derivation"
+E-6,Residue (1),Crude,176,223,321,188,215.49,10.12803,76.15,derived_from_Q_and_hot_deltaT,,not_separately_readable_in_text_extract,"Table 1; Eq. (1) derivation"
