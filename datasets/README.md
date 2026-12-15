@@ -94,3 +94,8 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Additional Zawiya CDU source version (2026)
 
 - `Zawiya-refinery-CDU-2026/`: nine published Table 1 streams (six hot, three cold) for atmospheric-distillation Unit 10; includes the source transcription and non-destructive CP·ΔT audit. The article identifies the same CDU as Rahouma et al. (2022), so this is a second published data version, not an independent refinery. Do not merge the versions before reconciling stream definitions and targets.
+
+
+## Additional Shiraz refinery source (2016)
+
+- `Shiraz-refinery-distillation-2016/`: seven published process streams (five hot, two cold) from the distillation-unit preheat section plus six existing exchanger records from Table III. The authors say stream Q was calculated from plant operating temperature/flow data, so Q is not treated as an independent duty measurement. The raw table, exchanger schedule and QA/provenance notes are separate.
