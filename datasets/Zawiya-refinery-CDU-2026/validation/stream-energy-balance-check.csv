@@ -1,0 +1,10 @@
+stream_id,source_type,supply_temperature_C,target_temperature_C,CP_kW_per_K,source_abs_deltaH_kW,recalculated_CP_deltaT_kW,absolute_difference_kW,relative_difference_percent,status,review_note
+H-1,Hot,319,80,68.711,16421.929,16421.929,0.000,0.000000e+0,PASS_ROUNDING,Exact to printed precision.
+H-2,Hot,298,47,27.347,6864.097,6864.097,0.000,1.325003e-14,PASS_ROUNDING,Difference explicitly attributed by source to rounding of displayed cold-stream CP values.
+H-3,Hot,261,192,95.13,6563.97,6563.970,0.000,1.385586e-14,PASS_ROUNDING,Difference explicitly attributed by source to rounding of displayed cold-stream CP values.
+H-4,Hot,231,47,34.421,6333.464,6333.464,0.000,0.000000e+0,PASS_ROUNDING,Exact to printed precision.
+H-5,Hot,173,34,41.29,5739.31,5739.310,0.000,1.584676e-14,PASS_ROUNDING,Difference explicitly attributed by source to rounding of displayed cold-stream CP values.
+H-6,Hot,126,53,229.595,16760.435,16760.435,0.000,0.000000e+0,PASS_ROUNDING,Exact to printed precision.
+C-1,Cold,20,116,201.126,19308.09,19308.096,0.006,3.107506e-5,PASS_ROUNDING,Difference explicitly attributed by source to rounding of displayed cold-stream CP values.
+C-2,Cold,116,332,238.563,51529.6,51529.608,0.008,1.552506e-5,PASS_ROUNDING,Difference explicitly attributed by source to rounding of displayed cold-stream CP values.
+C-3,Cold,80,99,22.097,419.843,419.843,0.000,0.000000e+0,PASS_ROUNDING,Exact to printed precision.
