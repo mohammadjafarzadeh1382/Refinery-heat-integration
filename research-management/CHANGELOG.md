@@ -74,3 +74,17 @@
 - ثبت anti-duplication crosswalk با Zawiya CDU 2022 و Zawia catalytic reforming 2026.
 - همگام‌سازی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DECISION-LOG، MASTER-CHECKLIST، DATA-REQUEST-REGISTER، DATA-SOURCES، acquisition tracker، master QA log و CURRENT-STATUS.
 - disposition: CLOSED FOR INDUSTRIAL HEN/EXERGY CASE-STUDY WITH DISCLOSED SOURCE RESIDUALS؛ not raw Historian/fouling data.
+
+
+## 2026-12-16 — ممیزی دیتاست چهارم: Canadian-FCC-refinery-2012
+- بررسی تصویری PDF رسمی Natural Resources Canada / CanmetENERGY، گزارش *Energy Recovery at a Fluid Catalytic Cracking (FCC) Unit* (2012).
+- Table 1: 15 ردیف equipment services با حفظ E1A/E1B به‌عنوان correction اختلاط خوراک؛ Table 2 پنج utility segments؛ Table 3 چهار DeltaTmin class؛ Table 4 target summary و Table 5 پانزده ردیف cross-pinch.
+- افزودن selected retrofit outcomes: Project 1=5.64MW/CAD934k/y، Project 2=.91MW/CAD143k/y، total=6.55MW/CAD1.077m/y.
+- بازحساب duty مجموع: furnace20.34/20.3؛ steam18.43/18.4؛ air19.99/20.0؛ cooling water27.52/27.5؛ total cold65.94/65.9 MW.
+- بازحساب Table 5: process9.20؛ steam9.22 در برابر9.2؛ air21.36 در برابر21.3 MW. اختلاف scope cooling water=0.1MW و residualهای savings ثبت شدند.
+- ثبت اختلاف‌های source E11 نام مبدل، E6 cooling side و Project2 E1/E2، بدون overwrite literalهای چاپ‌شده.
+- افزودن SOURCE-REVIEW، QA-REPORT، DATA-DERIVATION، DATA-AVAILABILITY، reuse/licence review، attribution و validation CSVها.
+- افزودن validator validate_canadian_fcc.py و workflow validate-canadian-fcc.yml با path triggers و log artifact.
+- افزودن request 11 برای clarification حقوقی؛ DRAFT / NOT SENT.
+- همگام‌سازی master dataset register، evidence, decision, checklist, current status, request register، DATA-SOURCES، acquisition tracker و master QA log.
+- disposition: CLOSED_FOR_PUBLISHED_FCC_CASE_STUDY_AND_CROSS_PINCH_REFERENCE; NOT_RAW_HISTORIAN; NOT_FULL_INDEPENDENT_PINCH_REPRODUCTION.
