@@ -1,0 +1,6 @@
+utility_id,utility_type,temperature_segment,from_C,to_C,delta_h_kJ_per_kg,marginal_cost_CAD_per_MW_year,source_table,notes
+Fired Heater,hot_utility,process heating,427,427,,,Table 2,Fixed-temperature hot utility
+17 barg Steam Generation,cold_sink_or_steam_export,boiler-feed-water sensible heating,107,208,441,-157000,Table 2,Negative marginal cost represents the reported economic credit for steam generation
+17 barg Steam Generation,cold_sink_or_steam_export,steam generation latent segment,208,208,1912,,Table 2,Same utility-level marginal cost is recorded only once
+Air,cold_utility,ambient air,43,43,,,,No material enthalpy or marginal cost value reported
+Cooling Water,cold_utility,cooling water,27,27,,,,No material enthalpy or marginal cost value reported
