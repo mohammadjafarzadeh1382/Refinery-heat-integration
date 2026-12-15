@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 import csv, io, json, math, zipfile
+from itertools import chain
 from pathlib import Path
 from collections import Counter
 from datetime import datetime
@@ -50,7 +51,7 @@ def unit_hint(n):
  for u in ["°c","degc","°f","bar","kpa","mpa","pa","kg/s","kg/h","m3/h","l/min","kw","mw","kwh","rpm","hz","%"]:
   if u in s:return u
  return "not_stated_in_header"
-def parse_xlsx(data,label,file_name,inv,cols,obs,qa):
+def parse_xlsx(data,label,file_name,inv,cols,obs,qa,sample_limit=None):
  try: wb=load_workbook(io.BytesIO(data),read_only=True,data_only=True)
  except Exception as e:
   qa.append({"dataset_class":label,"file":file_name,"sheet":"","status":"workbook_read_error","details":str(e)}); return
@@ -64,7 +65,7 @@ def parse_xlsx(data,label,file_name,inv,cols,obs,qa):
   seen=Counter(); headers=[]
   for h in hdr:
    seen[h]+=1; headers.append(h if seen[h]==1 else h+"__"+str(seen[h]))
-  data_rows=preview[hi+1:]+list(it); n=0; numeric=0; nonempty=0; missing=0
+  data_rows=chain(preview[hi+1:],it); n=0; numeric=0; nonempty=0; missing=0; sampled=0
   for ri,row in enumerate(data_rows,start=hi+2):
    vals=list(row)
    if not any(v is not None and str(v).strip() for v in vals):continue
@@ -74,9 +75,11 @@ def parse_xlsx(data,label,file_name,inv,cols,obs,qa):
     if v is None or str(v).strip()=="":missing+=1; continue
     nonempty+=1
     if isinstance(v,(int,float)) and not isinstance(v,bool):numeric+=1
-    obs.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,"source_row":ri,
-      "source_column":headers[ci],"variable_class":classify(headers[ci]),"unit_from_header":unit_hint(headers[ci]),
-      "raw_value":clean(v),"normalization_status":"raw_value_preserved_unit_unverified"})
+    if sample_limit is None or sampled < sample_limit:
+     obs.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,"source_row":ri,
+       "source_column":headers[ci],"variable_class":classify(headers[ci]),"unit_from_header":unit_hint(headers[ci]),
+       "raw_value":clean(v),"normalization_status":"raw_value_preserved_unit_unverified"})
+     sampled+=1
   inv.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,"max_row_reported":ws.max_row,
    "max_column_reported":ws.max_column,"header_row_detected":hi+1,"data_rows_nonempty":n,
    "columns_detected":len(headers),"numeric_cells":numeric,"nonempty_cells":nonempty,
@@ -86,18 +89,25 @@ def parse_xlsx(data,label,file_name,inv,cols,obs,qa):
   qa.append({"dataset_class":label,"file":file_name,"sheet":ws.title,"status":"profiled",
    "details":f"{n} nonempty rows; {len(headers)} columns; numeric cells={numeric}"})
  wb.close()
-def parse_csv_bytes(data,label,name,inv,obs,qa):
- text=data.decode("utf-8-sig",errors="replace"); rd=csv.DictReader(io.StringIO(text)); rows=list(rd); fields=rd.fieldnames or []
- inv.append({"dataset_class":label,"source_file":name,"sheet":"CSV","max_row_reported":len(rows)+1,
-  "max_column_reported":len(fields),"header_row_detected":1,"data_rows_nonempty":len(rows),
-  "columns_detected":len(fields),"numeric_cells":"","nonempty_cells":"","missing_cells_in_nonempty_rows":"","read_status":"read"})
- for i,row in enumerate(rows,start=2):
+def parse_csv_bytes(data,label,name,inv,obs,qa,sample_limit=None):
+ text=data.decode("utf-8-sig",errors="replace")
+ rd=csv.DictReader(io.StringIO(text)); fields=rd.fieldnames or []
+ n=0; sampled=0
+ for i,row in enumerate(rd,start=2):
+  if not any(v is not None and str(v).strip() for v in row.values()): continue
+  n+=1
   for k,v in row.items():
-   if v is None or str(v).strip()=="":continue
-   obs.append({"dataset_class":label,"source_file":name,"sheet":"CSV","source_row":i,
-    "source_column":k,"variable_class":classify(k),"unit_from_header":unit_hint(k),
-    "raw_value":clean(v),"normalization_status":"raw_value_preserved_unit_unverified"})
- qa.append({"dataset_class":label,"file":name,"sheet":"CSV","status":"profiled","details":f"{len(rows)} rows; {len(fields)} columns"})
+   if v is None or str(v).strip()=="": continue
+   if sample_limit is None or sampled < sample_limit:
+    obs.append({"dataset_class":label,"source_file":name,"sheet":"CSV","source_row":i,
+     "source_column":k,"variable_class":classify(k),"unit_from_header":unit_hint(k),
+     "raw_value":clean(v),"normalization_status":"raw_value_preserved_unit_unverified"})
+    sampled+=1
+ inv.append({"dataset_class":label,"source_file":name,"sheet":"CSV","max_row_reported":n+1,
+  "max_column_reported":len(fields),"header_row_detected":1,"data_rows_nonempty":n,
+  "columns_detected":len(fields),"numeric_cells":"","nonempty_cells":"","missing_cells_in_nonempty_rows":"","read_status":"read"})
+ qa.append({"dataset_class":label,"file":name,"sheet":"CSV","status":"profiled",
+  "details":"{} rows; {} columns; sample cells retained={}".format(n,len(fields),sampled)})
 def main():
  inv=[]; cols=[]; obs=[]; qa=[]
  for label,path in SOURCES:
@@ -125,7 +135,7 @@ def main():
     if name.endswith("/"):continue
     try:
      data=zf.read(name); full=zpath+"::"+name; low=name.lower()
-     if low.endswith((".xlsx",".xlsm")):parse_xlsx(data,"process_dynamic_experimental",full,inv,cols,obs,qa)
+     if low.endswith((".xlsx",".xlsm")):parse_xlsx(data,"process_dynamic_experimental",full,inv,cols,obs,qa,sample_limit=200)
      elif low.endswith(".csv"):parse_csv_bytes(data,"process_dynamic_experimental",full,inv,obs,qa)
      else:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
     except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
