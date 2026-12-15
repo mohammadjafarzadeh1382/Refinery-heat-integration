@@ -31,7 +31,7 @@ SOURCES = [
      "US EPA public non-CBI revised final inventory; 31.88 MB listed",
      "zip"),
     ("EPA/Component-2/hem-input-files.zip",
-     "https://www.epa.gov/sites/default/files/2016-06/petref_currentheminputs_actualpcallow_thru20140131.zip",
+     "https://www.epa.gov/sites/default/files/2016-06/hem_input_files.zip",
      "US EPA public risk-model supporting inputs; 21.09 MB listed",
      "zip"),
     ("EPA/Component-2/refinery-aerial-maps.zip",
