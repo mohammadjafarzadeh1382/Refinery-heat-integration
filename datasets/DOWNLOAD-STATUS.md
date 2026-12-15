@@ -121,3 +121,15 @@ These deposits improve public-source coverage but **do not close** the outstandi
 
 ## EPA public-file docket IDs
 The exact docket ID crosswalk for the linked Component 1–4 artifacts is maintained at `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`. It provides a retrieval route for public non-CBI artifacts; it does not imply the original binaries were downloaded. The Component 4 list includes FCC 0086, Delayed Coker 0085, Catalytic Reformer 0084, Hydrogen Plant 0079, Sulfur Recovery 0080, Cooling Water 0083, Fuel Gas 0081 and Wastewater 0082.
+
+## Primary-source binary acquisition — additional checked sources
+The public-binary acquisition workflow has completed a download/verification pass and successfully downloaded (HTTP 200, correct file signature, SHA-256 recorded) the following original files into a GitHub Actions artifact:
+- EPA Component 1 non-CBI Access database (59,506,688 bytes).
+- EPA Component 2 all-pollutant non-CBI ZIP (33,427,290 bytes), HEM inputs ZIP (22,115,284 bytes) and refinery aerial maps ZIP (5,064,971 bytes).
+- Preem LYR 2013 report PDF (30 pages) and Preem HCU 2015 thesis PDF (81 pages).
+- Swedish refinery 2020 paper PDF (29 pages), 2020 refinery fouling paper PDF (33 pages), and Suez ADU 2023 paper PDF (10 pages).
+- TUM continuous-distillation mini-plant ZIP (3,563,071 bytes; MD5 matches Zenodo record). This is ancillary laboratory data, not refinery data.
+
+The verified archive is 88,709,758 bytes and its manifest records SHA-256 for each downloaded source. The workflow's first repository push hit a stale-branch race because a separate documentation commit advanced `main` during the download. The next workflow run is configured to rebase and retry before pushing; until that succeeds, the above files are preserved as a workflow artifact rather than represented as already committed in the repository.
+
+Not downloaded in this attempt: EPA docket PDFs (403 from downloads.regulations.gov), the Rijeka PDF via PMC endpoint (returned an HTML response; a direct MDPI PDF URL is now configured for retry), the 2022 Taylor & Francis PDF (403; a cleaner open-access direct URL is configured for retry), and the 2020 Imperial thesis (first guessed API URL returned 404; the correct Spiral bitstream URL is now configured for retry). The full EPA Component 2 ACCDB files exceed the GitHub 99 MB single-file threshold and were intentionally not included.
