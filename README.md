@@ -63,7 +63,7 @@ These counts describe rows and benchmark instances, not independent refineries. 
 | `exergy-analysis/` | Physical exergy and integrated system evaluation |
 | `results/` | Reproducible outputs and benchmark comparisons |
 
-## Start here
+## Raw refinery-data acquisition update\n- [Raw refinery data acquisition report](datasets/RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md): distinguishes public raw submissions, aggregates, historian series requiring author access and laboratory/benchmark data.\n- [Machine-readable raw-data priority register](datasets/RAW-REFINERY-DATA-PRIORITY-REGISTER.csv): source URLs, acquisition status, refinery specificity and suitability for heat-integration research.\n\n## Start here
 - [Dataset index](datasets/README.md)
 - [Acquisition and validation status](datasets/DOWNLOAD-STATUS.md)
 - [Source register](DATA-SOURCES.md)
