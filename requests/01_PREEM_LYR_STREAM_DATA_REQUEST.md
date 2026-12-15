@@ -18,6 +18,7 @@ Would CIT be able to provide a non-confidential research copy or an anonymized e
 5. Flags identifying direct process-computer readings, PFD-derived values, engineer estimates, assumptions and values with known uncertainty.
 6. Relevant PFD stream-tag crosswalks, exchanger/utility classifications and any documented unit-level energy balances.
 7. The file version/date and any changes made after the 2013 report.
+8. Whether this workbook (or a dated version of it) is the source dataset used for the 212-stream Swedish refinery case in Svensson et al. (2020), *Energies* 13(4), 958, which cites the 2013 Preem LYR report as reference 44; if so, please provide a stream-ID/unit crosswalk and confirm any differences.
 
 I understand that the material may contain Preem-owned or confidential information. An anonymized or reduced dataset that removes plant-identifying details would be entirely acceptable. I would also appreciate confirmation of the permitted research use, required attribution, and whether derived results or anonymized tables may be published in an academic paper or repository.
 
