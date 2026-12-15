@@ -1,0 +1,51 @@
+name: Recover public EPA refinery files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/recover-public-epa.yml'
+      - 'scripts/recover_public_epa.py'
+      - 'requests/permissioned-data-requests.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Attempt public EPA downloads
+        run: python scripts/recover_public_epa.py
+      - name: Preserve recovered files and manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p datasets/recovered-public
+          find /tmp/epa-recovery -maxdepth 1 -type f -size -90M -exec cp {} datasets/recovered-public/ \; 2>/dev/null || true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/recovered-public datasets/RECOVERY-ATTEMPT-REPORT.md
+          if ! git diff --cached --quiet; then git commit -m 'Attempt recovery of remaining public EPA refinery files'; git push; fi
+          TAG='epa-public-recovery-20261215'
+          shopt -s nullglob
+          LARGE=(/tmp/epa-recovery/*.large)
+          if [ ${#LARGE[@]} -gt 0 ]; then
+            mkdir -p /tmp/release-assets
+            for f in "${LARGE[@]}"; do cp "$f" "/tmp/release-assets/${f##*/}"; done
+            if ! gh release view "$TAG" >/dev/null 2>&1; then gh release create "$TAG" --title 'EPA public refinery data recovery' --notes 'Original EPA non-CBI ACCDB files; see repository recovery report and SHA-256 manifest.'; fi
+            gh release upload "$TAG" /tmp/release-assets/* --clobber
+          fi
+      - name: Upload attempt report as workflow artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: epa-recovery-attempt-report
+          path: datasets/RECOVERY-ATTEMPT-REPORT.md
+          if-no-files-found: warn
