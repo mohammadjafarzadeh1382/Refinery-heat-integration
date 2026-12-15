@@ -1,0 +1,13 @@
+variable_family,source_labels_or_example,unit,measurement_or_derivation,scope_and_caveat
+Column temperatures,T101-T116 in C1; T201-T214 in C2,degC,Measured temperature sensors,Sensor locations and ranges are defined in source paper tables and scenario feature-description files; exact file columns pending archive inspection
+Head pressure,PIC101; PIC201,mbar,Measured pressure sensors,Scenario-dependent; use feature description file after archive acquisition
+Differential pressure across reboiler,PDIC101; PDIC201,mbar,Measured differential-pressure indicators,Used by authors as a proxy for reboiler liquid level; not a direct mass-level measurement
+Differential pressure across packing,PDIC102; PDIC202,mbar,Measured differential-pressure indicators,Associated with packing pressure drop; no automatic equivalence to exchanger pressure drop
+Coriolis flow meters,F104 feed to C1; F102/F103 distillates; F101 reflux to C1,kg_per_h,Direct meter readings as described in paper,Other flow-like columns must not automatically be classified as direct meter measurements
+Bottoms flow,M103 bottoms C1; M203 bottoms C2,kg_per_h,Derived by differentiating mass balances under buffer vessels using vessel mass signals,Derived signal; not direct flowmeter reading
+Buffer vessel masses,A-series columns,kg,Measured by weighing/load-cell arrangement as described,Source notes occasional short-term weighing-scale instability and spikes in derived mass-flow signals
+Controller setpoints,Loop setpoint columns,scenario-specific,Controller metadata or recorded process signal,Retain separately from process response
+Thermostat set temperatures,TH columns,degC,Set temperature values,Setpoint not a measured fluid temperature
+Pump setting,P201 (and scenario-specific pump signals),percent_of_full_power,Actuator command or operating setting,Do not confuse command with measured electrical power
+Valve/sensor/pump/thermostat states,AV; PS; FS; THxxx_Status; P102; P202,boolean,Recorded state indicators,Meaning depends on feature-description file
+Concentration analytics,Scenario B offline samples,composition units per source files,Gas chromatography and Karl Fischer titration,Sampled/offline measurements; not continuous 30-second time-series sensors
