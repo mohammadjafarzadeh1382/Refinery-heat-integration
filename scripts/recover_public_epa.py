@@ -31,7 +31,7 @@ for name,url,large in SOURCES:
      for chunk in r.iter_content(1024*1024):
       if chunk: f.write(chunk); h.update(chunk); size+=len(chunk)
     head=tmp.read_bytes()[:16]
-    valid=head.startswith(b"PK") if name.endswith(".xlsx") else head.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1")
+    valid = head.startswith(b"PK") if name.endswith(".xlsx") else head.startswith(b"%PDF-") if name.endswith(".pdf") else head.startswith(bytes.fromhex("d0cf11e0a1b11ae1"))
     if not valid: note="HTTP 200 but file signature is not expected XLSX/PDF/ACCDB; discarded"; tmp.unlink(missing_ok=True)
     else:
      digest=h.hexdigest(); target=OUT/(name+".large" if large and size>90_000_000 else name); tmp.replace(target); status="downloaded"; note="Original bytes preserved"
