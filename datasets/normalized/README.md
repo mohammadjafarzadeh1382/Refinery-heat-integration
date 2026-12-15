@@ -2,7 +2,7 @@
 
 ## Files
 
-The canonical v1 file contains **149 normalized stream/segment records from 14 selected source files**. The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 149-row canonical file.
+The canonical v1 file contains **190 normalized stream/segment records from 16 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
 - `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
@@ -40,3 +40,15 @@ This is a research harmonization layer, not a replacement for the source CSVs. A
 
 ## Property completeness
 See [THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv](THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv) for the field-by-field completeness and provenance status of each industrial source. The matrix intentionally distinguishes properties present in source papers from properties actually archived in this repository.
+
+
+## Nynas refinery 2011 transcription added
+
+The canonical table now includes 22 rows from the Nynas distillation-section Table 5. The source transcription and QA screen are in `../Nynas-refinery-2011/`.
+
+- `cp_kW_per_K` is calculated as the published mass flow multiplied by the published specific heat; it is **not** a directly reported CP field.
+- Rows 5B, 10B and 11B are the condensing parts of the streams and are excluded from sensible-heat CP·ΔT checks.
+- Stream 8 is multi-component condensing; the source says its specific heating value was solved from a process energy balance, so it is excluded from independent CP·ΔT validation.
+- Streams 5A/5C and 10A/10C and 11A/11C are model/simulation-based pre-/post-condensation segments.
+- Stream 9 is normalized provisionally as hot based on Figure 14, its falling temperature and negative duty, while Table 5 labels it Cold. The original Table 5 label remains unchanged in the source transcription.
+- The thesis uses average data from May–August 2010 (operating mode 160/220) and states that some stream data were assumed or simulation-derived; row-level measurement/estimate flags are not available. The associated mCpΔT screen must therefore not be described as independent historian-data validation.
