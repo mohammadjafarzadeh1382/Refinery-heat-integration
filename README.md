@@ -127,9 +127,11 @@ There is no blanket licence for all third-party content. Each source retains its
 ## Energy-balance audit update — 16 December 2026
 - [Consolidated energy-balance control and data-quality audit](datasets/normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md) records the current 180-row audit, evidence classes, discrepancy thresholds, source-level exceptions and reproducibility paths.
 - A column-mapping error in the earlier Kaduna VDU reconciliation was corrected. The revised check uses original source CP and unshifted stream endpoints; shifted temperatures are reserved for DeltaTmin targeting. All eight Kaduna duties remain source-formula-derived and are not independent validation.
-- Current audit inventory: 137 direct arithmetic-check rows, 42 derived/non-independent rows and 1 row with missing/other prerequisites. These are literature/benchmark consistency checks, not 137 independent historian measurements.
+- Current audit inventory: 128 direct arithmetic-check rows, 51 derived/non-independent rows and 1 row with missing/other prerequisites. These are literature/benchmark consistency checks, not 137 independent historian measurements.
 - Main unresolved source discrepancies remain PINCHCO Case 23 C10 and Zawiya CDU 2022 C-1/C-2. Source values are preserved.
 
 
 ## Master data acquisition and QA log
 - [Master data acquisition, provenance and QA log (16 December 2026)](datasets/DATA-ACQUISITION-AND-QA-MASTER-LOG-2026-12-16.md) consolidates the refinery/industrial source inventory, public binary archive, normalized/benchmark counts, energy-balance findings, access blockers and correction history.
+
+- [180-row energy-balance audit rerun](datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): complete arithmetic recalculation of the archived audit, including the Case 15 source-provenance correction; not a claim of full fresh PDF re-transcription.
