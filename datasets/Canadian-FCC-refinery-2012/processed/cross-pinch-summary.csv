@@ -1,0 +1,16 @@
+equipment_id,equipment_name,hot_stream,cold_stream,process_pinch_MW,steam_pinch_MW,air_pinch_MW,source_table,notes
+E1A,Mixed Feed Preheater A,Bottom Pumparound,Hot Feed,,,,Table 5,
+E1B,Mixed Feed Preheater B,Bottom Pumparound,Tank Feed,,0.66,,Table 5,
+H1,Feed Heater,Fired Heater,Mixed Feed,9.2,,,Table 5,
+E2,17 barg Steam Generator,Bottom Pumparound,17 barg Steam Generator,,0.04,,Table 5,
+E3,Slurry Product Cooler,Slurry Product,Air,,1.5,,Table 5,
+E4,Heavy Cycle Oil Cooler,Heavy Cycle Oil,Cooling Water,,0.57,1.2,Table 5,
+E5,Tank Feed Preheater 1,Light Cycle Oil,Tank Feed,,0.76,,Table 5,
+E6,Light Cycle Oil Cooler,Light Cycle Oil,Cooling Feed,,,1.0,Table 5,Table 5 label retained verbatim; Table 1 says Cooling Water
+E7,Tank Feed Preheater 2,Mid Pumparound,Tank Feed,,4.0,,Table 5,
+E8,Boiler Feed Water Preheater 1,Mid Pumparound,Boiler Feed Water,,0.78,,Table 5,
+E9,Mid Pumparound Cooler,Mid Pumparound,Cooling Water,,0.91,5.8,Table 5,
+E10,Boiler Feed Water Preheater 2,Top Pumparound,Boiler Feed Water,,,,Table 5,
+E11,Top Pumparound Cooler,Top Pumparound,Cooling Water,,,12.9,Table 5,Table 5 label retained verbatim; Table 1 equipment_service says Mid Pumparound Cooler
+E12,Tower Overhead Cooler 1,Tower Overhead,Air,,,,Table 5,
+E13,Tower Overhead Cooler 2,Tower Overhead,Cooling Water,,,0.46,Table 5,
