@@ -16,6 +16,8 @@ Anna Gunnarsson and Carin Magnusson, *Pinch analysis of Nynas refinery — an en
 
 ## Data quality findings
 
+The thesis states that average process data were collected for May–August 2010, for the most frequent product mode (160/220; reported as 65% of operating time). It describes inputs from PI ProcessBook, process energy/mass balances, simulations and site measurements. It also explicitly says assumed stream data were used where measurements were unavailable or too broad. Therefore the source does not establish row-level measured-versus-estimated provenance for all 22 records.
+
 1. Stream 9 is labelled `Cold`, although its listed temperature decreases from 110 °C to 45 °C and its published duty is negative. The source classification is preserved and flagged; it has not been silently corrected.
 2. Rows 10C, 11A, 11B and 11C exceed a 5% relative difference between the simple (\dot m C_p\Delta T) check and the published signed duty. Several of these duties are very small, so rounding can inflate relative error; 11B also has a noticeable absolute difference. These rows require source-level clarification before they are used for strict independent balance validation.
 3. All original source values remain unchanged in the transcription. The reconciliation file is a derived QA screen, not a correction table.
