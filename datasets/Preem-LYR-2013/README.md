@@ -33,3 +33,7 @@ The request asks for permission, a non-confidential/anonymized extract if needed
 
 ## Use in this project
 If granted, the file can provide full-refinery hot/cold stream data with unit and stream identifiers and original calculations, enabling multi-unit pinch analysis and data-quality-aware HEN optimization. It would substantially increase the number and diversity of real refinery units, but it should be treated as a historical (2010/2011) operating snapshot rather than current refinery operation.
+
+
+## Additional public partial HCU source (2015)
+A separate Chalmers Master's thesis by Cristina Murcia Mayo (2015), *Process Stream Data Analysis: Data Reconciliation and Gross Error Detection for Process Integration Studies*, reproduces a Preem-provided HCU source dataset in Appendix 9.1. A 19-row Table 9.1 and 32-temperature Table 9.2 transcription are stored at `datasets/Preem-LYR-HCU-2015-transcription/`. This is a **partial HCU dataset**, not the all-site 2013 `Pinch Analysis at LYR-Data` workbook and not a time series. Its source-table unit ambiguities, slash-separated readings and text-extraction caveats are documented in the transcription README.
