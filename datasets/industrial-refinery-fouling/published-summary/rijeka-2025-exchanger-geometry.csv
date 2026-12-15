@@ -1,0 +1,16 @@
+parameter,value,unit,source_table,source_doi,provenance
+TEMA_type,AES,dimensionless,Table 1,10.3390/s25164936,Published exchanger geometry
+orientation,horizontal,dimensionless,Table 1,10.3390/s25164936,Published exchanger geometry
+hot_medium,atmospheric residue,text,Table 1,10.3390/s25164936,Published exchanger geometry
+cold_medium,reduced crude,text,Table 1,10.3390/s25164936,Published exchanger geometry
+heat_transfer_area,207,m2,Table 1,10.3390/s25164936,Published exchanger geometry
+tube_length,4877,mm,Table 1,10.3390/s25164936,Published exchanger geometry
+tube_count,556,count,Table 1,10.3390/s25164936,Published exchanger geometry
+tube_outer_diameter,25.4,mm,Table 1,10.3390/s25164936,Published exchanger geometry
+shell_diameter,940,mm,Table 1,10.3390/s25164936,Published exchanger geometry
+shell_passes,1,count,Table 1,10.3390/s25164936,Published exchanger geometry
+tube_passes,2,count,Table 1,10.3390/s25164936,Published exchanger geometry
+shell_material,carbon steel,text,Table 1,10.3390/s25164936,Published exchanger geometry
+tube_material,carbon steel,text,Table 1,10.3390/s25164936,Published exchanger geometry
+baffle_count,13,count,Table 1,10.3390/s25164936,Published exchanger geometry
+baffle_spacing,250,mm,Table 1,10.3390/s25164936,Published exchanger geometry
