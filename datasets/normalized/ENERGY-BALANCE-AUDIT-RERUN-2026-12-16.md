@@ -53,7 +53,7 @@ Other documented cases remain unchanged:
 
 ## Primary-source verification coverage and remaining work
 
-Publisher/source PDFs were directly inspected for PINCHCO Cases 4, 8, 9, 10, 15, 20, 22, 23, 24 and 25, and the 2022 Zawiya CDU and 2021 Kaduna VDU papers. The Case 15 and Case 22 CP crosswalks are now supported by the relevant publisher tables.
+Publisher/source PDFs were directly inspected for PINCHCO Cases 4, 8, 9, 10, 15, 18, 20, 22, 23, 24 and 25, the Zawiya CDU 2022 and 2026 papers, and the Kaduna VDU 2021 paper. The Case 15 and Case 22 CP crosswalks are now supported by the relevant publisher tables.
 
 The remaining source groups in the 180-row register have not all been freshly re-extracted line-by-line from their original PDFs in this pass. Some source binaries are linked but not mirrored, and source-specific transcription verification remains to be completed for all remaining rows. Consequently, this is a complete recalculation of the 180 archived audit rows with the two CP provenance crosswalks corrected—not a claim that every row has undergone fresh PDF transcription.
 
