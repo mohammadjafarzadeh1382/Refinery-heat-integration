@@ -88,3 +88,10 @@
 - افزودن request 11 برای clarification حقوقی؛ DRAFT / NOT SENT.
 - همگام‌سازی master dataset register، evidence, decision, checklist, current status, request register، DATA-SOURCES، acquisition tracker و master QA log.
 - disposition: CLOSED_FOR_PUBLISHED_FCC_CASE_STUDY_AND_CROSS_PINCH_REFERENCE; NOT_RAW_HISTORIAN; NOT_FULL_INDEPENDENT_PINCH_REPRODUCTION.
+
+
+### تکمیل CI دیتاست Canadian FCC
+- GitHub Actions run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183 با نتیجه SUCCESS.
+- Commit آزموده‌شده 1524373066f5e9de0e7d451c43875927dc08292f؛ artifact گزارش 16944232382.
+- پس از شکست‌های اولیه CI، خطای رونویسی E11 در Table 1 با PDF رسمی تطبیق و اصلاح شد؛ نرخ marginal cost مربوط به Furnace نیز از Table 2 بازیابی شد.
+- CI نهایی تمام کنترل‌های قطعی را گذراند و residualهای Table 4، Table 5، savings و تعارض‌های label را به شکل REVIEW حفظ کرد.
