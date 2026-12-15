@@ -1,0 +1,11 @@
+network_id,figure,exchanger_id,service,hot_stream,cold_stream,heat_duty_kW,area_m2,source_location
+PINCHCO_CASE17_CASE1,17.4,A1,process_heat_recovery,H2,C2,1171.05,48.12,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A2,process_heat_recovery,H3,C3,887.84,25.82,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A3,process_heat_recovery,H4,C1,1641.60,46.53,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A4,process_heat_recovery,H3,C5,644.48,18.29,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A5,process_heat_recovery,H5,C3,67.75,0.96,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A6,process_heat_recovery,H5,C2,385.75,8.05,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A7,process_heat_recovery,H5,C4,762.00,17.59,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,A8,process_heat_recovery,H1,C3,588.93,12.90,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,Cool4,cooling_utility,H4,CU,736.37,28.03,"Declercq Case 17, PDF p.5, Figure 17.4"
+PINCHCO_CASE17_CASE1,17.4,Cool5,cooling_utility,H5,CU,1142.59,35.96,"Declercq Case 17, PDF p.5, Figure 17.4"
