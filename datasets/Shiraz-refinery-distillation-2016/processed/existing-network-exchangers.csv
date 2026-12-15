@@ -1,0 +1,7 @@
+exchanger_id,hot_in_C,hot_out_C,cold_in_C,cold_out_C,U_reported_W_per_m2_K,duty_kW,area_m2,capital_cost_USD,source_table
+E101,182.2,48.9,26.6,48.9,171.7,3016.9,283,112230.2,"Table III, printed p.1271"
+E102,193.3,157.2,48.9,72.2,458.1,2929,55.8,54576.27,"Table III, printed p.1271"
+E103,251.6,126.6,72.2,100,334.9,2674.2,84.2,62942.74,"Table III, printed p.1271"
+E104,193.3,141.7,100,121,249.9,3954.1,284.6,112590.9,"Table III, printed p.1271"
+E105,273.9,193.3,118.3,164.4,260.2,6751.3,284.6,112590.9,"Table III, printed p.1271"
+E129,398.9,254.4,164,204.4,69.2,6487.7,690,300134.9,"Table III, printed p.1271"
