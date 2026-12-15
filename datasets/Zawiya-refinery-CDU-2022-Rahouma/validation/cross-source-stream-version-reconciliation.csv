@@ -1,0 +1,10 @@
+stream_id,2022_source_name,2022_Ts_C,2022_Tt_C,2022_CP_kW_per_K,2022_source_deltaH_signed_kW,2022_CP_deltaT_signed_kW,2022_abs_duty_check_error_percent,2024_source_signed_deltaH_kW,2024_abs_deltaH_kW,2026_source_abs_deltaH_kW,abs_Q_diff_2022_vs_2024_kW,abs_Q_diff_percent_vs_2024,temperature_CP_match_across_versions,version_status
+H-1,Residue,319,80,68.711,-16421.8,-16421.929,0.000786,16421.929,16421.929,16421.929,0.129,0.000786,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
+H-2,HGO,298,47,27.347,-6864.16,-6864.097,0.000918,6864.097,6864.097,6864.097,0.063,0.000918,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
+H-3,BPA,261,192,95.13,-6564.07,-6563.970,0.001523,6563.97,6563.97,6563.97,0.100,0.001523,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
+H-4,LGO,231,47,34.421,-6333.44,-6333.464,0.000379,6333.464,6333.464,6333.464,0.024,0.000379,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
+H-5,Kerosene,173,34,41.29,-5739.63,-5739.310,0.005575,5739.31,5739.31,5739.31,0.320,0.005576,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
+H-6,TPA,126,53,229.595,-16760.4,-16760.435,0.000209,16760.435,16760.435,16760.435,0.035,0.000209,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
+C-1,Crude 1,20,116,201.126,17296.8,19308.096,11.628139,-19308.09,19308.09,19308.09,2011.290,10.416825,yes,major_2022_source_duty_conflict; 2024_and_2026_match_CP_deltaT
+C-2,Crude 2,116,332,238.563,53915.2,51529.608,4.424711,-51529.6,51529.6,51529.6,2385.600,4.629572,yes,major_2022_source_duty_conflict; 2024_and_2026_match_CP_deltaT
+C-3,Water,80,99,22.097,419.8,419.843,0.010243,-419.843,419.843,419.843,0.043,0.010242,yes,same_temperature_and_CP; duty_values_match_across_2024_and_2026; 2022_source_duty_check
