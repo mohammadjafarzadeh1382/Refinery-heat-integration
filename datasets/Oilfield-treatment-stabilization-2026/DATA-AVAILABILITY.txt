@@ -1,0 +1,3 @@
+The paper's stream-table is embedded as an image in the web-rendered article and the supporting data availability statement says that data can be obtained from the corresponding author upon request. No stream-level CSV is archived here. Only aggregate values explicitly reported in the article abstract are transcribed to processed/published-results.csv. This is an oil-field treatment/stabilization case, not a refinery case.
+DOI: 10.3390/en19030685
+URL: https://www.mdpi.com/1996-1073/19/3/685
