@@ -189,5 +189,5 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Source conflicts E11, E6 and Project2 E1/E2 are retained verbatim in a dedicated machine-readable register.
 - Rights review: Crown copyright, no CC BY/OGL assumed; the CSVs are restructured extractions and adaptation terms are not assumed automatically covered. REQ-11 is DRAFT / NOT SENT.
 - Missing: raw Historian/time-series, stream flow, Cp/mCp, U, area, pressure, composition, fouling/cleaning and ΔP. This is not a raw measured dataset or independent full Pinch validation.
-- Dedicated validator: datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py. Path-triggered workflow: .github/workflows/validate-canadian-fcc.yml. Run/artifact references are recorded after successful CI.
+- Dedicated validator: datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py. Path-triggered workflow: .github/workflows/validate-canadian-fcc.yml. CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183 SUCCESS; tested commit 1524373066f5e9de0e7d451c43875927dc08292f; artifact 16944232382.
 - Disposition: CLOSED FOR PUBLISHED FCC CASE-STUDY AND CROSS-PINCH REFERENCE; NOT RAW HISTORIAN; NOT FULL INDEPENDENT PINCH REPRODUCTION.
