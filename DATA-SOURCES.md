@@ -42,6 +42,12 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 
 ### Canadian FCC and Kuwait CDU are separate industrial sources; the Azzawiya 2026 CDU and Zawia catalytic reformer are also separate units/plants.
 
+### Saudi Aramco / Luberef Yanbu VDU B-1001 (2022)
+- Farooq and Almutairi (2022), “Pinch analysis spots design retrofits to support Aramco unit upgrades,” *Oil & Gas Journal*, 7 February 2022.
+- Article: https://www.ogj.com/refining-processing/article/14233848/pinch-analysis-spots-design-retrofits-to-support-aramco-unit-upgrades
+- Repository: \`datasets/Aramco-Yanbu-VDU-B1001-2022/\`.
+- Actual VDU historian-based stream table is embedded as an image and is not reliably readable from accessible version. Only aggregate values have been archived.
+
 ### Swedish refinery – site-wide energy targeting (2020)
 - Svensson et al. (2020), “Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery,” *Energies*, 13(4), 958. DOI: https://doi.org/10.3390/en13040958.
 - Article: https://www.mdpi.com/1996-1073/13/4/958
