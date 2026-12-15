@@ -164,7 +164,14 @@ def main():
      else:qa.append({"dataset_class":label,"file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
     except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
  write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
- write_csv_gz(OUT/"normalized-observations-long.csv.gz",obs);write_csv(OUT/"source-qa-log.csv",qa)
+ shard_size=1000000
+ fields=list(obs[0]) if obs else []
+ for start in range(0,len(obs),shard_size):
+  shard=obs[start:start+shard_size]
+  shard_path=OUT/("normalized-observations-long-part-%03d.csv.gz"%(start//shard_size+1))
+  with gzip.open(shard_path,"wt",newline="",encoding="utf-8-sig",compresslevel=9) as f:
+   w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(shard)
+ write_csv(OUT/"source-qa-log.csv",qa)
  audit=[]; src=ROOT/"datasets/normalized/core-streams-canonical-v1.csv"
  if src.exists():
   with src.open(encoding="utf-8-sig",newline="") as f:
@@ -207,7 +214,7 @@ def main():
  "## Outputs","",
  "- source-sheet-inventory.csv: workbook/sheet/table dimensions and nonempty row counts.",
  "- column-dictionary.csv: original column names, conservative variable classes and header-based unit hints.",
- "- normalized-observations-long.csv.gz: gzip-compressed source row/column/value records with provenance.",
+ "- normalized-observations-long-part-*.csv.gz: gzip-compressed, one-million-row shards of source row/column/value records with provenance; concatenate after decompression if needed.",
  "- source-qa-log.csv: parsing errors, missing sources and file notes.",
  "- refinery-stream-energy-balance-audit.csv: independent Cp·ΔT checks.",
  "- dataset-summary.csv: source-class coverage.","",
