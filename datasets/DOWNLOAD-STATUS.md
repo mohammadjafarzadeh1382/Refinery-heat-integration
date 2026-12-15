@@ -103,3 +103,10 @@ Do not synthesize missing raw records from summary statistics, graphs or incompl
 - Existing cross-case data remain incomplete; blank properties are intentionally retained. No pressure, composition or time-series rows are inferred from summary statistics.
 
 **Contact status:** request drafts are stored in `requests/`; no emails have been sent and no third-party access has been granted.
+
+
+## Additional public EPA extraction and transfer attempt (15 December 2026)
+- Reviewed EPA's official Component 3 Technical Memorandum (docket document 0078). A selected nine-record non-CBI facility-average extract, cross-joined across Tables IV-1A and IV-1B, is committed at datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv. Definitions, source QA warnings, and scope limitations are documented in COMPONENT-3-EXTRACTION-NOTES.md.
+- This EPA subset contains feed-level HHV, density, API gravity and trace-element analysis with detection-limit qualifiers. It does not provide complete process-stream Cp(T), pressure, enthalpy, flow or HEN connectivity.
+- Direct binary transfers for public PDF/XLSX/ACCDB/ZIP files were attempted from the session environment but the file-transfer path failed. The source URLs remain documented; no binary has been falsely marked as downloaded.
+- A consolidated eight-item status, including all author/plant-owner access blockers, is in datasets/ACQUISITION-STATUS-2026-12-15.md.
