@@ -1,0 +1,21 @@
+field,value,unit_or_type,source_scope,source_note
+sample_count,61170,observations,one refinery CDU exchanger,Five-minute sample interval
+sampling_interval,5,minutes,one refinery CDU exchanger,Time series covers slightly more than seven full months
+channel_count,6,channels,one refinery CDU exchanger,Two mass-flow and four temperature channels
+hot_mass_flow,hot_mass_flow,kg/s,channel,Atmospheric residue hot side
+cold_mass_flow,cold_mass_flow,kg/s,channel,Reduced crude cold side
+hot_inlet_temperature,hot_inlet_temperature,K,channel,Hot-side inlet
+hot_outlet_temperature,hot_outlet_temperature,K,channel,Hot-side outlet
+cold_inlet_temperature,cold_inlet_temperature,K,channel,Cold-side inlet
+cold_outlet_temperature,cold_outlet_temperature,K,channel,Cold-side outlet
+exchanger_type,AES,text,geometry,Horizontal shell-and-tube exchanger
+heat_transfer_area,207,m2,geometry,Published Table 1
+tube_length,4877,mm,geometry,Published Table 1
+tube_count,556,count,geometry,Published Table 1
+tube_diameter,25.4,mm,geometry,Published Table 1
+shell_diameter,940,mm,geometry,Published Table 1
+shell_passes,1,count,geometry,Published Table 1
+tube_passes,2,count,geometry,Published Table 1
+baffle_count,13,count,geometry,Published Table 1
+baffle_spacing,250,mm,geometry,Published Table 1
+raw_data_availability,on_request,text,availability,Corresponding authors state data available on request; no raw rows included here
