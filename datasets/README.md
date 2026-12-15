@@ -22,6 +22,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `refinery-preheat-train-2020` / `independent-historian-validation/REF-X` | Nine exchanger sections; verified 1,240-day measured-data evidence; Figure 15 channel inventory; source dossier and author-request draft | Exact raw/processed 1,240-day historian file remains unavailable; no synthetic reconstruction is substituted |
 | `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
 | `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties, exchanger geometry and a structured source metadata CSV | Raw time series available on request, not stored |
+| `industrial-refinery-fouling` | Cross-paper lineage register for Rijeka, REF-X/E04, EORC/Esfahan, Preem/US, Brazil and Petrobras; exact published Rijeka summary tables; per-case acquisition dossiers and author-request templates | Raw Historian time series not publicly obtained; duplicate paper lineages are explicitly flagged |
 
 ## Other industrial process case (not a refinery)
 
