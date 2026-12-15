@@ -139,3 +139,7 @@ There is no blanket licence for all third-party content. Each source retains its
 - [180-row energy-balance audit rerun](datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): full arithmetic recalculation with Case 15 and Case 22 CP provenance crosswalks.
 
 - Machine-readable outputs: [180-row audit rerun](datasets/normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [dataset-level summary](datasets/normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv).
+
+## Research management and master checklist
+
+The research workflow is controlled through the [Research Management System](research-management/README.md). Start each work session from [Current Status](research-management/CURRENT-STATUS.md), follow the [Master Roadmap](research-management/MASTER-ROADMAP.md), and update the [Master Checklist](research-management/MASTER-CHECKLIST.md). Evidence, decisions, external data requests, experiments and session changes are recorded in dedicated registers under research-management/. Tasks are not marked complete without verifiable evidence and acceptance criteria.
