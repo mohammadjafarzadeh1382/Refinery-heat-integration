@@ -30,3 +30,7 @@ This is a valuable multi-refinery supporting source for process and emissions co
 
 ## Contact
 EPA page lists Brenda Shine for questions about the petroleum-refining sector: shine.brenda@epa.gov, +1 919-541-3608. The request draft for data-field/crosswalk clarification is requests/04_EPA_REFINERY_ICR_CROSSWALK_REQUEST.md.
+
+
+## Component 3 table extraction (15 December 2026)
+The official EPA technical memorandum in docket document 0078 was reviewed. It describes the five-tab Excel workbook, 130 submissions, 30 CBI claims aggregated so they cannot be traced to an individual refiner, and EPA's BDL/DLL/ADL conventions. A selected nine-record join of the publicly printed non-CBI facility-average Tables IV-1A and IV-1B has been transcribed to processed/component3-feed-chemistry-selected-9-records.csv. See COMPONENT-3-EXTRACTION-NOTES.md for the source, QC warnings and limitations. The full Excel workbook remains unmirrored; this extract is partial and is not the complete Component 3 dataset.
