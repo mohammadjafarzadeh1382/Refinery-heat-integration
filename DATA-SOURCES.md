@@ -48,6 +48,12 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Repository: \`datasets/Aramco-Yanbu-VDU-B1001-2022/\`.
 - Actual VDU historian-based stream table is embedded as an image and is not reliably readable from accessible version. Only aggregate values have been archived.
 
+### Preem Lysekil – whole-refinery stream inventory (2013 report)
+- Andersson, E.; Franck, P.-Å.; Åsblad, A.; Berntsson, T. (2013), *Pinch analysis at Preem LYR*, Chalmers University of Technology / CIT Industriell Energi.
+- Public report: https://publications.lib.chalmers.se/records/fulltext/193621/193621.pdf
+- Repository: `datasets/Preem-LYR-2013/`.
+- The report states that streams were extracted for all PFD-identified streams across all refinery units, using PFDs, process-computer screen captures, historical data and process-engineer input. Each unit had a separate worksheet and each stream had an individual calculation area. The underlying workbook, “Pinch Analysis at LYR-Data”, is administered by CIT and is not published with the report. Some values were estimated and their uncertainty is documented in the report. A request draft is in `requests/01_PREEM_LYR_STREAM_DATA_REQUEST.md`.
+
 ### Swedish refinery – site-wide energy targeting (2020)
 - Svensson et al. (2020), “Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery,” *Energies*, 13(4), 958. DOI: https://doi.org/10.3390/en13040958.
 - Article: https://www.mdpi.com/1996-1073/13/4/958
@@ -80,6 +86,11 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Repository: `datasets/refinery-fouling-2025/`.
 - Reports 61,170 observations at five-minute intervals across six variables; raw data available on request only. Summary statistics and exchanger geometry transcribed.
 
+### EPA 2011 Petroleum Refinery Information Collection Request (ICR) – non-CBI public files
+- Official EPA page: https://www.epa.gov/stationary-sources-air-pollution/comprehensive-data-collected-petroleum-refining-sector
+- Repository: `datasets/EPA-2011-Refinery-ICR/`.
+- Component 1 includes a 56.75 MB non-CBI Access database; Component 2 has a non-CBI emissions ZIP; Component 3 has a non-CBI distillation-feed analysis spreadsheet plus an anonymized aggregate that incorporates CBI data; Component 4 includes FCC, coker, reformer, hydrogen, sulfur-recovery, cooling-water, fuel-gas and wastewater source-test files. Raw facility submissions are in docket EPA-HQ-OAR-2010-0682 documents 0064–0069. Some facility information is CBI and is not available publicly. These are multi-refinery process/emissions data, not a confirmed HEN stream/time-series archive. The request draft is in `requests/04_EPA_REFINERY_ICR_CROSSWALK_REQUEST.md`.
+
 ## 3. Oil-field treatment/stabilization and other industrial process cases (not refinery HEN datasets)
 
 ### Oil treatment and stabilization unit retrofit (2026)
@@ -105,6 +116,12 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Article: https://www.mdpi.com/1996-1073/19/3/685
 - Repository: \`datasets/Oilfield-treatment-stabilization-2026/\`.
 - Abstract-level outcomes archived; stream table is image-only and the supporting data are available from the corresponding author on request. Keep separate from refinery evidence.
+
+### Public laboratory process time series – continuous distillation mini-plant (2025 Zenodo; 2026 paper)
+- Muraleedharan, A. et al. (2026), “Time series data with and without anomalies from a continuous distillation plant,” *Scientific Data*, 13, 1369. DOI: https://doi.org/10.1038/s41597-026-08308-7.
+- Dataset: https://zenodo.org/records/17628963; DOI: https://doi.org/10.5281/zenodo.17628963.
+- Repository: `datasets/continuous-distillation-miniplant-2025/`.
+- 28 experiments and 630 hours of data across three laboratory scenarios, with 30-second sensor/actuator data and anomaly metadata; CC BY 4.0. This is measured lab process data, not a refinery and not a long-term fouling dataset. ZIP is 3.6 MB; metadata is committed but binary download failed due DNS in this session.
 
 ## 4. Academic benchmark archives
 
