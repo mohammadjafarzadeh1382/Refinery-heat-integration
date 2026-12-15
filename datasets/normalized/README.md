@@ -2,7 +2,7 @@
 
 ## Files
 
-The canonical v1 file contains **199 normalized stream/segment records from 17 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
+The canonical v1 file contains **206 normalized stream/segment records from 18 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; it is not part of the 190-row canonical file.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
 - `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
@@ -72,3 +72,10 @@ The nine Table 1 streams from the September 2026 Zawiya atmospheric-distillation
 - CP and enthalpy changes are both reported in Table 1. All nine `CP·|ΔT|` arithmetic checks pass at printed precision; C-1 and C-2 differ by 0.006 and 0.008 kW, respectively, and the authors attribute these to displayed CP rounding.
 - The article identifies this as the same Zawiya CDU studied by Rahouma et al. (2022); it reports a 374.4 kW difference in hot-utility target versus the earlier data version. Treat this as a second published version of the same unit, not an independent refinery/site. Do not merge the two versions until their stream definitions and balances are crosswalked.
 - The source data are published case-study values, not a historian export or an independent raw instrument campaign.
+
+
+## Shiraz refinery distillation preheat section (2016)
+
+Seven stream rows from Khorshidi et al. (2016) have been added to the canonical table as `SHIRAZ_REFINERY_2016`. The source's Table I provides reported FCP and endpoint temperatures, but the authors explicitly say stream heat duty was calculated from operating temperatures/flow data. Therefore the seven Q values are marked `derived_by_authors_from_operating_data` and are **not counted as independent duty measurements** in the audit summary. The six-exchanger existing network from Table III is preserved separately in `../Shiraz-refinery-distillation-2016/processed/existing-network-exchangers.csv`.
+
+The Table I `h` column's printed unit is ambiguous and is preserved literally in the source transcription; it is not mislabelled as overall U. Table III's overall U values are retained in a separate exchanger schedule.
