@@ -1,0 +1,23 @@
+stream_id,stream_content,hot_cold,T_start_C,T_target_C,mass_flow_kg_s,Cp_kJ_kgK,Q_published_signed_kW
+1A,Crude oil,Cold,65,185,19.3,2.3,5315
+1B,Crude oil,Cold,185,360,19.3,2.5,8543
+2,AD residue,Cold,342,378,16.9,2.4,1477
+3,FR2-gas oil,Hot,279,30,1.4,2.2,-769
+4,FR1-kerosin,Hot,206,30,1.2,2.2,-456
+5A,AD-top,Hot,117,86,5,2.2,-343
+5B,AD-top,Hot,86,81,5,109.8,-2769
+5C,AD-top,Hot,81,66,5,2.4,-180
+6,Bitumen,Hot,348,160,14.2,2.6,-6937
+7,VDFR,Hot,291,50,1.5,2.2,-792
+8,VD-top,Hot,252,105,3.3,5.7,-2764
+9,VD-gas,Cold,110,45,0.3,4.2,-83
+10A,VD gas+steam,Hot,118,66,0.06,1.9,-6
+10B,VD gas+steam,Hot,66,65,0.06,2340,-146
+10C,VD gas+steam,Hot,65,45,0.06,4.4,-6
+11A,VD gas+steam,Hot,161,66,0.01,2,-3
+11B,VD gas+steam,Hot,66,65,0.01,2340,-33
+11C,VD gas+steam,Hot,65,45,0.01,4.4,-1
+12,VGO,Hot,110,30,1,2.1,-166
+13,Fresh water,Cold,10,133,1.39,4.2,718
+14,Condensate large cistern park,Cold,50,133,0.72,4.2,252
+15,Condensate small cistern park,Cold,50,133,0.21,4.2,73
