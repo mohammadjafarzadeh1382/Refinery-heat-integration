@@ -1,0 +1,65 @@
+# Research Management System
+
+**Project:** Refinery Heat Integration, Fouling-Aware HEN Optimization and Data Reconciliation  
+**Established:** 2026-12-16
+
+## Purpose
+This directory is the single operational control centre for the research. It prevents lost context, duplicated work, undocumented decisions, unsupported completion claims and confusion between measured, published, derived, simulated and synthetic data.
+
+## Start every work session here
+1. Read CURRENT-STATUS.md.
+2. Open MASTER-CHECKLIST.md and identify the first open task in the active phase.
+3. Read the relevant source, data, decision and experiment records.
+4. Perform only work within the approved scope and dependencies.
+5. Record exact outputs, evidence, methods, QA results and limitations.
+6. Update CURRENT-STATUS, MASTER-CHECKLIST and CHANGELOG in the same work session.
+7. Never mark DONE without evidence and acceptance criteria.
+
+## Control documents
+| File | Purpose |
+|---|---|
+| CURRENT-STATUS.md | Live dashboard, phase, blockers and next action |
+| MASTER-ROADMAP.md | Scientific scope, phases, dependencies and gates |
+| MASTER-CHECKLIST.md | Atomic tasks and acceptance criteria |
+| EVIDENCE-REGISTER.md | Exact locations of data, code, sources and reports |
+| DECISION-LOG.md | Scientific decisions and rationale |
+| DATA-REQUEST-REGISTER.md | External data requests and response status |
+| EXPERIMENT-REGISTER.md | Experiment and validation plan |
+| CHANGELOG.md | Chronological record of changes |
+| TEMPLATES/STEP-COMPLETION-TEMPLATE.md | Required completion report template |
+
+## Status vocabulary
+- NOT_STARTED: no evidenced work.
+- IN_PROGRESS: work underway.
+- BLOCKED: a named dependency prevents progress.
+- NEEDS_REVIEW: output exists but has not passed review.
+- DONE: acceptance criteria met and evidence linked.
+- DEFERRED: postponed with recorded reason.
+- NOT_APPLICABLE: outside scope with rationale.
+
+DONE requires an existing output, recorded provenance, passed required checks, documented limitations and reproducibility or inspectability.
+
+## Non-negotiable research-integrity rules
+1. Never fabricate or silently fill missing values.
+2. Preserve original source data; transformations create traceable new outputs.
+3. Label values as measured, source-reported, transcribed, derived, estimated, simulated or synthetic.
+4. A paper describing a dataset does not mean its raw file has been acquired.
+5. Reusing derived inputs is not independent validation.
+6. Benchmark reproduction is not industrial validation.
+7. Prevent train/test, temporal and source leakage.
+8. Do not count related publications as independent plants without a verified crosswalk.
+9. Respect licences, confidentiality and redistribution restrictions.
+10. Record failed attempts and unresolved discrepancies.
+11. Link every reported result to data, code version, parameters and run record.
+12. The checklist is the task-state source of truth; chat history is not a substitute.
+
+## Existing repository records
+This system supplements:
+- ../DATA-ACQUISITION-TRACKER.md
+- ../DATA-DICTIONARY.md
+- ../DATA-SOURCES.md
+- ../REMAINING-WORK-AND-VALIDATION-STATUS.md
+- ../datasets/DATA-ACQUISITION-AND-QA-MASTER-LOG-2026-12-16.md
+- ../datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md
+
+Conflicts between records must be logged and reconciled, never silently overwritten.
