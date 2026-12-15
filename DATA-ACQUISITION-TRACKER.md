@@ -98,3 +98,10 @@ It remains a published table transcription, not a historian export. The missing 
 - **Shiraz distillation preheat section (2016):** 7 published process streams and 6 existing exchanger records added. The authors calculate Q from operating temperatures/flow data; the canonical data and audit mark all seven Q values as non-independent/derived, not direct duty measurements.
 
 The normalized canonical table now contains **206 stream/segment records from 18 selected source files**. These additions increase the amount of machine-readable published refinery evidence but do not close the access-gated historian-data gaps.
+
+
+## Added public refinery dataset — Kaduna VDU (2021)
+
+Eight Table 1 streams (four hot, four cold) from Kaduna Refinery and Petrochemical Company's vacuum distillation unit have been transcribed and unit-normalized into `datasets/Kaduna-refinery-VDU-pinch-2021/`. This adds eight records to the canonical table, bringing it to **223 stream/segment records from 20 selected source files**.
+
+The source writes enthalpy change as CP multiplied by the temperature difference, so all eight duties remain formula-derived and are not counted as independent measured-Q checks. Original source units and shifted temperatures are retained.
