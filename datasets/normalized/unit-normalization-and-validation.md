@@ -157,3 +157,10 @@ The original 2022 Rahouma et al. Table 1, the September 2024 Rashed et al. Table
 - C-2 printed 53,915.2 kW vs CP·ΔT 51,529.608 kW (4.426%).
 
 For the other seven rows, differences are small and consistent with displayed precision. The 2022 paper explicitly states ΔH=CP(Ts−Tt), so its Q values must be treated as formula-derived, not independent calorimetric measurements. Do not overwrite or average source values. Preserve all three versions and seek an author-confirmed correction or original process material/heat-balance data.
+
+
+## 12. Kaduna Refinery VDU 2021
+
+The eight PFD-derived Table 1 streams are normalized from source units of million kJ/h and million kJ/(h K) to kW and kW/K using the factor 1000000/3600. Original source values and shifted temperatures at the initial DeltaTmin of 10 degrees C are retained in the source transcription.
+
+The article explicitly defines enthalpy change as CP multiplied by the temperature difference. Thus the source Q values are formula-dependent. The eight CP·DeltaT residuals (all below 0.34 percent) are arithmetic consistency checks only and must not be reported as independent duty validation. No timestamped historian rows, tags, uncertainty intervals or measurement-versus-estimate flags are published.
