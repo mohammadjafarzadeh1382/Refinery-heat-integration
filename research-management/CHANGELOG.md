@@ -69,6 +69,7 @@
 - ایجاد case-basis.csv، exergy-destruction-recalculation.csv، scenario-total-exergy-consistency.csv و scenario-comparison-audit.csv.
 - افزودن SOURCE-REVIEW.md، RELATED-CASE-CROSSWALK.md، QA-REPORT.md، DATA-AVAILABILITY.txt، REUSE-AND-LICENCE-REVIEW.md و LICENSE-AND-ATTRIBUTION.txt.
 - افزودن validator `validate_azzawiya_exergy.py` و CI `.github/workflows/validate-azzawiya-exergy.yml`; run `49675694865` SUCCESS؛ tested commit `564c839257f184d5a18abab0745d402583e0251b`؛ artifact `16944295645`.
+- سخت‌سازی CI نهایی: validator علاوه بر محاسبه مجدد، همه مقادیر مرجع Table 4 و Table 5، هفت ردیف مقایسه سناریو و فایل خروجی exergy recalculation را با محاسبات deterministic تطبیق می‌دهد؛ لاگ صریحاً residualهای حل‌نشده منبع را حفظ می‌کند.
 - request draft 09 برای full precision/source clarification آماده شد؛ NOT SENT.
 - ثبت anti-duplication crosswalk با Zawiya CDU 2022 و Zawia catalytic reforming 2026.
 - همگام‌سازی MASTER-DATASET-REGISTER، EVIDENCE-REGISTER، DECISION-LOG، MASTER-CHECKLIST، DATA-REQUEST-REGISTER، DATA-SOURCES، acquisition tracker، master QA log و CURRENT-STATUS.
