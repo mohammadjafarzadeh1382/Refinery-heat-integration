@@ -47,3 +47,11 @@ E11 service name, E6 cooling-side label and the Project 2 E1/E2 reference confli
 
 ## Continuous integration
 A dedicated deterministic validator checks all archived source-table records, assumptions, Table 4 targets, Table 5 contributions, retrofit outcomes and the documented aggregate arithmetic. The CI job reports rounding/source conflicts as REVIEW and does not rewrite or infer source values. CI success confirms internal reproducibility of the archived transcription and checks; it does not establish independent plant validation.
+
+
+## Verified CI execution
+- Run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183
+- Result: SUCCESS; job FCC source-table and energy-target QA completed successfully.
+- Tested commit: 1524373066f5e9de0e7d451c43875927dc08292f
+- Archived log artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382 (ID 16944232382)
+- The CI validates exact source-table records and derived reconciliation files. The source discrepancies listed above remain REVIEW; a passing CI does not imply raw historian access or independent industrial validation.
