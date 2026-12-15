@@ -141,3 +141,10 @@ The nine hot/cold streams reported in Table 1 of Ali et al. (2026) are included 
 - This is a source-table arithmetic consistency check, not validation against independent historian measurements.
 - The paper reports a 374.4 kW lower hot-utility target than the earlier Rahouma et al. version, while cold-utility targets are nearly identical. This points to an unresolved data-version discrepancy. Preserve both publications separately and do not average them.
 - No timestamped historian file, row-level measurement/estimate status, stream composition, mass flow, exchanger area, U-value or fouling history is supplied in this source.
+
+
+## 10. Shiraz Oil Refinery distillation-unit preheat section (2016)
+
+Khorshidi et al. (2016) state that actual operating data were used to extract stream temperature and flow information, and that heat duty for each stream was calculated. The canonical table therefore preserves the source Q values while marking `duty_basis=derived_by_authors_from_operating_data`. These seven rows are counted as derived/non-independent in the audit summary, not as independent measurements of Q. The FCP·ΔT recomputation is only a consistency check against values derived by the same source.
+
+The paper's Table I prints an `h` column with unit `kW/m²°C`; the values and unit label are retained literally in the raw transcription and not placed in the canonical overall-U field. Table III reports exchanger-level overall U in W/m²°C, areas and capital costs; these are stored separately. The study is a real refinery case as described by its authors, but no timestamped historian export or row-level measurement provenance is supplied.
