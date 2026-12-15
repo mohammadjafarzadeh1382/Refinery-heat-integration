@@ -35,3 +35,7 @@ A draft request for a field crosswalk and confirmation of process variables in t
 
 ## Official component-level register
 See [COMPONENT-REGISTER.md](COMPONENT-REGISTER.md) for the current EPA Component 1–4 file list, sizes, data scope, CBI boundaries and repository download status.
+
+## Exact public EPA docket crosswalk
+- `EPA-DOCKET-ITEM-CROSSWALK.csv` lists the docket IDs for each currently linked Component 1–4 public document, its artifact type, use and acquisition status.
+- The Component 4 docket items include FCC 0086, Delayed Coker 0085, Catalytic Reformer 0084, Hydrogen Plant 0079, Sulfur Recovery 0080, Cooling Water 0083, Fuel Gas 0081 and Wastewater 0082.
