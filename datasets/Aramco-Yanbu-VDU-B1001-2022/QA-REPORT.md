@@ -117,3 +117,18 @@ The request status remains **DRAFT / NOT SENT**. No external party has been cont
 **Final disposition:** ACCEPTED FOR AGGREGATE INDUSTRIAL CASE-STUDY CONTEXT AND SOURCE-BACKED TARGET COMPARISON. NOT ACCEPTED AS A REPRODUCIBLE STREAM-LEVEL HEN BENCHMARK OR RAW HISTORIAN VALIDATION DATASET.
 
 The missing Table 1 and historian inputs are an external data-access limitation, not a reason to fabricate stream rows. The current public evidence has been fully catalogued and validated within its stated scope; the dataset-specific review can be closed while the request remains recorded as an unsent draft.
+
+## 7. Continuous integration evidence
+
+Dedicated workflow: `.github/workflows/validate-aramco-yanbu.yml`
+
+Successful GitHub Actions run:
+- Run ID: `49673558658`
+- Commit tested: `f9b7975dbbb0ea2e7cd90c5dc82261bb87669a37`
+- Result: **success**
+- Run URL: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49673558658
+- Archived validation artifact ID: `16941692840`
+
+The run passed 23 aggregate-metric checks, the heating split and percentages, base-to-retrofit utility target deltas, the MP/LP steam heat sum, six unit-context checks, and 43 narrative temperature observations with 21 consistent paired endpoint groups. The log explicitly records that stream duties, flow rates and Cp were not inferred.
+
+The workflow is triggered by changes to the three validated CSV inputs, the validator script or workflow file. Documentation-only updates do not trigger unnecessary numerical reruns.
