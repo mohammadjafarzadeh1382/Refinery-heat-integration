@@ -1,0 +1,7 @@
+utility_id,source_rows,calculated_existing_duty_MW,table4_existing_duty_MW,calculated_minus_table4_MW,interpretation
+Fired Heater,H1,20.34,20.3,0.04,REVIEW - displayed source values rounded
+17 barg Steam Generation,E2+E8+E10,18.43,18.4,0.03,REVIEW - displayed source values rounded
+Air Cooling,E3+E12,19.99,20.0,-0.01,REVIEW - displayed source values rounded
+Cooling Water,E4+E6+E9+E11+E13,27.52,27.5,0.02,REVIEW - displayed source values rounded
+Total cold utility,all process-to-utility sinks,65.94,65.9,0.04,REVIEW - displayed source values rounded
+Process-to-process recovery,E1A+E1B+E5+E7,28.83,,,Calculated only from Table 1 service records
