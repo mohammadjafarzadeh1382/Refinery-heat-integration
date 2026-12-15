@@ -1,0 +1,8 @@
+stream_number,stream_name,stream_type,supply_temperature_C,target_temperature_C,FCP_kW_per_K,source_heat_duty_kW,source_h_value,source_h_unit_label,source_table
+1,C1,Cold,26.6,121,133.2,12574.2,765,"Table I, printed p.1270"
+2,C2,Cold,118.3,204.4,153.76,13239.2,765,"Table I, printed p.1270"
+3,H1,Hot,182.2,48.9,22.63,3016.9,221.42,"Table I, printed p.1270"
+4,H2,Hot,193.3,157.2,81.14,2929,1141.98,"Table I, printed p.1270"
+5,H3,Hot,251.6,126.6,21.39,2674.2,595.61,"Table I, printed p.1270"
+6,H4,Hot,273.9,141.7,80.98,10705.4,382.7,"Table I, printed p.1270"
+7,H5,Hot,398.9,254.4,44.9,6487.7,76.09,"Table I, printed p.1270"
