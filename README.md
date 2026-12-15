@@ -129,3 +129,7 @@ There is no blanket licence for all third-party content. Each source retains its
 - A column-mapping error in the earlier Kaduna VDU reconciliation was corrected. The revised check uses original source CP and unshifted stream endpoints; shifted temperatures are reserved for DeltaTmin targeting. All eight Kaduna duties remain source-formula-derived and are not independent validation.
 - Current audit inventory: 137 direct arithmetic-check rows, 42 derived/non-independent rows and 1 row with missing/other prerequisites. These are literature/benchmark consistency checks, not 137 independent historian measurements.
 - Main unresolved source discrepancies remain PINCHCO Case 23 C10 and Zawiya CDU 2022 C-1/C-2. Source values are preserved.
+
+
+## Master data acquisition and QA log
+- [Master data acquisition, provenance and QA log (16 December 2026)](datasets/DATA-ACQUISITION-AND-QA-MASTER-LOG-2026-12-16.md) consolidates the refinery/industrial source inventory, public binary archive, normalized/benchmark counts, energy-balance findings, access blockers and correction history.
