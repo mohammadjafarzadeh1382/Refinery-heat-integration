@@ -11,7 +11,7 @@ The GitHub tree was independently checked after the workflow completed successfu
 
 - **22 original binary files** are present under `datasets/raw-public-binaries/`.
 - Total original binary size: **163,089,034 bytes**.
-- The latest manifest contains **25 acquisition attempts: 22 downloaded, 3 failed**.
+- The original raw-public-binaries acquisition manifest contains **25 attempts: 22 downloaded and 3 failed**. A separate follow-up recovery manifest later records the EU28 XLSX as a successful download.
 - Every successful manifest row records its source URL, observed byte count, SHA-256 and HTTP status.
 - The GitHub Actions run completed successfully; its acquisition, artifact-upload and commit/push steps all succeeded.
 
@@ -74,6 +74,6 @@ The next genuine completion milestone is not another transcription: it is receip
 
 ## Latest acquisition addendum — 15 December 2026
 
-The Nynas Table 5 transcription and its independent duty-reconciliation screen are committed. The EU28 workbook has also been recovered after the earlier HTTP 401 attempt; see the corrected counts above. The Preem/Swedish provenance link has been added to the register and to the request drafts.
+The Nynas Table 5 transcription and its source-table duty-reconciliation screen are committed. The screen explicitly excludes the condensation intervals (5B, 10B and 11B) and stream 8's source-derived CP from independent sensible-heat checks. The EU28 workbook has also been recovered after the earlier HTTP 401 attempt; see the corrected counts above. The Preem/Swedish provenance link has been added to the register and to the request drafts.
 
 The remaining essential operational gaps are unchanged: full Preem/CIT workbook, chronological Rijeka data, REF-X historian measurements, and Suez detailed stream table still require delivery/permission from the relevant authors, CIT or refinery owner. The 2020 Swedish 212-stream publication may share the Preem source; do not treat it as a separate data acquisition until confirmed. The EPA companion spreadsheets are publicly identified by EPA but were not retrieved through the blocked docket attachment endpoints. No email requests were sent.
