@@ -1,14 +1,24 @@
-metric,value,unit,configuration,source
-existing_DeltaTmin,34,degC,base_VDU_HEN,Article narrative
-existing_hot_utility_target,21.53,Gcal_per_h,base_VDU_HEN,Article narrative
-existing_cold_utility_target,17.13,Gcal_per_h,base_VDU_HEN,Article narrative
-total_crude_heating_requirement,57.3,Gcal_per_h,storage_to_T1001,Article narrative
-B1001_preheater_share,35.8,Gcal_per_h,base,Article narrative
-furnace_share,21.5,Gcal_per_h,base,Article narrative
-potential_heating_duty_reduction,6.6,Gcal_per_h,retrofit_potential,Article narrative
-furnace_duty_reduction,2.0,Gcal_per_h,selected_modifications,Article narrative
-feed_temperature_increase,21.2,degC,selected_modifications,Article narrative
-vacuum_residue_heat_available_for_steam,4.6,Gcal_per_h,MP_LP_steam_generation,Article narrative
-fuel_gas_demand_reduction,21.7,MMBtu_per_h,all_three_retrofits,Article narrative
-net_present_value,9.1,million_USD,all_three_retrofits,Article narrative
-average_internal_rate_of_return,11,percent,all_three_retrofits,Article narrative
+metric,value,unit,configuration,source,source_type
+existing_DeltaTmin,34,degC,base_VDU_HEN,"Farooq and Almutairi, OGJ 2022-02-07, Simulation/data extraction",source_reported_target
+existing_hot_utility_target,21.53,Gcal_per_h,base_VDU_HEN,"Farooq and Almutairi, OGJ 2022-02-07, Simulation/data extraction",source_reported_target
+existing_cold_utility_target,17.13,Gcal_per_h,base_VDU_HEN,"Farooq and Almutairi, OGJ 2022-02-07, Simulation/data extraction",source_reported_target
+total_crude_heating_requirement,57.3,Gcal_per_h,storage_to_T1001,"Farooq and Almutairi, OGJ 2022-02-07, Base case",source_reported_balance
+B1001_preheater_share,35.8,Gcal_per_h,base,"Farooq and Almutairi, OGJ 2022-02-07, Base case",source_reported_balance
+furnace_share,21.5,Gcal_per_h,base,"Farooq and Almutairi, OGJ 2022-02-07, Base case",source_reported_balance
+potential_heating_duty_reduction,6.6,Gcal_per_h,retrofit_potential,"Farooq and Almutairi, OGJ 2022-02-07, Network modifications",source_reported_potential
+furnace_duty_reduction,2.0,Gcal_per_h,selected_modifications,"Farooq and Almutairi, OGJ 2022-02-07, Network modifications",source_reported_estimate
+feed_temperature_increase,21.2,degC,selected_modifications,"Farooq and Almutairi, OGJ 2022-02-07, Network modifications",source_reported_estimate
+vacuum_residue_heat_available_for_steam,4.6,Gcal_per_h,MP_LP_steam_generation,"Farooq and Almutairi, OGJ 2022-02-07, Network modifications",source_reported_energy_potential
+fuel_gas_demand_reduction,21.7,MMBtu_per_h,all_three_retrofits,"Farooq and Almutairi, OGJ 2022-02-07, Results/economics",source_reported_estimate
+net_present_value,9.1,million_USD,all_three_retrofits,"Farooq and Almutairi, OGJ 2022-02-07, Results/economics",source_reported_economic
+average_internal_rate_of_return,11,percent,all_three_retrofits,"Farooq and Almutairi, OGJ 2022-02-07, Results/economics",source_reported_economic
+optimum_retrofit_DeltaTmin,25,degC,economic_range_analysis,"Farooq and Almutairi, OGJ 2022-02-07, Retrofit targeting",source_reported_optimum
+selected_retrofit_DeltaTmin,22,degC,selected_retrofit_case,"Farooq and Almutairi, OGJ 2022-02-07, Retrofit targeting",source_reported_design_choice
+retrofit_hot_utility_target,19.5,Gcal_per_h,retrofit_DeltaTmin_22C,"Farooq and Almutairi, OGJ 2022-02-07, Retrofit targeting",source_reported_target
+retrofit_cold_utility_target,15.1,Gcal_per_h,retrofit_DeltaTmin_22C,"Farooq and Almutairi, OGJ 2022-02-07, Retrofit targeting",source_reported_target
+MP_steam_generation_heat,2.5,Gcal_per_h,third_retrofit_MP_steam,"Farooq and Almutairi, OGJ 2022-02-07, Third modification",source_reported_estimate
+LP_steam_generation_heat,2.1,Gcal_per_h,third_retrofit_LP_steam,"Farooq and Almutairi, OGJ 2022-02-07, Third modification",source_reported_estimate
+MP_steam_generation_rate,4.4,tonne_per_h,third_retrofit_MP_steam,"Farooq and Almutairi, OGJ 2022-02-07, Third modification",source_reported_estimate
+LP_steam_generation_rate,3.8,tonne_per_h,third_retrofit_LP_steam,"Farooq and Almutairi, OGJ 2022-02-07, Third modification",source_reported_estimate
+third_retrofit_fuel_gas_reduction,9.2,MMBtu_per_h,third_retrofit_steam_generation,"Farooq and Almutairi, OGJ 2022-02-07, Third modification",source_reported_estimate
+fuel_gas_reduction,0.54,MMcfd,all_three_retrofits,"Farooq and Almutairi, OGJ 2022-02-07, Results/economics",source_reported_estimate
