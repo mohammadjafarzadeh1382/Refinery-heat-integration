@@ -1,0 +1,16 @@
+metric,before_heat_integration,after_heat_integration,unit,source
+heat_exchanger_count,6,4,count,Table 2
+heater_count,2,1,count,Table 2
+cooler_count,1,3,count,Table 2
+hot_utility,8627.494,4450.09,kW,Table 2
+cold_utility,8109.383,3932.73,kW,Table 2
+total_utility,16736.877,8382.82,kW,Table 2
+heat_transfer_area,2730,1738.036,m2,Table 2
+exchanger_capital_cost,613557.306,379490.789,USD,Table 2
+operating_cost,1116393.11,573329.7,USD_per_year,Table 2
+annualized_capital_cost,161854.871,100108.714,USD_per_year,Table 2
+total_annual_cost,1278247.981,673438.414,USD_per_year,Table 2
+pinch_temperature,212.5,212.5,degC,Figure 2/Section 3.1
+minimum_approach_temperature,25,25,degC,Section 3.1
+manual_area_target,,1738.04,m2,Section 3.2
+HINT_area_target,,1623.59,m2,Section 3.2
