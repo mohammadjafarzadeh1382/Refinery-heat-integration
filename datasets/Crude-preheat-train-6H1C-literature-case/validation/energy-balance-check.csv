@@ -1,0 +1,9 @@
+stream_or_match,source_duty_kW,calculated_from_CP_and_deltaT_kW,relative_difference_percent,status
+H1 E6,6000,6000.08,0.00133,pass
+H2 E3,15000,14999.328,0.00448,pass
+H3 E4,7500,7499.882,0.00157,pass
+H4 E1,22000,22001.76,0.00800,pass
+H5 E5,23000,23000.688,0.00299,pass
+H6 E2,38480,38480,0.00000,pass
+Crude process recovery total,111980,111980,0.00000,pass
+Crude feed total to HEN outlet,192398,192400,0.00104,pass_rounding
