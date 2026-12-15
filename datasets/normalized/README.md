@@ -100,3 +100,8 @@ Eight Table 1 streams (four hot, four cold) from Kaduna Refinery and Petrochemic
 - The article defines enthalpy change from CP and endpoint temperatures. The eight Q values are formula-dependent and are marked derived/non-independent in the audit summary.
 - The maximum arithmetic residual is below 0.34 percent. It is a consistency check, not independent duty validation.
 - The article does not provide row-level historian records, timestamps or measured-versus-estimated flags.
+
+
+## Kaduna audit correction (16 December 2026)
+
+A column-mapping error was found in the earlier reconciliation: shifted temperatures used for the paper's DeltaTmin=10°C targeting exercise had been read as CP/enthalpy values. The source stream table and canonical normalized values preserve the original source CP and enthalpy. The two Kaduna QA files have now been corrected using original, unshifted endpoints and original source CP. The corrected arithmetic residuals are all below 0.34% (maximum approximately 0.3341%). Since the paper defines Q from CP·|DeltaT|, all eight remain NOT_INDEPENDENT_DERIVED_Q. This is not independent measured-duty validation. Shifted temperatures remain reserved for pinch targeting.
