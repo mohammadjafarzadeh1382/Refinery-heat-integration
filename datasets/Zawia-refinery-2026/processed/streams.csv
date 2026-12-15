@@ -1,0 +1,8 @@
+stream_id,stream_name,stream_type,supply_temperature_C,target_temperature_C,heat_capacity_flow_kW_per_K,source_heat_load_kW_signed,heat_duty_kW_magnitude,source_table
+H1,V-12 OVHD,hot,136,55,7.9636,-645.003,645.003,Table 1
+H2,Stap to storage,hot,200,60,19.9592,-2794.29,2794.29,Table 1
+H3,Feed to v-9,hot,300,60,19.4621,-4670.9,4670.9,Table 1
+C1,Feed to compressor,cold,34,58,10.6211,254.906,254.906,Table 1
+C2,Feed to V-12,cold,34,180,5.518,805.628,805.628,Table 1
+C3,Feed to reboiler,cold,200,345,40.7565,5909.68,5909.68,Table 1
+C4,Water,cold,20,95,22.097,1657.28,1657.28,Table 1
