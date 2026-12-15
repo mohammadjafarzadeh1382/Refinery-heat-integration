@@ -107,7 +107,14 @@ def parse_xlsx(data,label,file_name,inv,cols,obs,qa,sample_limit=None):
  wb.close()
 def parse_csv_bytes(data,label,name,inv,obs,qa,sample_limit=None):
  text=data.decode("utf-8-sig",errors="replace")
- rd=csv.DictReader(io.StringIO(text)); fields=rd.fieldnames or []
+ sample=text[:8192]
+ try:
+  dialect=csv.Sniffer().sniff(sample,delimiters=",;\\t|")
+ except csv.Error:
+  counts={d:sample.count(d) for d in [",",";","\\t","|"]}
+  delimiter=max(counts,key=counts.get)
+  dialect=csv.excel(); dialect.delimiter=delimiter
+ rd=csv.DictReader(io.StringIO(text),dialect=dialect); fields=rd.fieldnames or []
  n=0; sampled=0
  for i,row in enumerate(rd,start=2):
   if not any(v is not None and str(v).strip() for v in row.values()): continue
