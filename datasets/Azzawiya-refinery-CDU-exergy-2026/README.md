@@ -108,7 +108,8 @@ No correction is imposed. All original Table 5 values are preserved and the unre
 ## QA and CI
 
 Dedicated workflow: `.github/workflows/validate-azzawiya-exergy.yml`  
-Run: to be populated after the first successful workflow execution.
+Successful run: [49675070984](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984)  
+Tested commit: `8058559b9531888c9922c693bdcf06d66879980b`; archived log artifact: `16941659146`.
 
 The validator checks source schemas, six exchanger rows, heat-duty and hot-side CP derivation, E-3/E-4 source-value comparisons, physical exergy recalculation, Table 4 row sums, Table 5 consistency residuals, case-basis provenance and scenario deltas.
 
