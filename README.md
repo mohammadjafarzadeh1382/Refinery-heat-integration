@@ -14,7 +14,7 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 
 | Case | Plant / unit | Archived evidence | Research value |
 |---|---|---|---|
-| PINCHCO Case 23 | Bandar Imam aromatics plant | 16 hot/cold process streams and utility tables | Refinery/petrochemical HEN; cold stream C10 balance still unresolved |
+| PINCHCO Case 23 | Bandar Imam aromatics plant | 16 hot/cold process streams and utility tables | Refinery/petrochemical HEN; C4/C8/C10 primary-source balance discrepancies documented; C10 remains a major unresolved source inconsistency |
 | PINCHCO Case 24 | Crude fractionation | 13 streams and utility tables | Refinery HEN and targeting |
 | Zawia 2026 | Catalytic naphtha reforming unit, Libya | 3 hot + 4 cold streams, mCp, targets, area and economics | Direct refinery case with independently checked stream balances |
 | Kuwait 2021 | CDU crude-oil preheat train | 8 hot streams, sequential crude-feed heating stages, 19 exchanger records, targets and retrofit economics | Real CDU retrofit; segment-average CP derived from enthalpy/temperature |
@@ -77,42 +77,24 @@ These counts describe rows and benchmark instances, not independent refineries. 
 ## Licence
 There is no blanket licence for all third-party content. Each source retains its own licence and restrictions. Some sources permit CC BY reuse, some CC BY-NC or non-commercial reproduction only, some prohibit derivatives, and some provide no explicit data licence. Review the per-dataset licence/provenance notes before redistribution or commercial use.
 
-
 ## Data acquisition tracker and additional HCU transcription
 - [Data acquisition and completion tracker](DATA-ACQUISITION-TRACKER.md) summarizes each outstanding data request, public availability and next steps.
 - [Primary-source PDF/spreadsheet binary register](literature/PRIMARY-SOURCE-BINARY-REGISTER.md) distinguishes linked sources from binaries actually held in this repository.
 - [Preem HCU 2015 appendix transcription](datasets/Preem-LYR-HCU-2015-transcription/README.md) contains a limited 19-stream / 32-temperature appendix transcription; it is not the full refinery inventory.
 - [Additional Swedish 212-stream data request](requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md) is prepared for author review.
-
-
 - [EPA 2011 refinery ICR component register](datasets/EPA-2011-Refinery-ICR/COMPONENT-REGISTER.md) describes the official non-CBI files and their limits.
 - [Thermophysical-property request template](requests/07_STREAM_THERMOPHYSICAL_PROPERTY_DATA_DICTIONARY_REQUEST.md) standardizes missing property and sensor-metadata requests.
-
 
 ## Current acquisition status (15 December 2026)
 - [Verified eight-item acquisition status](datasets/ACQUISITION-STATUS-2026-12-15.md) separates archived data from author-access blockers and binaries that could not be mirrored.
 - [EPA Component 3 public extraction notes](datasets/EPA-2011-Refinery-ICR/COMPONENT-3-EXTRACTION-NOTES.md) and [selected nine-record feed chemistry CSV](datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv) contain a traceable partial transcription of official non-CBI published tables; this is not the complete ICR workbook.
-
 - [Primary source binary download index](literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv) lists verified public source URLs, size/licence notes and whether each original binary is actually mirrored.
-
 - [Thermophysical-property coverage matrix](datasets/normalized/THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv) shows, source by source, which stream properties are reported, derived, partial, aggregate-only or unavailable.
-
-## Additional public data extracts and raw-data acquisition templates
-- [EPA Component 3 public aggregate tables](datasets/EPA-2011-Refinery-ICR/COMPONENT-3-PUBLIC-AGGREGATES.md) documents Tables V-1 to V-3 and links the three machine-readable CSV extracts.
-- [EPA Component 3 sector aggregate Table V-1](datasets/EPA-2011-Refinery-ICR/processed/component3-sector-aggregates-table-v1.csv), [throughput-weighted Table V-2](datasets/EPA-2011-Refinery-ICR/processed/component3-sector-throughput-weighted-aggregates-table-v2.csv) and [facility ranges Table V-3](datasets/EPA-2011-Refinery-ICR/processed/component3-sector-facility-count-ranges-table-v3.csv) contain published sector-level values, not process-stream measurements.
-- [EPA Component 3 extract validator](datasets/EPA-2011-Refinery-ICR/validate_component3_public_extracts.py) checks file structure, row counts, unique keys and published grouping totals.
-- [Rijeka six-variable time-series dictionary](datasets/refinery-fouling-2025/processed/time-series-variable-dictionary.csv) and [raw-data request specification](datasets/refinery-fouling-2025/RAW-DATA-REQUEST-SPECIFICATION.md) describe the exact 61,170-observation file needed from the corresponding authors.
-- [Latest acquisition update](datasets/ACQUISITION-UPDATE-2026-12-15.md) separates newly committed public extracts from data still requiring external permission or binary transfer.
-
+- [Additional public data extracts and raw-data acquisition templates](datasets/ACQUISITION-UPDATE-2026-12-15.md) describe EPA tables, Rijeka metadata and acquisition boundaries.
 - [EPA public component and docket crosswalk](datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv) lists the Component 1–4 non-CBI file types and exact public docket document IDs, with a binary-mirror status for each item.
-
 - [Swedish refinery steam-header and unit metadata](datasets/Swedish-refinery-2020/processed/utility-system-conditions.csv) and [process-unit abbreviation legend](datasets/Swedish-refinery-2020/processed/process-unit-abbreviation-legend.csv) add published site/utility context; these do not substitute for the missing 212 stream-level rows.
-
 - [REF-X 1,240-day measurement evidence and channel structure](datasets/refinery-preheat-train-dynamic-model-2022/1240-DAY-PRIMARY-SOURCE-EVIDENCE.md) documents the source-reported 1,240 daily points, five flow channels and seventeen temperature channels (27,280 point-values), plus preprocessing and the absence of the raw historian file.
 - [Original public source binaries](datasets/raw-public-binaries/README.md) are stored without modification; their SHA-256 manifest is committed alongside the files when the acquisition workflow completes.
-
 - [2022 REF-X published thermophysical-property coverage and limits](datasets/refinery-preheat-train-dynamic-model-2022/THERMOPHYSICAL-PROPERTY-AVAILABILITY.md) records the five-fluid Table 4 fields and clearly distinguishes them from unavailable pressure, composition and enthalpy values.
-
-
-## Final data-acquisition result
 - [Final verified acquisition result — 15 December 2026](datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md): verified binary archive inventory, failed transfers and remaining author/refinery-owner access requirements.
+- [Case 23 primary-source energy-balance review](datasets/PINCHCO-Case-23-Bandar-Imam/ENERGY-BALANCE-PRIMARY-SOURCE-REVIEW.md): verifies C4/C8/C10 against the publisher PDF and preserves unresolved source discrepancies.
