@@ -117,3 +117,9 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - The current detail contains 180 rows: 137 direct arithmetic checks, 42 derived/non-independent rows and 1 missing/other prerequisite. These are not independent plant-historian validations.
 - Kaduna VDU's earlier reconciliation had a column-mapping error involving shifted temperatures. Both the normalized row audit and source-specific QA CSV were corrected using original CP and unshifted endpoints. All eight Q values remain derived by the source formula.
 - PINCHCO Case 23 C10 (13.0444%) and Zawiya CDU 2022 C-1/C-2 (approximately 11.63% and 4.42%) remain flagged; no source values were silently changed.
+
+
+## Master provenance and QA record
+
+- [Master data acquisition, provenance and QA log (16 December 2026)](DATA-ACQUISITION-AND-QA-MASTER-LOG-2026-12-16.md): consolidated source inventory, archived files, normalized and benchmark counts, acquisition history, energy-balance findings, known corrections and outstanding access requests.
+- [Energy-balance control and data-quality audit](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md): equations, row-level status breakdown, flagged discrepancies and Kaduna correction details.
