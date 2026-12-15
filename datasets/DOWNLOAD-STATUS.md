@@ -11,19 +11,23 @@ Updated 15 December 2026.
 - **Kuwait CDU preheat train 2021:** 8 hot streams, four serial crude-feed temperature segments, 19 existing exchanger records, energy targets and retrofit economics. Derived crude CP and segment definitions are explicitly labelled. CC BY 4.0.
 - **Canadian FCC 2012:** 15 equipment/service rows, utility targets, furnace efficiency, on-stream hours and energy prices. Process-to-process and process-to-utility services remain distinct. Non-commercial reproduction conditions documented.
 - **Azzawiya CDU 2026:** six exchanger matches, hot/crude temperature intervals, crude CP, base/S1/S2 exergy destruction and system-level performance. Per-match duties and individual hot-side CP values are derived from published rounded data and labelled derived. CC BY 4.0.
+- **Aramco/Luberef Yanbu VDU 2022:** aggregate utility targets and retrofit economics saved. Table 1 is image-based and was not reliably transcribed.
 - **Classic 6H1C preheat train:** CP, temperatures, exchanger duties and areas, utility prices, temperature segments and balance check. Source paper states it is adopted from earlier literature; not counted as a new independent plant.
 - **Swedish refinery 2020:** site totals and Table 1 energy-target scenarios committed. Paper reports 212 streams (122 hot/90 cold); detailed stream rows are not supplied as a machine-readable file.
 - **2020 fouling/cleaning industrial case:** nine exchanger sections with geometry and deposition/removal parameters, cleaning times/costs and economics.
 - **2025 refinery fouling study:** published summary statistics for six process variables based on 61,170 observations each, crude properties and exchanger geometry. Raw time series not included.
 
-### B. Academic benchmark data
+### B. Other industrial process data (not refinery)
+- **Oil treatment/stabilization 2026:** aggregate process-integration results archived. Paper reports 96.4% reduction in heat-energy flow through pinch, 26.4°C higher furnace inlet, 15.1% lower specific hot utility, 19.6% lower specific cold utility and payback up to 9 months. Detailed support data are available on request; do not classify as a refinery.
+
+### C. Academic benchmark data
 - PINCHCO Cases 6–10, 13–22, 25 and 26: 20 additional case folders and 173 process-stream rows (counting Case 8 once despite three stream-table variants). The original Case 23/24 directories add 29 rows.
 - PINCHCO small HEN examples: ten distinct 2H/2C systems with 40 stream records. Duplicate/related examples are described in the folder README.
 - PINCHCO literature problem examples: multiple stream cases including Björk–Westerlund, Barbaro, Ziyatdinov, Ciric–Floudas and an enriched Castillo nitric-acid case. Some mCp values are reported; others are derived and marked.
 - OpenHENS: 18 CSV cases and one XLSX practice workbook; 213 stream records (123 hot, 90 cold).
 - Imperial minimum-matches: 51 MUC input files, 54 derived MNM instances and 18 GAMS source files. Synthetic/random instances and derivative files are identified separately.
 
-### C. Industrial engineering summaries and wider energy context
+### D. Industrial engineering summaries and wider energy context
 - EU28 Mendeley: sector aggregate data from public preview only; original XLSX not transferred.
 - IndustryHeat-EU 2026: metadata only; ZIP binary not transferred.
 - OIL-019 synthetic refinery sample: metadata only; files not transferred; publisher identifies it as synthetic and discloses major limitations.
@@ -50,8 +54,9 @@ Updated 15 December 2026.
 - Swedish refinery 212-row table: paper says 212 streams, no verified public machine-readable table.
 - 2020 refinery fouling 1,240-day row-level measurement series: described/figured, not published as downloadable rows.
 - 2025 fouling study 61,170-row time series: authors provide on request.
-- 2026 OPSU field oil preparation/stabilization case: Table 1 is embedded as an image; data availability statement says data available upon request. Only metadata and published aggregate targets should be used until image data is obtained.
-- Aramco/Luberef Yanbu VDU B-1001 Table 1: source confirms real historian-based hot/cold stream extraction, but the table is a low-resolution image that could not be reliably transcribed in this session. The source's aggregate utility targets are documented in the source register.
+- OPSU field oil preparation/stabilization stream table: image-based, supporting data available on request; aggregate result only.
+- Aramco/Luberef Yanbu VDU B-1001 Table 1: source confirms real historian-based hot/cold stream extraction, but the table is a low-resolution image that could not be reliably transcribed. Aggregate utility and retrofit numbers are stored.
+- Zawia/Azzawiya source PDF binaries are not mirrored; structured data/metadata are stored from the accessible article text and tables.
 
 ## No-fabrication rule
 Do not synthesize missing raw records from summary statistics, graphs or incomplete figures. Future stochastic fouling/operating scenarios must be labelled synthetic and placed in a separate `scenarios/` or `synthetic/` folder.
