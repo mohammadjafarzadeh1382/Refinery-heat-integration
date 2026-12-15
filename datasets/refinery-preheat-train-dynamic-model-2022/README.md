@@ -9,8 +9,8 @@ Federico Lozano-Santamaria and Sandro Macchietto, “Assessment of a Dynamic Mod
 
 ## What the paper provides
 1. A network optimization case corresponding to the hot end of a real refinery preheat train. It contains five heat exchangers, four of which are double-shell units, represented by nine exchanger sections.
-2. **Table 3** – exchanger configuration/geometry, fouling model and cleaning parameters. The publisher page displays this table in its HTML table viewer; the retrieved public page does not show a separate CSV download control for Table 4.
-3. **Table 4** – stream inlet conditions and physical property parameters. The publisher page provides a “Download CSV” control for this table.
+2. **Table 3** – exchanger configuration/geometry, fouling model and cleaning parameters. The publisher page shows a “Download CSV” control for this table.
+3. **Table 4** – stream inlet conditions and physical property parameters. The publisher page shows a “Display Table” control; a separate CSV download was not verified.
 4. Daily-average plant measurements of flow rates and stream temperatures over 1,240 days are described as available to the authors. The paper does not provide a public row-level CSV link for the complete 1,240-day measurement series.
 5. The article also evaluates a simpler dynamic model against a high-fidelity model for 37 exchangers across eight networks. These are model-comparison cases, not 37 additional measured refinery exchangers.
 
