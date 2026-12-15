@@ -1,7 +1,8 @@
-# Retry revision 2026-12-15: transient HTTP retries and latest public source URLs
+# Acquisition revision 2026-12-15: retry HTTP failures and mirror the public Mendeley EU28 workbook
 name: Acquire public refinery research source binaries
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
