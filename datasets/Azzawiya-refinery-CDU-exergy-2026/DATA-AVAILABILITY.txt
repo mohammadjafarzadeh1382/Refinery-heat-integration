@@ -1,0 +1,36 @@
+# Azzawiya CDU exergy case — data availability
+
+**Reviewed:** 2026-12-16  
+**Primary source:** Mahadzir and Maghtuf (2026), DOI 10.61762/pajevol10iss2art002.
+
+## What is available in this repository
+- Six process-to-process exchanger records with hot/cold stream assignments and source-reported temperature intervals.
+- Crude heat-capacity flowrate used by the paper (215.49 kW/K), explicitly classified as a value derived from the steady-state heat balance.
+- Six per-exchanger duties derived from crude-side CP and temperature intervals.
+- E-3 and E-4 duty values separately visible in the searchable Table 1 text and compared with the derived values.
+- Six Table 4 exchanger-level exergy destruction records for Base, S1 and S2.
+- Table 5 integrated HEN/heater scenario performance records.
+- Case basis: crude throughput, base-case temperature levels, fuel-gas LHV, furnace thermal efficiency and environmental reference temperature.
+- Repository recalculation of exchanger exergy destruction using the published constant-mCp physical-exergy equation.
+
+## What is not available
+- Original raw Historian export or timestamped sensor records.
+- Full stream-by-stream mass flows and composition/property data for every hot stream.
+- Independent measured hot-side CP values; archived hot-side CP values are calculated from Q and hot-side temperature drops.
+- Full-precision unrounded process data/calculation workbook.
+- Exchanger areas, U-values, fouling resistance, cleaning records and pressure-drop measurements.
+- Complete digitized numerical samples for the exergy composite curves.
+- Publisher PDF binary; the publisher's direct PDF content endpoint did not load in the retrieval path used for this review.
+
+The article's industrial provenance is source-reported. The repository has the published steady-state/design case values, not the underlying raw plant data.
+
+## Open source clarifications
+
+The QA report records:
+1. A small E-2 exergy recalculation residual of 0.001697 MW relative to Table 4.
+2. Table 5 total system destruction exceeds the listed HEN + heater components by 0.026 MW in Base and 0.033 MW in S1; S2 sums exactly.
+3. Full precision inputs and scenario-level heater-inlet temperatures are not available in the article text.
+
+A source clarification/data request draft is stored at `requests/09_AZZAWIYA_CDU_EXERGY_SOURCE_CLARIFICATION.md`. It is **DRAFT / NOT SENT**.
+
+**Current data status:** sufficiently documented for aggregate industrial HEN/exergy case-study comparison; not a raw historian data release or complete thermophysical-property dataset.
