@@ -14,7 +14,9 @@ SOURCES=[
 ("component4-sulfur-recovery-summary.xlsx","https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0080/content.xlsx",False),
 ("component4-cooling-water-summary.xlsx","https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0083/content.xlsx",False),
 ("component4-fuel-gas-summary.xlsx","https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0081/content.xlsx",False),
-("component4-wastewater-summary.xlsx","https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0082/content.xlsx",False)]
+("component4-wastewater-summary.xlsx","https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0082/content.xlsx",False),
+("refx-phd-thesis.pdf","https://files.core.ac.uk/download/511316852.pdf",False),
+("eu28-industrial-process-waste-heat.xlsx","https://data.mendeley.com/public-files/datasets/gyxjmvzbx8/files/f0125906-8741-472c-87be-d39d749b845c/file_downloaded?download=1",False)]
 lines=["# EPA public-file recovery attempt","","HTTP results from the GitHub Actions runner. Only signature-validated original XLSX/ACCDB responses count as downloads.",""]
 csv=["filename,status,url,http_status,bytes,sha256,content_type,notes"]
 for name,url,large in SOURCES:
@@ -30,7 +32,7 @@ for name,url,large in SOURCES:
       if chunk: f.write(chunk); h.update(chunk); size+=len(chunk)
     head=tmp.read_bytes()[:16]
     valid=head.startswith(b"PK") if name.endswith(".xlsx") else head.startswith(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1")
-    if not valid: note="HTTP 200 but file signature is not XLSX/ACCDB; discarded"; tmp.unlink(missing_ok=True)
+    if not valid: note="HTTP 200 but file signature is not expected XLSX/PDF/ACCDB; discarded"; tmp.unlink(missing_ok=True)
     else:
      digest=h.hexdigest(); target=OUT/(name+".large" if large and size>90_000_000 else name); tmp.replace(target); status="downloaded"; note="Original bytes preserved"
  except Exception as e: note=f"{type(e).__name__}: {e}"
