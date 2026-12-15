@@ -145,3 +145,9 @@ The public source-binary archive has now been pushed to `main` and independently
 - The 2020 Imperial PhD thesis binary (HTTP 530/rate limit) and 2022 Taylor & Francis PDF (HTTP 403) are not archived; their public pages remain referenced in the source index.
 
 This corrects the older transfer-status paragraphs above: the 22 verified binaries are committed, not merely held as workflow artifacts.
+
+
+## Definitive acquisition result — latest verification (15 December 2026)
+This section supersedes earlier provisional transfer notes in this file. GitHub Actions run [49498241712](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49498241712) completed successfully and pushed archive refresh commit `950439c`. The current Git tree was queried after the push and confirms **22 original binary files totalling 163,089,034 bytes** under `datasets/raw-public-binaries/`. The latest manifest contains **25 attempts: 22 downloaded and 3 failed**. The failures are the 2022 Taylor & Francis PDF (HTTP 403), the 2020 Imperial REF-X thesis PDF (HTTP 522), and the Mendeley EU28 workbook (HTTP 401; its public API download endpoint requires OAuth authorization). The EU28 workbook is not mirrored. Its public metadata page confirms the workbook is 81.4 kB and CC BY 4.0, but its refinery subset is reboiler/condenser heat aggregates, not full stream records.
+
+The full Preem LYR workbook, Rijeka 61,170-row time series, Swedish 212-stream table, REF-X 1,240-day historian export and confidential Suez Table S1 remain unavailable without author/refinery-owner delivery and reuse approval. EPA Component 3 and Component 4 summary spreadsheets and the 569.78 MB / 220.07 MB Component 2 Access databases also remain unmirrored. Request drafts exist, but **no emails have been sent**. See `datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md` for the detailed verified boundary and next steps.
