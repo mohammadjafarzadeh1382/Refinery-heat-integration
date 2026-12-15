@@ -157,3 +157,29 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 ### وضعیت کلی و پوشه بعدی
 این پرونده برای استفاده case-study اگزرژی بسته شد، نه برای raw-data validation. بر اساس ترتیب الفبایی پوشه‌های مستقیم `datasets/`، دیتاست بعدی `Canadian-FCC-refinery-2012` است. Phase 1 در سطح کل مخزن همچنان IN_PROGRESS می‌ماند.
 
+
+
+## بسته‌شدن ممیزی دیتاست چهارم — Canadian-FCC-refinery-2012 — 2026-12-16
+
+**وضعیت: CLOSED FOR PUBLISHED INDUSTRIAL FCC CASE-STUDY AND CROSS-PINCH REFERENCE; NOT RAW HISTORIAN; NOT FULL INDEPENDENT PINCH REPRODUCTION.**
+
+### خروجی‌های تثبیت‌شده
+- منبع اصلی: Natural Resources Canada / CanmetENERGY، گزارش Energy Recovery at a Fluid Catalytic Cracking (FCC) Unit (2012)، با واحد FCC موجود و ظرفیت گزارش‌شده 35,000 BPD؛ نام پالایشگاه/اپراتور در منبع مشخص نیست.
+- 15 ردیف Table 1 به همراه شناسه تجهیز، دماها، duty، سمت گرم/سرد و طبقه‌بندی فرایندی/Utility حفظ شد.
+- Table 2 به‌صورت پنج سگمنت utility شامل دو بخش sensible و latent تولید بخار ثبت شد؛ Table 3 چهار کلاس DeltaTmin؛ Table 4 اهداف و scope؛ Table 5 پانزده ردیف cross-pinch؛ و سه رکورد نتیجه retrofit بایگانی شدند.
+- اختلاط Hot Feed و Tank Feed مطابق اصلاح خود منبع به E1A و E1B جدا نگه داشته شد؛ مجموع duty آن‌ها 22.74 MW است.
+- Dutyهای تجمیعی Table 1 بازحساب شدند: furnace 20.34 در برابر 20.3 MW؛ steam 18.43 در برابر 18.4؛ air 19.99 در برابر 20.0؛ cooling water 27.52 در برابر 27.5؛ مجموع sinks برابر 65.94 در برابر 65.9 MW.
+- Table 5 row sums: process pinch 9.20؛ steam pinch 9.22 در برابر 9.2؛ air pinch 21.36 در برابر 21.3 MW.
+- اختلاف scope آب خنک‌کن در Table 4 (21.3 در برابر 27.5-6.3=21.2 MW) و اختلاف‌های گردکردن در cross-pinch و savings حفظ شدند.
+- سه ناسازگاری متنی/نام‌گذاری E11، E6 و Project 2 (E1/E2) با حفظ literalهای خود منبع ثبت شدند.
+- نتایج retrofit: Project 1 برابر 5.64 MW و CAD 934,000/y؛ Project 2 برابر 0.91 MW و CAD 143,000/y؛ جمع 6.55 MW و CAD 1.077 million/y در برابر هدف تئوریک 9.2 MW.
+- validator قطعی و CI اختصاصی path-triggered ایجاد شد؛ پرونده حقوقی Crown copyright و درخواست clarification شماره 11 با وضعیت DRAFT / NOT SENT ثبت شد.
+
+### محدودیت‌ها
+- منبع mCp، mass flow، Cp، U، سطح مبدل، فشار، ترکیب، fouling resistance، cleaning history، pressure drop، tag ID یا time series خام منتشر نمی‌کند.
+- منبع row-level مشخص نمی‌کند هر یک از اعداد از اندازه‌گیری، تست، شبیه‌سازی یا design آمده‌اند؛ بنابراین آنها را raw measured data برچسب نمی‌زنیم.
+- این پرونده برای case-study صنعتی منتشرشده و cross-pinch comparison مناسب است؛ برای composite curve/heat cascade مستقل و validation مبتنی بر Historian کافی نیست.
+- وضعیت حقوقی CSVهای بازساخت‌یافته به‌عنوان adaptation به‌طور قطعی روشن نیست؛ مجوز CC BY یا OGL ادعا نشده و درخواست 11 ارسال نشده است.
+
+### وضعیت کلی
+این Gate فقط برای این دیتاست بسته می‌شود. Phase 1 در سطح کل مخزن IN_PROGRESS باقی می‌ماند؛ سایر پوشه‌ها و شکاف‌های Historian باید جداگانه ممیزی شوند.
