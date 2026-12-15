@@ -38,8 +38,8 @@ Updated 15 December 2026.
 
 ### D. Additional raw-data acquisition leads
 - **Preem LYR whole-refinery inventory:** public 2013 report confirms stream rows for all PFD-identified process streams and per-unit worksheets; the detailed workbook is administered by CIT. Source register and request draft committed; workbook not obtained.
-- **EPA 2011 refinery ICR:** official page exposes public non-CBI Component 1 Access database (56.75 MB), Component 2 ZIP (31.88 MB), Component 3 distillation-feed analysis and Component 4 source-test files; raw facility submissions are in docket documents 0064–0069. Source links and a request draft committed; binaries not downloaded.
-- **TUM continuous distillation mini-plant:** Zenodo 3.6 MB archive has 28 experimental runs/630 hours at 30-second intervals and CC BY 4.0; it is not refinery/fouling data. Metadata committed, ZIP not downloaded because of external DNS failure.
+- **EPA 2011 refinery ICR:** 15 original binaries are committed under `datasets/raw-public-binaries/EPA/`: Component 1 non-CBI ACCDB, three Component 2 ZIPs, and all 11 linked docket memorandum PDFs (0074, 0076, 0078–0086). Component 3 Excel and separate Component 4 summary spreadsheets remain uncollected; the two large Component 2 ACCDB files exceed the GitHub single-file threshold. Raw facility submissions 0064–0069 have not been mirrored.
+- **TUM continuous distillation mini-plant:** the original 3.56 MB Zenodo ZIP is committed under `datasets/raw-public-binaries/Ancillary-lab-data/` (28 lab experiments, approximately 630 h at 30-second intervals, CC BY 4.0). It is not refinery/fouling data.
 
 ### D. Industrial engineering summaries and wider energy context
 - EU28 Mendeley: sector aggregate data from public preview only; original XLSX not transferred.
@@ -47,7 +47,7 @@ Updated 15 December 2026.
 - OIL-019 synthetic refinery sample: metadata only; files not transferred; publisher identifies it as synthetic and discloses major limitations.
 - Swedish refinery detailed 212-stream source table: not obtained.
 - Suez CDU supplementary Table S1: mentioned by the paper as containing flow, temperature, duty and CP data, but the data availability statement says confidential; not obtained.
-- Zawia/Azzawiya source PDF binaries are not mirrored; structured data/metadata are stored from accessible article text and tables.
+- Zawia/Azzawiya source PDF binaries are not in the 22-file archive; structured data/metadata are stored from accessible article text and tables.
 
 ## Validation / data-quality flags
 - Case 23 C10: ~13.044% preliminary energy-balance mismatch. Preserve source value; do not treat as validated.
@@ -132,7 +132,7 @@ The public-binary acquisition workflow has completed a download/verification pas
 
 The verified archive is 88,709,758 bytes and its manifest records SHA-256 for each downloaded source. The workflow's first repository push hit a stale-branch race because a separate documentation commit advanced `main` during the download. The next workflow run is configured to rebase and retry before pushing; until that succeeds, the above files are preserved as a workflow artifact rather than represented as already committed in the repository.
 
-Not downloaded in this attempt: EPA docket PDFs (403 from downloads.regulations.gov), the Rijeka PDF via PMC endpoint (returned an HTML response; a direct MDPI PDF URL is now configured for retry), the 2022 Taylor & Francis PDF (403; a cleaner open-access direct URL is configured for retry), and the 2020 Imperial thesis (first guessed API URL returned 404; the correct Spiral bitstream URL is now configured for retry). The full EPA Component 2 ACCDB files exceed the GitHub 99 MB single-file threshold and were intentionally not included.
+Final acquisition corrected the earlier transfer failures: all 11 EPA docket PDFs and the Rijeka and Suez article PDFs are now mirrored. Only two source PDFs remain failed in the manifest: the 2022 Taylor & Francis article PDF (HTTP 403) and the Imperial 2020 REF-X thesis (HTTP 530/rate limit). The 569.78 MB and 220.07 MB EPA Component 2 ACCDB files exceed the GitHub 99 MB per-file threshold and were intentionally not included.
 
 ## Final verified binary mirror — 15 December 2026
 The public source-binary archive has now been pushed to `main` and independently verified from the repository tree:
