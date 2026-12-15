@@ -1,7 +1,7 @@
 component,weighted_average_ppmw,weighted_average_mg_per_bbl,sectorwide_throughput_Mg_per_year,weighted_value_own_unit,own_unit,source_table,source_note
 mercury,0.029,4.08,21.8,,,Table V-2,
 sulfur,11873,1649869,8798841,,,Table V-2,
-chlorine,97.9,13604,72553,,,Table V-2,"EPA notes possible error because samples were collected before and after the desalter"
+chlorine,97.9,13604,72553,,,Table V-2,EPA notes possible error because samples were collected before and after the desalter
 antimony,0.59,82,439,,,Table V-2,
 arsenic,0.429,60,319,,,Table V-2,
 beryllium,0.269,37.5,200,,,Table V-2,
@@ -12,6 +12,6 @@ lead,0.517,72,383,,,Table V-2,
 manganese,0.468,65,347,,,Table V-2,
 nickel,10.9,1515,8078,,,Table V-2,
 selenium,0.489,68,363,,,Table V-2,
-higher_heating_value,,,,18861,Btu/lb,Table V-2,"HHV is shown in its own unit, not the ppmw/mg per bbl columns"
-density,,,,54.56,lb/ft3,Table V-2,"Density is shown in its own unit, not the ppmw/mg per bbl columns"
-API_gravity,,,,30.54,dimensionless,Table V-2,"API gravity is dimensionless and shown in its own unit"
+higher_heating_value,,,,18861,Btu/lb,Table V-2,HHV shown in own unit not ppmw or mg per bbl
+density,,,,54.56,lb/ft3,Table V-2,Density shown in own unit not ppmw or mg per bbl
+API_gravity,,,,30.54,dimensionless,Table V-2,API gravity dimensionless and shown in own unit
