@@ -1,0 +1,4 @@
+pinch_column,calculated_row_sum_MW,source_total_MW,calculated_minus_source_MW,status
+process_pinch_MW,9.20,9.2,0.00,PASS
+steam_pinch_MW,9.22,9.2,0.02,REVIEW - rounded row values
+air_pinch_MW,21.36,21.3,0.06,REVIEW - rounded row values
