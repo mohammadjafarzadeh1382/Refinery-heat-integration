@@ -23,6 +23,7 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 | Suez 2023 | Atmospheric crude distillation unit, Egypt | Tables 3/4 aggregate utilities, savings, costs and payback for two operation modes | Real refinery case; detailed stream table S1 is confidential/unavailable |
 | Aramco/Luberef Yanbu 2022 | Vacuum distillation unit B-1001 | Published aggregate targets and retrofit economics | Stream table is image-only and not yet reliably transcribed |
 | Swedish refinery 2020 | 16 units / 7 process areas | Site totals, utility-target scenarios and machine-readable aggregate evidence; paper reports 212 streams | Site-wide energy targeting; individual 212-stream table not archived |
+| Nynas refinery 2011 | Nynas AB distillation section, Sweden | 22 published hot/cold stream rows transcribed from Chalmers thesis Table 5, with duty-reconciliation QA | Published table transcription, not historian data; one process area, not full refinery |
 | Preem LYR 2013 | Whole refinery | Full-site stream inventory described; per-unit worksheets and calculation backgrounds held by CIT | Highest-priority request for detailed multi-unit refinery stream data |
 | Classic 6H1C preheat train | Literature case reproduced in 2022 | Stream CP, exchanger duties/areas, utility loads | Useful reproducible benchmark; not counted as a new independent plant |
 
@@ -63,7 +64,11 @@ These counts describe rows and benchmark instances, not independent refineries. 
 | `exergy-analysis/` | Physical exergy and integrated system evaluation |
 | `results/` | Reproducible outputs and benchmark comparisons |
 
-## Raw refinery-data acquisition update\n- [Raw refinery data acquisition report](datasets/RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md): distinguishes public raw submissions, aggregates, historian series requiring author access and laboratory/benchmark data.\n- [Machine-readable raw-data priority register](datasets/RAW-REFINERY-DATA-PRIORITY-REGISTER.csv): source URLs, acquisition status, refinery specificity and suitability for heat-integration research.\n\n## Start here
+## Raw refinery-data acquisition update
+- [Raw refinery data acquisition report](datasets/RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md): distinguishes public raw submissions, aggregates, historian series requiring author access and laboratory/benchmark data.
+- [Machine-readable raw-data priority register](datasets/RAW-REFINERY-DATA-PRIORITY-REGISTER.csv): source URLs, acquisition status, refinery specificity and suitability for heat-integration research.
+
+## Start here
 - [Dataset index](datasets/README.md)
 - [Acquisition and validation status](datasets/DOWNLOAD-STATUS.md)
 - [Source register](DATA-SOURCES.md)
@@ -96,5 +101,9 @@ There is no blanket licence for all third-party content. Each source retains its
 - [REF-X 1,240-day measurement evidence and channel structure](datasets/refinery-preheat-train-dynamic-model-2022/1240-DAY-PRIMARY-SOURCE-EVIDENCE.md) documents the source-reported 1,240 daily points, five flow channels and seventeen temperature channels (27,280 point-values), plus preprocessing and the absence of the raw historian file.
 - [Original public source binaries](datasets/raw-public-binaries/README.md) are stored without modification; their SHA-256 manifest is committed alongside the files when the acquisition workflow completes.
 - [2022 REF-X published thermophysical-property coverage and limits](datasets/refinery-preheat-train-dynamic-model-2022/THERMOPHYSICAL-PROPERTY-AVAILABILITY.md) records the five-fluid Table 4 fields and clearly distinguishes them from unavailable pressure, composition and enthalpy values.
-- [Final verified acquisition result — 15 December 2026](datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md): verified binary archive inventory, failed transfers and remaining author/refinery-owner access requirements.\n- [Additional acquisition/source-verification update — 15 December 2026](datasets/ACQUISITION-STATUS-UPDATE-2026-12-15.md): newly structured Swedish, Rijeka and Preem published evidence and remaining access-gated items.
+- [Final verified acquisition result — 15 December 2026](datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md): verified binary archive inventory, failed transfers and remaining author/refinery-owner access requirements.
+- [Additional acquisition/source-verification update — 15 December 2026](datasets/ACQUISITION-STATUS-UPDATE-2026-12-15.md): newly structured Swedish, Rijeka and Preem published evidence and remaining access-gated items.
 - [Case 23 primary-source energy-balance review](datasets/PINCHCO-Case-23-Bandar-Imam/ENERGY-BALANCE-PRIMARY-SOURCE-REVIEW.md): verifies C4/C8/C10 against the publisher PDF and preserves unresolved source discrepancies.
+
+
+- `datasets/Nynas-refinery-2011/`: 22 published Nynas distillation-section stream rows with a separate (\dot m C_p\Delta T) QA screen; not raw historian data.
