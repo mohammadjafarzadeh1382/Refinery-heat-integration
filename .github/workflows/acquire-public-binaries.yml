@@ -1,3 +1,4 @@
+# Retry revision 2026-12-15: transient HTTP retries and latest public source URLs
 name: Acquire public refinery research source binaries
 
 on:
