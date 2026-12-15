@@ -96,3 +96,10 @@ There is no blanket licence for all third-party content. Each source retains its
 - [Primary source binary download index](literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv) lists verified public source URLs, size/licence notes and whether each original binary is actually mirrored.
 
 - [Thermophysical-property coverage matrix](datasets/normalized/THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv) shows, source by source, which stream properties are reported, derived, partial, aggregate-only or unavailable.
+
+## Additional public data extracts and raw-data acquisition templates
+- [EPA Component 3 public aggregate tables](datasets/EPA-2011-Refinery-ICR/COMPONENT-3-PUBLIC-AGGREGATES.md) documents Tables V-1 to V-3 and links the three machine-readable CSV extracts.
+- [EPA Component 3 sector aggregate Table V-1](datasets/EPA-2011-Refinery-ICR/processed/component3-sector-aggregates-table-v1.csv), [throughput-weighted Table V-2](datasets/EPA-2011-Refinery-ICR/processed/component3-sector-throughput-weighted-aggregates-table-v2.csv) and [facility ranges Table V-3](datasets/EPA-2011-Refinery-ICR/processed/component3-sector-facility-count-ranges-table-v3.csv) contain published sector-level values, not process-stream measurements.
+- [EPA Component 3 extract validator](datasets/EPA-2011-Refinery-ICR/validate_component3_public_extracts.py) checks file structure, row counts, unique keys and published grouping totals.
+- [Rijeka six-variable time-series dictionary](datasets/refinery-fouling-2025/processed/time-series-variable-dictionary.csv) and [raw-data request specification](datasets/refinery-fouling-2025/RAW-DATA-REQUEST-SPECIFICATION.md) describe the exact 61,170-observation file needed from the corresponding authors.
+- [Latest acquisition update](datasets/ACQUISITION-UPDATE-2026-12-15.md) separates newly committed public extracts from data still requiring external permission or binary transfer.
