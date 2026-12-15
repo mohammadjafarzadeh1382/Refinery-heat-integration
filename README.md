@@ -110,3 +110,5 @@ There is no blanket licence for all third-party content. Each source retains its
 
 - [REF-X 1,240-day measurement evidence and channel structure](datasets/refinery-preheat-train-dynamic-model-2022/1240-DAY-PRIMARY-SOURCE-EVIDENCE.md) documents the source-reported 1,240 daily points, five flow channels and seventeen temperature channels (27,280 point-values), plus preprocessing and the absence of the raw historian file.
 - [Original public source binaries](datasets/raw-public-binaries/README.md) are stored without modification; their SHA-256 manifest is committed alongside the files when the acquisition workflow completes.
+
+- [2022 REF-X published thermophysical-property coverage and limits](datasets/refinery-preheat-train-dynamic-model-2022/THERMOPHYSICAL-PROPERTY-AVAILABILITY.md) records the five-fluid Table 4 fields and clearly distinguishes them from unavailable pressure, composition and enthalpy values.
