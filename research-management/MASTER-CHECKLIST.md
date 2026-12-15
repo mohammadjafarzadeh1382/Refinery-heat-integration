@@ -244,6 +244,6 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] CAN-FCC-D12 ثبت ناسازگاری E11/E6/Project 2 و scope discrepancy آب خنک‌کن، بدون اصلاح خام.
 - [x] CAN-FCC-D13 ثبت availability، provenance، عدم وجود Historian و محدودیت عدم انتشار mCp/flow/Cp.
 - [x] CAN-FCC-D14 ثبت copyright review و request 11 در وضعیت DRAFT / NOT SENT.
-- [x] CAN-FCC-D15 ایجاد validator قطعی و CI اختصاصی path-triggered؛ اجرای CI نیازمند تأیید موفقیت واقعی پس از push است.
+- [x] CAN-FCC-D15 ایجاد validator قطعی و CI اختصاصی path-triggered؛ run 49678331183 موفق، commit آزموده‌شده 1524373066f5e9de0e7d451c43875927dc08292f و artifact 16944232382 بایگانی شد.
 
 **Gate دیتاست Canadian FCC: CLOSED FOR PUBLISHED CASE-STUDY AND CROSS-PINCH REFERENCE ONLY.** بسته‌شدن این Gate به معنی raw historian validation یا full independent Pinch reproduction نیست.
