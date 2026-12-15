@@ -1,0 +1,8 @@
+parameter,value,unit,source
+minimum_heat_recovery_approach_temperature,35,degC,Figure 1 and Section 2
+existing_heater_duty,80418,kW,Table 2
+existing_total_cooler_duty,53536,kW,Table 2
+existing_total_utility_duty,133954,kW,Table 2
+process_exchanger_count,6,count,Figure 1
+process_streams_hot,6,count,Section 2
+process_streams_cold,1,count,Section 2
