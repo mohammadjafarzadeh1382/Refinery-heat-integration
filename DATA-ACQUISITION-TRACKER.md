@@ -1,0 +1,42 @@
+# Data acquisition and completion tracker
+
+**Last reviewed:** 15 December 2026  
+**Repository:** https://github.com/Japharzadeh/Refinery-heat-integration
+
+This tracker separates data already present, public source material, and data requiring author/owner permission. A paper reporting a dataset does not mean its row-level file is present here.
+
+## Priority items requested
+
+| Requested item | Verified availability | Repository status | Next action |
+|---|---|---|---|
+| Preem Lysekil full-refinery workbook (`Pinch Analysis at LYR-Data`) | The 2013 Chalmers/CIT report describes the all-unit stream inventory and states the workbook/background material are administered by CIT. It is not attached to the report. | Not obtained; source/provenance record and request draft exist. A separate 2015 HCU subset transcription is present. | Send request 01 to CIT; ask for anonymized per-unit worksheets and source-quality flags. |
+| INA/MOL Rijeka 61,170-point series | The 2025 Sensors paper reports 61,170 five-minute observations and says data are available from corresponding authors on request. | Only published descriptions/statistical summaries are present; raw chronological records are absent. | Send request 02; seek data dictionary and permission for deposit/derived publication. |
+| 1,240-day refinery fouling/operation series | The 2020/2022 studies describe 1,240 daily plant measurements; a public row-level historian CSV has not been identified. 2022 publisher CSV controls exist for Table 3 and Table 4, not the full daily series. | Long time series not obtained. Existing model/geometry/parameter data remain separate from plant observations. | Obtain publisher Table 3/4 CSVs unchanged under CC BY-NC-ND 4.0; send request 03 for the 1,240-day series. |
+| Swedish refinery 212 streams (122 hot, 90 cold) | The 2020 Energies article reports these counts and collection of temperatures/heat loads, but does not publish a machine-readable 212-row table. | Site-level totals and Table 1 targeting scenarios are present; row-level stream records are absent. | Send request 06; request source workbook, unit mapping, source date, measurement/estimate status and reuse terms. |
+| Original PDF/Excel source files | Several publisher/agency source pages are public, but binary files are not all mirrored. Some sources have non-commercial/no-derivatives or no explicit repository redistribution permission. | See `literature/PRIMARY-SOURCE-BINARY-REGISTER.md`; metadata and URLs are recorded where binaries are not held. | Retrieve directly from official source pages where permitted; preserve ND files unchanged; do not mirror confidential or unlicensed files. |
+| Suez ADU detailed stream table (supplementary Table S1) | The article's data availability statement identifies plant data as confidential; no public Table S1 file has been verified. | Aggregate scenario results and source-conflict notes present; detailed stream table absent. | Send request 05; obtain plant-owner permission or a non-confidential/anonymized extract. |
+| Complete pressure/composition/thermodynamic properties | Coverage is dataset-specific. Some case sources report CP, stream temperature and/or selected crude properties; many omit pressure, compositions, mass flow, Cp(T), density, viscosity, conductivity, enthalpy or phase. | Not a complete cross-case property dataset. Missing fields are intentionally blank and must not be inferred. | Request a source data dictionary with each dataset; populate only values directly reported or independently measured. |
+
+## Additional source now transcribed: Preem HCU (2015)
+Cristina Murcia Mayo's Chalmers Master's thesis reproduces a Preem-provided HCU dataset in Appendix 9.1:
+- 19 stream rows from Table 9.1.
+- 32 temperature measurements with lower/upper bounds from Table 9.2.
+- This is a partial HCU case, not the full Preem site workbook and not a time series.
+- The printed FCP unit label conflicts with the thesis notation; source labels are preserved and derived numerical mCp is kept separately.
+- Two stream names appear cut off in the available text extraction; no guessed expansion is applied.
+- The thesis says some highlighted temperatures are estimates. The text extraction did not preserve highlighting, so row-level estimate flags remain unresolved.
+
+Files: `datasets/Preem-LYR-HCU-2015-transcription/`.
+
+## Public EPA refinery ICR
+The official US EPA page lists public non-CBI Components 1–4 and docket materials. These can support refinery/facility context and selected feed-property/regulated-unit analyses; they are not verified as a complete stream-by-stream HEN dataset. Do not merge aggregate or CBI-suppressed fields into plant-specific stream records. The current repository contains the source register/acquisition route; component binaries have not yet been mirrored.
+
+## Contact/request status
+Drafts exist for Preem LYR, Rijeka, the 1,240-day fouling series, EPA field crosswalk and Suez. Request 06 covers the Swedish 212-stream source. **No emails have been sent and no third-party data access has been granted.**
+
+## Research integrity rules
+- Keep original source values in transcription/raw files; add normalized and derived fields separately.
+- Never fabricate missing historian rows from plots, summary statistics, interpolations or model outputs.
+- Mark all generated scenarios as synthetic/modelled and keep them outside measured datasets.
+- Retain source units even when suspect; add a separate documented conversion/interpretation field.
+- Every deposited file needs provenance, data dictionary, source locator, licence and a validation report.
