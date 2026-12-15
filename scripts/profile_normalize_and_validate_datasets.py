@@ -29,10 +29,11 @@ SOURCES=[
 ("refinery_context","datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx"),
 ("refinery_context","datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx"),
 ("refinery_real","datasets/normalized/core-streams-canonical-v1.csv")]
-DLR_ZIPS=[
-"datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip",
-"datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip",
-"datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip"]
+ZIP_SOURCES=[
+("process_dynamic_experimental","datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip"),
+("process_dynamic_experimental","datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip"),
+("process_dynamic_experimental","datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip"),
+("refinery_context","datasets/open-data-2022-plus/raw/23158813/industryforge_2023_20261003-1738.zip")]
 
 def write_csv(path,rows):
  rows=list(rows); fields=list(rows[0]) if rows else []
@@ -150,17 +151,17 @@ def main():
     "columns_detected":len(rows[0]) if rows else 0,"numeric_cells":"","nonempty_cells":"",
     "missing_cells_in_nonempty_rows":"","read_status":"read"})
    qa.append({"dataset_class":label,"file":path,"sheet":"CSV","status":"profiled","details":f"{len(rows)} rows"})
- for zpath in DLR_ZIPS:
+ for label,zpath in ZIP_SOURCES:
   zp=ROOT/zpath
-  if not zp.exists():qa.append({"dataset_class":"process_dynamic_experimental","file":zpath,"sheet":"","status":"missing_source","details":"ZIP not found"});continue
+  if not zp.exists():qa.append({"dataset_class":label,"file":zpath,"sheet":"","status":"missing_source","details":"ZIP not found"});continue
   with zipfile.ZipFile(zp) as zf:
    for name in zf.namelist():
     if name.endswith("/"):continue
     try:
      data=zf.read(name); full=zpath+"::"+name; low=name.lower()
-     if low.endswith((".xlsx",".xlsm")):parse_xlsx(data,"process_dynamic_experimental",full,inv,cols,obs,qa,sample_limit=200)
-     elif low.endswith(".csv"):parse_csv_bytes(data,"process_dynamic_experimental",full,inv,obs,qa)
-     else:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
+     if low.endswith((".xlsx",".xlsm")):parse_xlsx(data,label,full,inv,cols,obs,qa,sample_limit=200)
+     elif low.endswith(".csv"):parse_csv_bytes(data,label,full,inv,obs,qa)
+     else:qa.append({"dataset_class":label,"file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
     except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
  write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
  write_csv_gz(OUT/"normalized-observations-long.csv.gz",obs);write_csv(OUT/"source-qa-log.csv",qa)
