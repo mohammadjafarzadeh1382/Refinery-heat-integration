@@ -1,0 +1,5 @@
+steam_header,pressure_bar_abs,turbine_admission_temperature_C,process_generation_or_heating_state,source_note
+HP,40,390,saturated_for_process_generation_or_heating; superheated_at_turbine_admission,"Existing steam network; HP turbine admission at 390 C"
+IP,22.4,300,saturated_for_process_generation_or_heating; superheated_at_turbine_admission,"Existing steam network; IP turbine admission at 300 C"
+MP,11.6,not_reported,saturated_for_process_generation_or_heating,"Existing steam network; no separate turbine admission superheat temperature stated"
+LP,4.6,not_reported,saturated_for_process_generation_or_heating,"Existing steam network; no separate turbine admission superheat temperature stated"
