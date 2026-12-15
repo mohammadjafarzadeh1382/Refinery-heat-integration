@@ -7,7 +7,7 @@ Article: https://www.mdpi.com/1424-8220/25/16/4936
 ## What is archived here
 - `processed/process-data-summary.csv`: the six process variables' reported descriptive statistics (61,170 samples per variable).
 - `processed/crude-oil-properties-summary.csv`: article-reported laboratory property summaries for four confidential crude blends A–D.
-- `processed/exchanger-geometry.csv`: published geometry and service details for the examined exchanger.
+- `processed/exchanger-geometry.csv`: published geometry and service details for the examined exchanger.\n- `processed/published-source-metadata.csv`: structured metadata for the six channels, 61,170 observations, five-minute interval and published exchanger geometry; contains no raw time-series readings.
 - `DATA-AVAILABILITY.txt`: exact availability limitation.
 
 ## Critical limitation
