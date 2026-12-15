@@ -84,3 +84,8 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Recovered original public workbook
 
 - `recovered-public/eu28-industrial-process-waste-heat.xlsx`: original 83,341-byte Mendeley XLSX recovered and SHA-256 verified. Its refinery entries are reboiler/condenser aggregates, not full stream rows.
+
+
+## Additional Zawiya CDU source version (2026)
+
+- `Zawiya-refinery-CDU-2026/`: nine published streams (six hot, three cold) for atmospheric-distillation Unit 10; includes the Table 1 transcription and non-destructive CP·ΔT audit. The article identifies the same CDU as Rahouma et al. (2022), so it is a second published data version, not an independent refinery. Do not merge versions before stream-level reconciliation.
