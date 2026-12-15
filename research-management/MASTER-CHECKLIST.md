@@ -227,3 +227,23 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] AZZ-D14 ثبت disposition محدود: قابل استفاده برای case-study/exergy comparison؛ غیرقابل معرفی به‌عنوان raw Historian/fouling data.
   
 **Gate دیتاست Azzawiya: CLOSED FOR INDUSTRIAL CASE-STUDY/EXERGY USE WITH DISCLOSED SOURCE RESIDUALS.** مغایرت‌های E-2 و Table 5 حل نشده‌اند و در همه تحلیل‌های بعدی باید حفظ شوند. این پرونده برای پیشروی به دیتاست بعدی بسته است، نه برای ادعای raw-data validation.
+
+
+## رکورد ممیزی دیتاست چهارم — Canadian-FCC-refinery-2012 — 2026-12-16
+- [x] CAN-FCC-D01 شناسایی و بازبینی PDF رسمی Natural Resources Canada / CanmetENERGY و ثبت محدوده منبع و ظرفیت 35,000 BPD.
+- [x] CAN-FCC-D02 رونویسی/تطبیق 15 ردیف Table 1 و حفظ classification process/utility.
+- [x] CAN-FCC-D03 بررسی correction اختلاط خوراک و حفظ E1A/E1B به‌صورت شاخه‌های جدا.
+- [x] CAN-FCC-D04 استخراج Table 2 utility segments، including steam sensible/latent enthalpy and marginal cost rates.
+- [x] CAN-FCC-D05 استخراج چهار کلاس typical/selected DeltaTmin از Table 3.
+- [x] CAN-FCC-D06 ثبت Table 4 utility targets و target scopes بدون اصلاح مقادیر منبع.
+- [x] CAN-FCC-D07 استخراج 15 contribution جدول cross-pinch از Table 5 و حفظ labelهای چاپ‌شده.
+- [x] CAN-FCC-D08 ثبت نتایج دو retrofit و aggregate selected design با economics و payback.
+- [x] CAN-FCC-D09 محاسبه utility duty aggregates و مقایسه با Table 4.
+- [x] CAN-FCC-D10 بازحساب Table 5 pinch row sums و ثبت residualهای گردکردن.
+- [x] CAN-FCC-D11 بازحساب annual saving و on-stream-hours و ثبت اختلاف‌های کوچک.
+- [x] CAN-FCC-D12 ثبت ناسازگاری E11/E6/Project 2 و scope discrepancy آب خنک‌کن، بدون اصلاح خام.
+- [x] CAN-FCC-D13 ثبت availability، provenance، عدم وجود Historian و محدودیت عدم انتشار mCp/flow/Cp.
+- [x] CAN-FCC-D14 ثبت copyright review و request 11 در وضعیت DRAFT / NOT SENT.
+- [x] CAN-FCC-D15 ایجاد validator قطعی و CI اختصاصی path-triggered؛ اجرای CI نیازمند تأیید موفقیت واقعی پس از push است.
+
+**Gate دیتاست Canadian FCC: CLOSED FOR PUBLISHED CASE-STUDY AND CROSS-PINCH REFERENCE ONLY.** بسته‌شدن این Gate به معنی raw historian validation یا full independent Pinch reproduction نیست.
