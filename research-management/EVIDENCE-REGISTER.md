@@ -69,3 +69,17 @@
 | EV-024 | validator و CI | datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py؛ .github/workflows/validate-aramco-yanbu.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49673709574 | موفق؛ commit daaff2c8d21fc0dd4a3c000047e5aa2bb0670242؛ artifact 16941403500 |
 | EV-025 | missing Table 1 و مسیر درخواست | datasets/Aramco-Yanbu-VDU-B1001-2022/DATA-AVAILABILITY.txt؛ requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md | جدول جریان در تصویر غیرقابل‌خواندن؛ درخواست DRAFT / NOT SENT |
 
+## 8. شواهد بسته ممیزی Azzawiya-CDU-EXERGY-2026
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-026 | منبع و منشأ صنعتی | datasets/Azzawiya-refinery-CDU-exergy-2026/SOURCE-REVIEW.md؛ Mahadzir & Maghtuf (2026), DOI 10.61762/pajevol10iss2art002 | CDU صنعتی ARC؛ شش مبدل؛ داده steady-state، نه raw historian |
+| EV-027 | داده شش match | datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv | شش interval؛ Q از crude CP×ΔT و hot CP مشتق‌شده؛ E-3/E-4 source Q جداگانه |
+| EV-028 | نتایج Table 4 و Table 5 | datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exergy-destruction-by-exchanger.csv و processed/scenario-performance.csv | مقادیر source-reported بدون overwrite |
+| EV-029 | بازحساب اگزرژی | datasets/Azzawiya-refinery-CDU-exergy-2026/validation/exergy-destruction-recalculation.csv | فرمول physical exergy اجرا شد؛ E-2 residual برابر -0.001697 MW در وضعیت review |
+| EV-030 | تراز سناریوها | datasets/Azzawiya-refinery-CDU-exergy-2026/validation/scenario-total-exergy-consistency.csv | مغایرت Table 5 در Base و S1 به‌ترتیب +0.026 و +0.033 MW ثبت شد؛ S2 exact |
+| EV-031 | مقایسه سناریو و سهم اگزرژی | datasets/Azzawiya-refinery-CDU-exergy-2026/validation/scenario-comparison-audit.csv | تغییرات S1/S2 و سهم E-1/top-three بازحساب شد |
+| EV-032 | CI بازتولیدپذیر | .github/workflows/validate-azzawiya-exergy.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984 | موفق؛ commit 8058559b9531888c9922c693bdcf06d66879980b؛ artifact 16941659146 |
+| EV-033 | مجوز و انتساب | datasets/Azzawiya-refinery-CDU-exergy-2026/REUSE-AND-LICENCE-REVIEW.md و LICENSE-AND-ATTRIBUTION.txt | CC BY 4.0 طبق سیاست رسمی PAJE؛ انتساب اجباری |
+| EV-034 | جلوگیری از دوباره‌شماری | datasets/Azzawiya-refinery-CDU-exergy-2026/RELATED-CASE-CROSSWALK.md | ارتباط احتمالی سایت با Zawiya 2022 مشخص؛ همانی asset/واحد تأیید نشده؛ ادغام ممنوع |
+| EV-035 | درخواست شفاف‌سازی منبع | requests/09_AZZAWIYA_CDU_EXERGY_SOURCE_CLARIFICATION.md | پیش‌نویس؛ ارسال نشده |
+
