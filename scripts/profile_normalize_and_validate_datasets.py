@@ -109,9 +109,9 @@ def parse_csv_bytes(data,label,name,inv,obs,qa,sample_limit=None):
  text=data.decode("utf-8-sig",errors="replace")
  sample=text[:8192]
  try:
-  dialect=csv.Sniffer().sniff(sample,delimiters=",;\\t|")
+  dialect=csv.Sniffer().sniff(sample,delimiters=",;\t|")
  except csv.Error:
-  counts={d:sample.count(d) for d in [",",";","\\t","|"]}
+  counts={d:sample.count(d) for d in [",",";","\t","|"]}
   delimiter=max(counts,key=counts.get)
   dialect=csv.excel(); dialect.delimiter=delimiter
  rd=csv.DictReader(io.StringIO(text),dialect=dialect); fields=rd.fieldnames or []
