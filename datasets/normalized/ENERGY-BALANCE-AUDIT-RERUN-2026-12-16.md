@@ -21,6 +21,9 @@ The canonical table, source CSV headers and audit detail now explicitly record t
 
 ## Recalculated 180-row result
 
+Machine-readable outputs: [180-row rerun CSV](stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](stream-energy-balance-audit-rerun-summary-2026-12-16.csv).
+
+
 | Classification | Rows |
 |---|---:|
 | Direct source CP/Q arithmetic checks | 137 |
