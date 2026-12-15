@@ -131,7 +131,7 @@ def main():
     audit_map = {r["utility_id"]: r for r in utility_audit}
     utility_sums = {
         "Fired Heater": sum(float(r["duty_MW"]) for r in services if r["process_or_utility"] == "hot_utility"),
-        "17 barg Steam Generation": sum(float(r["duty_MW"]) for r in services if r["cold_stream_name"] == "17 barg Steam Generator"),
+        "17 barg Steam Generation": sum(float(r["duty_MW"]) for r in services if r["equipment_id"] in {"E2","E8","E10"}),
         "Air Cooling": sum(float(r["duty_MW"]) for r in services if r["cold_stream_name"] == "Air"),
         "Cooling Water": sum(float(r["duty_MW"]) for r in services if r["cold_stream_name"] == "Cooling Water"),
     }
