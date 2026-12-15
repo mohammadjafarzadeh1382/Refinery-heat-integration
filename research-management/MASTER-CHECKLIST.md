@@ -209,3 +209,21 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] YANBU-D11 ثبت disposition محدود: قابل استفاده در industrial case-study aggregate context، غیرقابل استفاده به‌عنوان stream-level HEN benchmark.
   
 **Gate دیتاست Aramco Yanbu: CLOSED FOR AGGREGATE CASE-STUDY USE.** جدول کامل جریان‌های Table 1 و historian در دسترس نیستند؛ این بخش علمی/داده‌ای blocked می‌ماند و نباید با داده تخمینی پر شود. این محدودیت با گزارش و درخواست خارجی ثبت شده و مانع شروع ممیزی پوشه الفبایی بعدی نیست.
+
+## رکورد ممیزی دیتاست سوم — Azzawiya-refinery-CDU-exergy-2026 — 2026-12-16
+- [x] AZZ-D01 شناسایی مقاله اصلی، DOI، نویسندگان، تاریخ و منشأ صنعتی ARC.
+- [x] AZZ-D02 بررسی ساختار شش مبدل و تفکیک case-basis از مقادیر سناریو؛ حذف تکرار نادرست دمای 223°C برای S2.
+- [x] AZZ-D03 حفظ شش بازه دمایی hot/crude و ثبت Qهای محاسبه‌شده از crude CP×ΔT با برچسب derived.
+- [x] AZZ-D04 حفظ مقادیر مستقل و صریح E-3/E-4 در متن منبع و مقایسه آن‌ها با محاسبه تا دقت 0.001 MW.
+- [x] AZZ-D05 محاسبه مجدد hot-side CP از duty و ΔT با برچسب derived.
+- [x] AZZ-D06 پیاده‌سازی مجدد رابطه physical exergy برای هر شش مبدل و مقایسه با Table 4.
+- [x] AZZ-D07 کنترل جمع سطرهای Table 4 و انطباق آن با HEN destruction در Table 5 برای هر سه سناریو.
+- [x] AZZ-D08 ممیزی component sum جدول 5؛ ثبت مغایرت Base=+0.026 MW و S1=+0.033 MW، بدون اصلاح یا پنهان‌سازی.
+- [x] AZZ-D09 محاسبه مقایسه S1/S2، سهم E-1 و سهم سه مبدل اولویت‌دار.
+- [x] AZZ-D10 بررسی مجوز CC BY 4.0 و ثبت attribution/محدودیت‌های PDF و third-party materials.
+- [x] AZZ-D11 crosswalk با Zawiya CDU 2022 و Zawia naphtha reforming 2026؛ جلوگیری از merge و double-counting.
+- [x] AZZ-D12 ساخت validator مستقل و CI؛ run 49675070984 موفق و artifact 16941659146 ذخیره شد.
+- [x] AZZ-D13 ثبت draft درخواست clarification برای E-2/Table 5/full precision؛ وضعیت NOT SENT.
+- [x] AZZ-D14 ثبت disposition محدود: قابل استفاده برای case-study/exergy comparison؛ غیرقابل معرفی به‌عنوان raw Historian/fouling data.
+  
+**Gate دیتاست Azzawiya: CLOSED FOR INDUSTRIAL CASE-STUDY/EXERGY USE WITH DISCLOSED SOURCE RESIDUALS.** مغایرت‌های E-2 و Table 5 حل نشده‌اند و در همه تحلیل‌های بعدی باید حفظ شوند. این پرونده برای پیشروی به دیتاست بعدی بسته است، نه برای ادعای raw-data validation.
