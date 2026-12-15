@@ -100,3 +100,10 @@ Two further source tables have been added to the repository:
 2. **Shiraz Oil Refinery (2016):** 7 streams and 6 existing exchanger records. The authors state that Q was calculated from operating temperatures and flow data; the seven duties are marked source-derived and excluded from independent duty-validation counts.
 
 The canonical table has therefore expanded from 190 to **206 rows across 18 selected source files**. Raw published tables, network/exchanger schedule data, and provenance-aware QA outputs are stored separately.
+
+
+## Added Kaduna refinery VDU source
+
+Eight PFD-derived streams (four hot, four cold) from the 2021 Kaduna Refinery and Petrochemical Company VDU paper have been archived and normalized. Source units were converted to kW and kW/K, with original values retained. Because the paper defines Q from CP and endpoint temperatures, these eight duties are marked formula-derived and are excluded from independent duty-validation counts.
+
+The canonical table now contains **223 stream/segment records from 20 selected source files**. This expands the published refinery case coverage but does not close the access-gated historian-data gaps.
