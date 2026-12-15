@@ -76,3 +76,11 @@ These counts describe rows and benchmark instances, not independent refineries. 
 
 ## Licence
 There is no blanket licence for all third-party content. Each source retains its own licence and restrictions. Some sources permit CC BY reuse, some CC BY-NC or non-commercial reproduction only, some prohibit derivatives, and some provide no explicit data licence. Review the per-dataset licence/provenance notes before redistribution or commercial use.
+
+
+## Data acquisition tracker and additional HCU transcription
+- [Data acquisition and completion tracker](DATA-ACQUISITION-TRACKER.md) summarizes each outstanding data request, public availability and next steps.
+- [Primary-source PDF/spreadsheet binary register](literature/PRIMARY-SOURCE-BINARY-REGISTER.md) distinguishes linked sources from binaries actually held in this repository.
+- [Preem HCU 2015 appendix transcription](datasets/Preem-LYR-HCU-2015-transcription/README.md) contains a limited 19-stream / 32-temperature appendix transcription; it is not the full refinery inventory.
+- [Additional Swedish 212-stream data request](requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md) is prepared for author review.
+
