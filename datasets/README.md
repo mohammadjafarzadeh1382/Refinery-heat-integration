@@ -104,3 +104,8 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Zawiya CDU original 2022 source version
 
 - `Zawiya-refinery-CDU-2022-Rahouma/`: original 2022 Table 1 transcription and non-destructive CP·ΔT / cross-publication reconciliation. C-1 and C-2 have material source-table inconsistencies against CP·ΔT and the matching 2024/2026 versions. Same CDU, not a separate refinery; preserve all versions separately.
+
+
+## Additional named refinery data source — Kaduna VDU (2021)
+
+- `Kaduna-refinery-VDU-pinch-2021/`: 8 PFD-derived Table 1 streams (4 hot, 4 cold), with original million-kJ/h values, normalized kW/kW-K values and a separate source-formula QA file. The paper defines Q from CP and endpoint temperatures, so Q is not an independent duty measurement.
