@@ -1,0 +1,11 @@
+parameter,value,unit,source
+FCC_unit_feed_capacity,35000,BPD,Process Description
+furnace_efficiency,85,percent,Step 1 Operating Data
+on_stream_factor,96,percent,Step 1 Operating Data
+on_stream_hours,8400,hours_per_year,Step 1 Operating Data
+fuel_cost,5.00,CAD_per_GJ,Step 1 Economic Data
+17_barg_steam_generation_cost,5.20,CAD_per_GJ,Step 1 Economic Data
+process_DTmin,30,degC,Targeting assumptions
+17_barg_steam_DTmin,10,degC,Targeting assumptions
+cooling_water_DTmin,10,degC,Targeting assumptions
+air_cooling_DTmin,15,degC,Targeting assumptions
