@@ -1,0 +1,4 @@
+scenario,Table4_sum_exchanger_destruction_MW,Table5_HEN_destruction_MW,Table5_heater_destruction_MW,component_sum_HEN_plus_heater_MW,Table5_total_system_destruction_MW,reported_total_minus_component_sum_MW,relative_difference_percent,status
+Base,5.154,5.154,19.800,24.954,24.980,0.026,0.104083,REVIEW_SOURCE_INTERNAL_ARITHMETIC_MISMATCH
+Scenario_1,4.987,4.987,19.800,24.787,24.820,0.033,0.132957,REVIEW_SOURCE_INTERNAL_ARITHMETIC_MISMATCH
+Scenario_2,5.201,5.201,18.946,24.147,24.147,0.000,0.000000,COMPONENT_SUM_MATCH
