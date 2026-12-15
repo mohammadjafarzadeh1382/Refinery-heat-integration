@@ -1,0 +1,27 @@
+DATA AVAILABILITY — continuous distillation mini-plant dataset
+
+Available remotely:
+- Zenodo DOI: https://doi.org/10.5281/zenodo.17628963
+- Version: v1; record published 2025-11-17.
+- One listed source archive: ContinuousDistillationData.zip (3.6 MB; MD5 9d57e894374486e130ff9885cd741f7e).
+- Zenodo licence: CC BY 4.0.
+- The record describes 28 experiments, 630 hours, three process scenarios, multivariate time series and per-experiment metadata.
+- Publisher article: https://doi.org/10.1038/s41597-026-08308-7, published 2026-10-01.
+
+Not acquired locally / not in this GitHub folder:
+- Original ZIP binary.
+- Extracted per-scenario CSV files.
+- Per-experiment YAML metadata.
+- Scenario feature-overview CSV files.
+- Scenario B analytical concentration data.
+
+Not validated:
+- ZIP checksum or ZIP integrity.
+- Exact file/directory inventory and file-level byte sizes.
+- Exact number of rows and time points per experiment.
+- Timestamp gaps, duplicate rows, missingness, sensor-range violations or label conflicts.
+- Anomaly intervals versus label columns.
+- Recomputed material balances from raw files.
+- Exact duration and volume represented by the binary.
+
+Do not fabricate or reconstruct raw files from article figures or summary tables. Source-level metadata may be used for planning but is not a substitute for the original archive.
