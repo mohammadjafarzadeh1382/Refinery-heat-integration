@@ -136,3 +136,9 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [Historian validation acquisition status](independent-historian-validation/HISTORIAN-INDEPENDENT-VALIDATION-STATUS-2026-12-16.md): current result is blocked because no authorized raw timestamped historian panel has been received; no independent validation metrics are claimed.
 - [Execution protocol](independent-historian-validation/VALIDATION-PROTOCOL.md): intake, timestamp/tag QA, physical reconciliation, chronological testing and reporting requirements.
 - [Empty raw-data intake schema](independent-historian-validation/HISTORIAN-RAW-DATA-SCHEMA.csv): schema only; contains no fabricated records.
+
+
+## REF-X refinery preheat-train source (16 December 2026)
+
+- [REF-X acquisition record](independent-historian-validation/REF-X/README.md): official Imperial thesis record, DOI, related 2022 publication, reported 1,240-day / 22-channel measurement scope, source links, data-boundary cautions and acquisition checklist.
+- The thesis PDF was identified but could not be downloaded/mirrored in this work session. The raw timestamped historian panel is not yet in the repository; no independent validation metrics are claimed.
