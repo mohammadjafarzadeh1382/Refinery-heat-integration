@@ -1,0 +1,13 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,deltaT_shift_K,U_f_kW_m2_K,stream_type_source_class,source_description,mCp_kW_K_reported,mass_flow_t_per_h,source_table_classification
+H1,840,40,3991.52,5,1.5,hot_process,Reactor exit,4.9894,14.232,process
+H2,76,45,145.20,5,1.5,hot_process,Feed back from bleacher,4.6840,1.965,process
+H3,50,40,7.72,5,1.5,hot_process,Water to absorber,0.7720,0.664,process
+H4,180,77,62.799,5,1.5,hot_utility_like,Condensate from steam,0.6097,0.520,utility_related
+H5,180,179,292.70,5,0.8,hot_utility_like,Steam for NH3 evaporation,292.7,0.520,utility_related
+H6,90,45,137.97,5,1.5,hot_process,Water to absorber,3.066,2.600,process
+C1,24,25,329.80,5,0.8,cold_process,NH3 evaporation,329.8,0.920,process
+C2,25,70,24.22,5,1.5,cold_process,NH3 superheating,0.5383,0.920,process
+C3,35,122,324.25,5,1.5,cold_process,Off-gas reheat,3.727,12.336,process
+C4,90,180,493.21,5,1.5,cold_utility_like,BFW preheat corrected,5.4801,4.607,utility_related_corrected
+C5,180,181,2581.10,5,0.8,cold_utility_like,Steam,2581.1,4.607,utility_related
+CW,20,40,885.34,5,0.8,cold_utility,Cooling water,44.267,38.063,utility
