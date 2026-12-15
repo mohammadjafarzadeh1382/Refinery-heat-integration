@@ -20,9 +20,10 @@ EPA says original facility ICR submissions for Components 1–4 are indexed in t
 
 ## Download and archival status
 - The official EPA page and file list have been verified.
-- Component binaries have **not** been downloaded into this repository in the current acquisition pass.
-- The docket document endpoint was listed by EPA, but direct binary acquisition was not completed.
-- The repository therefore contains the source register, not copies of the ACCDB/ZIP/XLSX files.
+- Four public EPA binary packages are now mirrored: Component 1 non-CBI ACCDB; Component 2 revised all-pollutant ZIP, HEM inputs ZIP and refinery maps ZIP.
+- All eleven linked Component 1–4 docket memorandum PDFs (0074, 0076, 0078, and 0079–0086) have also been downloaded unchanged and mirrored under `datasets/raw-public-binaries/EPA/Docket/`.
+- The Component 3 Excel spreadsheet and separate Component 4 summary spreadsheets are still not mirrored. The two large Component 2 ACCDBs (569.78 MB and 220.07 MB) exceed the GitHub single-file threshold used for this repository and were not committed.
+- Facility-specific raw submissions (0064–0069) have not been mirrored; use only public non-CBI records and review each docket file before adding it.
 - If the files are later obtained, preserve the original binary, record the exact URL/revision/date/size and checksum, then create a separately documented extraction/analysis copy. Never edit the original file in place.
 
 ## Relevance and boundaries
@@ -54,6 +55,6 @@ The current EPA landing page was opened and each Component 4 link was followed t
 | 4 | 0082 | Wastewater memo and summary table |
 | 1–4 | 0064–0069 | Individual facility submissions organized by Facility ICR ID |
 
-The EPA landing page pairs each Component 4 memo with a summary spreadsheet. Some component artifacts share the same docket record in the landing page. The CSV crosswalk explicitly marks all original files as `not_mirrored` unless the corresponding binary has been independently deposited. The crosswalk is a retrieval index, not a claim that the files have been acquired.
+The EPA landing page pairs each Component 4 memo with a summary spreadsheet. Some component artifacts share the same docket record in the landing page. The CSV crosswalk now marks the memo PDFs and selected public EPA ZIP/ACCDB packages as mirrored where they exist in `datasets/raw-public-binaries/`. It separately marks the companion Excel summary spreadsheets, oversized ACCDBs and facility submissions that remain uncollected.
 
 Official EPA landing page: https://www.epa.gov/stationary-sources-air-pollution/comprehensive-data-collected-petroleum-refining-sector
