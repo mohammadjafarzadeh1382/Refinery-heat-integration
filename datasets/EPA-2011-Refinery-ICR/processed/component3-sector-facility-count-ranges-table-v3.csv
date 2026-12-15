@@ -1,0 +1,25 @@
+component,unit,range_lower_inclusive,range_upper_exclusive,count_of_facilities,total_facilities_reported,source_table
+API_gravity,dimensionless,0,25,29,130,Table V-3
+API_gravity,dimensionless,25,30,24,130,Table V-3
+API_gravity,dimensionless,30,40,60,130,Table V-3
+API_gravity,dimensionless,40,,17,130,Table V-3
+sulfur,ppmw,0,1000,29,130,Table V-3
+sulfur,ppmw,1000,7000,33,130,Table V-3
+sulfur,ppmw,7000,20000,46,130,Table V-3
+sulfur,ppmw,20000,,22,130,Table V-3
+chlorine,ppmw,0,2,15,126,Table V-3
+chlorine,ppmw,2,30,38,126,Table V-3
+chlorine,ppmw,30,100,43,126,Table V-3
+chlorine,ppmw,100,,30,126,Table V-3
+mercury,ppmw,0,0.010,45,106,Table V-3
+mercury,ppmw,0.010,0.030,23,106,Table V-3
+mercury,ppmw,0.030,0.050,30,106,Table V-3
+mercury,ppmw,0.050,,8,106,Table V-3
+lead,ppmw,0,0.020,12,107,Table V-3
+lead,ppmw,0.020,0.100,23,107,Table V-3
+lead,ppmw,0.100,1.00,59,107,Table V-3
+lead,ppmw,1.00,,13,107,Table V-3
+nickel,ppmw,0,1.00,21,127,Table V-3
+nickel,ppmw,1.00,5.00,50,127,Table V-3
+nickel,ppmw,5.00,20.0,34,127,Table V-3
+nickel,ppmw,20.0,,22,127,Table V-3
