@@ -145,3 +145,16 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Reproducible script: [normalized/rerun_energy_balance_audit.py](normalized/rerun_energy_balance_audit.py); detailed report: [normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md).
 
 - Machine-readable rerun output: [180-row recalculated CSV](normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv).
+
+
+## 2026-12-16 — Aramco/Luberef Yanbu VDU B-1001 (2022) dataset review
+
+- Alphabetical review order after 10SP1: `Aramco-Yanbu-VDU-B1001-2022`.
+- Source lineage checked across Farooq and Almutairi, OGJ Part 1 (2022-01-03) and Part 2 (2022-02-07); both articles describe one Yanbu VDU study.
+- Transcribed and classified 23 aggregate/target/economic metrics, 6 unit-context records and 43 narrative temperature observations.
+- QA identities: 35.8 + 21.5 = 57.3 Gcal/h; shares 62.478%/37.522%; existing-to-retrofit hot and cold utility target deltas both 2.03 Gcal/h; MP+LP steam heat 2.5+2.1=4.6 Gcal/h; 21 paired temperature endpoint groups have consistent hot/cold directions.
+- Dedicated validator: `datasets/Aramco-Yanbu-VDU-B1001-2022/validate_aramco_yanbu.py`.
+- CI: run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49673709574 (success); artifact ID 16941403500.
+- Critical missing source: Part 2 Table 1 hot/cold stream table is embedded as an image whose accessible rendition is not readable with confidence. Raw historian, complete stream flow/duty/Cp data and the simulation model are not in the repository.
+- Data request `requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md` is DRAFT / NOT SENT.
+- Disposition: CLOSED FOR AGGREGATE CASE-STUDY USE; NOT a stream-level HEN benchmark or raw historian validation dataset. Never infer stream-level duties or Cp from aggregate targets/temperature-only observations.
