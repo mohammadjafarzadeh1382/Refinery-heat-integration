@@ -94,3 +94,5 @@ There is no blanket licence for all third-party content. Each source retains its
 - [EPA Component 3 public extraction notes](datasets/EPA-2011-Refinery-ICR/COMPONENT-3-EXTRACTION-NOTES.md) and [selected nine-record feed chemistry CSV](datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv) contain a traceable partial transcription of official non-CBI published tables; this is not the complete ICR workbook.
 
 - [Primary source binary download index](literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv) lists verified public source URLs, size/licence notes and whether each original binary is actually mirrored.
+
+- [Thermophysical-property coverage matrix](datasets/normalized/THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv) shows, source by source, which stream properties are reported, derived, partial, aggregate-only or unavailable.
