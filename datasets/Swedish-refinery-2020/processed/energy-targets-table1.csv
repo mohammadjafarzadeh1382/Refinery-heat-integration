@@ -1,0 +1,57 @@
+aggregation_case,dtmin_C,utility_config_1_MW,utility_config_2_MW,utility_config_3_MW,utility_config_4_hot_utility_MW,utility_config_4_power_MW,baseline_hot_utility_MW,source
+
+a_no_direct_process_integration,0,1226,660,541,541,56,434,Table 1
+
+a_no_direct_process_integration,10,,688,566,566,51,434,Table 1; Config 1 marked ditto in source
+
+a_no_direct_process_integration,20,,727,629,629,49,434,Table 1; Config 1 marked ditto in source
+
+a_no_direct_process_integration,30,,755,655,655,39,434,Table 1; Config 1 marked ditto in source
+
+b_within_units,0,360,247,246,246,21,434,Table 1
+
+b_within_units,10,384,267,262,262,17,434,Table 1
+
+b_within_units,20,414,308,288,288,14,434,Table 1
+
+b_within_units,30,446,340,316,316,8,434,Table 1
+
+c_adjacent_units_within_area,0,317,247,246,246,22,434,Table 1
+
+c_adjacent_units_within_area,10,341,263,262,262,19,434,Table 1
+
+c_adjacent_units_within_area,20,370,296,288,288,16,434,Table 1
+
+c_adjacent_units_within_area,30,402,327,316,316,11,434,Table 1
+
+d_adjacent_units_across_areas,0,246,246,246,246,23,434,Table 1
+
+d_adjacent_units_across_areas,10,262,262,262,262,20,434,Table 1
+
+d_adjacent_units_across_areas,20,289,287,287,287,18,434,Table 1
+
+d_adjacent_units_across_areas,30,325,314,314,314,13,434,Table 1
+
+e_complete_intra_area_integration,0,262,192,191,191,13,434,Table 1
+
+e_complete_intra_area_integration,10,290,214,212,212,11,434,Table 1
+
+e_complete_intra_area_integration,20,318,244,236,236,9,434,Table 1
+
+e_complete_intra_area_integration,30,351,279,268,268,3,434,Table 1
+
+f_complete_intra_area_plus_adjacent_areas,0,117,117,117,117,0,434,Table 1
+
+f_complete_intra_area_plus_adjacent_areas,10,162,162,162,162,0,434,Table 1
+
+f_complete_intra_area_plus_adjacent_areas,20,194,194,194,194,0,434,Table 1
+
+f_complete_intra_area_plus_adjacent_areas,30,228,228,228,228,0,434,Table 1
+
+g_unrestricted_site_wide_integration,0,116,,,,,434,Table 1; only one utility config shown
+
+g_unrestricted_site_wide_integration,10,162,,,,,434,Table 1; only one utility config shown
+
+g_unrestricted_site_wide_integration,20,194,,,,,434,Table 1; only one utility config shown
+
+g_unrestricted_site_wide_integration,30,224,,,,,434,Table 1; only one utility config shown
