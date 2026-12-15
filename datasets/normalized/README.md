@@ -2,7 +2,7 @@
 
 ## Files
 
-The canonical v1 file contains **223 normalized stream/segment records from 20 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; the canonical table now contains 223 records.
+The canonical v1 file contains **223 normalized stream/segment records from 20 selected source files** (updated 15 December 2026). The separate audit detail additionally checks a Case 8 variant stored in the PINCHCO benchmark folder; the canonical table itself contains 223 records.
 - `core-streams-canonical-v1.csv`: a harmonized view of selected refinery/benchmark stream data.
 - `core-streams-validation-summary.csv`: legacy first-pass file explicitly marked superseded; use v2 instead.
 - `stream-energy-balance-audit-detail.csv`: row-level CP·ΔT checks with source provenance and status.
