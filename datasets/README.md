@@ -1,20 +1,39 @@
 # Dataset index
 
-The repository contains different classes of evidence. Do not combine their counts as if every row were an independent industrial plant.
+This index separates plant-level evidence from academic benchmarks, derived optimization files and synthetic data.
 
-| Dataset group | Files / records currently archived | Type | Important limitation |
-|---|---:|---|---|
-| PINCHCO Case 23 and 24 | 29 process streams across two cases | Published refinery/petrochemical case tables | Case 23 C10 energy balance unresolved; source PDFs not mirrored |
-| PINCHCO additional cases 6–10, 13–22, 25 and 26 | 173 process streams across 20 case directories | Literature benchmarks and source-table transcriptions | Some cases repeat older literature examples; not all industrial |
-| OpenHENS | 18 CSV files, 213 process stream rows, one XLSX | HEN algorithm benchmarks | Includes non-refinery examples and overlapping cases |
-| Imperial MUC instances | 51 .dat files | Published and synthetic benchmark inputs | Includes synthetic random cases; not plant historian records |
-| Imperial MNM instances | 54 .dat files | Derived network-matching/temperature-interval instances | Derived from underlying cases; not 54 new stream datasets |
-| Imperial GAMS sources | 18 .gms files | Optimization model source files | Model files are not measurement data |
-| Refinery preheat train 2020 | 9 exchanger sections, geometry/fouling/cleaning/economics | Industrial engineering parameters | 1,240-day row-level time series not archived |
-| Refinery fouling 2025 | 6 published variable summaries, crude-property summary, exchanger geometry | Industrial summary data | 61,170-row raw time series available on request, not included |
-| EU28 Mendeley 2020 | Aggregate preview table | Sector-level process/waste heat | Original XLSX not yet archived |
-| IndustryHeat-EU 2026 | Source metadata only | EU27/member-state energy demand by temperature band | ZIP binary not yet archived |
-| Swedish refinery | Paper summary only (212 streams reported) | Industrial site-wide energy study | Complete 212-row machine-readable stream table not verified |
+## Industrial refinery / petrochemical studies
 
-## Data integrity
-A public landing page or paper is not the same as a downloaded raw dataset. Source tables transcribed into CSV must be labelled as transcriptions. Any computed, normalized, digitized or synthetic data must be saved separately with full provenance and validation notes.
+| Folder | What is archived | Important limitation |
+|---|---|---|
+| `PINCHCO-Case-23-Bandar-Imam` | 6 hot + 10 cold streams; utility data and balance checks | Source describes a simplified grass-roots study; C10 has ~13.044% balance discrepancy |
+| `PINCHCO-Case-24-Crude-Fractionation` | 11 hot + 2 cold streams; utility data and balance checks | Source PDF binary not mirrored |
+| `Zawia-refinery-2026` | 3 hot + 4 cold streams, reported mCp, energy-balance validation, retrofit targets/economics | CC BY-NC 4.0; table/prose count inconsistency flagged in README |
+| `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot process streams, crude feed in sequential heating stages, 19 exchanger records, energy targets and retrofit outcomes | Crude CP values are segment averages derived from reported enthalpy and temperature |
+| `Canadian-FCC-refinery-2012` | 15 exchanger service rows, operating/economic inputs, utility targets | Simplified plant-based case; mCp not published; non-commercial reproduction with attribution |
+| `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
+| `Swedish-refinery-2020` | Site energy totals and 28 aggregation/ΔTmin scenarios | Study reports 212 streams, but the detailed stream table is unavailable |
+| `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
+| `refinery-preheat-train-2020` | Nine exchanger sections with fouling/cleaning and economic parameters | 1,240-day raw operating series not published in the article |
+| `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties and exchanger geometry | Raw time series available on request, not stored |
+
+## Academic HEN / Pinch benchmark archives
+
+| Folder | Current archive | Interpretation |
+|---|---|---|
+| `PINCHCO-Benchmarks` | 20 additional case folders, 173 process-stream rows before de-duplication; plus Cases 23/24 elsewhere | Multiple versions, variants and source cases; not 20 industrial plants |
+| `PINCHCO-small-network-benchmarks-2018` | Ten 2H/2C benchmark systems, 40 process-stream rows | Secondary compilation; examples share literature ancestry and some duplicate existing cases |
+| `PINCHCO-literature-problems-2018` | Literature problems with 3–8 streams, results and utility information | Tables transcribed from secondary compilation; units vary and some fields are derived |
+| `OpenHENS-benchmarks` | 18 CSVs (213 process-stream records) and one XLSX practice workbook | Mixed sectors, including food/dairy/spray-drying; not refinery-only |
+| `min-matches-benchmarks` | 51 MUC inputs, 54 derived MNM instances, 18 GAMS models | MUC files include synthetic cases; MNM are derived network representations |
+
+## Sector and synthetic datasets
+
+| Folder | Archived status | Limitation |
+|---|---|---|
+| `EU28-industrial-waste-heat-2020` | Aggregate values from public preview | Original CC BY 4.0 XLSX not transferred |
+| `IndustryHeat-EU-2026` | Metadata and source register | CC BY 4.0 ZIP binary not transferred |
+| `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
+
+## Important interpretation
+The number of CSV rows, benchmark instances, streams, exchanger matches and plants are different measures. Never add them together and report the sum as the number of independent industrial datasets. Use the README and source register in each directory to establish the correct data boundary, units, source and reuse rights.
