@@ -16,6 +16,18 @@ SOURCES=[
 ("heat_pump_experimental","datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx"),
 ("heat_exchanger_experimental","datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx"),
 ("refinery_context","datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx"),
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx"),
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx"),
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx"),
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx"),
+("fouling_experimental","datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx"),
+("refinery_context","datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx"),
 ("refinery_real","datasets/normalized/core-streams-canonical-v1.csv")]
 DLR_ZIPS=[
 "datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip",
