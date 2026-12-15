@@ -28,13 +28,13 @@ The binary inventory and exact hashes are in `datasets/raw-public-binaries/ACQUI
 |---|---|---|
 | Taylor & Francis 2022 dynamic-fouling PDF | HTTP 403 | Publisher endpoint blocked the automated download. |
 | Imperial 2020 REF-X PhD thesis PDF | HTTP 522 | Repository/CDN transfer failed. The published measurement-scope evidence is documented separately, but the thesis PDF itself is not archived. |
-| EU28 industrial process/waste-heat XLSX (Mendeley) | HTTP 401 | The public dataset page confirms the 81.4 KB XLSX and CC BY 4.0 licence, but the API download endpoint used by the runner requires OAuth authorization. The XLSX is **not** in GitHub; only the previously committed preview transcription remains. |
+| EU28 industrial process/waste-heat XLSX (Mendeley) | HTTP 401 | The public dataset page confirms the 81.4 KB XLSX and CC BY 4.0 licence, but the API download endpoint used by the runner requires OAuth authorization. The XLSX was not in GitHub after that first failed attempt; a later retry recovered and verified the original workbook at `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx` (83,341 bytes; SHA-256 `c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e`). |
 
-The EU28 workbook is a multi-sector industrial process/waste-heat dataset. Its refinery subset is based on distillation reboiler/condenser heat aggregates, not complete hot/cold process-stream records. Original XLSX bytes are now archived with the publisher-reported SHA-256.
+The EU28 workbook is a multi-sector industrial process/waste-heat dataset. Its refinery subset is based on distillation reboiler/condenser heat aggregates, not complete hot/cold process-stream records. The original XLSX bytes are archived at `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx` with the publisher-reported SHA-256.
 
 ## Important EPA source files still missing
 
-The EPA's current public landing page explicitly lists a non-CBI Component 3 spreadsheet and separate Component 4 summary spreadsheets for FCC, delayed coker, catalytic reformer, hydrogen plant, sulfur recovery, cooling water, fuel gas and wastewater. Their corresponding docket memo PDFs are archived, but the spreadsheet attachments themselves were not downloaded in this run.
+The EPA's current public landing page explicitly lists a non-CBI Component 3 spreadsheet and separate Component 4 summary spreadsheets for FCC, delayed coker, catalytic reformer, hydrogen plant, sulfur recovery, cooling water, fuel gas and wastewater. Their corresponding docket memo PDFs are archived, but the spreadsheet attachments themselves were not downloaded. An OMB.report candidate called `Component 3 Table 3` (record 23802001; original XLS link `https://omb.report/icr/201102-2060-003/doc/original/23802001.xls`) has been identified. Its content could not be retrieved or inspected, so it remains a candidate attachment rather than a verified copy of EPA's final five-tab workbook.
 
 The two largest Component 2 Access databases (569.78 MB and 220.07 MB) are also not in the repository because they exceed the 99 MB single-file threshold configured for this Git archive. Their official EPA source URLs remain in the binary index. These files should be stored in a suitable large-file/object-storage location if needed, rather than split or altered without a documented reason.
 
@@ -112,3 +112,21 @@ The canonical table now contains **223 stream/segment records from 20 selected s
 ## Additional EPA Component 3 acquisition lead
 
 The OMB.report ICR listing identifies an original XLS attachment named “Component 3 Table 3” (record 23802001; uploaded March 2011). Its record and direct original-file URL are now recorded in the acquisition report and EPA request draft. The OMB mirror describes the file as a spreadsheet, but its contents were not accessible from the current environment; therefore it is not counted among downloaded files and is not assumed to be the five-tab final dataset until EPA confirms or the file is inspected. The official EPA page continues to identify the public non-CBI Component 3 spreadsheet and Component 4 unit summary spreadsheets.
+
+
+## Current repository and validation snapshot — 15 December 2026
+
+The latest verified GitHub canonical table contains **223 stream/segment records from 20 selected source datasets**. This is a count of rows and source datasets, not 20 independent refinery sites. It includes published table transcriptions, data versions and exchanger-side segments; measured, source-derived and model-derived fields remain separately labelled.
+
+The latest GitHub Actions normalization/profile run [49615442546](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49615442546) and non-destructive QA screening run [49615442465](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49615442465) both completed successfully. The normalized audit files were fetched again after the runs; the canonical stream table contains 223 data rows, the row-level duty audit contains 180 records and the dataset-level summary contains 19 rows.
+
+Additional public refinery cases now represented in the source files include:
+- Nynas 2011: 22 published distillation-section segments with phase-change and source-derived CP exclusions.
+- Shiraz 2016: 7 published process streams and 6 existing exchanger records; source Q values are formula-derived.
+- Kaduna VDU 2021: 8 PFD-based streams; source Q values are formula-derived.
+- Zawiya CDU: original 2022 table and 2024/2026 publication lineage, with C-1/C-2 duty inconsistencies retained as source-version differences.
+- Azzawiya ARC 2026: 6 exchanger matches represented as 12 hot/cold exchanger-side segments; crude-side CP is reported and individual hot-side CPs/duties are derived.
+
+Binary archive count: 22 original files under `raw-public-binaries/` plus the original EU28 XLSX under `recovered-public/` = **23 binary objects**. The EU28 XLSX is 83,341 bytes and its verified SHA-256 is `c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e`.
+
+The primary raw-data gaps have **not** been closed: Preem/CIT full stream workbook, Rijeka chronological measurements, REF-X daily historian series, Suez confidential stream supplement, EPA Component 3/4 spreadsheet binaries and the large Component 2 Access databases remain outstanding. The 212-stream Swedish case must first be crosswalked against the Preem source. No author/owner emails were sent.
