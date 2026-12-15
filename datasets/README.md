@@ -15,6 +15,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
 | `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
 | `Swedish-refinery-2020` | Site energy totals, 28 aggregation/ΔTmin scenarios, and a structured 212-stream aggregate evidence CSV | Study reports 212 streams, but the detailed stream table is unavailable; aggregate evidence is not a 212-row stream table |
+| `Nynas-refinery-2011` | 22 published stream rows transcribed from Table 5 for the Nynas distillation section, with a duty-reconciliation QA file | Published table transcription, not a raw historian export; source reuse licence not explicit |
 | `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed |
 | `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
@@ -47,7 +48,19 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
 | `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
 
-## Raw refinery data acquisition register\n\n- `RAW-REFINERY-DATA-PRIORITY-REGISTER.csv`: machine-readable list of public, downloaded, partially downloaded and access-gated refinery data sources, with explicit suitability for heat-integration analysis.\n- `RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md`: details the newly verified EPA Component 3 raw distillation-feed route (130 facility submissions) and the remaining data-access barriers.\n\n## Newly structured published-source evidence (15 December 2026)\n\n- `Swedish-refinery-2020/processed/published-site-energy-evidence.csv`: machine-readable aggregate evidence for the 212-stream refinery case; explicitly not individual stream rows.\n- `refinery-fouling-2025/processed/published-source-metadata.csv`: six-channel/61,170-point scope and exchanger geometry metadata; not the chronological raw data.\n- `Preem-LYR-2013/processed/published-refinery-energy-context.csv`: published whole-refinery aggregate context; not the underlying workbook.\n- `ACQUISITION-STATUS-UPDATE-2026-12-15.md`: new primary-source verification and remaining access-gated items.\n\n## Normalized research layer
+## Raw refinery data acquisition register
+
+- `RAW-REFINERY-DATA-PRIORITY-REGISTER.csv`: machine-readable list of public, downloaded, partially downloaded and access-gated refinery data sources, with explicit suitability for heat-integration analysis.
+- `RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md`: details the newly verified EPA Component 3 raw distillation-feed route (130 facility submissions) and the remaining data-access barriers.
+
+## Newly structured published-source evidence (15 December 2026)
+
+- `Swedish-refinery-2020/processed/published-site-energy-evidence.csv`: machine-readable aggregate evidence for the 212-stream refinery case; explicitly not individual stream rows.
+- `refinery-fouling-2025/processed/published-source-metadata.csv`: six-channel/61,170-point scope and exchanger geometry metadata; not the chronological raw data.
+- `Preem-LYR-2013/processed/published-refinery-energy-context.csv`: published whole-refinery aggregate context; not the underlying workbook.
+- `ACQUISITION-STATUS-UPDATE-2026-12-15.md`: new primary-source verification and remaining access-gated items.
+
+## Normalized research layer
 
 The selected core stream datasets have a canonical unit table and provenance-aware audit under `normalized/`. Temperatures are °C, heat duty kW, heat-capacity flow kW/K, U kW/(m²·K), and mass flow kg/s. Only independently reported Q, CP and temperature values are counted as direct energy-balance checks. See `normalized/README.md` and `normalized/stream-energy-balance-audit-summary-v2.csv`.
 
@@ -57,3 +70,8 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 ## Additional refinery data source transcription
 - [Preem HCU 2015 appendix transcription](Preem-LYR-HCU-2015-transcription/README.md): 19 Table 9.1 stream rows and 32 Table 9.2 temperature measurements. Limited historical HCU appendix data only; source caveats and unit ambiguity are documented.
+
+
+## Additional public refinery stream transcription
+
+- `Nynas-refinery-2011/`: 22 published stream records from the Nynas refinery distillation section (Chalmers thesis, Table 5, page 22), with original values preserved and duty-reconciliation flags. This is separate from the still-unavailable full Preem and Swedish stream inventories.
