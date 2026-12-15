@@ -60,3 +60,76 @@ For variable heat capacity, phase change, or nonlinear enthalpy profiles, use th
 ## Provenance requirements
 
 Every CSV should have a companion README or metadata JSON describing the source, extraction date, license, column definitions, units, missing-value policy, transformations, and validation results. Retain the original source row/page/table locator wherever possible.
+
+
+## Extended refinery, exchanger and time-series property schema
+
+The common stream schema above is a minimum, not a claim that every source contains every field. Add the following fields only when directly reported or measured; otherwise leave them blank and record the reason.
+
+### Flow and thermodynamic properties
+| Field | Meaning | Recommended unit / representation |
+|---|---|---|
+| mass_flow_rate | Stream mass flow | kg/s or kg/h; preserve source unit separately |
+| volumetric_flow_rate | Stream volumetric flow | m³/s or m³/h, with reference temperature/pressure |
+| pressure | Absolute or gauge pressure | kPa(a), bar(a), or source unit; explicitly identify gauge/absolute |
+| pressure_drop | Stream/exchanger pressure drop | kPa or bar; identify side and measurement/model origin |
+| composition | Component mole or mass fractions | Explicit component list and basis; fractions should sum to 1 only when complete |
+| phase | Gas, liquid, two-phase, solid or source-specific state | Controlled text plus source literal |
+| vapor_fraction | Vapor mass/mole fraction | Dimensionless, basis specified |
+| molecular_weight | Mixture molecular weight | kg/kmol |
+| density | Fluid density | kg/m³, with T/P basis |
+| specific_heat_cp | Mass-specific heat capacity | kJ/(kg K), with temperature/pressure basis |
+| heat_capacity_flowrate | m_dot × Cp | kW/K or source unit |
+| cp_temperature_function | Temperature-dependent Cp correlation/table | Equation or linked table plus validity interval |
+| specific_enthalpy | Specific enthalpy | kJ/kg, datum/reference state stated |
+| enthalpy_flow | Enthalpy rate | kW or source unit |
+| latent_heat | Latent heat for phase change | kJ/kg |
+| viscosity | Dynamic or kinematic viscosity | Pa·s or m²/s; never mix the two |
+| thermal_conductivity | Fluid thermal conductivity | W/(m K) |
+| compressibility_factor | Gas compressibility factor | Dimensionless, with EOS/source |
+| heat_loss_assumption | Heat loss / ambient-loss assumption | Explicit measured, neglected or modelled flag |
+
+### Heat exchanger geometry and performance
+| Field | Meaning | Recommended unit |
+|---|---|---|
+| exchanger_id | Original exchanger/equipment tag | text |
+| exchanger_side | Hot/cold/shell/tube/utility side | categorical |
+| inlet_temperature / outlet_temperature | Side-specific terminal temperatures | °C |
+| duty_measured | Measured/reported exchanger duty | kW |
+| area_effective | Effective heat-transfer area | m² |
+| area_basis | Total, per shell, per pass or per section | text |
+| overall_U | Overall heat-transfer coefficient | W/(m² K), with clean/fouled basis |
+| fouling_resistance | Deposit/fouling resistance | m² K/W, side-specific |
+| pressure_drop | Side-specific exchanger pressure loss | kPa |
+| shell_count / tube_count / passes | Geometry configuration | integer/text |
+| cleaning_event | Cleaning, chemical wash, mechanical clean or replacement | event code and timestamp |
+| bypass_status | Exchanger in service, bypassed, isolated or unknown | categorical |
+
+### Historian and time-series metadata
+| Field | Meaning | Recommended representation |
+|---|---|---|
+| timestamp | Source timestamp | ISO 8601 with timezone/offset where known |
+| relative_time_index | Relative elapsed time if absolute timestamps are withheld | integer plus sampling interval |
+| sampling_interval | Nominal sampling interval | seconds/minutes |
+| sensor_tag | Original instrument/historian tag | text; pseudonymized if required |
+| sensor_location | Measurement location relative to exchanger/process | text or process diagram reference |
+| instrument_unit | Original instrument engineering unit | text |
+| calibration_status | Calibration/maintenance state | source record or unknown |
+| quality_flag | Original historian quality/status flag | preserve source code and meaning |
+| missing_flag | Missing observation indicator | boolean |
+| imputation_flag | Whether a value was imputed | boolean plus method |
+| outlier_flag | Source or researcher outlier status | separate source/researcher flags |
+| operating_mode | Feed blend, throughput, campaign or operating scenario | categorical/source literal |
+| maintenance_event | Shutdown, overhaul, cleaning, bypass or upset | event code and interval |
+| data_origin | direct sensor, lab assay, operator estimate, calculated or modelled | categorical |
+| uncertainty / bounds | Reported measurement tolerance or interval | units and statistical meaning required |
+
+### Property and data-quality rules
+- Store source values and source units unchanged. Unit-normalized values belong in separate columns with a conversion record.
+- Distinguish mass fraction from mole fraction, absolute pressure from gauge pressure, dynamic from kinematic viscosity, and measured from calculated properties.
+- Do not calculate Cp from Q/ΔT when latent heat, variable Cp, mixing, reaction heat or other enthalpy effects may be present unless the assumptions are explicitly justified.
+- For a stream with variable composition or temperature-dependent properties, retain the enthalpy basis/correlation and validity range. A single constant Cp must not be silently substituted.
+- For time series, preserve the original sampling order and timestamp semantics. Do not infer sample timestamps from a count unless the sampling interval and missing-sample policy are known.
+- Distinguish process time from wall-clock time and record daylight-saving/timezone treatment where applicable.
+- Keep measured, estimated, reconciled, imputed, simulated and synthetic fields separate.
+- A missing property is not zero. Unknown values remain blank/NA with a separate missing-reason field.
