@@ -148,3 +148,12 @@ The nine hot/cold streams reported in Table 1 of Ali et al. (2026) are included 
 Khorshidi et al. (2016) state that actual operating data were used to extract stream temperature and flow information, and that heat duty for each stream was calculated. The canonical table therefore preserves the source Q values while marking `duty_basis=derived_by_authors_from_operating_data`. These seven rows are counted as derived/non-independent in the audit summary, not as independent measurements of Q. The FCP·ΔT recomputation is only a consistency check against values derived by the same source.
 
 The paper's Table I prints an `h` column with unit `kW/m²°C`; the values and unit label are retained literally in the raw transcription and not placed in the canonical overall-U field. Table III reports exchanger-level overall U in W/m²°C, areas and capital costs; these are stored separately. The study is a real refinery case as described by its authors, but no timestamped historian export or row-level measurement provenance is supplied.
+
+
+## 11. Zawiya CDU 2022 / 2024 / 2026 source-version reconciliation
+
+The original 2022 Rahouma et al. Table 1, the September 2024 Rashed et al. Table 1 and the 2026 Zawiya CDU table are archived as separate source versions. The 2024 and 2026 tables match for all nine stream temperatures, CP values and absolute enthalpy changes. The 2022 paper uses the same stream temperatures and CP values but has two material cold-stream duty inconsistencies:
+- C-1 printed 17,296.8 kW vs CP·ΔT 19,308.096 kW (11.629%).
+- C-2 printed 53,915.2 kW vs CP·ΔT 51,529.608 kW (4.426%).
+
+For the other seven rows, differences are small and consistent with displayed precision. The 2022 paper explicitly states ΔH=CP(Ts−Tt), so its Q values must be treated as formula-derived, not independent calorimetric measurements. Do not overwrite or average source values. Preserve all three versions and seek an author-confirmed correction or original process material/heat-balance data.
