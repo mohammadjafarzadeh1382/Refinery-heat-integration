@@ -78,7 +78,7 @@
 | EV-029 | بازحساب اگزرژی | datasets/Azzawiya-refinery-CDU-exergy-2026/validation/exergy-destruction-recalculation.csv | فرمول physical exergy اجرا شد؛ E-2 residual برابر -0.001697 MW در وضعیت review |
 | EV-030 | تراز سناریوها | datasets/Azzawiya-refinery-CDU-exergy-2026/validation/scenario-total-exergy-consistency.csv | مغایرت Table 5 در Base و S1 به‌ترتیب +0.026 و +0.033 MW ثبت شد؛ S2 exact |
 | EV-031 | مقایسه سناریو و سهم اگزرژی | datasets/Azzawiya-refinery-CDU-exergy-2026/validation/scenario-comparison-audit.csv | تغییرات S1/S2 و سهم E-1/top-three بازحساب شد |
-| EV-032 | CI بازتولیدپذیر | .github/workflows/validate-azzawiya-exergy.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984 | موفق؛ commit 8058559b9531888c9922c693bdcf06d66879980b؛ artifact 16941659146 |
+| EV-032 | CI بازتولیدپذیر | .github/workflows/validate-azzawiya-exergy.yml؛ run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675694865 | موفق؛ commit 564c839257f184d5a18abab0745d402583e0251b؛ artifact 16944295645 |
 | EV-033 | مجوز و انتساب | datasets/Azzawiya-refinery-CDU-exergy-2026/REUSE-AND-LICENCE-REVIEW.md و LICENSE-AND-ATTRIBUTION.txt | CC BY 4.0 طبق سیاست رسمی PAJE؛ انتساب اجباری |
 | EV-034 | جلوگیری از دوباره‌شماری | datasets/Azzawiya-refinery-CDU-exergy-2026/RELATED-CASE-CROSSWALK.md | ارتباط احتمالی سایت با Zawiya 2022 مشخص؛ همانی asset/واحد تأیید نشده؛ ادغام ممنوع |
 | EV-035 | درخواست شفاف‌سازی منبع | requests/09_AZZAWIYA_CDU_EXERGY_SOURCE_CLARIFICATION.md | پیش‌نویس؛ ارسال نشده |
