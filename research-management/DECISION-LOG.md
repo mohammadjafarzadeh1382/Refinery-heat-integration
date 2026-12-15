@@ -74,3 +74,15 @@
 - رابطه منابع: احتمال همپوشانی سایت با Zawiya CDU 2022 وجود دارد اما same asset/campaign تأیید نشده؛ دو پرونده merge یا دو site مستقل محسوب نشوند تا crosswalk.
 - اثر: پرونده برای case-study بسته است؛ دو residual منبع حل‌نشده حفظ می‌شوند؛ request source clarification در وضعیت draft/not sent می‌ماند.
 - وضعیت: ACTIVE
+
+
+## DEC-011 — Canadian FCC refinery 2012 dataset disposition
+- تاریخ: 2026-12-16
+- تصمیم: پرونده برای industrial FCC published case-study comparison و cross-pinch reference پذیرفته شود؛ نه raw Historian، fouling time series یا full independent Pinch benchmark.
+- شواهد: Natural Resources Canada / CanmetENERGY, *Energy Recovery at a Fluid Catalytic Cracking (FCC) Unit* (2012)، Tables 1-5، 15 equipment rows، utility targets، cross-pinch values و retrofit outcomes؛ فایل‌های QA و CI.
+- مبنا: source tables are visually reviewed; Table 1 utility aggregates and Table 5 row sums reproducibly recalculated; E1A/E1B correction preserved; source label conflicts and rounding residuals remain transparent.
+- نتایج کلیدی: utility sums steam 18.43 vs 18.4 MW; air 19.99 vs20.0; cooling water27.52 vs27.5; Table5 steam9.22 vs9.2 and air21.36 vs21.3; cooling-water target-scope difference 0.1MW; selected retrofit6.55MW/CAD1.077m/y.
+- محدودیت: no mCp, flow, Cp, U, area, pressure, composition, fouling, cleaning, ΔP or historian series; the source does not disclose measurement lineage by row.
+- حقوق: Crown copyright; no CC BY/OGL asserted; adapted CSV redistribution not assumed cleared; NRCan permission request is DRAFT / NOT SENT.
+- اثر: استفاده در case-study و cross-pinch comparison در چارچوب حقوقی احراز‌شده انجام شود؛ full Pinch reproduction و industrial time-series validation مسدود بماند.
+- وضعیت: ACTIVE
