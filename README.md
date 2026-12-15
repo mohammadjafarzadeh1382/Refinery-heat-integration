@@ -24,7 +24,7 @@ A traceable research archive for Pinch Analysis, process heat integration, heat-
 | Swedish refinery 2020 | 16 units / 7 process areas | Site totals and utility-target scenarios; paper reports 212 streams | Site-wide energy targeting; individual 212-stream table not archived |
 | Classic 6H1C preheat train | Literature case reproduced in 2022 | Stream CP, exchanger duties/areas, utility loads | Useful reproducible benchmark; not counted as a new independent plant |
 
-The 2020 and 2025 fouling studies add published engineering/summary information, but their row-level time-series files are not publicly included. See the dataset status document before using them.
+The Aramco/Luberef Yanbu VDU case has source-reported aggregate targets, but its stream table remains unreadable at accessible image resolution. The 2026 oil-field treatment/stabilization case is separately archived as a non-refinery application; its data are available on request. The 2020 and 2025 fouling studies add published engineering/summary information, but their row-level time-series files are not publicly included. See the dataset status document before using them.
 
 ## Algorithmic benchmark archives
 
