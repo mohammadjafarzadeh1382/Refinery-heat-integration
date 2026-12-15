@@ -1,0 +1,7 @@
+utility_id,duty_kW,price_USD_per_kW,source
+Hot utility H,80418,107,Table 2
+Cooler C1,2970,10.7,Table 2
+Cooler C2,11312,21.04,Table 2
+Cooler C3,3316,21.04,Table 2
+Cooler C4,26048,21.04,Table 2
+Cooler C5,9890,10.7,Table 2
