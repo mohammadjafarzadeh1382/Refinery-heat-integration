@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import csv, io, json, math, zipfile
+import csv, gzip, io, json, math, zipfile
 from itertools import chain
 from pathlib import Path
 from collections import Counter
@@ -25,6 +25,10 @@ DLR_ZIPS=[
 def write_csv(path,rows):
  rows=list(rows); fields=list(rows[0]) if rows else []
  with path.open("w",newline="",encoding="utf-8-sig") as f:
+  w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(rows)
+def write_csv_gz(path,rows):
+ rows=list(rows); fields=list(rows[0]) if rows else []
+ with gzip.open(path,"wt",newline="",encoding="utf-8-sig",compresslevel=9) as f:
   w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore"); w.writeheader(); w.writerows(rows)
 def clean(v):
  if v is None:return ""
@@ -140,7 +144,7 @@ def main():
      else:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
     except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
  write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
- write_csv(OUT/"normalized-observations-long.csv",obs);write_csv(OUT/"source-qa-log.csv",qa)
+ write_csv_gz(OUT/"normalized-observations-long.csv.gz",obs);write_csv(OUT/"source-qa-log.csv",qa)
  audit=[]; src=ROOT/"datasets/normalized/core-streams-canonical-v1.csv"
  if src.exists():
   with src.open(encoding="utf-8-sig",newline="") as f:
@@ -183,7 +187,7 @@ def main():
  "## Outputs","",
  "- source-sheet-inventory.csv: workbook/sheet/table dimensions and nonempty row counts.",
  "- column-dictionary.csv: original column names, conservative variable classes and header-based unit hints.",
- "- normalized-observations-long.csv: source row/column/value records with provenance.",
+ "- normalized-observations-long.csv.gz: gzip-compressed source row/column/value records with provenance.",
  "- source-qa-log.csv: parsing errors, missing sources and file notes.",
  "- refinery-stream-energy-balance-audit.csv: independent Cp·ΔT checks.",
  "- dataset-summary.csv: source-class coverage.","",
