@@ -1,0 +1,41 @@
+name: Acquire open thermal datasets (2022+)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/acquire_open_thermal_datasets.py"
+      - ".github/workflows/acquire-open-thermal-data.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install downloader dependency
+        run: python -m pip install --disable-pip-version-check requests
+      - name: Download datasets and verify hashes
+        run: python scripts/acquire_open_thermal_datasets.py
+      - name: Commit acquired data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/open-data-2022-plus
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "Add open thermal datasets published 2022 and later"
+            git push origin HEAD:main
+          fi
