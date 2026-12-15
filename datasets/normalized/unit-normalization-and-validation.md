@@ -93,3 +93,15 @@ A failed CP·ΔT check does not tell us which field is wrong. Possible causes in
 - **6H1C preheat train:** six hot exchanger duties check against reported CP; full crude duty 192.4 MW equals 111.98 MW HEN recovery plus 80.418 MW fired-heater input (within rounding). Do not label 111.98 MW as the full cold-stream duty.
 - **Case 9 Castillo:** utility-related services are explicitly flagged. Keep them out of a pure process-stream HEN unless the model boundary includes utility heat recovery.
 - **Case 26 Example 1:** isothermal evaporation/condensation streams excluded from sensible-heat CP checks.
+
+
+## Additional Preem HCU appendix transcription (2015)
+The canonical table includes 19 HCU stream records transcribed from Table 9.1 of Cristina Murcia Mayo's Chalmers thesis (2015). The original transcription is retained in `datasets/Preem-LYR-HCU-2015-transcription/`.
+
+- Source Tstart, Ttarget and Q are retained, with MW converted to kW for the canonical table.
+- `cp_kW_per_K` is derived as Q / |Ttarget − Tstart| and is labelled `derived_from_source_Q_and_endpoint_temperatures`. It must not be interpreted as an independently measured heat-capacity flow rate.
+- The printed source FCP unit is inconsistent between the table header and the thesis notation. The raw transcription preserves the source unit literally as printed.
+- The source `ΔT` column (10 or 15 °C) is retained in the raw transcription and is not substituted for the endpoint temperature span.
+- Pressure, mass flow, composition, phase details and exchanger matches are not supplied in these two appendix tables and remain blank/unspecified in the canonical table.
+- The separate 32-row temperature-measurement table is preserved as measurement-level data; it is not expanded into additional independent process streams.
+- This is a numeric transcription and standardization, not independent field validation or a complete Preem refinery dataset.
