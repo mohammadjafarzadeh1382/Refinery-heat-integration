@@ -114,7 +114,7 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 ## Energy-balance audit update (16 December 2026)
 
 - [Consolidated energy-balance control and data-quality audit](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md) documents the formulas, evidence classes, row-level status counts, source inconsistencies and corrected Kaduna audit.
-- The current detail contains 180 rows: 128 direct arithmetic checks, 51 derived/non-independent rows and 1 missing/other prerequisite. These are not independent plant-historian validations.
+- The current detail contains 180 rows: 137 direct arithmetic checks, 42 derived/non-independent rows and 1 missing/other prerequisite. These are not independent plant-historian validations.
 - Kaduna VDU's earlier reconciliation had a column-mapping error involving shifted temperatures. Both the normalized row audit and source-specific QA CSV were corrected using original CP and unshifted endpoints. All eight Q values remain derived by the source formula.
 - PINCHCO Case 23 C10 (13.0444%) and Zawiya CDU 2022 C-1/C-2 (approximately 11.63% and 4.42%) remain flagged; no source values were silently changed.
 
@@ -125,3 +125,5 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [Energy-balance control and data-quality audit](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md): equations, row-level status breakdown, flagged discrepancies and Kaduna correction details.
 
 - [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows and documents the Case 15 provenance correction; fresh PDF re-transcription of every source group remains incomplete.
+
+- [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows, with Case 15 and Case 22 CP cross-source provenance explicitly documented.
