@@ -1,0 +1,4 @@
+project_id,description,furnace_duty_reduction_MW,incremental_steam_generation_MW,total_energy_recovery_MW,annual_saving_CAD,capital_cost_CAD,payback_years,source_page,notes
+SELECTED_TOTAL,Full selected retrofit design,2.29,4.26,6.55,1077000,,,printed p.20,Combined outcome of all selected changes; total capital cost and payback not stated as a single value
+PROJECT_1,Changes 1 and 2,2.29,3.35,5.64,934000,1800000,1.9,printed p.20,Reported project economics
+PROJECT_2,Change 3 - reroute slurry product draw downstream of steam generator,0,0.91,0.91,143000,120000,<1,printed pp.23-24,One sentence says steam generator E1 while the change list and process description identify E2
