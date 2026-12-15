@@ -4,6 +4,13 @@ Updated 15 December 2026.
 
 ## Successfully committed to GitHub
 
+### New acquisition and quality-control work
+- Canonical unit-normalized table committed at `datasets/normalized/core-streams-canonical-v1.csv` (149 normalized stream/segment records from 14 selected source files).
+- Row-level provenance-aware audit committed at `datasets/normalized/stream-energy-balance-audit-detail.csv`; summary v2 at `datasets/normalized/stream-energy-balance-audit-summary-v2.csv`.
+- System-boundary reconciliation committed for Azzawiya and the 6H1C crude-feed case at `datasets/normalized/system-boundary-reconciliation.csv`.
+- Data dictionary and conversion/validation rules committed in `datasets/normalized/unit-normalization-and-validation.md`; reproducible Python checker at `datasets/normalized/validate_normalized_streams.py`.
+- External data-request drafts saved under `requests/`. **No requests/emails have been sent.**
+
 ### A. Refinery / petrochemical stream and equipment data
 - **PINCHCO Case 23 – Bandar Imam:** 6 hot + 10 cold process streams, utility inputs and preliminary balance report. C10 remains unresolved (~13.044% relative mismatch).
 - **PINCHCO Case 24 – Crude Fractionation:** 11 hot + 2 cold process streams, utilities and balance report. Rounded sensible-heat balances are consistent.
@@ -28,6 +35,11 @@ Updated 15 December 2026.
 - PINCHCO literature problem examples: seven folders with 46 rows from the source tables, including Björk–Westerlund, Barbaro, Ziyatdinov and Ciric–Floudas; some mCp values are reported, others are derived and marked.
 - OpenHENS: 18 CSV cases and one XLSX practice workbook; 213 stream records (123 hot, 90 cold).
 - Imperial minimum-matches: 51 MUC input files, 54 derived MNM instances and 18 GAMS source files. Synthetic/random instances and derivative files are identified separately.
+
+### D. Additional raw-data acquisition leads
+- **Preem LYR whole-refinery inventory:** public 2013 report confirms stream rows for all PFD-identified process streams and per-unit worksheets; the detailed workbook is administered by CIT. Source register and request draft committed; workbook not obtained.
+- **EPA 2011 refinery ICR:** official page exposes public non-CBI Component 1 Access database (56.75 MB), Component 2 ZIP (31.88 MB), Component 3 distillation-feed analysis and Component 4 source-test files; raw facility submissions are in docket documents 0064–0069. Source links and a request draft committed; binaries not downloaded.
+- **TUM continuous distillation mini-plant:** Zenodo 3.6 MB archive has 28 experimental runs/630 hours at 30-second intervals and CC BY 4.0; it is not refinery/fouling data. Metadata committed, ZIP not downloaded because of external DNS failure.
 
 ### D. Industrial engineering summaries and wider energy context
 - EU28 Mendeley: sector aggregate data from public preview only; original XLSX not transferred.
