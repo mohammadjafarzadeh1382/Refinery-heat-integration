@@ -1,0 +1,7 @@
+variable,unit,count,mean,std,min,max,source_table,source_doi,provenance
+hot_mass_flow,kg/s,61170,68.788,24.313,19.223,204.43,Table 2,10.3390/s25164936,Published descriptive statistic; NOT raw time-series
+cold_mass_flow,kg/s,61170,434.399,13.394,356.943,477.784,Table 2,10.3390/s25164936,Published descriptive statistic; NOT raw time-series
+hot_inlet_temperature,K,61170,550.762,16.218,496.635,618.826,Table 2,10.3390/s25164936,Published descriptive statistic; NOT raw time-series
+hot_outlet_temperature,K,61170,501.811,17.106,463.210,563.588,Table 2,10.3390/s25164936,Published descriptive statistic; NOT raw time-series
+cold_inlet_temperature,K,61170,459.367,4.124,446.420,468.213,Table 2,10.3390/s25164936,Published descriptive statistic; NOT raw time-series
+cold_outlet_temperature,K,61170,465.084,4.575,452.168,477.513,Table 2,10.3390/s25164936,Published descriptive statistic; NOT raw time-series
