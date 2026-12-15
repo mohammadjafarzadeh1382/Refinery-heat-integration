@@ -20,7 +20,7 @@ Hot and cold streams are checked using the absolute temperature interval. The ca
 - Screening thresholds: <=0.1% rounding-level pass; >0.1% and <=1% review; >1% major discrepancy. These are transcription-screening thresholds, not measurement uncertainty limits.
 
 ## 3. Audit inventory
-The existing row-level audit contains 180 rows: 128 direct arithmetic-check rows, 51 derived/non-independent rows, 0 phase-change exclusions, and 1 missing/other prerequisite. Direct checks are published table/benchmark consistency checks, not historian-data validation.
+The existing row-level audit contains 180 rows: 137 direct arithmetic-check rows, 42 derived/non-independent rows, 0 phase-change exclusions, and 1 missing/other prerequisite. Direct checks are published table/benchmark consistency checks, not historian-data validation.
 
 | Row-level status | Count |
 |---|---:|
@@ -91,6 +91,13 @@ The archive supports reproducible arithmetic screening of published stream table
 
 ## Addendum — full 180-row arithmetic rerun and Case 15 provenance correction (16 December 2026)
 
-The 180 archived audit rows were recalculated. During primary-source review, PINCHCO Case 15 Table 15.1 was found not to publish an independent mCp column; the nine mCp values previously stored for that case equal Q/|ΔT|. Those nine rows have been reclassified as derived/non-independent. Updated totals are 128 direct source CP/Q checks, 51 derived/non-independent rows and 1 missing/other prerequisite. The direct-check outcomes are 125 pass, 2 review and 1 major mismatch; 27 rows are not independently checkable, 7 have derived duty, 17 have derived Q and 1 lacks source CP. See [the full rerun report](ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md) and [Case 15 primary-source review](../PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/PRIMARY-SOURCE-REVIEW.md).
+The 180 archived audit rows were recalculated. During primary-source review, PINCHCO Case 15 Table 15.1 was found not to publish an independent mCp column; the nine mCp values previously stored for that case equal Q/|ΔT|. Those nine rows have been reclassified as derived/non-independent. Updated totals are 128 direct source CP/Q checks, 51 derived/non-independent rows and 1 missing/other prerequisite. The direct-check outcomes are 134 pass, 2 review and 1 major mismatch; 18 rows are not independently checkable, 7 have derived duty, 17 have derived Q and 1 lacks source CP. See [the full rerun report](ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md) and [Case 15 primary-source review](../PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/PRIMARY-SOURCE-REVIEW.md).
 
 The recalculation closes the arithmetic rerun of the archived 180-row audit, but full fresh PDF/page-level re-transcription of every source group remains incomplete. It must not be described as a complete primary-source re-extraction or independent plant validation.
+
+
+## Addendum — complete 180-row arithmetic rerun and CP cross-source provenance (16 December 2026)
+
+All 180 archived audit rows were recalculated. Two source-provenance crosswalks were verified and made explicit: PINCHCO Case 15 mCp is reported in Case 4 Table 4.1 for the same nine-stream dataset; PINCHCO Case 22 mCp is reported in Case 20 Table 20.1 Problem 1 for the same six-stream dataset. Neither set is derived from Q/ΔT. Updated totals remain 137 direct source CP/Q checks, 42 derived/non-independent rows and 1 missing/other prerequisite. See [the full rerun report](ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md), [Case 15 crosswalk](../PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/PRIMARY-SOURCE-REVIEW.md) and [Case 22 crosswalk](../PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/PRIMARY-SOURCE-REVIEW.md).
+
+The arithmetic rerun is complete, but fresh PDF/page-level re-transcription of every source group remains incomplete. It must not be described as complete primary-source re-extraction or independent plant validation.
