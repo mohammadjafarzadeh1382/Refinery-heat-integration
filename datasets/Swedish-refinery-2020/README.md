@@ -36,3 +36,10 @@ Always cite Svensson et al. (2020). Keep the site-level aggregate results separa
 
 ## Detailed stream-level data acquisition
 The article reports 212 streams (122 hot and 90 cold) and says temperatures/heat loads for most exchangers were collected in 2008, but the accessible article does not provide the complete 212-row machine-readable source table. A targeted author request is prepared in `requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md`. Until the source is supplied with permission, no stream rows are inferred from the aggregate site totals or targeting table.
+
+## Additional public utility-system metadata
+Two additional CSVs were extracted from the article's Figure 2 legend and Section 2.3.2:
+- `processed/process-unit-abbreviation-legend.csv`: process-unit abbreviations and descriptions as printed in the article. TGTU is retained as part of the SRU description, consistent with the paper's legend. The paper reports 16 process units in seven areas; the legend is an abbreviation list and should not be used to infer missing stream-to-unit assignments.
+- `processed/utility-system-conditions.csv`: four existing steam-header pressure levels (HP 40, IP 22.4, MP 11.6, LP 4.6 bar(a)); HP/IP turbine admission superheat temperatures (390/300 °C); and the saturated steam condition for process generation/heating. Blank/not-reported superheat values for MP and LP are not inferred.
+
+These utility conditions are useful for total-site integration context, but they are not the missing 212 process-stream records. The article states that 122 hot and 90 cold streams were identified and that most exchanger temperatures/loads were collected in 2008; it does not provide the full row-level stream table as a machine-readable supplement.
