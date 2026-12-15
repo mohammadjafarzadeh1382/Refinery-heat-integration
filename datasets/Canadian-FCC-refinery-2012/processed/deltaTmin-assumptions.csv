@@ -1,0 +1,5 @@
+pair_type,typical_range_C,selected_deltaTmin_C,source_table,notes
+process_process,30-40,30,Table 3,Selected process-to-process minimum approach
+process_steam,10-20,10,Table 3,Selected process-to-steam minimum approach
+process_cooling_water,10-20,10,Table 3,Selected process-to-cooling-water minimum approach
+process_cooling_air,15-25,15,Table 3,Selected process-to-air-cooling minimum approach
