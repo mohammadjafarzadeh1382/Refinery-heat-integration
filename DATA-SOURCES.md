@@ -42,11 +42,14 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 
 ### Canadian FCC and Kuwait CDU are separate industrial sources; the Azzawiya 2026 CDU and Zawia catalytic reformer are also separate units/plants.
 
+
+
 ### Saudi Aramco / Luberef Yanbu VDU B-1001 (2022)
-- Farooq and Almutairi (2022), “Pinch analysis spots design retrofits to support Aramco unit upgrades,” *Oil & Gas Journal*, 7 February 2022.
-- Article: https://www.ogj.com/refining-processing/article/14233848/pinch-analysis-spots-design-retrofits-to-support-aramco-unit-upgrades
-- Repository: \`datasets/Aramco-Yanbu-VDU-B1001-2022/\`.
-- Actual VDU historian-based stream table is embedded as an image and is not reliably readable from accessible version. Only aggregate values have been archived.
+- Farooq and Almutairi (2022), Part 1, “Low-cost retrofits to improve efficiency at Aramco refinery,” OGJ, 3 January 2022: https://www.ogj.com/refining-processing/article/14223162/low-cost-retrofits-to-improve-efficiency-at-aramco-refinery
+- Part 2, “Pinch analysis spots design retrofits to support Aramco unit upgrades,” OGJ, 7 February 2022: https://www.ogj.com/refining-processing/article/14233848/pinch-analysis-spots-design-retrofits-to-support-aramco-unit-upgrades
+- Repository: `datasets/Aramco-Yanbu-VDU-B1001-2022/`.
+- Part 1 supplies unit context and narrative exchanger-side temperatures; Part 2 supplies aggregate targets, retrofit estimates and embeds Table 1 hot/cold stream data as an image. The accessible image rendition was not reliably legible; the full Table 1 and raw historian series are not archived.
+- The current package contains 23 aggregate metrics, 6 unit-context records and 43 narrative temperature observations. It is not a row-level Pinch/HEN benchmark. A data-access request draft exists at `requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md`; not sent.
 
 ### Preem Lysekil – whole-refinery stream inventory (2013 report)
 - Andersson, E.; Franck, P.-Å.; Åsblad, A.; Berntsson, T. (2013), *Pinch analysis at Preem LYR*, Chalmers University of Technology / CIT Industriell Energi.
