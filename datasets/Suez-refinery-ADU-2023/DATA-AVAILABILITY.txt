@@ -1,0 +1,4 @@
+The paper references supplementary Table S1 as containing process hot/cold stream supply and target temperatures, heat duties, flow rates and specific heat capacities. However, the paper's Data availability statement explicitly reads: "The data that has been used is confidential." No publicly downloadable supplementary file was verified in this acquisition. The 2023 article PDF and visible Tables 3/4 were accessible, and only aggregate/system results have been transcribed. No stream-level process table has been copied, reconstructed or inferred.
+
+Source DOI: 10.1016/j.cscee.2023.100490
+UCL PDF: https://discovery.ucl.ac.uk/id/eprint/10180304/1/1-s2.0-S2666016423001950-main.pdf
