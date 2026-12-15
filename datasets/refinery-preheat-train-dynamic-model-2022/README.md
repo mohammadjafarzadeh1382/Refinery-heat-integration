@@ -35,3 +35,6 @@ https://www.tandfonline.com/doi/full/10.1080/01457632.2021.1963537
 
 ## Citation and licence
 Cite Lozano-Santamaria and Macchietto (2022), DOI 10.1080/01457632.2021.1963537. Licence: CC BY-NC-ND 4.0. Preserve author attribution and the unmodified source. No modified table transcription is redistributed in this folder.
+
+## Additional primary-source measurement documentation
+The repository also archives `1240-DAY-PRIMARY-SOURCE-EVIDENCE.md`, based on Lozano-Santamaria's 2020 Imperial College PhD thesis and the 2022 journal article. It records the source-reported 1,240 daily averages, five flow indicators, seventeen temperature indicators, preprocessing/QC approach, and the limitation that the row-level historian panel is not publicly provided as a download. The thesis PDF is being acquired unchanged under its CC BY-NC-ND 4.0 licence.
