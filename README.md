@@ -137,3 +137,5 @@ There is no blanket licence for all third-party content. Each source retains its
 - [180-row energy-balance audit rerun](datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): complete arithmetic recalculation of the archived audit, including the Case 15 source-provenance correction; not a claim of full fresh PDF re-transcription.
 
 - [180-row energy-balance audit rerun](datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): full arithmetic recalculation with Case 15 and Case 22 CP provenance crosswalks.
+
+- Machine-readable outputs: [180-row audit rerun](datasets/normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [dataset-level summary](datasets/normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv).
