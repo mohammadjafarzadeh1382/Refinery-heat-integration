@@ -12,7 +12,7 @@ I would appreciate guidance on the structure and field coverage of the public, n
 1. The Component 1 non-CBI Access database and its data dictionary/table relationships.
 2. The Component 3 distillation-feed composition spreadsheet and its facility-level versus aggregate fields.
 3. The Component 4 FCC, catalytic reformer, cooling-water and other unit-specific source-test spreadsheets.
-4. The docket documents 0064–0069 in EPA-HQ-OAR-2010-0682 and any index/crosswalk mapping facility ICR IDs to component files.
+4. The docket documents 0064–0069 in EPA-HQ-OAR-2010-0682 and any index/crosswalk mapping facility ICR IDs to component files. I also identified an OMB.report record titled “Component 3 Table 3” (object 23802001; original XLS link: https://omb.report/icr/201102-2060-003/doc/original/23802001.xls), but cannot verify that it is the final five-tab data workbook without inspecting the file.
 5. Whether any **public non-CBI** fields contain process-stream temperatures, mass/volumetric flows, exchanger duties, steam conditions, unit operating modes, or energy/material-balance information.
 6. Whether additional public non-CBI files or explanatory codebooks are available beyond those linked on the EPA page.
 
