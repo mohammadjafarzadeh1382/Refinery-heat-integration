@@ -1,0 +1,10 @@
+The full-text publisher page exposes Table 3 (exchanger/fouling/cleaning specifications) and Table 4 (stream specifications/physical properties), each with an original “Download CSV” control. Those files should be downloaded directly from the publisher as unmodified source files; this repository does not mirror or transcribe them because the article is licensed CC BY-NC-ND 4.0 and adaptations are not permitted.
+
+The paper reports flow rates and stream temperatures as daily averages over 1,240 days, but does not provide the complete row-level time-series file as a public download. Contact the corresponding author to request it and clarify separate redistribution permission.
+
+The article's 37 exchanger / 8 network model comparison includes model-generated data, which are synthetic/model outputs and not plant historian records.
+
+Source: Lozano-Santamaria and Macchietto (2022), Heat Transfer Engineering, 43(15–16), 1349–1364.
+DOI: 10.1080/01457632.2021.1963537
+Publisher: https://www.tandfonline.com/doi/full/10.1080/01457632.2021.1963537
+Licence: CC BY-NC-ND 4.0
