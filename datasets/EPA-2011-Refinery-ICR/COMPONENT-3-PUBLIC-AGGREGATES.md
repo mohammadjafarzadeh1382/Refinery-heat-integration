@@ -25,7 +25,7 @@ EPA states that the facility-average tables summarize non-CBI submissions. The m
 - Do not use HHV, density or API gravity to infer Cp or enthalpy without a separate justified thermodynamic model and composition/basis data.
 
 ## Full public EPA files
-The official landing page lists non-CBI Component 1, Component 2, Component 3 and Component 4 files. It also says facility-submitted raw source files for Components 1–4 are available through Regulations.gov docket documents 0064–0069. Those original Access/Excel/ZIP files have not been mirrored in this repository; URLs and status are kept in `COMPONENT-REGISTER.md` and `../../../literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv`.
+The official landing page lists non-CBI Component 1, Component 2, Component 3 and Component 4 files. It also says facility-submitted raw source files for Components 1–4 are available through Regulations.gov docket documents 0064–0069. Those original Access/Excel/ZIP files have not been mirrored in this repository; URLs and status are kept in `COMPONENT-REGISTER.md` and `../../literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv`.
 
 ## Citation
 Bouchard, A. (2012). *Summary of Distillation Feed Composition Analysis*. U.S. Environmental Protection Agency, EPA-HQ-OAR-2010-0682-0078, 30 March 2012.
