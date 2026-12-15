@@ -27,7 +27,7 @@ The publisher page shows a “Download CSV” control for Table 3. Table 4 is di
 https://www.tandfonline.com/doi/full/10.1080/01457632.2021.1963537
 
 ## Data availability and limitations
-- The two original table CSVs are linked through the publisher page and should be downloaded there in their original, unmodified form.
+- The original Table 3 CSV is linked through the publisher page. Table 4 is displayed as an HTML table; a separate CSV export was not verified. Preserve any obtained source files unchanged under the CC BY-NC-ND 4.0 licence.
 - The 1,240-day row-level measurement time series is not publicly provided as a downloadable file in the article. Request it from the authors and clarify reuse permission before adding it.
 - Do not reconstruct the time series from figures, means or summary statistics.
 - The model-generated operation data used for the 37-exchanger model comparison are synthetic/model outputs and must not be described as plant measurements.
