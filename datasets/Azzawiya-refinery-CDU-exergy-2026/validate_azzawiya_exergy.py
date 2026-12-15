@@ -88,6 +88,11 @@ def validate_streams_and_exergy():
             f"Unexpected Table 4 schema: {table4_header}")
     table4 = {r["exchanger_id"]: r for r in table4_rows}
     require(set(table4) == set(EXPECTED_STREAMS) | {"TOTAL"}, "Table 4 exchanger inventory mismatch")
+    for scenario, expected_rows in EXPECTED_TABLE4.items():
+        field = {"Base": "base_exergy_destruction_MW", "Scenario_1": "scenario_1_MW", "Scenario_2": "scenario_2_MW"}[scenario]
+        for exchanger_id, expected_value in expected_rows.items():
+            close(float(table4[exchanger_id][field]), expected_value, 1e-12,
+                  f"{scenario}/{exchanger_id}: source Table 4 value")
 
     sum_q = 0.0
     sum_ex_cold = 0.0
@@ -147,6 +152,24 @@ def validate_streams_and_exergy():
     close(float(table4["TOTAL"]["base_exergy_destruction_MW"]), 5.154, 1e-12, "Reported Table 4 total")
     require(max_exergy_delta <= 0.002, "Maximum exchanger exergy residual exceeds review band")
 
+    # Verify the archived recalculation CSV agrees with the deterministic computation above.
+    audit_header, audit_rows = read_csv(VALIDATION / "exergy-destruction-recalculation.csv")
+    require(len(audit_rows) == 7, f"Expected six exchanger audit rows plus one total row; found {len(audit_rows)}")
+    audit = {r["exchanger_id"]: r for r in audit_rows}
+    require(set(audit) == set(EXPECTED_STREAMS) | {"TOTAL_CALCULATED"}, "Exergy recalculation CSV inventory mismatch")
+    for hx, q_mw, hot_cp, ex_cold, ex_hot_loss, ex_destroyed, ex_source, delta in reviewed:
+        rec = audit[hx]
+        close(float(rec["heat_duty_MW_derived"]), q_mw, 1e-8, f"{hx}: archived recalculation Q")
+        close(float(rec["hot_CP_kW_K_recalculated"]), hot_cp, 1e-7, f"{hx}: archived recalculation hot CP")
+        close(float(rec["crude_exergy_gain_MW_calculated"]), ex_cold, 1e-7, f"{hx}: archived crude exergy gain")
+        close(float(rec["hot_exergy_loss_MW_calculated"]), ex_hot_loss, 1e-7, f"{hx}: archived hot exergy loss")
+        close(float(rec["exergy_destruction_MW_calculated"]), ex_destroyed, 1e-7, f"{hx}: archived exergy destruction")
+        close(float(rec["exergy_destruction_MW_source_Table4"]), ex_source, 1e-12, f"{hx}: archived Table 4 value")
+        close(float(rec["difference_MW_calculated_minus_source"]), delta, 1e-7, f"{hx}: archived exergy residual")
+    total_audit = audit["TOTAL_CALCULATED"]
+    close(float(total_audit["exergy_destruction_MW_calculated"]), sum_ex_destroyed, 1e-7, "Archived aggregate recalculation")
+    close(float(total_audit["exergy_destruction_MW_source_Table4"]), 5.154, 1e-12, "Archived aggregate Table 4 value")
+
     print("PASS: six exchanger rows; hot/cold temperature directions and provenance labels")
     print(f"PASS: six crude-side duties recomputed; derived total = {sum_q:.5f} MW")
     print("PASS: E-3 and E-4 explicit source duties match recalculated duties at 0.001 MW precision")
@@ -162,6 +185,12 @@ def validate_table4_table5_and_scenario_audit():
     _, perf_rows = read_csv(PROCESSED / "scenario-performance.csv")
     perf = {r["metric"]: r for r in perf_rows}
     require(len(perf_rows) == 6, f"Expected 6 Table 5 metrics; found {len(perf_rows)}")
+    require(set(perf) == set(EXPECTED_TABLE5["Base"]), "Table 5 metric inventory mismatch")
+    for scenario, expected_metrics in EXPECTED_TABLE5.items():
+        field = {"Base": "base", "Scenario_1": "scenario_1", "Scenario_2": "scenario_2"}[scenario]
+        for metric, expected_value in expected_metrics.items():
+            close(float(perf[metric][field]), expected_value, 1e-12,
+                  f"{scenario}/{metric}: source Table 5 value")
 
     scenario_keys = ["Base", "Scenario_1", "Scenario_2"]
     table4_fields = {"Base": "base_exergy_destruction_MW", "Scenario_1": "scenario_1_MW", "Scenario_2": "scenario_2_MW"}
@@ -235,7 +264,18 @@ def validate_comparisons():
     close(float(by_comparison["total_system_destruction_change"]["scenario_2_value"]), -0.833, 1e-12, "S2 total system destruction change")
     close(float(by_comparison["overall_system_exergy_efficiency_change"]["scenario_2_value"]), 0.84, 1e-12, "S2 efficiency point change")
     close(float(by_comparison["base_top_three_exchanger_share"]["base_value"]), 81.82, 0.02, "Base top-three exergy share")
-    print("PASS: source-reported scenario deltas and top-three exchanger contribution calculations")
+    expected = {
+        "HEN_destruction_change": (0.0, -0.167, 0.047),
+        "heater_duty_change": (0.0, 0.0, -1.01),
+        "heater_destruction_change": (0.0, 0.0, -0.854),
+        "total_system_destruction_change": (0.0, -0.160, -0.833),
+        "overall_system_exergy_efficiency_change": (0.0, 0.16, 0.84),
+    }
+    for key, vals in expected.items():
+        row = by_comparison[key]
+        for col, value in zip(("base_value", "scenario_1_value", "scenario_2_value"), vals):
+            close(float(row[col]), value, 1e-12, f"{key}/{col}")
+    print("PASS: all seven archived scenario-comparison rows match the deterministic source calculations")
 
 
 if __name__ == "__main__":
