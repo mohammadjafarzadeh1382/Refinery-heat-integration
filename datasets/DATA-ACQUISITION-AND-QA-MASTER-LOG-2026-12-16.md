@@ -174,3 +174,20 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - CI: run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49675070984 SUCCESS; commit 8058559b9531888c9922c693bdcf06d66879980b; artifact 16941659146.
 - Request 09 for full-precision inputs and Table 5 clarification is DRAFT / NOT SENT.
 - Disposition: ACCEPTED FOR INDUSTRIAL CDU HEN/EXERGY CASE-STUDY COMPARISON WITH DISCLOSED SOURCE RESIDUALS; NOT raw Historian or fouling validation data.
+
+
+## 2026-12-16 — Canadian FCC refinery heat-recovery and Pinch case
+
+- Primary source: Natural Resources Canada / CanmetENERGY, *Energy Recovery at a Fluid Catalytic Cracking (FCC) Unit* (2012), official Government of Canada PDF. The source case is simplified data based on an existing FCC unit, with 35,000 BPD capacity; refinery/operator is not named.
+- Source page images checked for Table 1 (printed p.11), Table 2 utility data, Table 3 DeltaTmin (printed p.14), Table 4 utility targets (printed p.17), Table 5 cross-pinch contributions (printed p.19), and retrofit results (printed pp.20-24).
+- Archived 15 Table 1 rows, five Table 2 utility segments, four Table 3 assumptions, six Table 4 target records including hot/cold totals, 15 Table 5 cross-pinch contributions and three retrofit results.
+- Preserved E1A/E1B split-feed representation from the source mixing correction. No mCp or mass-flow/Cp values were invented.
+- Utility sums recomputed from Table 1: fired heater20.34 vs20.3; steam18.43 vs18.4; air19.99 vs20.0; cooling water27.52 vs27.5; total cold utility65.94 vs65.9 MW.
+- Table 5 rounded row sums: process pinch9.20 vs9.2; steam pinch9.22 vs9.2; air pinch21.36 vs21.3 MW. Table4 cooling-water scope is 21.3MW while displayed endpoints yield21.2MW. All remain explicit REVIEW items.
+- Annual fuel-saving reproduction using 9.2MW, 8,400h/y, 85% efficiency and 5 CAD/GJ gives CAD1,636,517.65/y vs source CAD1,641,000/y. Table2 marginal-cost rate gives CAD1,637,600/y; both deviations are below0.3% and treated as rounding/source review.
+- Selected retrofit Project1 and Project2 totals:5.64+0.91=6.55MW; annual savings CAD934,000+143,000=CAD1,077,000/y. The implementation target remains below the theoretical 9.2MW utility target.
+- Source conflicts E11, E6 and Project2 E1/E2 are retained verbatim in a dedicated machine-readable register.
+- Rights review: Crown copyright, no CC BY/OGL assumed; the CSVs are restructured extractions and adaptation terms are not assumed automatically covered. REQ-11 is DRAFT / NOT SENT.
+- Missing: raw Historian/time-series, stream flow, Cp/mCp, U, area, pressure, composition, fouling/cleaning and ΔP. This is not a raw measured dataset or independent full Pinch validation.
+- Dedicated validator: datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py. Path-triggered workflow: .github/workflows/validate-canadian-fcc.yml. Run/artifact references are recorded after successful CI.
+- Disposition: CLOSED FOR PUBLISHED FCC CASE-STUDY AND CROSS-PINCH REFERENCE; NOT RAW HISTORIAN; NOT FULL INDEPENDENT PINCH REPRODUCTION.
