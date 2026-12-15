@@ -119,3 +119,6 @@ There is no blanket licence for all third-party content. Each source retains its
 
 
 - `datasets/Zawiya-refinery-CDU-2022-Rahouma/`: original 2022 published stream table, source duty audit and row-by-row 2022/2024/2026 data-version reconciliation for the same Zawiya CDU.
+
+
+- `datasets/Kaduna-refinery-VDU-pinch-2021/`: eight published PFD-derived streams from Kaduna Refinery's vacuum distillation unit, with unit-normalized values and source-formula QA.
