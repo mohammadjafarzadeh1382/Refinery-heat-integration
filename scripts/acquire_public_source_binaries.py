@@ -98,6 +98,12 @@ SOURCES = [
      "https://zenodo.org/records/17628963/files/ContinuousDistillationData.zip?download=1",
      "Zenodo 10.5281/zenodo.17628963; CC BY 4.0; laboratory mini-plant, not refinery data",
      "zip"),
+    # Publicly downloadable supplemental industrial process / waste-heat data.
+    # Mendeley Data public file endpoint redirects to the immutable file object.
+    ("EU28-industrial-waste-heat-2020/Dataset_Industrial_Process_and_Waste_Heat.xlsx",
+     "https://api.data.mendeley.com/datasets/gyxjmvzbx8/files/f0125906-8741-472c-87be-d39d749b845c/file_downloaded?version=1",
+     "Marina et al. 2020, Mendeley Data DOI 10.17632/gyxjmvzbx8.1; CC BY 4.0; multi-sector process and waste-heat data, refinery subset is distillation reboiler/condenser aggregates",
+     "zip"),
 ]
 
 def digest(path: Path) -> str:
