@@ -105,3 +105,5 @@ There is no blanket licence for all third-party content. Each source retains its
 - [Latest acquisition update](datasets/ACQUISITION-UPDATE-2026-12-15.md) separates newly committed public extracts from data still requiring external permission or binary transfer.
 
 - [EPA public component and docket crosswalk](datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv) lists the Component 1–4 non-CBI file types and exact public docket document IDs, with a binary-mirror status for each item.
+
+- [Swedish refinery steam-header and unit metadata](datasets/Swedish-refinery-2020/processed/utility-system-conditions.csv) and [process-unit abbreviation legend](datasets/Swedish-refinery-2020/processed/process-unit-abbreviation-legend.csv) add published site/utility context; these do not substitute for the missing 212 stream-level rows.
