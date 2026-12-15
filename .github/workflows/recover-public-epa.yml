@@ -28,6 +28,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p datasets/recovered-public
+          cp /tmp/epa-recovery/manifest.csv datasets/recovered-public/RECOVERY-MANIFEST.csv
           find /tmp/epa-recovery -maxdepth 1 -type f -size -90M -exec cp {} datasets/recovered-public/ \; 2>/dev/null || true
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
