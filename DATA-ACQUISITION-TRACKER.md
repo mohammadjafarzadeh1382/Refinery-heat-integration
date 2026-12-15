@@ -118,3 +118,12 @@ The source writes enthalpy change as CP multiplied by the temperature difference
 - Original binary archive: 22 files / 163,089,034 bytes under `datasets/raw-public-binaries/`, plus the recovered EU28 XLSX (83,341 bytes) under `datasets/recovered-public/`: **23 binaries total**.
 - Still missing: full Preem/CIT workbook, chronological Rijeka 61,170-row series, REF-X 1,240-day raw measurements, Suez detailed stream table, EPA Component 3/4 spreadsheets and large Component 2 Access databases. Swedish 212-row data may share lineage with Preem and remain un-crosswalked.
 - External requests remain drafts. No emails have been sent and no third-party permissions have been received.
+
+
+## Added published refinery case — Canadian FCC (2012), 16 December 2026
+
+Natural Resources Canada / CanmetENERGY, *Energy Recovery at a Fluid Catalytic Cracking (FCC) Unit* (2012) has been reviewed and archived as a published industrial case-study, not as raw Historian data. The dataset folder now contains 15 Table 1 equipment-service rows, Table 2 utility segments, Table 3 selected DeltaTmin values, Table 4 utility targets, Table 5 cross-pinch rows, selected retrofit outcomes, source/availability/licence reviews and deterministic QA files.
+
+Key missing items remain missing: mCp, mass flows, Cp, U/area, pressure/composition, fouling and cleaning records, pressure drop, equipment tags and time-series Historian. The publication does not state per-row measured/test/simulation/design provenance. Do not add these service rows blindly to the canonical stream table or infer missing heat-capacity-flow values.
+
+Source-internal label differences and 0.1 MW scope/rounding residuals are archived in the dataset validation folder. Crown copyright is recorded; no CC BY/OGL licence is assumed. The request to clarify rights for adapted CSV transcriptions is REQ-11, draft/not sent. This addition does not close the outstanding Historian acquisition blockers elsewhere in the project.
