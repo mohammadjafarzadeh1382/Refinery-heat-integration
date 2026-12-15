@@ -98,3 +98,10 @@ A public article by Ali et al. (2026), *Heat-Exchanger Network Design for the At
 The paper explicitly says the case is the same crude-distillation unit studied by Rahouma et al. (2022). It reports a hot-utility target 374.4 kW lower than the earlier value while the cold-utility targets are nearly identical, attributing the difference to stream-data/net-heat-balance differences rather than a different ΔTmin. The 2026 table must therefore be retained as a second published version of the same unit, not counted as another independent refinery.
 
 The Table 1 arithmetic audit passes for all nine rows at printed precision. The article says C-1 and C-2 residuals are 0.006 and 0.008 kW due to rounding of CP. This is an internal source-table check, not independent historian validation. The paper does not provide the raw historian file, exchanger areas, TAC parameter breakdown or row-level measured/estimated flags.
+
+
+## Additional public operating-data stream table — Shiraz refinery (2016)
+
+Khorshidi, Zare and Khademi (2016), *Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery*, was reviewed. The authors describe real operating data and provide seven preheat-section streams (five hot, two cold) in Table I and six existing exchanger records in Table III. The machine-readable source transcription, exchanger schedule and QA/provenance file are archived under `datasets/Shiraz-refinery-distillation-2016/`.
+
+The authors state that temperatures and flow data were extracted from operating data and stream heat duties were calculated. Accordingly, the canonical table marks Q as source-derived, and the audit classifies all seven Q fields as non-independent. The source Table I's `h` unit is preserved as printed because it is ambiguous; Table III overall-U values are kept separately. No historian time series or row-level measurement flags are published.
