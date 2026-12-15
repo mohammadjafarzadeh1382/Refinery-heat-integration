@@ -1,2 +1,31 @@
-The article indicates that Table 1 contains selected VDU hot/cold stream information extracted from plant data. In this acquisition, only the low-resolution image representation of Table 1 was accessible and individual table values could not be reliably read. No stream-level CSV is included. Aggregate numbers in processed/aggregate-results.csv are transcribed from the article narrative and are not substitutes for Table 1.
-Source: https://www.ogj.com/refining-processing/article/14233848/pinch-analysis-spots-design-retrofits-to-support-aramco-unit-upgrades
+# Aramco / Luberef Yanbu VDU B-1001 — data availability
+
+**Reviewed:** 2026-12-16  
+**Sources:** Farooq and Almutairi, Oil & Gas Journal, 3 January 2022 and 7 February 2022.
+
+The two OGJ articles describe one Yanbu VDU study. The published case is based on actual plant historian and simulation information; Part 2 says the historian supplied flow rates, temperatures and pressures across different time intervals and annual average production/processing rates.
+
+## Files present in this repository
+
+- `processed/aggregate-results.csv`: 23 source-reported aggregate, retrofit, steam and economic metrics.
+- `processed/unit-context.csv`: 6 unit-context values from Part 1.
+- `processed/process-temperature-observations.csv`: 43 source-reported temperature observations from Part 1's narrative HEN configuration description.
+- `validate_aramco_yanbu.py`: reproducible checks for the above transcriptions and arithmetic identities.
+
+## Missing source data
+
+Part 2 Table 1 contains selected VDU hot/cold stream data used by the B-1001 pinch analysis. It is embedded in the article as an image. The image rendition available through the accessible article page was not legible enough for reliable reading of all stream identifiers and numbers. No machine-readable copy of Table 1 or raw historian export was located in the materials reviewed.
+
+The following are therefore **not present**:
+- complete Table 1 hot/cold stream IDs and descriptions;
+- stream-by-stream supply/target temperatures from Table 1;
+- stream heat duties and Cp/mCp values;
+- mass/volumetric flow rates, composition and property basis for those streams;
+- underlying historian timestamps and multi-period records;
+- the Aramco simulation model and detailed equipment rating model.
+
+The 43 narrative temperature observations are not Table 1 and do not replace the missing stream-level pinch dataset. No missing value is guessed or reverse-engineered from aggregate targets.
+
+A request for the full-resolution Table 1 or authorized machine-readable extract is drafted at `requests/08_ARAMCO_YANBU_B1001_STREAM_DATA_REQUEST.md`. It is **DRAFT / NOT SENT**.
+
+**Current data status:** aggregate and narrative evidence archived; stream-level Pinch/HEN reconstruction blocked pending authorized source data.
