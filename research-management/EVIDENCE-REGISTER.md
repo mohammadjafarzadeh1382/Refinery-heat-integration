@@ -83,3 +83,18 @@
 | EV-034 | جلوگیری از دوباره‌شماری | datasets/Azzawiya-refinery-CDU-exergy-2026/RELATED-CASE-CROSSWALK.md | ارتباط احتمالی سایت با Zawiya 2022 مشخص؛ همانی asset/واحد تأیید نشده؛ ادغام ممنوع |
 | EV-035 | درخواست شفاف‌سازی منبع | requests/09_AZZAWIYA_CDU_EXERGY_SOURCE_CLARIFICATION.md | پیش‌نویس؛ ارسال نشده |
 
+
+
+## 9. شواهد بسته ممیزی Canadian-FCC-REFINERY-2012
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-036 | منبع اولیه و محدوده مطالعه | datasets/Canadian-FCC-refinery-2012/SOURCE-REVIEW.md؛ گزارش رسمی NRCan/CanmetENERGY (2012) | مطالعه ساده‌شده مبتنی بر واحد FCC موجود؛ نام سایت/اپراتور معلوم نیست |
+| EV-037 | 15 ردیف تجهیزات Table 1 | datasets/Canadian-FCC-refinery-2012/processed/exchanger-services.csv | 15 ردیف source-transcribed؛ چهار process/process، یک hot utility و ده process/utility |
+| EV-038 | Table 2 و Table 3 | processed/utility-data-summary.csv و processed/deltaTmin-assumptions.csv | پنج سگمنت utility و چهار کلاس DeltaTmin |
+| EV-039 | اهداف و cross-pinch | processed/target-summary.csv و processed/cross-pinch-summary.csv | Table 4 اهداف و Table 5 پانزده ردیف contribution |
+| EV-040 | retrofit outcomes | processed/retrofit-projects.csv | دو پروژه منتخب و جمع 6.55 MW / CAD 1.077m/y |
+| EV-041 | بازبینی duty utility | validation/utility-reconciliation.csv و validation/target-scope-audit.csv | بازحساب و ثبت اختلاف‌های گردکردن و 0.1 MW scope |
+| EV-042 | بازبینی cross-pinch و saving | validation/cross-pinch-reconciliation.csv و validation/energy-savings-reproduction.csv | جمع ردیف‌ها و بازتولید اقتصادی؛ residualهای گردکردن محفوظ |
+| EV-043 | ناسازگاری‌های نام‌گذاری منبع | validation/source-label-conflicts.csv | E11، E6 و reference پروژه 2 به‌صورت صریح ثبت شدند |
+| EV-044 | validator و CI | datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py؛ .github/workflows/validate-canadian-fcc.yml | کنترل قطعی تمام CSVها؛ run و artifact پس از اجرا در همین ردیف تکمیل می‌شود |
+| EV-045 | حقوق و دسترسی داده | REUSE-AND-LICENCE-REVIEW.md؛ DATA-AVAILABILITY.txt؛ requests/11_NRCan_Canadian_FCC_adapted_data_permission.md | Crown copyright؛ raw historian موجود نیست؛ request حقوقی DRAFT / NOT SENT |
