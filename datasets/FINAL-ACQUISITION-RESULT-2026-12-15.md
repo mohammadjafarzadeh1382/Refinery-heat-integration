@@ -77,3 +77,16 @@ The next genuine completion milestone is not another transcription: it is receip
 The Nynas Table 5 transcription and its source-table duty-reconciliation screen are committed. The screen explicitly excludes the condensation intervals (5B, 10B and 11B) and stream 8's source-derived CP from independent sensible-heat checks. The EU28 workbook has also been recovered after the earlier HTTP 401 attempt; see the corrected counts above. The Preem/Swedish provenance link has been added to the register and to the request drafts.
 
 The remaining essential operational gaps are unchanged: full Preem/CIT workbook, chronological Rijeka data, REF-X historian measurements, and Suez detailed stream table still require delivery/permission from the relevant authors, CIT or refinery owner. The 2020 Swedish 212-stream publication may share the Preem source; do not treat it as a separate data acquisition until confirmed. The EPA companion spreadsheets are publicly identified by EPA but were not retrieved through the blocked docket attachment endpoints. No email requests were sent.
+
+
+## Addendum: Zawiya CDU 2026 published stream-table version
+
+A second published version of the Zawiya Unit 10 atmospheric-distillation stream set has been added from Ali et al. (2026), Table 1, pages 157–158:
+- 9 rows: 6 hot and 3 cold;
+- temperatures, heat-capacity flow rates and enthalpy-change magnitudes transcribed;
+- all nine source-table CP·|ΔT| checks pass at printed precision;
+- C-1 and C-2 residuals of 0.006 and 0.008 kW match the authors' explanation of CP rounding.
+
+The paper identifies this as the same CDU studied by Rahouma et al. (2022), and reports a 374.4 kW difference in hot-utility target from that earlier version. This has been preserved as a second published data version, not counted as an independent refinery or independent operating campaign. The canonical table is now 199 rows from 17 selected source files. The source folder explicitly identifies the lack of historian data, row-level measurement flags and full exchanger design/economic details.
+
+Repository path: `datasets/Zawiya-refinery-CDU-2026/`.
