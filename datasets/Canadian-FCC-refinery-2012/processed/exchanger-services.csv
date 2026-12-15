@@ -11,6 +11,6 @@ E7,Tank Feed Preheater 2,4.04,Mid Pumparound,254,193,Tank Feed,76,125,process,pr
 E8,Boiler Feed Water Preheater 1,0.80,Mid Pumparound,193,179,Boiler Feed Water,107,154,process,utility,process_to_utility,Table 1
 E9,Mid Pumparound Cooler,5.77,Mid Pumparound,179,77,Cooling Water,27,27,process,utility,process_to_utility,Table 1
 E10,Boiler Feed Water Preheater 2,0.75,Top Pumparound,163,157,Boiler Feed Water,107,150,process,utility,process_to_utility,Table 1
-E11,Top Pumparound Cooler,14.04,Top Pumparound,157,49,Cooling Water,27,27,process,utility,process_to_utility,Table 1
+E11,Mid Pumparound Cooler,14.04,Top Pumparound,157,49,Cooling Water,27,27,process,utility,process_to_utility,Table 1
 E12,Tower Overhead Cooler 1,18.17,Tower Overhead,111,60,Air,43,43,process,utility,process_to_utility,Table 1
 E13,Tower Overhead Cooler 2,5.25,Tower Overhead,60,37,Cooling Water,27,27,process,utility,process_to_utility,Table 1
