@@ -1,0 +1,169 @@
+﻿dataset_id,site,stream_id,source_heat_duty_kW,cp_kW_per_K,supply_C,target_C,recomputed_cp_deltaT_kW,relative_error_percent,audit_status,source_file
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,H1,29721.3,131.51,385.0,159.0,29721.26,0.000135,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,H2,567108.1,1198.96,516.0,43.0,567108.08,4e-06,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,H3,18926.0,378.52,132.0,82.0,18926.0,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,H4,18275.9,589.55,91.0,60.0,18276.05,0.000821,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,H5,32401.6,186.22,217.0,43.0,32402.28,0.002099,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,H6,70296.0,116.0,649.0,43.0,70296.0,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C1,42280.5,119.1,30.0,385.0,42280.5,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C2,71070.6,191.05,99.0,471.0,71070.6,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C3,31744.4,377.91,437.0,521.0,31744.44,0.000126,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C4,54642.5,160.43,78.0,419.0,54706.63,0.117363,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C5,22060.9,1297.7,217.0,234.0,22060.9,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C6,27530.0,2753.0,256.0,266.0,27530.0,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C7,19739.0,197.39,49.0,149.0,19739.0,0.0,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C8,12857.5,123.16,59.0,163.0,12808.64,0.380012,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C9,46646.3,95.98,163.0,649.0,46646.28,4.3e-05,pass,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE23,Bandar Imam Aromatics Plant,C10,4594.3,1997.5,219.0,221.0,3995.0,13.044425,fail,datasets/PINCHCO-Case-23-Bandar-Imam/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,VR1,2786.7,39.81,360.0,290.0,2786.7,0.0,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,VR2,6966.8,39.81,290.0,115.0,6966.75,0.000718,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,LCR,7848.3,234.98,303.6,270.2,7848.332,0.000408,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,SR-Quench,1952.6,24.53,359.6,280.0,1952.588,0.000615,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,HVGO,21231.3,132.2,250.6,90.0,21231.32,9.4e-05,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,LGO,4415.2,31.81,248.8,110.0,4415.228,0.000634,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,HGO,3812.4,24.58,277.0,121.9,3812.358,0.001102,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,MCR,5440.7,115.76,210.0,163.0,5440.72,0.000368,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,Kerosene,3735.7,33.93,170.1,60.0,3735.693,0.000187,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,TCR,10724.6,106.5,140.2,39.5,10724.55,0.000466,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,LVGO,3335.1,47.85,178.6,108.9,3335.145,0.001349,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,Crude 1,20248.0,202.48,30.0,130.0,20248.0,0.0,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+PINCHCO_CASE24,Crude fractionation benchmark,Crude 2,63782.4,289.92,130.0,350.0,63782.4,0.0,pass,datasets/PINCHCO-Case-24-Crude-Fractionation/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",H1,645.003,7.9636,136.0,55.0,645.0516,0.007535,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",H2,2794.29,19.9592,200.0,60.0,2794.288,7.2e-05,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",H3,4670.9,19.4621,300.0,60.0,4670.904,8.6e-05,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",C1,254.906,10.6211,34.0,58.0,254.9064,0.000157,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",C2,805.628,5.518,34.0,180.0,805.628,0.0,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",C3,5909.68,40.7565,200.0,345.0,5909.6925,0.000212,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+ZAWIA_2026,"Zawia Oil Refinery, Libya",C4,1657.28,22.097,20.0,95.0,1657.275,0.000302,pass,datasets/Zawia-refinery-2026/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H1,40770.0,668.3599999999999,101.0,40.0,40769.96,9.8e-05,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H2,94460.0,353.78,349.0,82.0,94459.26,0.000783,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H3,38540.0,464.34,145.0,62.0,38540.22,0.000571,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H4,3880.0,30.55,167.0,40.0,3879.85,0.003866,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H5,13190.0,133.23,320.0,221.0,13189.77,0.001744,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H6,8680.0,35.43,305.0,60.0,8680.35,0.004032,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H7,15470.0,262.2,241.0,182.0,15469.8,0.001293,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,H8,21240.0,128.1,226.0,60.0,21264.6,0.115819,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,C1-HEN1,58600.0,579.21,27.0,128.0,58500.21,0.17029,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,C1-HEN2,75070.0,728.8299999999999,123.0,226.0,75069.49,0.000679,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,C1-HEN3,26940.0,690.77,226.0,265.0,26940.03,0.000111,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+KUWAIT_CDU_2021,Kuwait refinery,C1-Furnace,93060.0,930.6,265.0,365.0,93060.0,0.0,pass,datasets/Kuwait-refinery-CDU-preheat-train-2021/processed/streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-1_hot,16161.750000000002,163.25,177.0,78.0,16161.75,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-1_crude,16161.750000000002,215.49,15.0,90.0,16161.75,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-2_hot,5602.74,75.71,188.0,114.0,5602.54,0.00357,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-2_crude,5602.74,215.49,90.0,116.0,5602.74,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-3_hot,3016.8599999999997,35.49,215.0,130.0,3016.65,0.006961,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-3_crude,3016.8599999999997,215.49,116.0,130.0,3016.86,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-4_hot,7326.660000000001,90.45,265.0,184.0,7326.45,0.002866,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-4_crude,7326.660000000001,215.49,130.0,164.0,7326.66,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-5_hot,2585.88,26.12,277.0,178.0,2585.88,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-5_crude,2585.88,215.49,164.0,176.0,2585.88,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-6_hot,10128.03,76.15,321.0,188.0,10127.95,0.00079,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+AZZAWIYA_CDU_2026,"Azzawiya Oil Refining Company, Libya",E-6_crude,10128.03,215.49,176.0,223.0,10128.03,0.0,pass,datasets/Azzawiya-refinery-CDU-exergy-2026/processed/exchanger-streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H1,6000.0,59.8,180.0,79.6,6003.92,0.065333,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H2,15000.0,114.4,270.0,138.88,15000.128,0.000853,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H3,7500.0,33.8,350.0,128.11,7499.882,0.001573,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H4,22000.0,145.6,380.0,228.9,22000.16,0.000727,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H5,23000.0,657.8,150.0,115.04,22996.688,0.0144,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,H6,38480.0,384.8,290.0,190.0,38480.0,0.0,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PREHEAT_6H1C_LITERATURE,Refinery preheat-train literature case,C1,192400.0,520.0,20.0,390.0,192400.0,0.0,pass,datasets/Crude-preheat-train-6H1C-literature-case/processed/streams.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H1,3991.52,4.9894,840.0,40.0,3991.52,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H2,145.2,4.684,76.0,45.0,145.204,0.002755,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H3,7.72,0.772,50.0,40.0,7.72,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H4,62.799,0.6097,180.0,77.0,62.7991,0.000159,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H5,292.7,292.7,180.0,179.0,292.7,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,H6,137.97,3.066,90.0,45.0,137.97,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C1,329.8,329.8,24.0,25.0,329.8,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C2,24.22,0.5383,25.0,70.0,24.2235,0.014451,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C3,324.25,3.727,35.0,122.0,324.249,0.000308,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C4,493.21,5.4801,90.0,180.0,493.209,0.000203,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,C5,2581.1,2581.1,180.0,181.0,2581.1,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE9_CASTILLO,Castillo nitric-acid benchmark,CW,885.34,44.267,20.0,40.0,885.34,0.0,pass,datasets/PINCHCO-Benchmarks/Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H1,3150.0,30.0,180.0,75.0,3150.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H2,2400.0,15.0,280.0,120.0,2400.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H3,3150.0,30.0,180.0,75.0,3150.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H4,2850.0,30.0,140.0,45.0,2850.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H5,2500.0,25.0,220.0,120.0,2500.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H6,1250.0,10.0,180.0,55.0,1250.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H7,3750.0,30.0,170.0,45.0,3750.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H8,3900.0,30.0,180.0,50.0,3900.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H9,2850.0,15.0,280.0,90.0,2850.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,H10,3600.0,30.0,180.0,60.0,3600.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C1,3800.0,20.0,40.0,230.0,3800.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C2,4900.0,35.0,120.0,260.0,4900.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C3,5250.0,35.0,40.0,190.0,5250.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C4,4200.0,30.0,50.0,190.0,4200.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C5,4000.0,20.0,50.0,250.0,4000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C6,1100.0,10.0,40.0,150.0,1100.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C7,2200.0,20.0,40.0,150.0,2200.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C8,3150.0,35.0,120.0,210.0,3150.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C9,3150.0,35.0,40.0,130.0,3150.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE10_WUXIAO,Wu-Xiao benchmark,C10,1800.0,30.0,60.0,120.0,1800.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-10-Wu-Xiao-20-stream/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H1,28700.0,100.0,327.0,40.0,28700.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H2,9600.0,160.0,220.0,160.0,9600.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H3,9600.0,60.0,220.0,60.0,9600.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,H4,46000.0,400.0,160.0,45.0,46000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C1,20000.0,100.0,100.0,300.0,20000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C2,9030.0,70.0,35.0,164.0,9030.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C3,18550.0,350.0,85.0,138.0,18550.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C4,6600.0,60.0,60.0,170.0,6600.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE15_AROMATICS,9SP Aromatics revisited,C5,32000.0,200.0,140.0,300.0,32000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H1,6252.0,156.3,85.0,45.0,6252.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H2,4000.0,50.0,120.0,40.0,4000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H3,2151.0,23.9,125.0,35.0,2151.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H4,12500.0,1250.0,56.0,46.0,12500.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H5,6000.0,1500.0,90.0,86.0,6000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,H6,7500.0,50.0,225.0,75.0,7500.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C1,7000.5,466.7,40.0,55.0,7000.5,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C2,6000.0,600.0,55.0,65.0,6000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C3,18000.0,180.0,65.0,165.0,18000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE18_AHMAD,Ahmad 10-stream benchmark,C4,13008.0,81.3,10.0,170.0,13008.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-18-Ahmad-10-stream/streams.csv
+PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,H1,1800.0,20.0,150.0,60.0,1800.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv
+PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,H2,2400.0,80.0,90.0,60.0,2400.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv
+PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,H3,1075.0,1075.0,181.0,180.0,1075.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv
+PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,C1,2625.0,25.0,20.0,125.0,2625.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv
+PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,C2,2250.0,30.0,25.0,100.0,2250.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv
+PINCHCO_CASE20_P1,PINCHCO Case 20 Problem 1,C3,400.0,80.0,10.0,15.0,400.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-1/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H1,47000.0,470.0,140.0,40.0,47000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H2,33000.0,825.0,160.0,120.0,33000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H3,7000.0,42.4,210.0,45.0,6996.0,0.057143,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H4,20000.0,100.0,260.0,60.0,20000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H5,25000.0,357.1,280.0,210.0,24997.0,0.012,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H6,9000.0,50.0,350.0,170.0,9000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,H7,30000.0,136.4,380.0,160.0,30008.0,0.026667,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,C1,95000.0,826.1,270.0,385.0,95001.5,0.001579,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,C2,70000.0,500.0,130.0,270.0,70000.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE20_P3,PINCHCO Case 20 Problem 3,C3,40000.0,363.6,20.0,130.0,39996.0,0.01,pass,datasets/PINCHCO-Benchmarks/Case-20-Problem-3/streams.csv
+PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,H1,1800.0,20.0,150.0,60.0,1800.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv
+PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,H2,2400.0,80.0,90.0,60.0,2400.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv
+PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,H3,1075.0,1075.0,181.0,180.0,1075.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv
+PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,C1,2625.0,25.0,20.0,125.0,2625.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv
+PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,C2,2250.0,30.0,25.0,100.0,2250.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv
+PINCHCO_CASE22_GG_ENRICHED,Gundersen-Grossmann 3H3C variant,C3,400.0,80.0,10.0,15.0,400.0,0.0,pass,datasets/PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,H1,713.39,4.431,227.0,66.0,713.391,0.00014,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,H2,707.43,5.319,199.0,66.0,707.427,0.000424,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,H3,350.98,3.162,249.0,138.0,350.982,0.00057,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,H4,176.48,2.634,160.0,93.0,176.478,0.001133,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,C1,492.48,5.184,82.0,177.0,492.48,0.0,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,C2,467.04,4.17,93.0,205.0,467.04,0.0,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,C3,463.36,2.532,38.0,221.0,463.356,0.000863,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,C4,228.6,2.286,60.0,160.0,228.6,0.0,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PINCHCO_CASE25_FARIA,Faria benchmark,C5,193.34,1.824,116.0,222.0,193.344,0.002069,pass,datasets/PINCHCO-Benchmarks/Case-25-Faria-9-stream/streams.csv
+PREEM_HCU_2015,Preem Lysekil refinery,810-1,32155.67,211.68973,76.0,227.9,32155.669987,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-2,64573.64,399.095426,226.5,388.3,64573.639927,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-3,7880.214,400.010863,422.0,402.3,7880.214001,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-4,92382.48,505.374617,422.7,239.9,92382.479988,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-5A,14932.52,246.818512,224.4,163.9,14932.519976,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-5B,23364.35,319.185109,130.0,56.8,23364.349979,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-6,2064.449,12.975795,233.7,74.6,2064.448984,1e-06,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-7,11185.99,253.650567,82.3,38.2,11185.990005,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-8,56529.9,323.953582,193.3,367.8,56529.900059,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-9,27764.28,550.878571,130.5,80.1,27764.279978,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-10,16339.86,422.218605,285.4,246.7,16339.860013,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-11,5277.317,27.414634,230.6,38.1,5277.317045,1e-06,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-12,16808.84,60.989985,318.2,42.6,16808.839866,1e-06,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-13,19033.61,100.706931,350.6,161.6,19033.609959,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-14,2506.53,32.052813,161.6,83.4,2506.529977,1e-06,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-15,5253.278,39.409437,59.9,193.2,5253.277952,1e-06,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-16,13981.58,128.507169,92.5,201.3,13981.579987,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-17,2997.753,1152.981923,230.6,233.2,2997.753,0.0,pass,source_table
+PREEM_HCU_2015,Preem Lysekil refinery,810-18,2960.784,132.770583,297.7,320.0,2960.784001,0.0,pass,source_table

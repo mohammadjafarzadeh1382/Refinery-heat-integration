@@ -1,0 +1,32 @@
+﻿dataset_class,file,sheet,status,details
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,profiled,323 nonempty rows; 9 columns; numeric cells=2569
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,profiled,363 nonempty rows; 9 columns; numeric cells=2889
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,profiled,342 nonempty rows; 9 columns; numeric cells=2728
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,profiled,359 nonempty rows; 9 columns; numeric cells=2864
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,profiled,423 nonempty rows; 9 columns; numeric cells=3366
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,profiled,422 nonempty rows; 9 columns; numeric cells=3368
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,profiled,362 nonempty rows; 9 columns; numeric cells=2888
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,profiled,7127 nonempty rows; 5 columns; numeric cells=7127
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,profiled,100 nonempty rows; 32 columns; numeric cells=2696
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,profiled,83 nonempty rows; 32 columns; numeric cells=2220
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,profiled,303 nonempty rows; 22 columns; numeric cells=3322
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,profiled,241 nonempty rows; 29 columns; numeric cells=991
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,profiled,30 nonempty rows; 10 columns; numeric cells=0
+refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,profiled,168 rows
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,profiled,19010 rows; 1 columns; sample cells retained=38020
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125_ExamplePlot.png,,non_tabular_member,731186 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/Experiment_description_CoBra20241125.pdf,,non_tabular_member,736544 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/protocol_CoBra20241125.pdf,,non_tabular_member,366330 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,profiled,24616 rows; 1 columns; sample cells retained=49232
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217_ExamplePlot.png,,non_tabular_member,720971 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/Experiment_description_CoBra20250217.pdf,,non_tabular_member,903481 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/Protocol_CoBra20250217.pdf,,non_tabular_member,2535369 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,profiled,18368 rows; 1 columns; sample cells retained=36736
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218_ExamplePlot.png,,non_tabular_member,719233 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/Experiment_description_CoBra20250218.pdf,,non_tabular_member,673850 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/Protocol_CoBra20250218.pdf,,non_tabular_member,1086959 bytes; preserved in source ZIP

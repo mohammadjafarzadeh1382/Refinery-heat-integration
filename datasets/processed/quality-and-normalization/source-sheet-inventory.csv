@@ -1,0 +1,20 @@
+﻿dataset_class,source_file,sheet,max_row_reported,max_column_reported,header_row_detected,data_rows_nonempty,columns_detected,numeric_cells,nonempty_cells,missing_cells_in_nonempty_rows,read_status
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,1339,9,1,323,9,2569,2898,9,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,14877,9,1,363,9,2889,3258,9,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,343,9,1,342,9,2728,3077,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,360,9,1,359,9,2864,3230,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,14603,9,1,423,9,3366,3795,12,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,423,9,1,422,9,3368,3797,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,363,9,1,362,9,2888,3257,1,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,23,5,1,17,5,0,38,47,read
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,7130,5,1,7127,5,7127,21381,14254,read
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,103,32,1,100,32,2696,2826,374,read
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,86,32,1,83,32,2220,2333,323,read
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,304,22,1,303,22,3322,4243,2423,read
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,312,29,2,241,29,991,1827,5162,read
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,282,10,2,30,10,0,48,252,read
+refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,169,25,1,168,25,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,19011,1,1,19010,1,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,24617,1,1,24616,1,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,18369,1,1,18368,1,,,,read

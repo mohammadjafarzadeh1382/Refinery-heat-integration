@@ -1,0 +1,46 @@
+# Data profiling, normalization staging and QA report
+
+Generated from the raw files present in this repository.
+
+## Scope and limitations
+
+- Source Excel/CSV values are preserved in a long-form staging table with file, sheet, row and column provenance.
+- Units are recorded only when explicitly stated in column headers; no unit conversion is guessed.
+- DLR ZIP tabular members are profiled; non-tabular members remain preserved in the original ZIP and are logged.
+- Non-refinery heat-pump, CO2 and DLR data remain separate from refinery operating data.
+- The EU28 workbook is industrial waste-heat context, not refinery stream data.
+- This is a reproducible staging normalization, not yet a physically harmonized engineering dataset.
+
+## Source profile
+
+| Dataset class | Sheets/tables | Nonempty rows | Columns |
+|---|---:|---:|---:|
+| fouling_experimental | 10 | 9755 | 78 |
+| heat_exchanger_experimental | 1 | 303 | 22 |
+| heat_pump_experimental | 2 | 183 | 64 |
+| process_dynamic_experimental | 3 | 61994 | 3 |
+| refinery_context | 2 | 271 | 39 |
+| refinery_real | 1 | 168 | 25 |
+
+## Existing refinery stream energy-balance audit
+
+- Rows audited: 168
+- Pass (≤1%): 167
+- Review (1–5%): 0
+- Fail (>5%): 1
+- Not testable: 0
+
+The source-reported duty is never overwritten. Discrepancies are recorded alongside independently recomputed Cp·ΔT values.
+
+## Outputs
+
+- source-sheet-inventory.csv: workbook/sheet/table dimensions and nonempty row counts.
+- column-dictionary.csv: original column names, conservative variable classes and header-based unit hints.
+- normalized-observations-long.csv.gz: gzip-compressed source row/column/value records with provenance.
+- source-qa-log.csv: parsing errors, missing sources and file notes.
+- refinery-stream-energy-balance-audit.csv: independent Cp·ΔT checks.
+- dataset-summary.csv: source-class coverage.
+
+## Remaining engineering work
+
+Before model fitting, manually verify unit systems, timestamps, sensor corrections, outliers, fluid identity and boundary conditions. Do not combine data across different physical systems without explicit conversion and domain labels.

@@ -1,0 +1,204 @@
+﻿dataset_class,source_file,sheet,column_name,variable_class,unit_from_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,DATUM,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 1:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 2:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 3:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 6:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 8:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 9:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 10:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,Kanal 11:  DC I,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,column_1,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,Name,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,ORCID,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,email,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,column_5,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,Datum,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,Čas,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,Pa [219],unclassified,pa
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,column_4,unclassified,not_stated_in_header
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,column_5,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_1,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,Data for: Research on the effect of the refrigerant charge in a variable capacity heat pump (doi: 10.1080/23744731.2024.2312798),heat_duty_or_power,pa
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_3,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_4,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_5,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_6,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_7,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_8,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_9,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_10,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_11,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_12,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_13,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_14,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_15,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_16,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_17,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_18,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_19,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_20,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_21,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_22,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_23,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_24,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_25,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_26,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_27,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_28,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_29,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_30,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_31,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,column_32,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_1,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,Data for: Research on the effect of the refrigerant charge in a variable capacity heat pump (doi: 10.1080/23744731.2024.2312798),heat_duty_or_power,pa
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_3,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_4,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_5,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_6,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_7,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_8,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_9,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_10,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_11,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_12,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_13,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_14,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_15,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_16,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_17,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_18,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_19,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_20,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_21,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_22,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_23,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_24,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_25,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_26,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_27,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_28,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_29,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_30,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_31,unclassified,not_stated_in_header
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,column_32,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,No.,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,HX no.,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,Mode,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,pass type,unclassified,pa
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,CO2 inlet temperature,temperature,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,CO2 inlet pressure,pressure,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,CO2 outlet temperature,temperature,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,CO2 outlet pressure,pressure,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,CO2 mass flow rate,mass_flow,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,water inlet temperature,temperature,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,water inlet pressure,pressure,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,water outlet temperature,temperature,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,water outlet pressure,pressure,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,water mass flow rate,mass_flow,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_15,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_16,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_17,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_18,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_19,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_20,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_21,unclassified,not_stated_in_header
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,column_22,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,Industrial process and waste heat data,heat_duty_or_power,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_10,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_11,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_12,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_13,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_14,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_15,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_16,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_17,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_18,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_19,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_20,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_21,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_22,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_23,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_24,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_25,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_26,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_27,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_28,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,column_29,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_1,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,Industrial process and waste heat data,heat_duty_or_power,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_3,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_4,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_5,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_6,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_7,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_8,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_9,unclassified,not_stated_in_header
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,column_10,unclassified,not_stated_in_header
