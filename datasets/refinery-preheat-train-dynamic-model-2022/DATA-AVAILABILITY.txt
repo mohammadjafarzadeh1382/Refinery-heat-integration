@@ -1,4 +1,4 @@
-The full-text publisher page exposes Table 3 (exchanger/fouling/cleaning specifications) and Table 4 (stream specifications/physical properties), each with an original “Download CSV” control. Those files should be downloaded directly from the publisher as unmodified source files; this repository does not mirror or transcribe them because the article is licensed CC BY-NC-ND 4.0 and adaptations are not permitted.
+The retrieved full-text publisher page exposes a “Download CSV” control for Table 3 (exchanger/fouling/cleaning specifications). Table 4 (stream specifications/physical properties) is shown with a “Display Table” control; a separate CSV download control for Table 4 was not verified. This repository does not mirror or transcribe either table because the article is licensed CC BY-NC-ND 4.0 and adaptations are not permitted.
 
 The paper reports flow rates and stream temperatures as daily averages over 1,240 days, but does not provide the complete row-level time-series file as a public download. Contact the corresponding author to request it and clarify separate redistribution permission.
 
