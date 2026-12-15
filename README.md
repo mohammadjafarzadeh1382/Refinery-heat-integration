@@ -92,3 +92,5 @@ There is no blanket licence for all third-party content. Each source retains its
 ## Current acquisition status (15 December 2026)
 - [Verified eight-item acquisition status](datasets/ACQUISITION-STATUS-2026-12-15.md) separates archived data from author-access blockers and binaries that could not be mirrored.
 - [EPA Component 3 public extraction notes](datasets/EPA-2011-Refinery-ICR/COMPONENT-3-EXTRACTION-NOTES.md) and [selected nine-record feed chemistry CSV](datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv) contain a traceable partial transcription of official non-CBI published tables; this is not the complete ICR workbook.
+
+- [Primary source binary download index](literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv) lists verified public source URLs, size/licence notes and whether each original binary is actually mirrored.
