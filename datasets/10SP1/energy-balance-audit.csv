@@ -1,0 +1,2 @@
+audit_id,calculation,hot_total_kW,cold_process_total_kW,cold_utility_kW,cold_side_including_utility_kW,residual_kW,relative_residual_percent,status
+10SP1-EB-01,Sum published duties and compare process hot load with cold process plus cooling utility,8028.36,6149.40,1878.96,8028.36,0.00,0.000000,PASS_ARITHMETIC_CLOSURE
