@@ -205,7 +205,7 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] YANBU-D07 تفکیک ΔTmin پایه 34، optimum اقتصادی 25 و retrofit انتخابی 22°C و کنترل اختلاف utility targetها.
 - [x] YANBU-D08 کنترل جمع MP/LP steam heat برابر 4.6 Gcal/h و جلوگیری از دوباره‌شماری fuel savings.
 - [x] YANBU-D09 ثبت missing Table 1، محدودیت licence و آماده‌سازی request draft با وضعیت NOT SENT.
-- [x] YANBU-D10 ایجاد validator استاندارد و CI اختصاصی برای داده‌های موجود؛ نتیجه run در EV-024 نهایی می‌شود.
+- [x] YANBU-D10 ایجاد validator استاندارد و CI اختصاصی؛ run 49673709574 موفق و artifact 16941403500 ذخیره شد.
 - [x] YANBU-D11 ثبت disposition محدود: قابل استفاده در industrial case-study aggregate context، غیرقابل استفاده به‌عنوان stream-level HEN benchmark.
   
 **Gate دیتاست Aramco Yanbu: CLOSED FOR AGGREGATE CASE-STUDY USE.** جدول کامل جریان‌های Table 1 و historian در دسترس نیستند؛ این بخش علمی/داده‌ای blocked می‌ماند و نباید با داده تخمینی پر شود. این محدودیت با گزارش و درخواست خارجی ثبت شده و مانع شروع ممیزی پوشه الفبایی بعدی نیست.
