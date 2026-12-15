@@ -1,0 +1,20 @@
+metric,value,unit,source
+plant_location,"Suez region, north of Egypt",,Abstract
+operating_capacity,">5000",tonnes_crude_per_day,Section 3
+operational_modes,2,count,Section 3
+mode_1_hot_utility_base,23.94,MW,Section 3.1
+mode_1_water_coolers,3.5081,MW,Section 3.1
+mode_1_air_coolers,22.586,MW,Section 3.1
+mode_1_cold_utility_total,26.09,MW,Section 3.1
+mode_1_crude_temperature_before_fired_heater,253,degC,Section 3.1
+mode_1_heat_exchanger_units,11,count,Section 3.1
+mode_1_hot_utility_target,20.71,MW,Table 3 and Section 3.1
+mode_1_cold_utility_target,22.86,MW,Section 3.1
+mode_1_hot_pinch_temperature,257,degC,Conclusion
+mode_1_cold_pinch_temperature,232,degC,Conclusion
+mode_2_hot_utility_base,28.24,MW,Table 4
+mode_2_cold_utility_base,30.3941,MW,Table 4
+mode_2_hot_utility_target,22.2,MW,Section 3.2 and Conclusion
+mode_2_cold_utility_target,24.35,MW,Section 3.2 and Conclusion
+mode_2_hot_pinch_temperature,195,degC,Conclusion
+mode_2_cold_pinch_temperature,170,degC,Conclusion
