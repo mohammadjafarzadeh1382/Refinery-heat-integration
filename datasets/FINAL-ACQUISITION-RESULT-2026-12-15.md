@@ -30,7 +30,7 @@ The binary inventory and exact hashes are in `datasets/raw-public-binaries/ACQUI
 | Imperial 2020 REF-X PhD thesis PDF | HTTP 522 | Repository/CDN transfer failed. The published measurement-scope evidence is documented separately, but the thesis PDF itself is not archived. |
 | EU28 industrial process/waste-heat XLSX (Mendeley) | HTTP 401 | The public dataset page confirms the 81.4 KB XLSX and CC BY 4.0 licence, but the API download endpoint used by the runner requires OAuth authorization. The XLSX is **not** in GitHub; only the previously committed preview transcription remains. |
 
-The EU28 workbook is a multi-sector heat-pump/waste-heat dataset. Its refinery data are based on distillation reboiler/condenser heat aggregates, not complete hot/cold process-stream records. The dataset metadata and download failure are recorded; no substitute or fabricated workbook was added.
+The EU28 workbook is a multi-sector industrial process/waste-heat dataset. Its refinery subset is based on distillation reboiler/condenser heat aggregates, not complete hot/cold process-stream records. Original XLSX bytes are now archived with the publisher-reported SHA-256.
 
 ## Important EPA source files still missing
 
@@ -55,9 +55,25 @@ Draft requests are stored in `requests/`, but **no emails have been sent and no 
 
 The repository already contains the normalized stream table, source crosswalks, property-coverage matrix, independent stream energy-balance audit, data dictionaries, EPA aggregate transcriptions and validation scripts. These are useful research inputs, but they do not fill the missing historian rows or confidential full stream tables. Derived heat-capacity-flow values remain labelled as derived; reported measurements and estimates are not silently mixed.
 
+## Additional source now archived: Nynas refinery stream transcription
+
+Gunnarsson and Magnusson (2011), Chalmers University of Technology, *Pinch analysis of Nynas refinery — an energy efficiency study*, Table 5, printed page 22, has been transcribed into `datasets/Nynas-refinery-2011/`. The folder contains 22 published distillation-section stream rows (15 hot, 7 cold) and a separate derived `mCpΔT` duty-reconciliation CSV. Source values are preserved. The QA file flags a Cold/temperature-direction conflict in stream 9 and >5% relative duty differences in rows 10C, 11A, 11B and 11C. This is a published table transcription, not a raw historian export or a full-refinery workbook; reuse rights for the thesis table must be checked before redistribution.
+
+## Preem / Swedish source relationship
+
+The 2020 Swedish 212-stream paper cites the 2013 Preem LYR report as reference 44. The source lineage may be shared. Until a stream-ID, unit and date crosswalk is obtained, the 2020 and 2013 descriptions are not counted as two independent refinery datasets. The CIT/Preem full workbook is the first-priority request; a separate 212-row request is now focused on provenance clarification.
+
 ## Completion decision
 
-**Public, permitted binary archiving: substantially completed and verified (22 files).**  
+**Public binary archiving: 23 original binary objects verified (22 under `raw-public-binaries`, plus EU28 XLSX under `recovered-public`).**  
+**Public refinery stream sources: Nynas 22-row table transcription added, in addition to prior cases.**  
 **Overall primary refinery-data collection: not complete.**
 
 The next genuine completion milestone is not another transcription: it is receipt of the Preem, Rijeka, Swedish and REF-X source files from their data owners/authors, plus an approved non-confidential Suez extract if obtainable. Once delivered, each file can be preserved with its original metadata, licence, hash and quality flags and then integrated into the normalized tables.
+
+
+## Latest acquisition addendum — 15 December 2026
+
+The Nynas Table 5 transcription and its independent duty-reconciliation screen are committed. The EU28 workbook has also been recovered after the earlier HTTP 401 attempt; see the corrected counts above. The Preem/Swedish provenance link has been added to the register and to the request drafts.
+
+The remaining essential operational gaps are unchanged: full Preem/CIT workbook, chronological Rijeka data, REF-X historian measurements, and Suez detailed stream table still require delivery/permission from the relevant authors, CIT or refinery owner. The 2020 Swedish 212-stream publication may share the Preem source; do not treat it as a separate data acquisition until confirmed. The EPA companion spreadsheets are publicly identified by EPA but were not retrieved through the blocked docket attachment endpoints. No email requests were sent.
