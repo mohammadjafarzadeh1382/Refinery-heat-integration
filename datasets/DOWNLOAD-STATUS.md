@@ -118,3 +118,6 @@ Do not synthesize missing raw records from summary statistics, graphs or incompl
 - A structure/count/grouping validator was added for EPA Component 3 CSVs.
 
 These deposits improve public-source coverage but **do not close** the outstanding acquisition items. The 61,170-row Rijeka historian data, 1,240-day refinery series, full Preem workbook, Swedish 212-stream table and Suez detailed stream table remain unavailable without author/owner approval. Original primary binary files remain unmirrored.
+
+## EPA public-file docket IDs
+The exact docket ID crosswalk for the linked Component 1–4 artifacts is maintained at `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`. It provides a retrieval route for public non-CBI artifacts; it does not imply the original binaries were downloaded. The Component 4 list includes FCC 0086, Delayed Coker 0085, Catalytic Reformer 0084, Hydrogen Plant 0079, Sulfur Recovery 0080, Cooling Water 0083, Fuel Gas 0081 and Wastewater 0082.
