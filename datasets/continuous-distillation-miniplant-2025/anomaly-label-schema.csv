@@ -1,0 +1,10 @@
+label_family,label_name,allowed_values,meaning,interpretation_boundary
+common,hard_fault,0|1,Severe anomaly presence from cause onset through end of effect,Binary class label
+common,soft_fault,0|1,Mild or transient anomaly presence,Binary class label
+common,hard_and_soft,0|1,Process-related anomaly presence including severe or transient faults,Binary class label
+common,controller_fault,0|1,Anomaly related to controller behavior rather than process itself,Binary class label
+common,all,0|1,Any anomaly over complete cause-to-effect interval,Binary class label
+advanced,hard_fault,0|1|2|3,Phase of a severe anomaly,0 normal; 1 cause induced/not yet visible; 2 visible in process data; 3 recovery after cause removal while effects persist
+advanced,soft_fault,0|1|2|3,Phase of a mild or transient anomaly,0 normal; 1 cause induced/not yet visible; 2 visible in process data; 3 recovery after cause removal while effects persist
+advanced,controller_fault,0|1|2|3,Phase of an anomaly related to controller behavior,0 normal; 1 cause induced/not yet visible; 2 visible in process data; 3 recovery after cause removal while effects persist
+natural_anomaly,scenario-specific,0|1,Naturally occurring anomaly labeling,Binary labels; the paper distinguishes this from manually induced labels
