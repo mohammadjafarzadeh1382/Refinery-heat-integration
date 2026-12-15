@@ -21,6 +21,7 @@ from typing import Dict, Iterable, List
 DIRECT_CP_BASIS = {
     "reported_in_source_table",
     "reported_in_source_figure",
+    "reported_in_source_table_crosswalked",
 }
 DIRECT_DUTY_BASIS = {
     "source_table",
