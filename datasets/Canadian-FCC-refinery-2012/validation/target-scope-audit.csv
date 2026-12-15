@@ -5,3 +5,4 @@ Air Cooling,20.0,32.0,-12.0,-12,0,PASS
 Cooling Water,27.5,6.3,21.3,21.2,0.1,REVIEW - source scope differs from displayed endpoints by 0.1 MW
 Total hot demand,20.3,11.1,9.2,9.2,0,PASS
 Total cold demand,65.9,56.7,9.2,9.2,,REVIEW - sum of individual cold utility source scopes is 9.3 MW due to cooling-water rounding difference
+Sum of individual cold utility scopes,,,9.2,9.3,-0.1,REVIEW - Steam (0.0) + Air (-12.0) + Cooling Water (21.3) = 9.3 vs aggregate cold scope 9.2 MW
