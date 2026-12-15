@@ -2,62 +2,56 @@
 
 Updated 15 December 2026.
 
-## Successfully archived structured files
+## Successfully committed to GitHub
 
-### PINCHCO
-- Additional Case 6 (MAGNETS, 5H+1C) and Case 7 (Ciric–Floudas, 3H+3C) now have structured stream and utility files. Case 6 has a source-unit inconsistency (MW labels in Table 6.1 vs kW-scale narrative/figures), explicitly flagged in its README.
-- Case 8 is archived as three versions of the same four process streams; Case 9 Castillo has 6 hot and 5 cold streams; Case 10 Wu–Xiao has 10 hot and 10 cold streams.
-- Original Case 23 – Bandar Imam: 16 process streams plus utilities and preliminary energy-balance check.
-- Original Case 24 – Crude Fractionation: 13 process streams plus utilities and preliminary energy-balance check.
-- Additional Cases 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20 Problems 1 and 3, 21, 22 Examples 1 and 2, 25, 26 Examples 1 and 2: 173 process-stream rows across 20 case directories, counting Case 8 once despite its three parameter variants. Utilities/economic tables are included where reported.
-- Case 8 is the same underlying 2H/2C stream system as Case 21, with different utility/cost and optimization variants; count the repeated streams only once for deduplicated analysis. Case 13 mid-size is a scale variant related to Case 19 small. Case 15 and 16 revisit established literature benchmarks. Case 27 repeats Case 14. These are not independent industrial plants.
-- Central guide: `datasets/PINCHCO-Benchmarks/README.md`.
-- Original PDF binaries have not been mirrored. Source links and table/page provenance are documented in the central README.
+### A. Refinery / petrochemical stream and equipment data
+- **PINCHCO Case 23 – Bandar Imam:** 6 hot + 10 cold process streams, utility inputs and preliminary balance report. C10 remains unresolved (~13.044% relative mismatch).
+- **PINCHCO Case 24 – Crude Fractionation:** 11 hot + 2 cold process streams, utilities and balance report. Rounded sensible-heat balances are consistent.
+- **Zawia 2026 – catalytic naphtha reforming:** 3 hot + 4 cold streams with reported CP values, heat duties, pinch targets, area and cost results. Seven balances independently checked (max relative difference 0.00753%). CC BY-NC 4.0.
+- **Kuwait CDU preheat train 2021:** 8 hot streams, four serial crude-feed temperature segments, 19 existing exchanger records, energy targets and retrofit economics. Derived crude CP and segment definitions are explicitly labelled. CC BY 4.0.
+- **Canadian FCC 2012:** 15 equipment/service rows, utility targets, furnace efficiency, on-stream hours and energy prices. Process-to-process and process-to-utility services remain distinct. Non-commercial reproduction conditions documented.
+- **Azzawiya CDU 2026:** six exchanger matches, hot/crude temperature intervals, crude CP, base/S1/S2 exergy destruction and system-level performance. Per-match duties and individual hot-side CP values are derived from published rounded data and labelled derived. CC BY 4.0.
+- **Classic 6H1C preheat train:** CP, temperatures, exchanger duties and areas, utility prices, temperature segments and balance check. Source paper states it is adopted from earlier literature; not counted as a new independent plant.
+- **Swedish refinery 2020:** site totals and Table 1 energy-target scenarios committed. Paper reports 212 streams (122 hot/90 cold); detailed stream rows are not supplied as a machine-readable file.
+- **2020 fouling/cleaning industrial case:** nine exchanger sections with geometry and deposition/removal parameters, cleaning times/costs and economics.
+- **2025 refinery fouling study:** published summary statistics for six process variables based on 61,170 observations each, crude properties and exchanger geometry. Raw time series not included.
 
-### OpenHENS
-- 18 CSV benchmark case files archived unchanged.
-- Original `Pinch Practice Problem.xlsx` archived.
-- Case manifest, README, source citation and MIT license file included.
-- 213 process-stream records by source-file parsing (123 hot, 90 cold); these are benchmark records, not 213 independent plants.
+### B. Academic benchmark data
+- PINCHCO Cases 6–10, 13–22, 25 and 26: 20 additional case folders and 173 process-stream rows (counting Case 8 once despite three stream-table variants). The original Case 23/24 directories add 29 rows.
+- PINCHCO small HEN examples: ten distinct 2H/2C systems with 40 stream records. Duplicate/related examples are described in the folder README.
+- PINCHCO literature problem examples: multiple stream cases including Björk–Westerlund, Barbaro, Ziyatdinov, Ciric–Floudas and an enriched Castillo nitric-acid case. Some mCp values are reported; others are derived and marked.
+- OpenHENS: 18 CSV cases and one XLSX practice workbook; 213 stream records (123 hot, 90 cold).
+- Imperial minimum-matches: 51 MUC input files, 54 derived MNM instances and 18 GAMS source files. Synthetic/random instances and derivative files are identified separately.
 
-### Imperial minimum-match benchmark archive
-- 51 minimum-utility-cost input `.dat` files.
-- 54 derived minimum-number-of-matches `.dat` files.
-- 18 GAMS model source files.
-- Upstream README, Apache 2.0 license, references for the Furman–Sahinidis cases, and upstream revision metadata included.
-- Random Grossmann cases are synthetic benchmark instances; matching files are derived representations.
+### C. Industrial engineering summaries and wider energy context
+- EU28 Mendeley: sector aggregate data from public preview only; original XLSX not transferred.
+- IndustryHeat-EU 2026: metadata only; ZIP binary not transferred.
+- OIL-019 synthetic refinery sample: metadata only; files not transferred; publisher identifies it as synthetic and discloses major limitations.
+- Swedish refinery detailed 212-stream source table: not obtained.
+- Zawia/Aramco/OPSU additional article tables with inaccessible images or request-only data: metadata/provenance may be recorded, but no unseen numeric values are invented.
 
-### Additional industrial process case notes
-- PINCHCO Case 11: industrial carpet-manufacturing retrofit; only qualitative process/temperature diagrams are available, no complete numerical stream table.
-- PINCHCO Case 12: industrial distillation case comparing heat integration, CHP, vapor recompression/heat pump and distillation sequencing; no complete process-stream CSV available.
+## Validation / data-quality flags
+- Case 23 C10: ~13.044% preliminary energy-balance mismatch. Preserve source value; do not treat as validated.
+- Case 24: stream duties agree with rounded mCp·ΔT.
+- PINCHCO benchmark transcriptions: validation table is `datasets/PINCHCO-Benchmarks/validation/energy-balance-summary.csv`. Some source tables omit mCp, and isothermal/phase-change streams are excluded from sensible-heat checks.
+- Case 6 MAGNETS: source Table 6.1 labels heat and U*f in MW-based units, while the narrative/results are kW-scale; unresolved source-unit conflict.
+- Case 15: the original heat column unit header appears inconsistent with reported mCp; review against primary source.
+- Case 25: utility costs are exceptionally high and their origin is stated as unclear in the source.
+- Case 26 Example 1: phase-change streams are not checked with sensible mCp·ΔT.
+- Case 9 Castillo nitric-acid: corrected BFW duty for C4 is 493.21 kW in the enriched source transcription; H4/H5/C4/C5 include utility-related services and must not be blindly treated as process streams.
+- Azzawiya 2026 exergy case: hot-side CP and individual Q values are derived from Table 1 temperature intervals and the reported crude CP; source assumptions include constant CP, negligible heat loss and pressure drop.
+- Kuwait refinery: crude-feed stages are sequential intervals along one physical feed, not independent crude streams.
+- Canadian FCC: equipment table includes process-to-utility and utility-to-process rows; maintain classifications.
 
-### Industrial fouling engineering data
-- 2020 refinery preheat train: nine exchanger-section rows of geometry/fouling/cleaning data and five economic/furnace parameters, transcribed from Appendices A2/A3.
-- 2025 refinery fouling paper: six process-variable summary rows (61,170 observations each), crude properties and exchanger geometry.
-
-### Sector-level context datasets
-- EU28 Mendeley 2020: aggregate sector totals transcribed from the public file preview.
-- IndustryHeat-EU 2026: metadata and source description archived; original ZIP is not stored.
-
-## Validation warnings / limitations
-- Case 24 stream heat duties agree with mCp·|ΔT| to the precision expected from rounded source values.
-- Case 23 has discrepancies in C4 (~0.117%), C8 (~0.380%) and especially C10 (~13.044%). The source values are preserved as transcribed; C10 must not be treated as validated until the discrepancy is explained.
-- Case 25 utility costs are unusually high; the source itself says the origin is unknown. Do not use these as ordinary economic assumptions without sensitivity analysis.
-- Case 18 utility duties are not explicitly listed in Table 18.1.
-- Case 26 Example 1 includes condensing/evaporating isothermal process streams; do not calculate sensible-heat mCp from zero temperature change.
-- Case 15 table heat-unit header appears inconsistent with the heat-duty magnitudes and mCp values. The recorded values are retained in kW based on dimensional consistency; review against the source before numerical use.
-- Case 14 and Case 27 describe the same multiple-utility benchmark and are not independent.
-- PINCHCO source documents are publicly accessible, but their tabulated data are not assigned an explicit blanket open-data license on the download page. Verify reuse rights before redistributing beyond research use.
-
-## Raw binaries / row-level records not yet stored
-- PINCHCO Case 23 and Case 24 source PDFs.
-- Other PINCHCO individual PDF source files.
-- EU28 Mendeley 2020 workbook: `Dataset_Industrial_Process_and_Waste_Heat.xlsx`, 81.4 kB, CC BY 4.0; binary transfer endpoint inaccessible in this session. Only aggregate preview values are stored.
-- IndustryHeat-EU 2026 ZIP: `industry_heat_eu_v1.2.0.zip`, 79.5 kB, CC BY 4.0; Zenodo record metadata accessible but ZIP transfer endpoint inaccessible.
-- Swedish refinery complete 212-row machine-readable table: not verified.
-- 2020 refinery preheat train 1,240-day row-level operating series: shown in paper figures, but downloadable CSV not found.
-- 2025 refinery fouling 61,170-row series: paper says available on request from corresponding authors.
-- CDU preheat-train reconciliation raw measurements: availability not verified.
+## Missing source binaries / data that were not downloaded
+- PINCHCO Case 23/24 PDFs and other PINCHCO PDFs: public links documented, source binary not mirrored.
+- EU28 Mendeley 2020 workbook: `Dataset_Industrial_Process_and_Waste_Heat.xlsx`, 81.4 kB, CC BY 4.0; public file preview read, binary transfer unavailable.
+- IndustryHeat-EU 2026 ZIP: `industry_heat_eu_v1.2.0.zip`, 79.5 kB, CC BY 4.0; metadata only.
+- Swedish refinery 212-row table: paper says 212 streams, no verified public machine-readable table.
+- 2020 refinery fouling 1,240-day row-level measurement series: described/figured, not published as downloadable rows.
+- 2025 fouling study 61,170-row time series: authors provide on request.
+- 2026 OPSU field oil preparation/stabilization case: Table 1 is embedded as an image; data availability statement says data available upon request. Only metadata and published aggregate targets should be used until image data is obtained.
+- Aramco/Luberef Yanbu VDU B-1001 Table 1: source confirms real historian-based hot/cold stream extraction, but the table is a low-resolution image that could not be reliably transcribed in this session. The source's aggregate utility targets are documented in the source register.
 
 ## No-fabrication rule
-Do not fill unavailable raw time series by generating values from summary statistics or graph images. Mark any later synthetic uncertainty/fouling scenarios clearly as synthetic and keep them separate from measured or published source data.
+Do not synthesize missing raw records from summary statistics, graphs or incomplete figures. Future stochastic fouling/operating scenarios must be labelled synthetic and placed in a separate `scenarios/` or `synthetic/` folder.
