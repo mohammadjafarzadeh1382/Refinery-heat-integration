@@ -127,3 +127,5 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows and documents the Case 15 provenance correction; fresh PDF re-transcription of every source group remains incomplete.
 
 - [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows, with Case 15 and Case 22 CP cross-source provenance explicitly documented.
+
+- [Recalculated 180-row audit CSV](normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv) provide the machine-readable rerun outputs.
