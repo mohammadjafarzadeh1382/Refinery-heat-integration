@@ -29,5 +29,6 @@ jobs:
           git add datasets/normalized/data-quality-flags.csv
           if ! git diff --cached --quiet; then
             git commit -m "Add non-destructive canonical data quality screening"
+            git pull --rebase origin main
             git push
           fi
