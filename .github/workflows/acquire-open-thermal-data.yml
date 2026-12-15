@@ -37,5 +37,6 @@ jobs:
             echo "No dataset changes to commit."
           else
             git commit -m "Add open thermal datasets published 2022 and later"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
