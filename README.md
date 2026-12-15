@@ -112,3 +112,7 @@ There is no blanket licence for all third-party content. Each source retains its
 - [Original public source binaries](datasets/raw-public-binaries/README.md) are stored without modification; their SHA-256 manifest is committed alongside the files when the acquisition workflow completes.
 
 - [2022 REF-X published thermophysical-property coverage and limits](datasets/refinery-preheat-train-dynamic-model-2022/THERMOPHYSICAL-PROPERTY-AVAILABILITY.md) records the five-fluid Table 4 fields and clearly distinguishes them from unavailable pressure, composition and enthalpy values.
+
+
+## Final data-acquisition result
+- [Final verified acquisition result — 15 December 2026](datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md): verified binary archive inventory, failed transfers and remaining author/refinery-owner access requirements.
