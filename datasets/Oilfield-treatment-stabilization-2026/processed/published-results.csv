@@ -1,0 +1,7 @@
+metric,value,unit,source
+reduction_in_heat_energy_flow_through_pinch,96.4,percent,Abstract
+increase_in_furnace_inlet_temperature,26.4,degC,Abstract
+reduction_in_specific_hot_utility_consumption,15.1,percent,Abstract
+reduction_in_specific_cold_utility_consumption,19.6,percent,Abstract
+maximum_payback_period,9,months,Abstract
+annual_oil_preparation_capacity,4,million_tonnes_per_year,Article
