@@ -116,3 +116,6 @@ There is no blanket licence for all third-party content. Each source retains its
 
 
 - `datasets/Shiraz-refinery-distillation-2016/`: seven published operating-data streams from Shiraz Oil Refinery's distillation preheat section and a six-exchanger schedule from the 2016 source paper.
+
+
+- `datasets/Zawiya-refinery-CDU-2022-Rahouma/`: original 2022 published stream table, source duty audit and row-by-row 2022/2024/2026 data-version reconciliation for the same Zawiya CDU.
