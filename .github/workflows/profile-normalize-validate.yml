@@ -1,5 +1,9 @@
 name: Profile normalize and validate datasets
 
+concurrency:
+  group: refinery-profile-normalize-validate
+  cancel-in-progress: true
+
 on:
   workflow_dispatch:
   push:
