@@ -44,3 +44,11 @@ Drafts exist for Preem LYR, Rijeka, the 1,240-day fouling series, EPA field cros
 
 ## Normalized HCU integration status
 The 19 HCU stream records from the 2015 appendix transcription have also been appended to datasets/normalized/core-streams-canonical-v1.csv. The canonical table now contains 168 stream/segment records from 15 selected source files. HCU heat-capacity flow values are explicitly derived from the published Q and endpoint temperatures; they are not treated as independently measured CP data.
+
+
+## Consolidated acquisition review — 15 December 2026
+The eight priority workstreams were rechecked. The current master table is datasets/ACQUISITION-STATUS-2026-12-15.md. The source-property completeness matrix is datasets/normalized/THERMOPHYSICAL-PROPERTY-COVERAGE-MATRIX.csv, and original source URLs plus binary-mirror status are in literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv.
+
+A public EPA Component 3 extract has now been added: datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv. It contains nine source-paired non-CBI facility-average records from the public 2012 EPA memorandum, with the detection-limit flags preserved. It is an intentionally selected partial extract, not the full Component 3 workbook.
+
+The remaining blockers are unchanged in kind: full Preem, Rijeka 61,170-row series, Swedish 212 stream rows, 1,240-day daily historian data and Suez detailed stream table require data-owner/author access or permission. Public EPA original binaries and other source PDFs/CSVs are linked but were not successfully transferred to the repository in this runtime. Email requests remain drafts; no emails were sent.
