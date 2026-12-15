@@ -103,3 +103,5 @@ There is no blanket licence for all third-party content. Each source retains its
 - [EPA Component 3 extract validator](datasets/EPA-2011-Refinery-ICR/validate_component3_public_extracts.py) checks file structure, row counts, unique keys and published grouping totals.
 - [Rijeka six-variable time-series dictionary](datasets/refinery-fouling-2025/processed/time-series-variable-dictionary.csv) and [raw-data request specification](datasets/refinery-fouling-2025/RAW-DATA-REQUEST-SPECIFICATION.md) describe the exact 61,170-observation file needed from the corresponding authors.
 - [Latest acquisition update](datasets/ACQUISITION-UPDATE-2026-12-15.md) separates newly committed public extracts from data still requiring external permission or binary transfer.
+
+- [EPA public component and docket crosswalk](datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv) lists the Component 1–4 non-CBI file types and exact public docket document IDs, with a binary-mirror status for each item.
