@@ -1,0 +1,23 @@
+field,value,provenance,status
+dataset_title,Time series data from a continuous distillation plant with and without anomalies for developing machine learning anomaly detection methods,Zenodo record,VERIFIED
+dataset_doi,10.5281/zenodo.17628963,Zenodo record,VERIFIED
+zenodo_version,v1,Zenodo record,VERIFIED
+zenodo_publication_date,2025-11-17,Zenodo record,VERIFIED
+zenodo_created,2025-11-20,Zenodo record,VERIFIED
+zenodo_modified,2026-08-05,Zenodo record,VERIFIED
+paper_title,Time series data with and without anomalies from a continuous distillation plant,Scientific Data 13 Article 1369,VERIFIED
+paper_doi,10.1038/s41597-026-08308-7,Publisher / PubMed,VERIFIED
+paper_publication_date,2026-10-01,Publisher / PubMed,VERIFIED
+zenodo_authoritative_archive,ContinuousDistillationData.zip,Zenodo file listing,VERIFIED_METADATA_ONLY
+zenodo_archive_size_display,3.6 MB,Zenodo file listing,VERIFIED_METADATA_ONLY
+zenodo_archive_md5,9d57e894374486e130ff9885cd741f7e,Zenodo file listing,VERIFIED_METADATA_ONLY
+zenodo_record_displayed_data_volume,2.8 GB,Zenodo record statistics,UNRESOLVED_VS_FILE_SIZE
+license,CC BY 4.0,Zenodo record,VERIFIED
+experiments_zenodo_description,28,Zenodo record,VERIFIED_METADATA_ONLY
+operation_hours_zenodo_description,630,Zenodo record,CONFLICTS_WITH_PAPER_SUMMARY
+operation_hours_paper_summary_approx,580,Scientific Data article indexed full text,CONFLICTS_WITH_ZENODO
+sampling_interval_seconds,30,Scientific Data article,VERIFIED
+process_scenarios,Water; n-butanol/water; reactive OME distillation,Zenodo and article,VERIFIED
+raw_archive_in_repository,NO,GitHub tree inspection,NOT_ACQUIRED
+raw_archive_md5_verified,NO,No local archive available,NOT_TESTED
+extracted_files_inventory,NOT_AVAILABLE,Archive download blocked,NOT_TESTED
