@@ -1,0 +1,14 @@
+filename,status,url,http_status,bytes,sha256,content_type,notes
+component2-all-pollutants.accdb,failed,https://www.epa.gov/sites/default/files/2016-07/petrefactualemissionshapcapotherthru20140131.accdb,200,597458944,,binary/octet-stream,HTTP 200 but file signature is not expected XLSX/PDF/ACCDB; discarded
+component2-hap-only.accdb,failed,https://www.epa.gov/sites/default/files/2016-07/petrefactualemissionshaponlythru20140131.accdb,403,0,,application/xml,HTTP 403
+component3-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0078/content.xlsx,403,0,,text/html,HTTP 403
+component4-fcc-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0086/content.xlsx,403,0,,text/html,HTTP 403
+component4-delayed-coker-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0085/content.xlsx,403,0,,text/html,HTTP 403
+component4-catalytic-reformer-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0084/content.xlsx,403,0,,text/html,HTTP 403
+component4-hydrogen-plant-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0079/content.xlsx,403,0,,text/html,HTTP 403
+component4-sulfur-recovery-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0080/content.xlsx,403,0,,text/html,HTTP 403
+component4-cooling-water-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0083/content.xlsx,403,0,,text/html,HTTP 403
+component4-fuel-gas-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0081/content.xlsx,403,0,,text/html,HTTP 403
+component4-wastewater-summary.xlsx,failed,https://downloads.regulations.gov/EPA-HQ-OAR-2010-0682-0082/content.xlsx,403,0,,text/html,HTTP 403
+refx-phd-thesis.pdf,failed,https://files.core.ac.uk/download/511316852.pdf,522,0,,text/html; charset=UTF-8,HTTP 522
+eu28-industrial-process-waste-heat.xlsx,downloaded,https://data.mendeley.com/public-files/datasets/gyxjmvzbx8/files/f0125906-8741-472c-87be-d39d749b845c/file_downloaded?download=1,200,83341,c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,Original bytes preserved
