@@ -1,0 +1,10 @@
+parameter,value,unit,scope,source_location,provenance_status,notes
+crude_mass_flowrate,312500,kg_per_h,case_study,Section 2,source_reported,"Mixed crude feed rate"
+crude_temperature_at_HEN_inlet,15,degC,base_case,Section 2 and Table 1,source_reported,"Base-case crude temperature"
+crude_temperature_at_HEN_outlet,223,degC,base_case,Section 2 and Table 1,source_reported,"Base-case temperature before fired heater; not repeated for S2 because S2 allows heater-inlet temperature to respond"
+crude_temperature_after_fired_heater,330,degC,base_case,Section 2,source_reported_approximate,"Approximate atmospheric-column inlet temperature"
+base_HEN_heat_recovery,44.823,MW,base_case,Abstract and Section 3,source_reported,"Aggregate process heat transferred to crude in the base HEN"
+crude_heat_capacity_flowrate,215.49,kW_per_K,base_case,Section 2 and Eq. 1,reported_balance_derived,"Calculated from steady-state balance using total HEN heat recovery and crude temperature rise; not an independent sensor value"
+fuel_gas_lower_heating_value,11850,kcal_per_kg,heater_model,Methodology,source_reported,"Fuel-gas LHV used in the paper"
+furnace_thermal_efficiency,0.76,dimensionless,heater_model,Methodology,source_reported,"Furnace thermal efficiency"
+environment_reference_temperature,298.15,K,exergy_model,Methodology,source_reported,"T0 used in physical-exergy calculations"
