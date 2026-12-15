@@ -78,3 +78,28 @@ Updated 15 December 2026.
 
 ## No-fabrication rule
 Do not synthesize missing raw records from summary statistics, graphs or incomplete figures. Future stochastic fouling/operating scenarios must be labelled synthetic and placed in a separate `scenarios/` or `synthetic/` folder.
+
+
+## New source verification and acquisition work (15 December 2026)
+
+### Publicly accessible HCU appendix transcription
+- A 2015 Chalmers thesis by Cristina Murcia Mayo reproduces a Preem-provided Hydrocracker Unit data appendix. The repository now includes a literal transcription of Table 9.1 (19 stream rows) and Table 9.2 (32 temperature measurements with lower/upper bounds) under `datasets/Preem-LYR-HCU-2015-transcription/`.
+- This HCU subset is not the 2013 full-refinery workbook and must not be counted as the same scope or as a time series.
+- The FCP source unit label is internally inconsistent (`[MJ/Kg]` in the tables versus heat-flow-capacity notation in the thesis); it is preserved verbatim. The separately derived Q/|Ttarget−Tstart| value is labelled derived.
+- Multiple measurement readings remain literal source strings. The source says highlighted readings are estimates, but the extraction did not preserve highlighting; no row-level estimate label is invented.
+- Two stream-name strings appear truncated in text extraction and are flagged for visual verification.
+
+### Reconfirmed outstanding source access
+- **Preem full LYR workbook:** request draft remains pending; CIT administers the source workbook. HCU appendix transcription does not complete this.
+- **Rijeka 61,170-point series:** article states available from authors on request; raw rows remain absent.
+- **2022/2020 1,240-day series:** daily-average measurements are described in the paper, but a downloadable row-level time series has not been identified. Publisher CSVs for 2022 Tables 3 and 4 are distinct from the daily historian series and must be retained unmodified under CC BY-NC-ND 4.0.
+- **Swedish 212-stream table:** article reports 122 hot and 90 cold streams but no machine-readable row-level file. Request draft added as `requests/06_SWEDISH_212_STREAM_DATA_REQUEST.md`.
+- **Suez Table S1:** still unavailable; the article states plant data are confidential.
+- **EPA ICR:** official EPA page identifies public non-CBI Components 1–4. They remain to be downloaded and field-mapped. These files are supporting refinery data, not a verified 212-row HEN stream table. CBI material must not be sought or added.
+- **PDF/Excel source binaries:** see `literature/PRIMARY-SOURCE-BINARY-REGISTER.md`. The current acquisition pass did not mirror the missing primary PDFs/XLSX/CSV binaries. Public source links, licenses and restrictions are recorded. No binary has been fabricated or substituted with metadata.
+
+### Expanded property coverage requirements
+- `DATA-DICTIONARY.md` now specifies flow, composition, pressure basis, phase, Cp(T), enthalpy, density, viscosity, conductivity, exchanger geometry/performance and time-series sensor/quality fields.
+- Existing cross-case data remain incomplete; blank properties are intentionally retained. No pressure, composition or time-series rows are inferred from summary statistics.
+
+**Contact status:** request drafts are stored in `requests/`; no emails have been sent and no third-party access has been granted.
