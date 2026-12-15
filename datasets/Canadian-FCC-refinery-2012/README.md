@@ -31,3 +31,17 @@ This is a plant-based FCC refinery Pinch study using simplified extended data fr
 
 ## Reuse and attribution
 This is a Government of Canada publication. Its front matter states that the information may be reproduced for personal or public non-commercial purposes without permission, provided due care is taken to ensure accuracy and the complete title and author organization are cited, and the copy is identified as reproducing the official Government of Canada work without endorsement. Commercial reproduction requires written permission. This repository's extraction is for non-commercial research. See `REUSE-AND-ATTRIBUTION.txt`.
+
+
+## Extended source audit and validation record (2026-12-16)
+
+The source tables were checked as rendered page images and are now archived separately:
+- Table 2 utility data and marginal cost rates: processed/utility-data-summary.csv.
+- Table 3 typical and selected DeltaTmin assumptions: processed/deltaTmin-assumptions.csv.
+- Table 4 aggregate targets: processed/target-summary.csv.
+- Table 5 cross-pinch contributions: processed/cross-pinch-summary.csv.
+- Selected retrofit outcomes: processed/retrofit-projects.csv.
+
+The validation folder contains utility duty aggregation, target-scope, cross-pinch and annual-savings recalculations, plus an explicit source-label-conflict register. Source values are not silently changed. The validator and path-triggered GitHub Actions workflow are validate_canadian_fcc.py and .github/workflows/validate-canadian-fcc.yml.
+
+The case is accepted for published industrial FCC case-study comparisons and cross-pinch reference only. Because the source does not provide mCp, flow/property basis or raw Historian data, it is not a full independently reproducible Pinch benchmark and cannot validate fouling or time-dependent operation.
