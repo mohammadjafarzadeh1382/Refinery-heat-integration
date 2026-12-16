@@ -1,0 +1,46 @@
+name: Validate crude preheat train 6H1C literature case
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/Crude-preheat-train-6H1C-literature-case/**"
+      - ".github/workflows/validate-crude-preheat-6h1c.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: crude-preheat-6h1c-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-crude-preheat:
+    name: 6H1C base network, lineage and HRAT appendix QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Run deterministic 6H1C validation
+        run: |
+          set -o pipefail
+          python datasets/Crude-preheat-train-6H1C-literature-case/validate_crude_preheat.py | tee "${RUNNER_TEMP}/crude-preheat-6h1c-validation.log"
+      - name: Add QA result to job summary
+        if: always()
+        run: |
+          if [ -f "${RUNNER_TEMP}/crude-preheat-6h1c-validation.log" ]; then
+            cat "${RUNNER_TEMP}/crude-preheat-6h1c-validation.log" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+      - name: Archive validation log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: crude-preheat-6h1c-validation-log
+          path: ${{ runner.temp }}/crude-preheat-6h1c-validation.log
+          if-no-files-found: warn
