@@ -8,3 +8,9 @@ Prior same-case analysis cited by the 2022 article:
 Ibrahim, M.A.M. (2013). Energy Optimization and Retrofit of Heat Exchanger Networks Case Study: Preheat-Train of the Crude Distillation Unit. University of Gezira. Thesis binary and licence not independently obtained. Cited for lineage only; no thesis text is reproduced or mirrored.
 
 No Government or publisher endorsement is implied. Rights screening is not legal advice; evaluate the exact licence and permission before wider or commercial redistribution of material from the underlying 2008 paper or thesis.
+
+
+Deeper lineage leads cited in the 2008 paper:
+- Panjeshahi, M.H. (1992), *Pressure drop consideration in process integration*, PhD thesis, UMIST, UK.
+- Polley, G.T.; Panjeshahi, M.H.; Jegede, F.O. (1990), “Pressure drop considerations in the retrofit of heat exchanger networks,” Transactions of the Institution of Chemical Engineers 68A, 211–220.
+The source binaries and rights terms for these older works were not obtained. They are cited as lineage leads only and are not mirrored or reproduced here.
