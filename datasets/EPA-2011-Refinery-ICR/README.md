@@ -39,3 +39,12 @@ See [COMPONENT-REGISTER.md](COMPONENT-REGISTER.md) for the current EPA Component
 ## Exact public EPA docket crosswalk
 - `EPA-DOCKET-ITEM-CROSSWALK.csv` lists the docket IDs for each currently linked Component 1–4 public document, its artifact type, use and acquisition status.
 - The Component 4 docket items include FCC 0086, Delayed Coker 0085, Catalytic Reformer 0084, Hydrogen Plant 0079, Sulfur Recovery 0080, Cooling Water 0083, Fuel Gas 0081 and Wastewater 0082.
+
+
+## Verified archive correction — 17 December 2026
+
+This section supersedes the earlier provisional statements above that the EPA binaries had not been downloaded in this session. A direct GitHub tree and acquisition-manifest inspection confirms that **15 original EPA binary files are already committed** under `datasets/raw-public-binaries/EPA/`: one Component 1 ACCDB, three Component 2 ZIP packages, and eleven docket memorandum PDFs (0074, 0076 and 0078–0086). The manifest records each file's source URL, HTTP result, byte count and SHA-256.
+
+The Component 3 workbook itself and the separate Component 4 summary spreadsheets remain unmirrored. The two large Component 2 ACCDB files remain unmirrored. Facility submissions must be screened individually for public/non-CBI status before use. No CBI material is included.
+
+A dataset-specific QA report is now available at `QA-REPORT.md`. The new `validate_epa_icr_archive.py` checks the 15 binary files against the manifest, verifies signatures/integrity and runs the Component 3 transcription checks. The dedicated workflow is `.github/workflows/validate-epa-icr.yml`. Its first run is pending at the time of this documentation update.
