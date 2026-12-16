@@ -18,8 +18,8 @@ Paper: Scientific Data DOI 10.1038/s41597-026-08308-7
 
 ## Unresolved file-volume discrepancy
 - Zenodo file list identifies a single ZIP, ContinuousDistillationData.zip, displayed as 3.6 MB and gives MD5 9d57e894374486e130ff9885cd741f7e.
-- The same Zenodo record statistics area currently displays a total data volume of 2.8 GB.
-- The relationship between the 3.6 MB file listing and 2.8 GB statistics is not explained by the accessible metadata. Do not interpret 2.8 GB as the ZIP size or claim the archive has been expanded until the ZIP is downloaded and examined.
+- Separate Zenodo indexed snapshots display record-level data-volume statistics of 2.5 GB (newer snapshot) and 263.7 MB (older snapshot), while the file listing identifies the ZIP as 3.6 MB.
+- These are distinct metadata observations and their relationship is not explained by the accessible record. Do not interpret either record-level statistic as the ZIP size or claim the archive has been expanded until the original ZIP is downloaded and examined.
 
 ## Download and archive status
 - The official Zenodo record and file metadata were accessible and inspected.
