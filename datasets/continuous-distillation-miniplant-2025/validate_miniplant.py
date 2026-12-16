@@ -80,7 +80,7 @@ def validate_metadata() -> dict:
 
     version_log = (ROOT / "SOURCE-VERSION-AND-DISCREPANCY-LOG.md").read_text(encoding="utf-8")
     require("630 hours" in version_log and "580 hours" in version_log, "Duration discrepancy must remain documented")
-    require("2.8 GB" in version_log and "3.6 MB" in version_log, "Displayed volume discrepancy must remain documented")
+    require("2.5 GB" in version_log and "263.7 MB" in version_log and "3.6 MB" in version_log, "Displayed volume discrepancy must remain documented")
     scope = (ROOT / "SCIENTIFIC-SCOPE-AND-EXCLUSIONS.md").read_text(encoding="utf-8").lower()
     require("fouling" in scope and "not" in scope, "Fouling exclusion must be documented")
 
