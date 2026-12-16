@@ -301,13 +301,13 @@ def main() -> None:
         close(number(audit, "reported_total_kW"), total, 1e-9, f"Stored utility audit source total {key}")
         close(number(audit, "residual_kW"), residual, 1e-9, f"Stored utility audit residual {key}")
         neg_count = number(audit, "negative_utility_count")
-        vals = [number(r, f"Q_C{i}_kW") for i in range(1, 6)] + [number(r, "Q_H_kW")
-                for r in utility_rows if int(r["option"]) == key[0] and r["hrat_C"] == key[1]]
+        source_row = next(r for r in utility_rows if int(r["option"]) == key[0] and r["hrat_C"] == key[1])
+        vals = [number(source_row, f"Q_C{i}_kW") for i in range(1, 6)] + [number(source_row, "Q_H_kW")]
         actual_negative_count = sum(v < 0 for v in vals)
         close(neg_count, actual_negative_count, 1e-9, f"Stored negative utility count {key}")
         expected_feasibility = "SOURCE_FLAGGED_INFEASIBLE_NEGATIVE_UTILITY" if key in EXPECTED_NEGATIVE_UTILITY_POINTS else "NO_NEGATIVE_UTILITIES"
         require(audit["feasibility_status"] == expected_feasibility, f"Feasibility status mismatch {key}")
-        expected_status = "REVIEW" if key in EXPECTED_UTILITY_RESIDUALS else "PASS_OR_ROUNDING"
+        expected_status = "PASS_OR_ROUNDING"
         require(audit["total_check_status"] == expected_status, f"Utility total audit status mismatch {key}")
 
     # Table 5 economics and precision labels.
