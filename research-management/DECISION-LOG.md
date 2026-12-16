@@ -105,3 +105,16 @@
 - Metadata CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 با وضعیت SUCCESS؛ tested commit 83862c027e7da722017f6eade10f53fd0009c38c؛ artifact https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359.
 - متن log تأیید کرد metadata/provenance/label schema PASS است، اما archive absent است و checksum، extraction و row-level QA را BLOCKED اعلام کرد.
 - وضعیت تصمیم همچنان OPEN است و تا دریافت binary هیچ DONE برای dataset ثبت نمی‌شود.
+
+
+## DEC-013 — Crude preheat train 6H1C literature case disposition
+- تاریخ: 2026-12-16
+- تصمیم: مورد برای بازتولید ادبیات، آزمون utility-path combination و HRAT regression پذیرفته شود؛ به‌عنوان پالایشگاه مستقل یا raw Historian/fouling dataset شناخته نشود.
+- منبع 2022: Osman & Mirghani, *Processes* 10(12), 2541, DOI 10.3390/pr10122541؛ مقاله مورد را از ادبیات پیشین می‌گیرد و به Ibrahim (2013) نیز به‌عنوان بررسی قبلی همان Case اشاره می‌کند.
+- منبع lineage اصلی در ارجاع [20]: Panjeshahi & Tahouni (2008), *Energy* 33(6), 942–951, DOI 10.1016/j.energy.2007.09.013؛ CPهای 2022 با flow×Cp از Table2 منبع 2008 برای 7 جریان مطابقت داده شدند. 2008 نیز منابع 1992/1990 را cite می‌کند؛ binaries و licence آن‌ها دریافت نشده‌اند.
+- خروجی: 7 base stream/service records؛ 6 process exchangers؛ 1 heater و 5 cooler؛ 11 utility paths؛ 5 path-combinations؛ 80 process و 80 utility appendix rows.
+- نتایج پایه: Q process 111,980kW؛ heater 80,418kW؛ coolers 53,536kW؛ utility sum 133,954kW؛ area6,960m²؛ crude total balance residual −2kW (rounding).
+- Source caveats: BPA shell h اختلاف +59.6 W/m²K با 2008؛ A4 residual +4kW در HRAT10/12/14؛ A5 Option5 HRAT12 residual −100kW؛ A6 Option1 HRAT2 residual −2kW؛ negative cooler duty in Options2/4 for HRAT<10°C; $/kW cost time basis ambiguous; economic chart read-offs approximate.
+- Licence: 2022 article CC BY4.0; 2008 author-copy restricted; thesis rights not reviewed. No source binary mirrored.
+- CI: run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 SUCCESS; commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd; artifact 17037643252.
+- وضعیت: CLOSED_FOR_LITERATURE_CASE_REPRODUCTION; NOT_INDEPENDENT_REFINERY; NOT_RAW_HISTORIAN.
