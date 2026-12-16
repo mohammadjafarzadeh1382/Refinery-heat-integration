@@ -98,3 +98,14 @@
 | EV-043 | ناسازگاری‌های نام‌گذاری منبع | validation/source-label-conflicts.csv | E11، E6 و reference پروژه 2 به‌صورت صریح ثبت شدند |
 | EV-044 | validator و CI | datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py؛ .github/workflows/validate-canadian-fcc.yml؛ https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183 | SUCCESS؛ tested commit 1524373066f5e9de0e7d451c43875927dc08292f؛ artifact 16944232382 |
 | EV-045 | حقوق و دسترسی داده | REUSE-AND-LICENCE-REVIEW.md؛ DATA-AVAILABILITY.txt؛ requests/11_NRCan_Canadian_FCC_adapted_data_permission.md | Crown copyright؛ raw historian موجود نیست؛ request حقوقی DRAFT / NOT SENT |
+
+
+## 10. شواهد ممیزی metadata دیتاست continuous distillation mini-plant
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-046 | رکورد داده و مجوز | https://zenodo.org/records/17628963؛ datasets/continuous-distillation-miniplant-2025/source-metadata.csv | DOI، v1، 2025-11-17، CC BY 4.0، نام ZIP و MD5 در سطح metadata تأیید شد |
+| EV-047 | مقاله peer-reviewed | https://doi.org/10.1038/s41597-026-08308-7؛ SOURCE-REVIEW.md | Scientific Data 13, 1369؛ تاریخ انتشار 2026-10-01؛ مقاله دامنه سناریوها، سنسورها و anomaly labels را توضیح می‌دهد |
+| EV-048 | سناریوها و متغیرها | scenario-scope.csv؛ variable-provenance.csv | سه سناریو و تمایز direct vs derived signals مستند شد |
+| EV-049 | semantics anomaly labels | anomaly-label-schema.csv | پنج common binary، سه advanced 0–3 و یک natural binary label class ثبت شد |
+| EV-050 | محدودیت‌ها و عدم دسترسی binary | SOURCE-VERSION-AND-DISCREPANCY-LOG.md؛ DATA-AVAILABILITY.txt؛ raw/README.md | 630h Zenodo در برابر ~580h article؛ 3.6MB در برابر 2.8GB؛ binary از محیط فعلی به دلیل DNS دریافت نشد؛ row-level QA انجام نشده |
+| EV-051 | validator و CI metadata-only | validate_miniplant.py؛ .github/workflows/validate-continuous-distillation-miniplant.yml | کنترل manifest در CI؛ در نبود archive فقط metadata QA و BLOCKED payload گزارش می‌شود؛ CI success به معنی raw-data validation نیست |
