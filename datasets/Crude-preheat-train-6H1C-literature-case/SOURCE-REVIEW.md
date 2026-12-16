@@ -21,7 +21,7 @@ Mohammad Hassan Panjeshahi and Nassim Tahouni (2008), “Pressure drop optimisat
 
 The 2008 paper's pre-throughput-increase data include the same seven named streams, same flow rates/properties, same six exchanger areas, same hot-side and crude-side heat-transfer coefficients and same base network arrangement as the 2022 case. Exchanger numbering differs between the two publications for the hot-stream services. The crosswalk in processed/source-lineage-crosswalk.csv maps the corresponding stream names and exchanger IDs.
 
-The 2008 paper also studies a later debottlenecking configuration involving a 20% throughput increase. Do not mix the later higher-throughput case with the base network used by Osman and Mirghani (2022).
+The 2008 paper also studies a later debottlenecking configuration involving a 20% throughput increase. Do not mix the later higher-throughput case with the base network used by Osman and Mirghani (2022). The 2008 paper itself cites Panjeshahi's 1992 UMIST PhD thesis (reference [2]) and Polley, Panjeshahi and Jegede's 1990 pressure-drop retrofit paper (reference [7]) when describing the crude preheat train. Those are deeper lineage leads; neither was independently obtained in this audit, so the complete earliest plant-data origin remains unresolved.
 
 The 2008 copy carries an Elsevier author-copy notice limiting use to internal non-commercial research and education and restricting other reproduction/distribution. The PDF is not mirrored in this repository and is not claimed to be CC BY.
 
