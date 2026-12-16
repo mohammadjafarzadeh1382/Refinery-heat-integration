@@ -1,0 +1,31 @@
+name: Validate EPA 2011 refinery ICR archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/EPA-2011-Refinery-ICR/**'
+      - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
+      - 'datasets/raw-public-binaries/EPA/**'
+      - '.github/workflows/validate-epa-icr.yml'
+  pull_request:
+    paths:
+      - 'datasets/EPA-2011-Refinery-ICR/**'
+      - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
+      - 'datasets/raw-public-binaries/EPA/**'
+      - '.github/workflows/validate-epa-icr.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-epa-icr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate archived source binaries and Component 3 transcriptions
+        run: python datasets/EPA-2011-Refinery-ICR/validate_epa_icr_archive.py
