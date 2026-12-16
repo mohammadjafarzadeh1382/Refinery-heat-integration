@@ -1,0 +1,21 @@
+DATA DERIVATION AND PROVENANCE — continuous distillation mini-plant
+
+Review date: 2026-12-16.
+
+No original archive bytes have been acquired in this execution. Therefore:
+- No source CSV or YAML rows have been copied, normalized, merged or transformed.
+- No time-series records have been fabricated from figures, article text, or preview screenshots.
+- No per-file metadata, exact column headers, experiment counts by scenario, row counts, or data-derived statistics are asserted in this repository.
+- Structured files under this directory are source-level metadata summaries and audit plans only.
+
+Source-reported distinctions to retain after acquisition:
+- The F-series Coriolis flow-meter columns identified in the paper are direct meter readings.
+- The bottoms-flow M103/M203 values are calculated from buffer-vessel mass balances and must be marked derived.
+- A-series buffer vessel mass values are measurement signals.
+- PDIC101/201 are differential-pressure measurements used as proxies for reboiler level, not direct level instruments.
+- PDIC102/202 are differential-pressure measurements across packing.
+- Thermostat setpoints, controller setpoints, valve states and actuator commands are not direct measurements of process-fluid temperature or flow.
+- GC/Karl Fischer concentration results in Scenario B are offline sample analyses, not continuous sensor streams.
+
+After binary acquisition, all transformations must be stored as separate derivatives with:
+source file; source column; unit; direct/derived class; formula; time alignment; missingness handling; filtering; anomaly label mapping; code version; output hash; and QA status.
