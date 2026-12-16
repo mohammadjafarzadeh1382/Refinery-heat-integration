@@ -2,7 +2,7 @@
 
 **Dataset class:** published literature-derived HEN case  
 **Disposition:** literature reproduction / path-combination / HRAT regression only  
-**Not:** a new independent refinery dataset, raw Historian export or fouling validation record.
+**Disposition boundary:** NOT RAW HISTORIAN; not a new independent refinery dataset and not a fouling validation record.
 
 ## Primary 2022 publication
 
