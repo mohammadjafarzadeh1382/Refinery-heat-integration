@@ -191,3 +191,18 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Missing: raw Historian/time-series, stream flow, Cp/mCp, U, area, pressure, composition, fouling/cleaning and ΔP. This is not a raw measured dataset or independent full Pinch validation.
 - Dedicated validator: datasets/Canadian-FCC-refinery-2012/validate_canadian_fcc.py. Path-triggered workflow: .github/workflows/validate-canadian-fcc.yml. CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183 SUCCESS; tested commit 1524373066f5e9de0e7d451c43875927dc08292f; artifact 16944232382.
 - Disposition: CLOSED FOR PUBLISHED FCC CASE-STUDY AND CROSS-PINCH REFERENCE; NOT RAW HISTORIAN; NOT FULL INDEPENDENT PINCH REPRODUCTION.
+
+
+## 2026-12-16 — TUM continuous distillation mini-plant metadata audit
+
+- Zenodo v1, DOI 10.5281/zenodo.17628963, published 2025-11-17; CC BY 4.0. The associated Scientific Data paper is DOI 10.1038/s41597-026-08308-7 and was published 2026-10-01.
+- Zenodo metadata states 28 experiments / 630 hours; the 2026 article's indexed Background & Summary says approx. 580 hours. Earlier preprint table sums 630 hours. This is retained as a version/source discrepancy.
+- Zenodo file listing: ContinuousDistillationData.zip, 3.6MB, MD5 9d57e894374486e130ff9885cd741f7e. The same record statistics panel displays 2.8GB data volume. Relation unresolved until exact ZIP inspection.
+- Three laboratory scenarios: single-component water distillation; heteroazeotropic n-butanol/water separation with two columns and decanter; reactive OME distillation. Article describes up to 38 sensors and 11 actuators.
+- One row represents a 30-second time step; timestamp is clock time without calendar date. Startup/shutdown removed. Scenario B clocks aligned by authors onto common 30-second grid; some early 20-second readings were averaged into bins.
+- Flow provenance: F-series designated Coriolis readings; M103/M203 bottoms values calculated from buffer-vessel mass balances; A-series masses and load-cell signal variability must be tracked. PDIC101/201 are differential-pressure level proxies; control setpoints and actuator states are not measurements of process response.
+- Common anomaly labels are binary; advanced labels are 0-3 phases (normal, cause initiated, visible effect, recovery). Naturally occurring anomalies have binary labels.
+- Source reports sample material-balance losses of 7.9% for water and 6.4% for n-butanol/water runs. These are source-reported sample results, not blanket correction factors.
+- Article explicitly excludes long-term fouling, coking, corrosion, packing degradation, foaming, leaks and maldistribution; anomalies evolve over minutes to hours. This is not a refinery/HEN/fouling dataset.
+- Official binary download failed in the current environment due DNS resolution failure to zenodo.org; no ZIP bytes were received or committed. No MD5, SHA256, ZIP CRC, extraction, file inventory, row counts, timestamp QA or label QA completed.
+- Metadata-only manifests, variable provenance, anomaly schema, source review, scope exclusion, licence review, validation blocker and validator/workflow have been committed. Gate remains open until archive acquisition and data-level checks.
