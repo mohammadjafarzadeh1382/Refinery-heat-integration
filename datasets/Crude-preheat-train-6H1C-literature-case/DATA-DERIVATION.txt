@@ -1,0 +1,31 @@
+DATA DERIVATION AND PROVENANCE — crude preheat train 6H1C
+
+Review date: 2026-12-16.
+
+SOURCE-REPORTED (2022 paper):
+- Figure 1: 6 hot-stream temperatures, one cold crude temperature progression, reported CP for 6 hot streams and crude, process exchanger duties, cooler duties, heater duty, base HRAT.
+- Table 1: six hot-stream services, exchanger assignment, area, shell-side h and crude tube-side h.
+- Table 2: heater/cooler duties and utility prices.
+- Table 3: 11 individual utility paths.
+- Table 4: five combined utility-path options.
+- Tables A1–A5: 80 process exchanger duty rows.
+- Tables A6–A10: 80 utility duty rows.
+- Table 5, Figures 3–9 and Results: area targets, cost profiles, optimum HRATs and economic values.
+
+SOURCE-LINEAGE CROSSWALK (2008 paper):
+- Panjeshahi and Tahouni (2008) Table 2 supplies flow and physical properties for seven streams.
+- The 2008 CP values are calculated as flow_kg_s × Cp_J_kg_K / 1000.
+- The calculated CP matches all seven reported 2022 Figure 1 CP values.
+- The 2008 existing exchanger h coefficients and 2022 Table 1 values are stored side-by-side; they are not silently harmonized.
+- The 2022 hot stream exchanger identifiers are mapped to 2008 identifiers by fluid name.
+
+DERIVED CALCULATIONS:
+- CP × ΔT for each hot process stream and crude total duty.
+- Sum of six process exchanger duties, five cooler duties, utilities and areas.
+- Crude segment outlet temperatures from cumulative Q/CP using CP=520 kW/K.
+- Per-row component sums in Tables A1–A10 vs each printed Total cell.
+- Negative utility counts by option and HRAT.
+- Derived payback ratios only where a source value is absent, marked as reconstructed in the corresponding record.
+
+NO DATA INFERRED OR FABRICATED:
+No raw historian readings, timestamps, flow fluctuations, fouling resistance, cleaning event, overall U, pressure drop trend, equipment tag measurements or operator logs were created. The 2008 base flows/properties are literature-source values and must not be re-labelled as new 2022 measurements.
