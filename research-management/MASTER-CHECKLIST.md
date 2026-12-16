@@ -261,7 +261,7 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] MINI-D09 ثبت مجوز CC BY 4.0 و تفکیک MIT software licence.
 - [x] MINI-D10 ثبت اختلاف Zenodo 630h و article ~580h و discrepancy فایل 3.6MB در برابر آمار record-level برابر 2.5GB و 263.7MB در snapshotهای جداگانه.
 - [x] MINI-D11 ایجاد source metadata, scenario, signal-provenance, anomaly-label و archive manifests.
-- [x] MINI-D12 ایجاد metadata validator و path-triggered CI که در نبود archive وضعیت BLOCKED را صریح چاپ می‌کند.
+- [x] MINI-D12 ایجاد metadata validator و path-triggered CI؛ run 49680010797 SUCCESS، tested commit 83862c027e7da722017f6eade10f53fd0009c38c، artifact 16945411359؛ log صریحاً ZIP را NOT_ACQUIRED اعلام کرد.
 - [ ] MINI-D13 دریافت فایل رسمی ZIP از Zenodo و ذخیره unchanged در raw/.
 - [ ] MINI-D14 تأیید MD5، محاسبه SHA-256، آزمون CRC و ثبت فهرست کامل archive.
 - [ ] MINI-D15 استخراج و ممیزی تمام CSV/YAML/feature-overview/concentration files.
