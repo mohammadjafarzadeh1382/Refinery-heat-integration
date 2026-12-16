@@ -1,0 +1,46 @@
+name: Validate continuous distillation mini-plant source metadata
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/continuous-distillation-miniplant-2025/**"
+      - ".github/workflows/validate-continuous-distillation-miniplant.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: continuous-distillation-miniplant-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-source-metadata:
+    name: Mini-plant metadata and optional archive gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Validate source metadata and optional ZIP
+        run: |
+          set -o pipefail
+          python datasets/continuous-distillation-miniplant-2025/validate_miniplant.py | tee "${RUNNER_TEMP}/miniplant-validation.log"
+      - name: Add QA result to job summary
+        if: always()
+        run: |
+          if [ -f "${RUNNER_TEMP}/miniplant-validation.log" ]; then
+            cat "${RUNNER_TEMP}/miniplant-validation.log" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+      - name: Archive validation log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: continuous-distillation-miniplant-validation-log
+          path: ${{ runner.temp }}/miniplant-validation.log
+          if-no-files-found: warn
