@@ -96,6 +96,6 @@
 - Data provenance: F-series Coriolis flow measurements; M103/M203 derived bottoms flow; reboiler DP is a level proxy; setpoints/actuator states remain distinct from measurements.
 - Scientific exclusion: article explicitly excludes fouling and other slow degradation. Do not treat dataset as fouling benchmark or combine with refinery canonical streams.
 - Rights: Zenodo CC BY 4.0; the MIT licence in the paper pertains to related software repositories, not the ZIP.
-- Acquisition: ZIP (3.6MB; MD5 9d57e894374486e130ff9885cd741f7e) could not be downloaded from this runtime due DNS failure. 2.8GB displayed data-volume statistic unresolved. No binary or row-level QA archived.
+- Acquisition: ZIP (3.6MB; MD5 9d57e894374486e130ff9885cd741f7e) could not be downloaded from this runtime due DNS failure. 2.5GB and 263.7MB record-statistics snapshots vs 3.6MB file listing unresolved. No binary or row-level QA archived.
 - اثر: metadata audit completed; binary acquisition, MD5/SHA256, extraction, file inventory and all row-level QA remain required.
 - وضعیت: OPEN / BINARY_NOT_ACQUIRED / ROW_LEVEL_QA_BLOCKED.
