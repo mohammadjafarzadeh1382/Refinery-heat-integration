@@ -1,0 +1,6 @@
+option,combined_paths,source_table,source_table_5_label,notes
+1,D;E,Table 4,DE,Two utility paths D and E
+2,A;B;C,Table 4,ABC,Three utility paths A B C
+3,A;B;J;K,Table 4,ABJK,Four utility paths A B J K
+4,A;B;C;D;E,Table 4,ABCDE,Five utility paths A B C D E
+5,A;F;B;C;D;E,Table 4,AFBCDE,Six utility paths A F B C D E; Table 5 naming matches this combination
