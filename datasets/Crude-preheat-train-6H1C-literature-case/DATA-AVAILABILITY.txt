@@ -4,6 +4,7 @@ Publicly available in the cited literature:
 - 2022 Figure 1, Tables 1–5 and appendices Tables A1–A10 in Osman and Mirghani, Processes 10(12), 2541, DOI 10.3390/pr10122541.
 - 2008 base stream properties/flows and existing heat-transfer coefficients in Panjeshahi and Tahouni, Energy 33(6), 942–951, DOI 10.1016/j.energy.2007.09.013.
 - 2013 thesis metadata cited by the 2022 paper: Ibrahim, M.A.M., University of Gezira. Thesis binary and licence not obtained in this audit.
+- 1992 UMIST PhD thesis by Panjeshahi and 1990 Polley/Panjeshahi/Jegede article cited in the 2008 source as deeper lineage context; neither binary was obtained in this audit.
 
 Not obtained / not available from the audited source files:
 - Author-compiled original data repository or machine-readable model for the 2022 paper. The 2022 Data Availability Statement says data are available upon request.
