@@ -103,7 +103,7 @@
 - ایجاد source-metadata.csv، scenario-scope.csv، variable-provenance.csv، anomaly-label-schema.csv و archive-manifest.json.
 - مستندسازی F-series Coriolis measurements در برابر M103/M203 derived bottoms flows، reboiler DP proxy، controller setpoints و actuator states.
 - ثبت محدودیت علمی: این مجموعه refinery/HEN نیست؛ نویسندگان صریحاً fouling و سایر slow degradation را خارج از پوشش اعلام کرده‌اند.
-- ثبت اختلاف duration: Zenodo 630h و 28 experiment؛ متن مقاله 2026 حدود580h؛ همچنین ZIP listing=3.6MB در برابر data-volume statistics=2.8GB.
+- ثبت اختلاف duration: Zenodo 630h و 28 experiment؛ متن مقاله 2026 حدود580h؛ همچنین ZIP listing=3.6MB در برابر data-volume statistics snapshots=2.5GB و 263.7MB.
 - تلاش دریافت ZIP از endpoint رسمی با DNS failure مواجه شد؛ هیچ binary دریافت یا در GitHub commit نشد؛ MD5/ZIP integrity، extraction و row-level QA مسدود.
 - افزودن SOURCE-REVIEW، QA-REPORT، DATA-AVAILABILITY، DATA-DERIVATION، scientific exclusions، licence review، archive manifest، validator و CI metadata-only.
 - disposition: METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
