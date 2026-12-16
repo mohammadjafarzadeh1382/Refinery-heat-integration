@@ -143,3 +143,10 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 - [REF-X acquisition record](independent-historian-validation/REF-X/README.md): official Imperial thesis record, DOI, related 2022 publication, reported 1,240-day / 22-channel measurement scope, source links, data-boundary cautions and acquisition checklist.
 - The thesis PDF was identified but could not be downloaded/mirrored in this work session. The raw timestamped historian panel is not yet in the repository; no independent validation metrics are claimed.
+
+
+## EPA ICR dataset QA update — 17 December 2026
+
+- `EPA-2011-Refinery-ICR/` now has a dataset-specific QA report, a validator for original binary integrity and Component 3 transcriptions, and a dedicated GitHub Actions workflow.
+- Verified archive inventory: 15 original EPA binaries (one Component 1 ACCDB, three Component 2 ZIP packages and eleven docket memorandum PDFs). See `EPA-2011-Refinery-ICR/QA-REPORT.md`.
+- The Component 3 workbook, Component 4 companion spreadsheets and two oversized Component 2 ACCDB files remain unavailable in the repository. This archive is supporting refinery context/feed chemistry, not a complete stream-level HEN or historian dataset.
