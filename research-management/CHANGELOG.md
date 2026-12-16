@@ -107,3 +107,10 @@
 - تلاش دریافت ZIP از endpoint رسمی با DNS failure مواجه شد؛ هیچ binary دریافت یا در GitHub commit نشد؛ MD5/ZIP integrity، extraction و row-level QA مسدود.
 - افزودن SOURCE-REVIEW، QA-REPORT، DATA-AVAILABILITY، DATA-DERIVATION، scientific exclusions، licence review، archive manifest، validator و CI metadata-only.
 - disposition: METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
+
+
+### اجرای CI metadata-only برای دیتاست پنجم
+- Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 با نتیجه SUCCESS؛ commit آزموده‌شده 83862c027e7da722017f6eade10f53fd0009c38c؛ artifact https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359.
+- خروجی: source metadata، signal provenance، anomaly-label schema و discrepancy register PASS.
+- خروجی هم‌زمان: archive NOT_ACQUIRED؛ checksum، ZIP integrity، extraction و row-level QA صریحاً BLOCKED.
+- هیچ وضعیت DONE برای دیتاست ثبت نشد.
