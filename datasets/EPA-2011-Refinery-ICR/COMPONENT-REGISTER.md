@@ -58,3 +58,8 @@ The current EPA landing page was opened and each Component 4 link was followed t
 The EPA landing page pairs each Component 4 memo with a summary spreadsheet. Some component artifacts share the same docket record in the landing page. The CSV crosswalk now marks the memo PDFs and selected public EPA ZIP/ACCDB packages as mirrored where they exist in `datasets/raw-public-binaries/`. It separately marks the companion Excel summary spreadsheets, oversized ACCDBs and facility submissions that remain uncollected.
 
 Official EPA landing page: https://www.epa.gov/stationary-sources-air-pollution/comprehensive-data-collected-petroleum-refining-sector
+
+
+## Archive-state reconciliation — 17 December 2026
+
+The repository tree and binary manifest were rechecked. The current committed archive contains 15 EPA binaries: Component 1 ACCDB (1), Component 2 ZIP packages (3), and public docket memorandum PDFs (11; IDs 0074, 0076 and 0078–0086). This confirms the “mirrored” statuses above. The original Component 3 Excel workbook, separate Component 4 summary spreadsheets and two oversized Component 2 ACCDB files remain unmirrored. Facility submissions 0064–0069 have not been screened and mirrored as a set; each must be checked for public/non-CBI status. See `QA-REPORT.md` and `validate_epa_icr_archive.py` for the reproducible archive check.
