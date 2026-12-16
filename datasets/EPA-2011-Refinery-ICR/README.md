@@ -48,3 +48,7 @@ This section supersedes the earlier provisional statements above that the EPA bi
 The Component 3 workbook itself and the separate Component 4 summary spreadsheets remain unmirrored. The two large Component 2 ACCDB files remain unmirrored. Facility submissions must be screened individually for public/non-CBI status before use. No CBI material is included.
 
 A dataset-specific QA report is now available at `QA-REPORT.md`. The new `validate_epa_icr_archive.py` checks the 15 binary files against the manifest, verifies signatures/integrity and runs the Component 3 transcription checks. The dedicated workflow is `.github/workflows/validate-epa-icr.yml`. Its first run is pending at the time of this documentation update.
+
+## CI verification — 17 December 2026
+
+The dedicated EPA ICR workflow completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49936085138 (tested commit `0d5958d99c306dda103f96d7c6b57028b8fabdab`). It verified the 15 archived EPA binary files against the acquisition manifest, checked PDF/ZIP/ACCDB signatures and integrity, validated the docket crosswalk, and ran the Component 3 CSV checks. This confirms archive integrity and transcription consistency, not missing raw historian or stream-level HEN data.
