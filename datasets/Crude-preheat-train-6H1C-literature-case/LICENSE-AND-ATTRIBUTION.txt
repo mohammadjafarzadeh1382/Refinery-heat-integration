@@ -1,0 +1,10 @@
+Current paper:
+Osman, A.; Mirghani, M.S. (2022). “Energy Savings in the Heat Exchanger Network of an Oil Refinery Pre-Heat Train Unit Using a Path’s Combination at Different HRAT Values.” Processes 10(12), 2541. DOI: 10.3390/pr10122541. CC BY 4.0. Attribute the authors and article; identify GitHub CSVs as transcribed/normalized and QA-derived.
+
+Lineage source:
+Panjeshahi, M.H.; Tahouni, N. (2008). “Pressure drop optimisation in debottlenecking of heat exchanger networks.” Energy 33(6), 942–951. DOI: 10.1016/j.energy.2007.09.013. The author-copy notice restricts the copy to internal non-commercial research and education and bars other reproduction/distribution; the paper is linked/cited but not mirrored or asserted as CC BY.
+
+Prior same-case analysis cited by the 2022 article:
+Ibrahim, M.A.M. (2013). Energy Optimization and Retrofit of Heat Exchanger Networks Case Study: Preheat-Train of the Crude Distillation Unit. University of Gezira. Thesis binary and licence not independently obtained. Cited for lineage only; no thesis text is reproduced or mirrored.
+
+No Government or publisher endorsement is implied. Rights screening is not legal advice; evaluate the exact licence and permission before wider or commercial redistribution of material from the underlying 2008 paper or thesis.
