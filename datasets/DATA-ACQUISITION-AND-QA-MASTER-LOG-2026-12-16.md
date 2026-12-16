@@ -206,3 +206,11 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Article explicitly excludes long-term fouling, coking, corrosion, packing degradation, foaming, leaks and maldistribution; anomalies evolve over minutes to hours. This is not a refinery/HEN/fouling dataset.
 - Official binary download failed in the current environment due DNS resolution failure to zenodo.org; no ZIP bytes were received or committed. No MD5, SHA256, ZIP CRC, extraction, file inventory, row counts, timestamp QA or label QA completed.
 - Metadata-only manifests, variable provenance, anomaly schema, source review, scope exclusion, licence review, validation blocker and validator/workflow have been committed. Gate remains open until archive acquisition and data-level checks.
+
+
+### CI metadata-only — TUM continuous distillation mini-plant
+- Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797: SUCCESS.
+- Tested commit: 83862c027e7da722017f6eade10f53fd0009c38c.
+- Artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359.
+- Log output: metadata/provenance/anomaly labels/discrepancies PASS; original Zenodo ZIP absent; MD5/ZIP CRC/extraction/row-level QA BLOCKED.
+- Repository status remains METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
