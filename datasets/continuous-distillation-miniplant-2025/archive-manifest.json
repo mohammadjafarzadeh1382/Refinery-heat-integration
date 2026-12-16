@@ -21,7 +21,7 @@
     "zenodo_experiments": 28,
     "zenodo_hours": 630,
     "paper_summary_hours_approx": 580,
-    "zenodo_statistics_data_volume": "2.8 GB",
+    "zenodo_statistics_data_volume": ["2.5 GB (newer indexed snapshot)", "263.7 MB (older indexed snapshot)"],
     "zenodo_archive_display_size": "3.6 MB",
     "resolution": "PENDING_ARCHIVE_ACQUISITION_AND_VERSION_RECONCILIATION"
   },
