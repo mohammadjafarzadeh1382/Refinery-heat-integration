@@ -1,0 +1,16 @@
+DATA AVAILABILITY — 6H1C crude preheat-train literature case
+
+Publicly available in the cited literature:
+- 2022 Figure 1, Tables 1–5 and appendices Tables A1–A10 in Osman and Mirghani, Processes 10(12), 2541, DOI 10.3390/pr10122541.
+- 2008 base stream properties/flows and existing heat-transfer coefficients in Panjeshahi and Tahouni, Energy 33(6), 942–951, DOI 10.1016/j.energy.2007.09.013.
+- 2013 thesis metadata cited by the 2022 paper: Ibrahim, M.A.M., University of Gezira. Thesis binary and licence not obtained in this audit.
+
+Not obtained / not available from the audited source files:
+- Author-compiled original data repository or machine-readable model for the 2022 paper. The 2022 Data Availability Statement says data are available upon request.
+- Ibrahim 2013 thesis binary and exact licence terms.
+- Raw refinery historian export or time-series.
+- Site/operator identity as a new separately measured data collection in the 2022 paper.
+- Measurement timestamps, tags, sensor quality flags, calibration history or row-level measured/test/simulation/design lineage.
+- Fluctuating flow, CP, temperatures, fouling resistance, cleaning history, overall U, pressure drop history or equipment performance degradation.
+
+The GitHub CSVs are attributed transcriptions and calculations from published literature, not an author's raw archive or a newly collected refinery dataset.
