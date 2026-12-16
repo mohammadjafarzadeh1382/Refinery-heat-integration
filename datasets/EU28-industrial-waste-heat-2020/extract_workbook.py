@@ -55,6 +55,7 @@ def main() -> None:
             raise AssertionError(f"Corrupt XLSX package member: {corrupt_member}")
 
     OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "WORKBOOK-INSPECTION-ERROR.log").unlink(missing_ok=True)
     wb = load_workbook(SOURCE, data_only=False, read_only=False)
     inventory = {
         "source_file": "datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx",
