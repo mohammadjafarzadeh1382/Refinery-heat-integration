@@ -192,3 +192,30 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 - Artifact گزارش CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382 (ID: 16944232382).
 - CI تمام 15 ردیف Table 1، داده‌های Table 2/3/4/5، تجمیع utility، split-feed، نتایج retrofit و فایل‌های audit را کنترل کرد. residualهای گردکردن و اختلاف‌های منبع در خروجی REVIEW حفظ شدند.
 - پوشه بعدی در ترتیب الفبایی: continuous-distillation-miniplant-2025. Phase 1 کل مخزن همچنان IN_PROGRESS است.
+
+
+## ممیزی دیتاست پنجم — continuous-distillation-miniplant-2025 — 2026-12-16
+
+**وضعیت: METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.** این پرونده هنوز بسته نشده است.
+
+### یافته‌های تأییدشده
+- Zenodo v1: DOI 10.5281/zenodo.17628963؛ انتشار 17 نوامبر 2025؛ مجوز CC BY 4.0.
+- مقاله توصیف‌کننده: Muraleedharan et al., Scientific Data 13, 1369 (2026), DOI 10.1038/s41597-026-08308-7؛ انتشار 1 اکتبر 2026.
+- Zenodo: 28 آزمایش و 630 ساعت؛ متن مقاله 2026: حدود 580 ساعت. این اختلاف باز است و با حدس اصلاح نشده.
+- سه سناریوی آزمایشگاهی: تقطیر آب، جداسازی هتروآزئوتروپیک n-butanol/water و تقطیر واکنشی OME.
+- داده‌ها در شبکه 30 ثانیه‌ای و تحت شرایط عملیاتی ثابت‌اند؛ startup/shutdown حذف شده؛ timestamps فقط HH:MM:SS هستند و تاریخ تقویمی ندارند.
+- سیگنال M103/M203 دبی مستقیم نیست، بلکه از موازنه جرم مخازن بافر مشتق شده؛ برخی سیگنال‌های F-series طبق مقاله قرائت Coriolis هستند.
+- PDIC101/201 فشار تفاضلی به‌عنوان proxy سطح reboiler است، نه اندازه‌گیری مستقیم سطح. سیگنال‌های setpoint و actuator نیز نباید measurement نامیده شوند.
+- نویسندگان صریحاً fouling، coking، corrosion و دیگر خرابی‌های کند را خارج از دامنه اعلام کرده‌اند؛ dataset برای refinery fouling یا HEN validation نیست.
+- ماده‌موازنه نمونه‌ای منبع: 7.9% اتلاف در آب و 6.4% در n-butanol/water؛ این اعداد فقط reported sample-run results هستند، نه اصلاح عمومی همه ردیف‌ها.
+- Zenodo فایل ZIP را 3.6MB و MD5 را 9d57e894374486e130ff9885cd741f7e می‌زند، اما همان صفحه Data Volume را 2.8GB نشان می‌دهد؛ اختلاف هنوز حل نشده.
+
+### Acquisition blocker
+فایل ZIP رسمی از این محیط قابل دریافت نشد؛ درخواست binary به دلیل DNS resolution برای zenodo.org شکست خورد. بنابراین فایل خام در GitHub موجود نیست و هیچ hash verification، extraction، file inventory، row count، timestamp QA یا label QA انجام نشده است. مستندات و metadata در GitHub ذخیره شده‌اند؛ binary همچنان pending است.
+
+### CI metadata-only
+یک validator و workflow ساخته شده‌اند. CI می‌تواند metadata، scenario scope، direct/derived provenance و label schema را بررسی کند و در نبود ZIP صریحاً BLOCKED چاپ کند؛ PASS این workflow به معنی اعتبارسنجی CSVهای خام نیست.
+
+### وضعیت کلی
+این مجموعه فقط یک منبع جانبی برای تست pipeline تحلیل سری زمانی و anomaly detection است و به تعداد پالایشگاه‌ها یا دیتاست‌های صنعتی HEN افزوده نمی‌شود. Phase 1 مخزن همچنان IN_PROGRESS است.
+- دیتاست بعدی طبق ترتیب الفبایی: Crude-preheat-train-6H1C-literature-case.
