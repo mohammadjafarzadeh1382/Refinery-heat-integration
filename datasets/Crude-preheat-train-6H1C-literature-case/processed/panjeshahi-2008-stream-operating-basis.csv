@@ -1,0 +1,8 @@
+stream_name,side,flow_kg_per_s,density_kg_per_m3,Cp_J_per_kg_K,viscosity_cP,thermal_conductivity_W_per_m_K,calculated_CP_kW_per_K,source_table,source_data_role
+Kerosene,hot,23,700,2600,0.3,0.12,59.8,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
+LGO,hot,44,700,2600,0.4,0.12,114.4,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
+HGO,hot,13,750,2600,0.5,0.12,33.8,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
+ATB,hot,56,750,2600,0.5,0.12,145.6,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
+Naphtha,hot,253,630,2600,0.2,0.12,657.8,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
+BPA,hot,148,750,2600,0.4,0.12,384.8,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
+Crude,cold,200,800,2600,1.0,0.12,520.0,Panjeshahi and Tahouni 2008 Table 2,ORIGINAL_SOURCE_CROSSWALK_NOT_2022_TABLE_VALUE
