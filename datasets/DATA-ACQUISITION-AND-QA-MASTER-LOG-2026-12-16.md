@@ -231,3 +231,12 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Dedicated validator: datasets/Crude-preheat-train-6H1C-literature-case/validate_crude_preheat.py. Workflow: .github/workflows/validate-crude-preheat-6h1c.yml.
 - Final CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 SUCCESS; tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd; artifact 17037643252.
 - Disposition: CLOSED FOR LITERATURE REPRODUCTION / HRAT REGRESSION ONLY; NOT INDEPENDENT REFINERY; NOT RAW HISTORIAN.
+
+
+## 8. EPA 2011 Refinery ICR — dedicated QA update (17 December 2026)
+
+The alphabetical dataset review has reached `EPA-2011-Refinery-ICR` (after 10SP1, Aramco Yanbu, Azzawiya exergy, Canadian FCC and crude preheat 6H1C).
+
+A repository-tree and manifest audit confirms 15 original EPA binaries committed under `datasets/raw-public-binaries/EPA/`: one Component 1 non-CBI ACCDB, three Component 2 ZIP packages and eleven Component 1–4 docket memorandum PDFs. A new `datasets/EPA-2011-Refinery-ICR/QA-REPORT.md` documents the scope and limits. `validate_epa_icr_archive.py` checks SHA-256, byte sizes, PDF/ZIP/ACCDB signatures and integrity, the docket crosswalk, and the Component 3 CSV transcriptions. A dedicated path-filtered workflow `.github/workflows/validate-epa-icr.yml` has been added; its first run must be checked before this dataset is marked CI-verified.
+
+Important boundary: Component 3 is feed chemistry/physical-property evidence, not process-stream Cp(T), enthalpy or exchanger duty. EPA's public release excludes CBI. The full Component 3 workbook, Component 4 companion spreadsheets, two oversized Component 2 ACCDBs, and full screened facility submissions remain incomplete. No raw historian or complete HEN dataset is claimed.
