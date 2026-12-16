@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import re
+import zipfile
 from pathlib import Path
 from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter
@@ -46,9 +47,12 @@ def main() -> None:
     source_hash = digest(SOURCE)
     if source_hash != EXPECTED_SHA256:
         raise AssertionError(f"Original workbook SHA-256 mismatch: {source_hash}")
-    with SOURCE.open("rb") as stream:
-        if stream.read(4) != b"PK\\x03\\x04":
-            raise AssertionError("Original workbook does not have a ZIP/XLSX container signature")
+    if not zipfile.is_zipfile(SOURCE):
+        raise AssertionError("Original workbook is not a valid ZIP/XLSX container")
+    with zipfile.ZipFile(SOURCE) as archive:
+        corrupt_member = archive.testzip()
+        if corrupt_member is not None:
+            raise AssertionError(f"Corrupt XLSX package member: {corrupt_member}")
 
     OUT.mkdir(parents=True, exist_ok=True)
     wb = load_workbook(SOURCE, data_only=False, read_only=False)
