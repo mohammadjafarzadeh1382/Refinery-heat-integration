@@ -31,3 +31,8 @@ The official landing page lists non-CBI Component 1, Component 2, Component 3 an
 Bouchard, A. (2012). *Summary of Distillation Feed Composition Analysis*. U.S. Environmental Protection Agency, EPA-HQ-OAR-2010-0682-0078, 30 March 2012.
 
 The full public-file acquisition route is indexed in `EPA-DOCKET-ITEM-CROSSWALK.csv`, including exact Component 1, 2 and 4 docket item IDs. The index does not claim that the original binaries were downloaded.
+
+
+## Archive-state correction — 17 December 2026
+
+The earlier “Full public EPA files” paragraph is superseded with respect to the Component 1 and Component 2 binaries and the eleven linked docket memorandum PDFs: these 15 original EPA files are now confirmed in the GitHub tree and acquisition manifest. The Component 3 companion Excel workbook remains unmirrored, as do the separate Component 4 summary spreadsheets and two oversized Component 2 ACCDB files. The transcribed aggregate tables remain based on the published memorandum, not the unavailable workbook.
