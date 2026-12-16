@@ -1,8 +1,8 @@
-segment_order,exchanger,crude_in_C,crude_out_C,heat_duty_kW,CP_kW_per_C,source
-1,E6,20.00,31.54,6000,520,Figure 1 (calculated temperature endpoints)
-2,E5,31.54,75.77,23000,520,Figure 1 (calculated temperature endpoints)
-3,E4,75.77,90.19,7500,520,Figure 1 (calculated temperature endpoints)
-4,E3,90.19,119.04,15000,520,Figure 1 (calculated temperature endpoints)
-5,E2,119.04,193.04,38480,520,Figure 1 (calculated temperature endpoints)
-6,E1,193.04,235.35,22000,520,Figure 1 (calculated temperature endpoints)
-7,H,235.35,390.00,80418,520,Figure 1 (calculated temperature endpoints)
+segment_order,exchanger,crude_in_C,reported_crude_out_C,heat_duty_kW,CP_kW_per_C,source,cumulative_duty_calculated_out_C,reported_minus_calculated_C
+1,E6,20.00,31.54,6000,520,Figure 1 (calculated temperature endpoints),31.53846154,0.00153846
+2,E5,31.54,75.77,23000,520,Figure 1 (calculated temperature endpoints),75.76923077,0.00076923
+3,E4,75.77,90.19,7500,520,Figure 1 (calculated temperature endpoints),90.19230769,-0.00230769
+4,E3,90.19,119.04,15000,520,Figure 1 (calculated temperature endpoints),119.03846154,0.00153846
+5,E2,119.04,193.04,38480,520,Figure 1 (calculated temperature endpoints),193.03846154,0.00153846
+6,E1,193.04,235.35,22000,520,Figure 1 (calculated temperature endpoints),235.34615385,0.00384615
+7,H,235.35,390.00,80418,520,Figure 1 (calculated temperature endpoints),389.99615385,0.00384615
