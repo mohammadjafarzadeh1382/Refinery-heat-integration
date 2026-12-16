@@ -99,3 +99,9 @@
 - Acquisition: ZIP (3.6MB; MD5 9d57e894374486e130ff9885cd741f7e) could not be downloaded from this runtime due DNS failure. 2.5GB and 263.7MB record-statistics snapshots vs 3.6MB file listing unresolved. No binary or row-level QA archived.
 - اثر: metadata audit completed; binary acquisition, MD5/SHA256, extraction, file inventory and all row-level QA remain required.
 - وضعیت: OPEN / BINARY_NOT_ACQUIRED / ROW_LEVEL_QA_BLOCKED.
+
+
+### تکمیل شواهد اجرایی DEC-012
+- Metadata CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 با وضعیت SUCCESS؛ tested commit 83862c027e7da722017f6eade10f53fd0009c38c؛ artifact https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359.
+- متن log تأیید کرد metadata/provenance/label schema PASS است، اما archive absent است و checksum، extraction و row-level QA را BLOCKED اعلام کرد.
+- وضعیت تصمیم همچنان OPEN است و تا دریافت binary هیچ DONE برای dataset ثبت نمی‌شود.
