@@ -116,3 +116,15 @@ A draft EPA crosswalk clarification request is stored under `requests/`; it is n
 | Raw refinery historian/fouling data acquired | NO |
 
 **Final disposition:** The EPA ICR is accepted as a public supporting source for multi-refinery context and feed chemistry. It is not accepted as a stream-level HEN benchmark or raw historian validation dataset. The absence of thermal stream variables is an evidence boundary, not permission to infer or fabricate them.
+
+## 8. Verified CI execution
+
+Dedicated workflow: `.github/workflows/validate-epa-icr.yml`
+
+- GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49936085138
+- Tested commit: `0d5958d99c306dda103f96d7c6b57028b8fabdab`
+- Result: **SUCCESS**
+- The run verified all 15 manifest-listed EPA binaries against their exact byte counts and SHA-256 hashes; checked the PDF, ZIP and ACCDB signatures/integrity; checked the docket crosswalk; and ran the Component 3 transcription validator.
+- The ACCDB check uses the Microsoft ACE database header (`00 01 00 00` followed by `Standard ACE DB`), not an OLE compound-file signature.
+
+A passing CI run establishes integrity of the committed files and internal transcription checks only. It does not remove the data-availability limits in Sections 5–6.
