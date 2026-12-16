@@ -1,0 +1,29 @@
+{
+  "dataset_id": "CONTINUOUS-DISTILLATION-MINIPLANT-2025",
+  "record_url": "https://zenodo.org/records/17628963",
+  "dataset_doi": "10.5281/zenodo.17628963",
+  "zenodo_version": "v1",
+  "zenodo_publication_date": "2025-11-17",
+  "paper_doi": "10.1038/s41597-026-08308-7",
+  "paper_publication_date": "2026-10-01",
+  "source_filename": "ContinuousDistillationData.zip",
+  "source_display_size": "3.6 MB",
+  "source_md5_expected": "9d57e894374486e130ff9885cd741f7e",
+  "source_sha256_verified": null,
+  "license": "CC BY 4.0",
+  "archive_acquired": false,
+  "archive_committed_to_github": false,
+  "md5_verified": false,
+  "zip_integrity_verified": false,
+  "file_inventory_completed": false,
+  "row_level_qa_completed": false,
+  "source_metadata_discrepancies": {
+    "zenodo_experiments": 28,
+    "zenodo_hours": 630,
+    "paper_summary_hours_approx": 580,
+    "zenodo_statistics_data_volume": "2.8 GB",
+    "zenodo_archive_display_size": "3.6 MB",
+    "resolution": "PENDING_ARCHIVE_ACQUISITION_AND_VERSION_RECONCILIATION"
+  },
+  "acquisition_blocker": "Current execution environment could not resolve zenodo.org when requesting the binary ZIP. No archive bytes are present in this repository."
+}
