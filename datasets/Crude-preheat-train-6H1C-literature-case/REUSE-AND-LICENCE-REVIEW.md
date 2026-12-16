@@ -18,3 +18,7 @@ The 2022 article cites Ibrahim, M.A.M. (2013), *Energy Optimization and Retrofit
 - Do not claim that the dataset is a new independent refinery or that source input tables are raw Historian records.
 
 This review is a research-side reuse screening, not legal advice. Check original publisher terms and source author permissions before commercial redistribution or reuse of any non-CC-BY underlying material.
+
+
+## Deeper lineage works not obtained
+The 2008 paper cites Panjeshahi's 1992 UMIST PhD thesis and Polley, Panjeshahi and Jegede (1990) for background on the crude preheat train / pressure-drop retrofit. The binaries and rights terms for these older sources were not independently obtained. They are listed as bibliographic lineage leads only; no text or figures from them are mirrored or reproduced in this repository.
