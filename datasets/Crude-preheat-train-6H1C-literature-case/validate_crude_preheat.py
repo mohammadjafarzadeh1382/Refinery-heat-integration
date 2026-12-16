@@ -112,7 +112,7 @@ def main() -> None:
             ("area_m2", area),
             ("shell_side_h_kW_m2_K", h),
         ):
-            close(number(row, key), value, 1e-10, f"{sid}/{key}")
+            close(number(row, key, blank=0.0 if key == "cooler_duty_kW" else None), value, 1e-10, f"{sid}/{key}")
         require(row["process_exchanger"] == exchanger, f"{sid}: exchanger assignment mismatch")
         require(row["post_exchanger_cooler"] == cooler, f"{sid}: cooler assignment mismatch")
         if cooler_out is None:
@@ -129,7 +129,7 @@ def main() -> None:
     close(number(crude, "cooler_duty_kW"), 80418.0, 1e-10, "Crude heater duty")
 
     process_duties = sum(number(stream_map[sid], "exchanger_duty_kW") for sid in EXPECTED_STREAMS)
-    cooler_duties = sum(number(stream_map[sid], "cooler_duty_kW") for sid in EXPECTED_STREAMS)
+    cooler_duties = sum(number(stream_map[sid], "cooler_duty_kW", blank=0.0) for sid in EXPECTED_STREAMS)
     total_area = sum(number(stream_map[sid], "area_m2") for sid in EXPECTED_STREAMS)
     close(process_duties, 111980.0, 1e-9, "Process duty total")
     close(cooler_duties, 53536.0, 1e-9, "Cooler duty total")
@@ -300,7 +300,7 @@ def main() -> None:
         close(number(audit, "calculated_sum_kW"), sum_q, 1e-9, f"Stored utility audit sum {key}")
         close(number(audit, "reported_total_kW"), total, 1e-9, f"Stored utility audit source total {key}")
         close(number(audit, "residual_kW"), residual, 1e-9, f"Stored utility audit residual {key}")
-        neg_count = sum(number(utility_audit_map[key]["negative_utility_count"]) for _ in [0])
+        neg_count = number(audit, "negative_utility_count")
         vals = [number(r, f"Q_C{i}_kW") for i in range(1, 6)] + [number(r, "Q_H_kW")
                 for r in utility_rows if int(r["option"]) == key[0] and r["hrat_C"] == key[1]]
         actual_negative_count = sum(v < 0 for v in vals)
