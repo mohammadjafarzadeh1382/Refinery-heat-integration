@@ -127,7 +127,7 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Muraleedharan, A. et al. (2026), “Time series data with and without anomalies from a continuous distillation plant,” *Scientific Data*, 13, 1369. DOI: https://doi.org/10.1038/s41597-026-08308-7.
 - Dataset: https://zenodo.org/records/17628963; DOI: https://doi.org/10.5281/zenodo.17628963.
 - Repository: `datasets/continuous-distillation-miniplant-2025/`.
-- 28 experiments and 630 hours of data across three laboratory scenarios, with 30-second sensor/actuator data and anomaly metadata; CC BY 4.0. This is measured lab process data, not a refinery and not a long-term fouling dataset. ZIP is 3.6 MB; metadata is committed but binary download failed due DNS in this session.
+- Zenodo v1 (published 2025-11-17) describes 28 experiments and 630 h across water, n-butanol/water and reactive OME mini-plant scenarios; the 2026 paper says approximately 580 h, so duration is an unresolved version discrepancy. Data are 30-second steady-operation records with anomaly metadata; timestamp strings have no calendar date and startup/shutdown are removed. F-series Coriolis readings are distinguished from M103/M203 bottoms-flow values derived from buffer-vessel balances. The paper explicitly excludes long-term fouling/coking/corrosion, so this is not refinery/HEN/fouling evidence. Zenodo licence CC BY 4.0; MIT applies only to related code repositories. Archive listing is 3.6 MB (MD5 9d57e894374486e130ff9885cd741f7e), while Zenodo statistics display 2.8 GB. The ZIP could not be downloaded from this runtime due DNS failure; metadata is archived but binary and row-level QA remain BLOCKED. See SOURCE-VERSION-AND-DISCREPANCY-LOG.md.
 
 ## 4. Academic benchmark archives
 
