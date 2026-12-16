@@ -247,3 +247,26 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] CAN-FCC-D15 ایجاد validator قطعی و CI اختصاصی path-triggered؛ run 49678331183 موفق، commit آزموده‌شده 1524373066f5e9de0e7d451c43875927dc08292f و artifact 16944232382 بایگانی شد.
 
 **Gate دیتاست Canadian FCC: CLOSED FOR PUBLISHED CASE-STUDY AND CROSS-PINCH REFERENCE ONLY.** بسته‌شدن این Gate به معنی raw historian validation یا full independent Pinch reproduction نیست.
+
+
+## رکورد ممیزی دیتاست پنجم — continuous-distillation-miniplant-2025 — 2026-12-16
+- [x] MINI-D01 بررسی Zenodo record، DOI، نسخه v1، تاریخ انتشار داده و CC BY 4.0.
+- [x] MINI-D02 بررسی مقاله Scientific Data 2026 و تطبیق عنوان/DOI/تاریخ انتشار با Zenodo.
+- [x] MINI-D03 استخراج دامنه سه سناریوی آب، n-butanol/water و OME از منبع.
+- [x] MINI-D04 مستندسازی شبکه 30 ثانیه، timestamps ساعت‌محور بدون تاریخ، و حذف startup/shutdown.
+- [x] MINI-D05 مستندسازی تفاوت سیگنال‌های مستقیم Coriolis، دبی bottoms مشتق‌شده، DP proxy و setpoint/actuator.
+- [x] MINI-D06 ثبت semantics برچسب‌های common و advanced anomaly.
+- [x] MINI-D07 مستندسازی material-balance losses منبع و عدم اعمال correction عمومی.
+- [x] MINI-D08 تعیین محدودیت علمی قطعی: نه refinery HEN، نه long-term fouling، نه industrial Historian.
+- [x] MINI-D09 ثبت مجوز CC BY 4.0 و تفکیک MIT software licence.
+- [x] MINI-D10 ثبت اختلاف Zenodo 630h و article ~580h و discrepancy فایل 3.6MB در برابر statistics حجم 2.8GB.
+- [x] MINI-D11 ایجاد source metadata, scenario, signal-provenance, anomaly-label و archive manifests.
+- [x] MINI-D12 ایجاد metadata validator و path-triggered CI که در نبود archive وضعیت BLOCKED را صریح چاپ می‌کند.
+- [ ] MINI-D13 دریافت فایل رسمی ZIP از Zenodo و ذخیره unchanged در raw/.
+- [ ] MINI-D14 تأیید MD5، محاسبه SHA-256، آزمون CRC و ثبت فهرست کامل archive.
+- [ ] MINI-D15 استخراج و ممیزی تمام CSV/YAML/feature-overview/concentration files.
+- [ ] MINI-D16 محاسبه row counts، experiment durations، timestamps، missingness، duplicates، ranges و label-vs-metadata consistency.
+- [ ] MINI-D17 بازحساب sample material balances و تفکیک measured/derived signals.
+- [ ] MINI-D18 بستن Gate با CI نهایی روی binary و row-level QA؛ تا قبل از این مرحله وضعیت dataset DONE نیست.
+
+**Gate فعلی: OPEN — METADATA REVIEWED; BINARY NOT ACQUIRED; ROW-LEVEL QA BLOCKED.**
