@@ -208,7 +208,7 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 - PDIC101/201 فشار تفاضلی به‌عنوان proxy سطح reboiler است، نه اندازه‌گیری مستقیم سطح. سیگنال‌های setpoint و actuator نیز نباید measurement نامیده شوند.
 - نویسندگان صریحاً fouling، coking، corrosion و دیگر خرابی‌های کند را خارج از دامنه اعلام کرده‌اند؛ dataset برای refinery fouling یا HEN validation نیست.
 - ماده‌موازنه نمونه‌ای منبع: 7.9% اتلاف در آب و 6.4% در n-butanol/water؛ این اعداد فقط reported sample-run results هستند، نه اصلاح عمومی همه ردیف‌ها.
-- Zenodo فایل ZIP را 3.6MB و MD5 را 9d57e894374486e130ff9885cd741f7e می‌زند، اما همان صفحه Data Volume را 2.8GB نشان می‌دهد؛ اختلاف هنوز حل نشده.
+- Zenodo فایل ZIP را 3.6MB و MD5 را 9d57e894374486e130ff9885cd741f7e می‌زند؛ snapshotهای ایندکس‌شده Zenodo آمار حجم رکورد را 2.5GB و 263.7MB نشان می‌دهند. تفاوت این ارقام با اندازه فایل فهرست‌شده هنوز حل نشده است.
 
 ### Acquisition blocker
 فایل ZIP رسمی از این محیط قابل دریافت نشد؛ درخواست binary به دلیل DNS resolution برای zenodo.org شکست خورد. بنابراین فایل خام در GitHub موجود نیست و هیچ hash verification، extraction، file inventory، row count، timestamp QA یا label QA انجام نشده است. مستندات و metadata در GitHub ذخیره شده‌اند؛ binary همچنان pending است.
