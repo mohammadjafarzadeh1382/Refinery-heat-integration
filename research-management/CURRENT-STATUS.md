@@ -228,3 +228,31 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 - QA artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359 (ID 16945411359).
 - CI چهار دسته کنترل metadata، provenance، label domains و discrepancy register را PASS کرد؛ همچنین صریحاً چاپ کرد: BLOCKED — original ZIP absent; checksum, ZIP, extraction and row-level QA not run.
 - این نتیجه وضعیت را از METADATA_REVIEWED فراتر نمی‌برد. Gate خام همچنان OPEN است.
+
+
+## بسته‌شدن ممیزی دیتاست ششم — Crude-preheat-train-6H1C-literature-case — 2026-12-16
+
+**وضعیت: CLOSED_FOR_LITERATURE_CASE_REPRODUCTION; NOT_INDEPENDENT_REFINERY; NOT_RAW_HISTORIAN.**
+
+### خروجی ممیزی و بازتولید
+- منبع اصلی: Osman و Mirghani (2022)، *Processes* 10(12), 2541، DOI 10.3390/pr10122541؛ مقاله مورد را مثال ادبیات پیشین معرفی می‌کند، نه داده‌برداری مستقل جدید.
+- زنجیره منبع: مرجع [20] مقاله 2022، Panjeshahi و Tahouni (2008) است؛ همان داده‌ها در پایان‌نامه Ibrahim (2013) نیز بنا بر تصریح مقاله استفاده شده‌اند. مقاله 2008 خودش به منابع عمیق‌تر 1992 و 1990 اشاره می‌کند؛ فایل‌ها و حقوق آن‌ها دریافت نشده و منشأ اولیه کامل هنوز بسته نشده است.
+- شبکه پایه: 6 جریان گرم، 1 جریان سرد نفت خام، 6 مبدل فرایندی، 1 کوره و 5 کولر؛ HRAT پایه 35°C.
+- Duty مبدل‌های فرایندی 111,980 kW؛ Duty کوره 80,418 kW؛ کولرها 53,536 kW؛ مجموع Utility برابر 133,954 kW؛ مجموع مساحت شش مبدل 6,960 m².
+- 7 ردیف شبکه پایه، 7 مرحله گرم‌کردن نفت خام، 11 مسیر Utility، 5 ترکیب مسیر و 160 ردیف پیوست HRAT (80 فرایندی + 80 utility) در GitHub ذخیره شد.
+- مقایسه منبع 2008 و 2022 نشان داد CP حاصل از دبی×Cp برای هر هفت جریان با Figure 1 مقاله 2022 منطبق است. ضرایب HGO و ATB اختلاف کوچک دارند؛ BPA اختلاف معنادار +59.6 W/m²K دارد و بدون اصلاح خام ثبت شد.
+- دماهای خروجی مبدل فرایندی از دمای خروجی کولر تفکیک شد؛ کنترل CP×DeltaT و موازنه کلی نفت خام مجدداً محاسبه شد.
+- اختلاف‌های پیوست حفظ شدند: A4 گزینه4 در HRAT 10/12/14 +4kW؛ A5 گزینه5 در HRAT12 −100kW؛ A6 گزینه1 در HRAT2 −2kW. Dutyهای منفی کولر C1 در گزینه‌های2و4 برای HRAT<10°C به‌عنوان نقاط نامعتبر source-flagged شدند.
+- economics برگرفته از نمودارها به‌صورت approximate علامت‌گذاری شد؛ برچسب هزینه Table2 با مبنای سالانه هزینه‌ها ابهام دارد.
+- فایل‌های source review، QA، data derivation، availability و licence/attribution ثبت شدند؛ هیچ داده Historian یا fouling ساخته/ادعا نشده است.
+
+### CI نهایی
+- GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 — SUCCESS.
+- Job: 6H1C base network, lineage and HRAT appendix QA — completed success.
+- Commit آزموده‌شده: 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd.
+- Artifact گزارش QA: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515/artifacts/17037643252 (ID 17037643252).
+- CI همه 7 ردیف پایه، crosswalk، مسیرها، 80+80 ردیف پیوست، جمع‌ها، negative-duty flags و HRATهای بهینه را کنترل کرد؛ residualها به‌صورت REVIEW در گزارش باقی ماندند.
+
+### محدودیت و وضعیت کلی
+این Gate فقط برای بازتولید ادبیات و آزمون HRAT/path-combination بسته است. این مورد یک پالایشگاه مستقل جدید نیست؛ داده خام Historian، تاریخچه Fouling/Cleaning، فشارافت متغیر و تأیید اپراتور پالایشگاه در دسترس نیست. Phase 1 کل مخزن همچنان IN_PROGRESS است.
+- پوشه بعدی طبق فهرست واقعی پوشه‌های datasets/: EPA-2011-Refinery-ICR.
