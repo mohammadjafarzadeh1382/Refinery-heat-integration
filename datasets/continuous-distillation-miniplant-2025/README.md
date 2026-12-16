@@ -51,7 +51,7 @@ The official record and metadata have been reviewed. The original Zenodo ZIP cou
 - timestamp gap/duplicate, missingness, range and label checks;
 - recomputation of material balances from raw records.
 
-The Zenodo record displays the ZIP at 3.6 MB but also shows 2.8 GB in its record data-volume statistics; this is unresolved and must not be conflated. The manifest in archive-manifest.json tracks both figures.
+The Zenodo file listing displays the ZIP at 3.6 MB, while separate indexed snapshots show record-level data-volume figures of 2.5 GB and 263.7 MB. Their relationship is unresolved and they must not be conflated. The manifest in archive-manifest.json tracks these separate observations.
 
 GitHub currently contains metadata and audit documentation only. The raw ZIP has **not** been committed. The status is METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED. Do not call this dataset complete until the original ZIP and all file-level checks are archived.
 
