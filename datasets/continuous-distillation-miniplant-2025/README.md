@@ -67,3 +67,7 @@ GitHub currently contains metadata and audit documentation only. The raw ZIP has
 - raw/README.md — instructions for depositing the original ZIP unchanged.
 - processed/README.md — no derived time-series data created yet.
 - validate_miniplant.py and GitHub Actions workflow — metadata checks plus optional archive checksum/ZIP-integrity gate.
+
+
+## CI status
+Metadata-only GitHub Actions validation succeeded: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49679854656. Tested commit: 3d59cd1fa76bc6a1cad7187a1ffe94be257751bf. Log artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49679854656/artifacts/16945281538 (ID 16945281538). The job explicitly reports ARCHIVE_STATUS: NOT_ACQUIRED; METADATA_ONLY_QA. It is not a raw ZIP or row-level data validation.
