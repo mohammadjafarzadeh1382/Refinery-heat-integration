@@ -1,0 +1,145 @@
+{
+  "source_file": "datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx",
+  "source_bytes": 83341,
+  "source_sha256": "c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e",
+  "workbook_properties": {
+    "creator": "A.J. Marina",
+    "title": null,
+    "subject": null,
+    "description": null,
+    "created": "2020-06-17T14:42:30",
+    "modified": "2020-09-17T19:25:19"
+  },
+  "sheet_count": 2,
+  "sheets": [
+    {
+      "index": 1,
+      "title": "Dataset",
+      "state": "visible",
+      "max_row": 312,
+      "max_column": 29,
+      "nonempty_cell_count": 1828,
+      "nonempty_row_count": 242,
+      "merged_ranges": [
+        "L216:L222",
+        "L249:L259",
+        "K236:K239",
+        "K223:K224",
+        "B15:I34",
+        "K232:K235",
+        "K260:K264",
+        "B2:C2",
+        "K228:K231",
+        "K249:K259",
+        "K240:K241",
+        "L242:L248",
+        "L240:L241",
+        "K46:K47",
+        "L225:L226",
+        "K216:K222",
+        "C45:F45",
+        "K225:K226",
+        "K242:K248",
+        "L223:L224",
+        "L236:L239",
+        "L232:L235",
+        "L46:L47",
+        "L228:L231",
+        "L260:L264",
+        "G45:J45"
+      ],
+      "freeze_panes": null,
+      "auto_filter": null,
+      "formula_count_sample_capped_at_100": 10,
+      "formula_examples": [
+        {
+          "cell": "C38",
+          "formula": "=SUM(D49:D88)/1000"
+        },
+        {
+          "cell": "D38",
+          "formula": "=SUM(H49:H88)/1000"
+        },
+        {
+          "cell": "C39",
+          "formula": "=SUM(D90:D179)/1000"
+        },
+        {
+          "cell": "D39",
+          "formula": "=SUM(H90:H179)/1000"
+        },
+        {
+          "cell": "C40",
+          "formula": "=SUM(D181:D214)/1000"
+        },
+        {
+          "cell": "D40",
+          "formula": "=SUM(H181:H214)/1000"
+        },
+        {
+          "cell": "C41",
+          "formula": "=SUM(D216:D264)/1000"
+        },
+        {
+          "cell": "D41",
+          "formula": "=SUM(H216:H264)/1000"
+        },
+        {
+          "cell": "C42",
+          "formula": "=SUM(D49:D264)/1000"
+        },
+        {
+          "cell": "D42",
+          "formula": "=SUM(H49:H264)/1000"
+        }
+      ],
+      "export": "datasets/EU28-industrial-waste-heat-2020/processed/raw-grid-01-dataset.csv",
+      "export_data_rows": 312
+    },
+    {
+      "index": 2,
+      "title": "References",
+      "state": "visible",
+      "max_row": 282,
+      "max_column": 10,
+      "nonempty_cell_count": 49,
+      "nonempty_row_count": 31,
+      "merged_ranges": [
+        "C50:E50",
+        "C44:E44",
+        "C41:E41",
+        "B7:C7",
+        "C40:E40",
+        "C43:E43",
+        "C51:E51",
+        "C46:E46",
+        "B12:C12",
+        "C36:E36",
+        "B11:C11",
+        "C39:E39",
+        "C48:E48",
+        "B8:C8",
+        "G36:J36",
+        "C38:E38",
+        "C37:E37",
+        "B10:C10",
+        "C49:E49",
+        "B9:C9",
+        "C34:E34",
+        "C42:E42",
+        "B6:C6",
+        "B5:C5",
+        "C45:E45",
+        "B15:I30",
+        "C35:E35",
+        "C47:E47"
+      ],
+      "freeze_panes": null,
+      "auto_filter": null,
+      "formula_count_sample_capped_at_100": 0,
+      "formula_examples": [],
+      "export": "datasets/EU28-industrial-waste-heat-2020/processed/raw-grid-02-references.csv",
+      "export_data_rows": 282
+    }
+  ]
+}\n

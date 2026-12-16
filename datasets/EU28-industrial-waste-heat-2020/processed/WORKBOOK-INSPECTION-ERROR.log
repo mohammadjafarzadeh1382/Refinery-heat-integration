@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "/home/runner/work/Refinery-heat-integration/Refinery-heat-integration/datasets/EU28-industrial-waste-heat-2020/extract_workbook.py", line 153, in <module>
-    main()
-  File "/home/runner/work/Refinery-heat-integration/Refinery-heat-integration/datasets/EU28-industrial-waste-heat-2020/extract_workbook.py", line 51, in main
-    raise AssertionError("Original workbook does not have a ZIP/XLSX container signature")
-AssertionError: Original workbook does not have a ZIP/XLSX container signature
