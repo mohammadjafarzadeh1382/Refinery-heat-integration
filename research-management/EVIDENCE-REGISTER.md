@@ -109,3 +109,17 @@
 | EV-049 | semantics anomaly labels | anomaly-label-schema.csv | پنج common binary، سه advanced 0–3 و یک natural binary label class ثبت شد |
 | EV-050 | محدودیت‌ها و عدم دسترسی binary | SOURCE-VERSION-AND-DISCREPANCY-LOG.md؛ DATA-AVAILABILITY.txt؛ raw/README.md | 630h Zenodo در برابر ~580h article؛ 3.6MB در برابر آمار 2.5GB و 263.7MB در snapshotهای جداگانه؛ binary از محیط فعلی به دلیل DNS دریافت نشد؛ row-level QA انجام نشده |
 | EV-051 | validator و CI metadata-only | validate_miniplant.py؛ .github/workflows/validate-continuous-distillation-miniplant.yml؛ https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 | CI SUCCESS؛ tested commit 83862c027e7da722017f6eade10f53fd0009c38c؛ artifact 16945411359؛ log صریحاً archive را NOT_ACQUIRED / BLOCKED اعلام می‌کند؛ row-level QA انجام نشده |
+
+
+## 11. شواهد بسته ممیزی Crude preheat train 6H1C literature case
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-052 | مقاله اصلی و محدوده | Osman & Mirghani (2022), Processes 10(12), 2541, DOI 10.3390/pr10122541؛ SOURCE-REVIEW.md | مثال ادبیات HEN با 6H/1C؛ نه داده‌برداری مستقل جدید |
+| EV-053 | lineage 2008/2013 و منابع عمیق‌تر | processed/source-lineage-crosswalk.csv؛ processed/panjeshahi-2008-stream-operating-basis.csv؛ SOURCE-REVIEW.md | CP×flow×Cp crosswalk برای 7 جریان؛ 2013 thesis و منابع 1992/1990 binaries not obtained |
+| EV-054 | شبکه پایه و انرژی | processed/streams.csv؛ processed/utilities.csv؛ validation/energy-balance-check.csv | 7 base rows؛ Q process 111,980kW؛ heater80,418kW؛ cooler53,536kW؛ source residual −2kW total |
+| EV-055 | دما و مرحله crude heating | processed/crude-feed-heating-segments.csv؛ SOURCE-REVIEW.md | هفت endpoint تجمعی محاسبه‌شده؛ outlet مبدل و cooler از هم تفکیک شدند |
+| EV-056 | مسیرها و ترکیبات | processed/utility-paths.csv؛ processed/combined-path-options.csv | 11 مسیر و 5 option؛ Option5 شامل A,F,B,C,D,E است |
+| EV-057 | Appendix A1-A5 و A6-A10 | processed/process-exchanger-hrat-results.csv؛ processed/utility-hrat-results.csv | 80 ردیف process و 80 ردیف utility |
+| EV-058 | کنترل جمع‌های appendices و source discrepancies | validation/process-hrat-total-reconciliation.csv؛ validation/utility-hrat-total-reconciliation.csv؛ validation/source-discrepancies.csv | اختلاف‌های +4kW، −100kW، −2kW و negative utility options ثبت و نگه داشته شد |
+| EV-059 | حقوق و محدوده داده | REUSE-AND-LICENCE-REVIEW.md؛ LICENSE-AND-ATTRIBUTION.txt؛ DATA-AVAILABILITY.txt | 2022 CC BY4.0؛ 2008/2013/1992 restrictions or rights unresolved; no raw Historian |
+| EV-060 | validator و CI نهایی | validate_crude_preheat.py؛ .github/workflows/validate-crude-preheat-6h1c.yml؛ https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 | SUCCESS؛ tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd؛ artifact 17037643252 |
