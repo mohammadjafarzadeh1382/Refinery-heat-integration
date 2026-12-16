@@ -24,7 +24,7 @@
 
 ## Source-version and metadata discrepancies
 1. Zenodo describes 28 experiments and 630 hours; the 2026 article's indexed Background & Summary describes approximately 580 hours. Earlier preprint summary tables give 630 hours. Keep this unresolved until the exact v1 ZIP is inspected and each experiment duration is computed.
-2. Zenodo lists the ZIP at 3.6 MB, while its statistics panel displays 2.8 GB total data volume. These are different metadata fields and their relationship is not established.
+2. Zenodo lists the ZIP at 3.6 MB, while separate indexed snapshots show record-level data volume of 2.5 GB and 263.7 MB. These are different metadata observations and their relationship is not established.
 3. The dataset record title and final journal article title differ slightly; both DOI citations are preserved.
 
 ## Scientific-use disposition
