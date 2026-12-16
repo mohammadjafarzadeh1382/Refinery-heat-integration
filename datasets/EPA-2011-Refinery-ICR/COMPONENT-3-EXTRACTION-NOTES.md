@@ -50,3 +50,8 @@ The nine facility-level examples in the selected CSV were checked against the co
 - Table V-3: facility counts in published analyte ranges for API gravity, sulfur, chlorine, mercury, lead and nickel.
 
 See `COMPONENT-3-PUBLIC-AGGREGATES.md` for interpretation and limitations. The values in these tables are not refinery process-stream Cp, pressure, composition, enthalpy or historian records.
+
+
+## Archive-state correction — 17 December 2026
+
+The earlier “Remaining EPA acquisition work” paragraph above is superseded for the original public binary packages and memorandum PDFs: the current GitHub tree and `datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv` confirm that the Component 1 non-CBI ACCDB, three Component 2 ZIP packages and all eleven linked docket memorandum PDFs are committed unchanged. The Component 3 companion Excel workbook is still not mirrored. The nine facility rows and Tables V-1 to V-3 remain PDF-derived transcriptions, not a complete workbook extraction. A dedicated archive integrity validator and CI workflow now cover the committed files.
