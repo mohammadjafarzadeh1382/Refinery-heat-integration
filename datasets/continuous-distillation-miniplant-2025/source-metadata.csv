@@ -11,7 +11,7 @@ paper_publication_date,2026-10-01,Publisher / PubMed,VERIFIED
 zenodo_authoritative_archive,ContinuousDistillationData.zip,Zenodo file listing,VERIFIED_METADATA_ONLY
 zenodo_archive_size_display,3.6 MB,Zenodo file listing,VERIFIED_METADATA_ONLY
 zenodo_archive_md5,9d57e894374486e130ff9885cd741f7e,Zenodo file listing,VERIFIED_METADATA_ONLY
-zenodo_record_displayed_data_volume,2.8 GB,Zenodo record statistics,UNRESOLVED_VS_FILE_SIZE
+zenodo_record_displayed_data_volume,2.5 GB newer indexed snapshot; 263.7 MB older indexed snapshot,Zenodo record statistics snapshots,UNRESOLVED_VS_3.6_MB_ARCHIVE_LISTING
 license,CC BY 4.0,Zenodo record,VERIFIED
 experiments_zenodo_description,28,Zenodo record,VERIFIED_METADATA_ONLY
 operation_hours_zenodo_description,630,Zenodo record,CONFLICTS_WITH_PAPER_SUMMARY
