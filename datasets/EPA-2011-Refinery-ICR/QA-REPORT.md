@@ -1,0 +1,118 @@
+# EPA 2011 Petroleum Refinery ICR — dataset QA and acceptance report
+
+**Review date:** 17 December 2026  
+**Dataset ID:** `EPA-2011-REFINERY-ICR`  
+**Disposition:** ACCEPTED AS A PUBLIC MULTI-REFINERY CONTEXT / FEED-CHEMISTRY SOURCE; NOT A COMPLETE STREAM-LEVEL HEN DATASET; NOT RAW HISTORIAN.
+
+## 1. Scope and classification
+
+The EPA 2011 Petroleum Refinery Information Collection Request (ICR) gathered facility questionnaire, emissions inventory, distillation-feed sampling and selected source-test information. Public release is limited to non-confidential material. EPA states that some submissions were claimed as confidential business information (CBI); this repository does not include, infer or reconstruct CBI.
+
+The archive contains multiple data classes that must remain separate:
+
+- Original public EPA binaries: Component 1 non-CBI database; Component 2 public ZIP packages; Component 1–4 docket memorandum PDFs.
+- Published-source transcriptions: Component 3 selected facility-average tables and sector aggregate tables from docket item 0078.
+- Metadata and crosswalks: docket item IDs, official source URLs, component, artifact type, download status and limitations.
+- Not present: complete raw facility submissions, Component 3 workbook, separate Component 4 companion spreadsheets, two oversized Component 2 Access databases, and refinery historian time series.
+
+## 2. Original binary archive — verified repository inventory
+
+The repository tree and `datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv` identify **15 original EPA files**:
+
+| Group | Files | Contents |
+|---|---:|---|
+| Component 1 | 1 | Non-CBI compiled Access database |
+| Component 2 | 3 | All-pollutant ZIP, HEM input ZIP, refinery aerial-map ZIP |
+| Docket memoranda | 11 | Component 1–4 public memorandum PDFs, docket IDs 0074, 0076, 0078–0086 |
+
+Original files are stored under `datasets/raw-public-binaries/EPA/`; the manifest records the original URL, byte count, SHA-256, HTTP result, reuse note and exact relative path. The files are preserved unchanged.
+
+The dedicated validator checks every EPA manifest row against the repository file, verifies byte size and SHA-256, checks PDF signatures, runs ZIP integrity tests and checks the Access database compound-file signature. It also checks the docket crosswalk and runs the Component 3 transcription validator.
+
+## 3. Component 3 — distillation-feed chemistry
+
+Primary source: Bouchard (2012), *Summary of Distillation Feed Composition Analysis*, U.S. EPA, docket EPA-HQ-OAR-2010-0682-0078, 30 March 2012.
+
+EPA describes 130 facility submissions and five workbook tabs. Thirty submissions claimed CBI; protected facility-specific values are not reproduced. The memo explains BDL, DLL and ADL qualifiers, and notes that quality assurance was still in progress at the time.
+
+Archived public transcriptions:
+
+| File | Records | Meaning |
+|---|---:|---|
+| `component3-feed-chemistry-selected-9-records.csv` | 9 | Selected public non-CBI facility-average examples, joined by printed ICR_ID from Tables IV-1A and IV-1B |
+| `component3-sector-aggregates-table-v1.csv` | 16 | Table V-1 equal-weight facility-average summaries |
+| `component3-sector-throughput-weighted-aggregates-table-v2.csv` | 16 | Table V-2 throughput-weighted summaries and annual throughput estimates |
+| `component3-sector-facility-count-ranges-table-v3.csv` | 24 | Table V-3 facility counts across published analyte ranges |
+
+The nine facility-level rows are a selected transcription, not the full set of 130 submissions. Tables V-1 to V-3 are aggregate published evidence. The companion Excel workbook is not in the repository.
+
+## 4. Numerical and structural QA
+
+The existing Component 3 validator checks:
+- CSV column counts and row counts;
+- absence of malformed extra/missing fields;
+- unique ICR_IDs and unique component rows;
+- Table V-1 mean values bounded by the reported minimum and maximum;
+- Table V-3 facility-count totals for API gravity, sulfur, chlorine, mercury, lead and nickel;
+- the expected number of distinct Table V-2 components.
+
+The archive validator adds:
+- 15 EPA source-manifest records and exact file existence;
+- byte-size and SHA-256 equality for every archived EPA binary;
+- PDF, ZIP and ACCDB file signatures/integrity;
+- required docket memo IDs and explicit representation of files that remain unavailable.
+
+These checks establish file integrity and internal transcription consistency only. They do not independently certify the underlying EPA laboratory measurements or reproduce the EPA's original QA.
+
+## 5. Scientific suitability for the article
+
+**Useful applications**
+- refinery-level process/unit and control context from Component 1, subject to database schema inspection;
+- emissions/source inventory context from Component 2;
+- feed chemistry and selected physical properties (HHV, density, API gravity and trace analytes) from Component 3;
+- selected unit/source-test context from Component 4 memoranda;
+- potential facility cross-referencing with other public refinery evidence where identifiers and legal access permit.
+
+**Not supported by this archive**
+- complete hot/cold process-stream tables;
+- stream-by-stream supply/target temperatures, CP, mass flow and enthalpy;
+- exchanger-level duties, areas, U-values, pressure drops or HEN connectivity;
+- timestamped process historian or fouling/cleaning series;
+- independent measured energy-balance validation.
+
+HHV, density and API gravity must not be used as substitutes for heat capacity, enthalpy or stream duty. BDL/DLL/ADL and source missing values must remain explicit; they must not be converted to zero or imputed from other refineries.
+
+## 6. Acquisition gaps and access boundary
+
+| Item | Status |
+|---|---|
+| Component 1 non-CBI ACCDB | Archived; schema/content extraction not yet completed |
+| Component 2 public ZIP packages | Archived; not thermal stream data |
+| Component 2 all-pollutant ACCDB (569.78 MB) | Not mirrored; exceeds repository single-file policy |
+| Component 2 HAP-only ACCDB (220.07 MB) | Not mirrored; exceeds repository single-file policy |
+| Component 3 companion Excel workbook | Not mirrored; PDF-derived partial transcription only |
+| Component 4 companion summary spreadsheets | Not mirrored; corresponding memo PDFs are archived |
+| Facility submissions 0064–0069 | Not mirrored; each item requires public/non-CBI screening |
+| Raw historian data | Not part of this public ICR archive |
+
+A draft EPA crosswalk clarification request is stored under `requests/`; it is not represented as sent. Do not access or publish CBI.
+
+## 7. Acceptance decision
+
+| Criterion | Result |
+|---|---|
+| Official EPA source and component scope documented | PASS |
+| Docket item crosswalk maintained | PASS |
+| Original public EPA binaries archived | PASS — 15 files |
+| SHA-256 and byte-size verification implemented | PASS — dedicated validator |
+| PDF/ZIP/ACCDB integrity checks implemented | PASS — dedicated validator |
+| Component 3 selected and aggregate transcriptions documented | PASS |
+| Component 3 structural/arithmetic QA implemented | PASS |
+| Dedicated path-filtered GitHub Actions workflow | ADDED — run result pending |
+| Full Component 3 Excel workbook acquired | NOT AVAILABLE |
+| Component 4 companion spreadsheets acquired | NOT AVAILABLE |
+| Full facility-level non-CBI source submissions screened | NOT COMPLETE |
+| Complete stream-level HEN data acquired | NO |
+| Raw refinery historian/fouling data acquired | NO |
+
+**Final disposition:** The EPA ICR is accepted as a public supporting source for multi-refinery context and feed chemistry. It is not accepted as a stream-level HEN benchmark or raw historian validation dataset. The absence of thermal stream variables is an evidence boundary, not permission to infer or fabricate them.
