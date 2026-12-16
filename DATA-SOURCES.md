@@ -70,7 +70,7 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Osman and Mirghani (2022), *Processes*, 10(12), 2541. DOI: https://doi.org/10.3390/pr10122541.
 - Article: https://www.mdpi.com/2227-9717/10/12/2541
 - Repository: `datasets/Crude-preheat-train-6H1C-literature-case/`.
-- Six hot and one cold stream with CP, exchanger duties/areas and utility data. Article says it adopts a previously published example, so verify ancestry and do not count as a separate independent plant.
+- Six hot and one cold stream with CP, exchanger duties/areas and utility data; 11 utility paths, five combinations, and 80+80 HRAT appendix rows transcribed. Article reuses the case previously studied by Ibrahim (2013) and cites Panjeshahi and Tahouni (2008) as source [20]; 2008 flows/properties crosswalk to the reported 2022 CP values. This is a literature-reused regression case, not an independent new refinery or raw Historian. CI run 49879451515 SUCCESS; source discrepancies and BPA h mismatch are retained. See SOURCE-REVIEW.md and QA-REPORT.md.
 
 ## 2. Fouling and exchanger-performance sources
 
