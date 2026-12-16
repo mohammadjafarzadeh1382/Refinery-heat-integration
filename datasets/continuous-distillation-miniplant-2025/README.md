@@ -1,24 +1,69 @@
-# Continuous distillation mini-plant time series (2025 Zenodo dataset; paper published 2026)
+# Continuous distillation mini-plant time series — Zenodo v1 (2025) / Scientific Data article (2026)
 
-## Source
-Aparna Muraleedharan, Alvaro Ferre, Justus Arweiler, Indra Jungjohann, Fabian Jirasek, Hans Hasse and Jakob Burger, “Time series data with and without anomalies from a continuous distillation plant,” *Scientific Data*, 13, Article 1369 (published 1 October 2026).
-- DOI: https://doi.org/10.1038/s41597-026-08308-7
-- Zenodo record: https://zenodo.org/records/17628963
+## Primary sources
+
+**Dataset deposit:** Aparna Muraleedharan, Alvaro Ferre, Justus Arweiler, Indra Jungjohann, Fabian Jirasek, Hans Hasse and Jakob Burger, *Time series data from a continuous distillation plant with and without anomalies for developing machine learning anomaly detection methods*, Zenodo, version v1.
+- Record: https://zenodo.org/records/17628963
 - Dataset DOI: https://doi.org/10.5281/zenodo.17628963
-- Archive listed: `ContinuousDistillationData.zip`, 3.6 MB, MD5 `9d57e894374486e130ff9885cd741f7e`.
+- Zenodo version publication date: 17 November 2025.
+- Listed archive: ContinuousDistillationData.zip, 3.6 MB, MD5 9d57e894374486e130ff9885cd741f7e.
 - Licence: CC BY 4.0.
 
-## What the public dataset contains
-The record describes 28 experiments spanning approximately 630 hours across three laboratory mini-plant scenarios: water distillation, heteroazeotropic n-butanol/water separation, and reactive OME distillation. The time series include temperature, pressure, flow, pressure differential, valve/actuator and other sensor signals, with metadata describing operating conditions and anomalies. The paper states that readings are stored at 30-second intervals and includes both normal and anomalous runs.
+**Peer-reviewed data descriptor:** Muraleedharan, A., Ferre, A., Arweiler, J. et al., “Time series data with and without anomalies from a continuous distillation plant,” *Scientific Data*, 13, Article 1369 (published 1 October 2026).
+- DOI: https://doi.org/10.1038/s41597-026-08308-7
+- The article has a distinct title and publication date from the 2025 Zenodo dataset deposit; both references must be retained.
 
-## Scientific scope limits
-- This is real measured laboratory mini-plant data, not an operating refinery.
-- It is highly useful for testing time-series parsing, sensor QA, anomaly labelling, control-signal integration and multivariate process monitoring.
-- It is **not a crude-oil HEN/fouling dataset** and does not provide a long, gradual refinery fouling trajectory. Do not use it as direct evidence of refinery exchanger fouling.
-- The published paper reports material-balance losses of approximately 7.9% in water runs and 6.4% in n-butanol/water runs, related to sampling, uncondensed vapour and hold-up; this should be considered when building balance tests.
+## What the public dataset describes
 
-## Acquisition status
-The Zenodo record and file metadata were verified. The ZIP binary download was attempted but failed from this execution environment due an external DNS-resolution error. The file has **not** been committed to this GitHub repository. Download it from the official Zenodo record and preserve the original ZIP unchanged; extract derivative CSVs separately and cite the source.
+Zenodo describes 28 experiments spanning 630 hours across three laboratory mini-plant scenarios:
+1. Scenario A — single-component water distillation in column C1.
+2. Scenario B — heteroazeotropic n-butanol/water separation using columns C1/C2 and a decanter.
+3. Scenario C — reactive distillation for polyoxymethylene ether (OME) synthesis.
 
-## Use in this research
-Use only as a supplementary time-series pipeline test. The priority for refinery fouling remains obtaining the real 61,170-row CDU preheat-train dataset from the 2025 Sensors paper authors and the 1,240-day refinery series from the 2022 dynamic-model authors.
+The article describes up to 38 sensors and 11 actuators depending on scenario. Reported signal groups include temperature, head pressure, flow, differential pressure, control setpoints, thermostat settings, valve/pump/sensor status and actuator commands. Scenario B also has offline concentration samples analysed by gas chromatography and Karl Fischer titration. Each experiment is accompanied by structured operating-condition and anomaly metadata.
+
+The Zenodo record reports 630 hours; indexed text of the 2026 paper says approximately 580 hours. The source-version discrepancy is intentionally unresolved pending acquisition and row-level inventory of the exact deposited ZIP. See SOURCE-VERSION-AND-DISCREPANCY-LOG.md.
+
+## Time-series and signal interpretation
+
+- One row represents one 30-second time step in the published description.
+- Timestamps are clock times (HH:MM:SS), with no calendar date; they are consecutive within each experiment file, not globally unique.
+- Startup and shutdown phases were removed. The data represent nominally constant operating points, with routine disturbances, control responses and measurement variability still present.
+- Scenario B uses two separate acquisition systems aligned by the authors onto a common 30-second grid. Some early 20-second readings were averaged into each 30-second window.
+- Direct Coriolis flow-meter columns identified by the paper include F104, F102, F103 and F101. Bottoms-flow values M103 and M203 are derived from buffer-vessel mass balances, not direct flowmeter readings.
+- PDIC101/201 are differential-pressure measurements used as proxies for reboiler level; PDIC102/202 are packing differential pressures. Thermostat and controller setpoints are not automatically process-fluid measurements.
+- The article describes common binary anomaly labels and advanced 0–3 phase labels. Naturally occurring anomalies use binary labels; manually induced anomaly labels distinguish cause onset, visible effect and recovery.
+
+See SOURCE-REVIEW.md, variable-provenance.csv and anomaly-label-schema.csv before designing features or validation splits.
+
+## Scientific scope and exclusion
+
+This is real measured **laboratory mini-plant process data**, not an operating refinery, refinery Historian, refinery HEN stream table or exchanger-fouling dataset. It is useful only as an auxiliary corpus for time-series ingestion, sensor QA, multivariate process monitoring and anomaly-label pipeline tests.
+
+The 2026 article states that the anomalies develop over minutes to hours and explicitly excludes slow degradation such as coking, corrosion, fouling of column internals, packing damage, foaming, leaks and maldistribution. Startup/shutdown and long transient operation are also outside this dataset. Do not use it as direct evidence for refinery exchanger fouling, long-term heat-transfer deterioration, HEN retrofit or full-scale industrial generalization.
+
+## Acquisition status — not complete
+
+The official record and metadata have been reviewed. The original Zenodo ZIP could not be downloaded from the current execution environment because the runtime could not resolve zenodo.org. No binary archive bytes are present in this repository. Therefore the following are **not yet done**:
+- source MD5/ZIP CRC verification and SHA-256 calculation;
+- extraction and inventory of CSV, YAML, sensor-description and concentration files;
+- exact file/experiment counts and row counts;
+- timestamp gap/duplicate, missingness, range and label checks;
+- recomputation of material balances from raw records.
+
+The Zenodo record displays the ZIP at 3.6 MB but also shows 2.8 GB in its record data-volume statistics; this is unresolved and must not be conflated. The manifest in archive-manifest.json tracks both figures.
+
+GitHub currently contains metadata and audit documentation only. The raw ZIP has **not** been committed. The status is METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED. Do not call this dataset complete until the original ZIP and all file-level checks are archived.
+
+## Repository layout
+
+- source-metadata.csv — verified source-level identifiers and metadata.
+- scenario-scope.csv — scenario overview and suitability.
+- variable-provenance.csv — direct measurement vs derived / command / offline analytical distinctions.
+- anomaly-label-schema.csv — source-described label meanings.
+- SOURCE-VERSION-AND-DISCREPANCY-LOG.md — duration, size and version discrepancies.
+- SOURCE-REVIEW.md and QA-REPORT.md — source audit and current gate.
+- DATA-AVAILABILITY.txt and REUSE-AND-LICENCE-REVIEW.md — acquisition and rights status.
+- raw/README.md — instructions for depositing the original ZIP unchanged.
+- processed/README.md — no derived time-series data created yet.
+- validate_miniplant.py and GitHub Actions workflow — metadata checks plus optional archive checksum/ZIP-integrity gate.
