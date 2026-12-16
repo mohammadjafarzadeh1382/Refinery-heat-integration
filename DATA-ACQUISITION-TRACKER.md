@@ -131,3 +131,14 @@ Source-internal label differences and 0.1 MW scope/rounding residuals are archiv
 
 ### Canadian FCC final CI verification — 16 December 2026
 The dedicated validation workflow completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183. The tested commit is 1524373066f5e9de0e7d451c43875927dc08292f; QA log artifact ID 16944232382 is archived at https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382. The workflow confirms deterministic source transcription and internal arithmetic checks, not historian validation. The next dataset in alphabetical directory order is continuous-distillation-miniplant-2025.
+
+
+## Added laboratory process dataset — continuous distillation mini-plant (2025/2026)
+
+- Source: Zenodo v1, DOI 10.5281/zenodo.17628963 (17 Nov 2025); related Scientific Data paper DOI 10.1038/s41597-026-08308-7 (1 Oct 2026).
+- Zenodo describes 28 experiments / 630 hours; paper summary says approx. 580 hours. The discrepancy is unresolved. Zenodo lists a 3.6 MB ZIP and MD5, but its statistics panel displays 2.8 GB data volume.
+- Metadata review completed for three scenarios, 30-second time series, sensor/actuator categories, anomaly-label families, direct/derived flow distinction and scientific exclusions.
+- Dataset is laboratory mini-plant data only. It is not a refinery/HEN source and explicitly excludes long-term fouling/coking/corrosion. Do not add rows to canonical refinery streams or count it as a new refinery.
+- ZIP download was attempted but DNS resolution for zenodo.org failed from the current runtime. No archive bytes, extracted CSV/YAML files, checksum verification or row-level QA exist in GitHub.
+- Metadata-only validator and workflow are stored in the dataset directory. Until the ZIP is acquired and audited, status remains METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
+- Next alphabetical dataset folder: Crude-preheat-train-6H1C-literature-case.
