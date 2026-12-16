@@ -270,3 +270,28 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] MINI-D18 بستن Gate با CI نهایی روی binary و row-level QA؛ تا قبل از این مرحله وضعیت dataset DONE نیست.
 
 **Gate فعلی: OPEN — METADATA REVIEWED; BINARY NOT ACQUIRED; ROW-LEVEL QA BLOCKED.**
+
+
+## رکورد ممیزی دیتاست ششم — Crude-preheat-train-6H1C-literature-case — 2026-12-16
+- [x] CRUDE-6H1C-D01 بررسی مقاله اصلی Osman & Mirghani (2022)، DOI و محدوده مجوز CC BY 4.0.
+- [x] CRUDE-6H1C-D02 بررسی ارجاع [20] به Panjeshahi & Tahouni (2008) و crosswalk با منبع قبلی.
+- [x] CRUDE-6H1C-D03 ثبت استفاده همان Case در Ibrahim (2013) بنا بر تصریح مقاله و عدم دسترسی به thesis binary/licence.
+- [x] CRUDE-6H1C-D04 ثبت منابع عمیق‌تر 1992/1990 به‌عنوان lineage leads، بدون ادعای تکمیل provenance اولیه.
+- [x] CRUDE-6H1C-D05 تطبیق 7 stream base و 6 process match، heater و 5 cooler از Figure1/Table1-2.
+- [x] CRUDE-6H1C-D06 تفکیک outlet مبدل فرایندی از cooler outlet temperature.
+- [x] CRUDE-6H1C-D07 بازحساب CP×DeltaT برای 6 جریان گرم و ثبت residualها.
+- [x] CRUDE-6H1C-D08 بازحساب crude total heat balance و sequential segment endpoints.
+- [x] CRUDE-6H1C-D09 استخراج جریان/خواص 2008 و تطبیق CPهای هفت جریان با مقاله 2022.
+- [x] CRUDE-6H1C-D10 crosswalk شناسه مبدل‌ها، مساحت و ضرایب HTC با حفظ BPA mismatch.
+- [x] CRUDE-6H1C-D11 استخراج 11 مسیر Utility A-K و 5 combined path options از Tables3-4.
+- [x] CRUDE-6H1C-D12 آرشیو 80 ردیف process exchanger از Tables A1-A5.
+- [x] CRUDE-6H1C-D13 آرشیو 80 ردیف utility از Tables A6-A10.
+- [x] CRUDE-6H1C-D14 بازحساب all appendix totals و ثبت +4kW، −100kW و −2kW source residuals.
+- [x] CRUDE-6H1C-D15 flag negative utility values در Options2/4 زیر HRAT10°C.
+- [x] CRUDE-6H1C-D16 ثبت optimum HRAT و economics با تفکیک exact vs approximate figure read-offs.
+- [x] CRUDE-6H1C-D17 ثبت ابهام time basis برای utility cost label و source genealogy issues.
+- [x] CRUDE-6H1C-D18 ثبت licence boundaries: 2022 CC BY4.0؛ 2008 author-copy restrictions؛ 2013/1992 binaries and licences not obtained.
+- [x] CRUDE-6H1C-D19 ایجاد validator قطعی و path-triggered GitHub Actions workflow.
+- [x] CRUDE-6H1C-D20 اجرای CI موفق: run 49879451515، tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd، artifact 17037643252.
+
+**Gate: CLOSED FOR LITERATURE CASE REPRODUCTION / HRAT AND PATH-COMBINATION REGRESSION ONLY.** This does not mark the dataset as an independent refinery or raw Historian validation source.
