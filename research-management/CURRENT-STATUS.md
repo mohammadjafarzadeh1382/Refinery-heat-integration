@@ -219,3 +219,12 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 ### وضعیت کلی
 این مجموعه فقط یک منبع جانبی برای تست pipeline تحلیل سری زمانی و anomaly detection است و به تعداد پالایشگاه‌ها یا دیتاست‌های صنعتی HEN افزوده نمی‌شود. Phase 1 مخزن همچنان IN_PROGRESS است.
 - دیتاست بعدی طبق ترتیب الفبایی: Crude-preheat-train-6H1C-literature-case.
+
+
+### راستی‌آزمایی CI metadata-only دیتاست پنجم
+- GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 — SUCCESS.
+- Job: Mini-plant metadata and optional archive gate — completed success.
+- Commit آزموده‌شده: 83862c027e7da722017f6eade10f53fd0009c38c.
+- QA artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359 (ID 16945411359).
+- CI چهار دسته کنترل metadata، provenance، label domains و discrepancy register را PASS کرد؛ همچنین صریحاً چاپ کرد: BLOCKED — original ZIP absent; checksum, ZIP, extraction and row-level QA not run.
+- این نتیجه وضعیت را از METADATA_REVIEWED فراتر نمی‌برد. Gate خام همچنان OPEN است.
