@@ -118,3 +118,7 @@ Figure-read cost, saving and investment values are stored as approximate values 
 ## Scientific-use boundary
 
 This is a literature-based network, not an operator-supplied historian data export. It has no time-series data, tag-level measurements, fouling resistance, cleaning records, pressure-drop history or validated long-term plant performance. Use it for literature-case reproduction, energy-balance regression, utility-path combination and HRAT algorithm testing only. Do not count it as a new independent refinery and do not use it as direct fouling validation evidence.
+
+
+## Verified CI execution
+GitHub Actions validation completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515. Tested commit: 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd. Archived QA log: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515/artifacts/17037643252 (artifact ID 17037643252). The run validates transcription and internal reproducibility for the base network, lineage crosswalk, paths and HRAT appendices. It does not establish raw Historian availability, an independently identified refinery, or fouling validation; documented REVIEW discrepancies remain open as source caveats.
