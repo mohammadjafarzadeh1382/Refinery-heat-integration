@@ -21,7 +21,7 @@ MANIFEST = BINARY_ROOT / "ACQUISITION-MANIFEST.csv"
 CROSSWALK = DATASET / "EPA-DOCKET-ITEM-CROSSWALK.csv"
 EXPECTED_EPA_FILES = 15
 EXPECTED_PDF_IDS = {"0074", "0076", "0078", "0079", "0080", "0081", "0082", "0083", "0084", "0085", "0086"}
-OLE_SIGNATURE = bytes.fromhex("D0CF11E0A1B11AE1")
+ACCDB_SIGNATURE = bytes.fromhex("000100005374616E6461726420414345204442")
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
@@ -61,7 +61,7 @@ def validate_binaries() -> tuple[int, int]:
         if actual_hash.lower() != row["sha256"].lower():
             raise AssertionError(f"SHA-256 mismatch for {rel}")
         with path.open("rb") as stream:
-            signature = stream.read(8)
+            signature = stream.read(19)
         suffix = path.suffix.lower()
         if suffix == ".pdf" and not signature.startswith(b"%PDF-"):
             raise AssertionError(f"PDF signature mismatch: {rel}")
@@ -70,8 +70,8 @@ def validate_binaries() -> tuple[int, int]:
                 bad = archive.testzip()
                 if bad is not None:
                     raise AssertionError(f"Corrupt ZIP member {bad} in {rel}")
-        if suffix == ".accdb" and signature != OLE_SIGNATURE:
-            raise AssertionError(f"Access/OLE compound-file signature mismatch: {rel}")
+        if suffix == ".accdb" and signature != ACCDB_SIGNATURE:
+            raise AssertionError(f"Access ACE database signature mismatch: {rel}")
         if suffix == ".pdf":
             pdf_ids.add(path.name[:4])
         total_bytes += actual_size
