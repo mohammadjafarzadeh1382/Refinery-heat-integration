@@ -197,7 +197,7 @@ The archive is suitable for paper development, literature-data synthesis, algori
 
 - Zenodo v1, DOI 10.5281/zenodo.17628963, published 2025-11-17; CC BY 4.0. The associated Scientific Data paper is DOI 10.1038/s41597-026-08308-7 and was published 2026-10-01.
 - Zenodo metadata states 28 experiments / 630 hours; the 2026 article's indexed Background & Summary says approx. 580 hours. Earlier preprint table sums 630 hours. This is retained as a version/source discrepancy.
-- Zenodo file listing: ContinuousDistillationData.zip, 3.6MB, MD5 9d57e894374486e130ff9885cd741f7e. The same record statistics panel displays 2.8GB data volume. Relation unresolved until exact ZIP inspection.
+- Zenodo file listing: ContinuousDistillationData.zip, 3.6MB, MD5 9d57e894374486e130ff9885cd741f7e. Separate indexed snapshots show record-level data volume of 2.5GB and 263.7MB; relation to the 3.6MB file listing remains unresolved pending exact ZIP inspection.
 - Three laboratory scenarios: single-component water distillation; heteroazeotropic n-butanol/water separation with two columns and decanter; reactive OME distillation. Article describes up to 38 sensors and 11 actuators.
 - One row represents a 30-second time step; timestamp is clock time without calendar date. Startup/shutdown removed. Scenario B clocks aligned by authors onto common 30-second grid; some early 20-second readings were averaged into bins.
 - Flow provenance: F-series designated Coriolis readings; M103/M203 bottoms values calculated from buffer-vessel mass balances; A-series masses and load-cell signal variability must be tracked. PDIC101/201 are differential-pressure level proxies; control setpoints and actuator states are not measurements of process response.
