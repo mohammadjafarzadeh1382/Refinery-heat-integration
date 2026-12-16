@@ -107,5 +107,5 @@
 | EV-047 | مقاله peer-reviewed | https://doi.org/10.1038/s41597-026-08308-7؛ SOURCE-REVIEW.md | Scientific Data 13, 1369؛ تاریخ انتشار 2026-10-01؛ مقاله دامنه سناریوها، سنسورها و anomaly labels را توضیح می‌دهد |
 | EV-048 | سناریوها و متغیرها | scenario-scope.csv؛ variable-provenance.csv | سه سناریو و تمایز direct vs derived signals مستند شد |
 | EV-049 | semantics anomaly labels | anomaly-label-schema.csv | پنج common binary، سه advanced 0–3 و یک natural binary label class ثبت شد |
-| EV-050 | محدودیت‌ها و عدم دسترسی binary | SOURCE-VERSION-AND-DISCREPANCY-LOG.md؛ DATA-AVAILABILITY.txt؛ raw/README.md | 630h Zenodo در برابر ~580h article؛ 3.6MB در برابر 2.8GB؛ binary از محیط فعلی به دلیل DNS دریافت نشد؛ row-level QA انجام نشده |
+| EV-050 | محدودیت‌ها و عدم دسترسی binary | SOURCE-VERSION-AND-DISCREPANCY-LOG.md؛ DATA-AVAILABILITY.txt؛ raw/README.md | 630h Zenodo در برابر ~580h article؛ 3.6MB در برابر آمار 2.5GB و 263.7MB در snapshotهای جداگانه؛ binary از محیط فعلی به دلیل DNS دریافت نشد؛ row-level QA انجام نشده |
 | EV-051 | validator و CI metadata-only | validate_miniplant.py؛ .github/workflows/validate-continuous-distillation-miniplant.yml | کنترل manifest در CI؛ در نبود archive فقط metadata QA و BLOCKED payload گزارش می‌شود؛ CI success به معنی raw-data validation نیست |
