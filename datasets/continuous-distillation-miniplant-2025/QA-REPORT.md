@@ -32,3 +32,11 @@ This dataset is suitable only as a supplementary laboratory time-series/anomaly-
 
 ## Acquisition blocker
 The official binary URL was attempted from the current runtime and could not resolve zenodo.org. This is an environment DNS/network limitation, not evidence that the file is unavailable on Zenodo. The raw ZIP has not been committed to GitHub. All data-dependent QA remains blocked.
+
+
+## Verified metadata CI
+- Run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49679854656
+- Result: SUCCESS — Mini-plant metadata and optional archive gate.
+- Tested commit: 3d59cd1fa76bc6a1cad7187a1ffe94be257751bf
+- QA log artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49679854656/artifacts/16945281538 (ID 16945281538).
+- The log explicitly records BLOCKED because the ZIP is absent; the workflow verifies metadata and provenance manifests only. No checksum, extraction or row-level data checks are claimed.
