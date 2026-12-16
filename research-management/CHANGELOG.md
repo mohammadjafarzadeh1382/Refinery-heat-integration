@@ -95,3 +95,15 @@
 - Commit آزموده‌شده 1524373066f5e9de0e7d451c43875927dc08292f؛ artifact گزارش 16944232382.
 - پس از شکست‌های اولیه CI، خطای رونویسی E11 در Table 1 با PDF رسمی تطبیق و اصلاح شد؛ نرخ marginal cost مربوط به Furnace نیز از Table 2 بازیابی شد.
 - CI نهایی تمام کنترل‌های قطعی را گذراند و residualهای Table 4، Table 5، savings و تعارض‌های label را به شکل REVIEW حفظ کرد.
+
+
+## 2026-12-16 — ممیزی metadata دیتاست پنجم: continuous-distillation-miniplant-2025
+- بازبینی Zenodo v1 (2025) و مقاله Scientific Data (2026)، DOI و CC BY 4.0.
+- ثبت سه سناریوی آزمایشگاهی water، n-butanol/water و reactive OME، شبکه 30 ثانیه‌ای و anomaly metadata.
+- ایجاد source-metadata.csv، scenario-scope.csv، variable-provenance.csv، anomaly-label-schema.csv و archive-manifest.json.
+- مستندسازی F-series Coriolis measurements در برابر M103/M203 derived bottoms flows، reboiler DP proxy، controller setpoints و actuator states.
+- ثبت محدودیت علمی: این مجموعه refinery/HEN نیست؛ نویسندگان صریحاً fouling و سایر slow degradation را خارج از پوشش اعلام کرده‌اند.
+- ثبت اختلاف duration: Zenodo 630h و 28 experiment؛ متن مقاله 2026 حدود580h؛ همچنین ZIP listing=3.6MB در برابر data-volume statistics=2.8GB.
+- تلاش دریافت ZIP از endpoint رسمی با DNS failure مواجه شد؛ هیچ binary دریافت یا در GitHub commit نشد؛ MD5/ZIP integrity، extraction و row-level QA مسدود.
+- افزودن SOURCE-REVIEW، QA-REPORT، DATA-AVAILABILITY، DATA-DERIVATION، scientific exclusions، licence review، archive manifest، validator و CI metadata-only.
+- disposition: METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
