@@ -61,3 +61,12 @@ Sum CP×ΔT = 111,980.778 kW vs reported process-exchanger total 111,980 kW (+0.
 
 ## Scientific-use boundary
 This is a literature-based HEN case, not new plant historian data and not a separate independent refinery. There is no time-series operation, fouling/cleaning data, pressure-drop trend, measurement tag history or site/operator-specific data validation. Use it for literature reproduction and regression testing only.
+
+
+## Verified continuous integration
+- GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515
+- Result: SUCCESS — 6H1C base network, lineage and HRAT appendix QA.
+- Tested commit: 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd
+- Archived validation log: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515/artifacts/17037643252 (artifact ID 17037643252).
+- CI validated the seven base stream/service rows, separate cooler outlets, energy balances, 2008 flow/property crosswalk, 11 utility paths, five combined path options, all 80 process appendix rows, all 80 utility appendix rows, negative-utility feasibility flags, and optimum HRAT records.
+- Reported residuals and source discrepancies remain REVIEW; a passing CI means internal reproducibility of the transcription and checks, not independent refinery validation or raw Historian confirmation.
