@@ -214,3 +214,20 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359.
 - Log output: metadata/provenance/anomaly labels/discrepancies PASS; original Zenodo ZIP absent; MD5/ZIP CRC/extraction/row-level QA BLOCKED.
 - Repository status remains METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
+
+
+## 2026-12-16 — Crude preheat train 6H1C literature-case source and HRAT audit
+
+- Primary source: Osman and Mirghani (2022), *Processes* 10(12), Article 2541, DOI 10.3390/pr10122541, published 29 November 2022, CC BY 4.0.
+- Source inheritance: article methodology says this is a common existing refinery preheat-train example adopted from reference [20] and the same data were already studied by Ibrahim [21] in 2013. Ref [20] = Panjeshahi and Tahouni (2008), DOI 10.1016/j.energy.2007.09.013. The 2008 paper's 7-stream flow/property basis independently reproduces all 2022 CP values. The 2008 paper also cites deeper 1992 thesis and 1990 article; those binaries/licences were not obtained.
+- Base case: six hot streams, one cold crude, six process exchangers E1-E6, one heater H, five coolers C1-C5, HRAT 35°C. Process duties111,980kW; heater80,418kW; coolers53,536kW; utilities133,954kW; exchanger area6,960m2.
+- Stream rows now distinguish the hot-stream outlet from the process exchanger and the separate cooler outlet; crude heating segment endpoints are calculated by cumulative Q/CP and marked derived.
+- CP×DeltaT recalculation: process sum111,980.778kW vs source111,980kW; crude total CP load192,400kW vs source process+heater192,398kW; residual−2kW.
+- Cross-publication H/area/CP mapping stored; HGO and ATB h differences small; BPA h difference +59.6W/m2K kept as REVIEW.
+- Utility paths A-K and all five combined path options recorded; Option5 is A,F,B,C,D,E.
+- Appendices transcribed: 80 process rows Tables A1-A5 and 80 utility rows Tables A6-A10. Row-sum QA records A4 +4kW at HRAT10/12/14; A5 Option5 HRAT12 −100kW; A6 Option1 HRAT2 −2kW; 8 negative cooler duties for options2/4 below HRAT10°C are source-flagged infeasible.
+- Economic summary separates explicit values from chart-read approximations; utility price label $/kW vs annual cost model remains ambiguous.
+- Rights: 2022 CC BY4.0; 2008 author-copy has separate restrictive reuse terms; Ibrahim2013 thesis and deeper sources not obtained/licence not reviewed. No source PDF, thesis or raw Historian archive mirrored.
+- Dedicated validator: datasets/Crude-preheat-train-6H1C-literature-case/validate_crude_preheat.py. Workflow: .github/workflows/validate-crude-preheat-6h1c.yml.
+- Final CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 SUCCESS; tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd; artifact 17037643252.
+- Disposition: CLOSED FOR LITERATURE REPRODUCTION / HRAT REGRESSION ONLY; NOT INDEPENDENT REFINERY; NOT RAW HISTORIAN.
