@@ -136,7 +136,7 @@ The dedicated validation workflow completed successfully: https://github.com/Jap
 ## Added laboratory process dataset — continuous distillation mini-plant (2025/2026)
 
 - Source: Zenodo v1, DOI 10.5281/zenodo.17628963 (17 Nov 2025); related Scientific Data paper DOI 10.1038/s41597-026-08308-7 (1 Oct 2026).
-- Zenodo describes 28 experiments / 630 hours; paper summary says approx. 580 hours. The discrepancy is unresolved. Zenodo lists a 3.6 MB ZIP and MD5, but its statistics panel displays 2.8 GB data volume.
+- Zenodo describes 28 experiments / 630 hours; paper summary says approx. 580 hours. The discrepancy is unresolved. Zenodo lists a 3.6 MB ZIP and MD5, while separate indexed record-statistics snapshots show 2.5 GB and 263.7 MB.
 - Metadata review completed for three scenarios, 30-second time series, sensor/actuator categories, anomaly-label families, direct/derived flow distinction and scientific exclusions.
 - Dataset is laboratory mini-plant data only. It is not a refinery/HEN source and explicitly excludes long-term fouling/coking/corrosion. Do not add rows to canonical refinery streams or count it as a new refinery.
 - ZIP download was attempted but DNS resolution for zenodo.org failed from the current runtime. No archive bytes, extracted CSV/YAML files, checksum verification or row-level QA exist in GitHub.
