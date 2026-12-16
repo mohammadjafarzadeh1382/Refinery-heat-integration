@@ -142,3 +142,7 @@ The dedicated validation workflow completed successfully: https://github.com/Jap
 - ZIP download was attempted but DNS resolution for zenodo.org failed from the current runtime. No archive bytes, extracted CSV/YAML files, checksum verification or row-level QA exist in GitHub.
 - Metadata-only validator and workflow are stored in the dataset directory. Until the ZIP is acquired and audited, status remains METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
 - Next alphabetical dataset folder: Crude-preheat-train-6H1C-literature-case.
+
+
+### CI metadata-only — continuous distillation mini-plant
+Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 completed SUCCESS on commit 83862c027e7da722017f6eade10f53fd0009c38c. QA artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359. The log passes source metadata, signal provenance, label schema and discrepancy checks, while explicitly marking the original ZIP as NOT_ACQUIRED and data-level QA as BLOCKED. Dataset status remains open.
