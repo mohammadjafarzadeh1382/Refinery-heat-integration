@@ -114,3 +114,17 @@
 - خروجی: source metadata، signal provenance، anomaly-label schema و discrepancy register PASS.
 - خروجی هم‌زمان: archive NOT_ACQUIRED؛ checksum، ZIP integrity، extraction و row-level QA صریحاً BLOCKED.
 - هیچ وضعیت DONE برای دیتاست ثبت نشد.
+
+
+## 2026-12-16 — ممیزی و تثبیت دیتاست ششم: Crude-preheat-train-6H1C-literature-case
+- تطبیق مقاله Osman & Mirghani (2022) با منبع Panjeshahi & Tahouni (2008)؛ ثبت استفاده همان case در Ibrahim (2013) و منابع عمیق‌تر 1992/1990 به‌عنوان lineage leads.
+- اصلاح طبقه‌بندی: literature-reused example، نه پالایشگاه مستقل جدید و نه raw Historian.
+- تفکیک process exchanger outlet temperatures از post-cooler outlet temperatures در streams.csv.
+- بازحساب CP×DeltaT، crude segment cumulative endpoints و crude heat balance؛ اختلاف −2kW و residualهای کوچک ثبت شدند.
+- ایجاد 2008 stream operating basis و numeric source-lineage crosswalk؛ BPA shell-side h اختلاف +59.6 W/m²K با 2008 حفظ شد.
+- بایگانی 11 utility paths، پنج combined options، 80 process HRAT rows و 80 utility HRAT rows.
+- بازحساب و ثبت discrepancies: A4 +4kW در HRAT10/12/14؛ A5 −100kW در Option5 HRAT12؛ A6 −2kW در Option1 HRAT2؛ negative cooler duties options2/4 HRAT<10°C.
+- approximate graph-read economics جدا از مقادیر صریح متن علامت‌گذاری شد؛ utility price time-basis ambiguity ثبت شد.
+- افزودن SOURCE-REVIEW، QA-REPORT، DATA-DERIVATION، DATA-AVAILABILITY، licence/attribution review، validator و CI.
+- GitHub Actions run 49879451515 SUCCESS؛ tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd؛ artifact 17037643252.
+- disposition: CLOSED_FOR_LITERATURE_CASE_REPRODUCTION; NOT_INDEPENDENT_REFINERY; NOT_RAW_HISTORIAN.
