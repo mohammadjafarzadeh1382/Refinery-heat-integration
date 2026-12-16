@@ -1,8 +1,8 @@
-stream_id,fluid,side,supply_temperature_C,target_temperature_C,heat_capacity_flow_kW_per_K,process_exchanger,exchanger_duty_kW,post_exchanger_cooler,cooler_duty_kW,area_m2,shell_side_h_kW_m2_K,tube_side_h_kW_m2_K,source
-H1,Kerosene,hot,180,79.6,59.8,E6,6000,C1,2970,280,0.4922,,Figure 1 and Table 1-2
-H2,LGO,hot,270,138.88,114.4,E3,15000,C2,11312,800,0.4778,,Figure 1 and Table 1-2
-H3,HGO,hot,350,128.11,33.8,E4,7500,C3,3316,280,0.4389,,Figure 1 and Table 1-2
-H4,ATB,hot,380,228.90,145.6,E1,22000,C4,26048,1360,0.4704,,Figure 1 and Table 1-2
-H5,Naphtha,hot,150,115.04,657.8,E5,23000,C5,9890,1480,0.5615,,Figure 1 and Table 1-2
-H6,BPA,hot,290,190,384.8,E2,38480,,,2760,0.4922,,Figure 1 and Table 1-2
-C1,Crude,cold,20,390,520.0,"E6->E5->E4->E3->E2->E1",111980,H,80418,,"",0.343,Figure 1 and Table 1-2
+stream_id,fluid,side,supply_temperature_C,target_temperature_C,heat_capacity_flow_kW_per_K,process_exchanger,exchanger_duty_kW,post_exchanger_cooler,cooler_duty_kW,area_m2,shell_side_h_kW_m2_K,tube_side_h_kW_m2_K,source,post_exchanger_cooler_target_temperature_C,temperature_role_note
+H1,Kerosene,hot,180,79.6,59.8,E6,6000,C1,2970,280,0.4922,,Figure 1 and Table 1-2,30,"79.6 is process-exchanger outlet before C1 cooler"
+H2,LGO,hot,270,138.88,114.4,E3,15000,C2,11312,800,0.4778,,Figure 1 and Table 1-2,40,"138.88 is process-exchanger outlet before C2 cooler"
+H3,HGO,hot,350,128.11,33.8,E4,7500,C3,3316,280,0.4389,,Figure 1 and Table 1-2,30,"128.11 is process-exchanger outlet before C3 cooler"
+H4,ATB,hot,380,228.90,145.6,E1,22000,C4,26048,1360,0.4704,,Figure 1 and Table 1-2,50,"228.90 is process-exchanger outlet before C4 cooler"
+H5,Naphtha,hot,150,115.04,657.8,E5,23000,C5,9890,1480,0.5615,,Figure 1 and Table 1-2,100,"115.04 is process-exchanger outlet before C5 cooler"
+H6,BPA,hot,290,190,384.8,E2,38480,,,2760,0.4922,,Figure 1 and Table 1-2,,"No post-exchanger cooler shown"
+C1,Crude,cold,20,390,520.0,"E6->E5->E4->E3->E2->E1",111980,H,80418,,"",0.343,Figure 1 and Table 1-2,,"Single cold crude feed; 390 C is after all six exchangers and heater"
