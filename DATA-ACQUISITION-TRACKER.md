@@ -146,3 +146,14 @@ The dedicated validation workflow completed successfully: https://github.com/Jap
 
 ### CI metadata-only — continuous distillation mini-plant
 Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 completed SUCCESS on commit 83862c027e7da722017f6eade10f53fd0009c38c. QA artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359. The log passes source metadata, signal provenance, label schema and discrepancy checks, while explicitly marking the original ZIP as NOT_ACQUIRED and data-level QA as BLOCKED. Dataset status remains open.
+
+
+## Closed literature case — Crude preheat train 6H1C
+
+- Source: Osman and Mirghani (2022), *Processes* 10(12), 2541, DOI 10.3390/pr10122541; article adopts the case from earlier literature and notes Ibrahim (2013) already studied the same data.
+- Reference [20] crosswalk: Panjeshahi and Tahouni (2008), DOI 10.1016/j.energy.2007.09.013. All seven CP values reproduce from that source's flow × Cp; a material BPA shell-side h discrepancy (+59.6 W/m²K) remains explicitly REVIEW.
+- Archive: base streams/services, crude heating segments, utilities, source lineage, eleven utility paths, five combined options, 80 process HRAT rows, 80 utility HRAT rows and 160 reconciliation records.
+- QA: base CP×DeltaT and heat balance re-run; process and utility appendix residuals and infeasible negative duties are retained; chart-derived economics labelled approximate.
+- CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 SUCCESS; tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd; artifact 17037643252.
+- Disposition: literature-case reproduction/HRAT regression only; not a new independent refinery and not raw Historian/fouling data.
+- Next directory in alphabetical order: EPA-2011-Refinery-ICR.
