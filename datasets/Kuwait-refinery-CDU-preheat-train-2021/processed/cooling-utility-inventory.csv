@@ -1,0 +1,5 @@
+cooler_group,equipment_type,count,heat_duty_MW,duty_basis,source_reference,source_provenance,notes
+C1,Air cooler,1,3.24,Individual duty,Table 2,source_published,Identified as a cooler partly crossing the pinch
+C2,Air cooler,1,21.27,Individual duty,Table 2,source_published,Identified as a cooler partly crossing the pinch; limited retrofit recovers 6.15 MW and extensive scenario reduces duty to 5.9 MW
+C3-C6,Two water coolers and two air coolers,4,50.99,Aggregate residual only,Section 3.1 total cooling duty minus Table 2 C1/C2,derived_unallocated,Do not allocate 50.99 MW to individual coolers; no individual C3-C6 duties transcribed
+All coolers,Two water and four air coolers,6,75.50,Published aggregate duty,Section 3.1,source_published,Overall current cooling duty
