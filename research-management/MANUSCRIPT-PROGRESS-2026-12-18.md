@@ -128,3 +128,32 @@ The automatic clean-runner regeneration and persistence path is now configured b
 
 ### Operational conclusion
 The Python matrix has been removed, but this is not a demonstrated fix for the root cause. The root cause is currently localized to hosted-job startup/runner allocation or account/repository Actions policy, before the first step. Check GitHub account billing and Actions usage, repository Actions settings and any policy restrictions. Once a minimal diagnostic run exposes its shell step and logs, rerun PTA CI and only then validate the full batch artifact. PR #3 remains draft and unmerged.
+
+
+---
+
+## 9. Final PTA batch restoration, hosted CI verification and manuscript refresh — 18 December 2026
+
+### Current verified state
+- Current workflow revision: commit `34adf6aaf17aa36a3cc4fb5ed53bb8fb712ddd50`; removed `[skip ci]` from the generated-output commit message so the latest generated commit can receive its own workflow check.
+- Push-triggered run [50187189655](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187189655): **success**. Checkout, Python setup, dependency installation, compilation, unit tests, seven-case reproduction, JSON Schema validation, generated-output commit step and artifact upload all completed successfully.
+- Pull-request run [50187197131](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187197131): **success**. Tests, reproduction and schema validation passed; the output-commit step was skipped as intended for a pull-request event.
+- The push-run artifact `pta-reference-case-outputs-50187189655` (artifact ID `17176713768`) was downloaded and inspected. Its ZIP SHA-256 `4db14a5eae74c20655d1134b6443b2b66d1f11c9e30e6c4e505792c84b2494ed` matches the artifact metadata.
+- The artifact contains the seven-run JSON, summary CSV and manifest. JSON SHA-256 `9b946291ae3a8e4894acb1e647c786fb6fc8a1efc01e5e3f48c8db0a0e43f4a7` and summary CSV SHA-256 `5bd6e1b1ee3fdc04212d43fdd45b7f0125c873edab4b9aecca3417e27163cf7a` match the committed manifest. JSON parses and contains exactly seven runs: Shiraz ×1, Zawia reformer sensitivity ×5, Zawiya CDU ×1.
+- The branch tree contains the JSON, summary CSV, both figure-data CSVs and provenance manifest. The manifest's Git blob identifiers match the corresponding committed files.
+- PR #3 remains Draft and unmerged. No merge was performed.
+
+### Manuscript corrections made
+- Updated Methods §2.6 to report the successful hosted push and pull-request CI runs, and to distinguish software reproducibility from industrial validation.
+- Updated Results §4.6 and the pre-freeze checklist: the batch JSON is no longer listed as missing; artifact and file hashes are recorded; remaining tasks are figure rendering, independent review and source-conflict interpretation.
+- Earlier sections in this checkpoint record historical states at their original dates. This §9 is the superseding current status.
+
+### Scientific claim boundary unchanged
+The seven-run batch is reproducible from three published case lineages, not seven independent refineries. The educational NPTEL and Cornell/Towler–Sinnott examples are numerical software benchmarks only. The repository still lacks openly accessible raw timestamped refinery Historian data with tag crosswalk and verified maintenance events; no temporal fouling prediction or independent industrial validation is claimed.
+
+### Remaining work
+1. Render and commit manuscript figures from the verified output tables.
+2. Complete an independent second-person review of the three primary source transcriptions, PTA equations, case boundaries and figure captions.
+3. Retain the Shiraz exchanger-side segment discrepancy as unresolved unless the source publication provides sufficient data to reconcile it.
+4. Complete the Zawiya CDU publication-version discussion without inventing a controlled 2022 sensitivity case from inconsistent source duties.
+5. Keep PR #3 Draft and unmerged until review is complete.
