@@ -153,3 +153,9 @@ The research workflow is controlled through the [Research Management System](res
 - Acquisition tracker, dataset index, source register and validation-status notes were updated. Raw industrial historian blockers remain open; no external data requests were sent.
 
 - OpenHENS: 18 mixed-sector benchmark CSVs / 213 process streams independently profiled; canonical stream view, SHA-256 inventory and zero-flag QA committed (CI 49949351813). Not refinery-only.
+
+
+## Minimum-matches archive audit — 17 December 2026
+- [Independent MUC/MNM/GAMS QA report](datasets/min-matches-benchmarks/validation/QA-REPORT.md): 51 MUC inputs, 54 derived MNM instances and 18 GAMS files; 1,750 interval residual checks passed.
+- [Large-scale generator provenance](datasets/min-matches-benchmarks/UPSTREAM-LARGE-SCALE-GENERATOR-PROVENANCE.md) explains the 3 MIP-only large-scale outputs whose generated MUC snapshots are not archived.
+- The archive is algorithmic benchmark data only, not refinery historian evidence.
