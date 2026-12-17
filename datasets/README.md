@@ -245,3 +245,11 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 - TUM continuous-distillation mini-plant data are already archived and checksum-verified under `continuous-distillation-miniplant-2025/`; do not download a second copy.
 - No new binary was acquired by the directory-coverage reconciliation. Check the acquisition register and verify licence, checksums and local destination before any future transfer.
 - See [open industrial Historian source register](open-industrial-historian/README.md) and [machine-readable acquisition register](open-industrial-historian/ACQUISITION-REGISTER.csv).
+
+
+## Aggregate refinery QA additions — 17 December 2026
+
+- [Suez ADU 2023 QA report](Suez-refinery-ADU-2023/QA-REPORT.md): reconciles published scenario values, records conflicting source bases and confirms that confidential Table S1 was not acquired. The case is aggregate-only, not raw Historian.
+- [Suez scenario recalculation](Suez-refinery-ADU-2023/validation/scenario-recalculation.csv): transparent arithmetic for hot/cold utility savings.
+- [Swedish refinery 2020 QA report](Swedish-refinery-2020/QA-REPORT.md): verifies aggregate heat accounting and documents the Preem source-family relationship without claiming row-level overlap.
+- [Swedish aggregate reconciliation](Swedish-refinery-2020/validation/aggregate-reconciliation.csv): machine-readable checks of the reported totals. The 212-row stream table remains unavailable.
