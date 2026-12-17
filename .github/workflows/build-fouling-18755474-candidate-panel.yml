@@ -1,0 +1,46 @@
+name: Build provisional particulate-fouling synchronized candidate panel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_fouling_18755474_candidate_panel.py"
+      - ".github/workflows/build-fouling-18755474-candidate-panel.yml"
+      - "datasets/open-data-2022-plus/validation/18755474/pressure-drop-observations.csv"
+      - "datasets/open-data-2022-plus/validation/18755474/temperature-observations.csv"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fouling-18755474-candidate-panel
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build session-safe candidate panel
+        run: python scripts/build_fouling_18755474_candidate_panel.py
+      - name: Validate candidate panel
+        run: python scripts/validate_fouling_18755474_candidate_panel.py
+      - name: Commit candidate cohort and QA
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/open-data-2022-plus/validation/18755474/candidate-cohort
+          if git diff --cached --quiet; then
+            echo "No candidate cohort changes."
+          else
+            git commit -m "Build session-safe particulate fouling candidate panel"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
