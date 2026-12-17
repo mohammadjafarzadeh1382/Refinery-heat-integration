@@ -1,8 +1,9 @@
 # Refinery decarbonization v11 — data workbook profile
 
-- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200978.
-- Historical version: record 14059681 (v3), sharing concept DOI 10.5281/zenodo.11200978 with v11; compare as versions in the same Zenodo concept record.
-- Associated model-code record: 18142127, concept DOI 10.5281/zenodo.11200978.
+- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200961.
+- Historical version: record 14059681 (v3), sharing concept DOI 10.5281/zenodo.11200961 with v11; compare as versions in the same Zenodo concept record.
+- Associated model-code record: 18142127, concept DOI 10.5281/zenodo.11200961.
+- Landing-page related-work/identifier metadata also displays 10.5281/zenodo.11200978; this is distinct from the API conceptdoi field.
 - Files: 7 XLSX and 2 CSV; raw files unchanged.
 - The workbook sheets are exported with source row numbers. Candidate headers and units are profiled; verify semantic column definitions against the article before using them.
 
@@ -116,7 +117,7 @@
 
 ## Related deposit comparison
 
-The v3 (record 14059681) and v11 (record 18142145) records share concept DOI 10.5281/zenodo.11200978. The file-level comparison is a version-lineage comparison within one Zenodo concept record.
+The v3 (record 14059681) and v11 (record 18142145) records share concept DOI 10.5281/zenodo.11200961. The file-level comparison is a version-lineage comparison within one Zenodo concept record.
 
 ## Model code archive
 
