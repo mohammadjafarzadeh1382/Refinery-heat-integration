@@ -1250,3 +1250,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - هیچ مجموعه raw Historian کامل در مخزن دریافت نشده است؛ بنابراین فعلاً هیچ اعتبارسنجی مستقل بین پالایشگاه‌ها قابل ادعا نیست.
 - رجیستر صنعتی با دو ردیف مستقل Algiers E101 CBA 2019 و Brazil Soares 2025 تکمیل شد؛ Apio 2023 به‌صورت پرونده مستقل باقی ماند.
 - هیچ داده خام، سری زمانی مصنوعی یا ردیف digitized جدید ساخته نشد؛ فقط رجیستر و ماتریس تصمیم به‌روزرسانی شد.
+
+
+## EPA ICR public-asset audit — 2026-12-17
+
+- ممیزی صفحه رسمی EPA با رجیستر فایل‌های مخزن تطبیق داده شد.
+- 15 باینری آرشیوشده همچنان به‌عنوان subset تأییدشده‌اند: یک ACCDB مربوط به Component 1، سه ZIP مربوط به Component 2 و یازده PDF یادداشت داکت.
+- یک Workbook مربوط به Component 3 و هشت spreadsheet همراه Component 4 در صفحه رسمی فهرست شده‌اند، اما در مخزن موجود نیستند؛ برای هر هشت spreadsheet ردیف مستقل در crosswalk افزوده شد. وجود PDF متناظر به معنی آرشیو شدن فایل Excel نیست.
+- اسناد facility submission در docket items 0064–0069 هنوز به‌صورت attachment-level برای وضعیت non-CBI غربال نشده‌اند. دو ACCDB بزرگ Component 2 نیز mirror نشده‌اند.
+- گزارش تفصیلی: `datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md`.
+- نتیجه علمی: EPA ICR منبع زمینه پالایشگاهی و شیمی خوراک است؛ نه stream-level HEN، نه raw Historian و نه مجموعه اعتبارسنجی مستقل Fouling.
+- این ممیزی asset inventory را کامل‌تر می‌کند، اما دریافت فایل‌های باقی‌مانده و بررسی attachmentها همچنان باز است. هیچ فایل جدیدی در این مرحله دانلود یا به مخزن اضافه نشده است.
