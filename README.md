@@ -171,3 +171,8 @@ Read the [pipeline methods and limitations](datasets/processed/quality-and-norma
 ## Open industrial Historian and process time-series sources (17 December 2026)
 
 See [datasets/open-industrial-historian/README.md](datasets/open-industrial-historian/README.md) for seven new source dossiers: Motor Oil Greece refinery compressor DCS, Arab Potash ABB 800xA centrifuge Historian, Aker BP Valhall/Cognite, Petrobras 3W v2, Equinor Volve, Zhejiang chemical-plant boiler DCS and Gelfilter chemical-plant run-to-failure data. These are source records, not claims that new raw binaries have been copied here. The TUM continuous-distillation mini-plant ZIP is already archived once and was not downloaded again.
+
+
+## Current dataset inventory and evidence coverage
+
+The authoritative 46-record inventory, folder-alias crosswalk, review-status counts, raw time-series availability and independent refinery-Historian gap are documented in [`research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md`](research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md). The master record is [`research-management/MASTER-DATASET-REGISTER.csv`](research-management/MASTER-DATASET-REGISTER.csv). A CLOSED evidence-review status does not mean raw Historian acquisition or independent validation is complete.
