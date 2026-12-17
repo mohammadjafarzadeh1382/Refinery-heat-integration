@@ -63,3 +63,10 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - No raw Historian files were received; no author email was sent; no permission or independent validation is claimed.
 - Rebuilt the first-level directory inventory after these additions: 1228 tracked files, 224 directory entries and 47 first-level dataset directories at `3b80a0435b958b58b185da837f00cbf72a0bece5`.
 - Updated coverage classes: HAS_REVIEW_OR_QA_ARTIFACT=28, NAVIGATION_ALIAS=1, NO_REVIEW_ARTIFACT=2, README_ONLY=16.
+
+
+### CI result for the independent Historian package
+
+- Dedicated run 50087568082 completed SUCCESS.
+- The first attempt correctly exposed a validator-side expected-column mismatch in the Table 3 transcription (11 columns = 2 descriptors + 9 exchanger sections). The validator expectation was fixed; the source CSV was not modified.
+- Passing checks are structural/provenance checks only. Raw historian acquisition and independent model validation remain blocked.
