@@ -74,7 +74,9 @@ def main():
             unit="K" if sf.endswith("_K") else "C"
             try:
                 ts=num(r[sf]); tt=num(r[tf])
-                q_field=pick(r,["heat_duty_MJ_per_h","heat_duty_kW"])\n                if q_field is None and "heat_duty_kW_calculated" in r:\n                    q_field="heat_duty_kW_calculated"
+                q_field=pick(r,["heat_duty_MJ_per_h","heat_duty_kW"])
+                if q_field is None and "heat_duty_kW_calculated" in r:
+                    q_field="heat_duty_kW_calculated"
                 q_source=num(r.get(q_field)) if q_field else None
                 if q_field=="heat_duty_MJ_per_h":
                     q_kw=q_source/3.6 if q_source is not None else None
@@ -99,7 +101,8 @@ def main():
             reported_field=pick(r,["mCp_kW_K_reported","mCp_kW_K"])
             derived_field=pick(r,["mCp_kW_K_derived_from_Q_dT"])
             reported=num(r.get(reported_field)) if reported_field else None
-            derived_mcp_value=num(r.get(derived_field)) if derived_field else None\n            if derived_mcp_value is not None: derived_count+=1
+            derived_mcp_value=num(r.get(derived_field)) if derived_field else None
+            if derived_mcp_value is not None: derived_count+=1
             calculated_q=None; rel=None; status="not_checkable_no_source_mCp"
             source_basis="none"
             if reported is not None:
