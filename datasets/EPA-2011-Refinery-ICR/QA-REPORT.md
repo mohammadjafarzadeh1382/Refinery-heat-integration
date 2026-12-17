@@ -174,3 +174,26 @@ Machine-readable outputs:
 - validation/epa-icr-deep-audit-summary.json
 
 The ACCDB member is being prepared for a separate, temporary, read-only schema inventory. It will be extracted only to a CI temporary directory; the uncompressed binary will not be committed as a duplicate and no row values will be exported. A schema-level keyword screen is a discovery aid only, not proof of process measurement or HEN suitability.
+
+
+## 8. Component 2 all-pollutants ACCDB schema inventory — 17 December 2026
+
+The single ACCDB member inside the public all-pollutants ZIP was extracted only to a temporary CI path and opened with Jackcess 5.0.4 in read-only mode. It was never committed as a duplicate binary and no database row values were exported.
+
+Verified schema:
+- One user table: Actual_HAPs+CAPs+Other.
+- 350,743 table rows, 66 fields, 13 indexes.
+- Four Access types: 50 TEXT, 13 DOUBLE, 2 LONG and 1 BOOLEAN.
+- Zero table-metadata read errors.
+- Source member size: 597,458,944 bytes; SHA-256 matches the ZIP member inventory.
+- Read-only metadata outputs are under component2-schema/generated/.
+
+Fields of potential environmental-source interest include facility/emission-unit/process/release-point identifiers, pollutant codes and descriptions, emissions per year, start/end date, stack height/diameter, exit-gas temperature/velocity/flow rate, fugitive-source dimensions, coordinates and stack/location/data-source default flags.
+
+The schema is not an exchanger or hot/cold stream dataset:
+- Exit-gas temperature/velocity/flow rate are stack release-point fields, not process-unit supply/target stream values.
+- Emissions_TPY is annual pollutant mass, not heat duty.
+- The database schema contains no Cp, enthalpy, exchanger area/U-value, process-stream connectivity or time-series historian fields.
+- Actual rows, unit conventions, default-flag distributions and measurement provenance remain unexamined. Therefore these schema names cannot yet be described as measured thermal operating data.
+
+The table name itself carries the emissions context tag. The separate field-name screen is a discovery aid only; field-level names must not be interpreted without source metadata and row-level provenance. See component2-schema/SCIENTIFIC-SUITABILITY-REVIEW.md.
