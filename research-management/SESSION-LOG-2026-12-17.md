@@ -210,3 +210,12 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Extended Petrobras source-evidence ledger from 15 to 52 records and updated validator, QA, README, industrial dataset register, master register, current status and cross-case report.
 - No raw Historian data were acquired, no plotted series were digitized, no synthetic observations were created, and no model was rerun.
 - Dedicated validator workflow is .github/workflows/validate-petrobras-foulingtr.yml; actual Runner execution must be checked before declaring CI success.
+
+
+### Final structure and CI check — Petrobras audit
+
+- Re-fetched all changed Petrobras and registry files from GitHub.
+- CSV parser checks: Petrobras source-evidence ledger 52 rows / 52 unique IDs / 7 columns; master register 47 unique dataset records / 20 columns; industrial fouling dataset register 7 records / 10 columns. All rows now match their header width.
+- Fixed one unquoted comma in PTBR-044 and two pre-existing malformed CSV rows in the master register (PREEM-LYR-FULLSITE-2013 and PREEM-LYR-HCU-THESIS-2015). No source values were altered.
+- Workflow runs for Petrobras source evidence: 50121716459, 50121725491, 50121734895, 50122122792. Master register runs: 50121839715, 50122122420, 50122137667.
+- Jobs returned no recorded execution steps; no validator actually ran. CI is not marked successful, and the workflow failure is not treated as a data-validation failure.
