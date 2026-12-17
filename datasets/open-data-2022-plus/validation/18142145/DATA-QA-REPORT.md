@@ -100,3 +100,18 @@ The process-unit intensity fields are reported in kg/bbl. They are not annual pl
 5. Keep all raw data immutable and perform any normalization in separate derived outputs.
 
 **Disposition:** USEFUL REFINERY CONTEXT DATA; PROCESS-UNIT EMISSIONS TABLE PASSES STRUCTURAL COMPLETENESS AND ID-CROSSWALK CHECKS; COST AND VERSION-CHANGE FLAGS REMAIN OPEN. NOT A STREAM-LEVEL HEN DATASET.
+
+
+## Process-unit intensity vector replication audit — 2026-12-17
+
+A reproducible audit of the 1,062-row refinery-ID crosswalk found:
+- 1,062 unique refinery IDs.
+- 52 unique six-field vectors across furnace/boiler, SMR, FCC and RFG CO2 intensities plus H2 and coke outputs.
+- 1,052 rows (99.06%) belong to vectors repeated at least twice; only 10 vectors are singletons; the largest vector group contains 166 refinery rows.
+- Within each of the ten detailed process configurations, only 3–6 unique vectors occur.
+
+This is strong evidence that the six process-unit intensity fields behave as a limited set of configuration/archetype-derived values rather than 1,062 independent measured observations. The associated 2026 paper describes its 2020 baseline process-unit emissions inventory as PRELIM-model-based (Ma et al., Nature Chemical Engineering, 2026, DOI 10.1038/s44286-026-00394-z).
+
+**ML implication:** a random refinery-row split can place identical six-field vectors in train and test. Any model using these fields must use grouped evaluation by intensity-vector hash, raw process configuration and region, with the number of unique groups reported. These data remain suitable for process-unit emissions and decarbonization screening, not heat-exchanger design or fouling prediction.
+
+Reproducible outputs are stored in `process-unit-intensity-replication/`; CI run 50076438377 completed successfully.
