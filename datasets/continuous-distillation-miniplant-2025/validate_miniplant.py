@@ -184,6 +184,107 @@ def label_distribution(rows: list[dict], label_name: str) -> dict:
     return dict(counts)
 
 
+def advanced_code_present(distribution_json: str, expected: str) -> bool:
+    if not distribution_json:
+        return False
+    try:
+        distributions = json.loads(distribution_json)
+    except json.JSONDecodeError:
+        return False
+    return any(str(expected) in values for values in distributions.values() if isinstance(values, dict))
+
+
+def build_anomaly_label_qa(crosswalk: list[dict]) -> tuple[list[dict], dict]:
+    flags = []
+    phase_rows = []
+    for row in crosswalk:
+        event_id = row.get("event_id", "")
+        days = row.get("calendar_day_alignment_status", "")
+        if row.get("match_status") != "clock_window_candidate_match_not_calendar_proof":
+            flags.append({
+                "event_id": event_id,
+                "metadata_file": row.get("metadata_file", ""),
+                "severity": "review",
+                "flag": row.get("match_status", "unknown_match_status"),
+                "detail": "Event did not obtain a clock-window candidate match to its paired CSV.",
+            })
+        if days == "ambiguous_multiple_days":
+            flags.append({
+                "event_id": event_id,
+                "metadata_file": row.get("metadata_file", ""),
+                "severity": "review",
+                "flag": "calendar_day_ambiguous",
+                "detail": "The clock window occurs on more than one calendar day in the CSV; do not assign a unique date without an external experiment-day crosswalk.",
+            })
+        elif days == "no_candidate_day":
+            flags.append({
+                "event_id": event_id,
+                "metadata_file": row.get("metadata_file", ""),
+                "severity": "review",
+                "flag": "no_calendar_day_candidate",
+                "detail": "No CSV timestamp date matches the event clock window; preserve metadata and request source clarification.",
+            })
+        common = {}
+        try:
+            common = json.loads(row.get("visible_window_common_all_distribution_json", "{}") or "{}")
+        except json.JSONDecodeError:
+            pass
+        common_one = int(common.get("1", 0)) if isinstance(common, dict) else 0
+        if int(row.get("visible_window_candidate_row_count", 0) or 0) > 0 and common_one == 0:
+            flags.append({
+                "event_id": event_id,
+                "metadata_file": row.get("metadata_file", ""),
+                "severity": "review",
+                "flag": "no_common_all_positive_in_clock_window",
+                "detail": "The metadata clock window has candidate rows but none carries common/all=1; check day alignment and label definition.",
+            })
+
+        cause_start = row.get("perturbation_beginning", "")
+        cause_end = row.get("perturbation_end", "")
+        complete_cause = bool(cause_start and cause_end)
+        code1 = advanced_code_present(row.get("cause_phase_advanced_label_distributions_json", ""), "1")
+        code2 = advanced_code_present(row.get("visible_cause_phase_advanced_label_distributions_json", ""), "2")
+        code3 = advanced_code_present(row.get("recovery_advanced_label_distributions_json", ""), "3")
+        pattern = "not_checkable_no_complete_cause_window"
+        if complete_cause:
+            pattern = "phase_1_2_3_observed" if (code1 and code2 and code3) else "phase_pattern_incomplete_review"
+            if pattern != "phase_1_2_3_observed":
+                flags.append({
+                    "event_id": event_id,
+                    "metadata_file": row.get("metadata_file", ""),
+                    "severity": "review",
+                    "flag": "advanced_phase_pattern_incomplete",
+                    "detail": f"Complete perturbation window exists but expected phase codes are not all observed (1={code1}, 2={code2}, 3={code3}); do not recode automatically.",
+                })
+        phase_rows.append({
+            "event_id": event_id,
+            "metadata_file": row.get("metadata_file", ""),
+            "complete_perturbation_window": complete_cause,
+            "cause_phase_has_code_1": code1,
+            "visible_phase_has_code_2": code2,
+            "recovery_phase_has_code_3": code3,
+            "phase_pattern_status": pattern,
+            "calendar_day_alignment_status": days,
+            "visible_window_candidate_rows": row.get("visible_window_candidate_row_count", ""),
+            "common_all_positive_rows": common_one,
+        })
+
+    summary = {
+        "event_count": len(crosswalk),
+        "matched_clock_window_events": sum(1 for x in crosswalk if x.get("match_status") == "clock_window_candidate_match_not_calendar_proof"),
+        "events_with_single_calendar_day_candidate": sum(1 for x in crosswalk if x.get("calendar_day_alignment_status") == "single_day_candidate"),
+        "clock_only_events": sum(1 for x in crosswalk if x.get("calendar_day_alignment_status") == "clock_only_series"),
+        "events_with_multiple_calendar_day_candidates": sum(1 for x in crosswalk if x.get("calendar_day_alignment_status") == "ambiguous_multiple_days"),
+        "events_with_no_calendar_day_candidate": sum(1 for x in crosswalk if x.get("calendar_day_alignment_status") == "no_candidate_day"),
+        "events_with_complete_perturbation_window": sum(1 for x in crosswalk if x.get("perturbation_beginning") and x.get("perturbation_end")),
+        "events_with_observed_advanced_phase_pattern_1_2_3": sum(1 for x in phase_rows if x["phase_pattern_status"] == "phase_1_2_3_observed"),
+        "events_with_no_common_all_positive_in_candidate_window": sum(1 for x in flags if x["flag"] == "no_common_all_positive_in_clock_window"),
+        "qa_review_flag_count": len(flags),
+        "phase_pattern_rows": len(phase_rows),
+    }
+    return flags, {**summary, "phase_rows": phase_rows}
+
+
 def build_event_label_crosswalk(events: list[dict], observations: list[dict]) -> list[dict]:
     from collections import defaultdict
     by_csv = defaultdict(list)
@@ -493,7 +594,7 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     timestamp_duplicates = len(second_precision_points) - len(set(precise_timestamp_keys)) if second_precision_points else 0
     coarse_precision_repeated_rows = len(minute_precision_points) - len(set(minute_timestamp_keys)) if minute_precision_points else 0
     scenario_match = re.search(r"Scenario([ABC])_", info.filename)
-    operating_match = re.search(r"operating_point_(\\d+)", info.filename)
+    operating_match = re.search(r"operating_point_(\d+)", info.filename)
     scenario_id = scenario_match.group(1) if scenario_match else ""
     operating_point = operating_match.group(1) if operating_match else ""
     file_elapsed_seconds = ""
@@ -709,6 +810,7 @@ def validate_archive() -> bool:
                 yaml_inventory.append(yaml_record)
 
     event_label_crosswalk = build_event_label_crosswalk(anomaly_event_rows, time_label_rows_all)
+    anomaly_label_qa_flags, anomaly_label_qa_summary = build_anomaly_label_qa(event_label_crosswalk)
 
     def write_csv_file(name: str, data: list[dict]) -> None:
         if not data:
@@ -750,6 +852,10 @@ def validate_archive() -> bool:
     write_csv_file("anomaly-event-metadata.csv", anomaly_event_rows)
     write_csv_file("experiment-condition-metadata.csv", experiment_condition_rows)
     write_csv_file("anomaly-label-window-crosswalk.csv", event_label_crosswalk)
+    write_csv_file("anomaly-label-phase-profile.csv", anomaly_label_qa_summary["phase_rows"])
+    write_csv_file("anomaly-label-qa-flags.csv", anomaly_label_qa_flags, ["event_id", "metadata_file", "severity", "flag", "detail"])
+    anomaly_label_qa_summary.pop("phase_rows", None)
+    (VALIDATION / "anomaly-label-reconciliation-summary.json").write_text(json.dumps(anomaly_label_qa_summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     summary = {
         "archive_path_in_repository": str(archive_path.relative_to(REPO_ROOT)),
@@ -770,6 +876,10 @@ def validate_archive() -> bool:
         "anomaly_label_window_crosswalk_rows": len(event_label_crosswalk),
         "anomaly_events_with_matching_series_file": sum(1 for x in event_label_crosswalk if x.get("match_status") == "clock_window_candidate_match_not_calendar_proof"),
         "anomaly_events_with_multiple_calendar_day_candidates": sum(1 for x in event_label_crosswalk if x.get("calendar_day_alignment_status") == "ambiguous_multiple_days"),
+        "anomaly_events_with_no_calendar_day_candidate": sum(1 for x in event_label_crosswalk if x.get("calendar_day_alignment_status") == "no_candidate_day"),
+        "anomaly_events_with_complete_perturbation_window": anomaly_label_qa_summary["events_with_complete_perturbation_window"],
+        "anomaly_events_with_observed_advanced_phase_pattern_1_2_3": anomaly_label_qa_summary["events_with_observed_advanced_phase_pattern_1_2_3"],
+        "anomaly_label_qa_review_flags": anomaly_label_qa_summary["qa_review_flag_count"],
         "total_csv_rows": sum(x["row_count"] for x in csv_profiles),
         "total_csv_columns": sum(x["column_count"] for x in csv_profiles),
         "duplicate_rows_screened": sum(x["duplicate_row_count_exact"] for x in csv_profiles),
