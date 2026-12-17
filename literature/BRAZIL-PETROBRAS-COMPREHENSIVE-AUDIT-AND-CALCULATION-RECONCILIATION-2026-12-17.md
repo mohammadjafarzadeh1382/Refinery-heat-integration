@@ -96,7 +96,7 @@ FoulingTR receives process flow, pressure and temperature signals through PI Sys
 
 ### 4.3 2011 hydraulic branch study — newly included in this closeout
 
-**Source:** Tavares et al., “Hydraulic Investigation of Fouling in a Crude Preheat Train,” Proceedings of COBEM 2011, pp. 1–? (ABCM proceedings PDF; no DOI identified in the accessible record).
+**Source:** Tavares et al., “Hydraulic Investigation of Fouling in a Crude Preheat Train,” Proceedings of COBEM 2011 (ABCM proceedings PDF; no DOI identified in the accessible record).
 
 The paper describes a Brazilian refinery branch and explicitly thanks Petrobras for industrial data access and research support. It is not safe to assert that this is the same exchanger/tag cohort as the other 2011 paper.
 
