@@ -275,12 +275,13 @@ def main():
     comparisons=compare_v3_v11()
     code_summary=inventory_code()
     static_code_summary=static_code_audit()
-    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200978","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200978","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200978","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"model_code_static_audit":static_code_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
+    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200961","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200961","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200961","landing_page_related_identifier":"10.5281/zenodo.11200978","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"model_code_static_audit":static_code_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
     (OUT_DATA/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# Refinery decarbonization v11 — data workbook profile","",
-           "- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200978.",
-           "- Historical version: record 14059681 (v3), sharing concept DOI 10.5281/zenodo.11200978 with v11; compare as versions in the same Zenodo concept record.",
-           "- Associated model-code record: 18142127, concept DOI 10.5281/zenodo.11200978.",
+           "- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200961.",
+           "- Historical version: record 14059681 (v3), sharing concept DOI 10.5281/zenodo.11200961 with v11; compare as versions in the same Zenodo concept record.",
+           "- Associated model-code record: 18142127, concept DOI 10.5281/zenodo.11200961.",
+           "- Landing-page related-work/identifier metadata also displays 10.5281/zenodo.11200978; this is distinct from the API conceptdoi field.",
            f"- Files: {len(xlsx_files)} XLSX and {len(csv_files)} CSV; raw files unchanged.",
            "- The workbook sheets are exported with source row numbers. Candidate headers and units are profiled; verify semantic column definitions against the article before using them.",
            "",
@@ -294,7 +295,7 @@ def main():
         lines.append("")
     lines.append("## Uncertainty CSVs")
     for p in csv_results:lines.append(f"- {p['file']}: {p['rows']} rows × {p['columns']} columns; duplicate rows {p['duplicate_full_rows']}.")
-    lines += ["","## Related deposit comparison","","The v3 (record 14059681) and v11 (record 18142145) records share concept DOI 10.5281/zenodo.11200978. The file-level comparison is a version-lineage comparison within one Zenodo concept record.","",
+    lines += ["","## Related deposit comparison","","The v3 (record 14059681) and v11 (record 18142145) records share concept DOI 10.5281/zenodo.11200961. The file-level comparison is a version-lineage comparison within one Zenodo concept record.","",
               "## Model code archive","","See `validation/18142127/archive-summary.json`, `archive-inventory.csv` and `README-AND-CONFIG-EXCERPTS.md`. The archive was inventoried statically; no code was executed.","",
               "## Scientific boundary","","This dataset supports plant-level and process-unit-level refinery decarbonization, emissions and mitigation-cost analysis. It does not contain a complete hot/cold stream table or exchanger-level temperatures, mass flows and heat-capacity flow rates. Do not use it as a substitute for process-stream or historian data."]
     (OUT_DATA/"WORKBOOK-PROFILE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
