@@ -126,7 +126,7 @@ def main():
 
     manifest = json.loads((PROCESSED / "acquisition-manifest.json").read_text(encoding="utf-8"))
     embedded = json.loads((EXTRACTED / "metadata/dataset_description.json").read_text(encoding="utf-8"))
-    embedded_doi = embedded.get("metadata", {}).get("citation", "")
+    embedded_doi = embedded.get("methodology", {}).get("citation", "")
     citation_doi = ""
     if "doi.org/" in embedded_doi:
         citation_doi = embedded_doi.split("doi.org/", 1)[1].split()[0].rstrip(" .")
