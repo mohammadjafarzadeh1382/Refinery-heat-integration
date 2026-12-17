@@ -1024,3 +1024,31 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - این 729 روز یک temporal validation در همان سایت/مبدل است، نه external validation پالایشگاه دیگر.
 - 24 ردیف شواهد، QA-REPORT، validator و CI ساخته شدند؛ README و master/sub-register به‌روزرسانی شدند. Raw Historian عمومی موجود نیست.
 - مجوز مقاله 2022 CC BY-NC-ND 4.0 است؛ هیچ نمودار مشتق‌شده یا digitization انجام نشد.
+
+
+## جمع‌بندی ممیزی و پوشش رجیستر — 2026-12-17
+
+گزارش کامل: `research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md`.
+
+- رجیستر مرکزی از 32 به **46 رکورد معتبر** رسید؛ 14 رکورد/خانواده که در پوشه‌ها مستند بودند اما در master register نبودند، اضافه شدند.
+- 0 ردیف خالی و 0 شناسه تکراری.
+- 54 مسیر پوشه‌ای ثبت‌شده در رجیستر با Git tree تطبیق داده شد؛ 0 مسیر مفقود.
+- از 47 پوشه سطح اول datasets، تعداد 42 پوشه به رکوردهای رجیستر نگاشت شدند؛ 5 مورد باقی‌مانده پوشه‌های پشتیبانی/اداری‌اند: independent-historian-validation، normalized، open-industrial-historian، raw-public-binaries و recovered-public.
+- وضعیت 46 رکورد: 41 CLOSED، یک ACCEPTED، یک SOURCE_REVIEW_COMPLETE، یک METADATA_REVIEWED، یک REGISTERED_AS_EVIDENCE_FAMILY و یک STAGING_ONLY.
+- بنابراین **43 از 46 (93.5%)** در محدوده مشخص‌شده source/evidence review بسته یا پذیرفته شده‌اند. این به معنی تکمیل acquisition یا اعتبارسنجی مستقل نیست.
+- از 46 رکورد، 39 مورد صراحتاً raw time series ندارند؛ تنها رکورد YES کامل مربوط به تست‌ریگ fouling کارخانه سیمان است، نه پالایشگاه. TUM فقط منبع remote دارد و در مخزن محلی نیست؛ CoBra فقط سه روز منتخب دارد؛ OIL-019 مصنوعی است.
+- نتیجه کلیدی: **هیچ raw refinery Historian کامل و مستقل در حال حاضر در مخزن آرشیو نشده است.**
+
+### اصلاحات و CIهای نهایی این دور
+- Polish CDU 2018: CI run 50080110679 SUCCESS.
+- INA/MOL Rijeka 2025: CI run 50080398914 و 50080459485 SUCCESS.
+- Japan four refineries 2022: CI run 50080789407 و 50080842932 SUCCESS.
+- Brazil Soares 2025 + Apio 2023: CI run 50081440117 SUCCESS؛ هر دو ledger جداگانه validate شدند.
+- EORC Esfahan: CI run 50082269176 SUCCESS.
+- TOTAL Normandy/Grandpuits: CI run 50082772112 SUCCESS.
+- Petrobras FoulingTR: CI run 50083127677 SUCCESS.
+- Preem/US deposit-aging: CI run 50083509481 SUCCESS.
+- REF-X hot-end: پس از اصلاح دو خطای CSV اولیه، run 50084566484 SUCCESS. Runهای قبلی ناموفق بودند و علتشان خطاهای ساختاری CSV بود؛ نسخه اصلاح‌شده PASS شد.
+
+### وضعیت پژوهش
+ممیزی اسناد منتشرشده، lineage، رجیستر و QA ساختاری پیشرفت قابل‌توجهی داشته است. گلوگاه اصلی همچنان دریافت حداقل یک مجموعه خام Historian پالایشگاهی با timestamps، tag dictionary، units، quality flags و cleaning-event log است. تا آن زمان، مقالات 1,240/1,174 روزه، 61,170 رکوردی و 57,225 رکوردی صرفاً شواهد/درخواست داده‌اند، نه داده خام موجود در مخزن.
