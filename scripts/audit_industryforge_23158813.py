@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Audit IndustryForge 2023 archive, Parquet schemas and refinery context rows."""
 from __future__ import annotations
-import csv, hashlib, json, re, zipfile
+import csv, hashlib, json, math, re, zipfile
 from collections import defaultdict, Counter
 from pathlib import Path
 import pyarrow as pa
@@ -37,9 +37,18 @@ def safe_sum(rows, col):
     values = []
     for r in rows:
         v = r.get(col)
-        if isinstance(v, (int, float)) and not isinstance(v, bool):
+        if isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(float(v)):
             values.append(float(v))
     return (sum(values) if values else "", len(values))
+
+def sanitize_json(value):
+    if isinstance(value, float) and not math.isfinite(value):
+        return None
+    if isinstance(value, dict):
+        return {str(k):sanitize_json(v) for k,v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [sanitize_json(v) for v in value]
+    return value
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
@@ -139,16 +148,29 @@ def main():
     readme_build = re.search(r"(2023_[0-9-]+)", readme)
     dict_build = re.search(r"results/dataset/(\d{4}_[0-9-]+)/", dictionary)
     readme_rows = re.search(r"([0-9][0-9, ]+) installations", readme)
-    dict_rows = re.search(r"([0-9][0-9, ]+) plant rows", dictionary)
+    dict_rows = re.search(r"([0-9][0-9, ]+) rows in the canonical build", dictionary)
+    dict_columns = re.search(r"([0-9]+) columns, [0-9][0-9, ]+ rows in the canonical build", dictionary)
     doc_mismatch = bool(dict_build and readme_build and dict_build.group(1) != readme_build.group(1))
 
     write_csv(OUT/"CHECKSUM-VALIDATION.csv",checks,["path","expected_sha256","observed_sha256","status"])
     write_csv(OUT/"PARQUET-INVENTORY.csv",parquet_rows,["member","rows","row_groups","columns","schema_names","schema_types","metadata_keys"])
     write_csv(OUT/"REFINERY-AGGREGATE-SUMMARY.csv",aggregate)
+    provenance_rows = []
+    provenance_columns = ["data_basis","subprocess_basis","quantity_confidence","production_derivation",
+        "energy_calibration_basis","coord_source","coord_feed","id_feed","emissions_basis","co2_basis"]
+    for col in provenance_columns:
+        if col in columns:
+            counts = Counter(str(r.get(col) or "NA") for r in refinery_rows)
+            for value, count in sorted(counts.items()):
+                provenance_rows.append({"field":col,"value":value,"rows":count})
+    write_csv(OUT/"REFINERY-PROVENANCE-SUMMARY.csv",provenance_rows,["field","value","rows"])
+    anchor_coverage = manifest.get("anchor_coverage",{})
+    refinery_anchor = {k:v for k,v in anchor_coverage.items() if "refin" in str(k).lower()} if isinstance(anchor_coverage,dict) else {}
+    (OUT/"REFINERY-ANCHOR-COVERAGE.json").write_text(json.dumps(sanitize_json(refinery_anchor),ensure_ascii=False,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     qa_summary = {
         "archive_version_directory":base.rstrip("/"),
         "manifest_keys":sorted(manifest.keys()),
-        "manifest":manifest,
+        "manifest":sanitize_json(manifest),
         "qa_report_top_level_keys":sorted(qa.keys()) if isinstance(qa,dict) else [],
         "qa_status_counts":dict(qa_statuses),
         "checksum_file_entries":len(expected),
@@ -165,7 +187,9 @@ def main():
         "refinery_country_count":len(refinery_by_country),
         "refinery_rows_with_concawe_source_tags":rights_sensitive,
         "readme_claimed_installations":readme_rows.group(1) if readme_rows else "",
-        "dictionary_claimed_plant_rows":dict_rows.group(1) if dict_rows else "",
+        "dictionary_claimed_rows":dict_rows.group(1).strip() if dict_rows else "",
+        "dictionary_claimed_columns":dict_columns.group(1) if dict_columns else "",
+        "actual_facilities_columns_count":len(columns),
         "readme_build_id":readme_build.group(1) if readme_build else "",
         "dictionary_build_id":dict_build.group(1) if dict_build else "",
         "documentation_build_id_mismatch":doc_mismatch,
@@ -173,7 +197,7 @@ def main():
         "carrier_layer_files":sum(1 for x in parquet_rows if "/carriers/" in x["member"]),
         "status":"PASS_WITH_DOCUMENTATION_AND_RIGHTS_REVIEW" if not any(x["status"]!="PASS" for x in checks) else "FAIL_CHECKSUM"
     }
-    (OUT/"validation-summary.json").write_text(json.dumps(qa_summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    (OUT/"validation-summary.json").write_text(json.dumps(qa_summary,ensure_ascii=False,indent=2,allow_nan=False)+"\n",encoding="utf-8")
 
     qa_report = [
         "# IndustryForge 2023 archive and refinery-context audit",
@@ -189,13 +213,13 @@ def main():
         "",
         "## Documentation discrepancy",
         f"- README build ID: {qa_summary['readme_build_id']}; data-dictionary build ID: {qa_summary['dictionary_build_id']}.",
-        f"- README installation count claim: {qa_summary['readme_claimed_installations']}; dictionary plant-row claim: {qa_summary['dictionary_claimed_plant_rows']}.",
-        f"- Build-ID mismatch: {doc_mismatch}. The dictionary refers to an earlier build directory and must not be treated as authoritative for this archive until reconciled.",
+        f"- README installation count claim: {qa_summary['readme_claimed_installations']}; dictionary row-count claim: {qa_summary['dictionary_claimed_rows']}; dictionary column-count claim: {qa_summary['dictionary_claimed_columns']}.",
+        f"- Actual facility master: {len(rows)} rows, {len(columns)} columns. Build-ID mismatch: {doc_mismatch}; the dictionary refers to an earlier build directory and stale row/column counts, so the Parquet schema is authoritative for this archive.",
         "",
         "## Refinery relevance",
         f"- Facility-master rows classified as refinery by sector or route: {len(refinery_rows)}.",
         f"- Unique refinery facility IDs: {qa_summary['refinery_unique_facility_ids']}; countries represented: {qa_summary['refinery_country_count']}.",
-        f"- Refinery rows with Concawe source tags: {rights_sensitive}; no facility names, IDs or coordinates are exported in the aggregate summary.",
+        f"- Refinery rows with Concawe source tags: {rights_sensitive}; no facility names, IDs or coordinates are exported in the aggregate summary. Provenance distributions are in REFINERY-PROVENANCE-SUMMARY.csv; refinery-specific anchor coverage is in REFINERY-ANCHOR-COVERAGE.json.",
         "- The plant master is bottom-up pre-anchoring energy data. Carrier files are a separate anchored layer; do not sum them into the master.",
         "- Useful heat and hydrogen are not fuel carriers to add into totals; accounting_basis must be filtered before summing.",
         "",
