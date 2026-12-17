@@ -459,3 +459,18 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] OPSU-17 اصلاح dataset index و ثبت محدودیت‌ها و مرز علمی.
 
 **Gate:** CLOSED FOR PUBLISHED-TABLE TRANSCRIPTION AND REPRODUCIBLE ARITHMETIC QA; OPEN FOR AUTHOR WORKBOOK RECONCILIATION OF TABLE 4/5 AND STREAM 4; NOT RAW HISTORIAN; NOT REFINERY; NOT FOULING-TIME-SERIES VALIDATION.
+
+## ممیزی collection acquisition — open-data-2022-plus — 2026-12-17
+
+- [x] ODC-01 inventory دقیق 6 رکورد Zenodo و 26 فایل در manifest.
+- [x] ODC-02 تطبیق 26 فایل raw با 26 ردیف manifest و 6 دایرکتوری record ID.
+- [x] ODC-03 جمع حجم 47,515,365 بایت؛ صفر path تکراری، فایل گمشده یا size mismatch.
+- [x] ODC-04 اصلاح downloader برای مقایسه واقعی Zenodo checksum با محتوای فایل قبل از برچسب verified.
+- [x] ODC-05 افزودن validator مستقل برای file existence, byte size, SHA-256, source checksum و status labels.
+- [x] ODC-06 اجرای CI 50011691100: PASS؛ 26/26 checksum verified، صفر acquisition issue.
+- [x] ODC-07 ثبت تفکیک مجوز: 5 رکورد CC BY 4.0 و 1 رکورد CC BY-NC 4.0.
+- [x] ODC-08 اضافه کردن IndustryForge record 23158813 به source table و ثبت ناسازگاری نسخه README/data dictionary.
+- [x] ODC-09 تهیه COLLECTION-QA-REPORT و به‌روزرسانی collection README و dataset index.
+- [ ] ODC-10 ممیزی علمی و محتوایی هر رکورد به‌صورت مستقل؛ collection-level integrity به‌جای آن پذیرفته نیست.
+
+**Gate:** CLOSED FOR COLLECTION ACQUISITION INTEGRITY; OPEN FOR SIX INDIVIDUAL SCIENTIFIC DATASET REVIEWS.
