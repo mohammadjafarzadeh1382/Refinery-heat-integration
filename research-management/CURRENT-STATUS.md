@@ -1015,3 +1015,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - workflow run 50083509481 با conclusion=success پایان یافت.
 - 25 ردیف شواهد، سه خلاصه گروه مبدل Preem، پنج رویداد شست‌وشوی US و مرزهای دو case تأیید شد.
 - CI، raw historian یا صحت محاسبات deposit-aging را تأیید نمی‌کند.
+
+
+## ممیزی REF-X / Imperial hot-end PHT — 2026-12-17
+- ممیزی 2022 و 2019 نشان داد هر دو به یک خانواده شبکه hot-end با شناسه‌های E04/E02AB/E05AB مربوط‌اند؛ پنجره‌های 1,240 و 1,174 روزه احتمال هم‌پوشانی دارند اما تطبیق دقیق ردیف/زمان هنوز اثبات نشده است.
+- 2022: پنج مبدل (چهار double-shell) و 1,240 روز daily-average دما/دبی؛ مدل A/B و بهینه‌سازی یک‌ساله؛ اختلاف هزینه 1.4% بین دو مدل، نه با outcome واقعی مستقل پالایشگاه.
+- 2019: E04، 1,174 روز daily-average؛ 445 روز estimation و 729 روز forward prediction؛ residual موازنه گرما پس از gross-error filtering در ±10% گزارش شده؛ duty میانگین محاسبات دو سمت است.
+- این 729 روز یک temporal validation در همان سایت/مبدل است، نه external validation پالایشگاه دیگر.
+- 24 ردیف شواهد، QA-REPORT، validator و CI ساخته شدند؛ README و master/sub-register به‌روزرسانی شدند. Raw Historian عمومی موجود نیست.
+- مجوز مقاله 2022 CC BY-NC-ND 4.0 است؛ هیچ نمودار مشتق‌شده یا digitization انجام نشد.
