@@ -65,3 +65,25 @@ The paper calculates (U_f) from measured heat load and LMTD, while (U_c) is esti
 **NOT ACCEPTED AS RAW HISTORIAN DATA, A COMPLETE 26-EXCHANGER EXPORT, OR INDEPENDENT RAW-DATA VALIDATION.**
 
 The evidence is useful for literature-grounded interpretation and method design. Quantitative model training/validation requires authorized source data and independent timestamped observations.
+
+
+## 7. Cross-publication source-lineage audit (added 2026-12-17)
+
+A primary-source cross-check supports treating the 2018 case as part of the Polish 26-exchanger CDU network family, rather than as an independent refinery:
+
+- Markowski and Trafczynski (2011), Warsaw University of Technology repository record WUT291647, describes a 220 kg/s crude-distillation installation with 26 shell-and-tube floating-head exchangers. Its network diagram includes E-25, E-05 and E-09, matching the three 2018 selected tags. Source: https://repo.pw.edu.pl/info/article/WUT291647/ and https://repo.pw.edu.pl/docstore/download/WUT291646/PDT2011_Markowski_Trafczynski.pdf.
+- The 2018 article independently reports a 220 kg/s REBCO CDU and the same E25/E09/E05 selected exchanger tags.
+- Trafczynski et al. (2021), DOI 10.1016/j.applthermaleng.2020.116103, describes a 220 kg/s CDU with 26 shell-and-tube exchangers and three years of historical measurement data.
+- Trafczynski et al. (2023), DOI 10.1016/j.rser.2022.113072, describes a 220 kg/s, 26-exchanger network and three-year operating-record basis for cleaning-schedule optimization.
+
+**Decision:** high-confidence common network-family linkage is supported by throughput, equipment count/type and matching exchanger tags. However, the exact timestamp/row overlap between the 2018 two-campaign selected-exchanger evidence and the later three-year all-26 data remains unverified. Keep all publications as related evidence layers; do not sum them as independent refinery cases or concatenate their data.
+
+## 8. Data sufficiency and model-readiness decision
+
+- Source evidence rows: 11; selected assets: 3; operating campaigns: 2; continuous raw observations: 0 in this repository extract.
+- The paper states that fouling resistance is derived from dirty and clean overall heat-transfer coefficients. Required process inputs include mass flow, temperatures, composition/property inputs and exchanger geometry. The source also requires gross-error filtering, time averaging and reconciliation before steady-state calculations.
+- Consequently, the current evidence register cannot independently reproduce heat duty, dirty/clean U, fouling resistance, or exchanger/system energy balances. Published/figure-derived Rf trends are not direct sensor labels.
+- The paper's association between E09 shell-side shear stress falling below approximately 50 kg m^-1 s^-2 and fouling-resistance growth is a source interpretation, not causal identification. Treat it as a hypothesis for future validation.
+- The 2011 network paper describes simplifying assumptions including negligible pressure drop and heat loss and no phase change. These assumptions are source-model choices, not validated universal properties of this refinery dataset.
+
+**Final acceptance:** source-attributed industrial fouling evidence only; not raw Historian, not an all-26 exchanger export, not a fully reproducible heat-balance dataset, and not independent temporal validation data.
