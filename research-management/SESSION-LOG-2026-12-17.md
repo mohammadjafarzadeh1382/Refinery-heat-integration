@@ -241,3 +241,17 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Created `datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md` and updated the EPA README, component register and QA report.
 - Scientific boundary: EPA ICR is supporting refinery/unit/emissions/feed-chemistry context, not a stream-level HEN dataset or raw Historian/fouling time series.
 - No additional binaries were downloaded or committed in this step; no CI result is claimed for these documentation-only commits.
+
+
+## EPA and Swedish primary-source audit closeout — 2026-12-17
+
+- Re-opened the current EPA official landing page and reviewed the full Swedish 2020 article at MDPI and the Chalmers-hosted full-text PDF.
+- EPA Component 1 and 2 schema-level findings, archived binary inventory and archive integrity boundaries were reconciled with the primary EPA page. Component 1 remains contextual facility/unit/energy data; Component 2 remains emissions/release-point data, not process hot/cold stream data.
+- Re-reviewed the Component 3 technical memo: 130 submissions, 30 CBI claims, five workbook tabs, BDL/DLL/ADL handling and EPA's warning that some source data had not completed QA. The nine facility rows and Tables V-1–V-3 are partial PDF transcriptions; the full Excel workbook remains unmirrored.
+- Reconciled Component 4: eight memo PDFs are archived; all eight companion summary spreadsheets are separately listed by EPA and remain unmirrored. Facility submissions 0064–0069 have not been screened attachment-by-attachment for public/non-CBI status. Two standalone Component 2 ACCDBs remain unmirrored.
+- Swedish primary PDF confirms 11.4 Mt/y capacity, 16 process units, seven process areas, 90 cold + 122 hot streams, and 2008 collection of most exchanger temperatures/loads. The article does not provide the full machine-readable 212-row table.
+- Rechecked the 1,226/1,372 MW aggregate totals and 409/167/650/25/434 MW heat/utility figures. Arithmetic identities 1,226−409=817; 650+167=817; 409+25=434 pass. The 146 MW hot/cold total difference remains diagnostic-only.
+- Rechecked Table 1 (28 scenario rows) and utility headers (40, 22.4, 11.6, 4.6 bar(a)); unreported MP/LP superheat values remain unfilled.
+- Reconfirmed Swedish article cites Preem LYR Part I/II, but its 2008 data basis is not proven row-identical to 2010 screenshots and 31 published Part II rows. No merge or independent-campaign claim.
+- Created literature/EPA-SWEDISH-PRIMARY-SOURCE-AUDIT-CLOSEOUT-2026-12-17.md and appended this closeout to CURRENT-STATUS.md.
+- Status: available-source review closed for EPA and Swedish; missing public attachments and the 212-row Swedish source table remain acquisition blockers. No new raw data or Historian rows were added. No new CI run is claimed.
