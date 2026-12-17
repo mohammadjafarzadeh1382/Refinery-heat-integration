@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 9 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 10 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -353,3 +353,26 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] IHEU-D11 اجرای CI موفق: run 49938852294؛ ثبت canonical source در master dataset register.
 
 **Gate:** CLOSED FOR EU27 MACRO-LEVEL INDUSTRIAL ENERGY CONTEXT; NOT A REFINERY DATASET; NOT STREAM-LEVEL HEN; NOT RAW HISTORIAN.
+
+
+## رکورد ممیزی دیتاست دهم — Kaduna-refinery-VDU-pinch-2021 — 2026-12-17
+
+- [x] KAD-01 تأیید مقاله ناشر، نویسندگان، شماره مجله، بازه صفحات و مرز فرایندی VDU پالایشگاه Kaduna.
+- [x] KAD-02 بررسی PDF اصلی و screenshot صفحات مربوط به Table 1 و نتایج CC/GCC، Utility و TAC.
+- [x] KAD-03 تطبیق هشت ردیف Table 1؛ چهار جریان گرم و چهار جریان سرد؛ حفظ عین مقادیر چاپی.
+- [x] KAD-04 تأیید انتقال دمایی اولیه ΔTmin=10°C (hot −5°C، cold +5°C).
+- [x] KAD-05 بازحساب CP×|ΔT| برای هشت ردیف با endpointهای اصلی و unshifted.
+- [x] KAD-06 کنترل اختلاف نسبی هر ردیف؛ maximum=0.334129%.
+- [x] KAD-07 تأیید normalized CP و Q به kW/K و kW و signed-duty convention.
+- [x] KAD-08 تطبیق مجموع hot/cold stream ΔH با TDE Table 3: 77.62 / 100.82 million kJ/h.
+- [x] KAD-09 ایجاد validator پایتون و CI اختصاصی؛ artifact و گزارش machine-readable تولید شد.
+- [x] KAD-10 پیاده‌سازی مستقل heat cascade برای ΔTmin=10 و 25°C؛ مقایسه source targetها و ثبت همه residualها.
+- [x] KAD-11 اجرای sensitivity با CP = source ΔH/|ΔT| بدون تلقی آن به‌عنوان داده مستقل.
+- [x] KAD-12 ثبت عدم تطابق دقیق source cascade/PDM target به‌عنوان rounding/model reproduction review، نه اصلاح خودکار.
+- [x] KAD-13 ثبت اختلاف TAC (1.662 vs 1.663 million USD/year) و ناسازگاری تاریخ Received/Accepted.
+- [x] KAD-14 ثبت نبود raw historian, timestamp, uncertainty, composition, exchanger-level records و fouling/cleaning data.
+- [x] KAD-15 ثبت نبود open-data licence شفاف و نیاز به بررسی حقوق بازنشر.
+- [x] KAD-16 افزودن scientific suitability review، خروجی PDM reconciliation، master register row و changelog.
+- [x] KAD-17 تکمیل CI stream arithmetic و PDM reconstruction؛ گزارش خروجی در مخزن ثبت شد.
+
+**Gate:** CLOSED FOR PUBLISHED PFD-DERIVED 8-STREAM VDU PINCH CASE QA / ALGORITHM REGRESSION; NOT RAW HISTORIAN; NOT INDEPENDENT MEASURED-DUTY VALIDATION; REUSE RIGHTS REVIEW REQUIRED.
