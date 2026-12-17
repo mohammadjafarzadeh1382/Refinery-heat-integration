@@ -42,3 +42,10 @@ Request separate anonymized time-series exports for the Preem and US cases:
 - permissions for research use and redistribution.
 
 No email has been sent by this repository update.
+
+## Additional audit notes (2026-12-17)
+
+- The 2017 HEFC paper and journal version (online 2019; issue 2020) are publication versions of the same Preem and US case studies, not independent datasets.
+- US event E remains transcribed as 2008-10-28 through 2009-01-02. The Figure 6 axis is described as ending around 2008-11-06 and the text notes a shutdown at end-2008. This boundary discrepancy is unresolved; do not infer post-clean recovery from the figure.
+- The 2020 deposit-ageing visualization paper is a modelled generic 22-shell network, not an additional measured refinery data source.
+- See the [cross-publication lineage and ageing audit](../../../literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md).
