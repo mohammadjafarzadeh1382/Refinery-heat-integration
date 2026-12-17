@@ -118,3 +118,13 @@ The command regenerates \`CASE-RUNS-2026-12-18.json\` (six complete runs with in
 - The branch README was corrected to describe seven cases: one Shiraz baseline, five Zawia reformer sensitivity points, and one Zawiya CDU case. Verified documentation commit: `8b94351508f02eb0a8880c2b66dee84611b23e36`.
 - The repository's summary CSV still contains six rows and the provenance manifest still describes the pre-CDU two-source run. No seven-run batch JSON or regenerated seven-run manifest has been verified or committed. This remains the next computational gate.
 - PR #3 remains open, draft and unmerged. Do not merge until the seven-run artifacts are regenerated and validated, CI is diagnosable/passing, and independent review is completed.
+
+
+## Independent published numerical benchmarks — 2026-12-18
+
+- Added two explicit-stream-data numerical benchmark regressions in `tests/test_pta_literature_benchmarks.py`.
+- NPTEL Tutorial-02, Problem 1 (ΔTmin=10 °C; seven streams): independent interval cascade gives QHmin=3,025 kW, QCmin=3,575 kW and shifted pinch=35 °C (hot actual 40 °C; cold actual 30 °C), matching the source's Table 4 and stated results. Source: https://archive.nptel.ac.in/content/storage2/courses/103107094/module4/lecture2/Problem%20Table%20Analysis.pdf
+- Cornell Process Design example attributed to Towler & Sinnott (ΔTmin=20 °C; four streams): independent interval cascade gives QHmin=2,900 kW, QCmin=600 kW and shifted pinch=90 °C (hot actual 100 °C; cold actual 80 °C), matching the source's reported example. Source: https://design.cbe.cornell.edu/index.php?title=Pinch_analysis
+- Both benchmark tables were manually re-evaluated with an independent interval-cascade calculation from their published Ts/Tt/CP values; expected targets and pinch temperatures agree exactly at the reported precision.
+- The benchmark cases are academic teaching examples, not peer-reviewed industrial validation or refinery data. They validate arithmetic/implementation only; they do not validate refinery stream transcriptions or industrial performance.
+- The new regression test file is committed, but its GitHub Actions execution is not yet verified. Run 50163022471 also failed with both jobs exposing empty steps and no logs URL.
