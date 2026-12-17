@@ -46,3 +46,17 @@ Svensson et al. (2020), *Energies* 13(4), 958, explicitly cite this 2013 Preem L
 Acquisition consequence: prioritize one request to CIT for the full workbook and its version/history, then crosswalk stream IDs, process units, dates and row counts against the 2020 paper's 212-stream case. Do not count the 2013 and 2020 publications as two independent refinery datasets until that comparison is complete.
 
 2020 paper: https://www.mdpi.com/1996-1073/13/4/958
+
+
+## Additional public Part II stream tables (2014)
+
+A separately published 2014 Chalmers report, *Pinch analysis at Preem LYR II — Modifications*, is now reviewed and transcribed:
+- ICR 810 Table 5: 19 stream rows.
+- MHC 240 Table 6: 12 stream rows.
+- Total: 31 published steady-state rows, source pages 18 and 27.
+- Source PDF: https://publications.lib.chalmers.se/records/fulltext/198580/198580.pdf
+- Transcriptions and QA: `part-ii-2014/`.
+
+Part II explicitly uses the stream data collected during Part I. These 31 rows are therefore a published subset of the same historical inventory, not an independent campaign and not the full-site 2013 workbook. The report's copyright status is retained; no open redistribution licence was identified. The MHC flue-gas row is a fictional/assumed cooler for waste-heat screening, not a measured process stream. The ICR Table 5 literal `R-1802` is preserved despite narrative use of `R-8102`.
+
+The 2020 Swedish refinery paper cites both the 2013 Part I and 2014 Part II reports, but its 212-stream set is described as collected mainly in 2008. A shared site/source family is likely; identity of the row sets is unproven. Do not double-count the reports as independent refineries.
