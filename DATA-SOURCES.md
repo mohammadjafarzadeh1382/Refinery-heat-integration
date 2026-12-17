@@ -162,7 +162,7 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Repository: https://github.com/waikato-ahuora-smart-energy-systems/OpenHENS
 - Paper: Hall et al. (2026), *Computers & Chemical Engineering*, 205, 109429. DOI: https://doi.org/10.1016/j.compchemeng.2025.109429.
 - Repository: `datasets/OpenHENS-benchmarks/`.
-- Eighteen CSV files (213 stream records) and an XLSX practice workbook. Mixed process sectors, not refinery-only.
+- Upstream revision 5081babe (2026-07-07) verified as current HEAD during this review. Eighteen CSV files (213 process streams: 123 hot/90 cold) plus one XLSX practice workbook are archived; mixed delimiters are validated and a canonical derived stream view, case profiles, file SHA-256 manifest and QA flags are committed. The Walmsley milk-evaporator case repeats the Number field, so composite stream identity includes designation/subsystem/description. MIT software licence does not automatically relicense third-party benchmark data; see dataset QA report.
 
 ### Minimum utility cost and minimum matches benchmarks
 - Repository: https://github.com/cog-imperial/min_matches_heuristics
