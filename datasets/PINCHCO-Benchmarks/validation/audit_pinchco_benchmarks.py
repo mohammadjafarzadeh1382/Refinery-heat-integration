@@ -43,6 +43,9 @@ def row_type(row):
 
 def direction_of(value):
     v = value.lower()
+    # Utility rows are audited in utilities*.csv, not counted as process streams.
+    if v in ("hot_utility", "cold_utility", "hot utility", "cold utility", "hotutility", "coldutility"):
+        return "non_process"
     if v.startswith("hot"):
         return "hot"
     if v.startswith("cold"):
@@ -113,7 +116,7 @@ def parse_stream_file(path: Path):
         field_mcp = mcp_field(row)
         mcp = as_float(row[field_mcp]) if field_mcp else None
         derived_mcp = q_raw / dt if dt > 1e-12 else None
-        status = "not_checkable_no_reported_mCp"
+        status = "excluded_phase_change_or_isothermal" if ("isothermal" in phase or "phase" in phase) else "not_checkable_no_reported_mCp"
         calc_q = None
         rel = None
         if field_mcp and mcp is not None:
