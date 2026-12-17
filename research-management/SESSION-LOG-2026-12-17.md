@@ -75,3 +75,16 @@ Continue the alphabetical dataset audit from the repository's master directory i
 ## Automated verification
 - Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
 - Master dataset register integrity CI: run 50087894041 — SUCCESS.
+
+
+## Preem LYR Part II 2014 — source-table extraction and lineage QA
+
+- Identified the public Chalmers Part II report (2014), which explicitly states it uses the Part I stream inventory.
+- Transcribed Table 5 (ICR 810, 19 rows) and Table 6 (MHC 240, 12 rows) into separate CSVs under `datasets/Preem-LYR-2013/part-ii-2014/`.
+- Preserved source literals including ICR `R-1802`; flagged narrative mismatch with `R-8102`.
+- Classified MHC H-2401 flue-gas 6.1 MW as a fictional/assumed cooler for waste-heat screening, not a measured process stream.
+- Arithmetic diagnostics: ICR hot/cold sums 239.5/178.6 MW (difference +60.9 MW); MHC 138.3/111.6 MW including flue-gas row (difference +26.7 MW). Differences are unresolved table-scope diagnostics, not asserted closed energy balances; no values were adjusted.
+- Cross-linked 2013/2014 Preem reports to the 2020 Swedish 212-stream paper. The latter cites both reports but states most 212 streams were collected in 2008; exact row identity with Part I/Part II is unproven. No merge or independent-dataset count added.
+- Added deterministic validator and GitHub Actions workflow. CI run 50098457045 SUCCESS.
+- Updated Preem and Swedish README files, QA report, master dataset register and CURRENT-STATUS.
+- Rights boundary: 2014 report is copyright-protected with no open redistribution licence identified; preserve private research traceability only pending permission. Full-site 2013 workbook remains unreceived.
