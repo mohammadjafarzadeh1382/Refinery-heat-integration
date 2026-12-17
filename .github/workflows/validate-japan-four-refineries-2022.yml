@@ -1,0 +1,20 @@
+name: Validate Japan four-refinery 2022 source evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/Japan-four-refineries-2022/**'
+      - 'literature/JAPAN-FOUR-REFINERIES-2022-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md'
+      - '.github/workflows/validate-japan-four-refineries-2022.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate Japan refinery source evidence
+        run: python datasets/Japan-four-refineries-2022/validate_source_evidence.py
