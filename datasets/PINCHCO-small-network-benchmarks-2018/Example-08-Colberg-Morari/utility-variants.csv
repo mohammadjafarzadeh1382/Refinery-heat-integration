@@ -1,0 +1,5 @@
+variant_id,source_table,utility_id,heat_duty_kW,supply_temperature_source,target_temperature_source,temperature_unit,U_f_kW_m2_K,annual_cost_per_kW_year,currency,capital_cost_formula,source_note
+Base_Table_8_1,Table 8.1,Heating,620,520,520,K,2,80,source_units,200*Area,Base-case utility row already transcribed in utilities.csv
+Base_Table_8_1,Table 8.1,Cooling,230,278,288,K,2,20,source_units,200*Area,Base-case utility row already transcribed in utilities.csv
+Crisscross_Table_8_2,Table 8.2,Heating,733,,,,,,,,"Table 8.2 crisscross alternative; temperatures/cost/U are not specified in the README transcription"
+Crisscross_Table_8_2,Table 8.2,Cooling,343,,,,,,,,"Table 8.2 crisscross alternative; temperatures/cost/U are not specified in the README transcription"
