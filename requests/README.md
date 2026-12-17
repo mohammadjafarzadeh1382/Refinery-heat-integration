@@ -24,3 +24,6 @@ The requests explicitly ask for non-confidential/anonymized data, data dictionar
 
 
 10. Canadian FCC refinery (Natural Resources Canada, 2012): 11_NRCan_Canadian_FCC_adapted_data_permission.md. This asks for clarification on attributed, restructured CSV transcriptions under Crown copyright terms. **Draft only; not sent; no permission granted.**
+
+
+11. Oil-field OPSU 2026 (Kaldybayeva et al.): `12_OPSU_2026_SOURCE_DATA_REQUEST.md`. This asks for the original full-precision six-stream workbook, Tables 2–5 calculations, source lineage, any underlying measurements, redistribution terms and clarification of the published numerical inconsistencies. **Draft only; not sent.**
