@@ -46,7 +46,7 @@ Open access is not automatically equivalent to an unrestricted redistribution li
 
 ## Collection integrity audit — 17 December 2026
 
-Collection-level audit is now complete. The manifest contains 26 files across six Zenodo records, matching the 26 files in the raw directory tree. GitHub Actions run 50011691100 succeeded: 26/26 files exist, total 47,515,365 bytes, all file sizes match, SHA-256 and Zenodo-provided source checksums match, and there are zero acquisition issues. The revised manifest status is `downloaded_source_checksum_and_sha256_verified`.
+Collection-level audit is complete. The current manifest contains 36 files across eight Zenodo records, matching the 36 archived files in the raw directory tree. The latest validated manifest reports 81,688,728 bytes, zero acquisition issues and zero SHA-256/source-checksum failures. Earlier six-record/26-file totals are superseded.
 
 Five records carry CC BY 4.0; record 14258572 carries CC BY-NC 4.0 and must remain non-commercial. Record 23158813 (IndustryForge) is included in the manifest and source summary; its README and data dictionary refer to different build directory names and facility counts, so its version-specific contents require review before extracting refinery-sector figures.
 
