@@ -21,3 +21,5 @@ TN-019,2019 paper,Sampling cadence and timestamps,not_disclosed,status,repositor
 TN-020,2022 journal version,Publication DOI,10.1080/01457632.2021.1963542,doi,source_reported,Same title and same two refinery case family as 2019 proceedings
 TN-021,Repository audit,Raw monitoring data,not_acquired,status,repository_assessment,Confidentiality blocks independent row-level reproduction
 TN-022,Repository audit,Publication independence,same_case_family,categorical,repository_assessment,2019 proceedings and 2022 journal version are not separate datasets
+TN-023,TotalEnergies official Grandpuits site,Conventional crude refining cessation,2021-03,date,official_company_source,The company states refining stopped in March 2021; this is site chronology not SmartPM historian coverage
+TN-024,Repository audit,2019-2022 identifier suffix,publication_lineage_only,categorical,repository_assessment,The suffix denotes conference/journal publication lineage; actual historian date range and sampling cadence are not disclosed
