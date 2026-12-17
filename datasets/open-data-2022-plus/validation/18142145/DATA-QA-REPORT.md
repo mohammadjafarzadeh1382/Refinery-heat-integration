@@ -47,6 +47,8 @@ The process-unit workbook and Figure 4a have the same 1,062 refinery IDs in the 
 
 The string `Mediumn` is preserved as found in the source; it is a probable spelling error, not silently corrected source data. The crosswalk should be applied only in a derived table, retaining the original label and refinery ID.
 
+Machine-readable derived files: [REFINERY-ID-CROSSWALK.csv](REFINERY-ID-CROSSWALK.csv) joins all 1,062 records by refinery ID; [CONFIGURATION-CROSSWALK.csv](CONFIGURATION-CROSSWALK.csv) records the ten detailed-to-aggregated label mappings. Both are regenerated and checked by the refinery audit workflow.
+
 The FCC emissions and coke-production fields each contain 519 zero values. These are source values, not missing-value markers; retain them as zero unless the paper or source documentation establishes a different interpretation.
 
 ## 3. Version comparison: v3 versus v11
