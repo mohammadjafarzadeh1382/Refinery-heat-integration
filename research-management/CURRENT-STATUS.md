@@ -1272,3 +1272,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Swedish source lineage to Preem Part I/II is cited, but 2008 versus 2010 source basis and lack of row IDs mean overlap is unproven. Keep records separate.
 - Closeout boundary: available-source review closed for both; EPA attachment acquisition and Swedish 212-row stream-table acquisition remain open. No raw Historian, complete 212-row table, new data rows or independent cross-refinery validation is claimed.
 - No new CI run is claimed for this documentation-only closeout.
+
+
+## Preem and REF-X primary-source audit closeout — 2026-12-17
+
+- Consolidated report: literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md.
+- Preem: available-source review closed. 2017 conference and journal article versions are one case family; Preem Göteborg and unnamed US refinery remain separate sites. E45/E5AB/E50ABC operating ranges and E45 selected windows reconciled; US five cleaning events preserved. Rf, deposit thickness, conductivity and deposit age are inferred/fitted; ±10% pressure-drop uncertainty and 43/200 μm roughness are assumptions/sensitivity bounds. Event E plot boundary and unrecorded bypasses remain limitations. Raw Historian not acquired.
+- REF-X: available-source review closed. 1,240-day network case = 22 channels (5 flow +17 temperature), 27,280 channel-time values; Figure 15 shows only 10 inlet channels. The thesis days 250–450 fit subset (200 days) is separate from the 2019 E04 paper's 445-day estimation +729-day prediction (1,174 days). E04 balance residual is within ±10%, duty uses average of both-side calculations, and shell-side deposit states are model outputs. Direct plant pressure-drop validation unavailable.
+- REF-X 2022 five-exchanger network is four double-shell + one single-shell represented as nine model sections; 37 exchanger/8 HEN comparisons are model cases, not independent historian datasets. 1.4% cost difference is Model B vs Model A simulation, not observed plant economic validation.
+- Table 3 is a transcription from publisher-rendered table; publisher CSV export not verified. Table 4 is separate; 2020 Appendix A2/A3 are model inputs, not time series.
+- Updated PREEM-US and REFX-HOTEND README/QA reports and industrial dataset register. No raw files were acquired; exact 1240/1174 row overlap remains unverified. No new CI run is claimed.
