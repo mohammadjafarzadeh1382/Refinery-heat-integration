@@ -115,3 +115,15 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - CI stream validation [49960478279](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49960478279) SUCCESS; heat-cascade reconstruction + QA [49960792411](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49960792411) SUCCESS.
 - Classification: a named-refinery published PFD-derived pinch case for algorithm / literature-target regression only; not raw historian, not independent measured-duty validation, and no fouling/cleaning data.
 - Detailed review: `datasets/Kaduna-refinery-VDU-pinch-2021/SCIENTIFIC-SUITABILITY-REVIEW.md`.
+
+
+## 9. Kuwait CDU preheat-train / HEN retrofit case — archived and validated
+
+- Source: Alhajri et al. (2021), Case Studies in Thermal Engineering 26, 101030; DOI 10.1016/j.csite.2021.101030; CC BY 4.0.
+- Structured transcription: 12 Table A3 records (8 hot streams + 4 crude-feed stages), 19 Table A2 exchanger records, 16 crude TBP points from Appendix A1, four energy targets, three retrofit summary rows, plus detailed 9-row Table 3 and 15-row Table 4 area/cost tables.
+- CP is derived as interval average |ΔH|/|ΔT|, not an independently published source field. Re-audit corrected H8 0.12810→0.12795 and C1-HEN1 0.57921→0.58020 MW/K; old values remain in derived-cp-reconciliation.csv.
+- Table3 costs sum to USD 443,763; E1/E4 additional areas each differ by 1 m² from subtraction of displayed rounded areas.
+- Table4 costs sum to USD 1,774,514 vs body-text total USD 1,774,598; residual −USD84 retained. Repeated rows remain in source order.
+- CI run [49961913581](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961913581) SUCCESS; both source/derived-field QA and detailed retrofit-cost reconciliation passed with explicit source discrepancy flags.
+- Detailed review: datasets/Kuwait-refinery-CDU-preheat-train-2021/SCIENTIFIC-SUITABILITY-REVIEW.md.
+- Limitation: this is a published CDU HEN retrofit case, not a raw historian export, no timestamped fouling/cleaning data, and not independent measured-duty validation.
