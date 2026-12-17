@@ -1,0 +1,56 @@
+name: Validate minimum-matches benchmark archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/min-matches-benchmarks/raw/**'
+      - 'datasets/min-matches-benchmarks/mip_instances/**'
+      - 'datasets/min-matches-benchmarks/gms-source/**'
+      - 'datasets/min-matches-benchmarks/validation/audit_min_matches_archive.py'
+      - '.github/workflows/validate-min-matches-benchmarks.yml'
+  pull_request:
+    paths:
+      - 'datasets/min-matches-benchmarks/raw/**'
+      - 'datasets/min-matches-benchmarks/mip_instances/**'
+      - 'datasets/min-matches-benchmarks/gms-source/**'
+      - 'datasets/min-matches-benchmarks/validation/audit_min_matches_archive.py'
+      - '.github/workflows/validate-min-matches-benchmarks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Parse MUC/MNM files and inspect GAMS sources
+        run: python datasets/min-matches-benchmarks/validation/audit_min_matches_archive.py
+      - name: Upload audit outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: min-matches-benchmark-audit
+          path: datasets/min-matches-benchmarks/validation/
+      - name: Commit reproducible QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/min-matches-benchmarks/validation/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add independent min-matches MUC and MNM audit'
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push race on attempt $attempt; retrying"
+              sleep 2
+            done
+            exit 1
+          fi
