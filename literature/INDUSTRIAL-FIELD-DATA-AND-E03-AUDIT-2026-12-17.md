@@ -48,7 +48,7 @@ Verified from the full conference paper:
 - The paper estimates a cleaning-super-cycle of about 350 days under its proposed scenario and reports an illustrative operating-cost comparison of about US$600/day vs US$710/day, approximately US$40,000/year difference. These are case-specific economic estimates, not universal savings.
 - The US refinery is anonymized; the paper does not disclose exact exchanger tag, row count, cadence or full raw tags.
 
-### Methodological significance for Mahras
+### Methodological significance for the independent refinery-fouling project
 This is a rare public source that links thermal and hydraulic measurements to cleaning-method history. It supports a distinct model layer for:
 1. fouling state estimation from U / Rf;
 2. deposit thickness inference using pressure drop and roughness assumptions;
@@ -120,11 +120,11 @@ Full text confirms that operating data are replicated using a rigorous HEN simul
 ### FOU-33 — Loyola-Fuentes & Smith (2019)
 “Data reconciliation and gross error detection in crude oil pre-heat trains undergoing shell-side and tube-side fouling deposition.” *Energy*, 183, 368–384. DOI 10.1016/j.energy.2019.06.119.
 
-The accepted manuscript explicitly states that the methodology is tested in a simulated case study. The network uses simulated flow/temperature measurements, adds random and biased errors, then reconciles data and estimates fouling parameters. It is not an independent raw refinery dataset. Use it as a methodological reference for Mahras data reconciliation and sensor gross-error handling, not as evidence of external field performance.
+The accepted manuscript explicitly states that the methodology is tested in a simulated case study. The network uses simulated flow/temperature measurements, adds random and biased errors, then reconciles data and estimates fouling parameters. It is not an independent raw refinery dataset. Use it as a methodological reference for the independent refinery-fouling project data reconciliation and sensor gross-error handling, not as evidence of external field performance.
 
 ---
 
-## Updated data-quality priorities for Mahras
+## Updated data-quality priorities for the independent refinery-fouling project
 
 1. Add pressure-drop channels and cleaning method/date/quality as first-class fields.
 2. Keep thermal fouling, hydraulic restriction, deposit thickness and deposit aging as distinct latent states.
