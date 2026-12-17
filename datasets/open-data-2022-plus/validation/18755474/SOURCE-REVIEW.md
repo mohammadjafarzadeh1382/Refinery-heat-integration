@@ -77,4 +77,27 @@ Do not calculate a fouling rate, critical velocity, or model-validation score un
 - Machine profile: `validation/18755474/workbook-profile.json`
 - Human profile: `validation/18755474/WORKBOOK-PROFILE.md`
 
-**Interim disposition:** ACCEPTED AS AN EXPERIMENTAL PARTICULATE-FOULING / WASTE-HEAT DATA SOURCE FOR FURTHER STRUCTURAL AND SCIENTIFIC AUDIT; NOT REFINERY HISTORIAN; NOT YET APPROVED FOR QUANTITATIVE FOULING-MODEL VALIDATION.
+**Disposition after first-pass audit:** ACCEPTED AS AN INDUSTRIAL CEMENT-PLANT TEST-RIG DATA SOURCE FOR PARTICULATE-FOULING MODEL DEVELOPMENT; STRUCTURAL/TIMESTAMP QA PASS; PHYSICAL MODEL VALIDATION PENDING; NOT REFINERY HISTORIAN.
+
+
+## 7. First-pass profile results
+
+The reproducible workbook profile and normalized exports are now available:
+- 50,900 pressure-drop channel records across 14 sessions;
+- 86,454 temperature-channel records across 13 sessions, including 71 missing numeric cells (86,383 numeric values);
+- 11 temperature rows without complete timestamps;
+- no duplicate timestamps and no non-monotonic timestamp steps within sessions;
+- 70 negative pressure-drop readings and two extreme temperature candidates retained with flags;
+- two unlabelled numeric cells stored separately;
+- 554 sensitivity-workbook cells, including 27 formulas.
+
+See:
+- `DATA-QUALITY-REPORT.md`
+- `WORKBOOK-PROFILE.md`
+- `validation-summary.json`
+- `pressure-drop-observations.csv`
+- `temperature-observations.csv`
+- `session-summary.csv`
+- `sensitivity-cell-audit.csv`
+
+The first-pass QA does not establish the physical meaning of SS/TS, sensor calibration, fouling rates or transferability to refinery service.
