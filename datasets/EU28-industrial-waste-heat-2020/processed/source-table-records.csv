@@ -1,0 +1,214 @@
+﻿record_id,source_excel_row,sector,process_or_product_group,process_heat_TJ_per_year,process_heat_15_200C_TJ_per_year,process_temperature_C_source_text,process_medium,waste_heat_TJ_per_year,waste_heat_15_200C_TJ_per_year,waste_temperature_C_source_text,waste_medium,process_data_reference,production_statistics_reference,qa_flags
+EU28-paper-049,49,Paper,Fluting testliner (large capacity),7489.223999999999,7489.223999999999,125,Steam ,5114.592,5114.592,50,Moist air,[a],"[10],[11]",
+EU28-paper-050,50,Paper,Fluting testliner (large capacity),2191.968,2191.968,134,Steam ,1461.312,1461.312,50,Moist air,,,
+EU28-paper-051,51,Paper,Fluting testliner (large capacity),14247.792,14247.792,152,Steam ,8585.208,8585.208,50,Moist air,,,
+EU28-paper-052,52,Paper,Fluting testliner (large capacity),5845.248,5845.248,165,Steam ,4018.608,4018.608,80,Condensate,,,
+EU28-paper-053,53,Paper,Fluting testliner (large capacity),25024.968,25024.968,180,Steam ,13151.808,13151.808,50,Moist air,,,
+EU28-paper-054,54,Paper,Fluting testliner (small capacity),16997.04,16997.04,125,Steam ,11709.072,11709.072,50,Moist air,[a],"[10],[11]",
+EU28-paper-055,55,Paper,Fluting testliner (small capacity),8687.375999999998,8687.375999999998,144,Steam ,5476.824,5476.824,50,Moist air,,,
+EU28-paper-056,56,Paper,Fluting testliner (small capacity),3210.552,3210.552,159,Steam ,2266.272,2266.272,80,Condensate,,,
+EU28-paper-057,57,Paper,Wood-free coated (large capacity),12198.24,12198.24,125,Steam ,8111.52,8111.52,45,Moist air,[a],[10],
+EU28-paper-058,58,Paper,Wood-free coated (large capacity),5758.56,5758.56,134,Steam ,3653.28,3653.28,45,Moist air,,,
+EU28-paper-059,59,Paper,Wood-free coated (large capacity),2167.2,2167.2,152,Steam ,1548,1548,80,Condensate,,,
+EU28-paper-060,60,Paper,Wood-free coated (small capacity),6625.44,6625.44,125,Steam ,4396.32,4396.32,45,Moist air,[a],[10],
+EU28-paper-061,61,Paper,Wood-free coated (small capacity),2167.2,2167.2,152,Steam ,1548,1548,80,Condensate,,,
+EU28-paper-062,62,Paper,Yankee,23198.327999999998,23198.327999999998,125,Steam ,19789.632,19789.632,90,Moist air,[a],[10],
+EU28-paper-063,63,Paper,Yankee,17043.48,17043.48,170,Steam ,11836.008000000002,11836.008000000002,90,Condensate,,,
+EU28-paper-064,64,Paper,Newsprint,20548.152000000002,20548.152000000002,140,Steam ,12269.447999999997,12269.447999999997,40,Moist air,[a],[10],
+EU28-paper-065,65,Paper,Newsprint,8421.12,8421.12,144,Steam ,4944.312,4944.312,40,Moist air,,,
+EU28-paper-066,66,Paper,Newsprint,2523.2400000000002,2523.2400000000002,144,Steam ,2003.1119999999999,2003.1119999999999,90,Condensate,,,
+EU28-paper-067,67,Paper,Uncoated wood-free (nominal capacity),10588.32,10588.32,140,Steam ,6529.464,6529.464,45,Moist air,[a],[10],
+EU28-paper-068,68,Paper,Uncoated wood-free (nominal capacity),2941.2,2941.2,144,Steam ,1764.72,1764.72,45,Moist air,,,
+EU28-paper-069,69,Paper,Uncoated wood-free (nominal capacity),1470.6,1470.6,144,Steam ,1176.48,1176.48,90,Condensate,,,
+EU28-paper-070,70,Paper,Uncoated wood-free (other capacity),11031.047999999999,11031.047999999999,140,Steam ,6805.008000000002,6805.008000000002,40,Moist air,[a],[10],
+EU28-paper-071,71,Paper,Uncoated wood-free (other capacity),3055.752,3055.752,144,Steam ,1842.12,1842.12,40,Moist air,,,
+EU28-paper-072,72,Paper,Uncoated wood-free (other capacity),1560.3839999999998,1560.3839999999998,144,Steam ,1191.96,1191.96,90,Condensate,,,
+EU28-paper-073,73,Paper,Uncoated mechanical,17396.424000000003,17396.424000000003,140,Steam ,10387.08,10387.08,40,Moist air,[a],[10],
+EU28-paper-074,74,Paper,Uncoated mechanical,7130.088,7130.088,144,Steam ,4185.7919999999995,4185.7919999999995,40,Moist air,,,
+EU28-paper-075,75,Paper,Uncoated mechanical,2136.24,2136.24,144,Steam ,1696.6080000000002,1696.6080000000002,90,Condensate,,,
+EU28-paper-076,76,Paper,Coated mechanical (large capacity),11588.328,11588.328,125,Steam ,7705.944,7705.944,45,Moist air,[a],[10],
+EU28-paper-077,77,Paper,Coated mechanical (large capacity),5470.6320000000005,5470.6320000000005,134,Steam ,3470.6160000000004,3470.6160000000004,45,Moist air,,,
+EU28-paper-078,78,Paper,Coated mechanical (large capacity),2058.84,2058.84,152,Steam ,1470.6,1470.6,80,Condensate,,,
+EU28-paper-079,79,Paper,Coated mechanical (small capacity),6294.167999999999,6294.167999999999,125,Steam ,4176.504,4176.504,45,Moist air,[a],[10],
+EU28-paper-080,80,Paper,Coated mechanical (small capacity),2058.84,2058.84,152,Steam ,1470.6,1470.6,80,Condensate,,,
+EU28-paper-081,81,Paper,Wrappings,13201.344,13201.344,125,Steam ,11269.44,11269.44,90,Moist air,[a],[10],
+EU28-paper-082,82,Paper,Wrappings,9659.52,9659.52,170,Steam ,6761.664,6761.664,90,Condensate,,,
+EU28-paper-083,83,Paper,Containerboard,9764.784,9764.784,140,Steam ,5910.263999999999,5910.263999999999,45,Moist air,[a],[10],
+EU28-paper-084,84,Paper,Containerboard,22870.152,22870.152,159,Steam ,12848.4,12848.4,45,Moist air,,,
+EU28-paper-085,85,Paper,Other Packaging,5176.512,5176.512,140,Steam ,3133.1519999999996,3133.1519999999996,45,Moist air,[a],[10],
+EU28-paper-086,86,Paper,Other Packaging,12123.936,12123.936,159,Steam ,6811.2,6811.2,45,Moist air,,,
+EU28-paper-087,87,Paper,Other Paper,4352.976,4352.976,140,Steam ,2634.696,2634.696,45,Moist air,[a],[10],
+EU28-paper-088,88,Paper,Other Paper,10195.128,10195.128,159,Steam ,5727.6,5727.6,45,Moist air,,,
+EU28-chemical-090,90,Chemical,Acrylonitrile (ACN),743.04,743.04,87,Steam,619.2,619.2,35 - 25,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-091,91,Chemical,Acrylonitrile (ACN),990.72,990.72,77,Steam,990.72,990.72,71 - 70,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-092,92,Chemical,Ammonia,18111.6,18111.6,129,Heat recovery,14891.76,14891.76,106 - 33,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-093,93,Chemical,Ammonia,17415,17415,129,Heat recovery,14319,14319,106 - 33,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-094,94,Chemical,Ammonia,11145.6,11145.6,129,Heat recovery,9164.16,9164.16,106 - 33,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-095,95,Chemical,Benzene,7151.76,7151.76,132,Steam,1764.72,1764.72,38 - 37,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-096,96,Chemical,Benzene,10216.8,10216.8,153,Steam,11888.64,11888.64,110 - 102,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-097,97,Chemical,Bisphenol-A,272.448,272.448,171,Steam,222.912,222.912,97 - 56,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-098,98,Chemical,Bisphenol-A,272.448,272.448,199,Steam,247.68,247.68,84 - 48,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-099,99,Chemical,Bisphenol-A,371.52,371.52,141,Steam,247.68,247.68,97 - 58,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-100,100,Chemical,Butadiene,6764.76,6764.76,108,Steam,4842.144,4842.144,82 - 80,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-101,101,Chemical,Butadiene,8188.92,8188.92,48,Steam,6907.176,6907.176,45 - 43,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-102,102,Chemical,Butadiene,8331.335999999998,8331.335999999998,71,PHR,16947.504,16947.504,40 - 38,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-103,103,Chemical,"Butanediol, 1,4- (BDO)",321.984,321.984,145,Steam,133.128,133.128,83 - 71,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-104,104,Chemical,"Butanediol, 1,4- (BDO)",126.936,126.936,144 - 166,Steam,136.224,136.224,67 - 66,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-chemical-105,105,Chemical,"Butanediol, 1,4- (BDO)",95.976,95.976,170,Steam,95.976,95.976,46 - 40,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-106,106,Chemical,Butene-1,20619.36,20619.36,71,Steam,20619.36,20619.36,50 - 49,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-107,107,Chemical,Butene-1,2291.04,2291.04,111,Steam,2291.04,2291.04,42 - 41,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-108,108,Chemical,Butene-1,3436.56,3436.56,83,Hot Water,3436.56,3436.56,55 - 54,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-109,109,Chemical,Butene-1,9164.16,9164.16,109,Steam,9164.16,9164.16,45 - 44,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-110,110,Chemical,Butene-1,18328.32,18328.32,71,Steam,18328.32,18328.32,40 - 39,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-111,111,Chemical,Butene-1,2291.04,2291.04,91,Steam,2291.04,2291.04,50 - 49,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-112,112,Chemical,Butene-1,4582.08,4582.08,72,Steam,4582.08,4582.08,40 - 39,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-113,113,Chemical,Butene-1,27492.48,27492.48,72,Steam,27492.48,27492.48,62 - 61,Heat recovery,,,waste_temperature_is_range_or_text
+EU28-chemical-114,114,Chemical,Caprolactam,334.36799999999994,334.36799999999994,113,Steam,1560.384,1560.384,106 - 105,Heat recovery,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-115,115,Chemical,Caprolactam,529.4159999999998,529.4159999999998,166,Steam,1588.2480000000003,1588.2480000000003,83 - 50,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-116,116,Chemical,Caprolactam,780.192,780.192,116 - 177,Steam,752.328,752.328,67 - 25,Air,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-chemical-117,117,Chemical,Caprolactam,1866.8880000000001,1866.8880000000001,117,Steam,2061.9360000000006,2061.9360000000006,67 - 25,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-118,118,Chemical,Caprolactam,640.872,640.872,153,Steam,808.0559999999999,808.0559999999999,113 - 57,Heat recovery,,,waste_temperature_is_range_or_text
+EU28-chemical-119,119,Chemical,Caprolactam,557.28,557.28,178,Steam,640.872,640.872,69 - 27,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-120,120,Chemical,Caprolactam,613.008,613.008,108,Steam,640.872,640.872,48 - 47,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-121,121,Chemical,Caprolactam,362.2320000000001,362.2320000000001,107,Steam,334.36799999999994,334.36799999999994,48 - 47,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-122,122,Chemical,Caprolactam,417.96,417.96,115,Steam,3427.272,3427.272,109 - 83,Heat recovery/Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-123,123,Chemical,Caprolactam,1058.8319999999997,1058.8319999999997,171,Steam,3483,3483,83 - 71,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-124,124,Chemical,Cumene,3863.808,3863.808,150,Steam,3739.968,3739.968,57 - 32,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-125,125,Chemical,Cyclohexanone,743.04,743.04,98,Steam,650.16,650.16,77 - 42,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-126,126,Chemical,Cyclohexanone,520.1279999999999,520.1279999999999,98,Steam,427.24799999999993,427.24799999999993,84 - 83,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-127,127,Chemical,Dichloroethylene/Vinyl chloride (EDC/VCM),4894.776000000001,4894.776000000001,111,Steam,3421.08,3421.08,79 - 35,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-128,128,Chemical,Dichloroethylene/Vinyl chloride (EDC/VCM),10157.976,10157.976,111,Steam,10631.664,10631.664,94 - 35,Air,,,waste_temperature_is_range_or_text
+EU28-chemical-129,129,Chemical,Dichloroethylene/Vinyl chloride (EDC/VCM),2526.336,2526.336,82,Steam,2368.44,0,-34 - -35,Refrigeration,,,waste_temperature_is_range_or_text
+EU28-chemical-130,130,Chemical,Dichloroethylene/Vinyl chloride (EDC/VCM),684.216,684.216,60,Steam,526.32,526.32,55 - 40,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-131,131,Chemical,Dichloroethylene/Vinyl chloride (EDC/VCM),789.48,789.48,156,Steam,315.792,263.16,40 - 10,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-132,132,Chemical,Ethylene,4829.76,4829.76,125,Steam,7058.88,7058.88,124 - 114,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-133,133,Chemical,Ethylene,5015.52,5015.52,112,Steam,5015.52,5015.52,46 - 40,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-134,134,Chemical,Ethylene,12445.92,12445.92,67,Steam,6501.6,0,-21 - -22,Refrigeration,,,waste_temperature_is_range_or_text
+EU28-chemical-135,135,Chemical,Ethylene,5015.52,5015.52,112,Steam,10588.32,0,8 - 7,Refrigeration,,,waste_temperature_is_range_or_text
+EU28-chemical-136,136,Chemical,Ethylene,8359.2,0,0,Recuperation,1671.84,0,-96 - -98,Refrigeration,,,waste_temperature_is_range_or_text
+EU28-chemical-137,137,Chemical,Ethylene,18204.48,0,-9,Recuperation,42167.52,0,-34 - -42,Refrigeration,,,waste_temperature_is_range_or_text
+EU28-chemical-138,138,Chemical,Ethylene glycol (MEG/DEG),1609.92,1609.92,167,Steam,1238.4,1238.4,61 - 50,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-139,139,Chemical,Ethylene glycol (MEG/DEG),2154.816,2154.816,179,Steam,2328.192,2328.192,104 - 103,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-140,140,Chemical,Ethylene glycol (MEG/DEG),321.984,321.984,191,Steam,346.752,346.752,128 - 127,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-141,141,Chemical,Ethylene oxide (EO),3541.824,3541.824,104,Steam,2111.472,2111.472,97 - 78,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-142,142,Chemical,Ethylene oxide (EO),10353.024,10353.024,121,Steam,8922.672,8922.672,103 - 36,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-143,143,Chemical,Ethylene oxide (EO),3950.496,3950.496,136,Steam,3746.16,3746.16,39 - 38,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-144,144,Chemical,Gasoline/pygas hydrogenation,9622.368,9622.368,181,Steam,5461.344,5461.344,88 - 35,Condensate,[b],[a],waste_temperature_is_range_or_text
+EU28-chemical-145,145,Chemical,Gasoline/pygas hydrogenation,9362.304000000002,9362.304000000002,142,Steam,11832.912,11832.912,88 - 85,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-146,146,Chemical,Gasoline/pygas hydrogenation,4030.992000000001,4030.992000000001,170,Steam,5201.28,5201.28,109 - 91,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-147,147,Chemical,MDI (diphenyl methane diisocyanate),1702.8,1702.8,143,Steam,1873.08,1873.08,120 - 104,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-148,148,Chemical,Methanol,433.44,433.44,83,Steam,232.2,232.2,70 - 65,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-149,149,Chemical,MTBE,928.8,928.8,109,Steam,743.04,743.04,88 - 24,Condensate,[b],[b],waste_temperature_is_range_or_text
+EU28-chemical-150,150,Chemical,MTBE,2600.64,2600.64,162,Steam,2600.64,2600.64,70 - 57,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-151,151,Chemical,MTBE,427.24799999999993,427.24799999999993,127,Steam,371.52,371.52,83 - 78,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-152,152,Chemical,MTBE,1467.5040000000001,1467.5040000000001,93,Steam,1281.7440000000001,1281.7440000000001,42 - 28,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-153,153,Chemical,MTBE,910.2240000000002,910.2240000000002,69,Steam,6687.36,6687.36,17 - 16,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-154,154,Chemical,Oxo-alcohols,1077.408,1077.408,95,Steam,866.88,866.88,77 - 74,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-155,155,Chemical,Oxo-alcohols,2278.656,2278.656,102,Steam,2191.968,2191.968,72 - 71,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-156,156,Chemical,Oxo-alcohols,260.064,260.064,93,Steam,272.448,272.448,77 - 76,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-157,157,Chemical,Oxo-alcohols,569.664,569.664,203,Steam,247.68,247.68,126 - 125,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-158,158,Chemical,Oxo-alcohols,643.968,643.968,181,Steam,619.2,619.2,170 - 169,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-159,159,Chemical,Oxo-alcohols,408.672,408.672,125,Steam,284.832,284.832,93 - 92,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-160,160,Chemical,Oxo-alcohols,631.584,631.584,121,Steam,532.512,532.512,119 - 118,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-161,161,Chemical,Phthalic anhydride,2507.76,0,220 - 240,Hot Oil,2674.944,2674.944,201 - 200,Condensate,[b],[11],process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-chemical-162,162,Chemical,Phthalic anhydride,2674.944,0,220 - 240,Hot Oil,2842.128,2842.128,201 - 200,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-chemical-163,163,Chemical,"Propyleenglycol (MPG,DPG, TPG)",885.456,885.456,0.5,Steam,1328.184,1328.184,100 - 70,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-164,164,Chemical,"Propyleenglycol (MPG,DPG, TPG)",764.712,764.712,95,Steam,482.976,482.976,103 - 97,Hot oil,,,waste_temperature_is_range_or_text
+EU28-chemical-165,165,Chemical,"Propyleenglycol (MPG,DPG, TPG)",1126.944,1126.944,203,Steam,1287.936,1287.936,127 - 40,Hot oil,,,waste_temperature_is_range_or_text
+EU28-chemical-166,166,Chemical,Propylene oxide / styrene (PO/SM),3640.8960000000006,3640.8960000000006,167,Steam,3359.16,3359.16,45 - 40,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-167,167,Chemical,Propylene oxide / styrene (PO/SM),5418,5418,166,Steam,1560.384,1560.384,55 - 52,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-168,168,Chemical,Propylene oxide / styrene (PO/SM),5266.296,5266.296,100,Steam,4442.76,4442.76,62 - 42,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-169,169,Chemical,Propylene oxide / styrene (PO/SM),3467.52,3467.52,104,Steam,3402.5039999999995,3402.5039999999995,50 - 49,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-170,170,Chemical,Propylene oxide / t-butyl alcohol (PO/TBA),1114.56,1114.56,120 - 140,Steam,2786.4,2786.4,52 - 48,Condensate,[b],[12],process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-chemical-171,171,Chemical,Propylene oxide / t-butyl alcohol (PO/TBA),2414.88,2414.88,115,Steam,2786.4,2786.4,63 - 62,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-172,172,Chemical,Propylene oxide / t-butyl alcohol (PO/TBA),594.4320000000001,594.4320000000001,126,Steam,520.1279999999999,520.1279999999999,100 - 72,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-173,173,Chemical,Propylene oxide / t-butyl alcohol (PO/TBA),965.952,965.952,164,Steam,650.16,650.16,75 - 64,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-174,174,Chemical,p-Xylene,1284.84,1284.84,167,Steam,1269.36,1269.36,125 - 100,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-175,175,Chemical,Styrene,1935,1935,94,Steam,1548,1548,50 - 30,Condensate,[b],[12],waste_temperature_is_range_or_text
+EU28-chemical-176,176,Chemical,Styrene,11610,11610,102,Steam,9288,9288,47 - 45,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-177,177,Chemical,Styrene,2322,2322,84,Steam,2709,2709,35 - 30,Condensate,,,waste_temperature_is_range_or_text
+EU28-chemical-178,178,Chemical,Terephthalic acid (PTA),5387.04,5387.04,120,Steam,4411.8,4411.8,90 - 85,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-chemical-179,179,Chemical,Urea,9752.4,9752.4,190,Steam,11145.6,11145.6,190 - 160,Condensate,[b],[11],waste_temperature_is_range_or_text
+EU28-refinery-181,181,Refinery,Alkylation,1919.52,1919.52,101,Steam,1640.88,1640.88,60 - 48,Condensate,[b],"[13], [14]",waste_temperature_is_range_or_text
+EU28-refinery-182,182,Refinery,Alkylation,8916.48,8916.48,129 - 154,Fuel,7337.52,7337.52,57 - 54,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-183,183,Refinery,Alkylation,4613.04,4613.04,165 - 175,Fuel,17244.72,17244.72,62 - 51,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-184,184,Refinery,Alkylation,12755.52,12755.52,100 - 110,Steam,-,-,-,-,,,waste_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-185,185,Refinery,Catalytic cracking,20928.96,20928.96,170 - 183,Waste heat,20365.488000000005,20365.488000000005,60 - 44,Condensate,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-186,186,Refinery,Catalytic cracking,14489.28,0,210 - 217,Waste heat,24068.304,24068.304,123 - 82,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-187,187,Refinery,Catalytic cracking,15294.24,15294.24,108 - 148,Waste heat,-,-,-,-,,,waste_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-188,188,Refinery,Catalytic reforming,22136.4,0,210 - 216,Fuel,12678.12,12678.12,136 - 45,Air,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-189,189,Refinery,Catalytic reforming,14891.76,13402.584000000003,191 - 201,Fuel,7445.88,7445.88,54 - 30,Air,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-190,190,Refinery,Catalytic reforming,19117.8,19117.8,166 - 176,Fuel,-,-,-,-,,,waste_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-191,191,Refinery,Crude distillation,160992,0,250 - 350,Fuel,80496,80496,130 - 32,Air,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-192,192,Refinery,Crude distillation,20124,20124,180 - 190,Waste heat,16099.2,16099.2,68 - 42,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-193,193,Refinery,Crude distillation,6037.2,6037.2,114,Steam,4024.8,4024.8,54 - 36,Condensate,,,waste_temperature_is_range_or_text
+EU28-refinery-194,194,Refinery,Crude distillation,10062,10062,131,Steam,8049.6,8049.6,128 - 50,Condensate,,,waste_temperature_is_range_or_text
+EU28-refinery-195,195,Refinery,Crude distillation,-,-,-,-,60372,60372,190 - 135,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-196,196,Refinery,Crude distillation,-,-,-,-,60372,22161.87341772152,300 - 142,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-197,197,Refinery,Hydrocracking,21672,0,330 - 345,Fuel,9288,6966,210 - 170,-,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-198,198,Refinery,Hydrocracking,6811.2,6811.2,181,Steam,6811.2,6811.2,76 - 50,Air,,,waste_temperature_is_range_or_text
+EU28-refinery-199,199,Refinery,Hydrocracking,13622.4,0,290 - 340,Fuel,12384,12384,70 - 32,Air,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-200,200,Refinery,Hydrocracking,4953.6,4953.6,114,Waste heat,3096,3096,36 - 30,Condensate,,,waste_temperature_is_range_or_text
+EU28-refinery-201,201,Refinery,Hydrocracking,-,-,-,-,3715.2,3715.2,170 - 70,Air,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-202,202,Refinery,Hydrocracking,-,-,-,-,4334.4,2889.6,250 - 100,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-203,203,Refinery,Hydrotreating,63808.56,0,310 - 330,Fuel,14179.68,14179.68,140 - 30,Air,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-204,204,Refinery,Hydrotreating,24814.44,24814.44,119,Steam,10634.76,10634.76,100 - 30,Condensate,,,waste_temperature_is_range_or_text
+EU28-refinery-205,205,Refinery,Paraffin isomerization,7585.2,7585.2,166,Steam,4551.12,4551.12,80 - 40,Air,[b],"[13], [14]",waste_temperature_is_range_or_text
+EU28-refinery-206,206,Refinery,Paraffin isomerization,33374.88,33374.88,154 - 157,Steam,37926,37926,90 - 70,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-207,207,Refinery,Thermal cracking,37926,0,336 - 473,Fuel,19721.52,19721.52,124 - 36,Air,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-208,208,Refinery,Thermal cracking,4551.12,0,240 - 270,Heat Recovery,1517.04,1517.04,74 - 36,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-209,209,Refinery,Thermal cracking,-,-,-,-,10619.28,0,260 - 200,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-210,210,Refinery,Thermal cracking,-,-,-,-,21238.56,0,360 - 260,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-211,211,Refinery,Vacuum distillation,108669.6,0,225 - 400,Fuel,25077.6,25077.6,100 - 44,Condensate,[b],"[13], [14]",process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-212,212,Refinery,Vacuum distillation,8359.2,8359.2,116,Steam,8359.2,8359.2,103 - 50,Condensate,,,waste_temperature_is_range_or_text
+EU28-refinery-213,213,Refinery,Vacuum distillation,-,-,-,-,25077.6,25077.6,140 - 40,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-refinery-214,214,Refinery,Vacuum distillation,-,-,-,-,100310.4,0,270 - 220,Heat recovery,,,process_heat_missing_or_not_reported|process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-216,216,Food and Beverage,Whey powder,8776.520597014927,7695.053604017825,9 - 220,Air,1413.3869240752754,1413.3869240752754,81,Condensate,"[a], [1], [2]",[11],process_temperature_is_range_or_text
+EU28-food-and-beverage-217,217,Food and Beverage,Whey powder,8071.264477611938,8071.264477611938,180,Steam,1245.696950032446,1245.696950032446,75,Condensate,,,
+EU28-food-and-beverage-218,218,Food and Beverage,Whey powder,,,,,1125.918397144711,1125.918397144711,69,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-219,219,Food and Beverage,Whey powder,,,,,982.1841336794287,982.1841336794287,63,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-220,220,Food and Beverage,Whey powder,,,,,431.2027903958467,431.2027903958467,57,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-221,221,Food and Beverage,Whey powder,,,,,574.937053861129,574.937053861129,51,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-222,222,Food and Beverage,Whey powder,,,,,479.1142115509408,479.1142115509408,45,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-223,223,Food and Beverage,Wheat starch,26606.796116504855,26606.796116504855,50 - 160,Air,9675.19858781995,8465.798764342453,50 - 10,Condensate,"[3], [4], [5], [6], [7]",[15],process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-224,224,Food and Beverage,Wheat starch,3843.2038834951454,846.2100293934265,104 - 540,Air,828.5806537810637,784.5072147501561,104 - 10,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-225,225,Food and Beverage,Corn starch,19075.55555555556,19075.55555555556,50 - 160,Air,6936.565656565657,6069.49494949495,50 - 10,Condensate,"[3], [4], [5], [6], [7]",[15],process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-226,226,Food and Beverage,Corn starch,8828.888888888889,1943.975535168196,104 - 540,Air,1903.476044852192,1802.2273190621816,104 - 10,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-227,227,Food and Beverage,Potato starch,3625,3625,50 - 160,Air,1099.5833333333335,962.1354166666667,50 - 10,Condensate,"[3], [4], [5], [6], [7]",[15],process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-228,228,Food and Beverage,Rapseed oil,12740.16,12740.16,180,Steam,817.4936,817.4936,175,Condensate,"[8], [9]",[16],
+EU28-food-and-beverage-229,229,Food and Beverage,Rapseed oil,,,,,1719.9215999999997,1719.9215999999997,105,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-230,230,Food and Beverage,Rapseed oil,,,,,700.7088,700.7088,100,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-231,231,Food and Beverage,Rapseed oil,,,,,2091.5096,2091.5096,66,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-232,232,Food and Beverage,Soy oil,7801.04,7801.04,180,Steam,500.56673333333333,500.56673333333333,175,Condensate,"[8], [9]",[16],
+EU28-food-and-beverage-233,233,Food and Beverage,Soy oil,,,,,1053.1404,1053.1404,105,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-234,234,Food and Beverage,Soy oil,,,,,429.0572,429.0572,100,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-235,235,Food and Beverage,Soy oil,,,,,1280.6707333333331,1280.6707333333331,66,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-236,236,Food and Beverage,Sunflower oil,3877.4400000000005,3877.4400000000005,180,Steam,248.8024,248.8024,175,Condensate,"[8], [9]",[16],
+EU28-food-and-beverage-237,237,Food and Beverage,Sunflower oil,,,,,523.4544,523.4544,105,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-238,238,Food and Beverage,Sunflower oil,,,,,213.25920000000002,213.25920000000002,100,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-239,239,Food and Beverage,Sunflower oil,,,,,636.5464,636.5464,66,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-240,240,Food and Beverage,White sugar,51150,51150,125,Steam,11715,11715,50,Condensate,[a],[11],
+EU28-food-and-beverage-241,241,Food and Beverage,White sugar,3300,0,250,Steam,28380,28380,65,Condensate,,,
+EU28-food-and-beverage-242,242,Food and Beverage,Milk powder,12754.560000000001,11182.90805687204,9 - 220,Air,1679.73,1679.73,81,Condensate,"[a], [1], [2]",[11],process_temperature_is_range_or_text
+EU28-food-and-beverage-243,243,Food and Beverage,Milk powder,7544.550000000001,7544.550000000001,180,Steam,1480.44,1480.44,75,Condensate,,,
+EU28-food-and-beverage-244,244,Food and Beverage,Milk powder,,,,,1338.09,1338.09,69,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-245,245,Food and Beverage,Milk powder,,,,,1167.2699999999998,1167.2699999999998,63,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-246,246,Food and Beverage,Milk powder,,,,,512.46,512.46,57,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-247,247,Food and Beverage,Milk powder,,,,,683.28,683.28,51,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-248,248,Food and Beverage,Milk powder,,,,,569.4,569.4,45,Condensate,,,process_heat_missing_or_not_reported
+EU28-food-and-beverage-249,249,Food and Beverage,Potato processing,2216,2216,150,Steam,830.5575,753.2243994413408,64 - 10,Condensate,[a],[11],waste_temperature_is_range_or_text
+EU28-food-and-beverage-250,250,Food and Beverage,Potato processing,11605,11605,190,Steam,182.72265000000002,164.45038500000007,60 - 10,Condensate,,,waste_temperature_is_range_or_text
+EU28-food-and-beverage-251,251,Food and Beverage,Potato processing,,,,,282.943255,235.78604583333333,40 - 10,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-252,252,Food and Beverage,Potato processing,,,,,684.9330850000001,627.8553279166667,70 - 10,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-253,253,Food and Beverage,Potato processing,,,,,595.232875,535.7095874999999,60 - 10,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-254,254,Food and Beverage,Potato processing,,,,,808.4093,606.306975,30 - 10,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-255,255,Food and Beverage,Potato processing,,,,,183.27635499999997,172.19957783331319,93 - 10,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-256,256,Food and Beverage,Potato processing,,,,,2491.6725,2300.0053846153846,75 - 10,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-257,257,Food and Beverage,Potato processing,,,,,32.114889999999995,32.114889999999995,101 - 100,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-258,258,Food and Beverage,Potato processing,,,,,707.6349900000001,707.6349900000001,71 - 70,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-259,259,Food and Beverage,Potato processing,,,,,636.76075,636.76075,61 - 60,Condensate,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-260,260,Food and Beverage,Beer,14895,14895,135,Steam,4763.828159999999,4330.752872727272,45 - 12,Condensate,[a],[11],waste_temperature_is_range_or_text
+EU28-food-and-beverage-261,261,Food and Beverage,Beer,1984.9284,1984.9284,15 - 70,Water,79.397136,54.84132074226804,22 - 12,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-262,262,Food and Beverage,Beer,238.19140800000005,238.19140800000005,12 - 75,Water,158.794272,151.23264,75 - 12,Condensate,,,process_temperature_is_range_or_text|waste_temperature_is_range_or_text
+EU28-food-and-beverage-263,263,Food and Beverage,Beer,,,,,1984.9284,1891.88488125,76 - 12,Spent grain,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text
+EU28-food-and-beverage-264,264,Food and Beverage,Beer,,,,,1984.9284,1917.2603863636366,100 - 12,Vapor,,,process_heat_missing_or_not_reported|waste_temperature_is_range_or_text

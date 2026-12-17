@@ -50,7 +50,7 @@
       ],
       "freeze_panes": null,
       "auto_filter": null,
-      "formula_count_sample_capped_at_100": 10,
+      "formula_count": 10,
       "formula_examples": [
         {
           "cell": "C38",
@@ -136,10 +136,26 @@
       ],
       "freeze_panes": null,
       "auto_filter": null,
-      "formula_count_sample_capped_at_100": 0,
+      "formula_count": 0,
       "formula_examples": [],
       "export": "datasets/EU28-industrial-waste-heat-2020/processed/raw-grid-02-references.csv",
       "export_data_rows": 282
     }
-  ]
-}\n
+  ],
+  "structured_transcription": {
+    "source_data_rows": 213,
+    "sector_row_counts": {
+      "Paper": 40,
+      "Chemical": 90,
+      "Refinery": 34,
+      "Food and Beverage": 49
+    },
+    "distinct_process_product_groups": 62,
+    "outputs": [
+      "source-table-records.csv",
+      "process-product-groups.csv",
+      "sector-summary-reconciliation.csv"
+    ],
+    "method": "Source rows transcribed without changing values; blank continuation labels inherit the preceding process/product group; temperature ranges and dash markers remain source text."
+  }
+}

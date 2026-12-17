@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "source_sha256": "c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e",
+  "source_bytes": 83341,
+  "worksheet_count": 2,
+  "formula_count": 10,
+  "structured_source_rows": 213,
+  "sector_row_counts": {
+    "Paper": 40,
+    "Chemical": 90,
+    "Refinery": 34,
+    "Food and Beverage": 49
+  },
+  "process_product_group_count": 62,
+  "sector_summary_rows": 4,
+  "checks": [
+    "original file size and SHA-256",
+    "XLSX ZIP package integrity",
+    "worksheet names and formula inventory",
+    "source row count and unique row identifiers",
+    "sector-specific row counts",
+    "inherited process/product labels",
+    "recalculated 15–200°C sector totals versus rounded public preview",
+    "raw-grid exports and workbook inspection report"
+  ],
+  "limitations": [
+    "No stream-level HEN connectivity, exchanger tags, time-series historian data or fouling/cleaning events.",
+    "Temperature ranges remain source text; no synthetic endpoint values were created.",
+    "Formula results are not recalculated; independently summed source rows are compared with the rounded preview."
+  ]
+}

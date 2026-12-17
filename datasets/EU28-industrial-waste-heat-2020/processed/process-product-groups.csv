@@ -1,0 +1,63 @@
+﻿sector,process_or_product_group,source_row_count,source_excel_row_start,source_excel_row_end
+Paper,Fluting testliner (large capacity),5,49,88
+Paper,Fluting testliner (small capacity),3,49,88
+Paper,Wood-free coated (large capacity),3,49,88
+Paper,Wood-free coated (small capacity),2,49,88
+Paper,Yankee,2,49,88
+Paper,Newsprint,3,49,88
+Paper,Uncoated wood-free (nominal capacity),3,49,88
+Paper,Uncoated wood-free (other capacity),3,49,88
+Paper,Uncoated mechanical,3,49,88
+Paper,Coated mechanical (large capacity),3,49,88
+Paper,Coated mechanical (small capacity),2,49,88
+Paper,Wrappings,2,49,88
+Paper,Containerboard,2,49,88
+Paper,Other Packaging,2,49,88
+Paper,Other Paper,2,49,88
+Chemical,Acrylonitrile (ACN),2,90,179
+Chemical,Ammonia,3,90,179
+Chemical,Benzene,2,90,179
+Chemical,Bisphenol-A,3,90,179
+Chemical,Butadiene,3,90,179
+Chemical,"Butanediol, 1,4- (BDO)",3,90,179
+Chemical,Butene-1,8,90,179
+Chemical,Caprolactam,10,90,179
+Chemical,Cumene,1,90,179
+Chemical,Cyclohexanone,2,90,179
+Chemical,Dichloroethylene/Vinyl chloride (EDC/VCM),5,90,179
+Chemical,Ethylene,6,90,179
+Chemical,Ethylene glycol (MEG/DEG),3,90,179
+Chemical,Ethylene oxide (EO),3,90,179
+Chemical,Gasoline/pygas hydrogenation,3,90,179
+Chemical,MDI (diphenyl methane diisocyanate),1,90,179
+Chemical,Methanol,1,90,179
+Chemical,MTBE,5,90,179
+Chemical,Oxo-alcohols,7,90,179
+Chemical,Phthalic anhydride,2,90,179
+Chemical,"Propyleenglycol (MPG,DPG, TPG)",3,90,179
+Chemical,Propylene oxide / styrene (PO/SM),4,90,179
+Chemical,Propylene oxide / t-butyl alcohol (PO/TBA),4,90,179
+Chemical,p-Xylene,1,90,179
+Chemical,Styrene,3,90,179
+Chemical,Terephthalic acid (PTA),1,90,179
+Chemical,Urea,1,90,179
+Refinery,Alkylation,4,181,214
+Refinery,Catalytic cracking,3,181,214
+Refinery,Catalytic reforming,3,181,214
+Refinery,Crude distillation,6,181,214
+Refinery,Hydrocracking,6,181,214
+Refinery,Hydrotreating,2,181,214
+Refinery,Paraffin isomerization,2,181,214
+Refinery,Thermal cracking,4,181,214
+Refinery,Vacuum distillation,4,181,214
+Food and Beverage,Whey powder,7,216,264
+Food and Beverage,Wheat starch,2,216,264
+Food and Beverage,Corn starch,2,216,264
+Food and Beverage,Potato starch,1,216,264
+Food and Beverage,Rapseed oil,4,216,264
+Food and Beverage,Soy oil,4,216,264
+Food and Beverage,Sunflower oil,4,216,264
+Food and Beverage,White sugar,2,216,264
+Food and Beverage,Milk powder,7,216,264
+Food and Beverage,Potato processing,11,216,264
+Food and Beverage,Beer,5,216,264
