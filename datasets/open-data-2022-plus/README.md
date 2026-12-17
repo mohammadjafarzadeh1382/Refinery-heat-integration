@@ -134,3 +134,16 @@ The 1,062 refinery IDs crosswalk exactly between the process-unit emissions work
 - [BFB003 signal QA](validation/15862451/COBRA-BFB003-QA.csv)
 - [Embedded-document text extracts](validation/15862451/COBRA-DOCUMENT-EXTRACTS.md)
 - [Document issues register](validation/15862451/COBRA-DOCUMENT-ISSUES.csv)
+
+
+### Zenodo 18755474 — provisional synchronized candidate cohort
+
+A session-safe pressure/temperature candidate panel is now generated separately from the generic long-form staging layer:
+- [Candidate cohort README](validation/18755474/candidate-cohort/README.md)
+- [Machine-readable candidate panel manifest](validation/18755474/candidate-cohort/candidate-panel-manifest.json)
+- [Session join summary](validation/18755474/candidate-cohort/session-join-summary.csv)
+- [Unmatched session inventory](validation/18755474/candidate-cohort/unmatched-session-inventory.csv)
+
+The builder produced 275,458 nearest-time pressure/channel pairs across 11 same-configuration matched sessions, stored in six gzip CSV shards with SHA-256 hashes. Three pressure-only sessions, two temperature-only sessions and 20,571 unmatched pressure/channel pairs are explicitly recorded. No interpolation or cross-session joins were used. This is Mokrá cement-plant mobile test-rig evidence, not refinery historian data. Every row remains ineligible for scientific model training until sensor calibration, SS/TS semantics, equipment geometry, gas flow, particle loading and event history are resolved.
+
+Candidate-panel CI run 50073344529 succeeded.
