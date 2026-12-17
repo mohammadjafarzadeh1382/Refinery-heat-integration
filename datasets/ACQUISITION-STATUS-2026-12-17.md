@@ -164,3 +164,16 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Source period wording is ambiguous between average process data collected 5 May–August 2010 and a later uncertainty statement describing one summer month / one operating mode; no time series is claimed.
 - Dedicated validator: `datasets/Nynas-refinery-2011/validate_nynas_streams.py`; CI: `.github/workflows/validate-nynas-refinery.yml`; scientific review under the canonical dataset directory.
 - Limitation: the Chalmers thesis source record reviewed does not state an explicit CC/open-data licence; verify reuse rights before redistribution. No raw historian timestamps or longitudinal fouling/cleaning series.
+
+## 12. Oil-field OPSU HEN retrofit case — published-table audit completed
+
+- Source: Kaldybayeva et al. (2026), Energies 19(3), 685; DOI https://doi.org/10.3390/en19030685; published 28 Jan 2026; publisher page states CC BY.
+- Classification: separator-type oil-field preparation and stabilization unit, not a petroleum refinery.
+- Tables 1–5 archived: six streams, seven Table 2 exchanger entries, five Table 3 evolved-network entries, two Table 4 energy indicators and two Table 5 economic scenarios.
+- Table 5 NPV transcribed from publisher HTML: USD 9,458,333 at 15%, USD 6,814,714 at 21%; Results narrative differs by USD 5,019 and USD 4,054 respectively.
+- Stream 4 source duty “15.373” preserved; 15,373 kW interpretation supported by 423.5 kW/K × 36.3 K = 15,373.05 kW; author workbook confirmation still required.
+- Table 2 area calculations all within 2% (maximum 1.6766%); Table 3 all within 0.01%.
+- Table 4 hot-utility capacities may contain factor-of-ten scale issue; annual-cost subtraction has USD 60 mismatch; hot-utility targets vary by source section. No source values silently changed.
+- CI: 50010848189 and 50010813597 — SUCCESS. Validator, artifact upload and reproducible QA output commit passed.
+- Scientific review: datasets/Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md.
+- Remaining: obtain full-precision author workbook and resolve Table 4/5/stream-4 conflicts. Not raw historian, not time series, not fouling validation.
