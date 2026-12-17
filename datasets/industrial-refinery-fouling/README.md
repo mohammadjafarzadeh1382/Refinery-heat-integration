@@ -79,10 +79,11 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 
 ## Petrobras FoulingTR (2024 keynote, evidence dossier completed 2026-12-17)
 
-- The PSE-BR 2024 proceedings keynote reports an 18-year programme, real-time flow/temperature inputs, a rigorous PHT/HX digital twin and implementation across more than 20 distillation units.
-- FoulingTR outputs include PHT efficiency, exchanger efficiency, operational/clean U and Rf; these are model-derived KPIs, not direct raw sensor tags.
-- No raw time series, sampling cadence, unit-level tag dictionary or cleaning event table is published in the keynote.
-- Dossier: `PETROBRAS-FOULINGTR/QA-REPORT.md`; 15-row evidence ledger and CI validator committed.
+- 2007 source describes FoulingTR at a 360,000 bpd refinery with 25 monitored exchangers; the 2011 study details one exchanger in a 200,000 bpd CDU with 378 estimation and 77 post-shutdown prediction observations.
+- 2011 reports 8.9% average relative prediction error, but its Rf target is FoulingTR-derived from PI process measurements, not a direct sensor channel; the 455 raw rows are not publicly available in the reviewed source.
+- 2013 source models a 35-exchanger, five-branch network; its 65 cleaning actions are optimization outputs, not actual maintenance records. The 25-versus-35 exchanger boundary remains unresolved.
+- The 2024 keynote reports an 18-year programme across more than 20 distillation units; this is programme scope, not a single continuous public dataset.
+- Dossier: PETROBRAS-FOULINGTR/QA-REPORT.md; 52-row evidence ledger and validator committed. Full lineage audit: literature/PETROBRAS-LEGACY-FOULING-LINEAGE-AUDIT-2007-2013-2024-2026-12-17.md.
 
 
 ## Preem Göteborg and unnamed US refinery (evidence QA completed 2026-12-17)
