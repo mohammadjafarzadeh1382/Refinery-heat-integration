@@ -25,12 +25,12 @@ Generated from the raw files present in this repository.
 ## Existing refinery stream energy-balance audit
 
 - Rows audited: 223
-- Pass (≤1%): 209
-- Review (1–5%): 8
-- Fail (>5%): 6
-- Not testable: 0
+- Pass (≤1%): 207
+- Review: 10 (includes simulation-derived condensing segments retained as review flags)
+- Fail: 2 (source-level major discrepancies)
+- Not testable: 4 (phase-change / enthalpy-derived segments excluded from constant-Cp screening)
 
-The source-reported duty is never overwritten. Discrepancies are recorded alongside independently recomputed Cp·ΔT values.
+The source-reported duty is never overwritten. Discrepancies are recorded alongside independently recomputed Cp·ΔT values. Phase-change and enthalpy-derived rows are excluded from the constant-Cp screen; simulation-derived condensing segments with large differences remain review flags rather than being mislabelled as measured-data failures.
 
 ## Outputs
 
