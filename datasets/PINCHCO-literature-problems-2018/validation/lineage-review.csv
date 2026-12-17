@@ -1,0 +1,7 @@
+﻿case_a,case_b,relationship,handling
+Case-2-Gundersen-Large-3H2C,PINCHCO-Benchmarks Case 13 Ahmad mid-size / Case 19 Ahmad small,same related 3H2C Ahmad/Jegede family; large-size literature variant with some input differences,"related problem family, not a duplicate or separate plant"
+Case-3-Bjork-Westerlund-3H2C,none confirmed in current archive,Bjork/Westerlund 3H2C global optimization problem,distinct academic benchmark; not refinery data
+Case-4-Barbaro-Bagajewicz-3H4C,none confirmed in current archive,Bagajewicz/Rodera/Savelski 3H4C source problem; source duty and U in MJ/h units,retain raw units and converted columns separately
+Case-5-Ziyatdinov 5.2 3H4C,Case-5-Ziyatdinov 5.3 4H3C,same source authors/problem collection but distinct stream topologies and heat-pump scenario,do not merge streams or targets
+Case-5-Ziyatdinov 5.4 4H4C,Case-5 Ziyatdinov 5.2/5.3,distinct 4H4C problem and distinct EMAT scenarios,keep separate
+Case-7-Ciric-Floudas-4H3C,PINCHCO-Benchmarks Case 7 Ciric-Floudas 6-stream 3H3C,same author family but different stream count/topology; not duplicate,retain separate benchmarks

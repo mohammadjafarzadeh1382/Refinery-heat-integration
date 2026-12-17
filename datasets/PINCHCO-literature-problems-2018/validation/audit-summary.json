@@ -1,0 +1,22 @@
+{
+  "audit_version": "2026-12-17.2",
+  "case_folder_count": 7,
+  "stream_table_count": 7,
+  "utility_table_count": 7,
+  "case_result_table_count": 4,
+  "heat_pump_scenario_files": 1,
+  "csv_input_file_count": 19,
+  "stream_row_count": 46,
+  "hot_streams": 24,
+  "cold_streams": 22,
+  "direct_reported_mCp_Q_checks": 5,
+  "failed_direct_mCp_Q_checks": 0,
+  "max_direct_mCp_Q_relative_difference_percent": 0.0,
+  "derived_mCp_rows_screened": 13,
+  "derived_mCp_inconsistencies": 2,
+  "near_isothermal_rows": 12,
+  "source_unit_conversions_MJ_per_h_to_kW": 7,
+  "review_flags": 2,
+  "critical_flags": 0,
+  "non_destructive": true
+}

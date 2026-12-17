@@ -1,0 +1,12 @@
+﻿case,source_file,source_row,parameter,value,unit,notes
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,2,heating_requirement_after_heat_pump,76.2,kW,Reduced from 1068.7 kW in source study.
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,3,cooling_requirement_after_heat_pump,982.1,kW,Reduced from 1900.0 kW.
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,4,compressor_capacity,90,kW_motor,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,5,compressor_load,89.4,kW,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,6,compressor_efficiency,75,percent,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,7,drive_efficiency,90,percent,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,8,condensate_subcooling,50,kW,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,9,heat_pump_COP,12.2,dimensionless,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,10,heat_pump_investment,90,kUSD,"90 kW motor, VSD and compressor."
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,11,annuity,25,percent,
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/heat-pump-scenario.csv,12,annual_network_cost_with_heat_pump,112.41,kUSD_per_year,

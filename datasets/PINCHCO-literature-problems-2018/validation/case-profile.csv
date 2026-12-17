@@ -1,0 +1,8 @@
+﻿case,stream_rows,hot_streams,cold_streams,direct_reported_mCp_Q_checks,near_isothermal_rows,stored_derived_mCp_rows,MJ_per_h_to_kW_conversions,derived_mCp_inconsistencies,max_derived_mCp_discrepancy_percent
+Case-2-Gundersen-Large-3H2C,5,3,2,0,0,5,0,2,0.55177438
+Case-3-Bjork-Westerlund-3H2C,5,3,2,5,0,0,0,0,
+Case-4-Barbaro-Bagajewicz-3H4C,7,3,4,0,0,0,7,0,
+Case-5-4-Ziyatdinov-8-stream-4H4C,8,4,4,0,0,8,0,0,
+Case-5-Ziyatdinov-7-stream-3H4C,7,3,4,0,5,0,0,0,
+Case-5-Ziyatdinov-7-stream-4H3C,7,4,3,0,7,0,0,0,
+Case-7-Ciric-Floudas-4H3C,7,4,3,0,0,0,0,0,
