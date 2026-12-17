@@ -489,3 +489,42 @@ The `normalized/` directory is a central reporting/output area, not an independe
 
 ### Next step
 The next actual child directory after Nynas in the repository's alphabetical datasets listing is `Oilfield-treatment-stabilization-2026`. Administrative folders such as normalized/recovered-public are not independent datasets.
+
+## ممیزی دیتاست چهاردهم — Oilfield Treatment & Stabilization OPSU — 2026-12-17
+
+**Disposition: CLOSED FOR PUBLISHED-TABLE TRANSCRIPTION AND REPRODUCIBLE ARITHMETIC QA; OPEN FOR AUTHOR WORKBOOK RECONCILIATION; NOT REFINERY; NOT RAW HISTORIAN; NOT FOULING TIME SERIES.**
+
+### Source and classification
+- Kaldybayeva et al. (2026), Energies 19(3), 685; DOI https://doi.org/10.3390/en19030685; published 28 January 2026.
+- Case is an upstream oil-field separator-type oil preparation and stabilization unit (OPSU), nominally ~4 million tonnes/year; not a petroleum refinery.
+- Publisher confirms CC BY; Data Availability Statement says supporting data are available upon request.
+- Publisher HTML exposes Tables 1–5; Table 5 economic results have now been transcribed.
+
+### Inventory
+- Table 1: 6 process streams (3 hot, 3 cold).
+- Table 2: 7 exchanger/utility entries.
+- Table 3: 5 evolved-network entries.
+- Table 4: 2 energy indicators.
+- Table 5: 2 economic scenarios (15%, 21%).
+
+### Independent QA
+- CP and stream duty recalculated for all 6 streams; stream 5/6 rounded CP flags preserved.
+- Table 2 area recalculation: all 7 entries within 2%; maximum discrepancy 1.6766% (T5).
+- Table 3 area recalculation: all 5 entries within 0.01%.
+- Stream 4 printed duty “15.373” interpreted as 15,373 kW based on CP×|ΔT|=15,373.05 kW; source string preserved and author confirmation remains open.
+- Table 4 capacities appear factor 10 above values implied by annual cost and USD 200/kW-year; this is a hypothesis only. Annual-cost subtraction differs from reported saving by USD 60.
+- Hot utility target values differ: 4,074 / 4,076 / 4,076.1 / 4,081.1 kW across sections and inferred interpretation.
+- Table 5 NPV: USD 9,458,333 at 15%, USD 6,814,714 at 21%. Results narrative gives USD 9,453,314 and USD 6,810,660; differences USD 5,019 and USD 4,054. Both values preserved.
+
+### CI and repository records
+- Validator: datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py.
+- Machine report: processed/computed-audit.json; human report: processed/AUTOMATED-QA.md and processed/QA-REPORT.md.
+- Scientific review: datasets/Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md.
+- CI runs 50010848189 and 50010813597 — SUCCESS; calculation, artifact upload and output commit steps passed.
+- Master dataset register contains 14 records and 20 columns; this source is categorized as oil-field OPSU literature case, not refinery.
+
+### Remaining acquisition
+Request the author's full-precision stream/HEN workbook, Table 5 economic calculation workbook, and confirmation of Table 4 scale, USD 60 discrepancy and stream 4 notation. Public table QA is complete; source-workbook reconciliation is not.
+
+### Next dataset folder
+The next actual child directory after Oilfield-treatment-stabilization-2026 in the current alphabetical datasets listing is open-data-2022-plus. Inspect its contents before deciding whether it is an independent dataset, collection index or administrative archive.
