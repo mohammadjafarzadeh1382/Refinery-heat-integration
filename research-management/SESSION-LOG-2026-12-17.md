@@ -197,3 +197,16 @@ Continue the alphabetical dataset audit from the repository's master directory i
 
 - EORC workflow run `50120264238`, TOTAL workflow run `50120355276`, and master-register runs `50120264300`, `50120355368`, `50120467914` all ended with failure status before any steps were recorded. Direct job metadata show `runner_id=0`, empty `runner_name` and empty `steps`.
 - Classified as Runner assignment/infrastructure failure, not a validator result. No CI success claimed. CSV row counts and unique evidence IDs were independently checked from GitHub file contents (EORC 32; TOTAL 24; master register 46 unique records). Python validators still require execution on an available Runner.
+
+
+## Petrobras legacy FoulingTR lineage audit (2007–2013, rechecked 2024)
+
+- Reviewed primary sources: Liporace & Oliveira (2007); Oliveira Filho et al. (2009); Costa et al. (2011) full proceedings PDF; Assis et al. (2013) publisher record; Lemos et al. (2013) full proceedings PDF; Gonçalves de Assis et al. (2024) PSE-BR proceedings.
+- Created literature/PETROBRAS-LEGACY-FOULING-LINEAGE-AUDIT-2007-2013-2024-2026-12-17.md.
+- 2011 single-exchanger source summary: 378 observations over 604 days (April 2005–December 2006) for estimation and 77 observations over 245 days (December 2008–August 2009) for post-shutdown prediction; no parameter refitting; source-reported average relative prediction error 8.9%.
+- 2011 Rf is FoulingTR-derived from process measurements, not a direct Rf sensor. Raw 455 rows, timestamps, cadence, tags and calibration/quality records are not publicly included in the reviewed source.
+- 2007 source reports 25 monitored exchangers; 2013 cleaning model reports 35 exchangers (IDs 28–62), five branches and a post-preflash monitoring exclusion. The equipment boundary difference remains unresolved.
+- 2013 65 cleaning actions are optimization outputs over a 105-week model horizon, not historical cleaning work orders. The paper references 2009 for network/equipment data and Assis et al. (2012) for stream data.
+- Extended Petrobras source-evidence ledger from 15 to 52 records and updated validator, QA, README, industrial dataset register, master register, current status and cross-case report.
+- No raw Historian data were acquired, no plotted series were digitized, no synthetic observations were created, and no model was rerun.
+- Dedicated validator workflow is .github/workflows/validate-petrobras-foulingtr.yml; actual Runner execution must be checked before declaring CI success.
