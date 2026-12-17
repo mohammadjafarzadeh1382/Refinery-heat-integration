@@ -21,5 +21,5 @@ RX-019,Lineage crosswalk,Shared exchanger identifiers,E04_E02AB_E05AB,text,repos
 RX-020,Lineage crosswalk,Exact row overlap,not_verified,status,repository_assessment,1240-day and 1174-day windows must not be concatenated
 RX-021,Availability,Raw historian export,not_publicly_obtained,status,repository_assessment,Only published tables and figures located
 RX-022,Licensing,2022 journal license,CC_BY_NC_ND_4_0,licence,source_reported,No altered figures or derivative visualizations without rights review
-RX-023,Availability,Sampling cadence,one_day_average,source_reported,Daily averages in both studies; original raw subdaily cadence unknown
+RX-023,Availability,Sampling cadence,one_day_average,day_average,source_reported,Daily averages in both studies; original raw subdaily cadence unknown
 RX-024,2019 article,Model temporal validation,445_day_fit_plus_729_day_forward_prediction,text,source_reported,"Same exchanger/site, not independent external site validation"
