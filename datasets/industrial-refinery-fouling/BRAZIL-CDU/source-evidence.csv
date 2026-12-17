@@ -1,0 +1,46 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+BR25-001,Title page,Publication year,2025,year,source_reported,Journal volume 8 issue 4 pages 363-369
+BR25-002,Abstract,Country, Brazil,country,source_reported,Refinery remains anonymized
+BR25-003,Abstract,Plant region,Southeastern Brazil,region,source_reported,Exact site undisclosed
+BR25-004,Abstract,Heat exchanger count,25,exchangers,source_reported,Shell-and-tube network
+BR25-005,Methods,Network branch count,7,branches,source_reported,Branches A through G
+BR25-006,Methods,Branch labels,A;B;C;D;E;F;G,categorical,source_reported,No per-branch exchanger inventory
+BR25-007,Abstract,Start date,2014-09-01,date,source_reported,Inclusive range stated in article
+BR25-008,Abstract,End date,2021-07-25,date,source_reported,Inclusive range stated in article
+BR25-009,Abstract,Reported record count,57225,records,source_reported,Not independently verified against confidential CSV
+BR25-010,Methods,Raw intermediate format,FTR,file_format,source_reported,Article flowchart says reading .ftr files
+BR25-011,Methods,Published analysis format,CSV,file_format,source_reported,Authors say 57225 records stored in CSV
+BR25-012,Methods,Access restriction,confidential,status,source_reported,No public raw data download identified
+BR25-013,Methods,Hot fluid inlet/outlet temperatures,reported,variable_class,source_reported,Exact column names and units undisclosed
+BR25-014,Methods,Cold fluid inlet/outlet temperatures,reported,variable_class,source_reported,Exact column names and units undisclosed
+BR25-015,Methods,Hot and cold fluid flow rates,reported,variable_class,source_reported,Exact column names and units undisclosed
+BR25-016,Methods,Operational global heat transfer coefficients,reported,variable_class,source_reported,Hot/cold side coefficients described; definitions unclear
+BR25-017,Methods,Target variable,Rf,variable,source_reported,Deposition/fouling coefficient; exact equation and unit not provided
+BR25-018,Preprocessing,Rows with Rf less than or equal to zero,excluded,filter_rule,source_reported,No count or row IDs disclosed; physical validity not established
+BR25-019,Preprocessing,Inconsistent values,removed,preprocessing,source_reported,Rules and removed-row counts not disclosed
+BR25-020,Preprocessing,MinMax scaling range,0_to_1,range,source_reported,Article describes scaling before train-test split
+BR25-021,Preprocessing,StandardScaler,applied,preprocessing,source_reported,Second scaling after MinMax; fit scope not specified
+BR25-022,Methods,Train-test split,80_20,ratio,source_reported,Chronological ordering not specified
+BR25-023,Methods,Internal validation split,applied,preprocessing,source_reported,Fraction not specified in text inspected
+BR25-024,Model summary,DNN parameter count,2945,parameters,source_reported,As reported in model summary
+BR25-025,Model summary,LSTM parameter count,33057,parameters,source_reported,32865 trainable and 192 non-trainable
+BR25-026,Model summary,Hybrid parameter count,33697,parameters,source_reported,33505 trainable
+BR25-027,Results,DNN MSE,0.01835,scaled_metric,source_reported,Physical units not interpretable without scaling inverse-transform details
+BR25-028,Results,DNN RMSE,0.13549,scaled_metric,source_reported,Physical units not confirmed
+BR25-029,Results,DNN MAE,0.10743,scaled_metric,source_reported,Physical units not confirmed
+BR25-030,Results,DNN R2,0.3049,dimensionless,source_reported,Modest fit under reported split; not independent temporal validation
+BR25-031,Results,LSTM R2,0.29458,dimensionless,source_reported,Reported test split protocol not temporal
+BR25-032,Results,Hybrid R2,0.29720,dimensionless,source_reported,Reported test split protocol not temporal
+BR25-033,Model summary,LSTM input sequence dimension,1,time_step,source_reported,Visible model summary shows sequence dimension one; sequence construction not explained
+BR25-034,Model summary,Hybrid input sequence dimension,1,time_step,source_reported,Visible model summary shows sequence dimension one; sequence construction not explained
+BR25-035,Results,Sharp Rf decrease around observation index,2000,index_approximate,source_reported,Authors suggest cleaning maintenance or operating change; not confirmed by event log
+BR25-036,Availability,Exact sampling cadence,not_disclosed,status,source_reported,Do not infer from date range and record count
+BR25-037,Availability,Per-exchanger row counts,not_disclosed,status,source_reported,No exchanger-level allocation published
+BR25-038,Availability,Timestamp column and timezone,not_disclosed,status,source_reported,Exact timestamp structure unavailable
+BR25-039,Availability,Cleaning event log,not_published,status,source_reported,No verified cleaning labels
+BR25-040,Availability,Data dictionary and units,not_published,status,source_reported,Exact fields units and tags not supplied
+BR25-041,Availability,Raw CSV acquisition,not_acquired,status,repository_assessment,No raw CSV stored in repository
+BR25-042,Availability,Reuse and redistribution licence,not_established,status,repository_assessment,Confidentiality stated; permission not documented
+BR25-043,Methodological audit,Potential target leakage via U predictors,requires_author_clarification,status,repository_assessment,Potential only because Rf equation and U definitions absent
+BR25-044,Methodological audit,Scaler fitting before split,reported_order_scaling_then_split,status,source_reported,Full-data fit not explicitly confirmed; leakage risk conditional
+BR25-045,Methodological audit,Chronological holdout,not_demonstrated,status,repository_assessment,Article does not report temporal split boundaries
