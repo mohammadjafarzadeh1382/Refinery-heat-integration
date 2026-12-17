@@ -266,3 +266,21 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - The 2025 five-case metaheuristic paper contains modeled HEN configurations; S1 describes programming logic and S2 case-study parameter values, not five new industrial historian datasets.
 - No raw Polish CDU historian CSV was acquired in this pass. No author contact was sent. Data-use/redistribution permission remains unconfirmed.
 - Status: source-level lineage reconciliation completed; raw data acquisition and exact period crosswalk remain OPEN.
+
+
+## 19. Tehran Oil Refinery 2012 — industrial fouling DCS evidence
+
+- Primary study: Kashani et al. (2012), *Dynamic crude oil fouling prediction in industrial preheaters using optimized ANN based moving window technique*, DOI 10.1016/j.cherd.2011.10.013.
+- Full-text technical audit: `literature/TEHRAN-2012-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md`; comparative review row FOU-05.
+- Asset: one industrial shell-and-tube preheater represented by two 6 m shells in series in the southern CDU of Tehran Oil Refinery; nominal refinery throughput 120,000 bbl/day.
+- Five plant DCS signals: shell-side iso-feed inlet/outlet temperatures, tube-side crude inlet/outlet temperatures, and tube-side crude volumetric flow. Sampling every 2 h over approximately six months / 185 relative days. Exact row count and absolute calendar dates are not reported.
+- Three online ANN inputs: crude volumetric flow, crude inlet temperature and iso-feed inlet temperature. Target Rf is calculated from thermal/process variables and combines both shell-side and tube-side fouling; it is not an independent direct fouling measurement.
+- Operational flags extracted: days 145–146 exchanger removed for welding (not a cleaning/reset event); days 176–177 iso-feed flow signal absent because the sensor was unplugged.
+- All nine training/prediction window MRE combinations and model configuration have been transcribed into the audit.
+- This is a separate industrial refinery evidence family relative to the Polish CDU and Rijeka families; publication does not provide an open raw DCS CSV.
+- No raw Tehran DCS file was downloaded or committed. Exact rows, absolute timestamps, tag dictionary, calibration history, cleaning records and data reuse/redistribution permission remain unconfirmed.
+- Status: full accessible article technical extraction completed; source-data acquisition remains OPEN.
+
+### Erratum to the earlier Polish-lineage note
+
+Section 11's original statement that the 2018 five-year study's physical network identity was unestablished is superseded by Section 18 and the dedicated cross-publication audit. The 2011 and 2018 papers share the 220 kg/s CDU, 26-unit floating-head shell-and-tube network fingerprint and exact E05/E09/E25 equipment tags. The remaining unresolved point is only the exact date/row overlap between the 2018 five-year E05/E09/E25 windows and the 2021/2023 three-year all-26 archive.
