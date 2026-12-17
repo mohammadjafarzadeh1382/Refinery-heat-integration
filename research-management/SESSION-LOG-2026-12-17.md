@@ -167,3 +167,8 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Confirmed 2017 HEFC and journal versions are the same Preem/US case-study source family. Preem and US remain distinct sites.
 - Identified unresolved US event-E boundary: table date 2008-10-28 to 2009-01-02 versus Figure 6 axis ending around 2008-11-06 and stated end-2008 shutdown. Retained source date; flagged the uncertainty.
 - Updated Preem/US QA and README, Rijeka canonical lineage audit, dataset index, master register and current status. No raw Historian records were acquired; no digitized series or synthetic records were created.
+
+### CI verification — lineage audit
+
+- Preem/US source-evidence workflow [50118280805](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50118280805) and master-register workflow [50118280709](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50118280709) were triggered.
+- Both jobs returned runner_id=0, blank runner name and no execution steps. This is a runner allocation/infrastructure failure, not a validator result. No CI success is claimed. All affected files were fetched back from GitHub after commit.
