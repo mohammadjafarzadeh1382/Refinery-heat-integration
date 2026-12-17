@@ -3,14 +3,14 @@
 **Review date:** 17 December 2026  
 **Zenodo record:** https://zenodo.org/records/18142127  
 **Version DOI:** https://doi.org/10.5281/zenodo.18142127  
-**Concept DOI:** https://doi.org/10.5281/zenodo.11200978  
+**Concept DOI:** https://doi.org/10.5281/zenodo.11200961  
 **Paired data record:** https://zenodo.org/records/18142145 (v11)  
 **Historical data version:** https://zenodo.org/records/14059681 (v3)  
 **Associated article:** Ma et al. (2026), “Plant-level decarbonization pathways and mitigation costs of global oil refineries,” *Nature Chemical Engineering*, 3, 298–310. https://doi.org/10.1038/s44286-026-00394-z.
 
 ## 1. Scope and provenance
 
-Zenodo records 14059681 (v3), 18142145 (v11) and 18142127 (model archive) identify concept DOI 10.5281/zenodo.11200978. Preserve the two data versions separately and retain the model-code ZIP as a separate reproducibility artifact. The model archive is not an independent process-stream dataset.
+The Zenodo records API conceptdoi field identifies records 14059681 (v3), 18142145 (v11) and 18142127 (model archive) under concept DOI 10.5281/zenodo.11200961. The landing pages separately display 10.5281/zenodo.11200978 under related-work/identifier metadata; do not confuse that related identifier with the version-family concept DOI. Preserve the two data versions separately and retain the model-code ZIP as a separate reproducibility artifact. The model archive is not an independent process-stream dataset.
 
 ## 2. Archive inventory
 
