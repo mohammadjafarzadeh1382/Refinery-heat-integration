@@ -1,0 +1,26 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+EORC-001,2013 article,Refinery,Esfahan Oil Refining Company,site,source_reported,Actual Iranian CDU field study
+EORC-002,2013 article,Data character,Scattered operational and mechanical records,text,source_reported,Not a uniformly sampled Historian series
+EORC-003,2013 article,Severe fouling exchanger,E155A-B,asset_tag,source_reported,Post-desalter pre-flash drum
+EORC-004,2015 article,Field-study duration,8,years,source_reported,Includes visual inspection operational data and fouling-resistance analysis
+EORC-005,2015 article,Shutdown count,2,shutdowns,source_reported,Deposit chemistry and field observations
+EORC-006,2015 article,Inorganic deposit fraction,greater_than_50,wt_percent,source_reported,Highlights CaCO3 and FeS
+EORC-007,2017 Applied Energy article,Operating data duration,1256,days,source_reported,E155AB case; raw timestamped series not publicly linked
+EORC-008,2017 Applied Energy article,Measurement types,temperatures flows and tube-side pressure drop,variable_classes,source_reported,Field measurements used in thermo-hydraulic analysis
+EORC-009,2017 Applied Energy article,E155AB modelled inorganic fraction,52,wt_percent,source_reported,Co-continuous conductivity model estimate
+EORC-010,2017 Applied Energy article,E155AB measured inorganic fraction,59,wt_percent,source_reported,End-of-run scraped homogenised sample
+EORC-011,2019 IECR intact-tube article,Exchanger,E155X,asset_tag,source_reported,Separate exchanger in parallel preheat train
+EORC-012,2019 IECR intact-tube article,E155X operating period,4,years,source_reported,Same crude type; partial temporal overlap with E155AB operating-data period
+EORC-013,2019 IECR intact-tube article,Crude specific gravity,0.86,dimensionless,source_reported,Single crude type continuously processed
+EORC-014,2019 IECR intact-tube article,Tube count,529,tubes,source_reported,Datasheet value
+EORC-015,2019 IECR intact-tube article,Tube-side pressure-drop increase,4,bar,source_reported,Compared with initial operating conditions
+EORC-016,2019 IECR intact-tube article,Tube-side temperature-difference decline,20,C,source_reported,Compared with initial operating conditions
+EORC-017,2019 IECR intact-tube article,SEM-EDX radial sampling,17,points_per_spot,source_reported,Four spots A-D; every 200 micrometres; graph values not digitized
+EORC-018,2018 Fuel article,Deposit sample count,7,samples,source_reported,Five VGO and two VB samples
+EORC-019,2018 Fuel article,Sample operating interval,4,years,source_reported,Collected at a major shutdown after a four-year operating period
+EORC-020,2018 Fuel article,Inorganic content,greater_than_75,wt_percent,source_reported,More than 75 wt percent of all examined samples; FeS prominent
+EORC-021,2018 Fuel article,VB sample labels,conflicting,categorical,source_reported,Table 1 VBTI-1/VBTO-2; Tables 2-3 and figures VBTO-1/VBTI-2
+EORC-022,2018 Fuel article,VGO asphaltenes,source_dash_preserved,categorical,source_reported,Authors state VGO is asphaltenes-free and minor increases were adjusted into insoluble fraction
+EORC-023,2018 Fuel article,Reuse licence,CC_BY_NC_ND_4_0,licence,source_reported,Do not redistribute derivatives without rights review
+EORC-024,Repository audit,Raw E155AB historian,not_acquired,status,repository_assessment,No public complete timestamped row-level file located
+EORC-025,Repository audit,2018 sample chemistry tables,transcribed,status,repository_assessment,Seven sample rows with source labels preserved
