@@ -1,6 +1,6 @@
 # وضعیت جاری پژوهش — داشبورد اصلی
 
-**آخرین به‌روزرسانی:** 2026-12-17 — بازسازی پوشش 47 پوشه datasets، اصلاح alias و افزودن کنترل CI  
+**آخرین به‌روزرسانی:** 2026-12-17 — تکمیل ممیزی عمومی Brazil و Petrobras و بازتولید محاسبات منتشرشده  
 **مخزن:** Japharzadeh/Refinery-heat-integration
 
 ## وضعیت کلان
@@ -1282,3 +1282,18 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - REF-X 2022 five-exchanger network is four double-shell + one single-shell represented as nine model sections; 37 exchanger/8 HEN comparisons are model cases, not independent historian datasets. 1.4% cost difference is Model B vs Model A simulation, not observed plant economic validation.
 - Table 3 is a transcription from publisher-rendered table; publisher CSV export not verified. Table 4 is separate; 2020 Appendix A2/A3 are model inputs, not time series.
 - Updated PREEM-US and REFX-HOTEND README/QA reports and industrial dataset register. No raw files were acquired; exact 1240/1174 row overlap remains unverified. No new CI run is claimed.
+
+
+## تکمیل ممیزی Brazil و Petrobras — 2026-12-17
+
+- گزارش جامع: `literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md`.
+- دفتر محاسبات: `literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv`.
+- Soares 2025: سه کنترل RMSE=√MSE با اعداد منتشرشده سازگار با گردکردن؛ تفاوت رتبه مدل‌ها بر حسب metric روشن شد؛ raw CSV همچنان در دسترس نیست.
+- Apio 2023 از Soares 2025 و از خانواده Petrobras جدا باقی ماند؛ هیچ اشتراک refinery/tag/row اثبات نشده است.
+- Petrobras: ممیزی یک مطالعه هیدرولیکی 2011 جدید به پرونده اضافه شد (شاخه 7 مبدلی، دو pressure indicator، داده‌های flow/branch-ΔP در 2007-02 تا 2008-03، ضخامت مؤثر مدل‌شده 0.12–0.54 mm).
+- رابطه استوانه‌ای Rf با Di=14.85 mm و kf فرضی 0.5 W/(m K) بازحساب شد: 0.0002419605 و 0.0011212872 m²K/W؛ اختلاف با نقاط انتهایی منتشرشده به‌ترتیب حدود -2.44% و +0.29% است و فقط یک کنترل تقریبی است.
+- مطالعه 2011 سه پالایشگاه ناشناس نیز جدا ثبت شد: throughputهای 190k/105k/308k bpd، افق‌های 2076/1250/1574 روز و افت متوسط heat absorbed برابر 10.5/16.2/6.9%.
+- رجیستر Petrobras از 52 به 70 ردیف شواهد افزایش یافت؛ validator برای ساختار و فرمول Rf توسعه داده شد.
+- محدودیت‌ها: raw Historian/CSV، cadence، timestamp، tag dictionary، cleaning logs و مجوز بازتوزیع دریافت نشده‌اند؛ 25 در برابر 35 مبدل همچنان حل‌نشده است؛ هیچ اعتبارسنجی مستقل بین پالایشگاه‌ها انجام نشده است.
+- وضعیت CI این تغییرات: تا زمان بررسی نهایی run واقعی و logها، موفقیت CI ادعا نمی‌شود.
+- گام بعد: بازخوانی فایل‌های تغییرکرده و commit نهایی، سپس بررسی وضعیت واقعی Actions.
