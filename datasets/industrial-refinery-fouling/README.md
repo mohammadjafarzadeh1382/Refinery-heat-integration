@@ -83,3 +83,12 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - FoulingTR outputs include PHT efficiency, exchanger efficiency, operational/clean U and Rf; these are model-derived KPIs, not direct raw sensor tags.
 - No raw time series, sampling cadence, unit-level tag dictionary or cleaning event table is published in the keynote.
 - Dossier: `PETROBRAS-FOULINGTR/QA-REPORT.md`; 15-row evidence ledger and CI validator committed.
+
+
+## Preem Göteborg and unnamed US refinery (evidence QA completed 2026-12-17)
+
+- The 2017 conference paper and 2019/2020 journal version describe the same two deposit-aging case studies.
+- Preem: E45/E5AB/E50ABC published operating ranges, two E45 monitoring windows in 2015, ±10% pressure-drop uncertainty and roughness sensitivity at 43/200 μm.
+- US case: three-year monitoring history and five cleaning events (A–E) transcribed. The source says some bypass actions were not recorded.
+- Published Rf, deposit thickness and thermal-conductivity profiles are derived from plant measurements; they are not raw Historian channels.
+- Dossier: `PREEM-US/QA-REPORT.md`; 25-row evidence ledger, validator and dedicated CI workflow committed.
