@@ -1,0 +1,213 @@
+#!/usr/bin/env python3
+"""Audit IndustryForge 2023 archive, Parquet schemas and refinery context rows."""
+from __future__ import annotations
+import csv, hashlib, json, re, zipfile
+from collections import defaultdict, Counter
+from pathlib import Path
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+ROOT = Path("datasets/open-data-2022-plus")
+RAW = ROOT / "raw/23158813"
+ZIP_PATH = RAW / "industryforge_2023_20261003-1738.zip"
+OUT = ROOT / "validation/23158813"
+
+def write_csv(path, rows, fields=None):
+    rows = list(rows)
+    fields = fields or (list(rows[0]) if rows else [])
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+def checksum_entries(path):
+    out = {}
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        digest, name = line.split(None, 1)
+        out[name.strip().lstrip("*")] = digest.lower()
+    return out
+
+def safe_sum(rows, col):
+    values = []
+    for r in rows:
+        v = r.get(col)
+        if isinstance(v, (int, float)) and not isinstance(v, bool):
+            values.append(float(v))
+    return (sum(values) if values else "", len(values))
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    expected = checksum_entries(RAW / "CHECKSUMS.sha256")
+    archive_bytes = ZIP_PATH.read_bytes()
+    checks = []
+    package_names = ["README.md", "LICENSE.txt", "data_dictionary.md", "sources.csv"]
+    for name in package_names:
+        data = (RAW / name).read_bytes()
+        checks.append({"path":name,"expected_sha256":expected[name],"observed_sha256":sha256(data),
+                       "status":"PASS" if sha256(data)==expected[name] else "FAIL"})
+    archive_name = ZIP_PATH.name
+    checks.append({"path":archive_name,"expected_sha256":expected[archive_name],"observed_sha256":sha256(archive_bytes),
+                   "status":"PASS" if sha256(archive_bytes)==expected[archive_name] else "FAIL"})
+
+    with zipfile.ZipFile(ZIP_PATH) as zf:
+        names = [n for n in zf.namelist() if not n.endswith("/")]
+        for name in names:
+            data = zf.read(name)
+            exp = expected.get(name)
+            checks.append({"path":name,"expected_sha256":exp or "MISSING_FROM_CHECKSUM_FILE",
+                           "observed_sha256":sha256(data),
+                           "status":"PASS" if exp and sha256(data)==exp else "FAIL"})
+        missing = sorted(set(expected) - set(package_names) - {archive_name} - set(names))
+        extra = sorted(set(names) - set(expected))
+        assert not missing, f"checksum-listed archive members missing: {missing}"
+        assert not extra, f"archive members absent from checksum file: {extra}"
+
+        base = "industryforge_2023_20261003-1738/"
+        manifest = json.loads(zf.read(base+"manifest.json"))
+        qa = json.loads(zf.read(base+"qa_report.json"))
+        parquet_rows = []
+        facilities_table = None
+        for name in names:
+            if not name.lower().endswith(".parquet"):
+                continue
+            data = zf.read(name)
+            pf = pq.ParquetFile(pa.BufferReader(data))
+            meta = pf.metadata
+            parquet_rows.append({
+                "member":name,
+                "rows":meta.num_rows,
+                "row_groups":meta.num_row_groups,
+                "columns":len(pf.schema_arrow.names),
+                "schema_names":"|".join(pf.schema_arrow.names),
+                "schema_types":"|".join(str(f.type) for f in pf.schema_arrow),
+                "metadata_keys":"|".join(sorted((meta.metadata or {}).keys()))
+            })
+            if name == base+"industry/facilities.parquet":
+                facilities_table = pq.read_table(pa.BufferReader(data))
+        assert facilities_table is not None, "industry/facilities.parquet not found"
+
+    rows = facilities_table.to_pylist()
+    columns = facilities_table.schema.names
+    sector_counts = Counter(str(r.get("sector") or "NA") for r in rows)
+    route_counts = Counter(str(r.get("route") or "NA") for r in rows)
+    refinery_rows = [r for r in rows if str(r.get("sector") or "").strip().lower() in {"refinery","petroleum_refining"} or
+                     str(r.get("route") or "").strip().lower()=="refinery"]
+    refinery_by_country = defaultdict(list)
+    for r in refinery_rows:
+        refinery_by_country[str(r.get("country") or "NA")].append(r)
+
+    numeric_candidates = [
+        "production_t_per_yr","capacity_t_per_yr","heat_demand_mwh_per_yr",
+        "electricity_direct_mwh","verified_emissions_t_co2","reported_emissions_t_co2",
+        "co2_verified_t","co2_process_t","co2_combustion_t"
+    ]
+    aggregate = []
+    for country, group in sorted(refinery_by_country.items()):
+        rec = {"country":country,"facility_product_rows":len(group),
+               "unique_facility_ids":len({r.get("facility_id") for r in group if r.get("facility_id")})}
+        for col in numeric_candidates:
+            if col in columns:
+                total, n = safe_sum(group, col)
+                rec[col+"_sum_nonnull"] = total
+                rec[col+"_nonnull_count"] = n
+        aggregate.append(rec)
+
+    rights_sensitive = 0
+    for r in refinery_rows:
+        tags = " ".join(str(r.get(k) or "") for k in ("coord_source","coord_feed","merge_sources","production_source"))
+        if "concawe" in tags.lower():
+            rights_sensitive += 1
+
+    qa_checks = qa.get("checks", []) if isinstance(qa, dict) else []
+    if isinstance(qa_checks, dict):
+        qa_statuses = Counter(str(v).lower() for v in qa_checks.values())
+    elif isinstance(qa_checks, list):
+        qa_statuses = Counter(str(x.get("status","unknown")).lower() for x in qa_checks if isinstance(x,dict))
+    else:
+        qa_statuses = Counter()
+    readme = (RAW/"README.md").read_text(encoding="utf-8-sig")
+    dictionary = (RAW/"data_dictionary.md").read_text(encoding="utf-8-sig")
+    readme_build = re.search(r"(2023_[0-9-]+)", readme)
+    dict_build = re.search(r"results/dataset/(\d{4}_[0-9-]+)/", dictionary)
+    readme_rows = re.search(r"([0-9,]+) installations", readme)
+    dict_rows = re.search(r"([0-9,]+) plant rows", dictionary)
+    doc_mismatch = bool(dict_build and readme_build and dict_build.group(1) != readme_build.group(1))
+
+    write_csv(OUT/"CHECKSUM-VALIDATION.csv",checks,["path","expected_sha256","observed_sha256","status"])
+    write_csv(OUT/"PARQUET-INVENTORY.csv",parquet_rows,["member","rows","row_groups","columns","schema_names","schema_types","metadata_keys"])
+    write_csv(OUT/"REFINERY-AGGREGATE-SUMMARY.csv",aggregate)
+    qa_summary = {
+        "archive_version_directory":base.rstrip("/"),
+        "manifest_keys":sorted(manifest.keys()),
+        "manifest":manifest,
+        "qa_report_top_level_keys":sorted(qa.keys()) if isinstance(qa,dict) else [],
+        "qa_status_counts":dict(qa_statuses),
+        "checksum_file_entries":len(expected),
+        "checksum_checks":len(checks),
+        "checksum_failures":sum(1 for x in checks if x["status"]!="PASS"),
+        "parquet_files":len(parquet_rows),
+        "facilities_rows_actual":len(rows),
+        "facilities_columns":columns,
+        "unique_facility_ids":len({r.get("facility_id") for r in rows if r.get("facility_id")}),
+        "sector_counts":dict(sector_counts),
+        "route_counts":dict(route_counts),
+        "refinery_sector_or_route_rows":len(refinery_rows),
+        "refinery_unique_facility_ids":len({r.get("facility_id") for r in refinery_rows if r.get("facility_id")}),
+        "refinery_country_count":len(refinery_by_country),
+        "refinery_rows_with_concawe_source_tags":rights_sensitive,
+        "readme_claimed_installations":readme_rows.group(1) if readme_rows else "",
+        "dictionary_claimed_plant_rows":dict_rows.group(1) if dict_rows else "",
+        "readme_build_id":readme_build.group(1) if readme_build else "",
+        "dictionary_build_id":dict_build.group(1) if dict_build else "",
+        "documentation_build_id_mismatch":doc_mismatch,
+        "out_of_scope_rows":next((x["rows"] for x in parquet_rows if x["member"].endswith("industry/out_of_scope.parquet")),None),
+        "carrier_layer_files":sum(1 for x in parquet_rows if "/carriers/" in x["member"]),
+        "status":"PASS_WITH_DOCUMENTATION_AND_RIGHTS_REVIEW" if not any(x["status"]!="PASS" for x in checks) else "FAIL_CHECKSUM"
+    }
+    (OUT/"validation-summary.json").write_text(json.dumps(qa_summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+
+    qa_report = [
+        "# IndustryForge 2023 archive and refinery-context audit",
+        "",
+        "## Source and version",
+        "- Zenodo record 23158813; immutable archive version 2023_20261003-1738; CC BY 4.0 with third-party notices.",
+        "- This is annual plant-level energy/production/CO2 context, not exchanger-level process data or historian time series.",
+        "",
+        "## Integrity",
+        f"- Checksum entries verified: {len(checks)}; failures: {qa_summary['checksum_failures']}.",
+        f"- Parquet files profiled: {len(parquet_rows)}; facility master rows: {len(rows)}; unique facility IDs: {qa_summary['unique_facility_ids']}.",
+        f"- Embedded QA status counts: {dict(qa_statuses)}.",
+        "",
+        "## Documentation discrepancy",
+        f"- README build ID: {qa_summary['readme_build_id']}; data-dictionary build ID: {qa_summary['dictionary_build_id']}.",
+        f"- README installation count claim: {qa_summary['readme_claimed_installations']}; dictionary plant-row claim: {qa_summary['dictionary_claimed_plant_rows']}.",
+        f"- Build-ID mismatch: {doc_mismatch}. The dictionary refers to an earlier build directory and must not be treated as authoritative for this archive until reconciled.",
+        "",
+        "## Refinery relevance",
+        f"- Facility-master rows classified as refinery by sector or route: {len(refinery_rows)}.",
+        f"- Unique refinery facility IDs: {qa_summary['refinery_unique_facility_ids']}; countries represented: {qa_summary['refinery_country_count']}.",
+        f"- Refinery rows with Concawe source tags: {rights_sensitive}; no facility names, IDs or coordinates are exported in the aggregate summary.",
+        "- The plant master is bottom-up pre-anchoring energy data. Carrier files are a separate anchored layer; do not sum them into the master.",
+        "- Useful heat and hydrogen are not fuel carriers to add into totals; accounting_basis must be filtered before summing.",
+        "",
+        "## Scientific-use boundary",
+        "- Suitable for annual refinery energy-demand, production and emissions context, country-level comparison and heat-integration screening.",
+        "- Not suitable for reconstructing exchanger duty, stream temperatures, flow rates, fouling resistance, cleaning cycles or transient operation.",
+        "- No plant-level identity or coordinates are redistributed in the refinery aggregate summary because the licence notice says Concawe-derived refinery identity fields remain pending permission.",
+        "",
+        "## Disposition",
+        "- Archive checksum and Parquet structure audit is reproducible.",
+        "- Use only the exact 2023_20261003-1738 manifest and its Parquet schemas for this version.",
+        "- Resolve the stale data-dictionary build reference and confirm Concawe permissions before any plant-level refinery identity use."
+    ]
+    (OUT/"QA-REPORT.md").write_text("\n".join(qa_report)+"\n",encoding="utf-8")
+    print(json.dumps({k:v for k,v in qa_summary.items() if k not in {"manifest","facilities_columns","sector_counts","route_counts"}},ensure_ascii=False,indent=2))
+
+if __name__ == "__main__":
+    main()
