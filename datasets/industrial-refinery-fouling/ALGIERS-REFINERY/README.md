@@ -20,3 +20,7 @@ This is an evidence/metadata record, not a raw-data archive. It contains no fabr
 ## Use restrictions
 
 Published values may be used only with source attribution, explicit data-class labels and their stated limitations. Do not treat calculated Rf as a directly measured sensor channel. Do not merge flow rates or resistance values across the 2025 papers until unit bases and tag lineage are reconciled. The license attached to a paper does not automatically license the underlying refinery historian.
+
+## Additional primary-source re-check (2026-12-17)
+
+The SAGE 2025 paper contains an internal flow-range discrepancy: Table 2 and the Table 3 narrative give different MFC and MFH intervals. It also mentions E102 CBA in the process narrative while identifying E101 CBA as the experimental cell. See `literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`. These differences remain unresolved; do not harmonize or merge ranges.
