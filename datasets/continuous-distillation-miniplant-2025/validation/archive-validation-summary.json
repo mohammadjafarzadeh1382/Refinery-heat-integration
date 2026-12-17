@@ -19,6 +19,15 @@
   "duplicate_rows_screened": 6,
   "malformed_csv_rows_screened": 0,
   "timestamped_csv_count": 28,
+  "experiment_count": 28,
+  "timestamped_experiment_rows": 69528,
+  "row_implied_30s_coverage_hours": 579.39999999,
+  "sum_first_to_last_elapsed_hours": 579.15611112,
+  "scenario_experiment_counts": {
+    "A": 12,
+    "B": 9,
+    "C": 7
+  },
   "timestamp_parse_failures": 0,
   "time_interval_count": 69500,
   "time_precise_interval_count": 38452,

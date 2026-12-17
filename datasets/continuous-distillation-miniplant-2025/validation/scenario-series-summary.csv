@@ -1,0 +1,4 @@
+﻿scenario_id,experiment_file_count,timestamped_row_count,row_implied_30s_coverage_hours,sum_first_to_last_elapsed_hours,second_precision_timestamp_count,minute_precision_timestamp_count,coarse_precision_ambiguous_intervals,nominal_30s_intervals,near_nominal_30s_intervals,exact_duplicate_timestamp_intervals
+A,12,61286,510.71666666,510.60555554,30236,31050,31047,30212,13,0
+B,9,4916,40.96666667,40.88333334,4916,0,0,4906,0,1
+C,7,3326,27.71666666,27.66722224,3326,0,0,3316,2,0
