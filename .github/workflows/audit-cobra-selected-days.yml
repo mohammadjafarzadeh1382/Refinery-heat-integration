@@ -1,0 +1,40 @@
+name: Audit DLR CoBra selected test days
+
+on:
+  push:
+    paths:
+      - "datasets/open-data-2022-plus/raw/15862451/**"
+      - "scripts/audit_cobra_selected_days.py"
+      - ".github/workflows/audit-cobra-selected-days.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cobra-selected-days-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install PDF text extractor
+        run: pip install pypdf
+      - name: Audit CSV sensor data and embedded documents
+        run: python scripts/audit_cobra_selected_days.py
+      - name: Commit audit outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/open-data-2022-plus/validation/15862451
+          if git diff --cached --quiet; then
+            echo "No audit output changes"
+            exit 0
+          fi
+          git commit -m "Audit CoBra sensor time series and embedded documents"
+          git push
