@@ -2,12 +2,12 @@
 
 **Review date:** 17 December 2026  
 **Zenodo record:** https://zenodo.org/records/18142127  
-**Related dataset concept DOI:** https://doi.org/10.5281/zenodo.11200978  
+**Related dataset concept DOI:** https://doi.org/10.5281/zenodo.11200961  
 **Associated article:** Ma et al. (2026), “The decarbonization pathways and mitigation cost of global oil refineries,” *Nature Chemical Engineering*, 3, 298–310. DOI https://doi.org/10.1038/s44286-026-00394-z.
 
 ## Scope
 
-This record contains the model-code archive associated with the global refinery decarbonization pathways and mitigation-cost study. It is a reproducibility artifact, not an independent process-stream dataset.
+This record contains the model-code archive paired with data record 18142145 under concept DOI 10.5281/zenodo.11200961, associated with the global refinery decarbonization pathways and mitigation-cost study. It is a reproducibility artifact, not an independent process-stream dataset.
 
 ## Safety and audit boundary
 
