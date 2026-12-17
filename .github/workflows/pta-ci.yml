@@ -70,3 +70,13 @@ jobs:
                   validator.validate(data)
           print(f'Validated PTA JSON outputs from {len(paths)} files')
           PY
+      - name: Upload PTA reproduction outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pta-reference-case-outputs-${{ github.run_id }}
+          path: |
+            results/pta/CASE-RUNS-2026-12-18.json
+            results/pta/CASE-SUMMARY-2026-12-18.csv
+            results/pta/PROVENANCE-MANIFEST-2026-12-18.json
+          if-no-files-found: warn
