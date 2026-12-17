@@ -1,15 +1,27 @@
 field,value
 title,"IndustryHeat-EU: Harmonized Dataset of Industrial Final and Useful Energy Demand by Temperature Level for EU27 and Member States"
-authors,"Vladimir Gjorgievski; Snezana Cundeva; Natasa Markovska; Neven Duić"
+authors,"Vladimir Z. Gjorgievski; Snezana Cundeva; Natasa Markovska; Neven Duić"
 version,1.2.0
 publication_date,2026-09-12
-DOI,10.5281/zenodo.22728673
+version_DOI,10.5281/zenodo.22728673
+concept_DOI,10.5281/zenodo.17414345
 record_url,https://zenodo.org/records/22728673
 archive_file,industry_heat_eu_v1.2.0.zip
-archive_size_kB,79.5
+archive_size_bytes,79524
+archive_size_kB,79.524
 license,CC-BY-4.0
 source_basis,"JRC-IDEES 2023; methodology of Madeddu et al. (2020)"
-geographic_coverage,"EU27 aggregate and individual Member States"
+reference_year,2023
+geographical_coverage,"EU27 aggregate and 27 individual Member States"
 industrial_subsectors,12
-temperature_groups,"<100 C; 100-400 C; 400-1000 C; >1000 C; steam and electricity categories"
-binary_status,not_archived
+temperature_groups,"Electricity Other; Electricity Thermal; Steam; non-electric process heat <100 C; 100-400 C; 400-1000 C; >1000 C"
+archive_members,62
+data_csv_tables,56
+process_category_mapping_rows,313
+archive_md5,cfbd67e25fb59fd0923f93e5f76b6c13
+archive_sha256,e7766bbedf7cd8c43141a2652bb02f6f8f96b454122dfee581d675a4ec907c30
+embedded_citation_DOI,"10.5281/zenodo.17414346 (stale v1.0.0 DOI; original files preserved)"
+binary_status,archived_and_verified
+analysis_status,passed
+validation_status,passed
+ci_run,https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294
