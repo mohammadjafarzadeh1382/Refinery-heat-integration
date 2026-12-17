@@ -118,7 +118,7 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 ## Additional Shiraz refinery source (2016)
 
-- `Shiraz-refinery-distillation-2016/`: seven published process streams (five hot, two cold) from the distillation-unit preheat section plus six existing exchanger records from Table III. The authors say stream Q was calculated from plant operating temperature/flow data, so Q is not treated as an independent duty measurement. The raw table, exchanger schedule and QA/provenance notes are separate.
+- [Shiraz-refinery-distillation-2016](Shiraz-refinery-distillation-2016/README.md): seven published process streams (five hot, two cold) and six Table III exchanger schedule entries. QA reproduces stream totals, LMTD/area and cost formula; E129 appears to group A/B/C. Exchanger-side FCP×ΔT residuals up to 1,156.9 kW remain unresolved. Source Q was calculated by the authors from operating inputs, not independently measured duty. See [QA report](Shiraz-refinery-distillation-2016/QA-REPORT.md).
 
 
 ## Zawiya CDU original 2022 source version
