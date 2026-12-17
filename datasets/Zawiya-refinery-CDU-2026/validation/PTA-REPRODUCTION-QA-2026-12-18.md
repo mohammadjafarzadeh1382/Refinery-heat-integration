@@ -53,3 +53,18 @@ The 2026 paper quantifies the 2022 hot-utility difference as approximately 374.3
 - No economic or operational ranking of the network designs is supported without common area, capital, operating-cost and operability data.
 - CC BY-NC 4.0 applies; attribution and non-commercial restriction must be preserved.
 - Independent second-person transcription review and a row-by-row 2022/2024/2026 crosswalk remain required.
+
+
+## Expanded 2022–2024–2026 source-version crosswalk — 2026-12-18
+
+The primary-source PDFs were compared directly: Rahouma et al. (2022), Table 1 printed p.6 and Figure 5 printed p.11; Rashed et al. (2024), Table 1 printed pp.112–113; Ali et al. (2026), Table 1 printed pp.157–158. The 2024 and 2026 nine-stream tables match at displayed precision across stream IDs, types, Ts, Tt, CP and |ΔH|. They are one source-data lineage, not independent replications.
+
+The 2022 table repeats the same nine stream IDs, endpoint temperatures and CP values, but its cold ΔH entries conflict with CP×|ΔT|:
+- C-1: 19,308.096 kW calculated vs 17,296.8 kW in 2022 Table 1; residual +2,011.296 kW.
+- C-2: 51,529.608 kW calculated vs 53,915.2 kW in 2022 Table 1; residual −2,385.592 kW.
+- C-3: 419.843 vs 419.8 kW; residual +0.043 kW.
+- 2022 Figure 5 extraction shows C-2 53,951.2 kW, 36.0 kW above the Table 1 C-2 entry. The figure/table discrepancy is preserved, not resolved by selecting either value.
+
+2022 Table 1 ΔH totals: hot 58,683.5 kW, cold 71,631.8 kW, net cold-minus-hot 12,948.3 kW. The 2022 CP×|ΔT| totals instead imply net 12,574.342 kW. The 2024/2026 Table 1 ΔH totals imply 12,574.328 kW; their utility target difference QHmin−QCmin is 12,574.342 kW. Published utility targets: 2022 23,831.5/10,882.8 kW; 2024/2026 23,457.156/10,882.814 kW. Thus the 2022 reported QHmin cannot be reproduced from its published CP/T values using the standard constant-CP PTA basis. Original HINT input or author clarification is needed.
+
+Full calculation and references: [Zawiya CDU 2022–2024–2026 source-version crosswalk](../../../research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md). This is a published-source arithmetic audit, not independent plant validation.
