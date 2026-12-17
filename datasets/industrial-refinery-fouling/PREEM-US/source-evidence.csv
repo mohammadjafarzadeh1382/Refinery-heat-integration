@@ -1,0 +1,26 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+PU-001,2017 conference abstract,Case-study count,2,sites,source_reported,Preem Sweden and unnamed US refinery
+PU-002,2017 conference abstract,Preem monitoring inputs,stream_temperature_flow_gauge_pressure,text,source_reported,Preem data supplied by refinery
+PU-003,2017 conference abstract,US case inputs,stream_temperature_flow_cleaning_logs,text,source_reported,US refinery identity not disclosed
+PU-004,Preem case,Crude branches downstream desalter,5,branches,source_reported,Selected section of Göteborg CDU PHT
+PU-005,Preem case,Pressure-drop measurement spans,E45_E5AB_E50ABC,text,source_reported,Across exchanger groups
+PU-006,Preem Table 2,E45 effective area per shell,730,m2,source_reported,Published summary
+PU-007,Preem Table 2,E5AB effective area per shell,405,m2,source_reported,Published summary
+PU-008,Preem Table 2,E50ABC effective area per shell,260,m2,source_reported,Published summary
+PU-009,Preem E45 analysis,Tube count per shell,about_1500,tubes,source_reported,Four tube-side passes
+PU-010,Preem E45 time period A,Start date,2015-08-09,date,source_reported,Period A
+PU-011,Preem E45 time period A,End date,2015-09-03,date,source_reported,Period A
+PU-012,Preem E45 time period B,Start date,2015-09-25,date,source_reported,Period B
+PU-013,Preem E45 time period B,End date,2015-10-07,date,source_reported,Period B
+PU-014,Preem E45 uncertainty,Pressure-drop measurement uncertainty,10,percent,source_reported,Assumed uncertainty in calculation
+PU-015,Preem E45 roughness sensitivity,Surface roughness scenarios,43_and_200,micrometres,source_reported,Unknown roughness bracketed by two values
+PU-016,Preem method,Deposit conductivity calculation,lambda_f_equals_delta_over_Rf,formula,source_reported,Derived from thickness and fouling resistance
+PU-017,US case,Monitoring duration,3,years,source_reported,Single exchanger downstream desalter
+PU-018,US cleaning event A,Event date,2006-03-17_to_2006-03-22,date_range,source_reported,Hydro blasting
+PU-019,US cleaning event B,Event date,2006-07-22_to_2006-08-09,date_range,source_reported,Gas oil wash
+PU-020,US cleaning event C,Event date,2007-03-25_to_2007-04-05,date_range,source_reported,Gas oil wash
+PU-021,US cleaning event D,Event date,2008-01-08_to_2008-01-17,date_range,source_reported,Gas oil wash
+PU-022,US cleaning event E,Event date,2008-10-28_to_2009-01-02,date_range,source_reported,Hydro blasting; plant shutdown at end of 2008
+PU-023,US case,Unrecorded bypass actions,present,status,source_reported,Some bypass actions not recorded and excluded from calculations
+PU-024,Data availability,Raw Historian rows,not_publicly_obtained,status,repository_assessment,Published figures and summaries only
+PU-025,Data availability,Raw sample cadence and tag dictionary,not_disclosed,status,repository_assessment,Do not infer from plotted time axes
