@@ -3,7 +3,7 @@
 **Review date:** 17 December 2026  
 **Zenodo version record:** https://zenodo.org/records/18142145  
 **Version DOI:** https://doi.org/10.5281/zenodo.18142145  
-**Concept DOI:** https://doi.org/10.5281/zenodo.11200978  
+**Concept DOI:** https://doi.org/10.5281/zenodo.11200961  
 **Version:** v11, published 3 January 2026.  
 **Associated peer-reviewed article:** Ma, S.; Meng, J.; Lei, T.; Tian, K.; Liang, X.; Jing, L.; El-Houjeiri, H.; Liang, D.; Chen, P.; Guan, D. (2026). “The decarbonization pathways and mitigation cost of global oil refineries.” *Nature Chemical Engineering*, 3, 298–310. DOI https://doi.org/10.1038/s44286-026-00394-z. Published 15 May 2026.  
 **License shown for the data version:** CC BY 4.0 (verify the exact license field in the acquired Zenodo metadata manifest).
@@ -18,14 +18,14 @@ The study evaluates four energy-efficiency improvement measures: distillation ef
 
 ## 2. Version lineage and repository policy
 
-The repository already contains Zenodo record 14059681, version v3 (2024), under the same concept DOI 10.5281/zenodo.11200978. This v11 record is a later release published in January 2026 and is the version associated with the final 2026 peer-reviewed paper.
+The repository also contains Zenodo record 14059681, shown as v3 and published in November 2024, but its concept DOI is 10.5281/zenodo.11200978. Record 18142145 has a different concept DOI, 10.5281/zenodo.11200961, and is paired with the separate model-code record 18142127 under that same concept DOI. Therefore these are related deposits with similar titles/authors, not a single DOI version chain. Record 18142145 is the v11 data release reported in the Zenodo record listing and is associated with the final 2026 peer-reviewed paper.
 
-**Do not overwrite v3.** Preserve both versions separately:
-- v3: `raw/14059681/` — historical version for reproducibility and comparison.
-- v11: `raw/18142145/` — current data release.
-- Model code: separate Zenodo record 18142127, archived independently.
+**Do not merge or overwrite either deposit.** Preserve the distinct records separately:
+- Record 14059681 (v3, concept DOI 10.5281/zenodo.11200978): `raw/14059681/` — 2024 related deposit.
+- Record 18142145 (v11, concept DOI 10.5281/zenodo.11200961): `raw/18142145/` — 2026 data release associated with the final article.
+- Record 18142127 (concept DOI 10.5281/zenodo.11200961): `raw/18142127/` — associated model-code archive.
 
-Version comparison must identify added uncertainty CSVs and any changed workbook values, not simply compare filenames.
+A file-level comparison between 14059681 and 18142145 is still useful, but it must be described as a comparison of related deposits, not a version-to-version diff within one concept DOI.
 
 ## 3. v11 files and intended content
 
