@@ -57,3 +57,18 @@ The full publisher article was re-read, including the process-data, model-develo
 
 ### Final disposition
 The repository's 16-row evidence register passes structural/provenance checks, but this is **source-evidence QA only**. No row-level historian QA, independent energy-balance reconciliation, model rerun, temporal validation or emissions recalculation has been performed because the underlying data and full preprocessing package are unavailable.
+
+## Expanded methodology and published-metric audit (2026-12-17)
+
+A separate detailed review is stored in [METHODOLOGY-REVIEW-2026-12-17.md](METHODOLOGY-REVIEW-2026-12-17.md), with arithmetic checks in [model-metric-reconciliation.csv](model-metric-reconciliation.csv).
+
+New findings:
+- Table 9 XGB-cold bins imply 98.48% within ±0.3 K, while the narrative states 95.1%; unresolved 3.38 percentage-point difference.
+- Table 10 XGB-hot bins imply 89.90% within ±1 K, while the narrative states 83.6%; unresolved 6.30 percentage-point difference. The displayed bins contain 4,834 rather than 5,000 residuals.
+- Table 8 LSTM-hot displayed bins contain 4,875 observations (97.72%); 114 residuals are not represented. Its displayed bins nevertheless imply 90.86% within ±1 K, consistent with the narrative 90.9%.
+- Table 4 gives LSTM history length 2–25, while the methodology text gives 2–24. The selected model uses 12.
+- The publication does not fully specify time-aware validation folds, preprocessing window direction, or crude-assay-to-historian alignment. These are open reproduction risks, not proven leakage.
+- The model-derived fouling resistance is not an independent measured label; the six-channel schema has no pressure-drop channel, so hydraulic fouling cannot be independently validated.
+- Feedstock/operating-condition confounding, the assumed C_min relation, and assumed furnace/fuel inputs for CO2/economic estimates remain explicit limitations.
+
+These are publication-level arithmetic/method diagnostics only. No raw historian rows were acquired, no model was rerun, and no source value was changed.
