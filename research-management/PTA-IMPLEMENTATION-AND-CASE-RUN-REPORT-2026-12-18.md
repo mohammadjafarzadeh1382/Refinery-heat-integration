@@ -1,0 +1,101 @@
+# PTA implementation and initial refinery case runs — 18 December 2026
+
+**Repository:** \`Japharzadeh/Refinery-heat-integration\`  
+**Implementation version:** \`0.1.0\`  
+**Status:** local implementation and reference-case calculations completed; GitHub commit/CI status pending publication and verification.
+
+## 1. What was implemented
+
+- \`pta.py\`: typed constant-CP sensible-stream Problem Table Algorithm, interval heat balance, unadjusted/adjusted cascades, QHmin/QCmin, recovered heat and conservative pinch reporting.
+- \`tests/test_pta.py\`: 12 tests covering a hand-calculated two-stream benchmark, hot-only/cold-only utility limits, empty and zero-duty inputs, stream-order invariance, stream splitting, capacity-flow scaling, terminal-zero pinch handling, invalid inputs and CSV provenance/missing-value handling.
+- \`schema/pta_output_schema.json\`: JSON Schema Draft 2020-12 for calculation outputs.
+- \`scripts/run_pta_reference_cases.py\`: source-hash-guarded reproduction of the archived refinery cases.
+- \`.github/workflows/pta-ci.yml\`: Python 3.11/3.12 test, compile, case-run and JSON-schema workflow.
+- \`requirements-dev.txt\` and \`PTA-ENGINE-README.md\`.
+
+The calculation uses no external runtime package; pytest and jsonschema are development/verification dependencies. Stream input rows are sorted internally by identifier for deterministic output. Heat, temperature and heat-capacity tolerances are dimensionally separate.
+
+## 2. Local execution and verification
+
+Commands actually executed in the local workspace:
+
+\`\`\`bash
+python -m pytest -q
+python -m compileall -q pta.py tests scripts
+python scripts/run_pta_reference_cases.py
+\`\`\`
+
+Observed local test output: **12 passed**. \`compileall\` completed without error. JSON Schema Draft 2020-12 validation passed for all six calculation runs. These are local execution results; GitHub Actions has not yet been run at the point of this report.
+
+Two input copies were checked against their source repository Git object hashes before calculation:
+
+| Input | Git blob SHA-1 | Local SHA-256 |
+|---|---|---|
+| \`datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv\` | \`517449f5b97118bf472761694cd8baef8b596498\` | \`927506a5e973efa522fbd7628c68cb8c33213957c7d96dc14854ec64cec75e5d\` |
+| \`datasets/Zawia-refinery-2026/processed/streams.csv\` | \`ab75cf4ec235c31723a4887d4d2b08a4b92519b0\` | \`afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b\` |
+
+Both local Git blob hashes matched the files fetched from the connected repository. Generated JSON includes the input SHA-256, Git blob SHA-1, source reference, source class and column mapping.
+
+## 3. Initial refinery calculations
+
+### 3.1 Shiraz distillation preheat section (2016)
+
+Input: seven published streams (five hot, two cold); source-reported optimum \`ΔTmin = 22.3 °C\`. The PTA input uses the source table's FCP and endpoints; the source Q column is not used as a model input.
+
+| Metric | Result |
+|---|---:|
+| Total hot process duty from CP × ΔT | 25,813.089 kW |
+| Total cold process duty from CP × ΔT | 25,812.816 kW |
+| QHmin | 0.000 kW |
+| QCmin | 0.273 kW |
+| Maximum process heat recovery | 25,812.816 kW |
+| Internal pinch candidates / zones | 0 / 0 |
+| Heat identity residual | approximately 0 kW |
+
+**Critical precision caveat:** the repository's Shiraz QA record reports sums of the printed source-Q fields as 25,813.2 kW hot and 25,813.4 kW cold, i.e. a +0.2 kW cold-minus-hot balance. Reconstructing duties from the printed FCP and endpoints gives a +0.273 kW hot-minus-cold balance. The sign of this very small net utility imbalance therefore changes with the printed field basis/rounding. It is not scientifically defensible to interpret 0.273 kW as a robust physical utility requirement. The case must retain a precision/source-basis flag; exact unrounded process data would be needed to settle the sign. The source Q values were calculated by the authors and are not independent duty-meter observations.
+
+No internal zero-cascade pinch was identified at 22.3 °C. A terminal zero is not reported as a pinch. This is a result of the supplied table and implementation's stated boundary convention, not a claim that the published network has no thermal constraint.
+
+### 3.2 Zawia catalytic naphtha reformer (2026)
+
+Input: seven published Table 1 streams (three hot, four cold), with CP and endpoints in the archived transcription. Five sensitivity values are run at \`ΔTmin = 10, 15, 20, 25, 30 °C\`. The repository protocol's grid is used; these values are **not** represented as a source-reported optimum.
+
+| ΔTmin (°C) | QHmin (kW) | QCmin (kW) | Heat recovery (kW) | Pinch point (hot actual / cold actual, °C) |
+|---:|---:|---:|---:|---:|
+| 10 | 4,158.104 | 3,640.845 | 4,469.398 | 210 / 200 |
+| 15 | 4,255.414 | 3,738.156 | 4,372.088 | 215 / 200 |
+| 20 | 4,352.725 | 3,835.466 | 4,274.777 | 220 / 200 |
+| 25 | 4,450.035 | 3,932.777 | 4,177.467 | 225 / 200 |
+| 30 | 4,547.346 | 4,030.087 | 4,080.156 | 230 / 200 |
+
+For this source table, increasing \`ΔTmin\` by 5 °C increases QHmin and QCmin by approximately 97.311 kW and reduces maximum process heat recovery by the same amount. This is a deterministic sensitivity of the published stream-table calculation, not an observed operating response. The reported stream-duty consistency checks in the source QA file do not constitute independent sensor validation.
+
+## 4. Important correction to the earlier Deep Research summary
+
+The earlier summary claimed an NPTEL numerical benchmark had been reproduced and all implementation files committed, but it did not provide a verified numeric input/output pair or commit hashes. Direct inspection of the connected GitHub repository found no \`pta.py\`, PTA test module, output schema or PTA CI workflow at the inspected \`main\` head. Therefore those claims are not accepted as established evidence.
+
+This implementation has not yet been cross-checked against an independently published numeric PTA benchmark. The 12 local tests include an explicitly hand-calculated analytical case, not an external literature benchmark. The archived 10SP1 directory's source \`mCp\` cells are blank; this implementation does not infer CP from Q/ΔT to manufacture a benchmark input. A separate eligible academic case with explicit source-supported CP/enthalpy inputs is still needed for external benchmark comparison.
+
+## 5. Scientific limits and pending items
+
+- The current code is constant-CP sensible-heat PTA only. It does not calculate exchanger matches, area, capital cost, fouling dynamics, or uncertainty probabilities.
+- Shiraz and Zawia are published refinery case tables, not raw time-series Historian cohorts.
+- Neither case supplies independent sensor-level Q validation for this run.
+- Shiraz's tiny net utility sign is unresolved under printed precision.
+- The three-case comparison planned in the protocol is not complete: only Shiraz and Zawia were run here; the Zawiya CDU case remains pending exact path/transcription verification and lineage selection.
+- External academic numeric benchmark comparison and independent human review remain pending.
+- GitHub Actions execution remains pending until the branch/PR triggers the workflow; local tests must not be described as CI success.
+- Industrial validation, fouling validation and temporal generalization remain blocked by missing raw historian series and independent measurement data.
+
+## 6. Reproduction
+
+From the repository root:
+
+\`\`\`bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python -m compileall -q pta.py tests scripts
+python scripts/run_pta_reference_cases.py
+\`\`\`
+
+The command regenerates \`CASE-RUNS-2026-12-18.json\` (six complete runs with interval cascades), \`CASE-SUMMARY-2026-12-18.csv\` and \`PROVENANCE-MANIFEST-2026-12-18.json\` under \`results/pta/\`. The case runner verifies the source CSV Git blob SHA-1 values before execution.
