@@ -854,4 +854,4 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 ### وضعیت نهایی این مرحله
 - مستندات metadata/provenance تکمیل‌تر شده‌اند؛ ادغام ردیفی جهانی انجام نشده و نباید انجام شود تا زمانی که گیت‌های فیزیکی، زمانی، واحدی، asset، target و licence پاس شوند.
 - گام بعد: ساخت adapterهای مجزا برای هر منبع قابل دسترس و واجد صلاحیت؛ شروع با sourceهای دارای فایل خام واقعی و تعریف متغیر/واحد روشن. آزمایشگاه، cement-rig، dynamic process، refinery context و refinery streams در cohortهای جدا باقی می‌مانند.
-- CI نهایی قرارداد canonical پس از آخرین commitهای مستندات باید جداگانه بررسی و فقط در صورت conclusion=success بسته اعلام شود.
+- CI نهایی قرارداد canonical در run `50075442783` با conclusion=success تکمیل شد؛ هر چهار گام قرارداد، shard، پوشش نمونه‌برداری و موازنه انرژی موفق شدند. پس از ثبت پیوندهای این نتیجه در اسناد QA، یک اجرای تأییدی دیگر نیز در صف/در حال اجراست و باید وضعیت آن جداگانه بررسی شود.
