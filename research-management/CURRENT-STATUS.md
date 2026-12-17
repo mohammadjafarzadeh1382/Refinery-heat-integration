@@ -1190,3 +1190,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - New US-case discrepancy: event E is dated 2008-10-28 to 2009-01-02, but Figure 6's x-axis is described as ending around 2008-11-06 and the text notes a shutdown at end-2008. The date remains source-literal; post-clean recovery cannot be assumed from the plotted series.
 - Derived Rf, deposit thickness and conductivity in Preem/US are calculated/inferred; the paper states deposit samples were not analyzed. The 2020 model study and the Preem monitoring study are not interchangeable evidence.
 - No raw Historian data were acquired, no source values corrected, and no new independent dataset was created.
+
+### CI وضعیت cross-publication audit
+
+- Workflowهای Preem/US و Master Register اجرا شدند اما jobها با runner_id=0، runner_name خالی و steps خالی خاتمه یافتند.
+- Runها: 50118280805 (Preem/US evidence QA) و 50118280709 (master register). این‌ها تخصیص‌نیافتن Runner هستند؛ هیچ validator step اجرا نشده و CI موفق اعلام نمی‌شود.
