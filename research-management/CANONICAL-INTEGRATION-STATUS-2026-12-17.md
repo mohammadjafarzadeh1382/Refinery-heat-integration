@@ -20,3 +20,16 @@ All six fouling source families in the matrix remain ineligible for one common f
 3. Add per-source adapters only for datasets with accessible row-level files and compatible physical definitions.
 4. Design separate cohorts for measured refinery time series, laboratory experiments, published steady-state case studies and synthetic process data.
 5. Perform chronological and held-out-exchanger/site validation only after cohort eligibility is established.
+
+
+## Staging documentation and validation snapshot — 2026-12-17
+
+The source-cell staging directory now has a user-facing README, detailed extraction/methodology and limitation report, and a nine-field staging data dictionary. The main repository README and master dataset register link and identify this output as `REPO-WIDE-SOURCE-CELL-STAGING-2026-12-17`.
+
+The inventory reports 88 sheets/tables across six configured classes (185,516 source-table data rows; 1,950 summed columns). These are inventory counts, not unique process observations. The long-form staging layer has 16,705,742 source-cell records in 17 manifest-listed gzip shards. Workbook extraction is bounded: 84 sheets profiled, 21 incomplete and at least 201,579 nonempty cells omitted. The 42 MB legacy combined gzip artifact is not manifest-backed and remains non-authoritative.
+
+The separate 223-row stream arithmetic screen remains 207 pass, 10 review, 2 fail and 4 not-testable. A pass is not independent plant validation.
+
+IndustryForge record 23158813 archive audit run 50074973482 completed successfully: 30 checksum checks, 23 Parquet files, 4,488 facility-master rows and 117 refinery-sector/route rows across 24 countries. The embedded documentation build mismatch and Concawe rights limitation are recorded in the dataset QA report. No plant identity/coordinates are exported in the country-level refinery aggregate summary.
+
+**Integration decision unchanged:** metadata/provenance integration only. No universal row-level merge or direct model-training approval is granted to the mixed staging table.
