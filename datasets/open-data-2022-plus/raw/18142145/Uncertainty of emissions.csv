@@ -1,0 +1,1063 @@
+Refinery,Conifguration Type,Total Carbon emission (kg/bbl),sd of Total Carbon emission (kg/bbl),sd of Electricity (kg/bbl),sd of Furnace and boilers (kg/bbl),sd of Hydrogen production (kg/bbl),sdof FCC (kg/bbl)
+Paraguana,Deep coking (FCC),49.81,11.11,0.85,3.1,4.72,2.44
+Ulsan,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Ruwais,Deep coking (FCC&GO-HC),64.73,12.44,1.12,2.54,7.5,1.28
+Yeosu,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Jamnagar II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Onsan,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Jamnagar I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Daesan I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Port Arthur II,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Jurong Island I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Texas City III,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Garyville,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Baytown,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Ras Tanura,Deep cracking (FCC),86.16,19.11,0.6,2.37,13.89,2.25
+Mailiao,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Baton Rouge,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Mina Al-Ahmadi,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Pulau Bukom I,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Omsk,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Whiting,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Jubail II,Deep coking (FCC),55.65,11.81,0.8,2.71,5.76,2.54
+Paulinia,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Lake Charles I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Bandar Abbas II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Pernis,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Vadinar,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Kirishi,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Yanbu III,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Rabigh,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Dalin,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Yanbu II,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Abadan I,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Port Arthur I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Rotterdam II,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Incheon,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Isfahan,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Pine Bend,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Kremenchuk,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+Corpus Christi III,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Beaumont,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Carson,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Skikda I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Pascagoula,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Millennium Mine,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Mildred Lake,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Cilacap,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Bandar Abbas I,Deep coking (GO-HC),75.14,16.19,1.63,3.1,10.64,0.82
+Ryazan,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Nizhny,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+St. Charles,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Deer Park,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Antwerp I,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Curacao,Deep cracking (FCC),77.13,17.25,0.85,2.98,11.31,2.11
+Wood River,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Corpus Christi II,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Salina Cruz,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Plock,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Catlettsburg,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Rheinland,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Volgograd,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Saint John,Deep cracking (FCC),99.23,22.05,1.15,2.77,15.92,2.21
+Tula I,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Kochi,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Nizhnekamsk II,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Antwerp II,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Jubail I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Mangaluru,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Yaroslavl,Deep cracking (GO-HC),105.98,17.34,1.24,2.95,13.15,0
+Pengerang I,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Sarroch,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Panipat,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Paradip,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Baiji,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Houston II,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Karlsruhe,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Minatitlan,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Melili,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Mozyr,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Rayong II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Sao Francisco do Conde,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Rayong III,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Jurong Island II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+El Segundo,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Koyali,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Cadereyta,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Sriracha I,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Mina Abdullah,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Negishi,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Pembroke,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Sitra,Deep cracking (FCC),86.16,19.11,0.6,2.37,13.89,2.25
+Gelsenkirchen,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Sweeny,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Perm,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Fawley,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Balikpapan,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Texas City I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Bayway,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Richmond,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Moscow I,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Yokkaichi II,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Houston I,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Scotford II,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Robinson,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Gonfreville l'Orcher,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+San Jose dos Campos,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Gibraltar-San Roque,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Cherry Point,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Yanbu I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Horizon,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Arak,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Belle Chasse,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Barrancabaermeja-Santander,Deep cracking (FCC+GO-HC),84.51,15.83,0.84,2.77,11.17,1.05
+Westlake,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Salamanca,Deep cracking (FCC+GO-HC),84.51,15.83,0.84,2.77,11.17,1.05
+Tehran,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Mumbai II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Tuapse,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Port Jerome,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Rio de Janeiro II,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Izmir,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Port Arthur III,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Joliet,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Aruba,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Kawasaki,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Levis,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Turkmenbashi,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Schwedt,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Norco,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Mitteldeutschland Leuna Spergau,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Izmit,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Bhatinda,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Mongstad,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+La Rabida,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Humber,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Bilbao,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Cartagena,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Lysekil,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Sines,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Ras Lanuf,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Donges,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Novopolotsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Aliaga,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Ponca City,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Jebel Ali,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Gdansk,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Manali,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Grangemouth,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Lavera,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Basra I,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Port Harcourt I,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Araucaria,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Voburg-Ingolstadt-Neustadt,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Porvoo,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Angarsk I,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Mazeikiai,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+Sao Jose,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Salavat,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Mohammedia,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Sannazzaro de Burgondi,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Trainer,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Tao-Yuan,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+McKee,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Milazzo,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Nghi Son,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+St. Croix,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Sohar I,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Petropiar,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Kashima,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Haifa,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Burgas,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Stanlow,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+Puerto La Cruz,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Memphis,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Schwechat,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Rotterdam I,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Strathcona,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Ufaneftekhim,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Augusta,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Petrocedeno,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Chiba II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Delaware City,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Chalmette,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+La Plata,Deep coking (FCC),49.81,11.11,0.85,3.1,4.72,2.44
+Daesan II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Corinth,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Mizushima II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Limay,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Durban II,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Antipinsky,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Abadan II,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Lemont,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Madero,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Chiba I,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Melaka II,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Pointe-a-Pierre,Deep cracking (FCC),77.13,17.25,0.85,2.98,11.31,2.11
+Lima Ohio,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Map Ta Phut,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Tarragona I,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Syzran,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Cubutao,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Toledo II,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Benicia,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Dumai,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Paulsboro I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Nizhnekamsk I,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Sriracha II,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Corpus Christi I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Komsomolsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Visakhapatnam,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Szazhalombatta,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Laffan I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Pulau Muara Besar,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Mathura,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Mostorod I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Toledo I,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Aden,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Aichi,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Novokuibyshevsk,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Martinez II,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Betim,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Port Dickson II,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Bina,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Torrance,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Kwinana,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Haldia I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Achinsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Mumbai I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Puertollano,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Hokkaido,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Cartagena Bolivar,Deep coking (FCC),49.81,11.11,0.85,3.1,4.72,2.44
+Abu Dhabi II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Borger,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Novo-Ufa,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Aspropyrgos,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Kapolei,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Vlissingen,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Laffan II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Sendai,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Sodegaura,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Edmonton I,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Saratov,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Kuibyshev,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+Mizushima I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Daura,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+El Palito,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Detroit,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Wilmington I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Imabari,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Umm Said,Medium (FCC),35.29,7.8,0.4,2.28,3.83,1.3
+Lake Charles III,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Montreal II,Deep cracking (FCC),99.23,22.05,1.15,2.77,15.92,2.21
+Puget Sound,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Petromonagas,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Oita,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Meraux,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Wilmington III,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Sakai I,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+El Dorado I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Fos-sur-Mer,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Banias,Deep cracking (FCC),86.16,19.11,0.6,2.37,13.89,2.25
+Ufimsky,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+Coffeyville,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+San Martino di Trecate,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Petroanzoategui,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+El Paso,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+El Suez I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Dung Quat,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Come by Chance,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Riyadh,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Regina,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Recife,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Chiba III,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Wakayama,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Warri I,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Marsden Point,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Gothenburg III,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Balongan,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Tulsa III,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Ukhta,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Kertih,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Bratislava,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Skikda II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Shymkent,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Seidi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Pavlodar,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Mouza Kund II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Bangchak,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+San Francisco,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Canton,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Yamaguchi,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+La Coruna,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Durban I,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Baku I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Barauni,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Azzawiya,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Afipsky,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Geelong,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Navodari,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Orsk,Deep cracking (GO-HC),105.98,17.34,1.24,2.95,13.15,0
+Marifu,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Ust-Luga,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Sarnia I,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Anacortes,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Musi,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Lima,Medium (FCC),32.94,6.99,0.4,2.21,3.16,1.22
+El Mex,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Slagen,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Bio Bio,Deep coking (FCC),49.81,11.11,0.85,3.1,4.72,2.44
+Mina Al Fahal,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Alexandria,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Homs I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Nanticoke,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Porto,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Fergana,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Esmeraldas I,Medium (FCC),32.94,6.99,0.4,2.21,3.16,1.22
+Kaduna I,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Ashdod,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Atyrau,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Ingolstadt,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Cape Town,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Tabriz,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+McPherson,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+Litvinov,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Pasadena,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Castellon,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Lindsey,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Feyzin,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Sasolburg,Deep cracking (FCC),85.62,19.52,0.61,2.51,14.35,2.05
+Lytton,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Kalundborg,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Kirikkale,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Elefsina,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Lujan de Cuyo,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Ferndale,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Aconcagua,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Taranto,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Saint Paul Park,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Grandpuits,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Khabarovsk I,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Novoshakhtinsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Tuban I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Erbil II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Galena Park,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Zarqa,Deep cracking (FCC),86.16,19.11,0.6,2.37,13.89,2.25
+Khartoum,Deep coking (FCC&GO-HC),63.46,12.56,1.14,2.52,7.74,1.16
+Hamburg,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Artesia,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Three Rivers,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Sakai II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Melaka I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Mahmood Kot,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Erbil I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Buenos Aires,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Commerce City,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Lingen,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Pancevo,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Campana,Deep coking (FCC),49.81,11.11,0.85,3.1,4.72,2.44
+Scotford I,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Sinclair,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Mostorod II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Saraland,Medium (GO-HC),50.13,10.53,0.51,2.61,7.41,0
+Rijeka,Deep cracking (FCC),85.69,18.85,0.97,2.53,13.27,2.07
+Slavyansk ,Medium (GO-HC),43.94,9.11,0.5,2.38,6.23,0
+Assiut I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Jurong Island III,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Ploiesti II,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Ardmore,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Rotterdam IV,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Thessaloniki,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Rotterdam III,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Port Dickson I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Arzew,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Altona,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Yokkaichi I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Abu Dhabi I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Ancona,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Sarnia II,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Heide,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Livorno,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Port Allen,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Gothenburg I,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Amreya,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Abidjan I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Fujairah I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Lloydminster II,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+El Dorado II,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Sturgeon I,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Hamriyah,Medium (FCC),35.29,7.8,0.4,2.28,3.83,1.3
+Corunna,Deep cracking (FCC),99.23,22.05,1.15,2.77,15.92,2.21
+Burghausen,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Whitegate,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Tyler,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Wynnewood,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Fredericia,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Krotz Springs,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Big Spring,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Tuscaloosa,Deep coking (GO-HC),83.1,17.44,1.65,3.02,11.98,0.8
+Fujairah II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Mandan,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Onesti,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Pulau Bukom II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Warren,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Keihin,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Kralupy,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Kenai,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+El Suez II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Cressier,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Yaya,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Alty-Arik,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Luanda,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Cienfuegos,Medium (GO-HC),40.7,8.23,0.52,2.34,5.38,0
+Karachi IV,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Salt Lake City I,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Laurel,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Krasnodar,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Numaligarh,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Sofia,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Ilsky,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Shreveport,Medium (GO-HC),50.13,10.53,0.51,2.61,7.41,0
+Bosanski Brod,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Billings I,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Billings II,Deep coking (FCC&GO-HC),70.1,13.55,1.11,2.56,8.62,1.26
+Valdez,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Long Lake,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Naantali,Mediumn (FCC&GO-HC),38.24,7.84,0.41,2.29,4.54,0.59
+Harburg,Medium (FCC),34.29,7.48,0.35,2.27,3.66,1.19
+Algiers,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Capuava,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Limbe,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Shiraz,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Salt Lake City II,Deep coking (FCC),59,12.41,0.77,2.51,6.59,2.54
+North Burnaby,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Ploiesti I,Deep coking (FCC),52.71,10.94,0.75,2.36,5.47,2.36
+Kirkuk I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Attock,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+San Lorenzo,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Bukhara,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Komi I,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Corpus Christi VI,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Corpus Christi V,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+La Teja,Mediumn (FCC&GO-HC),36.06,7.22,0.45,2.24,3.92,0.6
+Sungai Pakning,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Superior,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Novi Sad,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Lavan,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Bongaigaon,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Manaus,Medium (FCC),32.94,6.99,0.4,2.21,3.16,1.22
+Tema I,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Libertad,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Woods Cross I,Deep cracking (FCC),99.23,22.05,1.15,2.77,15.92,2.21
+Sao Mateus do Sul,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Karachi I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Tacoma,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Sungri,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Cochabamba,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Bazian,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Djibouti,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Guamare,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Busalla,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Sapugaskanda I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Havana,Medium (FCC),32.94,6.99,0.4,2.21,3.16,1.22
+Kingston,Medium (GO-HC),40.7,8.23,0.52,2.34,5.38,0
+Mouza Kund I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Tanta,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Channelview II,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Bizerte,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Haina,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+North Salt Lake,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Napa Napa,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Mari El,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Mount Vernon,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Bahia Blanca,Medium (FCC),32.94,6.99,0.4,2.21,3.16,1.22
+Nynashamn,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Chittagong I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Nassiriya I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Samara,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Sininya Baiji,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Kemaman,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Santiago I,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Najaf,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Lloydminster I,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Tarragona II,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Samawah I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Amara,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Great Falls,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Ponghwa,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Batman,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Houston III,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Vicksburg,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Nizhnevartovsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Bakersfield II,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Komi II,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Krutogoski,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Campo Duran,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Evansville,Mediumn (FCC&GO-HC),43.26,9.03,0.44,2.55,5.41,0.63
+Bakersfield III,Medium (GO-HC),50.13,10.53,0.51,2.61,7.41,0
+Plaza Huincul,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Puerto Limon,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Thanbayakan I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Antwerp IV,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Port Gentil I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Santa Cruz I,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Dakar,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Newell,Medium (GO-HC),50.13,10.53,0.51,2.61,7.41,0
+Ndola I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Moose Jaw,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+North Pole II,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Hassi Messaoud II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Kermanshah I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+San Antonio,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Dukan,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Shebelinka,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Mbini,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Zinder,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+N'Djamena,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Tomsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Diwaniya I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Guwahati,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Cuesta del Plomo-Managua,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Ballshi,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Pointe Noire I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Shushufindi,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Thanlyin I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Tobruk,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Kochenevsky,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Newcastle,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Eastham,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Angarsk II,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Karachaganak,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Ipiranga,Medium (FCC),32.94,6.99,0.4,2.21,3.16,1.22
+Kara Balta,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kuparuk,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Haditha,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Gregorio,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Bonao,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Neuhof,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Fort de France,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Woods Cross II,Medium (GO-HC),50.13,10.53,0.51,2.61,7.41,0
+Conchan,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Tout Lui Faut,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Rio De Janeiro I,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Nixon,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Malongo,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Qayarah I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Cotton Valley,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Adrar,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Digboi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Sandersville,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Harwich,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Karachi II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Khanaqin,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Loreto,Medium (GO-HC),40.7,8.23,0.52,2.34,5.38,0
+Seria,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Prince George,Medium (FCC),38.61,8.53,0.37,2.52,4.36,1.28
+Gothenburg II,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Bradford,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Kiyanly,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kasak,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Santa Maria,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Brega,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+El Obeid,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Kasim,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dzhalal-Abad,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Fier,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Princeton,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Marib,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Sarir,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+South Gate,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Vega,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Volkhov,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Shahroud,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Elkhovsky,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Wadi Feiran,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Salzbergen,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Lomas de Zamora,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Prudhoe Bay,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Fortaleza,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Tokmok,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Khorramshahr,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Smackover,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Sharjah,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Villa Elisa,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Trzebinia,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Kogalym,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Cat Lai,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Tema II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Strezhevoy ,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Wilmington IV,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Tawke,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Ogbele,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Chauk I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Aras I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+San Roque,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Dock Sud,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Krasnoleninsk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Ba Ria,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kargopol,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Chernigov,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+La Libertad,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Atmore,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Eagle Springs,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Karachi VII,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Muftiah,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Petrosakh,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+La Pampa,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Rashidpur II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Cepu,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Rashidpur I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Hairatan I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Matkopi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Pucallpa,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Evanston,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Hassi Messaoud I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Herat,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Santa Cruz III,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Karachi III,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Hairatan II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Sucre,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Kandyagash,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Cabaiguan,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Can Tho II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Narsingdi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Apiay,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Mongla,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kant,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Chittagong II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Can Tho I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Orito,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Tatipaka,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+EI Milagro,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Kondinsky,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Uray,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Tursunzoda I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Santa Cruz II,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Shiviyacu,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Yartsevo,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Jedlicze,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Tibu,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Rudaki,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Konibodom II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Minsunisk,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Eromanga,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kemin,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Alexandrovsky ,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Oryol,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Chittagong III,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kardymovo,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Novy Urengoy,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Tyulgan,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Shakhty,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Gukogo,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Comrat,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Karatau,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kolguyev Island,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Zhanaozen,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Baldzhuvan ,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dushanbe,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Muzarabani,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Gwadar II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Hambantota III,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Soto la Marina,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Obotebe,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Egbokor ,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Kerrobert,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Ndokwa II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Okwagbe,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Ceyhan I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Coega,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Nador,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Darwin,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Mostorod III,Deep coking (FCC&GO-HC),63.46,12.56,1.14,2.52,7.74,1.16
+Brownsville,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Rusafa,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Thanbayakan II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Pervomayka,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Pengerang II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Sipitang I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Chittagong IV,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Malabo,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Abuator,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Akwa Ibom III,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Dawei II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Basra III,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Damerjog,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Alberta,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Maan,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Bacabeira,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Barra dos Coqueiros,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Santana,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Sao Mateus,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Sao Joao da Barra,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Bahia,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Espirito Santo,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Maranhao III,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Mato Grosso do Sul,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Sergipe,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+La Cangrejera,Deep cracking (FCC+GO-HC),84.51,15.83,0.84,2.77,11.17,1.05
+Yangon,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Batam,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Forcados,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Ohaji,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Balochistan,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Dos Bocas,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Edmonton II,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Karachi VIII,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Uintah,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Khyber-Pakhtunkhwa II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Aqaba,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Atasu,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Balasore,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Trenton I,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Lahore,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Ibigwe,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Koko I,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Kulevi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Assiut II,Deep coking (FCC&GO-HC),63.46,12.56,1.14,2.52,7.74,1.16
+Sitakunda,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Hambantota I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Pagak,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Tanjung Bin,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Algabas,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+El Alamein,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Richards Bay,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Suez II,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Ndola II,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Salalah,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Ordabasy,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Puerto Berrio,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Esmeraldas II,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Kakinada I,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Jask I,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Kermit,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Port Sudan II,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Okpai,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Thanlyin II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Khabarovsk II,Deep coking (FCC&GO-HC),62.12,11.86,1.14,2.44,7.07,1.21
+Berbera,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Fujairah V,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Kogo,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Poldakhtar,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Otakikpo,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Onose,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Rivers,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Aras II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Java Island,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Imo,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Pointe Noire II,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Porto do Pecem,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Bandar Abbas III,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Ika,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Ogini,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Okpoama,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Peretorugbene,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Umukwata,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Uzere,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Monrovia,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Bandar Abbas IV,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Karak,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Convent II,Deep cracking (FCC+GO-HC),110.58,20.89,1.2,2.91,15.69,1.1
+Tema III,Mediumn (FCC&GO-HC),38.4,8.31,0.43,2.36,4.94,0.58
+Nassiriya III,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Smederovo,Deep cracking (FCC+GO-HC),95.22,17.8,1.03,2.66,13.08,1.03
+Kissy,Medium (GO-HC),44.77,9.71,0.5,2.45,6.77,0
+Batken ,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Duqm III,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Uturogu,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Maferinya,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Arys,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Jask II,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Otuasega,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Mashi,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Kohat,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Khyber-Pakhtunkhwa I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Karachi VI,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Manila,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Mouza Kund III,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Nagapattinam II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Kamsar,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Palu,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Ipokia,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Samawah II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Paluch,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+East Grand Bahama,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Kahramanmaras,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kwale,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Ologbo,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Awash,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Suez I,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Pumpuni,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Qayarah II,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Cabinda,Medium (FCC),33.94,7.88,0.38,2.33,3.98,1.18
+Linden,Hydroskimming,22.45,5.99,0.3,3.3,2.39,0
+Port Qasim I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Eghudu,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Anbar,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Diwaniya II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Eket,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Kirkuk II,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Allahabad,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Maranhao II,Deep cracking (FCC+GO-HC),84.51,15.83,0.84,2.77,11.17,1.05
+Ibeno I,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Basra II,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Haldia III,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Namibe,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Tanjung Api Api,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Tomaro Island,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Davis,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Raigad,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Dubose Flats,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Baku II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Kermanshah II,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Sohar Bitumen,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Tuban II,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Laos,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Supsa,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Yenagoa,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Selayar,Deep cracking (GO-HC),104.54,16.91,1.36,2.95,12.59,0
+Soukhna,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Hambantota II,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Duqm II,Deep coking (FCC&GO-HC),64.73,12.44,1.12,2.54,7.5,1.28
+Payra,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Trincomalee,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Thiangrial,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Hassi Messaoud III,Deep cracking (GO-HC),108.18,18.43,1.01,2.99,14.44,0
+Danghara,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Siraf,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Port Harcourt II,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Fujairah III,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Amur,Deep coking (GO-HC),73.11,15.24,1.67,2.78,10.05,0.75
+Bentiu,Hydroskimming,22.55,7.22,0.2,4.02,3,0
+Altanshiree,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kibaale,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Cacua-Sao Goncalo do Amarante,Deep coking (FCC&GO-HC),57.78,12.02,1.18,2.9,6.73,1.22
+Maysan,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Jizan,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Tiaret,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Lobito,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Heartland,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Kribi,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Kitimat,Hydroskimming,26.55,7.77,0.24,4.24,3.29,0
+Lagos I,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Betano,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Karachi V,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Duqm I,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Qeshm,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Al-Zour,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Mazandaran,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Soyo,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Barmer,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Biskra,Deep cracking (FCC+GO-HC),96.24,18.54,0.73,2.65,14.15,1.02
+Paramo,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Wilhelmshaven,Hydroskimming,23,6.76,0.2,3.8,2.76,0
+Nassiriya II,Deep cracking (FCC+GO-HC),94.67,17.7,0.71,2.65,13.22,1.12
+Karbala,Mediumn (FCC&GO-HC),38.9,8.13,0.44,2.29,4.75,0.64
+Kirkuk III,Deep cracking (FCC),86.16,19.11,0.6,2.37,13.89,2.25
+Khalifa,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Bandar Jask,Hydroskimming,22.79,6.64,0.22,3.53,2.89,0
+Maoming,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Zhenhai,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Huizhou I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Jinling,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Dalian I,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Dayushan Island,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Dalian III,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Liaoyang,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Shanghai I,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Tianjin I,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Qilu,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Fujian,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Yangzi,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Guangzhou,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Kunming,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Gaoqiao,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Qingdao,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Quanzhou,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Dongming,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Changling,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Luoyang,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Fushun,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Yanshan,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Lanzhou,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Qinzhou,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Dalian II,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Dushanzi,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Chengdu,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Shijiazhuang,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Jiujiang,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Huabei,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Jilin,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Hainan,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Anqing,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Wuhan,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Daxie,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Yanan,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Changyi,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Jinzhou,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Jinxi,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Hongrun,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Huaxing,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Daqing I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Daqing II,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Jingmen,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Baota Zhuhai,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Panjin I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Karamay,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Baling,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Lihuayi,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Kelida,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Zhangzhou,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dagang I,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Kenli,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Qingyuan,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Urumqi,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Yulin,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Ningdong,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Tahe,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dongying I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Zhenghe,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Beihai II,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Zhanjiang I,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Harbin,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Ningxia,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Liaohe,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Hohhot,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Chang Qing,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Jinan ,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Yongping,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Huizhou II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Anbang (Penglai),Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Dongfang Hualong,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+China Offshore Bitumen,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Jingbo,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Hi-TECH,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Haiyou,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Dongying II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Cangzhou I,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Hengyuan,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Hongyuan,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Qirun,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Binhua,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Xinhai,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Huanghua,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Befar Binyang,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Qingyang,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Yatong,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Hi-Tech Ruilin,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Taizhou I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Gaofu,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Yumen,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Hualian,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Bluestar Daqing,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Jincheng,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Dongfang,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Shengshi,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Xinying Asphalt,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Nanliang,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Qingjiang,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Xinquan,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Huifeng,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Taizhou Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Qinghai,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Taizhou CNOOC,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Tianyi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Xian,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Daqing III,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Pengxi,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Ruifeng,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dongying CNOOC,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Tianhong,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Golmud,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Shtar,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Haihua,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Panlong,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Jinhai Hongye,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Anbang,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Shouguanglianmeng,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Bluestar Tianjin,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Xingneng Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Huaxiang,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Lanxing II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Zhongyuan,Mediumn (FCC&GO-HC),39.05,7.76,0.43,2.34,4.37,0.62
+Huahong,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Qihua,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Xinyue,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Yongxin,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Huayou,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Nong'an,Medium (GO-HC),43.99,8.92,0.51,2.42,5.99,0
+Dongyou Asphalt,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Beifang Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Wantong,Medium (GO-HC),43.99,8.92,0.51,2.42,5.99,0
+Zhanjiang II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Futeng Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Huayu Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Guangyuanfa Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Shenyang Paraffin,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Qinhuangdao Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Shenyang,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Qinhuangdao Yuandong,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Nanyang,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Jiasheng Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dongguan Yelian,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Haishengda,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dagang II,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Xinye,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Yingchang Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Lingzhou,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Luzhou Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Cangzhou II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Huarun Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Daqing Lianyi,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Xingda Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Shuangyi,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Songyuan,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Jinan Changcheng,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Mudanjiang,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Jingfa Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Haiwan,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Jinao (Sihai),Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Beili,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Shengkai,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Yuanfeng Asphalt,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Huarong,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Yangzhou,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Jinzhou Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Lanxing I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Lianfu,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Liaozhong,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Liaotong,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Panjin PetroChemical,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Huayou Paraffin,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Beizhen Deying,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dandong,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Dawa,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Huikaifeng,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Shengkai Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dongying Dongming,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dongfang Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Taipinghe Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Kangda,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Dongwang Asphalt,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Hejian,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Mingyuan,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Yulong,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Lianyungang I,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Caofeidian IV,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Caofeidian V,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Caofeidian III,Deep cracking (FCC),86.62,18.66,1.16,2.54,12.79,2.18
+Gulei,Deep cracking (FCC+GO-HC),94.98,17.86,1.45,2.66,12.67,1.08
+Panjin II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Wusheng,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Yuhuang,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Chengda,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Zhoushan,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Yanbian,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Hongye,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Baota Petrochemical,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Donghe,Medium (FCC),35.8,7.49,0.38,2.34,3.52,1.25
+Xinqiyuan,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Lianyungang II,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24
+Jieyang,Deep coking (FCC),54.67,10.97,0.79,2.43,5.27,2.47
+Tianjin II,Hydroskimming,23.9,6.72,0.23,3.83,2.66,0
+Zhanjiang III,Deep coking (FCC&GO-HC),62.78,11.71,1.1,2.46,6.91,1.24

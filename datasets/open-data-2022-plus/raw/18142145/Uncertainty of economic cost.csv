@@ -1,0 +1,501 @@
+year,min,max,Median,Technology,Unit
+2021,137.44,137.44,137.44,biocrude oil,US2020/bbl
+2022,110.3,162.91,134.18,biocrude oil,US2020/bbl
+2023,98.89,173.08,130.35,biocrude oil,US2020/bbl
+2024,91.2,178.62,127.22,biocrude oil,US2020/bbl
+2025,84.21,184.46,124.22,biocrude oil,US2020/bbl
+2026,78.85,186.94,121.38,biocrude oil,US2020/bbl
+2027,73.65,191.2,118.12,biocrude oil,US2020/bbl
+2028,69.37,192.88,115.73,biocrude oil,US2020/bbl
+2029,65.42,195.47,111.82,biocrude oil,US2020/bbl
+2030,61.37,198.92,110.01,biocrude oil,US2020/bbl
+2031,57.95,198.95,106.75,biocrude oil,US2020/bbl
+2032,54.99,200.2,104.12,biocrude oil,US2020/bbl
+2033,52.14,202.35,101.33,biocrude oil,US2020/bbl
+2034,49.1,203.46,99.43,biocrude oil,US2020/bbl
+2035,46.85,204.25,96.86,biocrude oil,US2020/bbl
+2036,44.39,204.12,93.88,biocrude oil,US2020/bbl
+2037,42.04,204.53,92.29,biocrude oil,US2020/bbl
+2038,39.95,204.6,89.95,biocrude oil,US2020/bbl
+2039,37.93,205.15,87.91,biocrude oil,US2020/bbl
+2040,36.17,203.7,85.85,biocrude oil,US2020/bbl
+2041,34.75,204.83,83.63,biocrude oil,US2020/bbl
+2042,33.12,203.09,81.37,biocrude oil,US2020/bbl
+2043,31.41,201.24,79.97,biocrude oil,US2020/bbl
+2044,29.88,200.84,77.59,biocrude oil,US2020/bbl
+2045,28.58,200.97,75.36,biocrude oil,US2020/bbl
+2046,27.36,197.72,73.3,biocrude oil,US2020/bbl
+2047,26.19,198.87,71.2,biocrude oil,US2020/bbl
+2048,24.88,195.5,69.26,biocrude oil,US2020/bbl
+2049,23.94,196.51,67.53,biocrude oil,US2020/bbl
+2050,22.86,193.37,66.07,biocrude oil,US2020/bbl
+2051,21.88,192.5,64.57,biocrude oil,US2020/bbl
+2052,20.86,191.22,63.04,biocrude oil,US2020/bbl
+2053,20.03,189.46,61.31,biocrude oil,US2020/bbl
+2054,19.26,189.35,60.19,biocrude oil,US2020/bbl
+2055,18.07,186.57,58.33,biocrude oil,US2020/bbl
+2056,17.2,185.56,56.87,biocrude oil,US2020/bbl
+2057,16.61,181.33,55.64,biocrude oil,US2020/bbl
+2058,16.08,179.34,54.01,biocrude oil,US2020/bbl
+2059,15.31,179.22,52.87,biocrude oil,US2020/bbl
+2060,14.9,176.76,51.98,biocrude oil,US2020/bbl
+2061,14.15,176.74,50.6,biocrude oil,US2020/bbl
+2062,13.58,174.02,49.18,biocrude oil,US2020/bbl
+2063,13.05,172.39,47.62,biocrude oil,US2020/bbl
+2064,12.56,170.28,46.63,biocrude oil,US2020/bbl
+2065,12.04,168.4,45.82,biocrude oil,US2020/bbl
+2066,11.66,169.08,45.21,biocrude oil,US2020/bbl
+2067,11.31,166.32,44.08,biocrude oil,US2020/bbl
+2068,10.85,164.8,42.7,biocrude oil,US2020/bbl
+2069,10.38,162.31,41.55,biocrude oil,US2020/bbl
+2070,9.97,160.11,40.64,biocrude oil,US2020/bbl
+2021,0.03,0.19,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2022,0.03,0.2,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2023,0.03,0.22,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2024,0.02,0.24,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2025,0.02,0.26,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2026,0.02,0.27,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2027,0.02,0.28,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2028,0.02,0.3,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2029,0.02,0.32,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2030,0.02,0.34,0.08,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2031,0.02,0.37,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2032,0.01,0.38,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2033,0.01,0.39,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2034,0.01,0.42,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2035,0.01,0.43,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2036,0.01,0.46,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2037,0.01,0.47,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2038,0.01,0.48,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2039,0.01,0.5,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2040,0.01,0.52,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2041,0.01,0.53,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2042,0.01,0.57,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2043,0.01,0.6,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2044,0.01,0.64,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2045,0.01,0.67,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2046,0.01,0.7,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2047,0.01,0.73,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2048,0.01,0.75,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2049,0.01,0.77,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2050,0.01,0.8,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2051,0.01,0.83,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2052,0.01,0.84,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2053,0.01,0.83,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2054,0.01,0.91,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2055,0.01,0.92,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2056,0.01,0.96,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2057,0.01,0.97,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2058,0.01,1,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2059,0,1.02,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2060,0,1.06,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2061,0,1.05,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2062,0,1.1,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2063,0,1.13,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2064,0,1.18,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2065,0,1.19,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2066,0,1.24,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2067,0,1.25,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2068,0,1.34,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2069,0,1.38,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2070,0,1.41,0.07,post-combutsion CCS at furnaces and boilers,US2020/kg CO2
+2021,0.06,0.17,0.11,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2022,0.06,0.17,0.11,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2023,0.05,0.16,0.11,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2024,0.05,0.16,0.1,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2025,0.05,0.15,0.1,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2026,0.05,0.15,0.1,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2027,0.05,0.14,0.09,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2028,0.05,0.14,0.09,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2029,0.05,0.13,0.09,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2030,0.04,0.13,0.09,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2031,0.04,0.12,0.08,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2032,0.04,0.12,0.08,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2033,0.04,0.12,0.08,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2034,0.04,0.11,0.08,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2035,0.04,0.11,0.07,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2036,0.04,0.11,0.07,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2037,0.04,0.1,0.07,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2038,0.03,0.1,0.07,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2039,0.03,0.1,0.06,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2040,0.03,0.09,0.06,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2041,0.03,0.09,0.06,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2042,0.03,0.09,0.06,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2043,0.03,0.09,0.06,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2044,0.03,0.08,0.06,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2045,0.03,0.08,0.05,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2046,0.03,0.08,0.05,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2047,0.03,0.08,0.05,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2048,0.02,0.07,0.05,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2049,0.02,0.07,0.05,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2050,0.02,0.07,0.05,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2051,0.02,0.07,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2052,0.02,0.06,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2053,0.02,0.06,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2054,0.02,0.06,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2055,0.02,0.06,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2056,0.02,0.06,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2057,0.02,0.06,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2058,0.02,0.05,0.04,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2059,0.02,0.05,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2060,0.02,0.05,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2061,0.02,0.05,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2062,0.02,0.05,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2063,0.02,0.05,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2064,0.02,0.04,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2065,0.01,0.04,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2066,0.01,0.04,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2067,0.01,0.04,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2068,0.01,0.04,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2069,0.01,0.04,0.03,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2070,0.01,0.04,0.02,oxy-combustion CCS at furnaces and boilers,US2020/kg CO2
+2021,0.07,0.21,0.12,post-combutsion CCS at FCC,US2020/kg CO2
+2022,0.05,0.26,0.12,post-combutsion CCS at FCC,US2020/kg CO2
+2023,0.05,0.3,0.12,post-combutsion CCS at FCC,US2020/kg CO2
+2024,0.04,0.34,0.11,post-combutsion CCS at FCC,US2020/kg CO2
+2025,0.03,0.39,0.11,post-combutsion CCS at FCC,US2020/kg CO2
+2026,0.03,0.42,0.11,post-combutsion CCS at FCC,US2020/kg CO2
+2027,0.03,0.46,0.11,post-combutsion CCS at FCC,US2020/kg CO2
+2028,0.02,0.5,0.11,post-combutsion CCS at FCC,US2020/kg CO2
+2029,0.02,0.54,0.11,post-combutsion CCS at FCC,US2020/kg CO2
+2030,0.02,0.57,0.1,post-combutsion CCS at FCC,US2020/kg CO2
+2031,0.02,0.61,0.1,post-combutsion CCS at FCC,US2020/kg CO2
+2032,0.02,0.63,0.1,post-combutsion CCS at FCC,US2020/kg CO2
+2033,0.01,0.66,0.1,post-combutsion CCS at FCC,US2020/kg CO2
+2034,0.01,0.72,0.09,post-combutsion CCS at FCC,US2020/kg CO2
+2035,0.01,0.75,0.09,post-combutsion CCS at FCC,US2020/kg CO2
+2036,0.01,0.78,0.09,post-combutsion CCS at FCC,US2020/kg CO2
+2037,0.01,0.79,0.09,post-combutsion CCS at FCC,US2020/kg CO2
+2038,0.01,0.87,0.09,post-combutsion CCS at FCC,US2020/kg CO2
+2039,0.01,0.9,0.09,post-combutsion CCS at FCC,US2020/kg CO2
+2040,0.01,0.92,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2041,0.01,0.93,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2042,0.01,0.96,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2043,0.01,1,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2044,0.01,1.06,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2045,0.01,1.06,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2046,0,1.08,0.08,post-combutsion CCS at FCC,US2020/kg CO2
+2047,0,1.13,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2048,0,1.19,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2049,0,1.26,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2050,0,1.35,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2051,0,1.32,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2052,0,1.34,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2053,0,1.37,0.07,post-combutsion CCS at FCC,US2020/kg CO2
+2054,0,1.5,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2055,0,1.55,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2056,0,1.58,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2057,0,1.62,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2058,0,1.62,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2059,0,1.65,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2060,0,1.69,0.06,post-combutsion CCS at FCC,US2020/kg CO2
+2061,0,1.77,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2062,0,1.81,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2063,0,1.87,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2064,0,1.81,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2065,0,1.9,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2066,0,1.88,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2067,0,1.99,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2068,0,1.99,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2069,0,2.03,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2070,0,2.04,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2021,0.04,0.11,0.08,oxy-combutsion CCS at FCC,US2020/kg CO2
+2022,0.04,0.11,0.07,oxy-combutsion CCS at FCC,US2020/kg CO2
+2023,0.04,0.1,0.07,oxy-combutsion CCS at FCC,US2020/kg CO2
+2024,0.03,0.1,0.07,oxy-combutsion CCS at FCC,US2020/kg CO2
+2025,0.03,0.1,0.06,oxy-combutsion CCS at FCC,US2020/kg CO2
+2026,0.03,0.09,0.06,oxy-combutsion CCS at FCC,US2020/kg CO2
+2027,0.03,0.09,0.06,oxy-combutsion CCS at FCC,US2020/kg CO2
+2028,0.03,0.09,0.06,oxy-combutsion CCS at FCC,US2020/kg CO2
+2029,0.03,0.08,0.06,oxy-combutsion CCS at FCC,US2020/kg CO2
+2030,0.03,0.08,0.05,oxy-combutsion CCS at FCC,US2020/kg CO2
+2031,0.03,0.08,0.05,oxy-combutsion CCS at FCC,US2020/kg CO2
+2032,0.02,0.07,0.05,oxy-combutsion CCS at FCC,US2020/kg CO2
+2033,0.02,0.07,0.05,oxy-combutsion CCS at FCC,US2020/kg CO2
+2034,0.02,0.07,0.05,oxy-combutsion CCS at FCC,US2020/kg CO2
+2035,0.02,0.06,0.04,oxy-combutsion CCS at FCC,US2020/kg CO2
+2036,0.02,0.06,0.04,oxy-combutsion CCS at FCC,US2020/kg CO2
+2037,0.02,0.06,0.04,oxy-combutsion CCS at FCC,US2020/kg CO2
+2038,0.02,0.06,0.04,oxy-combutsion CCS at FCC,US2020/kg CO2
+2039,0.02,0.06,0.04,oxy-combutsion CCS at FCC,US2020/kg CO2
+2040,0.02,0.05,0.04,oxy-combutsion CCS at FCC,US2020/kg CO2
+2041,0.02,0.05,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2042,0.02,0.05,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2043,0.02,0.05,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2044,0.02,0.05,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2045,0.01,0.04,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2046,0.01,0.04,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2047,0.01,0.04,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2048,0.01,0.04,0.03,oxy-combutsion CCS at FCC,US2020/kg CO2
+2049,0.01,0.04,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2050,0.01,0.04,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2051,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2052,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2053,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2054,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2055,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2056,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2057,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2058,0.01,0.03,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2059,0.01,0.02,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2060,0.01,0.02,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2061,0.01,0.02,0.02,oxy-combutsion CCS at FCC,US2020/kg CO2
+2062,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2063,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2064,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2065,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2066,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2067,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2068,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2069,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2070,0.01,0.02,0.01,oxy-combutsion CCS at FCC,US2020/kg CO2
+2021,0.01,0.23,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2022,0.01,0.26,0.05,post-combutsion CCS at FCC,US2020/kg CO2
+2023,0.01,0.29,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2024,0.01,0.32,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2025,0,0.35,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2026,0,0.38,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2027,0,0.42,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2028,0,0.46,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2029,0,0.49,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2030,0,0.51,0.04,post-combutsion CCS at FCC,US2020/kg CO2
+2031,0,0.55,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2032,0,0.58,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2033,0,0.6,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2034,0,0.64,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2035,0,0.63,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2036,0,0.68,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2037,0,0.7,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2038,0,0.73,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2039,0,0.76,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2040,0,0.79,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2041,0,0.84,0.03,post-combutsion CCS at FCC,US2020/kg CO2
+2042,0,0.86,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2043,0,0.9,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2044,0,0.98,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2045,0,1.03,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2046,0,1.07,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2047,0,1.05,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2048,0,1.06,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2049,0,1.06,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2050,0,1.1,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2051,0,1.18,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2052,0,1.18,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2053,0,1.24,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2054,0,1.33,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2055,0,1.39,0.02,post-combutsion CCS at FCC,US2020/kg CO2
+2056,0,1.44,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2057,0,1.45,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2058,0,1.46,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2059,0,1.49,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2060,0,1.57,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2061,0,1.51,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2062,0,1.51,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2063,0,1.56,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2064,0,1.59,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2065,0,1.64,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2066,0,1.67,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2067,0,1.67,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2068,0,1.7,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2069,0,1.71,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2070,0,1.7,0.01,post-combutsion CCS at FCC,US2020/kg CO2
+2021,1.13 ,5.55 ,2.43,biomass gasification,US2020/kg H2
+2022,0.79 ,7.66 ,2.35,biomass gasification,US2020/kg H2
+2023,0.62 ,9.98 ,2.34,biomass gasification,US2020/kg H2
+2024,0.49 ,11.89 ,2.34,biomass gasification,US2020/kg H2
+2025,0.40 ,13.92 ,2.3,biomass gasification,US2020/kg H2
+2026,0.32 ,16.21 ,2.3,biomass gasification,US2020/kg H2
+2027,0.27 ,18.62 ,2.27,biomass gasification,US2020/kg H2
+2028,0.24 ,21.51 ,2.24,biomass gasification,US2020/kg H2
+2029,0.21 ,24.51 ,2.24,biomass gasification,US2020/kg H2
+2030,0.17 ,29.18 ,2.2,biomass gasification,US2020/kg H2
+2031,0.15 ,32.19 ,2.02,biomass gasification,US2020/kg H2
+2032,0.13 ,35.72 ,2,biomass gasification,US2020/kg H2
+2033,0.12 ,38.46 ,2.06,biomass gasification,US2020/kg H2
+2034,0.10 ,41.42 ,2.01,biomass gasification,US2020/kg H2
+2035,0.09 ,44.22 ,1.99,biomass gasification,US2020/kg H2
+2036,0.08 ,48.87 ,1.99,biomass gasification,US2020/kg H2
+2037,0.08 ,53.12 ,2,biomass gasification,US2020/kg H2
+2038,0.07 ,60.56 ,1.94,biomass gasification,US2020/kg H2
+2039,0.06 ,66.19 ,1.88,biomass gasification,US2020/kg H2
+2040,0.05 ,69.90 ,1.83,biomass gasification,US2020/kg H2
+2041,0.05 ,77.20 ,1.83,biomass gasification,US2020/kg H2
+2042,0.04 ,84.91 ,1.89,biomass gasification,US2020/kg H2
+2043,0.04 ,93.01 ,1.87,biomass gasification,US2020/kg H2
+2044,0.04 ,93.91 ,1.79,biomass gasification,US2020/kg H2
+2045,0.03 ,108.44 ,1.84,biomass gasification,US2020/kg H2
+2046,0.03 ,114.91 ,1.8,biomass gasification,US2020/kg H2
+2047,0.03 ,123.89 ,1.76,biomass gasification,US2020/kg H2
+2048,0.03 ,131.66 ,1.75,biomass gasification,US2020/kg H2
+2049,0.02 ,133.66 ,1.8,biomass gasification,US2020/kg H2
+2050,0.02 ,137.79 ,1.74,biomass gasification,US2020/kg H2
+2051,0.02 ,158.30 ,1.81,biomass gasification,US2020/kg H2
+2052,0.02 ,156.95 ,1.62,biomass gasification,US2020/kg H2
+2053,0.02 ,164.90 ,1.56,biomass gasification,US2020/kg H2
+2054,0.01 ,182.56 ,1.54,biomass gasification,US2020/kg H2
+2055,0.01 ,185.00 ,1.51,biomass gasification,US2020/kg H2
+2056,0.01 ,190.59 ,1.5,biomass gasification,US2020/kg H2
+2057,0.01 ,213.28 ,1.54,biomass gasification,US2020/kg H2
+2058,0.01 ,209.73 ,1.48,biomass gasification,US2020/kg H2
+2059,0.01 ,222.94 ,1.45,biomass gasification,US2020/kg H2
+2060,0.01 ,243.75 ,1.36,biomass gasification,US2020/kg H2
+2061,0.01 ,272.88 ,1.28,biomass gasification,US2020/kg H2
+2062,0.01 ,272.96 ,1.32,biomass gasification,US2020/kg H2
+2063,0.01 ,295.66 ,1.31,biomass gasification,US2020/kg H2
+2064,0.01 ,308.49 ,1.39,biomass gasification,US2020/kg H2
+2065,0.01 ,338.07 ,1.3,biomass gasification,US2020/kg H2
+2066,0.01 ,356.25 ,1.29,biomass gasification,US2020/kg H2
+2067,0.01 ,382.52 ,1.26,biomass gasification,US2020/kg H2
+2068,0.01 ,367.78 ,1.16,biomass gasification,US2020/kg H2
+2069,0.00 ,412.42 ,1.21,biomass gasification,US2020/kg H2
+2070,0.00 ,412.53 ,1.22,biomass gasification,US2020/kg H2
+2021,1.88,4.49,2.89,SPV,US2020/kg H2
+2022,1.66,4.88,2.85,SPV,US2020/kg H2
+2023,1.5,5.15,2.77,SPV,US2020/kg H2
+2024,1.37,5.45,2.74,SPV,US2020/kg H2
+2025,1.23,5.74,2.67,SPV,US2020/kg H2
+2026,1.13,5.9,2.62,SPV,US2020/kg H2
+2027,1.04,6.18,2.55,SPV,US2020/kg H2
+2028,0.98,6.42,2.49,SPV,US2020/kg H2
+2029,0.91,6.58,2.45,SPV,US2020/kg H2
+2030,0.85,6.73,2.39,SPV,US2020/kg H2
+2031,0.8,6.82,2.36,SPV,US2020/kg H2
+2032,0.75,6.93,2.29,SPV,US2020/kg H2
+2033,0.7,7.01,2.21,SPV,US2020/kg H2
+2034,0.66,7.07,2.17,SPV,US2020/kg H2
+2035,0.62,7.33,2.14,SPV,US2020/kg H2
+2036,0.58,7.37,2.1,SPV,US2020/kg H2
+2037,0.54,7.69,2.04,SPV,US2020/kg H2
+2038,0.5,7.69,1.99,SPV,US2020/kg H2
+2039,0.48,7.78,1.95,SPV,US2020/kg H2
+2040,0.45,7.83,1.92,SPV,US2020/kg H2
+2041,0.43,8.02,1.89,SPV,US2020/kg H2
+2042,0.4,8.1,1.84,SPV,US2020/kg H2
+2043,0.38,8.25,1.8,SPV,US2020/kg H2
+2044,0.36,8.34,1.75,SPV,US2020/kg H2
+2045,0.34,8.37,1.71,SPV,US2020/kg H2
+2046,0.32,8.38,1.66,SPV,US2020/kg H2
+2047,0.31,8.33,1.65,SPV,US2020/kg H2
+2048,0.29,8.58,1.61,SPV,US2020/kg H2
+2049,0.28,8.57,1.57,SPV,US2020/kg H2
+2050,0.27,8.58,1.55,SPV,US2020/kg H2
+2051,0.25,8.57,1.51,SPV,US2020/kg H2
+2052,0.24,8.78,1.5,SPV,US2020/kg H2
+2053,0.23,8.79,1.47,SPV,US2020/kg H2
+2054,0.22,8.88,1.45,SPV,US2020/kg H2
+2055,0.21,8.7,1.41,SPV,US2020/kg H2
+2056,0.2,8.97,1.37,SPV,US2020/kg H2
+2057,0.19,8.81,1.33,SPV,US2020/kg H2
+2058,0.18,9.04,1.29,SPV,US2020/kg H2
+2059,0.17,8.76,1.26,SPV,US2020/kg H2
+2060,0.16,8.9,1.25,SPV,US2020/kg H2
+2061,0.16,8.79,1.19,SPV,US2020/kg H2
+2062,0.15,8.84,1.18,SPV,US2020/kg H2
+2063,0.14,8.87,1.17,SPV,US2020/kg H2
+2064,0.13,8.95,1.14,SPV,US2020/kg H2
+2065,0.13,9.09,1.12,SPV,US2020/kg H2
+2066,0.12,9.04,1.07,SPV,US2020/kg H2
+2067,0.12,9.17,1.04,SPV,US2020/kg H2
+2068,0.11,9.02,1.03,SPV,US2020/kg H2
+2069,0.11,8.99,1.01,SPV,US2020/kg H2
+2070,0.11,9.02,0.97,SPV,US2020/kg H2
+2021,1.23,3.11,1.96,SMR,US2020/kg H2
+2022,0.99,3.71,1.94,SMR,US2020/kg H2
+2023,0.84,4.29,1.91,SMR,US2020/kg H2
+2024,0.74,4.75,1.86,SMR,US2020/kg H2
+2025,0.65,5.22,1.85,SMR,US2020/kg H2
+2026,0.59,5.82,1.84,SMR,US2020/kg H2
+2027,0.53,6.15,1.81,SMR,US2020/kg H2
+2028,0.48,6.48,1.76,SMR,US2020/kg H2
+2029,0.44,6.82,1.75,SMR,US2020/kg H2
+2030,0.4,7.22,1.73,SMR,US2020/kg H2
+2031,0.36,7.83,1.7,SMR,US2020/kg H2
+2032,0.33,8.14,1.66,SMR,US2020/kg H2
+2033,0.31,8.53,1.65,SMR,US2020/kg H2
+2034,0.29,8.96,1.63,SMR,US2020/kg H2
+2035,0.26,9.26,1.59,SMR,US2020/kg H2
+2036,0.24,9.47,1.53,SMR,US2020/kg H2
+2037,0.22,9.81,1.5,SMR,US2020/kg H2
+2038,0.21,10.02,1.47,SMR,US2020/kg H2
+2039,0.19,10.36,1.44,SMR,US2020/kg H2
+2040,0.18,10.76,1.41,SMR,US2020/kg H2
+2041,0.17,11.15,1.39,SMR,US2020/kg H2
+2042,0.16,11.46,1.36,SMR,US2020/kg H2
+2043,0.15,11.92,1.33,SMR,US2020/kg H2
+2044,0.14,12.67,1.32,SMR,US2020/kg H2
+2045,0.13,13.06,1.3,SMR,US2020/kg H2
+2046,0.12,13.07,1.27,SMR,US2020/kg H2
+2047,0.11,13.34,1.27,SMR,US2020/kg H2
+2048,0.11,13.81,1.24,SMR,US2020/kg H2
+2049,0.1,13.97,1.21,SMR,US2020/kg H2
+2050,0.1,14.16,1.18,SMR,US2020/kg H2
+2051,0.09,14.34,1.17,SMR,US2020/kg H2
+2052,0.09,14.51,1.15,SMR,US2020/kg H2
+2053,0.08,14.72,1.13,SMR,US2020/kg H2
+2054,0.08,15.43,1.1,SMR,US2020/kg H2
+2055,0.07,15.83,1.07,SMR,US2020/kg H2
+2056,0.07,16.4,1.06,SMR,US2020/kg H2
+2057,0.06,16.63,1.04,SMR,US2020/kg H2
+2058,0.06,17.12,1.03,SMR,US2020/kg H2
+2059,0.06,17.44,1,SMR,US2020/kg H2
+2060,0.05,17.95,0.99,SMR,US2020/kg H2
+2061,0.05,18.42,0.98,SMR,US2020/kg H2
+2062,0.05,17.96,0.97,SMR,US2020/kg H2
+2063,0.05,18.36,0.94,SMR,US2020/kg H2
+2064,0.04,18.62,0.92,SMR,US2020/kg H2
+2065,0.04,18.94,0.91,SMR,US2020/kg H2
+2066,0.04,19.04,0.88,SMR,US2020/kg H2
+2067,0.04,18.96,0.86,SMR,US2020/kg H2
+2068,0.04,19.03,0.85,SMR,US2020/kg H2
+2069,0.03,19.11,0.83,SMR,US2020/kg H2
+2070,0.03,19.63,0.83,SMR,US2020/kg H2
+2021,1.2,4.16,2.21,eSMR,US2020/kg H2
+2022,0.9,5.24,2.2,eSMR,US2020/kg H2
+2023,0.74,6.27,2.15,eSMR,US2020/kg H2
+2024,0.61,7.46,2.13,eSMR,US2020/kg H2
+2025,0.52,8.59,2.1,eSMR,US2020/kg H2
+2026,0.45,9.53,2.08,eSMR,US2020/kg H2
+2027,0.39,10.66,2.03,eSMR,US2020/kg H2
+2028,0.35,12.18,2.02,eSMR,US2020/kg H2
+2029,0.31,13.3,2.04,eSMR,US2020/kg H2
+2030,0.27,14.42,2.03,eSMR,US2020/kg H2
+2031,0.25,16.07,2.01,eSMR,US2020/kg H2
+2032,0.22,17.44,1.99,eSMR,US2020/kg H2
+2033,0.21,18.58,1.96,eSMR,US2020/kg H2
+2034,0.19,19.76,1.97,eSMR,US2020/kg H2
+2035,0.17,21.39,1.94,eSMR,US2020/kg H2
+2036,0.16,23,1.9,eSMR,US2020/kg H2
+2037,0.14,24.33,1.88,eSMR,US2020/kg H2
+2038,0.13,26.11,1.87,eSMR,US2020/kg H2
+2039,0.12,28.41,1.88,eSMR,US2020/kg H2
+2040,0.11,30.58,1.85,eSMR,US2020/kg H2
+2041,0.1,32.47,1.79,eSMR,US2020/kg H2
+2042,0.1,34.59,1.78,eSMR,US2020/kg H2
+2043,0.09,37,1.78,eSMR,US2020/kg H2
+2044,0.08,40.22,1.8,eSMR,US2020/kg H2
+2045,0.07,43.2,1.8,eSMR,US2020/kg H2
+2046,0.07,43.92,1.71,eSMR,US2020/kg H2
+2047,0.07,46.67,1.73,eSMR,US2020/kg H2
+2048,0.06,47.39,1.68,eSMR,US2020/kg H2
+2049,0.05,51.2,1.72,eSMR,US2020/kg H2
+2050,0.05,52.24,1.66,eSMR,US2020/kg H2
+2051,0.05,54.92,1.62,eSMR,US2020/kg H2
+2052,0.04,60.08,1.59,eSMR,US2020/kg H2
+2053,0.04,60.97,1.54,eSMR,US2020/kg H2
+2054,0.04,60.74,1.54,eSMR,US2020/kg H2
+2055,0.04,64.04,1.53,eSMR,US2020/kg H2
+2056,0.04,68.66,1.52,eSMR,US2020/kg H2
+2057,0.03,71.7,1.55,eSMR,US2020/kg H2
+2058,0.03,73.7,1.56,eSMR,US2020/kg H2
+2059,0.03,74.65,1.53,eSMR,US2020/kg H2
+2060,0.03,79.25,1.5,eSMR,US2020/kg H2
+2061,0.03,80.92,1.44,eSMR,US2020/kg H2
+2062,0.03,81.67,1.46,eSMR,US2020/kg H2
+2063,0.02,87.23,1.44,eSMR,US2020/kg H2
+2064,0.02,87.54,1.44,eSMR,US2020/kg H2
+2065,0.02,96.5,1.42,eSMR,US2020/kg H2
+2066,0.02,97.53,1.39,eSMR,US2020/kg H2
+2067,0.02,101.31,1.42,eSMR,US2020/kg H2
+2068,0.02,105.68,1.36,eSMR,US2020/kg H2
+2069,0.02,112.93,1.36,eSMR,US2020/kg H2
+2070,0.02,119.29,1.38,eSMR,US2020/kg H2
