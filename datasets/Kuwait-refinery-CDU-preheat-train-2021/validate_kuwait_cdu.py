@@ -144,7 +144,7 @@ def main():
         ("E3","Heat exchanger",1.81,"Part"),
         ("C1","Air cooler",3.24,"Part"),
         ("C2","Air cooler",21.27,"Part"),
-        ("E0","Heat exchanger",19.27,"part"),
+        ("E0","Heat exchanger",19.27,"Part"),
     ]
     if len(bottlenecks)!=6: raise AssertionError("Expected six Table 2 pinch-crossing bottleneck rows")
     for row, expected in zip(bottlenecks,expected_bottlenecks,strict=True):
