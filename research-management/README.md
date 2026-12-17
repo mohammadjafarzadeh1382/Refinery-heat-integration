@@ -71,3 +71,8 @@ Conflicts between records must be logged and reconciled, never silently overwrit
 - Directory inventory: inventory/REPOSITORY-DIRECTORY-INVENTORY-2026-12-17.csv
 - Machine-readable summary: inventory/REPOSITORY-INVENTORY-SUMMARY-2026-12-17.json
 - Validator: ../scripts/validate_repository_inventory.py
+## Dataset folder coverage scan — 2026-12-17
+
+- Report: ../datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md
+- CSV inventory: ../datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv
+- Coverage is presence-only and is not equivalent to scientific review completion.

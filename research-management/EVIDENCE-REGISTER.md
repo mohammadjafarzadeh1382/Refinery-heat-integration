@@ -134,3 +134,8 @@
 | EV-064 | lineage پالایشگاه الجزایر | literature/ALGIERS-REFINERY-FOULING-LINEAGE-AUDIT-2026-12-17.md؛ datasets/industrial-refinery-fouling/ALGIERS-REFINERY/ | پنج انتشار در سه cluster تجهیز/زمان؛ raw historian موجود نیست؛ flow/unit discrepancy باز است |
 | EV-065 | مرورهای نظام‌مند اخیر | literature/FRESH-SYSTEMATIC-REVIEW-CROSSWALK-2026-12-17.md | Ichsan et al. 2026: 43 مطالعه؛ Soomro et al. 2026: 51 مطالعه؛ دامنه‌ها متفاوت‌اند و countها جمع نمی‌شوند |
 | EV-066 | درخواست داده و clarification | requests/13_ALGIERS_E101_CBA_2019_DATA_AND_UNIT_CLARIFICATION.md؛ research-management/DATA-REQUEST-REGISTER.md | DRAFT / NOT SENT؛ هیچ ایمیل یا درخواست بیرونی ارسال نشد |
+## 13. پوشش مستندات پوشه‌های داده — 2026-12-17
+
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-067 | ممیزی پوشش مستندات 43 پوشه سطح اول datasets | datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md؛ datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv | 21 پوشه دارای دست‌کم یک فایل با نام QA/Review، 18 پوشه فقط README، 4 پوشه فاقد هر دو؛ presence-only و نه ارزیابی کیفیت علمی |

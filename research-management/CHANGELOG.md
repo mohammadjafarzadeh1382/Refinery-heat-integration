@@ -274,3 +274,10 @@
 - Added two 2026 systematic-review appraisals (43-study and 51-study reviews); their counts are not pooled or treated as unique datasets.
 - Added Algiers family to the master dataset register and a data/unit-clarification request draft. Request status remains DRAFT / NOT SENT.
 - Raw Algiers historian data were not acquired; no independent industrial validation is claimed.
+## 2026-12-17 — first-level dataset-directory documentation coverage
+
+- Scanned all 43 first-level directories under datasets/ at the recorded Git tree snapshot.
+- Created a 43-row machine-readable coverage matrix with tracked file/byte counts, data-like file formats, README presence and matching QA/review artifact paths.
+- Classified folders by artifact presence only: 21 with at least one QA/review-named file, 18 README-only, and 4 with neither.
+- Explicitly documented that containers, aliases and supporting stores are not equivalent to canonical datasets; artifact presence is not scientific completion.
+- No source data or existing folder content was modified.

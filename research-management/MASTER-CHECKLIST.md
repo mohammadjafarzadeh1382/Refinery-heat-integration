@@ -539,3 +539,8 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] LIT-01 بررسی انتقادی دو systematic review منتشرشده در 2026؛ scope/criteria/counts تفکیک شدند.
 - [ ] LIT-02 اجرای independent multi-database search و PRISMA deduplication برای review خود پروژه.
 - [ ] LIN-03 دریافت داده خام 2019 E101 CBA و پاسخ مکتوب نویسنده درباره units/flow ranges.
+## ماتریس پوشش مستندات پوشه‌های داده — 2026-12-17
+
+- [x] INV-04 ثبت تمام 43 پوشه سطح اول datasets در FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv و گزارش متناظر.
+- [ ] INV-05 بازبینی علمی موردبه‌مورد 18 پوشه README-only و 4 پوشه فاقد سند QA/مرور؛ طبقه‌بندی filename-based به‌تنهایی معیار DONE نیست.
+- [ ] INV-06 تفکیک container directories، canonical datasets، version aliases و supporting stores پیش از تکمیل master dataset register.
