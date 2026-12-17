@@ -95,3 +95,15 @@ The workbook and article both contain 175 test conditions (96 B0W35 and 79 B0W45
 - [Derived inlet/outlet deltas](validation/6405324/derived-deltas.csv)
 
 This is a supercritical-CO2 brazed-plate heat-exchanger benchmark (DHW, SH and combined modes), not refinery or fouling data.
+
+
+### Zenodo 6405324 — sCO2 tripartite gas cooler
+
+- [Source and scientific-scope review](validation/6405324/SOURCE-REVIEW.md)
+- [Data-quality report](validation/6405324/DATA-QUALITY-REPORT.md)
+- [Workbook profile](validation/6405324/WORKBOOK-PROFILE.md)
+- [Machine validation summary](validation/6405324/validation-summary.json)
+- [302-row source-sheet export](validation/6405324/Sheet1.csv)
+- [Derived pressure/temperature deltas](validation/6405324/derived-deltas.csv)
+
+The 302 steady-state points are grouped by HX1/HX2/HX3 and DHW/SH/DHW+SH mode. This is a supercritical-CO2 thermal-hydraulic benchmark, not refinery or fouling data.
