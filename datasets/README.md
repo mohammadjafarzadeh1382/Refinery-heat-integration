@@ -258,3 +258,9 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 
 - [Detailed methodology review](INA-MOL-Rijeka-2025/METHODOLOGY-REVIEW-2026-12-17.md) records the model split, clean-baseline assumption, derived-Rf dependency, missing hydraulic channel and feedstock-alignment limitations.
 - [Published metric reconciliation](INA-MOL-Rijeka-2025/model-metric-reconciliation.csv) flags internal differences between the article's frequency tables and narrative claims. These are source-level checks; raw historian and independent validation remain unavailable.
+
+## Cross-publication fouling lineage and source-boundary audit (2026-12-17)
+
+- [Rijeka / Preem / US lineage and deposit-ageing audit](../literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md) distinguishes three linked Rijeka publications from independent datasets, classifies the 2020 generic 22-shell case as modelled rather than measured, and documents the US event-E date versus Figure 6 axis boundary.
+- The 2017 HEFC and journal versions of the deposit-aging paper are one source family, not independent data.
+- The exact exchanger and row overlap among the three Rijeka papers remains unresolved; raw Historian data remain unavailable.
