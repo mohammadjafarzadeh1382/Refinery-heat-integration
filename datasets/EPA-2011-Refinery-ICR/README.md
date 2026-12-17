@@ -28,11 +28,11 @@ The immutable original files are stored under datasets/raw-public-binaries/EPA/ 
 The original Component 1 database is 59,506,688 bytes; SHA-256 3a0a542b630cab09691b6514e696439e38d476410848d552bbd0cb2542faa171.
 
 The three archived Component 2 ZIP packages are:
-- Revised non-CBI all-pollutant inventory.
-- HEM risk-model input files.
-- Refinery aerial-map package.
+- Revised non-CBI all-pollutant inventory (one embedded 597,458,944-byte ACCDB member).
+- HEM risk-model input files (104 XLS members).
+- Refinery aerial-map package (142 KMZ members and one XLSX).
 
-Each ZIP is preserved unchanged. The validator checks CRC, duplicate and unsafe member paths, encryption, per-member extension/size/CRC and SHA-256. The generated inventory is under datasets/EPA-2011-Refinery-ICR/validation/component2-zip-member-inventory.csv and component2-zip-profile.csv.
+Across the packages there are 248 file members, plus 9 directory entries, and 695,910,325 uncompressed file bytes. All member SHA-256 values are recorded; ZIP CRC passed, with no duplicate/unsafe paths, encrypted members or nested archives. The all-pollutant ACCDB has a temporary read-only schema inventory: one table, 350,743 rows, 66 fields, 13 indexes. No database row values were exported and the uncompressed binary is not committed. Inventory files are under datasets/EPA-2011-Refinery-ICR/validation/; the schema outputs are under component2-schema/generated/.
 
 ## Component 1 — facility and process-unit context
 
