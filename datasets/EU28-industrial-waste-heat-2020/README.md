@@ -54,3 +54,4 @@ Do not confuse all-temperature totals with the 15–200°C subset. Independently
 | Total | 1,620.189971 | 1,371.229556 | 1,123.252025 | 1,130.084683 |
 
 The updated validator independently sums both sets of columns from source records and compares the values with workbook formula caches and the public preview.
+\n\n## CI status\n\nThe dedicated workbook extraction and validation workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171. The final validator result is PASS.\n
