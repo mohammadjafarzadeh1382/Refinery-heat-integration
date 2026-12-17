@@ -38,7 +38,7 @@ The nine examples demonstrate that the public material contains useful feed-leve
 - Do not impute values from other refineries or derive Cp from HHV/density/API gravity.
 
 ## Remaining EPA acquisition work
-The EPA overview page lists the public non-CBI Component 1 and Component 2 binaries and Component 3/4 source material. Those binary downloads have not been successfully mirrored into this repository in this session. The table extract above is from the public PDF memorandum, not a claim that the official Access database or Excel workbook has been downloaded. Use the exact source register and official links in COMPONENT-REGISTER.md.
+The original public Component 1 non-CBI ACCDB, three Component 2 ZIP packages and eleven docket memorandum PDFs are archived unchanged under datasets/raw-public-binaries/EPA/. Their byte sizes, SHA-256 values and file integrity are checked by validate_epa_icr_archive.py. The Component 3 companion Excel workbook is still not mirrored; this table extract is from the public PDF memorandum, not a complete workbook extraction. Use COMPONENT-REGISTER.md and EPA-DOCKET-ITEM-CROSSWALK.csv for the current archive boundary.
 
 ## Citation
 Bouchard, A. (2012). Summary of Distillation Feed Composition Analysis. U.S. Environmental Protection Agency, EPA-HQ-OAR-2010-0682-0078, 30 March 2012.
