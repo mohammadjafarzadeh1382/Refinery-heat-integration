@@ -39,3 +39,18 @@ The refinery subset is a set of sector/process aggregates derived from anonymize
 Run: python datasets/EU28-industrial-waste-heat-2020/extract_workbook.py
 Validate: python datasets/EU28-industrial-waste-heat-2020/validate_eu28_workbook.py
 GitHub Actions: .github/workflows/inspect-eu28-workbook.yml
+
+
+## All-temperature versus filtered heat
+
+Do not confuse all-temperature totals with the 15–200°C subset. Independently summed values (PJ/a):
+
+| Sector | Process all-temp | Waste all-temp | Process 15–200°C | Waste 15–200°C |
+|---|---:|---:|---:|---:|
+| Paper | 356.470344 | 230.853240 | 356.470344 | 230.853240 |
+| Chemical | 386.359128 | 400.495464 | 354.612744 | 337.145112 |
+| Refinery | 668.426400 | 639.036072 | 219.069864 | 464.890905 |
+| Food and Beverage | 208.934099 | 100.844780 | 193.099073 | 97.195426 |
+| Total | 1,620.189971 | 1,371.229556 | 1,123.252025 | 1,130.084683 |
+
+The updated validator independently sums both sets of columns from source records and compares the values with workbook formula caches and the public preview.
