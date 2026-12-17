@@ -1,11 +1,15 @@
-# Processed data — not yet created
+# Processed data and derived QA outputs
 
-No source ZIP has been acquired into this repository, so no CSV/YAML records have been extracted, normalized or transformed. Do not create synthetic replacements or claim extracted row counts.
+No normalized or transformed time-series dataset has been created. The original CSV/YAML files remain inside the immutable source ZIP under `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/`.
 
-After source archive acquisition, store:
-- exact unmodified file inventory under raw/extracted/;
-- normalized time-series data and any transformations under this processed/ directory;
-- file-level lineage, units, measurement-versus-derived flags, timestamp conventions and anomaly-label semantics;
-- QA outputs separately under validation/.
+Derived audit/profiling outputs are written separately under `../validation/`, including:
+- CSV file and column profiles;
+- timestamp precision / interval tables;
+- duplicate and label-domain flags;
+- YAML structure, extracted anomaly event and experiment-condition metadata;
+- anomaly event-to-CSV candidate crosswalk and advanced phase profile;
+- scenario coverage summary and archive integrity manifest.
 
-Do not merge these laboratory mini-plant records into the refinery canonical stream table. They are a supplementary time-series / anomaly-detection resource only.
+These outputs are metadata and QA derivatives, not a normalized process-time-series export. No row has been removed or imputed; no sensor signal, timestamp, label, material balance or synthetic replacement data has been generated.
+
+Do not merge these laboratory mini-plant records into the refinery canonical stream table. They are an auxiliary time-series / anomaly-detection resource only.
