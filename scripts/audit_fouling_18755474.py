@@ -96,7 +96,10 @@ def main():
             profiles.append(profile_workbook(path))
         else:
             text = path.read_text(encoding="utf-8-sig")
-            config = json.loads(text)
+            json_start = text.find("{")
+            if json_start < 0:
+                raise ValueError(f"No JSON object found in configuration file: {name}")
+            config = json.loads(text[json_start:])
             profiles.append({
                 "file": name, "bytes": path.stat().st_size, "format": "json_text",
                 "r_list_count": len(config.get("r_list", [])),
