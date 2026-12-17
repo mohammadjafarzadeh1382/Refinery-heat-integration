@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 8 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 9 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -336,3 +336,20 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] EU28-D13 ثبت alias navigation-only در README و کنترل ضدتکرار در رجیستر.
 
 **Gate:** CLOSED FOR EU28 SECTOR-LEVEL WASTE-HEAT / INDUSTRIAL HEAT-PUMP SCREENING. REFINERY SUBSET IS NOT PLANT-LEVEL OR STREAM-LEVEL HEN DATA; NOT HISTORIAN; NOT INDEPENDENT INDUSTRIAL VALIDATION.
+
+
+## رکورد ممیزی دیتاست نهم — IndustryHeat-EU v1.2.0 — 2026-12-17
+
+- [x] IHEU-D01 شناسایی رکورد Zenodo v1.2.0 و تطبیق عنوان، نویسندگان، تاریخ انتشار، سال مرجع و مجوز CC BY 4.0.
+- [x] IHEU-D02 تطبیق version DOI برابر 10.5281/zenodo.22728673 و concept DOI برابر 10.5281/zenodo.17414345؛ ثبت خطای citation داخلی 10.5281/zenodo.17414346 مربوط به v1.0.0.
+- [x] IHEU-D03 تطبیق ZIP اصلی 79,524 بایتی با MD5 و SHA-256 ناشر؛ حفظ 62 عضو آرشیو.
+- [x] IHEU-D04 بررسی 56 CSV، 28 جغرافیا برای هر نوع انرژی، 7 دسته تقاضا، 12 subsector و 313 process mapping rows.
+- [x] IHEU-D05 اعتبارسنجی عددی همه مقادیر finite و non-negative؛ بازحساب EU27 total و Chemicals final/useful energy.
+- [x] IHEU-D06 تطبیق نتایج v1.2.0 با اصلاح دامنه Chemicals و excluding feedstock طبق changelog نسخه.
+- [x] IHEU-D07 ثبت limitation اینکه 100–400°C را نمی‌توان از این منبع به دو بخش زیر/بالای 200°C تقسیم کرد.
+- [x] IHEU-D08 ثبت اینکه subsector مستقل petroleum refining وجود ندارد و Chemicals proxy پالایشگاه نیست.
+- [x] IHEU-D09 ثبت محدودیت عدم وجود stream, exchanger, HEN, historian و fouling; عدم ورود به core refinery stream population.
+- [x] IHEU-D10 حفظ citation-v1.2.0.bib و citation reconciliation؛ original embedded metadata بدون تغییر باقی ماند.
+- [x] IHEU-D11 اجرای CI موفق: run 49938852294؛ ثبت canonical source در master dataset register.
+
+**Gate:** CLOSED FOR EU27 MACRO-LEVEL INDUSTRIAL ENERGY CONTEXT; NOT A REFINERY DATASET; NOT STREAM-LEVEL HEN; NOT RAW HISTORIAN.
