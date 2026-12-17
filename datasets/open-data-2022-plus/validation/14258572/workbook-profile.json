@@ -1,12 +1,24 @@
 {
-  "status": "PROFILED",
+  "status": "PASS_WITH_SOURCE_COUNT_REVIEW_FLAG",
   "zenodo_record": "14258572",
   "zenodo_doi": "10.5281/zenodo.14258572",
   "article_doi": "10.1080/23744731.2024.2312798",
   "license": "CC BY-NC 4.0 — non-commercial use only",
   "raw_workbook_bytes": 46133,
   "sheet_count": 2,
-  "data_rows_across_sheets": 173,
+  "data_rows_across_sheets": 175,
+  "article_reported_test_conditions": 175,
+  "zenodo_description_experiment_count": 75,
+  "observed_sheet_rows": {
+    "B0W35": 96,
+    "B0W45": 79
+  },
+  "nonnumeric_markers_by_column": {
+    "T06 [°C]": {
+      "-": 79
+    }
+  },
+  "normalized_matrix_rows": 175,
   "sheets": [
     {
       "sheet": "B0W35",
@@ -14,8 +26,8 @@
       "max_column_including_formatting": 32,
       "nonempty_rows": 101,
       "header_row_1based": 7,
-      "units_row_1based": 8,
-      "data_rows": 95,
+      "units_row_1based": null,
+      "data_rows": 96,
       "effective_columns": 30,
       "headers": [
         "column_1",
@@ -53,37 +65,37 @@
       ],
       "units": [
         "",
-        "1.149",
-        "1974",
         "",
-        "0.9802",
-        "4.75",
-        "20.11",
-        "20.06",
-        "20.14",
-        "20.16",
-        "4.75",
-        "4.76",
-        "-0.02",
-        "88.03",
-        "86.64",
-        "30.13",
-        "29.87",
-        "-",
-        "-0.02",
-        "38.9",
-        "1034",
-        "0.864",
-        "30",
-        "35",
-        "31.58",
-        "8.34",
-        "0.27",
-        "35",
-        "-0.02",
-        "-3.02",
-        "10.43",
-        "50.1"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "duplicate_full_rows": 0,
       "formula_cells": 0,
@@ -100,23 +112,23 @@
         },
         {
           "column": "Charge [kg]",
-          "unit": "1.149",
-          "nonempty_count": 7,
-          "numeric_count": 7,
+          "unit": "",
+          "nonempty_count": 8,
+          "numeric_count": 8,
           "nonnumeric_markers": {},
-          "min": 1.206,
+          "min": 1.149,
           "max": 1.504,
-          "mean": 1.3538571428571429
+          "mean": 1.32825
         },
         {
           "column": "Ncomp [rev·min-1]",
-          "unit": "1974",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 1972.0,
           "max": 6995.0,
-          "mean": 3895.557894736842
+          "mean": 3875.5416666666665
         },
         {
           "column": "column_4",
@@ -130,141 +142,141 @@
         },
         {
           "column": "Patm [bar]",
-          "unit": "0.9802",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 0.9469,
           "max": 0.983,
-          "mean": 0.9720442105263158
+          "mean": 0.9721291666666666
         },
         {
           "column": "P01 [barg]",
-          "unit": "4.75",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 4.73,
           "max": 4.78,
-          "mean": 4.749894736842105
+          "mean": 4.749895833333333
         },
         {
           "column": "P02 [barg]",
-          "unit": "20.11",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
-          "min": 20.19,
+          "min": 20.11,
           "max": 25.89,
-          "mean": 21.67094736842105
+          "mean": 21.654687499999998
         },
         {
           "column": "P03 [barg]",
-          "unit": "20.06",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
-          "min": 20.14,
+          "min": 20.06,
           "max": 25.75,
-          "mean": 21.585789473684212
+          "mean": 21.569895833333334
         },
         {
           "column": "P04 [barg]",
-          "unit": "20.14",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
-          "min": 20.22,
+          "min": 20.14,
           "max": 25.88,
-          "mean": 21.672526315789472
+          "mean": 21.656562500000003
         },
         {
           "column": "P05 [barg]",
-          "unit": "20.16",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
-          "min": 20.25,
+          "min": 20.16,
           "max": 25.91,
-          "mean": 21.69526315789474
+          "mean": 21.679270833333334
         },
         {
           "column": "P06 [barg]",
-          "unit": "4.75",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 4.74,
           "max": 4.93,
-          "mean": 4.810842105263157
+          "mean": 4.810208333333333
         },
         {
           "column": "P07 [barg]",
-          "unit": "4.76",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 4.74,
           "max": 4.79,
-          "mean": 4.760736842105263
+          "mean": 4.760729166666667
         },
         {
           "column": "T01 [°C]",
-          "unit": "-0.02",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": -0.03,
           "max": 0.04,
-          "mean": -0.0011578947368421054
+          "mean": -0.0013541666666666667
         },
         {
           "column": "T02 [°C]",
-          "unit": "88.03",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 85.9,
           "max": 104.99,
-          "mean": 90.476
+          "mean": 90.45052083333333
         },
         {
           "column": "T03 [°C]",
-          "unit": "86.64",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 85.51,
           "max": 104.33,
-          "mean": 89.82831578947369
+          "mean": 89.79510416666666
         },
         {
           "column": "T04 [°C]",
-          "unit": "30.13",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 29.73,
           "max": 34.16,
-          "mean": 30.373473684210527
+          "mean": 30.3709375
         },
         {
           "column": "T05 [°C]",
-          "unit": "29.87",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 29.41,
           "max": 33.92,
-          "mean": 30.103052631578947
+          "mean": 30.100624999999997
         },
         {
           "column": "T06 [°C]",
-          "unit": "-",
-          "nonempty_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
           "numeric_count": 0,
           "nonnumeric_markers": {
-            "-": 95
+            "-": 96
           },
           "min": null,
           "max": null,
@@ -272,143 +284,143 @@
         },
         {
           "column": "T07 [°C]",
-          "unit": "-0.02",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": -0.03,
           "max": 0.04,
-          "mean": -0.0011578947368421054
+          "mean": -0.0013541666666666667
         },
         {
           "column": "F01 [kg·h-1]",
-          "unit": "38.9",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 38.7,
           "max": 164.7,
-          "mean": 86.06210526315789
+          "mean": 85.57083333333333
         },
         {
           "column": "D01 [kg·m-3]",
-          "unit": "1034",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 100.0,
           "max": 1041.0,
-          "mean": 944.6736842105263
+          "mean": 945.6041666666666
         },
         {
           "column": "J01 [kW]",
-          "unit": "0.864",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 0.86,
           "max": 3.699,
-          "mean": 1.8031578947368423
+          "mean": 1.793375
         },
         {
           "column": "T11 [°C]",
-          "unit": "30",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 29.99,
           "max": 30.01,
-          "mean": 30.000526315789475
+          "mean": 30.000520833333336
         },
         {
           "column": "T12 [°C]",
-          "unit": "35",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 34.99,
           "max": 35.01,
-          "mean": 35.00063157894737
+          "mean": 35.000625
         },
         {
           "column": "T13 [°C]",
-          "unit": "31.58",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 31.06,
           "max": 32.17,
-          "mean": 31.62263157894737
+          "mean": 31.6221875
         },
         {
           "column": "F11 [L·min-1]",
-          "unit": "8.34",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 8.33,
           "max": 34.4,
-          "mean": 17.76136842105263
+          "mean": 17.663229166666667
         },
         {
           "column": "F12 [L·min-1]",
-          "unit": "0.27",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 0.27,
           "max": 1.12,
-          "mean": 0.5775789473684211
+          "mean": 0.574375
         },
         {
           "column": "PD11 [mbar]",
-          "unit": "35",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 30.2,
           "max": 410.5,
-          "mean": 142.59473684210528
+          "mean": 141.47395833333334
         },
         {
           "column": "T21 [°C]",
-          "unit": "-0.02",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": -0.03,
           "max": 0.04,
-          "mean": -0.0011578947368421054
+          "mean": -0.0013541666666666667
         },
         {
           "column": "T22 [°C]",
-          "unit": "-3.02",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": -3.03,
           "max": -2.96,
-          "mean": -3.0008421052631578
+          "mean": -3.001041666666667
         },
         {
           "column": "F21 [L·min-1]",
-          "unit": "10.43",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 10.36,
           "max": 40.97,
-          "mean": 21.987789473684213
+          "mean": 21.867395833333333
         },
         {
           "column": "PD21 [mbar]",
-          "unit": "50.1",
-          "nonempty_count": 95,
-          "numeric_count": 95,
+          "unit": "",
+          "nonempty_count": 96,
+          "numeric_count": 96,
           "nonnumeric_markers": {},
           "min": 49.5,
           "max": 562.6,
-          "mean": 207.0557894736842
+          "mean": 205.42083333333335
         }
       ],
       "preview": [
@@ -552,8 +564,8 @@
       "max_column_including_formatting": 32,
       "nonempty_rows": 84,
       "header_row_1based": 7,
-      "units_row_1based": 8,
-      "data_rows": 78,
+      "units_row_1based": null,
+      "data_rows": 79,
       "effective_columns": 30,
       "headers": [
         "column_1",
@@ -591,37 +603,37 @@
       ],
       "units": [
         "",
-        "1.149",
-        "2084",
         "",
-        "0.9765",
-        "4.74",
-        "25.66",
-        "25.64",
-        "25.82",
-        "25.86",
-        "4.74",
-        "4.75",
-        "0",
-        "115.91",
-        "110.84",
-        "39.76",
-        "39.52",
-        "-",
-        "0",
-        "38.5",
-        "979",
-        "1.158",
-        "40",
-        "45",
-        "41.68",
-        "8.54",
-        "0.28",
-        "35.4",
-        "0",
-        "-3",
-        "9.49",
-        "42.4"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "duplicate_full_rows": 0,
       "formula_cells": 0,
@@ -638,23 +650,23 @@
         },
         {
           "column": "Charge [kg]",
-          "unit": "1.149",
-          "nonempty_count": 7,
-          "numeric_count": 7,
+          "unit": "",
+          "nonempty_count": 8,
+          "numeric_count": 8,
           "nonnumeric_markers": {},
-          "min": 1.206,
+          "min": 1.149,
           "max": 1.504,
-          "mean": 1.3538571428571429
+          "mean": 1.32825
         },
         {
           "column": "Ncomp [rev·min-1]",
-          "unit": "2084",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 2079.0,
           "max": 6249.0,
-          "mean": 3480.3846153846152
+          "mean": 3462.7088607594937
         },
         {
           "column": "column_4",
@@ -668,141 +680,141 @@
         },
         {
           "column": "Patm [bar]",
-          "unit": "0.9765",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 0.9533,
           "max": 0.9816,
-          "mean": 0.9728935897435897
+          "mean": 0.9729392405063292
         },
         {
           "column": "P01 [barg]",
-          "unit": "4.74",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 4.73,
           "max": 4.77,
-          "mean": 4.7485897435897435
+          "mean": 4.748481012658228
         },
         {
           "column": "P02 [barg]",
-          "unit": "25.66",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
-          "min": 25.77,
+          "min": 25.66,
           "max": 30.11,
-          "mean": 27.15833333333333
+          "mean": 27.139367088607596
         },
         {
           "column": "P03 [barg]",
-          "unit": "25.64",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
-          "min": 25.74,
+          "min": 25.64,
           "max": 30.08,
-          "mean": 27.120641025641024
+          "mean": 27.10189873417722
         },
         {
           "column": "P04 [barg]",
-          "unit": "25.82",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
-          "min": 25.92,
+          "min": 25.82,
           "max": 30.32,
-          "mean": 27.314615384615383
+          "mean": 27.295696202531648
         },
         {
           "column": "P05 [barg]",
-          "unit": "25.86",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
-          "min": 25.96,
+          "min": 25.86,
           "max": 30.36,
-          "mean": 27.35551282051282
+          "mean": 27.336582278481014
         },
         {
           "column": "P06 [barg]",
-          "unit": "4.74",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
-          "min": 4.75,
+          "min": 4.74,
           "max": 4.9,
-          "mean": 4.797948717948718
+          "mean": 4.797215189873418
         },
         {
           "column": "P07 [barg]",
-          "unit": "4.75",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 4.74,
           "max": 4.78,
-          "mean": 4.7592307692307685
+          "mean": 4.759113924050633
         },
         {
           "column": "T01 [°C]",
-          "unit": "0",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": -0.06,
           "max": 0.02,
-          "mean": -0.0015384615384615385
+          "mean": -0.0015189873417721519
         },
         {
           "column": "T02 [°C]",
-          "unit": "115.91",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 109.0,
           "max": 123.7,
-          "mean": 116.26243589743589
+          "mean": 116.25797468354429
         },
         {
           "column": "T03 [°C]",
-          "unit": "110.84",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 106.84,
           "max": 119.32,
-          "mean": 112.32166666666667
+          "mean": 112.30291139240506
         },
         {
           "column": "T04 [°C]",
-          "unit": "39.76",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 39.59,
           "max": 42.06,
-          "mean": 39.89512820512821
+          "mean": 39.893417721518986
         },
         {
           "column": "T05 [°C]",
-          "unit": "39.52",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 39.3,
           "max": 41.84,
-          "mean": 39.642820512820514
+          "mean": 39.64126582278481
         },
         {
           "column": "T06 [°C]",
-          "unit": "-",
-          "nonempty_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
           "numeric_count": 0,
           "nonnumeric_markers": {
-            "-": 78
+            "-": 79
           },
           "min": null,
           "max": null,
@@ -810,143 +822,143 @@
         },
         {
           "column": "T07 [°C]",
-          "unit": "0",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": -0.06,
           "max": 0.02,
-          "mean": -0.0015384615384615385
+          "mean": -0.0015189873417721519
         },
         {
           "column": "F01 [kg·h-1]",
-          "unit": "38.5",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 36.8,
           "max": 132.2,
-          "mean": 70.50897435897436
+          "mean": 70.10379746835443
         },
         {
           "column": "D01 [kg·m-3]",
-          "unit": "979",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 100.0,
           "max": 985.0,
-          "mean": 923.2307692307693
+          "mean": 923.9367088607595
         },
         {
           "column": "J01 [kW]",
-          "unit": "1.158",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
-          "min": 1.168,
+          "min": 1.158,
           "max": 3.584,
-          "mean": 1.973782051282051
+          "mean": 1.9634556962025316
         },
         {
           "column": "T11 [°C]",
-          "unit": "40",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 39.99,
           "max": 40.02,
-          "mean": 39.99974358974359
+          "mean": 39.99974683544304
         },
         {
           "column": "T12 [°C]",
-          "unit": "45",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 44.99,
           "max": 45.02,
-          "mean": 44.99948717948718
+          "mean": 44.999493670886075
         },
         {
           "column": "T13 [°C]",
-          "unit": "41.68",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 41.11,
           "max": 42.28,
-          "mean": 41.760769230769235
+          "mean": 41.75974683544304
         },
         {
           "column": "F11 [L·min-1]",
-          "unit": "8.54",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 8.4,
           "max": 27.38,
-          "mean": 15.168076923076923
+          "mean": 15.084177215189875
         },
         {
           "column": "F12 [L·min-1]",
-          "unit": "0.28",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 0.27,
           "max": 0.89,
-          "mean": 0.4930769230769231
+          "mean": 0.49037974683544305
         },
         {
           "column": "PD11 [mbar]",
-          "unit": "35.4",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 30.7,
           "max": 292.5,
-          "mean": 100.71538461538462
+          "mean": 99.8886075949367
         },
         {
           "column": "T21 [°C]",
-          "unit": "0",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": -0.06,
           "max": 0.02,
-          "mean": -0.0015384615384615385
+          "mean": -0.0015189873417721519
         },
         {
           "column": "T22 [°C]",
-          "unit": "-3",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": -3.06,
           "max": -2.98,
-          "mean": -3.001153846153846
+          "mean": -3.0011392405063293
         },
         {
           "column": "F21 [L·min-1]",
-          "unit": "9.49",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 9.14,
           "max": 29.71,
-          "mean": 16.765897435897436
+          "mean": 16.67379746835443
         },
         {
           "column": "PD21 [mbar]",
-          "unit": "42.4",
-          "nonempty_count": 78,
-          "numeric_count": 78,
+          "unit": "",
+          "nonempty_count": 79,
+          "numeric_count": 79,
           "nonnumeric_markers": {},
           "min": 39.6,
           "max": 318.7,
-          "mean": 125.17564102564104
+          "mean": 124.12784810126583
         }
       ],
       "preview": [
@@ -1089,14 +1101,22 @@
     {
       "sheet": "B0W35",
       "csv": "B0W35.csv",
-      "data_rows": 95,
-      "units_row": 8
+      "data_rows": 96,
+      "units_row": null,
+      "unique_charge_levels": 8
     },
     {
       "sheet": "B0W45",
       "csv": "B0W45.csv",
-      "data_rows": 78,
-      "units_row": 8
+      "data_rows": 79,
+      "units_row": null,
+      "unique_charge_levels": 8
+    },
+    {
+      "sheet": "combined",
+      "csv": "normalized-test-matrix.csv",
+      "data_rows": 175,
+      "charge_forward_fill": "within each sheet only; raw charge column preserved"
     }
   ],
   "raw_file_modified": false,
