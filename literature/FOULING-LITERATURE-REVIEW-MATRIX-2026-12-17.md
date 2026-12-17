@@ -121,3 +121,22 @@ The Petroleum Science and Technology paper (online 2024 / issue 2025) and the Se
 - The graph spans approximately 60,000 minutes. This is not a confirmed row count, sample interval or exact observation period.
 - The abstract does not identify the refinery, report the data dictionary or explain validation. Do not equate this two-exchanger poster with the 2025 one-exchanger Sensors dataset.
 - Added FOU-13. Full extraction is in the research chronology document.
+
+
+## 11. Supplementary evidence update — Preem, US refinery, E-03 and method classification — 2026-12-17
+
+The following records are supplementary to the original FOU-01–FOU-13 numbering. Detailed extraction is in `INDUSTRIAL-FIELD-DATA-AND-E03-AUDIT-2026-12-17.md`.
+
+| Supplementary ID | Source | Evidence class and disposition |
+|---|---|---|
+| FOU-30 | Ishiyama et al. (2017), “Quantifying Implications of Deposit Aging from Crude Refinery Preheat Train Data”; related journal DOI 10.1080/01457632.2018.1522072 | Two real industrial case studies: Preem Göteborg (groups E45/E5AB/E50ABC, thermal + hydraulic monitoring) and one US refinery exchanger with three years of performance history and dated cleaning actions. High-value field evidence; raw historian unavailable. |
+| FOU-31 | Srivastava, Jain, Khanna & Bhala, BITS Pilani CHE F315 student project, `bhalabalram/heat-exchanger-fouling-prediction` | Candidate industrial teaching dataset only; rejected for supervised fouling validation pending raw CSV, licence, row-count reconciliation and target redesign. Notebook includes target-formula terms in features and shuffled time splits. |
+| FOU-32 | Loyola-Fuentes, Jobson & Smith (2018), DOI 10.3303/CET1870033 | Simulation-generated operating data with added random/bias errors, reconciliation and fouling-parameter fitting. Method reference, not raw historian dataset. |
+| FOU-33 | Loyola-Fuentes & Smith (2019), DOI 10.1016/j.energy.2019.06.119 | Simulated HEN case study; method reference for data reconciliation and gross-error detection, not independent plant-data validation. |
+
+### Required evidence-policy update
+- Pressure-drop and cleaning-method history are now explicit priority channels for Mahras; thermal-only monitoring cannot fully characterize hydraulic restriction or cleaning effectiveness.
+- Separate deposit aging from deposition rate and from cleaning reset. A post-wash residual fouling layer is not equivalent to a fully clean post-overhaul baseline.
+- Treat HEPR computed directly from the same flow, Cp and temperature-difference inputs as a derived engineering ratio, not a future fouling label. Supplying those terms as predictors makes the target algebraically reconstructible.
+- The E-03 notebook's random 80/20 split and shuffled KFold do not establish future-time generalization.
+- Do not use any third-party student dataset without explicit license or author permission.
