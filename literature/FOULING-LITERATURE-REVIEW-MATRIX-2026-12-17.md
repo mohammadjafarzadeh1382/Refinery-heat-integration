@@ -52,7 +52,7 @@
 - Translation from fouling estimates to network-level cleaning/flow-split decisions with uncertainty and economic/emissions consequences.
 - Publicly auditable data lineage: raw historian, cleaned data, derived labels, laboratory crude properties and cleaning events should be separately identified.
 
-## 5. Implications for the the independent refinery-fouling project research workflow
+## 5. Implications for this independent refinery-fouling research workflow
 
 Recommended experimental sequence after the source audit:
 
@@ -135,7 +135,7 @@ The following records are supplementary to the original FOU-01–FOU-13 numberin
 | FOU-33 | Loyola-Fuentes & Smith (2019), DOI 10.1016/j.energy.2019.06.119 | Simulated HEN case study; method reference for data reconciliation and gross-error detection, not independent plant-data validation. |
 
 ### Required evidence-policy update
-- Pressure-drop and cleaning-method history are now explicit priority channels for the independent refinery-fouling project; thermal-only monitoring cannot fully characterize hydraulic restriction or cleaning effectiveness.
+- Pressure-drop and cleaning-method history are now explicit priority channels for this study; thermal-only monitoring cannot fully characterize hydraulic restriction or cleaning effectiveness.
 - Separate deposit aging from deposition rate and from cleaning reset. A post-wash residual fouling layer is not equivalent to a fully clean post-overhaul baseline.
 - Treat HEPR computed directly from the same flow, Cp and temperature-difference inputs as a derived engineering ratio, not a future fouling label. Supplying those terms as predictors makes the target algebraically reconstructible.
 - The E-03 notebook's random 80/20 split and shuffled KFold do not establish future-time generalization.
