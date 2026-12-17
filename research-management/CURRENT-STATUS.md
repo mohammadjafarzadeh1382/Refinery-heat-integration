@@ -946,3 +946,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 ### نتیجه نهایی CI ژاپن — اصلاح وضعیت
 - اجرای workflow اختصاصی Japan برای هر دو commit مستندات با runهای 50080789407 و 50080820835 پایان یافت؛ هر دو job با conclusion=success.
 - این نتیجه فقط validator رجیستر شواهد 35 ردیفی را اجرا می‌کند و raw-data validation یا reproduction مدل نیست.
+
+
+## ممیزی Brazil CDU و اصلاح خطای lineage — 2026-12-17
+- ممیزی فایل‌ها یک ناسازگاری مهم پیدا کرد: README قدیمی پوشه BRAZIL-CDU به اشتباه مقاله Apio et al. (2023) را معرفی می‌کرد، در حالی که ledger 45 ردیفی، رجیستر مرکزی و audit ادبیات مربوط به Soares et al. (2025)، 25 مبدل و 57,225 رکورد بود.
+- README اصلاح و QA-REPORT مستقل برای Soares et al. 2025 ایجاد شد. یافته‌های کلیدی: R² حدود 0.29–0.30؛ split زمانی اثبات نشده؛ scaler پیش از split گزارش شده؛ sequence length در خلاصه مدل 1 است؛ تعریف/واحد Rf و ریسک circularity با Uها نامشخص است؛ raw CSV محرمانه و دریافت‌نشده است.
+- Apio et al. (2023) به‌عنوان مطالعه جداگانه constrained-EKF در پوشه APIO-2023 مستند شد: README، QA، ledger ده‌ردیفی و validator مستقل. هیچ مدرکی برای یکی‌بودن پالایشگاه/داده آن با مطالعه 2025 وجود ندارد.
+- workflow مشترک Brazil اصلاح شد تا validator هر دو ledger را اجرا کند.
+- رجیستر مرکزی یک ردیف مستقل Apio دریافت کرد؛ شمار رکوردهای معتبر رجیستر از 29 به 30 رسید. رکورد Soares 2025 حفظ شد و محدودیت lineage به آن افزوده شد.
+- DOWNLOAD-STATUS نیز اصلاح و هر دو وضعیت acquisition جدا ثبت شدند.
