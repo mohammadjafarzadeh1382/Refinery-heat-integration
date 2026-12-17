@@ -59,3 +59,10 @@ A deterministic validator checks:
 - preservation and classification of the R-1802 label and MHC flue-gas screening row.
 
 CI validates transcription integrity only; it does not establish physical balance closure or source permission for redistribution.
+
+
+## 7. Cross-source ICR lineage with the 2015 HCU thesis
+
+A subsequent row-level comparison against Murcia Mayo (2015), Appendix 9.1 Table 9.1, found a one-to-one match for all 19 ICR 810 stream rows. All 19 inlet and target temperatures agree after rounding the 2015 thesis values to the integer precision used in the 2014 report. 18/19 duties agree after rounding to 0.1 MW. The sole exception is 810-5B: 23.3 MW (2014) versus 23.36435 MW (2015), which rounds to 23.4 MW. The +0.06435 MW difference is preserved.
+
+The crosswalk is `ICR-810-2014-vs-HCU-2015-LINEAGE-CROSSWALK.csv`. The two publications therefore represent the same 19-row ICR/HCU stream set, not independent datasets. The 2015 thesis additionally contains 32 temperature measurements and bounds, but no timestamps or historian cadence. The 2015 table is not merged into the 2014 CSV; both source versions remain separately traceable.
