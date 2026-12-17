@@ -8,6 +8,7 @@ on:
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-2.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-3.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-energy-comparison-table-4.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-economic-comparison-table-5.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py'
       - '.github/workflows/validate-opsu-2026.yml'
   pull_request:
@@ -16,6 +17,7 @@ on:
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-2.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-3.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-energy-comparison-table-4.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-economic-comparison-table-5.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py'
       - '.github/workflows/validate-opsu-2026.yml'
   workflow_dispatch:
