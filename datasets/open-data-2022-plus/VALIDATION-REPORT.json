@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "manifest_file_count": 26,
+  "unique_zenodo_records": 6,
+  "files_per_record": {
+    "18755474": 8,
+    "14258572": 1,
+    "6405324": 1,
+    "14059681": 7,
+    "15862451": 3,
+    "23158813": 6
+  },
+  "verified_total_bytes": 47515365,
+  "acquisition_issue_count": 0,
+  "sha256_and_source_checksum_failures": [],
+  "checks": [
+    "manifest paths unique",
+    "all manifest files exist",
+    "archived file sizes match manifest",
+    "SHA-256 values match manifest",
+    "Zenodo source checksums match where provided",
+    "verification status labels are truthful"
+  ]
+}
