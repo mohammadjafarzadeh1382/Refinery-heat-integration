@@ -1369,3 +1369,20 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - یک پیگیری نهایی پس از 7–14 روز از ارسال اولیه فقط در صورت تمایل کاربر پیشنهاد می‌شود؛ در صورت تداوم سکوت، NO RESPONSE / ACQUISITION BLOCKED و ادامه با داده‌های عمومی دارای مجوز.
 - هیچ مجوز ضمنی از سکوت نویسنده استنباط نمی‌شود. داده خام هنوز دریافت نشده است.
 - سیاست عدم پاسخ و مسیر جایگزین در research-management/DATA-ACCESS-BLOCKER-RESOLUTION-PLAN-2026-12-17.md ثبت شده است.
+
+
+## بررسی سرنخ‌های دانلود از هوش مصنوعی خارجی — 2026-12-17
+
+**گزارش تفصیلی:** `literature/EXTERNAL-AI-DATASET-LEADS-AND-DOWNLOAD-LINKS-AUDIT-2026-12-17.md`  
+**رجیستر ماشین‌خوان:** `literature/EXTERNAL-AI-DATASET-LEADS-AND-DOWNLOAD-LINKS-REGISTER-2026-12-17.csv`
+
+- هشت مجموعه اولویت‌دار (Rijeka، REF-X، Algiers E101، Preem، Swedish 212-stream، Suez ADU، Brazil/Soares و EPA) از این جست‌وجو raw refinery Historian عمومیِ قابل دانلود به دست ندادند.
+- RareTechSEA1-60: صفحه Kaggle و استفاده آن در مقاله ثانویه 2026 تأیید شد؛ مقاله 2,358 مشاهده بیرونی از PHE گزارش می‌کند. فایل اصلی، تعداد کل ردیف‌ها، schema، provenance و licence مستقلأ هنوز ممیزی نشده‌اند. این داده پالایشگاه/قطار پیش‌گرمایش نفت خام نیست.
+- Figshare ادعایی 11 مبدل: رکورد مستقیم، DOI، فایل‌ها و licence تأیید نشدند؛ صرفاً سرنخ نامعتبر/باز برای جست‌وجوست و به‌عنوان دیتاست acquired ثبت نمی‌شود.
+- GitHub Heat Exchanger Fouling & Maintenance Optimization: مخزن عمومی و README بررسی شد؛ خروجی‌ها مدل‌شده/محاسباتی و workflow حسگر synthetic است، نه raw plant Historian.
+- Heat-Exchanger-Prediction/data.xlsx: ادعای خروجی خارجی در این pass مستقلاً قابل تأیید نبود.
+- Petrobras 3W Dataset 2.0.0: انتشار Scientific Data 2026، Figshare، فایل‌های Parquet و CC BY 4.0 را تأیید می‌کند؛ داده چاه نفت upstream است، نه مبدل/پالایشگاه. این منبع قبلاً در `datasets/open-industrial-historian/README.md` ثبت شده و دانلود مجدد/تکثیر نشد.
+- EPA Component 2: لینک‌های ارائه‌شده در خروجی خارجی مربوط به emission inventory هستند؛ در ممیزی قبلی ثبت شده‌اند و داده fouling/HEN نیستند. هیچ باینری EPA تکراری دانلود نشد.
+- سایر ادعاهای Kaggle synthetic shell-and-tube و OpenPinch crude_preheat_train.json تا دریافت URL و فایل/metadata رسمی تأیید نشده‌اند.
+- **تغییر در شمار datasetهای اصلی:** هیچ موردی به‌عنوان raw refinery dataset جدید به master register افزوده نشد؛ این مرحله فقط source-lead screening است. هیچ فایل داده جدیدی دانلود یا به مخزن اضافه نشده است.
+- **نتیجه کلیدی:** شکاف raw refinery Historian و independent refinery-HX validation همچنان باز است. برچسب‌های raw/measured، digitized، calculated، simulated و synthetic نباید مخلوط شوند.
