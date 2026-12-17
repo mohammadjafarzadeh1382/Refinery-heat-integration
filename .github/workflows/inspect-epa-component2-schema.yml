@@ -61,7 +61,7 @@ jobs:
               datasets/EPA-2011-Refinery-ICR/component2-schema/generated
             python datasets/EPA-2011-Refinery-ICR/component2-schema/validate_component2_schema_inventory.py \
               --source "$RUNNER_TEMP/epa-component2-all-pollutants.accdb" \
-              --expected-sha256 f500be38ce63c50a771ed1b52b6442980c755d5525b8cf1afaa65d25249c8c3f \
+              --expected-sha256 f500be380ce63c50a771ed1b52b6442980c755d5525b8cf1afaa65d25249c8c3 \
               --output datasets/EPA-2011-Refinery-ICR/component2-schema/generated
             git add datasets/EPA-2011-Refinery-ICR/component2-schema/generated/
             if git diff --cached --quiet; then
