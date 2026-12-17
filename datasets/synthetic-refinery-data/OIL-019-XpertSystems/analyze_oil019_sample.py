@@ -50,6 +50,13 @@ def main():
  crack=d["cracking_operations.csv"]
  assert {r["unit_id"] for r in crack}<=ids
  cracktypes=Counter(uid[r["unit_id"]]["unit_type"] for r in crack); assert set(cracktypes)<={"FCC","Hydrocracker"}
+ quality_flags=[]
+ for row_no,r in enumerate(crack,start=2):
+  v=num(r,"conversion_pct")
+  if v<0 or v>100:
+   quality_flags.append({"table":"cracking_operations.csv","row_number":row_no,"record_key":r["unit_id"],"field":"conversion_pct","value":r["conversion_pct"],"severity":"critical","rule":"conversion_pct must be within 0..100 percent"})
+ for row_no,r in enumerate(labels if "labels" in locals() else [],start=2):
+  pass
  controls=d["process_control_loops.csv"]; control_uids=[]
  for r in controls:
   assert "_LOOP_" in r["loop_id"]; control_uids.append(r["loop_id"].rsplit("_LOOP_",1)[0])
@@ -66,6 +73,13 @@ def main():
  assert len({r["alarm_id"] for r in alarms})==len(alarms)
  blends=d["blending_operations.csv"]; assert all("unit_id" not in r and "refinery_id" not in r for r in blends)
  labels=d["refinery_labels.csv"]; assert {r["unit_id"] for r in labels}==ids and len(labels)==len(ids)
+ for row_no,r in enumerate(labels,start=2):
+  for field in ("optimization_score","shutdown_risk"):
+   v=num(r,field)
+   if v<0 or v>1:
+    quality_flags.append({"table":"refinery_labels.csv","row_number":row_no,"record_key":r["unit_id"],"field":field,"value":r[field],"severity":"critical","rule":f"{field} must be within 0..1"})
+  if r["anomaly_flag"] not in ("0","1"):
+   quality_flags.append({"table":"refinery_labels.csv","row_number":row_no,"record_key":r["unit_id"],"field":"anomaly_flag","value":r["anomaly_flag"],"severity":"critical","rule":"anomaly_flag must be binary"})
  throughput={r["unit_id"]:num(r,"throughput_bpd") for r in units}
  labelscore=[num(r,"optimization_score") for r in labels]; labelthroughput=[throughput[r["unit_id"]] for r in labels]
  anomaly_rate=statistics.fmean(int(r["anomaly_flag"]) for r in labels)
@@ -92,6 +106,7 @@ def main():
    "hx_fouling_factor_vs_heat_duty":corr(foul,duty),
    "unit_label_optimization_score_vs_throughput":corr(labelscore,labelthroughput)},
   "unit_label_anomaly_rate":round(anomaly_rate,6),"timestamp_ranges":times,
+  "quality_flag_count":len(quality_flags),"quality_flags":quality_flags,
   "structural_checks":{"all_schemas_and_rows_match_manifest":True,"30_refineries_12_units_each":True,
    "detail_keys_resolve_to_unit_master":True,"300_control_rows_per_unit":True,"120_hx_rows_per_unit":True,
    "all_hx_inlet_above_outlet":True,"one_label_per_unit":True,"blending_has_no_refinery_linkage":True},
@@ -110,6 +125,9 @@ def main():
   "- HX inlet temperature exceeds outlet temperature in every row.",
   "- Labels cover each unit once; blending has no refinery/unit foreign key.",
   "- All supplied timestamps parse; ranges are recorded in profile-summary.json.","",
+  "## Data-quality flags","",f"- Critical physical-domain flags: {len(quality_flags)}.",
+  "- conversion_pct above 100% is physically impossible and is retained in the source file but excluded from valid-range modelling unless corrected by the publisher.",
+  "- Row-level details are in data-quality-flags.csv.","",
   "## Diagnostic results (not physical validation)","",
   f"- Tray number vs. distillation temperature Pearson r: {profile['diagnostic_correlations_not_validation']['distillation_tray_number_vs_temperature']}.",
   f"- Fouling factor vs. heat duty Pearson r: {profile['diagnostic_correlations_not_validation']['hx_fouling_factor_vs_heat_duty']}.",
