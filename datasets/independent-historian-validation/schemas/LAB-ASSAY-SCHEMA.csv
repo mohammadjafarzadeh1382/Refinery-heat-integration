@@ -1,0 +1,1 @@
+dataset_id,sample_id,sample_timestamp,timestamp_timezone,feed_or_crude_id,property_name,raw_value,raw_unit,measurement_method,laboratory_id,measurement_uncertainty,linked_historian_start,linked_historian_end,linkage_rule,source_reference,quality_status
