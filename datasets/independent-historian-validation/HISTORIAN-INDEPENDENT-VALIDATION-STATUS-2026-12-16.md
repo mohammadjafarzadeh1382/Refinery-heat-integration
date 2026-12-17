@@ -121,3 +121,14 @@ The repository contains email drafts, but no email has been sent and no third pa
 ## Final conclusion
 
 The independent Historian-validation stage is **not complete**. The acquisition and validation protocol is now documented, but the essential primary evidence is missing. It is scientifically impossible to close this stage with the current repository contents. The next valid action is to obtain at least one authorized, timestamped raw historian export and its tag/event/quality metadata, then execute the protocol above. Synthetic data, digitized chart traces, paper summary statistics, or simulated model outputs must not be used to claim real-historian validation.
+
+
+## Intake-package schema audit — 2026-12-17
+
+- Rechecked the 1,240-day REF-X evidence against the thesis: five flow indicators plus seventeen temperature indicators are source-reported; 27,280 is the conditional count of channel-time values only if all 22 channels are populated for all 1,240 days.
+- Reconciled the apparent Figure 15 count: its repository CSV lists ten plotted inlet series (five flow + five inlet temperatures), not the complete 22-channel panel. This subset boundary is now explicit in the REF-X README and the package QA report.
+- The existing long-form observation schema is header-only. Five companion header-only templates now separate tag dictionary, event intervals, laboratory assays, thermophysical-property basis and source-file manifest.
+- Event flags in a sample table are convenience fields only; event intervals remain authoritative in a separate event log. Laboratory assays require explicit time/blend linkage. Property values require validity and composition/pressure/temperature basis.
+- Added QA report, deterministic schema/source-boundary validator and dedicated GitHub Actions workflow.
+- No raw Historian file was acquired, no email was sent, no permission was granted, and no independent model validation was run.
+- Disposition: protocol/schema structure can be checked automatically; industrial validation remains BLOCKED until authorized raw data and metadata are delivered.
