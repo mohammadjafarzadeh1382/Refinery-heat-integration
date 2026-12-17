@@ -399,3 +399,22 @@ Section 11's original statement that the 2018 five-year study's physical network
 - The first 100 days of E1–E4 profiles are excluded due unstable visbreaker operating data. Cleaning markers appear in plots but the paper does not disclose a full work-order table.
 - Exact dates, cadence, row count, tag dictionary, geometry, cleaning scope and data-use permission are absent. Do not merge this thermal-cracking application with other SmartPM/PHT cases merely due to shared authors/software.
 - Status: one-year evidence, mechanisms and exclusion criteria documented; raw acquisition remains OPEN.
+
+
+## 30. Esfahan Oil Refinery — 24-preheater field records and deposit-material evidence
+
+- Detailed audit: `literature/ESFAHAN-REFINERY-CRUDE-PREHEATER-FOULING-DATA-LINEAGE-AUDIT-2013-2017-2026-12-17.md`; matrix row FOU-45; canonical related evidence family DF-25.
+- 2013 Mozdianfard & Behranvand paper describes 24 crude preheaters in the Esfahan CDU. Temperature records were not available across the full historical period; some conditions were reconstructed/estimated from daily crude throughput and available maintenance history.
+- 2015 follow-up studies post-desalter and preflash-drum exchangers over two operating periods using the Ebert–Panchal model; cross-period parameter transfer is not guaranteed.
+- 2017 follow-up characterizes one end-of-run fouled tube by SEM/EDX. This is direct deposit-material evidence for the sampled tube, not a row-level label for all 24 preheaters.
+- Exact exchanger tags, absolute time ranges, row counts/cadence and cross-paper cycle mapping remain unavailable. No raw historian file or reuse permission acquired.
+- Status: source-level refinery-cluster review completed; raw acquisition and asset-level crosswalk OPEN.
+
+## 31. TOTAL Normandy and Grandpuits — SmartPM two-refinery case study (2019)
+
+- Detailed audit: `literature/TOTAL-NORMANDY-GRANDPUITS-FOULING-MANAGEMENT-DATA-AUDIT-2019-2026-12-17.md`; matrix row FOU-44; canonical families DF-26 (Normandy) and DF-27 (Grandpuits).
+- One 2019 paper describes two distinct refinery applications. Normandy: post-desalter CDU train with 12 shells/tube inserts, plant performance histories and visual observation of significant shell-side heavy-hydrocarbon deposits during cleaning. Grandpuits: separate CDU train with E31AB plain tube vs E31CD insert comparison and furnace-inlet-pressure/pump-head limitation.
+- SmartPM-reconciled fouling resistance, heat-transfer and pressure-drop metrics are derived, not raw direct deposit sensors. Cleaning rankings, 2018 schedule and multi-year energy/net-benefit are modeled scenarios, not realized savings.
+- Grandpuits hydraulic analysis is described by authors as preliminary and still under validation.
+- Raw row counts, cadence, timestamp windows, complete tags/geometry, cleaning work orders, raw data and use permission remain undisclosed. The 2023 anonymous TotalEnergies SmartPM project cannot be merged to either case without site/asset evidence.
+- Status: both case boundaries and source evidence classified; raw acquisition remains OPEN.
