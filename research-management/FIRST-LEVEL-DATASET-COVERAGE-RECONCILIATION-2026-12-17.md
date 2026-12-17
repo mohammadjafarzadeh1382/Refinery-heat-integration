@@ -46,3 +46,8 @@ The CSV was regenerated for every first-level directory from this snapshot. It a
 ## Scientific boundary
 
 This reconciliation validates directory coverage and metadata consistency only. It does not mark the 47 folders as 47 independent datasets, does not certify scientific validity, and does not convert published evidence into raw Historian data. Raw historian acquisition and independent industrial validation remain open.
+
+
+## Automated verification
+- Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
+- Master dataset register integrity CI: run 50087894041 — SUCCESS.
