@@ -791,3 +791,15 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Normandy/Grandpuits: ممیزی دو سایت از قبل وجود داشت. cross-check کتابشناختی اضافه شد: نسخه کنفرانسی 2019 و نسخه ژورنالی Ishiyama et al. (2022), DOI `10.1080/01457632.2021.1963542` دو نسخه از یک خانواده مطالعاتی‌اند، نه دو دیتاست مستقل.
 - رجیستر اصلی اکنون رکوردهای صریح EORC/Esfahan و TOTAL Normandy/Grandpuits را نیز دارد؛ هر دو به‌عنوان evidence case ثبت شده‌اند، نه raw historian datasets.
 - محدودیت مشترک: هیچ‌یک از این سه خانواده (ژاپن، برزیل، EORC، Normandy/Grandpuits) با صرف انتشار مقاله تبدیل به داده خام قابل آموزش یا اعتبارسنجی مستقل نمی‌شود؛ raw historian و حقوق استفاده همچنان باز هستند.
+
+
+## آغاز یکپارچه‌سازی canonical و ممیزی سازگاری داده‌ها — 2026-12-17
+
+- درخت مخزن در snapshot بررسی‌شده شامل 1,121 فایل tracked بود؛ اسناد schema و pipeline قبلی پیش از افزودن استاندارد جدید خوانده شدند.
+- خروجی موجود `datasets/processed/quality-and-normalization/` شامل 16,705,742 ردیف long-form در 17 shard فشرده است؛ manifest دارای SHA-256 هر shard است. این خروجی staging با حفظ source coordinates است و گزارش موجود صراحتاً آن را physically harmonized engineering dataset نمی‌داند.
+- قرارداد canonical نسخه 1.0 در `research-management/CANONICAL-DATA-INTEGRATION-CONTRACT-v1.json` و شرح کامل در `CANONICAL-DATASET-SCHEMA-AND-INTEGRATION-v1.md` ثبت شد.
+- ماتریس یکپارچه‌سازی خانواده‌های fouling در `FOULING-DATASET-INTEGRATION-MATRIX-v1.csv` ایجاد شد: INA/Rijeka، Brazil CDU، Japan four refineries، EORC Esfahan، TOTAL Normandy/Grandpuits و REF-X.
+- هیچ‌یک از این شش خانواده در وضعیت فعلی واجد شرایط ادغام در یک cohort مشترک fouling time-series نیستند؛ این تصمیم از فقدان raw row-level data، ابهام در تعریف Rf، اختلاف temporal grain یا ترکیب داده measured/derived/reported ناشی می‌شود.
+- validator قطعی `scripts/validate_canonical_integration_contract.py` و workflow اختصاصی `.github/workflows/validate-canonical-integration-contract.yml` افزوده شدند.
+- جزئیات، محدودیت‌ها و گام‌های بعدی در `research-management/CANONICAL-INTEGRATION-STATUS-2026-12-17.md` ثبت شده است.
+- وضعیت: قرارداد metadata/provenance ایجاد شده؛ ادغام ردیفی عمومی انجام نشده؛ CI جدید در انتظار نتیجه نهایی هنگام ثبت این یادداشت است.
