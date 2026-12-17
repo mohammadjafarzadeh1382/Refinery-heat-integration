@@ -348,3 +348,15 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Rf is computed from process-data/simulation-derived U; no direct deposit mass/thickness sensor. The 455-point series is engineering-derived Rf, not a direct deposit assay.
 - No raw PI historian file, full tag dictionary, maintenance work orders, raw timestamps or reuse licence was obtained. No author/Petrobras contact was made.
 - Status: source-lineage reconciliation and full-text extraction completed; raw data acquisition remains OPEN.
+
+
+## 25. Master industrial dataset catalog and lineage register
+
+- Master register: `datasets/INDUSTRIAL-DATASET-CATALOG-AND-LINEAGE-2026-12-17.md`.
+- Canonical IDs now separate publication references from evidence/data families (DF-01…DF-20 candidate). This is an evidence taxonomy, not an assertion that all families are statistically independent.
+- Register covers Rijeka, Polish CDU, 1,240-day refinery hot-end HEN, Tehran, Malaysia, Japan, Preem and US refinery cases, Algiers, Dologlu, Apio, Brazil 25-HX, TÜPRAŞ DHP/CDU, Petrobras FoulingTR, ENAP Concón, and Coletti's auxiliary 4-unit/two-refinery thesis evidence.
+- Publication and dataset counts are kept separate. Explicit duplicate/lineage rules are documented for recurring publications and reused datasets.
+- The register distinguishes measured (M), reconciled (R), derived (D), simulated (S) and plot-only (P) evidence. It also records row counts, cadence, time range and units only where the source explicitly reports them.
+- No raw refinery historian dataset from the identified literature families was newly acquired in this audit; no relevant data reuse/redistribution licence was confirmed. Raw acquisition remains OPEN.
+- Readiness tiers A–X and a 13-point acceptance gate were added, plus required normalized schema and prioritized author/data-owner requests.
+- Status: catalog and lineage crosswalk committed; systematic-review screening and raw data access remain open.
