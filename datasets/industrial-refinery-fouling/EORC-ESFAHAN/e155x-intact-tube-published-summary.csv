@@ -1,18 +1,18 @@
 parameter,value,unit,source_section,source_doi,provenance
-crude_specific_gravity,0.86,dimensionless,Section 2.1,10.1016/j.fuel.2017.10.018,Published source value
-operating_period,4,years,Section 2.1,10.1016/j.fuel.2017.10.018,Approximate operating period before shutdown
-crude_temperature_min,130,C,Section 2.1,10.1016/j.fuel.2017.10.018,Published range lower bound
-crude_temperature_max,175,C,Section 2.1,10.1016/j.fuel.2017.10.018,Published range upper bound
-clean_tube_velocity,1.6,m/s,Section 2.1,10.1016/j.fuel.2017.10.018,Approximate clean-condition velocity
-tube_count,529,count,Section 2.1,10.1016/j.fuel.2017.10.018,Datasheet value
-tube_length,4267,mm,Section 2.1,10.1016/j.fuel.2017.10.018,Datasheet value
-tube_outer_diameter,25.4,mm,Section 2.1,10.1016/j.fuel.2017.10.018,Datasheet value
-tube_wall_thickness,2.8,mm,Section 2.1,10.1016/j.fuel.2017.10.018,Datasheet value
-tube_material,carbon steel,text,Section 2.1,10.1016/j.fuel.2017.10.018,Datasheet value
-tube_bundle_age_at_replacement,30,years,Section 2.1,10.1016/j.fuel.2017.10.018,Approximate bundle age
-temperature_difference_decrease,20,C,Section 2.1,10.1016/j.fuel.2017.10.018,Approximate decline relative to initial operation
-tube_side_pressure_drop_increase,4,bar,Section 2.1,10.1016/j.fuel.2017.10.018,Approximate increase relative to initial operation
-average_foulant_thickness,3,mm,Section 3.2,10.1016/j.fuel.2017.10.018,Approximate thickness
-E155X_inorganic_content,43,wt%,Section 3.2,10.1016/j.fuel.2017.10.018,Calculated from C/O/Ca/Fe/S/Mg content in intact tube sample
-E155AB_modelled_inorganic_content,52,wt%,Section 3.1,10.1016/j.fuel.2017.10.018,Model-based estimate using co-continuous conductivity model
-E155AB_measured_inorganic_content,59,wt%,Section 3.1,10.1016/j.fuel.2017.10.018,Experimental scraped homogenised sample
+crude_specific_gravity,0.86,dimensionless,Section 2.1,10.1021/acs.iecr.9b01202,Published source value
+operating_period,4,years,Section 2.1,10.1021/acs.iecr.9b01202,Approximate operating period before shutdown
+crude_temperature_min,130,C,Section 2.1,10.1021/acs.iecr.9b01202,Published range lower bound
+crude_temperature_max,175,C,Section 2.1,10.1021/acs.iecr.9b01202,Published range upper bound
+clean_tube_velocity,1.6,m/s,Section 2.1,10.1021/acs.iecr.9b01202,Approximate clean-condition velocity
+tube_count,529,count,Section 2.1,10.1021/acs.iecr.9b01202,Datasheet value
+tube_length,4267,mm,Section 2.1,10.1021/acs.iecr.9b01202,Datasheet value
+tube_outer_diameter,25.4,mm,Section 2.1,10.1021/acs.iecr.9b01202,Datasheet value
+tube_wall_thickness,2.8,mm,Section 2.1,10.1021/acs.iecr.9b01202,Datasheet value
+tube_material,carbon steel,text,Section 2.1,10.1021/acs.iecr.9b01202,Datasheet value
+tube_bundle_age_at_replacement,30,years,Section 2.1,10.1021/acs.iecr.9b01202,Approximate bundle age
+temperature_difference_decrease,20,C,Section 2.1,10.1021/acs.iecr.9b01202,Approximate decline relative to initial operation
+tube_side_pressure_drop_increase,4,bar,Section 2.1,10.1021/acs.iecr.9b01202,Approximate increase relative to initial operation
+average_foulant_thickness,3,mm,Section 3.2,10.1021/acs.iecr.9b01202,Approximate thickness
+E155X_inorganic_content,43,wt%,Section 3.2,10.1021/acs.iecr.9b01202,Calculated from C/O/Ca/Fe/S/Mg content in intact tube sample
+E155AB_modelled_inorganic_content,52,wt%,Section 3.1,10.1016/j.apenergy.2017.10.018,Model-based estimate using co-continuous conductivity model
+E155AB_measured_inorganic_content,59,wt%,Section 3.1,10.1016/j.apenergy.2017.10.018,Experimental scraped homogenised sample
