@@ -43,6 +43,17 @@ RUNS = [
         }
         for dt in (10.0, 15.0, 20.0, 25.0, 30.0)
     ],
+    {
+        "case_id": "ZAWIYA_CDU_2026",
+        "relative_input": "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv",
+        "delta_T_min_C": 20.0,
+        "source_reference": "Ali et al. (2026), Table 1, printed pp.157-158; Table 2, printed p.163; DOI as displayed by journal: 10.5281/bjwzfy38.",
+        "source_url": "https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/view/181",
+        "source_blob_sha1": "43756ac2f8000cfc8e6afa002b7a5a6ef28bee08",
+        "evidence_class": "published_table_transcription from refinery CDU process/PFD data; source enthalpy changes preserved separately",
+        "claim_limit": "Published steady-state case; not raw Historian or independent sensor validation. Same Zawiya CDU lineage as Rahouma et al. (2022) and Rashed et al. (2024), not an independent refinery replication.",
+        "dTmin_basis": "source-reported TAC optimum ΔTmin = 20 °C",
+    },
 ]
 
 
