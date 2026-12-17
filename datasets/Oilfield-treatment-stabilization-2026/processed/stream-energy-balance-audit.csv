@@ -1,0 +1,7 @@
+stream_id,CP_from_mass_flow_kW_K,source_CP_kW_K,CP_difference_pct,Q_from_source_CP_kW,Q_from_mass_flow_and_cp_kW,source_deltaH_interpreted_kW,duty_vs_source_pct,qa_interpretation
+1,139.479,139.5,0.0151,5063.85,5063.0877,5063.1,-0.0002,Matches within rounding; mass-flow-derived CP best reproduces source duty
+2,274.3693,274, -0.1346,9151.6,9163.9357,9151.6,0.1348,Small CP rounding or source input discrepancy; preserve both
+3,1.00925,1.01,0.0743,178.467,178.3345,178.3,0.0194,Matches within rounding
+4,423.5,423.5,0,15373.05,15373.05,15373,0.0003,Source text 15.373 interpreted as 15373 kW from CP times absolute temperature change; verify against author workbook
+5,0.2868056,0.3,4.6005,268.5,256.691,268.5,-4.3993,Source CP rounded to one decimal; published duty follows rounded CP rather than mass-flow-derived CP
+6,0.6734925,0.7,3.9358,626.5,602.7758,626.5,-3.7861,Source CP rounded to one decimal; published duty follows rounded CP rather than mass-flow-derived CP
