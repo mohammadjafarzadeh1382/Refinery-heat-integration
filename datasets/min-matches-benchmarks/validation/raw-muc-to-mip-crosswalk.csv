@@ -50,6 +50,6 @@ grossmann_random/unbalanced20_random2.dat,grossmann_random/unbalanced20_random2.
 large_scale/large_scale0.dat,large_scale/large_scale0.dat,80,1,1,80,1,1,81,81,PASS
 large_scale/large_scale1.dat,large_scale/large_scale1.dat,80,1,1,80,1,1,81,81,PASS
 large_scale/large_scale2.dat,large_scale/large_scale2.dat,80,1,1,80,1,1,81,81,PASS
-large_scale/large_scale4.dat,,,,,,,,81,81,missing_raw_source
-large_scale/large_scale5.dat,,,,,,,,81,81,missing_raw_source
-large_scale/large_scale6.dat,,,,,,,,81,81,missing_raw_source
+large_scale/large_scale4.dat,,,,,,,,81,81,generated_from_upstream_large_scale_generator_no_raw_snapshot
+large_scale/large_scale5.dat,,,,,,,,81,81,generated_from_upstream_large_scale_generator_no_raw_snapshot
+large_scale/large_scale6.dat,,,,,,,,81,81,generated_from_upstream_large_scale_generator_no_raw_snapshot
