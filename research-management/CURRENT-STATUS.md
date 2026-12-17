@@ -1463,3 +1463,16 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Source-hash-guarded case runner + six initial runs: COMPLETED locally.
 - GitHub publication: branch created; draft PR #3 open and not merged; two Actions runs failed without step/log payload; CI infrastructure/runner cause unresolved.
 - External literature benchmark, third refinery case, independent review: PENDING.
+
+
+### ثبت داده‌ها و ارجاعات کامل PTA — 2026-12-18
+
+دو سند مرجع به شاخه پژوهش افزوده شد:
+- \`research-management/PTA-DATA-PACK-AND-FULL-REFERENCES-2026-12-18.md\`: ارجاعات کامل، لینک مقاله و PDF، محل دقیق جدول/صفحه، داده‌های ورودی، مبنای duty، نتایج شش اجرا، محدودیت مجوز، hashها و محدودیت ادعاها.
+- \`research-management/PTA-SOURCE-REGISTER-2026-12-18.csv\`: رجیستر ساختاریافته منابع و provenance.
+
+فایل‌های ورودی اصلی بدون جایگزینی حفظ شده‌اند:
+- \`datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv\`
+- \`datasets/Zawia-refinery-2026/processed/streams.csv\`
+
+محدودیت‌ها: داده‌ها رونویسی جداول منتشرشده‌اند، نه raw Historian. مجوز بازنشر مقاله Shiraz مشخص نیست و برای Zawia مجوز CC BY-NC 4.0 درج شده است. اختلاف صفحه‌بندی منبع Shiraz و اختلاف جزئی targetهای Zawia ثبت شده‌اند. PR #3 باز و ادغام‌نشده است.
