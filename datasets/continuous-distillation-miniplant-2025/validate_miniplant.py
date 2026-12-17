@@ -207,7 +207,7 @@ def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float |
         return None, "unparsed", False, False
 
 
-def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict], list[dict], list[dict]]:
+def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict], list[dict], list[dict], list[dict]]:
     raw = archive.read(info.filename)
     text = raw.decode("utf-8-sig", errors="replace")
     delim = delimiter_for(text[:8192])
@@ -229,6 +229,7 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     timestamp_parse_failure_count = 0
     timestamp_formats = Counter()
     interval_details = []
+    time_label_rows = []
     label_counts = {}
     label_allowed = {}
     label_invalid_details = []
@@ -277,6 +278,22 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             if t is not None:
                 timestamp_formats[fmt] += 1
                 time_points.append((row_number, t, raw_time, has_date, has_seconds))
+                clock_match = re.search(r"(\\d{1,2}):(\\d{2})(?::(\\d{2}))?$", raw_time)
+                if clock_match:
+                    clock_seconds = int(clock_match.group(1)) * 3600 + int(clock_match.group(2)) * 60 + int(clock_match.group(3) or 0)
+                    date_component = raw_time[:clock_match.start()].strip(" T") if has_date else ""
+                    time_label_rows.append({
+                        "csv_file": info.filename,
+                        "row_number": row_number,
+                        "timestamp_source": raw_time,
+                        "timestamp_precision": "second" if has_seconds else "minute",
+                        "date_component": date_component,
+                        "clock_seconds": clock_seconds,
+                        "label_values_json": json.dumps({
+                            h: (row.get(h) or "").strip()
+                            for h in headers if "label" in h.lower()
+                        }, ensure_ascii=False),
+                    })
             elif raw_time:
                 timestamp_parse_failure_count += 1
                 if len(timestamp_parse_failures) < 100:
@@ -437,7 +454,7 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             "numeric_min": min(nums) if nums else "",
             "numeric_max": max(nums) if nums else "",
         })
-    return profile, col_profiles, time_profile, label_profiles, duplicate_details, label_invalid_details, interval_details
+    return profile, col_profiles, time_profile, label_profiles, duplicate_details, label_invalid_details, interval_details, time_label_rows
 
 
 def validate_metadata() -> dict:
@@ -497,6 +514,7 @@ def validate_archive() -> bool:
     yaml_inventory = []
     yaml_structure_profiles = []
     interval_details_all = []
+    time_label_rows_all = []
     anomaly_event_rows = []
     experiment_condition_rows = []
     with zipfile.ZipFile(archive_path) as archive:
@@ -519,7 +537,7 @@ def validate_archive() -> bool:
             if info.is_dir():
                 continue
             if info.filename.lower().endswith(".csv"):
-                profile, columns, time_profile, label_rows, duplicate_rows_detail, label_invalid, interval_rows = inspect_csv_member(archive, info)
+                profile, columns, time_profile, label_rows, duplicate_rows_detail, label_invalid, interval_rows, time_label_rows = inspect_csv_member(archive, info)
                 csv_profiles.append(profile)
                 column_profiles.extend(columns)
                 time_profiles.append(time_profile)
@@ -527,6 +545,7 @@ def validate_archive() -> bool:
                 duplicate_details.extend(duplicate_rows_detail)
                 label_invalid_details.extend(label_invalid)
                 interval_details_all.extend(interval_rows)
+                time_label_rows_all.extend(time_label_rows)
             elif info.filename.lower().endswith((".yaml", ".yml")):
                 raw = archive.read(info.filename)
                 yaml_record = {
