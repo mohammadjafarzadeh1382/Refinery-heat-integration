@@ -1,4 +1,5 @@
 name: Validate REF-X hot-end refinery evidence
+# Re-run on source-ledger corrections as well as documentation changes.
 
 on:
   push:
