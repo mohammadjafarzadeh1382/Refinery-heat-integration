@@ -39,3 +39,16 @@ Case 24 is a published steady-state heat-exchanger-network benchmark. It is not 
 
 ## Next action
 Continue the alphabetical dataset audit from the repository's master directory inventory. For each dataset, preserve original source files, record checksums and licensing, produce reproducible row-level QA, update the master register and status files, and verify the corresponding CI run before marking the dataset complete.
+
+
+## First-level dataset-directory coverage reconciliation
+
+- Compared the live `main` recursive Git tree against the prior first-level coverage CSV.
+- Found 47 first-level `datasets/` directories, not 43. The previous CSV omitted INA-MOL-Rijeka-2025, Japan-four-refineries-2022, Polish-CDU-26-exchanger-fouling-2018 and open-industrial-historian.
+- Verified that the first three already had QA packages; the historian source register already had a README and acquisition register.
+- Rebuilt the CSV and Markdown coverage report for all 47 directories. The uppercase EU28 folder is explicitly classified as a navigation alias to the canonical 2020 folder.
+- Live tree snapshot: 1219 tracked files and 223 directory entries at `52827bdaef92c8988b9b388a969bcdf01b6bc762`.
+- Final presence classes: HAS_REVIEW_OR_QA_ARTIFACT=27, NAVIGATION_ALIAS=1, NO_REVIEW_ARTIFACT=3, README_ONLY=16.
+- Added `scripts/validate_dataset_directory_coverage.py` and integrated it into the repository-inventory GitHub Actions workflow.
+- Scientific limitation: folder coverage is not dataset independence, scientific validation, or proof of raw Historian acquisition.
+- Next content audit: `datasets/independent-historian-validation/` (protocol, schema, status and REF-X linkage).
