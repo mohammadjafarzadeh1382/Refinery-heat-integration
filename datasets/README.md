@@ -45,7 +45,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | Folder | Archived status | Limitation |
 |---|---|---|
 | `EU28-industrial-waste-heat-2020` | Original CC BY 4.0 XLSX recovered (83,341 bytes; SHA-256 verified) plus preview aggregates | Refinery subset is distillation reboiler/condenser aggregate data, not full stream table |
-| `IndustryHeat-EU-2026` | Metadata and source register | CC BY 4.0 ZIP binary not transferred |
+| `IndustryHeat-EU-2026` | Original v1.2.0 ZIP archived (79,524 bytes; MD5/SHA-256 verified), 62 members extracted, 56 CSVs and 313-row process mapping validated | EU27 sector-level context only; no refinery-specific subsector or stream/HEN data |
 | `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
 | `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
 
@@ -158,3 +158,12 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - Independent all-temperature and 15–200°C sums reconcile with the workbook's five cached formula summaries and the rounded public preview.
 - Dedicated workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171.
 - Detailed scope, values and limitations: EU28-industrial-waste-heat-2020/QA-REPORT.md.
+
+
+## IndustryHeat-EU v1.2.0 acquisition and QA — 17 December 2026
+
+- Original Zenodo archive is now committed and checksum-verified; 62 members, 56 data tables, 313 process mappings.
+- EU27 final energy total: 2,222.588337 TWh; useful energy total: 1,266.026254 TWh. Chemicals useful energy: 299.707184 TWh.
+- Citation DOI discrepancy documented; use version DOI 10.5281/zenodo.22728673, not the stale embedded v1.0.0 DOI.
+- Dedicated workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294.
+- See IndustryHeat-EU-2026/QA-REPORT.md. This dataset is supporting EU27 energy context, not a refinery stream-level/HEN/fouling dataset.
