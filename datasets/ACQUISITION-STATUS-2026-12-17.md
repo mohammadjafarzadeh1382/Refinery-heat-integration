@@ -443,3 +443,11 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Dedicated source evidence files: `datasets/INA-MOL-Rijeka-2025/`; audit: `literature/INA-MOL-RIJEKA-REFINERY-FOULING-DATASET-AUDIT-2021-2025-2026-12-17.md`.
 - Acquisition status: publication/source evidence acquired; 61,170-row raw historian, timestamps, tag dictionary, lab sample timestamps, cleaning work orders, full HEN topology and written data permission not acquired.
 - CI workflow added: `.github/workflows/validate-ina-mol-rijeka-2025.yml`.
+
+
+## Brazil 2025 — 25-exchanger fouling ML study
+- Published evidence package audited and archived: `datasets/industrial-refinery-fouling/BRAZIL-CDU/`.
+- Article reports 57,225 records, 25 shell-and-tube exchangers, seven branches and 2014-09-01 to 2021-07-25; the raw CSV remains confidential/not publicly located and count is not independently verified.
+- Evidence ledger: 45 source-attributed rows; raw data acquisition: NOT_ACQUIRED; exact cadence, per-exchanger row counts, timestamps, tag dictionary and cleaning events: NOT_DISCLOSED.
+- CI runs created: 50066594207 and 50066649220; final outcome must be checked before marking validation PASS.
+- Acquisition remains OPEN pending author/data-owner permission and delivery of raw CSV plus data dictionary.
