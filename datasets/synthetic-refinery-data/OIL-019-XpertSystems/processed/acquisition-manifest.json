@@ -1,0 +1,154 @@
+{
+  "source_repo": "xpertsystems/oil019-sample",
+  "revision": "a57667616d96ded1ea754097b08ae5c0871013b8",
+  "revision_url": "https://huggingface.co/datasets/xpertsystems/oil019-sample/tree/a57667616d96ded1ea754097b08ae5c0871013b8",
+  "license": "cc-by-nc-4.0",
+  "sample_version": "1.0.0",
+  "default_seed": 42,
+  "generated_utc": "2026-05-22T14:00:14Z",
+  "publisher_reported_total_rows": 210820,
+  "downloaded_csv_count": 8,
+  "downloaded_total_rows": 210820,
+  "downloaded_total_bytes": 14750463,
+  "files": [
+    {
+      "filename": "refinery_units.csv",
+      "upstream_path": "refinery_units.csv",
+      "bytes": 19099,
+      "sha256": "8864d92a445f407066c42da2581a5881422fa484ac0b3cc8119cf7fcd5a9a191",
+      "rows": 360,
+      "columns": 5,
+      "header": [
+        "refinery_id",
+        "unit_id",
+        "unit_type",
+        "throughput_bpd",
+        "operating_status"
+      ],
+      "upstream_oid": "12369522c462aed3f297abb991d4e75b23cec098",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "distillation_columns.csv",
+      "upstream_path": "distillation_columns.csv",
+      "bytes": 1697177,
+      "sha256": "339ce9f504c5199cc01208b24f42f394c0d2efca9261f91e5195d6f73dd2277c",
+      "rows": 25500,
+      "columns": 6,
+      "header": [
+        "column_id",
+        "tray_number",
+        "temperature_f",
+        "pressure_psi",
+        "reflux_ratio",
+        "timestamp"
+      ],
+      "upstream_oid": "2e5d3cf8a6f678a8caca3350d4138dd1c568d7ea",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "cracking_operations.csv",
+      "upstream_path": "cracking_operations.csv",
+      "bytes": 1284435,
+      "sha256": "e39107414e04b35d420d5dc8437fc5059ce85743402463967e9bd010736da2d5",
+      "rows": 18400,
+      "columns": 6,
+      "header": [
+        "unit_id",
+        "reactor_temp_f",
+        "catalyst_activity_pct",
+        "conversion_pct",
+        "coke_deposition_pct",
+        "timestamp"
+      ],
+      "upstream_oid": "c78c32d5992c3b71b6184e9341663ca1a810a509",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "process_control_loops.csv",
+      "upstream_path": "process_control_loops.csv",
+      "bytes": 8666840,
+      "sha256": "cd27bda09601781777fabc6e7f7a2da017a80ef8507ac489e21d9405b94ce56f",
+      "rows": 108000,
+      "columns": 6,
+      "header": [
+        "loop_id",
+        "pv_value",
+        "sp_value",
+        "controller_output_pct",
+        "mode",
+        "timestamp"
+      ],
+      "upstream_oid": "f4f580cf432487521a9a2bad4ad41c0a848735c8",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "heat_exchanger_network.csv",
+      "upstream_path": "heat_exchanger_network.csv",
+      "bytes": 2225564,
+      "sha256": "9a5a83d9e2f9d5a1e4bb597c5f4228f4bd295242290ba562cb9acb6dc91f8bf3",
+      "rows": 43200,
+      "columns": 5,
+      "header": [
+        "exchanger_id",
+        "inlet_temp_f",
+        "outlet_temp_f",
+        "fouling_factor",
+        "heat_duty_mmbtu_hr"
+      ],
+      "upstream_oid": "b3534886923d05ef24fc33f8fe2afffb726d38b2",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "refinery_alarm_events.csv",
+      "upstream_path": "refinery_alarm_events.csv",
+      "bytes": 415466,
+      "sha256": "3f28d67b056c9bbac19ea3ba143615d4806151af5602707b920dfeed0e5bd39a",
+      "rows": 5000,
+      "columns": 6,
+      "header": [
+        "alarm_id",
+        "unit_id",
+        "priority",
+        "alarm_type",
+        "duration_sec",
+        "timestamp"
+      ],
+      "upstream_oid": "2d6eb69606dc938f306d175274e3da48f3119a43",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "blending_operations.csv",
+      "upstream_path": "blending_operations.csv",
+      "bytes": 429662,
+      "sha256": "ea9c6f1d656136800cb894ace5566c245b2c875e92bef6aaafb9b84f8dc76c18",
+      "rows": 10000,
+      "columns": 5,
+      "header": [
+        "blend_id",
+        "product_grade",
+        "octane_rating",
+        "sulfur_content_ppm",
+        "blend_volume_bbl"
+      ],
+      "upstream_oid": "6702da55040d52aa5a5782fbb4c499c65d6b82c9",
+      "lfs_sha256": ""
+    },
+    {
+      "filename": "refinery_labels.csv",
+      "upstream_path": "refinery_labels.csv",
+      "bytes": 12220,
+      "sha256": "129e7413163e92a7caa436aae5451d87d7c68035cc893deaebce62da0bbbd2ef",
+      "rows": 360,
+      "columns": 4,
+      "header": [
+        "unit_id",
+        "optimization_score",
+        "anomaly_flag",
+        "shutdown_risk"
+      ],
+      "upstream_oid": "1f6ed4c03d5f00cf459c86efc5b927b6840793db",
+      "lfs_sha256": ""
+    }
+  ]
+}
