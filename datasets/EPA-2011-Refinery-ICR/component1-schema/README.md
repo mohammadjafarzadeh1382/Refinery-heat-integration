@@ -18,7 +18,7 @@ It does **not** export, print, sample or transform row values. The original ACCD
 ## Reproducible implementation
 
 - Reader: Jackcess 5.0.4, Apache-2.0 library; Java 17.
-- Source code: `src/main/java/org/mahras/research/EpaAccessInventory.java`.
+- Source code: `src/main/java/org/refineryresearch/audit/EpaAccessInventory.java`.
 - Validator: `validate_component1_schema_inventory.py`.
 - CI: `.github/workflows/inspect-epa-component1-schema.yml`.
 - The existing EPA archive validator is run before schema inspection to verify the source binary against its acquisition manifest.
