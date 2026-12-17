@@ -21,6 +21,8 @@
 
 | FOU-11 | Ujević Andrijić, Bolf, Rimac & Brzović (2022), *Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models*, Heat Transfer Engineering 43(21), 1852–1866. DOI: https://doi.org/10.1080/01457632.2021.2016149 | Continuous temperature and flow measurements from a refinery historian; acknowledgements identify INA/MOL Rijeka. Exact exchanger tag, row count, cadence and date range are not available in the accessible publisher abstract. | Temperature and flow historian signals; fouling factor calculation. Exact feature/target definitions require full-text review. | Semi-empirical NTU, neural-network models and dynamic nonlinear finite impulse response (NFIR) model; residual monitoring. | Abstract reports that NTU, NN and NFIR approaches effectively detect fouling formation. | Strongly linked to FOU-01 by refinery, overlapping authors and method lineage. Do not count as an independent refinery dataset until exact asset/cycle/row overlap is resolved. Publisher full text inaccessible during current review. |
 
+| FOU-12 | Rimac & Ujević Andrijić (online 2024 / issue 2025), *Monitoring of Heat Exchangers in Preheat Trains Using Neural Networks*, Petroleum Science and Technology 43(19), 2609–2627. DOI: https://doi.org/10.1080/10916466.2024.2399738 | Continuous process data plus laboratory crude-property measurements; acknowledges INA/MOL Rijeka. Asset count/tags, row count, cadence and date range not established from accessible abstract. | Clean outlet-temperature prediction; derived fouling resistance and effectiveness decline. Exact predictor list unavailable. | Neural-network models for shell-and-tube exchangers and moving-window NN. Abstract reports ~97% correlation on train/test and MSE ~0.002 / 0.003. | Reports gradual prediction/measurement divergence, increasing fouling resistance and ~20% effectiveness decline. | Same Rijeka acknowledgement and research team as FOU-01/FOU-11. Exact asset and data overlap unresolved; do not count as an independent dataset. Full text remains to be acquired. |
+
 ## 2. Evidence classification
 
 | Evidence class | Studies | Permitted interpretation |
@@ -98,3 +100,13 @@ The Petroleum Science and Technology paper (online 2024 / issue 2025) and the Se
 - The 2025 Sensors full text independently documents the detailed 61,170-row, 5-minute, >7-month cycle and cites the 2022 paper as the NTU-method source.
 - 2022 full-text details and exact row-level overlap are not established. Therefore, FOU-01, FOU-02 and FOU-11 are treated as one potentially overlapping Rijeka evidence family, not three independent datasets.
 - Detailed extraction and limitations: `DEEP-REVIEW-RIJEKA-2022-2025-LINEAGE-2026-12-17.md`.
+
+
+## 9. Chronology and scope distinctions — 2026-12-17
+
+- A supplementary chronology is stored in `RIJEKA-FOULING-RESEARCH-CHRONOLOGY-2020-2025-2026-12-17.md`.
+- A 2022 conference abstract describes soft sensing of unmeasured temperatures for two serial exchangers E005A/E005B; the exact plant and its relationship to the single exchanger in Sensors 2025 are not established.
+- A 2023 conference abstract compares NTU and NN for a CDU preheat train and describes an overhaul-to-shutdown fouling trend.
+- The 2024-online/2025-issue Petroleum Science and Technology paper (FOU-12) adds moving-window NN; it acknowledges INA/MOL Rijeka and reports ~97% correlation, MSE ~0.002/0.003 and ~20% effectiveness decline. Asset/tag/row overlap remains unknown.
+- A 69-page 2024 master's thesis by Filip Vretenar is identified in the University of Zagreb repository; its title/keywords mention NN and XGBoost, but full text has not yet been reviewed.
+- Distinguish the two-exchanger soft-sensor work from the detailed single-exchanger 2025 dataset. Do not equate asset scope without tag-level evidence.
