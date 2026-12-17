@@ -47,3 +47,7 @@ The source-reported duty is never overwritten. Discrepancies are recorded alongs
 ## Remaining engineering work
 
 Before model fitting, manually verify unit systems, timestamps, sensor corrections, outliers, fluid identity and boundary conditions. Do not combine data across different physical systems without explicit conversion and domain labels.
+
+### Energy-balance method applicability and exceptions
+
+The constant-Cp screen is not physically applicable to Nynas streams 5B, 8, 10B and 11B because their source provenance identifies phase-change / enthalpy-based behavior; these four records are retained but marked not_testable with no pass/fail percentage. Nynas simulation-derived condensing segments 10C, 11A and 11C remain review flags even where the arithmetic difference exceeds 5%; they are not classified as measured-data failures. The two remaining major source discrepancies are PINCHCO Case 23 C10 and Zawiya 2022 C-1. Zawiya C-2 remains a cross-version review case. See ENERGY-BALANCE-EXCEPTIONS-REVIEW.md for the source-specific disposition.
