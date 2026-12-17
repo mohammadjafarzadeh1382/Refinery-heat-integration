@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 7 مجموعه بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 8 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -317,3 +317,22 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] EPA-ICR-D16 بررسی کامل data dictionary، واحدها، دوره گزارش‌دهی و missingness فیلدهای Component 1؛ هنوز هیچ مقدار رکوردی تحلیل نشده است.
 
 **Gate:** CLOSED FOR PUBLIC FACILITY / UNIT / ENERGY-CONTEXT AND SCHEMA REVIEW; OPEN FOR EXPANDED SOURCE ACQUISITION. NOT A STREAM-LEVEL HEN DATASET; NOT RAW HISTORIAN; NOT INDEPENDENT INDUSTRIAL VALIDATION.
+
+
+## رکورد ممیزی دیتاست هشتم — EU28-Industrial-Waste-Heat / EU28-industrial-waste-heat-2020 — 2026-12-17
+
+- [x] EU28-D01 تطبیق پوشه alias بزرگ‌نویسی‌شده با canonical folder؛ جلوگیری از دوباره‌شماری یک workbook به‌عنوان دو دیتاست.
+- [x] EU28-D02 تطبیق منبع Mendeley Data Version 1، DOI 10.17632/gyxjmvzbx8.1، تاریخ انتشار و CC BY 4.0.
+- [x] EU28-D03 تطبیق workbook اصلی 83,341 بایتی با SHA-256 و manifest بازیابی.
+- [x] EU28-D04 inventory هر دو worksheet و ثبت ابعاد، تعداد سلول‌های غیرخالی و 10 فرمول cached.
+- [x] EU28-D05 حفظ raw cell-grid هر دو worksheet و ردیف‌های خالی/متن/فرمول؛ عدم تغییر workbook اصلی.
+- [x] EU28-D06 استخراج 213 رکورد منبع و 62 گروه process/product با شماره سطر Excel.
+- [x] EU28-D07 تفکیک 4 sector؛ ثبت 34 ردیف و 9 گروه refinery از کل 213 ردیف.
+- [x] EU28-D08 بازحساب مستقل heat totals در دو دامنه all-temperature و 15–200°C؛ تطبیق پنج خلاصه cached formula و preview عمومی.
+- [x] EU28-D09 ثبت missing/dash و بازه‌های دمایی به‌صورت مقادیر source-text؛ عدم ساخت endpoint یا تبدیل missing به صفر.
+- [x] EU28-D10 بازبینی scientific scope: refinery/chemical فقط distillation-column reboiler/condenser aggregates؛ EU28 upscaling با production statistics عمدتاً 2016.
+- [x] EU28-D11 ثبت disposition: sector-level waste-heat / heat-pump screening؛ عدم پذیرش به‌عنوان plant-specific stream/HEN یا historian data.
+- [x] EU28-D12 تأیید CI run 49937681171 SUCCESS و ثبت canonical dataset در master register.
+- [x] EU28-D13 ثبت alias navigation-only در README و کنترل ضدتکرار در رجیستر.
+
+**Gate:** CLOSED FOR EU28 SECTOR-LEVEL WASTE-HEAT / INDUSTRIAL HEAT-PUMP SCREENING. REFINERY SUBSET IS NOT PLANT-LEVEL OR STREAM-LEVEL HEN DATA; NOT HISTORIAN; NOT INDEPENDENT INDUSTRIAL VALIDATION.
