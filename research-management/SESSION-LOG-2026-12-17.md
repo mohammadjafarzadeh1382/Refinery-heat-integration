@@ -229,3 +229,15 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Created literature/INDUSTRIAL-FOULING-DATASET-SELECTION-AND-VALIDATION-MATRIX-2026-12-17.md, distinguishing acquisition priority from actual availability and specifying separate roles for training, temporal holdout, leave-one-exchanger/branch-out, hydraulic QA, cleaning-event analysis and cross-refinery external validation.
 - Added Algiers E101 CBA 2019 and Brazil Soares 2025 as separate rows in datasets/industrial-refinery-fouling/dataset-register.csv; linked the matrix from the industrial fouling index and updated the status.
 - No raw Historian rows, digitized series or synthetic observations were created. No raw-data acquisition or independent validation is claimed.
+
+
+## EPA ICR — official public-asset and attachment-level audit
+
+- Re-opened the current EPA landing page and reconciled its Component 1–4 listings against the committed acquisition manifest, dataset README, QA report and docket crosswalk.
+- Confirmed the repository archive subset: 15 original binaries (Component 1 non-CBI ACCDB; three Component 2 ZIPs; eleven docket memorandum PDFs).
+- Identified one separately listed Component 3 Excel workbook and eight separately listed Component 4 companion summary spreadsheets that are not in the repository. Added eight explicit spreadsheet rows to `datasets/EPA-2011-Refinery-ICR/EPA-DOCKET-ITEM-CROSSWALK.csv`.
+- Clarified that each memo and its companion spreadsheet may share one docket URL; a mirrored memo PDF does not establish that the spreadsheet attachment was acquired. Attachment-level IDs and checksums remain unverified.
+- Reconfirmed that EPA directs users to individual facility submissions in docket documents 0064–0069; the set has not been screened attachment-by-attachment for public/non-CBI status. Two standalone Component 2 ACCDB files remain unmirrored.
+- Created `datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md` and updated the EPA README, component register and QA report.
+- Scientific boundary: EPA ICR is supporting refinery/unit/emissions/feed-chemistry context, not a stream-level HEN dataset or raw Historian/fouling time series.
+- No additional binaries were downloaded or committed in this step; no CI result is claimed for these documentation-only commits.
