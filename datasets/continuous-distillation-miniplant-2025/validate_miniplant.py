@@ -158,6 +158,135 @@ def yaml_event_rows(path: str, document: dict) -> tuple[list[dict], list[dict]]:
     return event_rows, condition_rows
 
 
+def parse_clock_seconds(value: str) -> int | None:
+    match = re.search(r"(\\d{1,2}):(\\d{2})(?::(\\d{2}))?$", str(value).strip())
+    if not match:
+        return None
+    return int(match.group(1)) * 3600 + int(match.group(2)) * 60 + int(match.group(3) or 0)
+
+
+def in_clock_window(clock: int, start: int, end: int) -> bool:
+    if start <= end:
+        return start <= clock <= end
+    return clock >= start or clock <= end
+
+
+def label_distribution(rows: list[dict], label_name: str) -> dict:
+    counts = Counter()
+    for row in rows:
+        try:
+            labels = json.loads(row["label_values_json"])
+        except (KeyError, json.JSONDecodeError):
+            continue
+        value = labels.get(label_name, "")
+        if value != "":
+            counts[value] += 1
+    return dict(counts)
+
+
+def build_event_label_crosswalk(events: list[dict], observations: list[dict]) -> list[dict]:
+    from collections import defaultdict
+    by_csv = defaultdict(list)
+    for row in observations:
+        by_csv[row["csv_file"]].append(row)
+    result = []
+    advanced_columns = [
+        "Label (advanced/hard fault)",
+        "Label (advanced/soft fault)",
+        "Label (advanced/controller fault)",
+    ]
+    for event in events:
+        csv_file = event["metadata_file"][:-5] + ".csv" if event["metadata_file"].lower().endswith(".yaml") else ""
+        rows = by_csv.get(csv_file, [])
+        start = parse_clock_seconds(event.get("event_beginning", ""))
+        end = parse_clock_seconds(event.get("event_end", ""))
+        cause_start = parse_clock_seconds(event.get("perturbation_beginning", ""))
+        cause_end = parse_clock_seconds(event.get("perturbation_end", ""))
+        if not rows:
+            result.append({
+                "metadata_file": event["metadata_file"], "csv_file": csv_file,
+                "event_index": event["event_index"], "event_id": event["event_id"],
+                "event_beginning": event["event_beginning"], "event_end": event["event_end"],
+                "perturbation_beginning": event["perturbation_beginning"],
+                "perturbation_end": event["perturbation_end"],
+                "match_status": "no_matching_time_series_csv",
+            })
+            continue
+        if start is None or end is None:
+            result.append({
+                "metadata_file": event["metadata_file"], "csv_file": csv_file,
+                "event_index": event["event_index"], "event_id": event["event_id"],
+                "event_beginning": event["event_beginning"], "event_end": event["event_end"],
+                "perturbation_beginning": event["perturbation_beginning"],
+                "perturbation_end": event["perturbation_end"],
+                "match_status": "event_window_missing_or_unparseable",
+            })
+            continue
+        visible_rows = [r for r in rows if in_clock_window(int(r["clock_seconds"]), start, end)]
+        candidate_days = sorted({r["date_component"] for r in visible_rows if r["date_component"]})
+        has_calendar_dates = any(r["date_component"] for r in rows)
+        minute_precision_candidates = sum(1 for r in visible_rows if r["timestamp_precision"] == "minute")
+        second_precision_candidates = len(visible_rows) - minute_precision_candidates
+
+        cause_to_visible = []
+        visible_to_cause_end = []
+        recovery = []
+        if cause_start is not None and cause_end is not None:
+            cause_to_visible = [r for r in rows if in_clock_window(int(r["clock_seconds"]), cause_start, start)]
+            visible_to_cause_end = [r for r in rows if in_clock_window(int(r["clock_seconds"]), start, cause_end)]
+            recovery = [r for r in rows if in_clock_window(int(r["clock_seconds"]), cause_end, end)]
+            sequence = [cause_start, start, cause_end, end]
+            unwrapped = [sequence[0]]
+            for value in sequence[1:]:
+                while value < unwrapped[-1]:
+                    value += 86400
+                unwrapped.append(value)
+            phase_order = "ordered" if unwrapped == sorted(unwrapped) else "review"
+        else:
+            phase_order = "not_applicable_no_complete_perturbation_window"
+
+        common_all = label_distribution(visible_rows, "Label (common/all)")
+        advanced_visible = {label: label_distribution(visible_rows, label) for label in advanced_columns}
+        advanced_cause = {label: label_distribution(cause_to_visible, label) for label in advanced_columns} if cause_to_visible else {}
+        advanced_recovery = {label: label_distribution(recovery, label) for label in advanced_columns} if recovery else {}
+        result.append({
+            "metadata_file": event["metadata_file"],
+            "csv_file": csv_file,
+            "event_index": event["event_index"],
+            "event_id": event["event_id"],
+            "event_class": event["event_class"],
+            "event_beginning": event["event_beginning"],
+            "event_end": event["event_end"],
+            "perturbation_beginning": event["perturbation_beginning"],
+            "perturbation_end": event["perturbation_end"],
+            "event_category": event["event_category"],
+            "recovery_action": event["recovery_action"],
+            "affected_system_id": event["affected_system_id"],
+            "affected_system_label": event["affected_system_label"],
+            "phase_order_status": phase_order,
+            "matching_csv_row_count": len(rows),
+            "visible_window_candidate_row_count": len(visible_rows),
+            "calendar_dated_csv": has_calendar_dates,
+            "candidate_calendar_day_count": len(candidate_days),
+            "candidate_calendar_days_json": json.dumps(candidate_days, ensure_ascii=False),
+            "calendar_day_alignment_status": "ambiguous_multiple_days" if len(candidate_days) > 1 else ("single_day_candidate" if has_calendar_dates and candidate_days else ("clock_only_series" if not has_calendar_dates else "no_candidate_day")),
+            "minute_precision_candidate_rows": minute_precision_candidates,
+            "second_precision_candidate_rows": second_precision_candidates,
+            "visible_window_common_all_distribution_json": json.dumps(common_all, ensure_ascii=False),
+            "visible_window_advanced_label_distributions_json": json.dumps(advanced_visible, ensure_ascii=False),
+            "cause_to_visible_candidate_rows": len(cause_to_visible),
+            "cause_phase_advanced_label_distributions_json": json.dumps(advanced_cause, ensure_ascii=False),
+            "visible_to_cause_end_candidate_rows": len(visible_to_cause_end),
+            "visible_cause_phase_advanced_label_distributions_json": json.dumps(
+                {label: label_distribution(visible_to_cause_end, label) for label in advanced_columns}, ensure_ascii=False
+            ) if visible_to_cause_end else "",
+            "recovery_candidate_rows": len(recovery),
+            "recovery_advanced_label_distributions_json": json.dumps(advanced_recovery, ensure_ascii=False),
+            "match_status": "clock_window_candidate_match_not_calendar_proof",
+        })
+    return result
+
+
 def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float | None, str, bool, bool]:
     """Return seconds, detected format, and whether a calendar date was present."""
     value = value.strip()
@@ -579,6 +708,8 @@ def validate_archive() -> bool:
                     yaml_record["yaml_parse_error"] = str(exc)
                 yaml_inventory.append(yaml_record)
 
+    event_label_crosswalk = build_event_label_crosswalk(anomaly_event_rows, time_label_rows_all)
+
     def write_csv_file(name: str, data: list[dict]) -> None:
         if not data:
             data = [{"status": "no files of this type"}]
@@ -618,6 +749,7 @@ def validate_archive() -> bool:
     write_csv_file("yaml-structure-profile.csv", yaml_structure_profiles)
     write_csv_file("anomaly-event-metadata.csv", anomaly_event_rows)
     write_csv_file("experiment-condition-metadata.csv", experiment_condition_rows)
+    write_csv_file("anomaly-label-window-crosswalk.csv", event_label_crosswalk)
 
     summary = {
         "archive_path_in_repository": str(archive_path.relative_to(REPO_ROOT)),
@@ -635,6 +767,9 @@ def validate_archive() -> bool:
         "yaml_experiment_documents_with_anomaly_events": len({x["metadata_file"] for x in anomaly_event_rows}),
         "yaml_anomaly_event_count": len(anomaly_event_rows),
         "yaml_experiment_condition_rows": len(experiment_condition_rows),
+        "anomaly_label_window_crosswalk_rows": len(event_label_crosswalk),
+        "anomaly_events_with_matching_series_file": sum(1 for x in event_label_crosswalk if x.get("match_status") == "clock_window_candidate_match_not_calendar_proof"),
+        "anomaly_events_with_multiple_calendar_day_candidates": sum(1 for x in event_label_crosswalk if x.get("calendar_day_alignment_status") == "ambiguous_multiple_days"),
         "total_csv_rows": sum(x["row_count"] for x in csv_profiles),
         "total_csv_columns": sum(x["column_count"] for x in csv_profiles),
         "duplicate_rows_screened": sum(x["duplicate_row_count_exact"] for x in csv_profiles),
