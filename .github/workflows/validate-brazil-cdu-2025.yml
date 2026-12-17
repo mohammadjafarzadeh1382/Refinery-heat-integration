@@ -16,5 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate Brazil source evidence
+      - name: Validate Brazil 2025 source evidence
         run: python datasets/industrial-refinery-fouling/BRAZIL-CDU/validate_source_evidence.py
+      - name: Validate separate Apio 2023 source evidence
+        run: python datasets/industrial-refinery-fouling/BRAZIL-CDU/APIO-2023/validate_source_evidence.py
