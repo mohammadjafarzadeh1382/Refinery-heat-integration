@@ -1,58 +1,67 @@
-# QA report — Petrobras FoulingTR and legacy refinery fouling evidence family
+# QA report — Petrobras FoulingTR and linked Brazilian refinery fouling evidence
 
 **Review date:** 2026-12-17  
-**Scope:** Source-level review of 2007 monitoring-system description, 2009 refinery network case, 2011 single-exchanger time series, 2013 multi-exchanger cleaning model and 2024 FoulingTR programme keynote.
+**Scope:** 2007 monitoring-system description; 2009 network case; 2011 single-HX thermal series; 2011 hydraulic branch study; 2011 three-refinery impact study; 2013 network cleaning model; 2024 FoulingTR programme review.
 
-## 1. Verified industrial evidence
+## 1. Verified evidence and newly added primary-source checks
 
-- 2007 publisher abstract: FoulingTR described at a 360,000 bpd Petrobras refinery with a 25-exchanger preheat train.
-- 2011 proceedings: one downstream-desalter exchanger in a 200,000 bpd CDU at a 360,000 bpd refinery; five train branches.
-- 2011 source-reported time series: 378 points over 604 days (April 2005–December 2006) for estimation; 77 points over 245 days (December 2008–August 2009) for prediction after another shutdown. Parameters were not refitted for the second period.
-- 2011 average relative prediction error: 8.9%, compared with FoulingTR-derived Rf. This is a same-exchanger temporal prediction result, not cross-refinery validation.
-- 2011 exchanger geometry: 1,520 tubes, two tube passes, 19.05 mm tube OD and 14.85 mm tube ID. Crude properties include density 819 kg/m³ and heat capacity 2,378 J/(kg·K).
-- FoulingTR process inputs are flow, pressure and temperature signals from the PI System. Petrox and Xist are used in the simulation/rating chain; Rf is derived from process data and is not a direct Rf sensor channel.
-- 2009 publisher record describes one real Brazilian refinery network and acknowledges Petrobras data access, but does not establish a precise asset/tag/time-series crosswalk in the accessible record.
-- 2013 proceedings describe 35 exchangers (IDs 28–62), five branches, and exclusion of the post-preflash section because monitoring was not installed there. Stream data are based on Assis et al. (2012); full network/equipment data are referenced to Oliveira Filho et al. (2009).
-- 2013 cleaning outputs are modelled: linear assumed fouling rates, weekly time steps, 105-week horizon and 65 scheduled cleaning actions. These are not actual maintenance records.
-- 2024 proceedings describe an 18-year FoulingTR programme across more than 20 distillation units. This is programme scope, not one continuous public dataset.
+- **2007:** FoulingTR described at a 360,000 bpd Petrobras refinery with a 25-exchanger preheat train.
+- **2011 thermal:** one downstream-desalter exchanger in a 200,000 bpd CDU at a 360,000 bpd refinery; five train branches; 378 estimation points/604 days and 77 post-shutdown prediction points/245 days; source-reported 8.9% average relative prediction error.
+- **2011 hydraulic (newly audited):** one Brazilian refinery branch with seven exchangers HE-1A–HE-7A, eight pipe segments and two pressure indicators at branch extremities. Operational flow/pressure-drop plots cover 2007-02 to 2008-03. Effective branch fouling thickness is model-fitted at 0.12–0.54 mm. First-HX Rf is reported as 0.000248–0.001118 m²·K/W using assumed deposit conductivity 0.5 W/(m K).
+- **2011 three-refinery impact (expanded):** three anonymized refinery trains have throughputs 190,000/105,000/308,000 bpd and horizons 2,076/1,250/1,574 days. Mean absorbed-energy reductions are 10.5%/16.2%/6.9%. The paper provides aggregate clean/dirty heat-load comparisons and plots, not raw row-level files.
+- **2013:** 35 exchangers (IDs 28–62), five branches; 105-week model horizon and 65 optimized cleaning actions. These actions are not historical work orders.
+- **2024:** 18-year programme and more than 20 distillation units; programme-level scope, not a continuous public CSV.
 
-## 2. Lineage and scope checks
+## 2. Hydraulic formula check
 
-The 2007 and 2011 sources likely describe a related FoulingTR deployment at a 360,000 bpd refinery, but exact exchanger tag mapping is not published. The 2011 series is a single-exchanger cohort, not 25 independent exchanger series.
+The 2011 hydraulic paper gives a cylindrical deposit relation. Recalculation with the published HE-1A tube inner diameter (14.85 mm), assumed fouling conductivity (0.5 W/(m K)) and rounded thickness endpoints gives:
 
-The 2013 network model contains 35 exchangers, while the 2007 system description gives 25 monitored exchangers. The 2013 paper also excludes a section lacking monitoring. This difference is unresolved; retain the two counts as distinct source statements.
+| Thickness | Recalculated Rf | Published approximate Rf | Relative difference |
+|---:|---:|---:|---:|
+| 0.12 mm | 0.0002419605 m²·K/W | 0.000248 | −2.44% |
+| 0.54 mm | 0.0011212872 m²·K/W | 0.001118 | +0.29% |
 
-The 2009, 2011 and 2013 publications form a related Petrobras industrial research family through authorship, acknowledgements and explicit citations. Exact same-refinery, same-tag and row-level overlap is not proven for every paper. Do not count them as multiple independent refineries or merge their values.
+This is an approximate endpoint consistency check only. Rounded thickness, figure reading and the mapping between branch-effective thickness and first-HX Rf can explain the residual. It is not pointwise validation. The conductivity is an assumption, not measured deposit characterization.
 
-## 3. Data and modelling limitations
+## 3. Lineage and independence controls
 
-1. The 2011 article reports 455 observations across two separated periods, but the original 455-row file is not publicly provided in the source reviewed.
-2. Exact timestamps, timezone, sampling cadence, PI tag names, native units, scale factors, quality flags and calibration history are unavailable.
-3. The 2011 Rf target is calculated by FoulingTR from process measurements and simulation/rating tools. Keep raw process tags separate from derived Rf.
-4. The 8.9% prediction error is source-reported and was not independently reproduced. It is not evidence of cross-site generalization.
-5. The 2013 65 cleaning actions are optimization outputs, not a historical maintenance log.
-6. The 2013 linear fouling rates and clean-at-start condition are model assumptions, not measured per-exchanger histories.
-7. The 25-versus-35 exchanger scope and the precise 2009/2011/2013 asset lineage remain unresolved.
-8. The 2024 18-year / 20+ unit programme statement does not establish public availability of a continuous 18-year raw series.
+- 2007 25-HX monitoring scope versus 2013 35-HX model scope remains unresolved.
+- The 2011 thermal one-HX series and 2011 hydraulic seven-HX branch study have related authorship/Petrobras acknowledgements, but no exact common plant/tag/row crosswalk; do not merge.
+- The 2011 three-refinery aggregate study names three anonymized plants and says FoulingTR was installed in four Brazilian refineries. It does not map those three to the 360,000-bpd thermal case. Keep separate.
+- 2009/2013 network data are related by references, but row-level overlap is not established.
+- The 2024 18-year/20+ unit review is programme evidence, not an additional raw dataset.
 
-## 4. Evidence ledger and validator
+## 4. Data and modelling limitations
 
-- source-evidence.csv: 52 source-attributed facts and explicit repository assessments.
-- validate_source_evidence.py: checks row count, unique IDs, required columns and selected lineage/provenance assertions.
-- Full audit: literature/PETROBRAS-LEGACY-FOULING-LINEAGE-AUDIT-2007-2013-2024-2026-12-17.md.
+1. No source reviewed provides the original 455 thermal rows or raw hydraulic branch series.
+2. Exact timestamps, timezone, cadence, PI tag names, native units, scale factors, quality flags and calibration history are unavailable.
+3. Thermal Rf is calculated by FoulingTR using process measurements and simulation/rating tools; it is not a direct sensor channel.
+4. Hydraulic deposit thickness is an effective fitted parameter based on branch-level pressure drop; it is not a measured deposit thickness per exchanger.
+5. The 8.9% prediction error is source-reported and was not independently reproduced.
+6. Three-refinery cost/emission values read from figures are approximate; do not treat them as exact source tables or audited financial/environmental measurements.
+7. The 2013 65 cleaning actions are optimization outputs, not a historical maintenance log.
+8. The 25-versus-35 exchanger scope and exact 2009/2011/2013 asset lineage remain unresolved.
+9. No actual cleaning event chronology or raw refinery historian data was acquired.
+
+## 5. Evidence ledger and validator
+
+- source-evidence.csv: 70 source-attributed facts and repository assessments.
+- validate_source_evidence.py: checks row count, unique IDs, required columns, lineage assertions and the cylindrical Rf endpoint arithmetic.
+- Comprehensive report: literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md.
+- Calculation ledger: literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv.
 
 Run:
 ~~~bash
 python datasets/industrial-refinery-fouling/PETROBRAS-FOULINGTR/validate_source_evidence.py
 ~~~
 
-A validator PASS confirms evidence-ledger structure only. It does not validate the underlying plant measurements, reproduce FoulingTR, or establish model performance.
+A validator PASS confirms evidence-ledger structure and arithmetic from published rounded inputs only. It does not validate plant measurements, reproduce FoulingTR or establish predictive performance.
 
-## 5. Acceptance
+## 6. Acceptance
 
-**ACCEPTED AS:** industrial FoulingTR programme evidence; a source-reported single-exchanger temporal case with a separated post-shutdown prediction window; and a linked network-optimization case.
+**ACCEPTED AS:** industrial FoulingTR programme evidence; a source-reported same-exchanger post-shutdown temporal case; a separate branch-level hydraulic fouling method case; three anonymized plant-level impact cases; and linked network-optimization evidence.
 
-**NOT ACCEPTED AS:** a public raw Historian dataset, a 455-row downloadable benchmark, an independent cross-refinery test set, or a verified plant cleaning-event history.
+**NOT ACCEPTED AS:** a public raw Historian dataset, a downloadable 455-row benchmark, a pointwise hydraulic time series, independent cross-refinery validation, or a verified plant cleaning-event history.
 
 **Raw historian:** not acquired.  
 **Author/refinery clarification:** not received.  
