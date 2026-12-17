@@ -9,7 +9,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `PINCHCO-Case-23-Bandar-Imam` | 6 hot + 10 cold streams; utility data and balance checks | Source describes a simplified grass-roots study; C10 has ~13.044% balance discrepancy |
 | `PINCHCO-Case-24-Crude-Fractionation` | 11 hot + 2 cold streams; utility data and balance checks | Source PDF binary not mirrored |
 | `Zawia-refinery-2026` | 3 hot + 4 cold streams, reported mCp, energy-balance validation, retrofit targets/economics | CC BY-NC 4.0; table/prose count inconsistency flagged in README |
-| `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot process streams, crude feed in sequential heating stages, 19 exchanger records, energy targets and retrofit outcomes | Crude CP values are segment averages derived from reported enthalpy and temperature |
+| `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot streams + 4 sequential crude-feed stages; 19 exchangers; 16 TBP points; utility targets; detailed Tables 3/4 retrofit area and cost records | Two derived CP values corrected; source Table 4 cost rows are USD 84 below stated total; not raw historian or fouling time series |
 | `Canadian-FCC-refinery-2012` | 15 exchanger service rows, operating/economic inputs, utility targets | Simplified plant-based case; mCp not published; non-commercial reproduction with attribution |
 | `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
 | `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
@@ -194,3 +194,12 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [Generated row-level validation report](Kaduna-refinery-VDU-pinch-2021/validation/VALIDATION-REPORT.md).
 - [Independent PDM target reconstruction](Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md) and [machine-readable comparison](Kaduna-refinery-VDU-pinch-2021/validation/pdm-target-reconstruction.csv).
 - The source stream duties are formula-derived, not independent measurements. The PDM utility reconstruction is close but not exact; the TAC discrepancy (1.662 vs 1.663 million USD/year) and received/accepted date chronology issue are preserved.
+
+
+### Kuwait CDU preheat-train source and QA update — 17 December 2026
+- [Scientific suitability review](Kuwait-refinery-CDU-preheat-train-2021/SCIENTIFIC-SUITABILITY-REVIEW.md).
+- [Source transcription QA report](Kuwait-refinery-CDU-preheat-train-2021/validation/QA-REPORT.md).
+- [Retrofit area/cost reconciliation](Kuwait-refinery-CDU-preheat-train-2021/validation/RETROFIT-COST-RECONCILIATION.md).
+- New public appendix transcription: [16-point crude assay TBP table](Kuwait-refinery-CDU-preheat-train-2021/processed/crude-assay-tbp.csv).
+- Two repository-derived CP fields (H8 and C1-HEN1) were corrected against the documented |ΔH|/|ΔT| calculation; old values are preserved in the audit CSV. Detailed Table 3/4 cost and area checks retain source arithmetic discrepancies rather than correcting the paper silently.
+- CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961913581 — SUCCESS.
