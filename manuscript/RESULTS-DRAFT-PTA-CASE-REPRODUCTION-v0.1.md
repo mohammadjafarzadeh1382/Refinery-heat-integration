@@ -2,7 +2,7 @@
 
 **Version:** 0.1 (working manuscript text)  
 **Prepared:** 2026-12-18  
-**Status:** Preliminary results draft; based on the committed seven-row PTA summary CSV and provenance manifest. The full interval-level JSON batch is not currently present in the branch tree and must be restored/verified before the results are considered fully reproducible from the repository alone.
+**Status:** Preliminary results draft; the seven-run interval-level JSON, summary CSV, figure-data CSVs and provenance manifest are committed and hash-checked on `feature/pta-engine-v0.1`. Push and pull-request GitHub Actions runs pass on the current workflow revision. Independent source-transcription review and publication-quality figure rendering remain outstanding.
 
 ## 4. Results
 
@@ -48,11 +48,11 @@ These checks support the numerical implementation against known teaching example
 
 ### 4.6 Reproducibility and software verification status
 
-The recorded local verification checkpoint reports 14 passing tests, successful Python compilation, successful validation of all seven result objects against the repository JSON Schema, and a maximum absolute energy-identity residual of approximately (3.64\times10^{-12}) kW. The seven-row summary CSV and provenance manifest are committed and their Git blob identifiers are recorded in the repository.
+The verification checkpoint reports 14 passing tests, successful Python compilation, successful validation of all seven result objects against the repository JSON Schema, and a maximum absolute energy-identity residual of approximately (3.64\\times10^{-12}) kW. The seven-run interval-level JSON, seven-row summary CSV, two figure-data CSVs and provenance manifest are committed. The JSON SHA-256 is `9b946291ae3a8e4894acb1e647c786fb6fc8a1efc01e5e3f48c8db0a0e43f4a7`; the summary CSV SHA-256 is `5bd6e1b1ee3fdc04212d43fdd45b7f0125c873edab4b9aecca3417e27163cf7a`.
 
-The provenance manifest records the SHA-256 of the full interval-level batch JSON, but the corresponding file `results/pta/CASE-RUNS-2026-12-18.json` is not present in the current branch tree. This discrepancy must be resolved by restoring the exact batch bytes and verifying the recorded SHA-256, or by regenerating the batch from the exact committed inputs and then updating the manifest. Until that is done, the repository does not yet provide the complete interval-level output needed for end-to-end reproduction.
+The interval-level batch JSON `results/pta/CASE-RUNS-2026-12-18.json` is present in the current branch. Its SHA-256 and Git blob SHA-1 match the values recorded in the provenance manifest. A fresh download of the latest successful push-run artifact independently reproduced the same JSON SHA-256 and the same summary CSV SHA-256; the ZIP digest also matched the artifact metadata.
 
-GitHub-hosted Actions retries have continued to return failed jobs with empty step arrays and unavailable logs. This does not identify a code-level assertion failure, but it also does not constitute a passing hosted CI result. The manuscript should report local verification and hosted-CI status separately.
+GitHub-hosted Actions now pass on the current workflow revision. Push run [50187189655](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187189655) completed all steps, including regeneration, schema validation, the output-commit step and artifact upload. Pull-request run [50187197131](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187197131) independently passed tests, case reproduction and schema validation; its output-commit step was correctly skipped for a pull-request event. The current branch head is `34adf6aaf17aa36a3cc4fb5ed53bb8fb712ddd50`.
 
 ## 5. Interpretation and limits
 
@@ -62,12 +62,11 @@ The present results do not yet demonstrate that provenance screening changes a f
 
 ## 6. Required analyses before results freeze
 
-1. Restore or regenerate and commit `results/pta/CASE-RUNS-2026-12-18.json`; verify its SHA-256 against the manifest and verify the manifest itself.
-2. Re-run the runner from a clean checkout and confirm all seven rows, interval cascades and source-hash guards.
-3. Produce publication-quality figures from the verified JSON: (a) QHmin/QCmin versus ΔTmin for Zawia; (b) heat recovery versus ΔTmin; and (c) a source-lineage/evidence-class diagram for the three refinery cases.
-4. Complete a predeclared source-conflict scenario comparison for the Zawiya CDU versions without substituting 2022 values into the 2026 base case.
-5. Decide whether the Shiraz exchanger-side residuals can be quantitatively reconciled from the published schedule; if not, retain them as an explicit limitation.
-6. Obtain independent human review of source transcriptions, the PTA equations and the reported results.
-7. Do not freeze or submit the manuscript while hosted CI remains undiagnosable and the full interval-level batch artifact is absent.
+1. The full batch JSON and provenance manifest are now committed and hash-verified; retain the clean-checkout CI run as the reproducibility record.
+2. Render publication-quality figures from the verified outputs: (a) QHmin/QCmin versus ΔTmin for Zawia; (b) heat recovery versus ΔTmin; and (c) a source-lineage/evidence-class diagram for the three refinery cases.
+3. Complete the predeclared Zawiya CDU source-conflict comparison using only source-supported values; retain the 2022 version as comparison-only because its cold-stream duties conflict with CP×ΔT.
+4. Complete an independent second-person review of source transcriptions, equations, case boundaries and figure labels.
+5. Resolve or retain explicitly the Shiraz exchanger-side segment residuals; do not force reconciliation from insufficient published information.
+6. Do not freeze or submit the manuscript until figure production, independent review and the remaining source-conflict interpretation are complete.
 
 **Claim boundary:** These are preliminary computational reproductions of published steady-state case tables plus academic numerical regression benchmarks. They are not independent refinery measurements, experimental validation, or temporal fouling-model validation.
