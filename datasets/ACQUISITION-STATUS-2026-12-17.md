@@ -451,3 +451,10 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Evidence ledger: 45 source-attributed rows; raw data acquisition: NOT_ACQUIRED; exact cadence, per-exchanger row counts, timestamps, tag dictionary and cleaning events: NOT_DISCLOSED.
 - CI runs created: 50066594207 and 50066649220; final outcome must be checked before marking validation PASS.
 - Acquisition remains OPEN pending author/data-owner permission and delivery of raw CSV plus data dictionary.
+
+
+## Audit closure cross-check — Japan, Brazil, Esfahan and TOTAL SmartPM
+- Japan 2022 published-evidence CI: PASS, run 50066473857. Raw 31-case files remain unavailable.
+- Brazil 2025 published-evidence CI: PASS, run 50066649220. The earlier failed run 50066594207 used a validator assertion corrected in the successful commit; raw CSV remains unacquired.
+- Esfahan/EORC lineage: bibliographic DOI correction committed. 2013 DOI 10.1016/j.applthermaleng.2012.08.025; 2015 DOI 10.1016/j.applthermaleng.2015.06.045. Underlying time-series export and exact asset/cycle crosswalk remain open.
+- TOTAL Normandy/Grandpuits: conference 2019 and journal 2022 publication lineage cross-referenced; two refinery sites, one related case-study family. Raw historian exports remain unavailable.
