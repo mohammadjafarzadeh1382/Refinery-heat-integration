@@ -1,0 +1,44 @@
+# QA report — Preem Sweden and unnamed US refinery deposit-aging case studies
+
+**Review date:** 2026-12-17  
+**Primary source:** Ishiyama et al., 2017 HECF proceedings; journal version *Heat Transfer Engineering* 41(2), 115–126, DOI 10.1080/01457632.2018.1522072.
+
+## 1. Publication lineage and case boundaries
+The 2017 conference paper and 2019/2020 journal version describe the same two case studies. They are not independent datasets:
+- Preem Göteborg refinery, Sweden.
+- One unnamed US refinery.
+
+Keep the two cases separate. The Preem co-author is affiliated with Preem and the journal record acknowledges Preem supplied monitoring data.
+
+## 2. Preem case — published summary checks
+- Downstream of the desalter, crude is split into five branches.
+- Pressure drop is measured across exchanger groups E45, E5AB and E50ABC.
+- Published Table 2 values are transcribed in the CSV: area per shell 730, 405 and 260 m² respectively, with source-reported ranges for clean U, surface temperature and shear stress.
+- E45 is reported at about 1,500 tubes per shell and four tube-side passes.
+- E45 periods: A = 2015-08-09 to 2015-09-03; B = 2015-09-25 to 2015-10-07.
+- Pressure-drop measurement uncertainty is assumed ±10%; deposit roughness is bracketed at 43 and 200 μm.
+- Deposit thermal conductivity is inferred through λf=δ/Rf; thickness and fouling resistance are calculated from thermal/hydraulic performance. These are not direct measurements of deposit conductivity.
+- The source says crude blends varied between observation periods and cannot be disclosed for confidentiality.
+
+## 3. US case — cleaning event checks
+The conference paper reports three years of monitoring for one exchanger downstream of the desalter. The five cleaning events are transcribed exactly:
+A 17–22 Mar 2006 hydro blasting; B 22 Jul–9 Aug 2006 gas-oil wash; C 25 Mar–5 Apr 2007 gas-oil wash; D 8–17 Jan 2008 gas-oil wash; E 28 Oct 2008–2 Jan 2009 hydro blasting.
+
+The source notes a plant shutdown at end-2008 and says some bypass actions were not recorded and therefore were not included in calculations. This is a material missing-event limitation for reconstructing the US series.
+
+## 4. Data sufficiency
+Published summary tables and cleaning dates are available, but no row-level raw Historian series, timestamps, sampling cadence, complete tag dictionary or raw quality flags are publicly supplied. Figures contain derived fouling resistance, deposit thickness, conductivity and heat-transfer coefficient profiles. They are not original process-tag exports.
+
+The Preem estimates depend on pressure-drop measurement and assumed surface roughness. The reported ±10% pressure-drop uncertainty must be propagated in any reproduction. The US cleaning analysis has incomplete bypass-event history.
+
+## 5. Acceptance
+**PASS:** 25-row evidence ledger; three Preem group summaries; five US cleaning events; date and asset boundary checks.  
+**ACCEPTED AS:** industrial deposit-aging evidence and cleaning-event reference.  
+**NOT ACCEPTED AS:** raw Historian, complete time-series training set, or independent external validation.
+
+## 6. Open actions
+1. Request separate Preem and US raw exports with timestamps, cadence and tag dictionaries.
+2. Obtain Preem crude-blend identifiers or confidentially anonymized composition classes.
+3. Obtain the exact pressure-drop measurement locations and instrument uncertainty records.
+4. Obtain US bypass logs and reconcile all bypass/cleaning events.
+5. Separate measured variables from SmartPM-derived Rf, deposit thickness and thermal conductivity.
