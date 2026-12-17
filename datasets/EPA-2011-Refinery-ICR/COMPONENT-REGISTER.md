@@ -95,3 +95,12 @@ All member SHA-256 values are stored under datasets/EPA-2011-Refinery-ICR/valida
 The all-pollutants ZIP contains one Access database member, uncompressed size 597,458,944 bytes. A temporary, read-only Jackcess inventory reports one user table (Actual_HAPs+CAPs+Other), 350,743 rows, 66 fields and 13 indexes, with no table-metadata errors. Its 66 field definitions are 50 TEXT, 13 DOUBLE, 2 LONG and 1 BOOLEAN.
 
 Relevant schema names include facility/emission/process/release-point IDs, pollutants, emissions per year, stack height/diameter, exit-gas temperature/velocity/flow rate, fugitive dimensions and source/default flags. These are emissions-inventory/stack-source descriptors; they do not form process hot/cold streams, exchanger data or HEN connectivity. No row values were exported, and default/measurement provenance has not been assessed at row level.
+
+
+## Attachment-level audit update — 17 December 2026
+
+The current EPA landing page explicitly lists one Component 3 non-CBI Excel workbook and eight Component 4 companion summary spreadsheets. The current repository contains the corresponding memo PDFs but not those spreadsheet attachments. The same docket URL is used for each memo/spreadsheet pair; a mirrored memo PDF is not proof that the spreadsheet attachment has been acquired. The crosswalk now has separate rows for all eight Component 4 spreadsheets and retains the Component 3 workbook as not mirrored.
+
+EPA also identifies individual facility submissions in docket documents 0064–0069. These are not treated as one freely downloadable public bundle: every attachment must be screened for non-CBI status and relevance before acquisition. The two large Component 2 ACCDB files remain separately unmirrored.
+
+See [EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md](EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md) for the reconciled inventory, scientific disposition and acceptance criteria.
