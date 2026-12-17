@@ -1,0 +1,100 @@
+# Data-quality and scientific-suitability report — refinery decarbonization v11
+
+**Review date:** 17 December 2026  
+**Current data record:** Zenodo 18142145 (v11), https://doi.org/10.5281/zenodo.18142145  
+**Historical data record:** Zenodo 14059681 (v3)  
+**Shared concept DOI:** https://doi.org/10.5281/zenodo.11200978  
+**Associated article:** Ma et al. (2026), *Nature Chemical Engineering*, 3, 298–310. https://doi.org/10.1038/s44286-026-00394-z.
+
+## 1. Acquisition and version lineage
+
+The v11 archive contains seven XLSX workbooks and two uncertainty CSV files. The seven workbooks have same-named counterparts in v3; the two uncertainty CSV files are new in v11. The original source workbooks remain unchanged in `raw/18142145/` and the v3 files remain preserved in `raw/14059681/`.
+
+The official Zenodo records identify v3, v11 and the model-code record 18142127 under concept DOI 10.5281/zenodo.11200978. This is a true version-lineage comparison, not two unrelated datasets.
+
+## 2. Process-unit emissions table
+
+The exported process-unit emissions workbook contains 1,062 refinery records and nine source data fields:
+
+- refinery number;
+- region;
+- configuration type;
+- CO₂ emissions from furnaces and boilers (kg/bbl);
+- CO₂ emissions from SMR (kg/bbl);
+- CO₂ emissions from FCC (kg/bbl);
+- hydrogen produced by SMR (kg/bbl);
+- coke produced by FCC (kg/bbl);
+- CO₂ emissions from refinery fuel gas (RFG) (kg/bbl).
+
+All 1,062 rows have a unique refinery number from 1 to 1,062. No blank cells were found in the nine data fields in this exported table. The records cover ten regions and ten detailed configuration labels.
+
+### Configuration-label crosswalk
+
+The process-unit workbook and Figure 4a have the same 1,062 refinery IDs in the same row order. Their configuration labels are not always written at the same level of detail. The ID-based crosswalk is exact for all rows:
+
+| Process-unit workbook label | Figure 4a label | Records |
+|---|---|---:|
+| Deep coking (FCC) | Deep (FCC) | 70 |
+| Deep cracking (FCC) | Deep (FCC) | 51 |
+| Deep coking (FCC&GO-HC) | Deep (FCC&GO-HC) | 147 |
+| Deep cracking (FCC&GO-HC) | Deep (FCC&GO-HC) | 110 |
+| Hydroskimming | Hydroskimming | 503 |
+| `Mediumn (FCC&GO-HC)` | Medium (FCC&GO-HC) | 66 |
+| Medium (FCC) | Medium (FCC) | 96 |
+| Deep coking (GO-HC) | Deep (GO-HC) | 3 |
+| Deep cracking (GO-HC) | Deep (GO-HC) | 4 |
+| Medium (GO-HC) | Medium (GO-HC) | 12 |
+
+The string `Mediumn` is preserved as found in the source; it is a probable spelling error, not silently corrected source data. The crosswalk should be applied only in a derived table, retaining the original label and refinery ID.
+
+The FCC emissions and coke-production fields each contain 519 zero values. These are source values, not missing-value markers; retain them as zero unless the paper or source documentation establishes a different interpretation.
+
+## 3. Version comparison: v3 versus v11
+
+The workbook comparison is recorded in `RELATED-DEPOSIT-COMPARISON.csv`.
+
+- `Real-world examples.xlsx` is byte-identical across versions.
+- The process-unit carbon-emissions workbook has zero changed non-empty cells in the cell-level comparison, although its file SHA-256 differs. The numerical cell content therefore appears unchanged; the binary difference should not be interpreted as a data-value change.
+- `The future economic costs and learning rates...` workbook has 720 changed non-empty cells.
+- Figure 2 and Figure 3 contain multiple changed cells.
+- Figure 4 contains substantive changes, including 962 changed cells in Figure 4a. In sheets 4d/4g/4j/4m, the comparison reports a major row-count change from 14,055 non-empty rows in v3 to 356 in v11. This requires interpretation against the article before combining the versions.
+- Figure 5 contains substantial cell-level changes.
+- The two uncertainty CSVs are new in v11.
+
+Do not overwrite v3 with v11. Retain the comparison file, source checksums and version-specific workbooks.
+
+## 4. Technology-cost table: screening flags
+
+The technology-cost workbook contains 51 annual rows covering 2021–2070. It reports multiple cost series in 2020 US dollars per barrel, per tonne of CO₂ and per kilogram of hydrogen. Several learning-rate columns contain negative values; one recorded value is approximately -0.478. Negative values are not automatically errors, but the unusually large magnitude must be traced to its formula/source and checked against the paper and uncertainty assumptions before use. Do not clip or replace it during cleaning.
+
+## 5. Real-world examples
+
+The workbook contains 13 data records, including refinery-related CCS projects, pilot/demonstration facilities and other industrial examples. It is a contextual case list, not a time-series operating dataset or a complete refinery project inventory. Facility status, capture rates, dates and references need record-by-record verification before use as current operational facts.
+
+## 6. Scientific suitability
+
+**Suitable for:**
+- plant-level and process-unit-level emissions baselining;
+- comparing refinery configuration and regional decarbonization pathways;
+- contextualizing emissions from furnaces/boilers, SMR and FCC;
+- technology-cost and uncertainty-scenario analysis;
+- selecting refinery classes for follow-up stream-level data acquisition.
+
+**Not suitable by itself for:**
+- reconstructing hot and cold process streams;
+- calculating Pinch targets, heat duties or heat-capacity flow rates;
+- exchanger-network design or retrofit optimization;
+- fouling/coking degradation validation;
+- training a refinery process-historian model.
+
+The process-unit intensity fields are reported in kg/bbl. They are not annual plant emissions and cannot be summed into annual emissions without a compatible throughput basis. The article's process-emission boundary and excluded electricity-related emissions must also be retained when describing the dataset.
+
+## 7. Remaining validation
+
+1. Verify the interpretation of Figure 4d/4g/4j/4m version changes against the article's supplementary information.
+2. Reconcile the technology-cost learning-rate outlier and all negative learning rates with source formulas.
+3. Confirm the configuration crosswalk against the paper's definitions.
+4. Verify the 13 real-world examples and their present-day status from primary project sources.
+5. Keep all raw data immutable and perform any normalization in separate derived outputs.
+
+**Disposition:** USEFUL REFINERY CONTEXT DATA; PROCESS-UNIT EMISSIONS TABLE PASSES STRUCTURAL COMPLETENESS AND ID-CROSSWALK CHECKS; COST AND VERSION-CHANGE FLAGS REMAIN OPEN. NOT A STREAM-LEVEL HEN DATASET.
