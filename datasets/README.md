@@ -234,7 +234,7 @@ Case 24 full QA: `PINCHCO-Case-24-Crude-Fractionation/validation/PREPROCESSING-A
 
 ## Current dataset inventory and evidence coverage
 
-The authoritative 46-record inventory, folder-alias crosswalk, review-status counts, raw time-series availability and independent refinery-Historian gap are documented in [`research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md`](research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md). The master record is [`research-management/MASTER-DATASET-REGISTER.csv`](research-management/MASTER-DATASET-REGISTER.csv). A CLOSED evidence-review status does not mean raw Historian acquisition or independent validation is complete.
+The authoritative 47-record inventory, folder-alias crosswalk, review-status counts, raw time-series availability and independent refinery-Historian gap are documented in [`research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md`](research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md). The master record is [`research-management/MASTER-DATASET-REGISTER.csv`](research-management/MASTER-DATASET-REGISTER.csv). A CLOSED evidence-review status does not mean raw Historian acquisition or independent validation is complete.
 
 
 ## Open industrial Historian and process time-series source register
