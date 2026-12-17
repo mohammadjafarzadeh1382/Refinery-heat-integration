@@ -177,3 +177,13 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - CI: 50010848189 and 50010813597 — SUCCESS. Validator, artifact upload and reproducible QA output commit passed.
 - Scientific review: datasets/Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md.
 - Remaining: obtain full-precision author workbook and resolve Table 4/5/stream-4 conflicts. Not raw historian, not time series, not fouling validation.
+
+## 13. open-data-2022-plus collection — acquisition integrity verified
+
+- 6 Zenodo records, 26 files, 47,515,365 bytes; raw inventory and manifest match exactly.
+- Revised downloader verifies Zenodo-provided source checksums (MD5 where provided) before marking a file verified; separate validator rechecks existence, sizes, SHA-256 and source checksum.
+- CI 50011691100 — SUCCESS: 26/26 verified, zero checksum failures, zero acquisition issues.
+- Licenses remain record-specific: five CC BY 4.0, one CC BY-NC 4.0 (record 14258572).
+- Records include 18755474 particulate fouling measurements; 14258572 variable-capacity heat-pump experiments; 6405324 supercritical CO2 gas-cooler experiments; 14059681 refinery decarbonization context; 15862451 DLR CoBra; 23158813 IndustryForge plant-level energy/emissions.
+- IndustryForge README and data dictionary disagree on build directory and facility-row counts; review before using the refinery subset.
+- Collection-level QA report: datasets/open-data-2022-plus/COLLECTION-QA-REPORT.md. Individual source scientific reviews are pending.
