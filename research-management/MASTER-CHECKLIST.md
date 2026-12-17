@@ -15,10 +15,10 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 
 ## PHASE 1 — ممیزی و تثبیت داده‌ها
 ### Inventory and provenance
-- [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
-- [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
-- [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 13 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
+- [x] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار. مدرک: research-management/inventory/REPOSITORY-FILE-INVENTORY-2026-12-17.csv و REPOSITORY-DIRECTORY-INVENTORY-2026-12-17.csv؛ snapshot بر مبنای commit 1e02fc5eb1a95487da5a1ea6168130c62412bb06.
+- [x] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی. مدرک: REPOSITORY-TREE-SNAPSHOT-2026-12-17.md؛ 885 متن، 72 باینری شناخته‌شده و 105 فایل .dat مبهم؛ طبقه‌بندی مبتنی بر پسوند است.
+- [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی معنایی duplicate محتوا. سه گروه byte-identical بر اساس Git blob SHA شناسایی و ثبت شدند؛ بازبینی نقش هر مسیر، aliasها و duplicate exportها هنوز باز است؛ هیچ فایل حذف نشده است.
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ پس از ثبت Algiers، رجیستر شامل 18 رکورد/family است؛ 43 پوشه سطح اول datasets شناسایی شده‌اند و پوشش کامل همه آن‌ها هنوز انجام نشده است؛ aliasهای نسخه/مسیر مستقل شمرده نشوند.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -528,3 +528,14 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] SCO2-11 ارزیابی domain-transfer از sCO2/BPHE به refinery exchangers.
 
 **Gate:** CLOSED FOR STRUCTURAL / GROUP / DERIVED-DELTA QA; OPEN FOR SENSOR UNCERTAINTY AND CORRELATION REPRODUCTION; NOT REFINERY/FOULING.
+
+## تکمیل‌ها و پیگیری‌های مستند — 2026-12-17
+
+- [x] INV-01 ساخت inventory فایل‌ها/پوشه‌ها برای commit ثابت و کامل.
+- [x] INV-02 ثبت تعداد/حجم پسوندها و تفکیک text/binary/ambiguous با قاعده محافظه‌کارانه.
+- [ ] INV-03 بازبینی معنایی سه گروه exact duplicate و تصمیم درباره نگهداری aliasها؛ حذف خودکار ممنوع.
+- [x] LIN-01 ثبت خانواده شواهد Algiers و تفکیک E101 CBA/FED، E102 و E101 CBA 2019.
+- [x] LIN-02 مستندسازی مغایرت flow ranges و dimensional unit basis در دو مقاله 2025؛ مقادیر منبع دست‌نخورده باقی ماندند.
+- [x] LIT-01 بررسی انتقادی دو systematic review منتشرشده در 2026؛ scope/criteria/counts تفکیک شدند.
+- [ ] LIT-02 اجرای independent multi-database search و PRISMA deduplication برای review خود پروژه.
+- [ ] LIN-03 دریافت داده خام 2019 E101 CBA و پاسخ مکتوب نویسنده درباره units/flow ranges.

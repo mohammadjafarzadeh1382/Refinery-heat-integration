@@ -123,3 +123,14 @@
 | EV-058 | کنترل جمع‌های appendices و source discrepancies | validation/process-hrat-total-reconciliation.csv؛ validation/utility-hrat-total-reconciliation.csv؛ validation/source-discrepancies.csv | اختلاف‌های +4kW، −100kW، −2kW و negative utility options ثبت و نگه داشته شد |
 | EV-059 | حقوق و محدوده داده | REUSE-AND-LICENCE-REVIEW.md؛ LICENSE-AND-ATTRIBUTION.txt؛ DATA-AVAILABILITY.txt | 2022 CC BY4.0؛ 2008/2013/1992 restrictions or rights unresolved; no raw Historian |
 | EV-060 | validator و CI نهایی | validate_crude_preheat.py؛ .github/workflows/validate-crude-preheat-6h1c.yml؛ https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 | SUCCESS؛ tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd؛ artifact 17037643252 |
+
+## 12. شواهد inventory و ممیزی lineage — 2026-12-17
+
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-061 | snapshot کامل Git tree | research-management/inventory/REPOSITORY-TREE-SNAPSHOT-2026-12-17.md؛ source commit 1e02fc5eb1a95487da5a1ea6168130c62412bb06 | tree کامل؛ 1,062 فایل، 210 پوشه، 511,536,369 بایت، 43 پوشه سطح اول datasets |
+| EV-062 | file-level inventory و duplicate groups | research-management/inventory/REPOSITORY-FILE-INVENTORY-2026-12-17.csv؛ REPOSITORY-DIRECTORY-INVENTORY-2026-12-17.csv؛ REPOSITORY-INVENTORY-SUMMARY-2026-12-17.json | SHA، اندازه، extension، classification و سه گروه exact duplicate ثبت شد؛ هیچ فایلی حذف نشد |
+| EV-063 | validator و CI snapshot | scripts/validate_repository_inventory.py؛ .github/workflows/validate-repository-inventory.yml | validator مستقل ایجاد شد؛ وضعیت اجرا پس از push باید از Actions تأیید شود |
+| EV-064 | lineage پالایشگاه الجزایر | literature/ALGIERS-REFINERY-FOULING-LINEAGE-AUDIT-2026-12-17.md؛ datasets/industrial-refinery-fouling/ALGIERS-REFINERY/ | پنج انتشار در سه cluster تجهیز/زمان؛ raw historian موجود نیست؛ flow/unit discrepancy باز است |
+| EV-065 | مرورهای نظام‌مند اخیر | literature/FRESH-SYSTEMATIC-REVIEW-CROSSWALK-2026-12-17.md | Ichsan et al. 2026: 43 مطالعه؛ Soomro et al. 2026: 51 مطالعه؛ دامنه‌ها متفاوت‌اند و countها جمع نمی‌شوند |
+| EV-066 | درخواست داده و clarification | requests/13_ALGIERS_E101_CBA_2019_DATA_AND_UNIT_CLARIFICATION.md؛ research-management/DATA-REQUEST-REGISTER.md | DRAFT / NOT SENT؛ هیچ ایمیل یا درخواست بیرونی ارسال نشد |

@@ -262,3 +262,15 @@
 - Zero duplicate full rows. Derived inlet/outlet CO2/water pressure drops and temperature differences generated for all 302 records; all are non-negative.
 - Source review, data-quality report, sheet export and derived-delta export committed. CI run 50018044750 SUCCESS.
 - Master register now 17 records / 20 columns. Not refinery or fouling data.
+
+## 2026-12-17 — complete repository inventory and Algiers refinery evidence lineage
+
+- Captured a complete, non-truncated Git tree snapshot for source commit 1e02fc5eb1a95487da5a1ea6168130c62412bb06: 1,062 files, 210 directory entries, 511,536,369 bytes (487.84 MiB), including 43 first-level dataset directories.
+- Generated file-level inventory, directory inventory, JSON summary and conservative extension-based classification: 885 text, 72 recognized binary, 105 ambiguous .dat files.
+- Identified three exact duplicate blob groups (six paths). No file was deleted or merged; semantic path-role review remains open.
+- Added a Python inventory consistency validator and path-scoped GitHub Actions workflow.
+- Added Algiers refinery source lineage for Harche et al. 2014/2016, Harche & Mouheb 2022, and the two 2025 Kouidri papers. Classified E101 CBA/FED, E102 and E101 CBA 2019 as distinct equipment/time clusters.
+- Recorded same 2019 E101 CBA asset and 290-day period across the 2025 papers, but retained uncertainty about exact row-level overlap. Identified different reported mass-flow ranges and an apparent 10^3 reciprocal-U unit-basis issue; no conversion or correction was applied.
+- Added two 2026 systematic-review appraisals (43-study and 51-study reviews); their counts are not pooled or treated as unique datasets.
+- Added Algiers family to the master dataset register and a data/unit-clarification request draft. Request status remains DRAFT / NOT SENT.
+- Raw Algiers historian data were not acquired; no independent industrial validation is claimed.
