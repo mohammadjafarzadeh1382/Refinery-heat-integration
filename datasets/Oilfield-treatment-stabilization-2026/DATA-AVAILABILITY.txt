@@ -1,3 +1,9 @@
-The publisher's indexed article text exposes Table 1 (six process streams), Table 2 (seven exchanger/utility entries), Table 3 (five evolved-network entries) and Table 4 (energy comparison); transcriptions and independent QA are archived in streams/ and processed/. These are published engineering table values, not raw historian data. Table 5 remains image-only in accessible HTML and is not transcribed. Supporting source data remain available from the corresponding author upon request. The source stream 4 duty notation “15.373” is preserved and interpreted as 15,373 kW based on CP×ΔT; Table 4 hot-utility scale and arithmetic discrepancies are explicitly flagged. No missing data are inferred.
+The publisher article text provides Table 1 (six process streams), Table 2 (seven exchanger/utility entries), Table 3 (five evolved-network entries), Table 4 (energy comparison) and Table 5 (two economic scenarios). Their transcriptions and independent QA are archived in streams/ and processed/. These are published engineering table values, not raw historian exports. Table 5 was transcribed from the publisher's article HTML text extraction; verify against the original PDF/table image before treating NPV values as high-precision ground truth. Supporting source data remain available from the corresponding author upon request. No missing values are inferred.
+
+Source notation and internal conflicts remain flagged:
+- Table 1 stream 4 duty “15.373” is preserved; 15,373 kW is an interpretation supported by CP × |ΔT| and requires author/workbook confirmation.
+- Table 4 hot-utility capacity scale, cost arithmetic and hot-utility target values conflict across the article.
+- Table 5 NPV values differ from narrative NPV values at both discount rates.
+
 DOI: 10.3390/en19030685
 URL: https://www.mdpi.com/1996-1073/19/3/685
