@@ -16,6 +16,7 @@ Raw files are stored under `raw/<Zenodo-record-id>/`. The authoritative acquisit
 | 2024 | [Variable-capacity heat-pump refrigerant-charge experiments](https://zenodo.org/records/14258572), DOI [10.5281/zenodo.14258572](https://doi.org/10.5281/zenodo.14258572) | Raw data from 75 experiments: temperatures, gauge pressures, volumetric flow rates, compressor electric power and ambient pressure | **Medium-high** — thermodynamic consistency, flow/temperature response and model testing | Heat-pump system, not refinery service; source metadata identifies CC BY-NC 4.0, so retain attribution and non-commercial restrictions |
 | 2022 | [Supercritical CO2 tri-partite gas-cooler experiments](https://zenodo.org/records/6405324), DOI [10.5281/zenodo.6405324](https://doi.org/10.5281/zenodo.6405324) | Experimental data for three brazed-plate heat exchangers across DHW, space-heating and combined modes; inlet pressure, temperature and mass-flow effects | **High for exchanger calculations** — thermal duty, pressure/temperature and flow-response checks | CO2/water heat-pump application, not refinery fluids; license must be read from record metadata and cited |
 | 2024 | [Global oil-refinery plant-level decarbonization pathways](https://zenodo.org/records/14059681), DOI [10.5281/zenodo.14059681](https://doi.org/10.5281/zenodo.14059681) | Supporting spreadsheets, including process-unit-based carbon emissions and plant-level mitigation pathways | **Medium for refinery context** — benchmarking and energy/emissions context | Not stream-by-stream exchanger data; record page currently does not display a clear license, so do not redistribute beyond permitted research use |
+| 2026 (base year 2023) | [IndustryForge plant-level energy demand, production and CO₂ emissions for European industry](https://zenodo.org/records/23158813), DOI [10.5281/zenodo.23158813](https://doi.org/10.5281/zenodo.23158813) | Plant/facility master and energy-carrier Parquet data, sector roll-ups, source inventory, data dictionary and QA metadata | **Medium for refinery context** — plant-level energy/emissions and production context; refinery subset requires sector and accounting-basis audit | Not exchanger-stream or historian data; README and data dictionary refer to different version directories/plant counts and require version-consistency review |
 | 2025 | [DLR CoBra high-temperature heat-pump demonstrator](https://zenodo.org/records/15862451), DOI [10.82481/cobra.2025](https://doi.org/10.82481/cobra.2025) | 1-Hz sensor/actuator readings across 23 test days: temperatures, pressures, speeds, mass flows, valve positions and operating protocols | **Medium** — dynamic thermal-system and time-series validation methods | Not a refinery and not an exchanger-only dataset; selected representative test days only; apply the author's 2026 correction for sink mass-flow sensor BFB003 |
 
 ## Research use and data separation
@@ -37,7 +38,16 @@ Open access is not automatically equivalent to an unrestricted redistribution li
 
 ## Reproducibility
 
-- Downloader: `scripts/acquire_open_thermal_datasets.py`
+- Downloader: `scripts/acquire_open_thermal_datasets.py` (verifies the Zenodo-provided checksum before recording a file as verified).
+- Manifest validator: `scripts/validate_open_data_manifest.py` (rechecks every archived file's existence, size, SHA-256 and source checksum).
 - Workflow: `.github/workflows/acquire-open-thermal-data.yml`
 - Manifest: `ACQUISITION-MANIFEST.csv`
 - Issues: `ACQUISITION-ISSUES.csv`
+
+## Collection integrity audit — 17 December 2026
+
+The current manifest contains 26 files across six Zenodo records. The raw directory inventory also contains 26 files across the same six record IDs. All 26 manifest rows contain a 64-character SHA-256 field and the recorded status is `downloaded_and_sha256_verified`; however, the original downloader only computed SHA-256 and stored the Zenodo checksum without comparing the two. That status was therefore stronger than the implemented check.
+
+The downloader has now been corrected to verify the Zenodo-provided source checksum (MD5 where supplied) before marking the file verified. A separate manifest validator rechecks local paths, file sizes, SHA-256 and source checksums. The updated acquisition workflow runs both checks. The manifest will be considered source-checksum-verified only after the updated workflow succeeds.
+
+Record 23158813 (IndustryForge) is included in the manifest but was absent from the source summary table above; it is now listed. Its README and data dictionary refer to different build directory names and facility counts; treat its version-specific contents as requiring further review before extracting refinery-sector figures.
