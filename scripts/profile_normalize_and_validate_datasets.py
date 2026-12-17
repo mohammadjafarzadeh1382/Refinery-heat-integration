@@ -106,7 +106,7 @@ def parse_xlsx(data,label,file_name,inv,cols,obs,qa,sample_limit=None):
   qa.append({"dataset_class":label,"file":file_name,"sheet":ws.title,"status":"profiled",
    "details":f"{n} nonempty rows; {len(headers)} columns; numeric cells={numeric}"})
  wb.close()
-def parse_csv_bytes(data,label,name,inv,obs,qa,sample_limit=None):
+def parse_csv_bytes(data,label,name,inv,cols,obs,qa,sample_limit=None):
  text=data.decode("utf-8-sig",errors="replace")
  sample=text[:8192]
  try:
@@ -129,9 +129,9 @@ def parse_csv_bytes(data,label,name,inv,obs,qa,sample_limit=None):
     sampled+=1
  inv.append({"dataset_class":label,"source_file":name,"sheet":"CSV","max_row_reported":n+1,
   "max_column_reported":len(fields),"header_row_detected":1,"data_rows_nonempty":n,
-  "columns_detected":len(fields),"numeric_cells":"","nonempty_cells":"","missing_cells_in_nonempty_rows":"","read_status":"read"})
+  "columns_detected":len(fields),"numeric_cells":numeric,"nonempty_cells":nonempty,"missing_cells_in_nonempty_rows":missing,"read_status":"read"})
  qa.append({"dataset_class":label,"file":name,"sheet":"CSV","status":"profiled",
-  "details":"{} rows; {} columns; sample cells retained={}".format(n,len(fields),sampled)})
+  "details":"{} rows; {} columns; numeric cells={}; nonempty cells={}; missing cells={}; sample cells retained={}".format(n,len(fields),numeric,nonempty,missing,sampled)})
 def main():
  inv=[]; cols=[]; obs=[]; qa=[]
  for label,path in SOURCES:
@@ -160,7 +160,7 @@ def main():
     try:
      data=zf.read(name); full=zpath+"::"+name; low=name.lower()
      if low.endswith((".xlsx",".xlsm")):parse_xlsx(data,label,full,inv,cols,obs,qa,sample_limit=200)
-     elif low.endswith(".csv"):parse_csv_bytes(data,label,full,inv,obs,qa)
+     elif low.endswith(".csv"):parse_csv_bytes(data,label,full,inv,cols,obs,qa)
      else:qa.append({"dataset_class":label,"file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
     except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
  write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
