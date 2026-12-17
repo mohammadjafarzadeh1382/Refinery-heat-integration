@@ -803,3 +803,15 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - validator قطعی `scripts/validate_canonical_integration_contract.py` و workflow اختصاصی `.github/workflows/validate-canonical-integration-contract.yml` افزوده شدند.
 - جزئیات، محدودیت‌ها و گام‌های بعدی در `research-management/CANONICAL-INTEGRATION-STATUS-2026-12-17.md` ثبت شده است.
 - وضعیت: قرارداد metadata/provenance ایجاد شده؛ ادغام ردیفی عمومی انجام نشده؛ CI جدید در انتظار نتیجه نهایی هنگام ثبت این یادداشت است.
+
+
+## اصلاح اعتبارسنجی canonical، ممیزی shardها و بازبینی انرژی جریان‌ها — 2026-12-17
+
+- علت شکست CI قرارداد canonical مشخص شد: ردیف EORC در CSV به‌علت متن غیرساختاریافته در ستون شمارش تجهیزات، یک ستون اضافی ایجاد کرده بود؛ ردیف اصلاح و اعتبارسنج به کنترل واژگان منشأ و فیلدهای اجباری ارتقا یافت.
+- اسکریپت ممیزی کامل ۱۷ shard اضافه شد: بررسی وجود فایل، اندازه فشرده، SHA-256، سلامت gzip، هدر، عرض ردیف، تعداد ردیف و پیوستگی بازه‌های index. فایل ترکیبی 42 MB که در manifest ثبت نشده، به‌عنوان legacy/unmanifested علامت‌گذاری شد و مرجع authoritative محسوب نمی‌شود.
+- بازبینی کد نشان داد غربال انرژی قبلی، فازهای تغییر فاز و داده‌های آنتالپی‌محور را بدون توجه به provenance با رابطه ثابت Cp·ΔT می‌سنجید. اکنون Nynas 5B/10B/11B و stream 8 از این آزمون ساده خارج و not_testable می‌شوند.
+- Nynas 10C/11A/11C، به‌دلیل Cp مشتق‌شده از قطعات شبیه‌سازی condensing curve، در صورت اختلاف بالا به review می‌روند، نه fail اندازه‌گیری. این با گزارش scientific suitability همان مجموعه سازگار است.
+- خروجی انرژی 223 جریان اکنون: 207 pass، 10 review، 2 fail، 4 not_testable. دو fail باقی‌مانده: PINCHCO Case 23 C10 و Zawiya 2022 C-1 که اختلاف منبعی مستند دارند. Zawiya C-2 نیز به‌دلیل اختلاف نسخه 2022 با نسخه‌های 2024/2026 در review می‌ماند.
+- فایل توضیح استثناها: `datasets/processed/quality-and-normalization/ENERGY-BALANCE-EXCEPTIONS-REVIEW.md`.
+- validator مستقل انرژی: `scripts/validate_refinery_stream_energy_balance_audit.py`.
+- وضعیت CI پس از این اصلاحات باید در اجرای جدید بررسی شود؛ نتیجه قبلی CI به‌عنوان شکست تاریخی نگهداری می‌شود.
