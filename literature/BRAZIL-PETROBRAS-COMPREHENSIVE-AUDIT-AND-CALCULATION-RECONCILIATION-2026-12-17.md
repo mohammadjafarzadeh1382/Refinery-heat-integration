@@ -200,4 +200,6 @@ No author/refinery data request is marked as sent by this audit.
 **INDEPENDENT CROSS-REFINERY VALIDATION: NOT AVAILABLE.**  
 **AUTHOR CONFIRMATIONS: NOT RECEIVED.**
 
+GitHub Actions runs for the Brazil, Petrobras and master-register workflows ended before any step ran (runner_id=0; steps=[]). The validator scripts were committed but their execution is pending a functioning runner; no CI PASS is claimed.
+
 A closed public-source audit does not mean that raw-data acquisition, process-model reproduction or independent validation is complete.
