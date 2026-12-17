@@ -287,3 +287,15 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Checked the actual push-triggered runs for Petrobras source evidence (run 50131641937), Brazil CDU evidence (run 50131688161) and master dataset register (run 50131705168).
 - All three runs concluded `failure`, but each job had `runner_id=0` and an empty `steps=[]` list. No Python validation step started; these are runner-assignment/infrastructure failures, not demonstrated validator assertion failures.
 - Job logs were not retrievable from the GitHub log endpoint. No CI PASS is claimed. The validator source was committed and re-read, but its execution remains pending a functioning Actions runner.
+
+
+## ممیزی سراسری پوشه‌های datasets و اسناد QA — 2026-12-17
+
+- درخت کامل GitHub در branch main به‌صورت recursive خوانده شد؛ 47 پوشه سطح اول و در پایان 1,106 فایل زیر datasets/ ثبت شد.
+- ماتریس پوشش بازسازی و به‌روز شد: datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv و گزارش datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md.
+- 47 سند QA موجود پیش از این دور بازخوانی شد؛ دامنه، disposition، منشأ، محدودیت‌ها و مرز ادعاهای validation مرور شد.
+- 15 سند QA استاندارد/alias اضافه شد: normalized، Kaduna، Zawia 2026، Zawiya 2022 و 2026، Rijeka summary، REF-X 2020/2022، raw-public-binaries، open-industrial-historian، recovered-public، quality-and-normalization و سه alias/index برای EU28، Swedish 212-stream و refinery fouling time series.
+- README سطح اول برای 5 پوشه container/staging که فاقد README بودند افزوده شد؛ در پایان هر 47 پوشه سطح اول README دارد.
+- شمارش نهایی QA: 62 سند در 46 پوشه؛ industrial-case-studies تنها container بدون QA مستقل است و دو پرونده فرزند آن مستند شده‌اند.
+- یافته‌های کلیدی و محدودیت‌ها در گزارش کامل ثبت شدند؛ 223 ردیف normalized با 207 pass/10 review/2 fail/4 not-testable، اختلاف C10 در Case 23، اختلاف C1/C2 در Zawiya 2022، نبود raw Rijeka/REF-X و مرز archive binary بدون re-hash تازه.
+- هیچ raw historian، پاسخ نویسنده، مجوز جدید یا اعتبارسنجی مستقل بین پالایشگاه‌ها در این مرحله دریافت نشد.
