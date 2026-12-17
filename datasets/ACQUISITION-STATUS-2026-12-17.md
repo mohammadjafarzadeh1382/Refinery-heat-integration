@@ -284,3 +284,28 @@ No emails or external requests have been sent. Drafts are stored under requests/
 ### Erratum to the earlier Polish-lineage note
 
 Section 11's original statement that the 2018 five-year study's physical network identity was unestablished is superseded by Section 18 and the dedicated cross-publication audit. The 2011 and 2018 papers share the 220 kg/s CDU, 26-unit floating-head shell-and-tube network fingerprint and exact E05/E09/E25 equipment tags. The remaining unresolved point is only the exact date/row overlap between the 2018 five-year E05/E09/E25 windows and the 2021/2023 three-year all-26 archive.
+
+
+## 20. Malaysia refinery CPT 2007 — 996 × 44 industrial operating dataset
+
+- Primary source: Radhakrishnan et al. (2007), *Heat exchanger fouling model and preventive maintenance scheduling tool*, DOI 10.1016/j.applthermaleng.2007.02.009.
+- Detailed audit: `literature/MALAYSIA-2007-REFINERY-FOULING-DATASET-AUDIT-2026-12-17.md`; comparative review row FOU-06.
+- One selected exchanger from an 11-unit, 66.5 MW Malaysian refinery CPT. Data Set A: 996 daily-average observations × 44 variables, 2002-05-20–2005-02-16; 63 PCA outliers removed, 933 retained for model development.
+- Data Set B: 2005-02-17–2005-06-09, later period used for model-drift testing; exact row count is not reported.
+- Reported history includes mechanical cleaning/turnaround, shell-side hot melting with incomplete recovery, further degradation and a later confirmed CDU operating change.
+- Original model split is random 50/40/10, not an untouched chronological validation. This limitation is recorded explicitly.
+- No raw CSV, exact Data Set B row count, tag dictionary, source preprocessing scripts or redistribution licence was acquired.
+- Status: detailed full-text technical extraction completed; source-data acquisition remains OPEN.
+
+## 21. Japan four-refinery plant-data family — 2022
+
+- Primary source: Kansha et al. (2022), *Fouling Management in Crude Oil Heat Exchangers using Plant Data*, DOI 10.3303/CET2294156.
+- Detailed audit: `literature/JAPAN-FOUR-REFINERIES-2022-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md`; comparative review row FOU-04.
+- Actual plant data acknowledged from Cosmo Oil, ENEOS, Idemitsu Kosan and Taiyo Oil; four anonymized refinery sites A–D.
+- Table 1 reports 31 data sets total: A=14, B=12, C=3, D=2. These are source-reported operating data sets, not row counts, number of individual exchangers, or 31 independent refinery sites.
+- Target assets are the last/highest-temperature shell-and-tube exchangers before the furnace. Available variables are described generally as inlet/outlet temperatures and flow; U and Rf are derived; cumulative processed crude volume since cleaning is Psum.
+- Rf is defined conventionally as 1/U−1/U0 and, to avoid uncertainty in induction periods, the paper also tests Rf≈1/U. Linear model: Rf=aPsum+b; cleaning threshold Rf,max=0.01 m²·h·K/kcal (~8.6×10⁻³ m²K/W).
+- Correlation magnitudes between U and cumulative processed volume: A 0.776–0.953 (negative sign); B 0.692–0.950; C 0.723–0.848; D 0.856–0.903.
+- Cleaning-timing validation is limited to seven threshold-crossing data sets from refinery A. Option 1 had three predictions within ±10%; Option 2 had six within ±10%, one >±20%. One non-monotonic Rf drop created a large forecast error.
+- Raw row counts, sampling cadence, calendar date ranges, tag dictionary, detailed cleaning logs, company-to-refinery mapping and redistribution permission are not public in the article. No raw plant data were acquired.
+- Status: full six-page source reviewed and quantitative tables extracted; author/company raw-data access remains OPEN.
