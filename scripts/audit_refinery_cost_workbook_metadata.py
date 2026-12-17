@@ -28,7 +28,9 @@ def write_csv(path, rows, fields):
 
 def inspect(path, version):
     wb=load_workbook(path,data_only=False,read_only=False)
+    wbv=load_workbook(path,data_only=True,read_only=False)
     ws=wb[wb.sheetnames[0]]
+    wsv=wbv[wbv.sheetnames[0]]
     max_col=ws.max_column
     header_rows=[]
     for ri in (1,2,3):
@@ -66,38 +68,63 @@ def inspect(path, version):
     except Exception:
         pass
 
-    # Final two columns are the unlabeled/partially labeled bbl series in the normalized CSV.
+    def group_label(col):
+        for rng in ws.merged_cells.ranges:
+            if rng.min_row==1 and rng.max_row==1 and rng.min_col<=col<=rng.max_col:
+                return ws.cell(1,rng.min_col).value
+        for c in range(col,0,-1):
+            value=ws.cell(1,c).value
+            if value not in (None,""):
+                return value
+        return ""
+
+    def learning_rate_value(row, col):
+        value=wsv.cell(row,col).value
+        formula=ws.cell(row,col).value
+        if isinstance(value,(int,float)):
+            return float(value), formula
+        if isinstance(formula,str):
+            m=re.match(r"=1-([A-Z]+)(\d+)/([A-Z]+)(\d+)",formula.replace("$",""))
+            if m:
+                numerator=wsv[f"{m.group(1)}{m.group(2)}"].value
+                denominator=wsv[f"{m.group(3)}{m.group(4)}"].value
+                if isinstance(numerator,(int,float)) and isinstance(denominator,(int,float)) and denominator:
+                    return 1-float(numerator)/float(denominator), formula
+        return None, formula
+
     final_cost_col=max_col-1
     final_lr_col=max_col
+    final_label=group_label(final_cost_col)
     series=[]
     for ri in range(3,ws.max_row+1):
-        year=ws.cell(ri,2).value
-        cost=ws.cell(ri,final_cost_col).value
-        lr=ws.cell(ri,final_lr_col).value
+        year=wsv.cell(ri,1).value
+        cost=wsv.cell(ri,final_cost_col).value
+        lr,formula=learning_rate_value(ri,final_lr_col)
         if isinstance(year,(int,float)):
             series.append({"version":version,"year":int(year),"source_row":ri,
-                           "final_bbl_cost":cost,"final_learning_rate":lr,
+                           "series_label":str(final_label),"unit":str(ws.cell(2,final_cost_col).value or ""),
+                           "final_bbl_cost":cost,"final_learning_rate":lr,"learning_rate_formula":formula,
                            "cost_cell":f"{get_column_letter(final_cost_col)}{ri}",
                            "learning_rate_cell":f"{get_column_letter(final_lr_col)}{ri}"})
-    # Identify every numeric negative learning-rate cell by header group.
     negative=[]
     for ci in range(1,max_col+1):
-        h1=ws.cell(1,ci).value
-        h2=ws.cell(2,ci).value
-        header=" / ".join(str(x) for x in (h1,h2) if x not in (None,""))
-        if "Learning rate" in header or (ci==final_lr_col):
+        if str(ws.cell(2,ci).value or "").strip().lower()=="learning rate":
+            label=group_label(ci)
             for ri in range(3,ws.max_row+1):
-                value=ws.cell(ri,ci).value
+                value,formula=learning_rate_value(ri,ci)
                 if isinstance(value,(int,float)) and value<0:
-                    negative.append({"version":version,"cell":f"{get_column_letter(ci)}{ri}","year":ws.cell(ri,2).value,
-                                     "column":ci,"header":header,"learning_rate":value})
+                    negative.append({"version":version,"cell":f"{get_column_letter(ci)}{ri}",
+                        "year":wsv.cell(ri,1).value,"column":ci,
+                        "header":f"{label} / Learning rate","learning_rate":value,"formula":formula})
     result={
         "version":version,"file":str(path),"sheet":ws.title,"max_row":ws.max_row,"max_column":max_col,
+        "year_column":1,"final_cost_column":final_cost_col,"final_learning_rate_column":final_lr_col,
+        "final_series_label":str(final_label),"final_series_unit":str(ws.cell(2,final_cost_col).value or ""),
         "merged_ranges":merged,"hidden_columns":hidden_cols,"hidden_rows":hidden_rows,
         "formula_count":len(formulas),"formulas":formulas,"charts":charts,"defined_names":names,
         "header_rows":header_rows,"final_series":series,"negative_learning_rates":negative
     }
-    wb.close()
+    wb.close();wbv.close()
     return result
 
 def main():
@@ -138,14 +165,14 @@ def main():
     md += [
         "",
         "## Final US2020/bbl series",
-        "- The final two columns are not mapped to a technology name in the extracted header. This audit inspects workbook merged cells, hidden metadata, charts and defined names before assigning a technology.",
+        "- The final series is mapped by its row-1 group header to Crude oil; it is a commodity-price series, not a technology learning curve.",
         "- Values and learning rates are compared by year in FINAL-BBL-SERIES-V3-V11.csv.",
         "- Negative learning-rate cells are listed without clipping or replacement in NEGATIVE-LEARNING-RATE-CELLS.csv.",
         "",
         "## Interpretation boundary",
-        "- A negative learning rate is not automatically an error: a cost series can rise between years because of changing system assumptions, capacity mix or model structure.",
-        "- The 2022 value -0.4775805 is a large one-year change and requires source-formula/model-input mapping. Do not assign a technology name based only on units or adjacent columns.",
-        "- If workbook headers, merged cells and chart metadata do not identify the series, leave it explicitly unmapped and request the model input mapping/supplementary source.",
+        "- A negative learning rate is not automatically an error: a commodity cost series can rise between years because of price shocks or changing system assumptions.",
+        "- The 2022 crude-oil value rises from 66.46 to 98.20 US2020/bbl; the formula 1 - current/previous yields -0.4775805 (a 47.758% one-year cost increase). This is a crude-oil price escalation, not negative technology learning.",
+        "- Exclude the crude-oil cost/learning-rate series from technology learning-rate aggregation; retain it as a separate feedstock/commodity-price assumption.",
         "",
         "## Reproducibility",
         "- Original v3 and v11 workbooks remain unchanged.",
