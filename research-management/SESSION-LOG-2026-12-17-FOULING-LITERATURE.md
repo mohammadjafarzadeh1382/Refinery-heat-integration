@@ -35,7 +35,7 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 3. Extract the complete methods and results tables from FOU-01, including the reported time splits, feature treatment, metrics, and any caveats in the discussion.
 4. Obtain author permission/access for the Rijeka and 1,240-day REF-X raw historian datasets; keep request status separate from data availability.
 5. Expand the search systematically across Scopus, Web of Science, Crossref and Google Scholar; record reproducible Boolean strings, result counts, deduplication and inclusion/exclusion reasons.
-6. Only after the review protocol and data audit are stable, translate the literature into the the independent refinery-fouling project fouling-model experiment plan.
+6. Only after the review protocol and data audit are stable, translate the literature into this independent refinery-fouling study's experimental plan.
 
 ## Status
 
