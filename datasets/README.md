@@ -121,7 +121,7 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 ## Additional named refinery data source — Kaduna VDU (2021)
 
-- `Kaduna-refinery-VDU-pinch-2021/`: 8 PFD-derived Table 1 streams (4 hot, 4 cold), with original million-kJ/h values, normalized kW/kW-K values and a separate source-formula QA file. The paper defines Q from CP and endpoint temperatures, so Q is not an independent duty measurement.
+- `Kaduna-refinery-VDU-pinch-2021/`: 8 PFD-derived Table 1 streams (4 hot, 4 cold); row-level CP×|ΔT| and unit-conversion QA, plus independent shifted-temperature heat-cascade reconstruction at ΔTmin=10°C and 25°C. All Q values remain formula-derived/non-independent; source target residuals and TAC/date inconsistencies are documented.
 
 
 ## Energy-balance audit update (16 December 2026)
@@ -187,3 +187,10 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - It contains useful process-unit, throughput, heater, boiler/steam, cooling-water and fuel-consumption context fields. The schema did not identify a complete stream-level HEN, exchanger-level network or timestamped historian structure.
 - Dedicated schema CI [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) and EPA archive CI [49959101862](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862) passed.
 - Detailed interpretation: [EPA Component 1 schema suitability review](EPA-2011-Refinery-ICR/component1-schema/SCIENTIFIC-SUITABILITY-REVIEW.md).
+
+
+### Kaduna VDU pinch case QA update — 17 December 2026
+- [Scientific suitability review](Kaduna-refinery-VDU-pinch-2021/SCIENTIFIC-SUITABILITY-REVIEW.md).
+- [Generated row-level validation report](Kaduna-refinery-VDU-pinch-2021/validation/VALIDATION-REPORT.md).
+- [Independent PDM target reconstruction](Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md) and [machine-readable comparison](Kaduna-refinery-VDU-pinch-2021/validation/pdm-target-reconstruction.csv).
+- The source stream duties are formula-derived, not independent measurements. The PDM utility reconstruction is close but not exact; the TAC discrepancy (1.662 vs 1.663 million USD/year) and received/accepted date chronology issue are preserved.
