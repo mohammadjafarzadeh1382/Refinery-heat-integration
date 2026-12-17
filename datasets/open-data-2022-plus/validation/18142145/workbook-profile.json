@@ -16705,6 +16705,27 @@
     "readme_pdf_pages": 7,
     "readme_pdf_text_chars": 13603
   },
+  "model_code_static_audit": {
+    "execution_performed": false,
+    "source_file_count": 14,
+    "r_script_count": 13,
+    "matlab_script_count": 1,
+    "absolute_drive_path_occurrences": 378,
+    "packages": [
+      "dplyr",
+      "parallel",
+      "tidyverse",
+      "triangle"
+    ],
+    "scripts_with_stochastic_calls": 4,
+    "stochastic_scripts_without_set_seed": [
+      "Uncertainty_and_sensitivity_of_Accelerated_deployment_scenario.R",
+      "Uncertainty_and_sensitivity_of_Accelerated_deployment_with_bio-refinery_scenario.R",
+      "Uncertainty_and_sensitivity_of_CCS_and_clean_hydrogen_scenario.R",
+      "Uncertainty_and_sensitivity_of_bio-refinery_scenario.R"
+    ],
+    "unresolved_read_reference_count": 5
+  },
   "raw_files_modified": false,
   "scientific_boundary": "Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."
 }

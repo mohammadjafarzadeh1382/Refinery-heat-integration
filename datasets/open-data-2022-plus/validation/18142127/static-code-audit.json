@@ -1,0 +1,1787 @@
+{
+  "execution_performed": false,
+  "source_file_count": 14,
+  "r_script_count": 13,
+  "matlab_script_count": 1,
+  "absolute_drive_path_occurrences": 378,
+  "packages": [
+    "dplyr",
+    "parallel",
+    "tidyverse",
+    "triangle"
+  ],
+  "scripts_with_stochastic_calls": 4,
+  "stochastic_scripts_without_set_seed": [
+    "Uncertainty_and_sensitivity_of_Accelerated_deployment_scenario.R",
+    "Uncertainty_and_sensitivity_of_Accelerated_deployment_with_bio-refinery_scenario.R",
+    "Uncertainty_and_sensitivity_of_CCS_and_clean_hydrogen_scenario.R",
+    "Uncertainty_and_sensitivity_of_bio-refinery_scenario.R"
+  ],
+  "unresolved_read_references": [
+    {
+      "source_file": "data_processing_for_oil_refining_costs.R",
+      "line": 263,
+      "referenced_path": "D:/refinery cost/ealynewresultCCShydrogen.csv",
+      "basename": "ealynewresultCCShydrogen.csv",
+      "archive_or_script_output_match": false,
+      "similar_archive_names": [
+        "CCS and clean hydrogen scenario.csv"
+      ]
+    },
+    {
+      "source_file": "data_processing_for_oil_refining_costs.R",
+      "line": 349,
+      "referenced_path": "D:/refinery cost/newresultearlybiorefinery.csv",
+      "basename": "newresultearlybiorefinery.csv",
+      "archive_or_script_output_match": false,
+      "similar_archive_names": [
+        "bio-refinery scenario.csv",
+        "accelerated deployment with bio-refinery scenario.csv",
+        "CCS retrofitting scenario.csv"
+      ]
+    },
+    {
+      "source_file": "data_processing_for_oil_refining_costs.R",
+      "line": 436,
+      "referenced_path": "D:/refinery cost/increase of oil refinery cost for newresultCCShydrogen.csv",
+      "basename": "increase of oil refinery cost for newresultCCShydrogen.csv",
+      "archive_or_script_output_match": false,
+      "similar_archive_names": [
+        "Bio-refinery scenario for Stated Policy Scenario.csv"
+      ]
+    },
+    {
+      "source_file": "data_processing_for_oil_refining_costs.R",
+      "line": 466,
+      "referenced_path": "D:/refinery cost/increase of oil refinery cost for newresultbiorefinery.csv",
+      "basename": "increase of oil refinery cost for newresultbiorefinery.csv",
+      "archive_or_script_output_match": false,
+      "similar_archive_names": [
+        "bio-refinery scenario.csv",
+        "Uncertainty and sensitivity of bio-refinery scenario.R"
+      ]
+    },
+    {
+      "source_file": "decarbonization_pathway_model_for_stated_policy_scenario.R",
+      "line": 3055,
+      "referenced_path": "D:/refinery cost/accelerated deployment with bio-refinery scenario for Stated Policy Scenariocsv",
+      "basename": "accelerated deployment with bio-refinery scenario for Stated Policy Scenariocsv",
+      "archive_or_script_output_match": false,
+      "similar_archive_names": [
+        "Accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+        "Accelerated deployment scenario for Stated Policy Scenario.csv",
+        "accelerated deployment with bio-refinery scenario.csv"
+      ]
+    }
+  ],
+  "scripts": [
+    {
+      "file": "Accelerated_deployment_scenario.R",
+      "extension": ".r",
+      "lines": 518,
+      "absolute_drive_path_occurrences": 2,
+      "packages": [
+        "dplyr"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/Accerlated deployment scenario.csv",
+          "basename": "Accerlated deployment scenario.csv",
+          "line": 518
+        }
+      ]
+    },
+    {
+      "file": "Accelerated_deployment_with_bio-refinery_scenario.R",
+      "extension": ".r",
+      "lines": 548,
+      "absolute_drive_path_occurrences": 2,
+      "packages": [
+        "dplyr"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/accelerated deployment with bio-refinery.csv",
+          "basename": "accelerated deployment with bio-refinery.csv",
+          "line": 548
+        }
+      ]
+    },
+    {
+      "file": "Bio-refinery_scenario.R",
+      "extension": ".r",
+      "lines": 546,
+      "absolute_drive_path_occurrences": 2,
+      "packages": [
+        "dplyr"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/bio-refinery scenario.csv",
+          "basename": "bio-refinery scenario.csv",
+          "line": 546
+        }
+      ]
+    },
+    {
+      "file": "CCS_and_clean_hydrogen_scenario.R",
+      "extension": ".r",
+      "lines": 515,
+      "absolute_drive_path_occurrences": 2,
+      "packages": [
+        "dplyr"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/CCS and clean hydrogen scenario.csv",
+          "basename": "CCS and clean hydrogen scenario.csv",
+          "line": 515
+        }
+      ]
+    },
+    {
+      "file": "CCS_retrofitting_scenario.R",
+      "extension": ".r",
+      "lines": 477,
+      "absolute_drive_path_occurrences": 2,
+      "packages": [
+        "dplyr"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/CCS retrofitting scenario.csv",
+          "basename": "CCS retrofitting scenario.csv",
+          "line": 477
+        }
+      ]
+    },
+    {
+      "file": "Moore_s_Law_with_the_Stochastic_Exponent_Method.m",
+      "extension": ".m",
+      "lines": 63,
+      "absolute_drive_path_occurrences": 4,
+      "packages": [],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [],
+      "write_csv": []
+    },
+    {
+      "file": "Uncertainty_and_sensitivity_of_Accelerated_deployment_scenario.R",
+      "extension": ".r",
+      "lines": 3344,
+      "absolute_drive_path_occurrences": 51,
+      "packages": [
+        "dplyr",
+        "parallel",
+        "tidyverse",
+        "triangle"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 74,
+        "sample": 5,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 5,
+        "parLapply": 5
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 8
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 9
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 10
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 661
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 662
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 663
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1290
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1291
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1292
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1913
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1914
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1915
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2528
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 2529
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 2530
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of ealy new result CCS hydrogen scenario1.csv",
+          "basename": "Uncertainty of ealy new result CCS hydrogen scenario1.csv",
+          "line": 3164
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of ealy new result CCS hydrogen scenario.csv",
+          "basename": "Uncertainty of ealy new result CCS hydrogen scenario.csv",
+          "line": 3178
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Uncertainty of ealy new result CCS hydrogen scenario.csv",
+          "basename": "plant level Uncertainty of ealy new result CCS hydrogen scenario.csv",
+          "line": 3179
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy new result CCS hydrogen scenario for emissions.csv",
+          "basename": "Sensitivity of ealy new result CCS hydrogen scenario for emissions.csv",
+          "line": 3219
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy new result CCS hydrogen scenario for emissions.csv",
+          "basename": "plant level Sensitivity of ealy new result CCS hydrogen scenario for emissions.csv",
+          "line": 3220
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy new result CCS hydrogen scenario for retrofitting period.csv",
+          "basename": "Sensitivity of ealy new result CCS hydrogen scenario for retrofitting period.csv",
+          "line": 3260
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy new result CCS hydrogen scenario for retrofitting period.csv",
+          "basename": "plant level Sensitivity of ealy new result CCS hydrogen scenario for retrofitting period.csv",
+          "line": 3261
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy new result CCS hydrogen scenario for emissions reduction.csv",
+          "basename": "Sensitivity of ealy new result CCS hydrogen scenario for emissions reduction.csv",
+          "line": 3301
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy new result CCS hydrogen scenario for emissions reduction.csv",
+          "basename": "plant level Sensitivity of ealy new result CCS hydrogen scenario for emissions reduction.csv",
+          "line": 3302
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy new result CCS hydrogen scenario for economic cost.csv",
+          "basename": "Sensitivity of ealy new result CCS hydrogen scenario for economic cost.csv",
+          "line": 3343
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy new result CCS hydrogen scenario for economic cost.csv",
+          "basename": "plant level Sensitivity of ealy new result CCS hydrogen scenario for economic cost.csv",
+          "line": 3344
+        }
+      ]
+    },
+    {
+      "file": "Uncertainty_and_sensitivity_of_Accelerated_deployment_with_bio-refinery_scenario.R",
+      "extension": ".r",
+      "lines": 3491,
+      "absolute_drive_path_occurrences": 51,
+      "packages": [
+        "dplyr",
+        "parallel",
+        "tidyverse",
+        "triangle"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 74,
+        "sample": 5,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 5,
+        "parLapply": 5
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 8
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 9
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 10
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 690
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 691
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 692
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1349
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1350
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1351
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2002
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 2003
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 2004
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2646
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 2647
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 2648
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of ealy biorefinery scenario1.csv",
+          "basename": "Uncertainty of ealy biorefinery scenario1.csv",
+          "line": 3311
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of ealy biorefinery scenario.csv",
+          "basename": "Uncertainty of ealy biorefinery scenario.csv",
+          "line": 3325
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Uncertainty of ealy biorefinery scenario.csv",
+          "basename": "plant level Uncertainty of ealy biorefinery scenario.csv",
+          "line": 3326
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy biorefinery scenario for emissions.csv",
+          "basename": "Sensitivity of ealy biorefinery scenario for emissions.csv",
+          "line": 3366
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy biorefinery scenario for emissions.csv",
+          "basename": "plant level Sensitivity of ealy biorefinery scenario for emissions.csv",
+          "line": 3367
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy biorefinery scenario for retrofitting period.csv",
+          "basename": "Sensitivity of ealy biorefinery scenario for retrofitting period.csv",
+          "line": 3407
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy biorefinery scenario for retrofitting period.csv",
+          "basename": "plant level Sensitivity of ealy biorefinery scenario for retrofitting period.csv",
+          "line": 3408
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy biorefinery scenario for emissions reduction.csv",
+          "basename": "Sensitivity of ealy biorefinery scenario for emissions reduction.csv",
+          "line": 3448
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy biorefinery scenario for emissions reduction.csv",
+          "basename": "plant level Sensitivity of ealy biorefinery scenario for emissions reduction.csv",
+          "line": 3449
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of ealy biorefinery scenario for economic cost.csv",
+          "basename": "Sensitivity of ealy biorefinery scenario for economic cost.csv",
+          "line": 3490
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of ealy biorefinery scenario for economic cost.csv",
+          "basename": "plant level Sensitivity of ealy biorefinery scenario for economic cost.csv",
+          "line": 3491
+        }
+      ]
+    },
+    {
+      "file": "Uncertainty_and_sensitivity_of_CCS_and_clean_hydrogen_scenario.R",
+      "extension": ".r",
+      "lines": 3313,
+      "absolute_drive_path_occurrences": 51,
+      "packages": [
+        "dplyr",
+        "parallel",
+        "tidyverse",
+        "triangle"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 74,
+        "sample": 5,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 5,
+        "parLapply": 5
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 8
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 9
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 10
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 638
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 639
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 640
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1267
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1268
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1269
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1889
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1890
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1891
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2505
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 2506
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 2507
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of CCS and clean hydrogen scenario1.csv",
+          "basename": "Uncertainty of CCS and clean hydrogen scenario1.csv",
+          "line": 3138
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of CCS and clean hydrogen scenario.csv",
+          "basename": "Uncertainty of CCS and clean hydrogen scenario.csv",
+          "line": 3152
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Uncertainty of CCS and clean hydrogen scenario.csv",
+          "basename": "plant level Uncertainty of CCS and clean hydrogen scenario.csv",
+          "line": 3153
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of CCS and clean hydrogen scenario for emissions.csv",
+          "basename": "Sensitivity of CCS and clean hydrogen scenario for emissions.csv",
+          "line": 3191
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of CCS and clean hydrogen scenario for emissions.csv",
+          "basename": "plant level Sensitivity of CCS and clean hydrogen scenario for emissions.csv",
+          "line": 3192
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of CCS and clean hydrogen scenario for retrofitting period.csv",
+          "basename": "Sensitivity of CCS and clean hydrogen scenario for retrofitting period.csv",
+          "line": 3231
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of CCS and clean hydrogen scenario for retrofitting period.csv",
+          "basename": "plant level Sensitivity of CCS and clean hydrogen scenario for retrofitting period.csv",
+          "line": 3232
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of CCS and clean hydrogen scenario for emission reductions.csv",
+          "basename": "Sensitivity of CCS and clean hydrogen scenario for emission reductions.csv",
+          "line": 3271
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of CCS and clean hydrogen scenario for emission reductions.csv",
+          "basename": "plant level Sensitivity of CCS and clean hydrogen scenario for emission reductions.csv",
+          "line": 3272
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of CCS and clean hydrogen scenario for economic cost.csv",
+          "basename": "Sensitivity of CCS and clean hydrogen scenario for economic cost.csv",
+          "line": 3312
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of CCS and clean hydrogen scenario for economic cost.csv",
+          "basename": "plant level Sensitivity of CCS and clean hydrogen scenario for economic cost.csv",
+          "line": 3313
+        }
+      ]
+    },
+    {
+      "file": "Uncertainty_and_sensitivity_of_bio-refinery_scenario.R",
+      "extension": ".r",
+      "lines": 3476,
+      "absolute_drive_path_occurrences": 51,
+      "packages": [
+        "dplyr",
+        "parallel",
+        "tidyverse",
+        "triangle"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 74,
+        "sample": 5,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 5,
+        "parLapply": 5
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 8
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 9
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 10
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 687
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 688
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 689
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1344
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1345
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1346
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 1994
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 1995
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 1996
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges Scenario.csv",
+          "basename": "Announced Pledges Scenario.csv",
+          "line": 2636
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of emissions.csv",
+          "basename": "Uncertainty of emissions.csv",
+          "line": 2637
+        },
+        {
+          "path": "D:/refinery cost/Uncertainty of economic cost.csv",
+          "basename": "Uncertainty of economic cost.csv",
+          "line": 2638
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of biorefinery scenario1.csv",
+          "basename": "Uncertainty of biorefinery scenario1.csv",
+          "line": 3296
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Uncertainty of biorefinery scenario.csv",
+          "basename": "Uncertainty of biorefinery scenario.csv",
+          "line": 3310
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Uncertainty of biorefinery scenario.csv",
+          "basename": "plant level Uncertainty of biorefinery scenario.csv",
+          "line": 3311
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of biorefinery scenario for emissions.csv",
+          "basename": "Sensitivity of biorefinery scenario for emissions.csv",
+          "line": 3351
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of biorefinery scenario for emissions.csv",
+          "basename": "plant level Sensitivity of biorefinery scenario for emissions.csv",
+          "line": 3352
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of biorefinery scenario for retrofitting period.csv",
+          "basename": "Sensitivity of biorefinery scenario for retrofitting period.csv",
+          "line": 3392
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of biorefinery scenario for retrofitting period.csv",
+          "basename": "plant level Sensitivity of biorefinery scenario for retrofitting period.csv",
+          "line": 3393
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of biorefinery scenario for emissions reduction.csv",
+          "basename": "Sensitivity of biorefinery scenario for emissions reduction.csv",
+          "line": 3433
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of biorefinery scenario for emissions reduction.csv",
+          "basename": "plant level Sensitivity of biorefinery scenario for emissions reduction.csv",
+          "line": 3434
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/Sensitivity of biorefinery scenario for economic cost.csv",
+          "basename": "Sensitivity of biorefinery scenario for economic cost.csv",
+          "line": 3475
+        },
+        {
+          "path": "D:/refinery cost/final uncertainty and sensitivity analysis/plant level Sensitivity of biorefinery scenario for economic cost.csv",
+          "basename": "plant level Sensitivity of biorefinery scenario for economic cost.csv",
+          "line": 3476
+        }
+      ]
+    },
+    {
+      "file": "data_processing_for_oil_refining_costs.R",
+      "extension": ".r",
+      "lines": 495,
+      "absolute_drive_path_occurrences": 32,
+      "packages": [],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/CCS retrofitting scenario.csv",
+          "basename": "CCS retrofitting scenario.csv",
+          "line": 3
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 4
+        },
+        {
+          "path": "D:/refinery cost/CCS and clean hydrogen scenario.csv",
+          "basename": "CCS and clean hydrogen scenario.csv",
+          "line": 89
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 90
+        },
+        {
+          "path": "D:/refinery cost/bio-refinery scenario.csv",
+          "basename": "bio-refinery scenario.csv",
+          "line": 176
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 177
+        },
+        {
+          "path": "D:/refinery cost/ealynewresultCCShydrogen.csv",
+          "basename": "ealynewresultCCShydrogen.csv",
+          "line": 263
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 264
+        },
+        {
+          "path": "D:/refinery cost/newresultearlybiorefinery.csv",
+          "basename": "newresultearlybiorefinery.csv",
+          "line": 349
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 350
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for newresultCCShydrogen.csv",
+          "basename": "increase of oil refinery cost for newresultCCShydrogen.csv",
+          "line": 436
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for ealynewresultCCShydrogen.csv",
+          "basename": "increase of oil refinery cost for ealynewresultCCShydrogen.csv",
+          "line": 451
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for newresultbiorefinery.csv",
+          "basename": "increase of oil refinery cost for newresultbiorefinery.csv",
+          "line": 466
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for newresultearlybiorefinery.csv",
+          "basename": "increase of oil refinery cost for newresultearlybiorefinery.csv",
+          "line": 481
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for CCS retrofitting scenario.csv",
+          "basename": "increase proportion of oil refinery cost for CCS retrofitting scenario.csv",
+          "line": 83
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for CCS retrofitting scenario.csv",
+          "basename": "increase of oil refinery cost for CCS retrofitting scenario.csv",
+          "line": 84
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for CCS and clean hydrogen scenario.csv",
+          "basename": "increase proportion of oil refinery cost for CCS and clean hydrogen scenario.csv",
+          "line": 169
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for CCS and clean hydrogen scenario.csv",
+          "basename": "increase of oil refinery cost for CCS and clean hydrogen scenario.csv",
+          "line": 170
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for bio-refinery scenario.csv",
+          "basename": "increase proportion of oil refinery cost for bio-refinery scenario.csv",
+          "line": 256
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for bio-refinery scenario.csv",
+          "basename": "increase of oil refinery cost for bio-refinery scenario.csv",
+          "line": 257
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for ealynewresultCCShydrogen.csv",
+          "basename": "increase proportion of oil refinery cost for ealynewresultCCShydrogen.csv",
+          "line": 343
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for ealynewresultCCShydrogen.csv",
+          "basename": "increase of oil refinery cost for ealynewresultCCShydrogen.csv",
+          "line": 344
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for newresultearlybiorefinery.csv",
+          "basename": "increase proportion of oil refinery cost for newresultearlybiorefinery.csv",
+          "line": 429
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for newresultearlybiorefinery.csv",
+          "basename": "increase of oil refinery cost for newresultearlybiorefinery.csv",
+          "line": 430
+        },
+        {
+          "path": "D:/refinery cost/newresultCCShydrogenincreasecostbyrefinery1.csv",
+          "basename": "newresultCCShydrogenincreasecostbyrefinery1.csv",
+          "line": 448
+        },
+        {
+          "path": "D:/refinery cost/newresultCCShydrogenincreasecostbyrefinery2.csv",
+          "basename": "newresultCCShydrogenincreasecostbyrefinery2.csv",
+          "line": 449
+        },
+        {
+          "path": "D:/refinery cost/ealynewresultCCShydrogenincreasecostbyrefinery1.csv",
+          "basename": "ealynewresultCCShydrogenincreasecostbyrefinery1.csv",
+          "line": 463
+        },
+        {
+          "path": "D:/refinery cost/ealynewresultCCShydrogenincreasecostbyrefinery2.csv",
+          "basename": "ealynewresultCCShydrogenincreasecostbyrefinery2.csv",
+          "line": 464
+        },
+        {
+          "path": "D:/refinery cost/newresultbiorefineryincreasecostbyrefinery1.csv",
+          "basename": "newresultbiorefineryincreasecostbyrefinery1.csv",
+          "line": 478
+        },
+        {
+          "path": "D:/refinery cost/newresultbiorefineryincreasecostbyrefinery2.csv",
+          "basename": "newresultbiorefineryincreasecostbyrefinery2.csv",
+          "line": 479
+        },
+        {
+          "path": "D:/refinery cost/newresultearlybiorefineryincreasecostbyrefinery1.csv",
+          "basename": "newresultearlybiorefineryincreasecostbyrefinery1.csv",
+          "line": 494
+        },
+        {
+          "path": "D:/refinery cost/newresultearlybiorefineryincreasecostbyrefinery2.csv",
+          "basename": "newresultearlybiorefineryincreasecostbyrefinery2.csv",
+          "line": 495
+        }
+      ]
+    },
+    {
+      "file": "decarbonization_pathway_model_for_stated_policy_scenario.R",
+      "extension": ".r",
+      "lines": 3555,
+      "absolute_drive_path_occurrences": 75,
+      "packages": [
+        "dplyr"
+      ],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Stated Policy Scenario.csv",
+          "basename": "Stated Policy Scenario.csv",
+          "line": 2
+        },
+        {
+          "path": "D:/refinery cost/Stated Policy Scenario.csv",
+          "basename": "Stated Policy Scenario.csv",
+          "line": 536
+        },
+        {
+          "path": "D:/refinery cost/Stated Policy Scenario.csv",
+          "basename": "Stated Policy Scenario.csv",
+          "line": 1073
+        },
+        {
+          "path": "D:/refinery cost/Stated Policy Scenario.csv",
+          "basename": "Stated Policy Scenario.csv",
+          "line": 1613
+        },
+        {
+          "path": "D:/refinery cost/Stated Policy Scenario.csv",
+          "basename": "Stated Policy Scenario.csv",
+          "line": 2180
+        },
+        {
+          "path": "D:/refinery cost/CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2750
+        },
+        {
+          "path": "D:/refinery cost/CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2826
+        },
+        {
+          "path": "D:/refinery cost/Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2902
+        },
+        {
+          "path": "D:/refinery cost/bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2978
+        },
+        {
+          "path": "D:/refinery cost/accelerated deployment with bio-refinery scenario for Stated Policy Scenariocsv",
+          "basename": "accelerated deployment with bio-refinery scenario for Stated Policy Scenariocsv",
+          "line": 3055
+        },
+        {
+          "path": "D:/refinery cost/CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 3133
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 3134
+        },
+        {
+          "path": "D:/refinery cost/CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 3217
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 3218
+        },
+        {
+          "path": "D:/refinery cost/bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3301
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 3302
+        },
+        {
+          "path": "D:/refinery cost/Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 3388
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 3389
+        },
+        {
+          "path": "D:/refinery cost/accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3474
+        },
+        {
+          "path": "D:/refinery cost/CEPCI.csv",
+          "basename": "CEPCI.csv",
+          "line": 3475
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 532
+        },
+        {
+          "path": "D:/refinery cost/CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 1070
+        },
+        {
+          "path": "D:/refinery cost/Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 1610
+        },
+        {
+          "path": "D:/refinery cost/bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2177
+        },
+        {
+          "path": "D:/refinery cost/accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2746
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country by type CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2768
+        },
+        {
+          "path": "D:/refinery cost/emissions cost by country by type CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions cost by country by type CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2769
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2770
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by region CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2771
+        },
+        {
+          "path": "D:/refinery cost/emissions cost by region CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions cost by region CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2784
+        },
+        {
+          "path": "D:/refinery cost/emissions cost by refinery configuration CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions cost by refinery configuration CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2794
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic cost by refinery CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction and economic cost by refinery CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2810
+        },
+        {
+          "path": "D:/refinery cost/economic cost by region by configuration type CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "economic cost by region by configuration type CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 2823
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country by type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2844
+        },
+        {
+          "path": "D:/refinery cost/economic cost by country by type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "economic cost by country by type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2845
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2846
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by region CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2847
+        },
+        {
+          "path": "D:/refinery cost/economic cost by region CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "economic cost by region CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2860
+        },
+        {
+          "path": "D:/refinery cost/economic cost by configuration type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "economic cost by configuration type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2870
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic cost by refinery CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction and economic cost by refinery CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2886
+        },
+        {
+          "path": "D:/refinery cost/economic cost by configuration type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "economic cost by configuration type CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 2899
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country by type Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2920
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country by type Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by country by type Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2921
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2922
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by region Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2923
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by region Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2936
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type ealynewresultCCShydrogen for Stated Policy Scenario.csv",
+          "basename": "economic costs by configuration type ealynewresultCCShydrogen for Stated Policy Scenario.csv",
+          "line": 2946
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic costs by refinery Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction and economic costs by refinery Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2962
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region and configuration type Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by region and configuration type Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 2975
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country and type bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country and type bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2996
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country and type bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by country and type bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2997
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2998
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by region bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 2999
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by region bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3012
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by configuration type bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3022
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic costs by refinery bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction and economic costs by refinery bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3038
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by configuration type bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3051
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country by type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3073
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country by type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by country by type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3074
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by country accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3075
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction by region accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3076
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by region accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3089
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic costs by configuration type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3099
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic costs by refinery accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "emissions reduction and economic costs by refinery accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3115
+        },
+        {
+          "path": "D:/refinery cost/economic cosys by region by configuration type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "economic cosys by region by configuration type accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3128
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "increase proportion of oil refinery cost for CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 3213
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "basename": "increase of oil refinery cost for CCS retrofitting scenario for Stated Policy Scenario.csv",
+          "line": 3214
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "increase proportion of oil refinery cost for CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 3297
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "basename": "increase of oil refinery cost for CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+          "line": 3298
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "increase proportion of oil refinery cost for bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3381
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "increase of oil refinery cost for bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3382
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "increase proportion of oil refinery cost for Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 3468
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "basename": "increase of oil refinery cost for Accelerated deployment scenario for Stated Policy Scenario.csv",
+          "line": 3469
+        },
+        {
+          "path": "D:/refinery cost/increase proportion of oil refinery cost for accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "increase proportion of oil refinery cost for accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3554
+        },
+        {
+          "path": "D:/refinery cost/increase of oil refinery cost for accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "basename": "increase of oil refinery cost for accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+          "line": 3555
+        }
+      ]
+    },
+    {
+      "file": "mitigation_cost_and_mitigation_potential_of_oil_refineries.R",
+      "extension": ".r",
+      "lines": 381,
+      "absolute_drive_path_occurrences": 45,
+      "packages": [],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/CCS retrofitting scenario.csv",
+          "basename": "CCS retrofitting scenario.csv",
+          "line": 3
+        },
+        {
+          "path": "D:/refinery cost/CCS and clean hydrogen scenario.csv",
+          "basename": "CCS and clean hydrogen scenario.csv",
+          "line": 79
+        },
+        {
+          "path": "D:/refinery cost/Accerlated deployment scenario.csv",
+          "basename": "Accerlated deployment scenario.csv",
+          "line": 156
+        },
+        {
+          "path": "D:/refinery cost/bio-refinery scenario.csv",
+          "basename": "bio-refinery scenario.csv",
+          "line": 232
+        },
+        {
+          "path": "D:/refinery cost/accelerated deployment with bio-refinery.csv",
+          "basename": "accelerated deployment with bio-refinery.csv",
+          "line": 308
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type CCS retrofitting scenario.csv",
+          "basename": "emissions reduction by country by type CCS retrofitting scenario.csv",
+          "line": 21
+        },
+        {
+          "path": "D:/refinery cost/emissions cost by country by type CCS retrofitting scenario.csv",
+          "basename": "emissions cost by country by type CCS retrofitting scenario.csv",
+          "line": 22
+        },
+        {
+          "path": "D:/refinery cost/emissions emissions by country CCS retrofitting scenario.csv",
+          "basename": "emissions emissions by country CCS retrofitting scenario.csv",
+          "line": 23
+        },
+        {
+          "path": "D:/refinery cost/emissions emissions by region CCS retrofitting scenario.csv",
+          "basename": "emissions emissions by region CCS retrofitting scenario.csv",
+          "line": 24
+        },
+        {
+          "path": "D:/refinery cost/emissions cost by region CCS retrofitting scenario.csv",
+          "basename": "emissions cost by region CCS retrofitting scenario.csv",
+          "line": 37
+        },
+        {
+          "path": "D:/refinery cost/emissions cost by refinery configuration CCS retrofitting scenario.csv",
+          "basename": "emissions cost by refinery configuration CCS retrofitting scenario.csv",
+          "line": 47
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic cost by refinery CCS retrofitting scenario.csv",
+          "basename": "emissions reduction and economic cost by refinery CCS retrofitting scenario.csv",
+          "line": 63
+        },
+        {
+          "path": "D:/refinery cost/economic cost by region by configuration type CCS retrofitting scenario.csv",
+          "basename": "economic cost by region by configuration type CCS retrofitting scenario.csv",
+          "line": 76
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type CCS and clean hydrogen scenario.csv",
+          "basename": "emissions reduction by country by type CCS and clean hydrogen scenario.csv",
+          "line": 97
+        },
+        {
+          "path": "D:/refinery cost/economic cost by country by type CCS and clean hydrogen scenario.csv",
+          "basename": "economic cost by country by type CCS and clean hydrogen scenario.csv",
+          "line": 98
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country CCS and clean hydrogen scenario.csv",
+          "basename": "emissions reduction by country CCS and clean hydrogen scenario.csv",
+          "line": 99
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region CCS and clean hydrogen scenario.csv",
+          "basename": "emissions reduction by region CCS and clean hydrogen scenario.csv",
+          "line": 100
+        },
+        {
+          "path": "D:/refinery cost/economic cost by region CCS and clean hydrogen scenario.csv",
+          "basename": "economic cost by region CCS and clean hydrogen scenario.csv",
+          "line": 113
+        },
+        {
+          "path": "D:/refinery cost/economic cost by configuration type CCS and clean hydrogen scenario.csv",
+          "basename": "economic cost by configuration type CCS and clean hydrogen scenario.csv",
+          "line": 123
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic cost by refinery CCS and clean hydrogen scenario.csv",
+          "basename": "emissions reduction and economic cost by refinery CCS and clean hydrogen scenario.csv",
+          "line": 139
+        },
+        {
+          "path": "D:/refinery cost/economic cost by configuration type CCS and clean hydrogen scenario2.csv",
+          "basename": "economic cost by configuration type CCS and clean hydrogen scenario2.csv",
+          "line": 153
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type Accerlated deployment scenario.csv",
+          "basename": "emissions reduction by country by type Accerlated deployment scenario.csv",
+          "line": 174
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country by type Accerlated deployment scenario.csv",
+          "basename": "economic costs by country by type Accerlated deployment scenario.csv",
+          "line": 175
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country Accerlated deployment scenario.csv",
+          "basename": "emissions reduction by country Accerlated deployment scenario.csv",
+          "line": 176
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region Accerlated deployment scenario.csv",
+          "basename": "emissions reduction by region Accerlated deployment scenario.csv",
+          "line": 177
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region Accerlated deployment scenario.csv",
+          "basename": "economic costs by region Accerlated deployment scenario.csv",
+          "line": 190
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type Accerlated deployment scenario.csv",
+          "basename": "economic costs by configuration type Accerlated deployment scenario.csv",
+          "line": 200
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic costs by refinery Accerlated deployment scenario.csv",
+          "basename": "emissions reduction and economic costs by refinery Accerlated deployment scenario.csv",
+          "line": 216
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region and configuration type Accerlated deployment scenario.csv",
+          "basename": "economic costs by region and configuration type Accerlated deployment scenario.csv",
+          "line": 229
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country and type bio-refinery scenario.csv",
+          "basename": "emissions reduction by country and type bio-refinery scenario.csv",
+          "line": 249
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country and type bio-refinery scenario.csv",
+          "basename": "economic costs by country and type bio-refinery scenario.csv",
+          "line": 250
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country bio-refinery scenario.csv",
+          "basename": "emissions reduction by country bio-refinery scenario.csv",
+          "line": 251
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region bio-refinery scenario.csv",
+          "basename": "emissions reduction by region bio-refinery scenario.csv",
+          "line": 252
+        },
+        {
+          "path": "D:/refinery cost/economic costs by region bio-refinery scenario.csv",
+          "basename": "economic costs by region bio-refinery scenario.csv",
+          "line": 265
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type bio-refinery scenario.csv",
+          "basename": "economic costs by configuration type bio-refinery scenario.csv",
+          "line": 275
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic costs by refinery bio-refinery scenario.csv",
+          "basename": "emissions reduction and economic costs by refinery bio-refinery scenario.csv",
+          "line": 291
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type bio-refinery scenario2.csv",
+          "basename": "economic costs by configuration type bio-refinery scenario2.csv",
+          "line": 304
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country by type accelerated deployment with bio-refinery.csv",
+          "basename": "emissions reduction by country by type accelerated deployment with bio-refinery.csv",
+          "line": 325
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country by type accelerated deployment with bio-refinery.csv",
+          "basename": "economic costs by country by type accelerated deployment with bio-refinery.csv",
+          "line": 326
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by country accelerated deployment with bio-refinery.csv",
+          "basename": "emissions reduction by country accelerated deployment with bio-refinery.csv",
+          "line": 327
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction by region accelerated deployment with bio-refinery.csv",
+          "basename": "emissions reduction by region accelerated deployment with bio-refinery.csv",
+          "line": 328
+        },
+        {
+          "path": "D:/refinery cost/economic costs by country accelerated deployment with bio-refinery.csv",
+          "basename": "economic costs by country accelerated deployment with bio-refinery.csv",
+          "line": 341
+        },
+        {
+          "path": "D:/refinery cost/economic costs by configuration type accelerated deployment with bio-refinery.csv",
+          "basename": "economic costs by configuration type accelerated deployment with bio-refinery.csv",
+          "line": 351
+        },
+        {
+          "path": "D:/refinery cost/emissions reduction and economic costs by refinery accelerated deployment with bio-refinery.csv",
+          "basename": "emissions reduction and economic costs by refinery accelerated deployment with bio-refinery.csv",
+          "line": 367
+        },
+        {
+          "path": "D:/refinery cost/economic cosys by region by configuration type accelerated deployment with bio-refinery.csv",
+          "basename": "economic cosys by region by configuration type accelerated deployment with bio-refinery.csv",
+          "line": 380
+        }
+      ]
+    },
+    {
+      "file": "retirement_and_new_refinery_model.R",
+      "extension": ".r",
+      "lines": 274,
+      "absolute_drive_path_occurrences": 8,
+      "packages": [],
+      "set_seed_calls": 0,
+      "random_and_parallel_calls": {
+        "rtriangle": 0,
+        "sample": 0,
+        "runif": 0,
+        "rnorm": 0,
+        "rbinom": 0,
+        "rgamma": 0,
+        "makeCluster": 0,
+        "parLapply": 0
+      },
+      "read_csv": [
+        {
+          "path": "D:/refinery cost/Stated Policy.csv",
+          "basename": "Stated Policy.csv",
+          "line": 2
+        },
+        {
+          "path": "D:/refinery cost/Capacity of Stated Policy from 2021 to 2070.csv",
+          "basename": "Capacity of Stated Policy from 2021 to 2070.csv",
+          "line": 118
+        },
+        {
+          "path": "D:/refinery cost/Announced Pledges.csv",
+          "basename": "Announced Pledges.csv",
+          "line": 147
+        },
+        {
+          "path": "D:/refinery cost/Capacity of Announced Pledges from 2021 to 2070.csv",
+          "basename": "Capacity of Announced Pledges from 2021 to 2070.csv",
+          "line": 250
+        }
+      ],
+      "write_csv": [
+        {
+          "path": "D:/refinery cost/Capacity of Stated Policy from 2021 to 2070.csv",
+          "basename": "Capacity of Stated Policy from 2021 to 2070.csv",
+          "line": 116
+        },
+        {
+          "path": "D:/refinery cost/runs of Stated Policy from 2020 to 2070.csv",
+          "basename": "runs of Stated Policy from 2020 to 2070.csv",
+          "line": 142
+        },
+        {
+          "path": "D:/refinery cost/Capacity of Announced Pledges from 2021 to 2070.csv",
+          "basename": "Capacity of Announced Pledges from 2021 to 2070.csv",
+          "line": 248
+        },
+        {
+          "path": "D:/refinery cost/runs of Announced Pledges from 2020 to 2070.csv",
+          "basename": "runs of Announced Pledges from 2020 to 2070.csv",
+          "line": 274
+        }
+      ]
+    }
+  ]
+}
