@@ -101,3 +101,9 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - E04/E02AB/E05AB identifiers link both papers to the same hot-end network family; exact row/timestamp overlap between the 1,240- and 1,174-day windows remains unverified.
 - Same-site temporal prediction is not external refinery validation. Raw daily Historian exports are not public.
 - 24-row evidence ledger, QA report and dedicated CI: `REFX-HOTEND/`.
+
+## Algiers and Brazil cross-case re-check (2026-12-17)
+
+- The SAGE 2025 Algiers E101 CBA paper has an internal mismatch between Table 2 and Table 3 MFC/MFH ranges and an E101/E102 process-boundary clarification issue. Do not harmonize ranges without author/source data.
+- Brazil Apio 2023 and Soares 2025 remain separate publication evidence families. Soares reports 25 exchangers and 57,225 records; Apio reports an EKF/smoothing method for an actual CDU but public metadata do not disclose the plant boundary or row count.
+- Comparative audit: `../../literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
