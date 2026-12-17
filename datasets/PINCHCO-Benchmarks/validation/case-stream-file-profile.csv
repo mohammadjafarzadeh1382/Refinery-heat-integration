@@ -14,12 +14,12 @@ Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,6,3,3,
 Case-22-Example-1-Gundersen-Grossmann/streams.csv,6,3,3,0,0,0,0,,6,0
 Case-22-Example-2-Colberg-Morari/streams.csv,7,3,4,0,0,0,0,,7,0
 Case-25-Faria-9-stream/streams.csv,9,4,5,0,0,9,0,0.00206889,0,0
-Case-26-Example-1-isothermal/streams.csv,7,3,4,0,0,2,0,0.0,5,0
+Case-26-Example-1-isothermal/streams.csv,7,3,4,0,0,2,0,0.0,0,5
 Case-26-Example-2-20-stream/streams.csv,20,13,7,0,0,0,0,,20,0
 Case-6-MAGNETS-6-stream/streams.csv,6,5,1,0,0,0,0,,6,0
 Case-7-Ciric-Floudas-6-stream/streams.csv,6,3,3,0,0,0,0,,6,0
 Case-8-Shenoy-2H2C/streams-table8-1-base.csv,4,2,2,0,0,0,0,,4,0
 Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,4,2,2,0,0,0,0,,4,0
 Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,2,2,0,0,4,0,0.0,0,0
-Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,12,6,6,5,0,12,0,0.01445087,0,0
+Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,11,6,5,4,0,11,0,0.01445087,0,0
 Case-9-Castillo-11-stream/streams.csv,11,6,5,0,11,11,0,0.01445087,0,0

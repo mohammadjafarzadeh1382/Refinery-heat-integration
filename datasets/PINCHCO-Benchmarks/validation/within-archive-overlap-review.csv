@@ -7,4 +7,4 @@ Case-21-Shenoy-4-stream/streams.csv,Case-8-Shenoy-2H2C/streams-table8-3-crisscro
 Case-8-Shenoy-2H2C/streams-table8-1-base.csv,Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
 Case-8-Shenoy-2H2C/streams-table8-1-base.csv,Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
 Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
-Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,Case-9-Castillo-11-stream/streams.csv,11,12,11,True,1.72624406,7.26245651,same_temperatures_but_duty_values_differ
+Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,Case-9-Castillo-11-stream/streams.csv,11,11,11,True,1.72624406,7.26245651,same_temperatures_but_duty_values_differ

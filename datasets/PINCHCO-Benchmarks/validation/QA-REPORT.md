@@ -6,15 +6,16 @@
 - Stream-table CSV files (including variants): 24
 - Utility-table CSV files (including variants): 21
 - All case CSV inputs hashed: 47
-- Stream rows across all stream-table variants: 199 (do not sum as independent streams)
+- Stream rows across all stream-table variants: 198 (do not sum as independent streams)
+- Unique direction/temperature/duty signatures within PINCHCO: 165 (exact source-value signature; not necessarily unique plant observations)
 
 ## Independent mCp × |ΔT| checks
 
-- Directly source-reported mCp/Q pairs checked: 102
+- Directly source-reported mCp/Q pairs checked across CSV records: 101 (repeated variants are included; not an independent-plant count)
 - Failed checks (>1% difference): 0
 - Maximum absolute relative difference: 0.05714286%
-- Rows without directly reported mCp: 97
-- Isothermal/phase-change rows excluded from sensible-heat checks: 0
+- Rows without directly reported mCp: 92
+- Isothermal/phase-change rows excluded from sensible-heat checks: 5
 
 Only source-reported mCp is used for independent energy-balance checking. Fields explicitly named as derived are not treated as independent measurements. Derived mCp=Q/|ΔT| is provided separately for screening and is not counted as validation.
 
@@ -40,12 +41,8 @@ See cross-archive-lineage-review.csv and within-archive-overlap-review.csv. Repe
 
 ## Data-quality flags
 
-- Review flags: 4
+- Review flags: 0
 - Critical flags: 0
-- REVIEW: Case-14-Multiple-Utilities/streams.csv row 5 stream HP_Steam: missing source temperature or heat duty
-- REVIEW: Case-14-Multiple-Utilities/streams.csv row 6 stream MP_Steam: missing source temperature or heat duty
-- REVIEW: Case-14-Multiple-Utilities/streams.csv row 7 stream LP_Steam: missing source temperature or heat duty
-- REVIEW: Case-14-Multiple-Utilities/streams.csv row 8 stream Cooling: missing source temperature or heat duty
 
 ## Disposition
 
