@@ -138,3 +138,17 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Source/default flags exist in the schema; their row-level values and units have not been checked, so none of the stack fields is claimed as a direct sensor measurement.
 - Component 1 schema remains 209 tables / 1,010 fields. Component 3 workbook and Component 4 companion spreadsheets remain unmirrored; facility submissions 0064–0069 require per-item non-CBI screening.
 - Use this ICR as public multi-refinery facility/emissions/stack and selected feed-chemistry context only. It is not a complete HEN or raw historian dataset; CBI excluded.
+
+
+## 10. Minimum-Matches MUC/MNM algorithmic benchmark archive — audited
+
+- Upstream: cog-imperial/min_matches_heuristics, pinned revision `669fd082c747f886c949aacc427f00e80d0c5291`; 18 February 2019; GitHub reports signature verified.
+- Primary research citation: Letsios, Kouyialis and Misener (2018), *Computers & Chemical Engineering* 113, 57–85, DOI 10.1016/j.compchemeng.2018.03.002.
+- Archive inventory: 51 MUC inputs, 54 derived MNM instances, 18 GAMS sources; 123 source files hashed; 1,537 MUC records parsed.
+- Crosswalk / interval QA: 51 same-name source/derived mappings; six valid unused-utility omissions; 1,750 residual-recurrence checks; zero failures; zero MNM structural errors.
+- Three MNM large-scale files 4–6 have known generator lineage (80 hot / 80 cold random process streams) but their MUC snapshots are absent; no synthetic replacements were created.
+- Ten non-critical review flags retained: 6sp1 hot utility direction, two extra fields in 7sp4, three MUC snapshot gaps, four wall-clock-seeded GAMS scripts.
+- MUC units are not explicitly specified in upstream format; no unit inference or conversion. MNM is a derived interval network, not new stream records.
+- Static parsing/recurrence CI does not compile or run GAMS, legacy Python/Pyomo, CPLEX or Gurobi. No solution optimality or runtime reproduction is claimed.
+- CI [49953005759](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953005759) and [49953349492](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953349492) — SUCCESS.
+- Classification: algorithmic benchmark only; exclude from refinery/plant/historian observation counts.
