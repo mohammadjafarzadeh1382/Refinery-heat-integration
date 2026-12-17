@@ -1,0 +1,1 @@
+dataset_id,property_record_id,fluid_or_stream_id,valid_from,valid_to,temperature_basis,pressure_basis,composition_id,property_name,value,unit,calculation_method,correlation_version,measurement_or_model_uncertainty,source_reference
