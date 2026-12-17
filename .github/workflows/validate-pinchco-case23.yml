@@ -1,0 +1,27 @@
+name: Validate PINCHCO Case 23 benchmark
+
+on:
+  push:
+    paths:
+      - 'datasets/PINCHCO-Case-23-Bandar-Imam/**'
+      - 'scripts/validate_pinchco_case23.py'
+      - '.github/workflows/validate-pinchco-case23.yml'
+  pull_request:
+    paths:
+      - 'datasets/PINCHCO-Case-23-Bandar-Imam/**'
+      - 'scripts/validate_pinchco_case23.py'
+      - '.github/workflows/validate-pinchco-case23.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  case23-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source transcription and balances
+        run: python scripts/validate_pinchco_case23.py
