@@ -17,9 +17,9 @@ This folder tracks papers and technical references relevant to refinery heat int
 - [Additional refinery fouling evidence audit — 2026-12-17](ADDITIONAL-FOULING-EVIDENCE-AUDIT-2026-12-17.md): Japanese four-company plant-data family, Dologlu eight-exchanger case, Brazilian Kalman-filter case, 2007 historical refinery-data precedent, lineage cautions and updated acquisition/validation plan.
 - [Additional fouling literature screening 2 — 2026-12-17](ADDITIONAL-FOULING-LITERATURE-SCREENING-2-2026-12-17.md): IEEE soft sensor, modified dual-EKF, controlled laboratory fouling experiments, non-refinery ANN case, 2026 variable-property HEN model and thesis abstract recheck.
 - [Industrial field-data and E-03 audit — 2026-12-17](INDUSTRIAL-FIELD-DATA-AND-E03-AUDIT-2026-12-17.md): full review of Preem Göteborg and US refinery cleaning-history cases, correction of 2018/2019 simulation classifications, and a leakage/licence audit of the public E-03 student project.
-- [Deep technical review: Rijeka 2025 and Tehran 2012](DEEP-REVIEW-RIJEKA-2025-TEHRAN-2012-2026-12-17.md): equipment, tag inventory, sampling, model setup, target construction, validation audit and proposed Mahras experiments.
+- [Deep technical review: Rijeka 2025 and Tehran 2012](DEEP-REVIEW-RIJEKA-2025-TEHRAN-2012-2026-12-17.md): equipment, tag inventory, sampling, model setup, target construction and validation audit.
 - [Deep review: Rijeka 2022–2025 study lineage](DEEP-REVIEW-RIJEKA-2022-2025-LINEAGE-2026-12-17.md): industrial provenance, the 2025 historian dataset, model methods, overlap confidence and open verification tasks.
-- [Rijeka research chronology 2020–2025](RIJEKA-FOULING-RESEARCH-CHRONOLOGY-2020-2025-2026-12-17.md): conference abstracts, thesis metadata, journal methods and asset/data-scope distinctions.
+- [Rijeka research chronology 2020–2025](RIJEKA-FOULING-RESEARCH-CHRONOLOGY-2020-2025-2026-12-17.md): conference abstracts, thesis metadata, journal methods and asset/data-scope distinctions.\n- [Cleaning scheduling and industrial operations review — 2026-12-17](CLEANING-SCHEDULING-AND-INDUSTRIAL-OPERATIONS-REVIEW-2026-12-17.md): refinery cleaning optimization, real-plant case evidence, uncertainty, data provenance and validation requirements.
 
 ## Software and modeling references
 
