@@ -223,3 +223,8 @@ The data pack records the exact source papers, DOI/landing/PDF links, source tab
 - [Source-version audit and PTA reconciliation](research-management/ZAWIYA-CDU-2026-PTA-SOURCE-AND-VERSION-AUDIT-2026-12-18.md)
 
 The September 2026 nine-stream table is selected for the primary PTA run. The 2022 source version remains separate because its reported hot-utility target differs by approximately 374.4 kW; the 2024 and 2026 versions are treated as one data lineage. This is published-table reproduction, not raw Historian validation.
+
+
+## Zawiya CDU source-version crosswalk
+
+The 2024 and 2026 publications reproduce the same nine-stream table at displayed precision. The 2022 article repeats the same CP and temperature endpoints but contains major inconsistencies in the C-1/C-2 enthalpy values and a further C-2 Figure 5/Table 1 discrepancy. See [the full 2022–2026 source-version audit](research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md). The 2022 utility target is not reproducible from its published CP/T table and is retained as a comparison-only result.
