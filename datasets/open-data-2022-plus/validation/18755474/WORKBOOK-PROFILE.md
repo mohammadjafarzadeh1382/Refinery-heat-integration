@@ -1,131 +1,115 @@
-# Zenodo 18755474 — raw workbook structural profile
+# Zenodo 18755474 — raw workbook structural and timestamp profile
 
 - Source record: https://zenodo.org/records/18755474
-- Dataset publication date: 2 March 2026.
-- Data collection dates on record: 1 October 2024 to 29 November 2025.
-- Files profiled: 8 (7 XLSX workbooks + 1 JSON configuration text file).
-- Raw files were not modified.
+- Dataset publication date: 2 March 2026; data collection dates on record: 1 October 2024 to 29 November 2025.
+- Files profiled: 8 (7 XLSX workbooks + 1 JSON configuration text); workbook sheets: 36.
+- Raw files were not modified. Email and ORCID fields from metadata sheets are intentionally omitted from this report.
 
 ## Workbook inventory
 
 ### 2024_10_Raw_data_SS_pressure drop_short-term.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: 20241029_deltaP; dimensions 2204 × 5; nonempty rows 2204; data rows after candidate header 2203; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219], column_4, column_5
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- 20241029_deltaP: 2203 nonempty data rows, 3 effective columns, 2 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-10-29T14:56:22 to 2024-10-29T15:33:07; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 173.0 to 227.0
 
 ### 2024_11_Raw_data_SS_pressure drop_long-term.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: 2024_11_04_AM; dimensions 3391 × 3; nonempty rows 3391; data rows after candidate header 3390; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_4_PM; dimensions 3636 × 3; nonempty rows 3636; data rows after candidate header 3635; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_5_AM; dimensions 2883 × 3; nonempty rows 2883; data rows after candidate header 2882; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_5_PM; dimensions 3322 × 3; nonempty rows 3322; data rows after candidate header 3321; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_6_AM; dimensions 3132 × 3; nonempty rows 3130; data rows after candidate header 3129; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- 2024_11_04_AM: 3390 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-04T10:36:02 to 2024-11-04T11:16:16; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Datum [unit not stated]: 45600.0 to 45600.0; Čas [unit not stated]: 0.4696412037037037 to 0.48091435185185183; Pa [219] [unit not stated]: 2.0 to 196.0
+- 2024_11_4_PM: 3635 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-04T14:50:16 to 2024-11-04T15:30:30; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Datum [unit not stated]: 45600.0 to 45600.0; Čas [unit not stated]: 0.6461921296296296 to 0.6603009259259259; Pa [219] [unit not stated]: -2.0 to 308.0
+- 2024_11_5_AM: 2882 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-05T10:33:38 to 2024-11-05T11:13:52; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Datum [unit not stated]: 45601.0 to 45601.0; Čas [unit not stated]: 0.46797453703703706 to 0.47336805555555556; Pa [219] [unit not stated]: 376.0 to 506.0
+- 2024_11_5_PM: 3321 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-05T15:56:47 to 2024-11-05T16:37:01; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Datum [unit not stated]: 45601.0 to 45601.0; Čas [unit not stated]: 0.6923842592592593 to 0.7028587962962963; Pa [219] [unit not stated]: -14.0 to 500.0
+- 2024_11_6_AM: 3129 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-06T10:30:13 to 2024-11-06T11:10:27; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Datum [unit not stated]: 45602.0 to 45602.0; Pa [219] [unit not stated]: 477.0 to 653.0
 
 ### 2024_11_Raw_data_SS_temperatures_long-term.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: 2024_11_04_AM; dimensions 31238 × 8; nonempty rows 3771; data rows after candidate header 3770; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 6:  DC I, Kanal 7:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I, Kanal 12:  DC I
-
-- Sheet: 2024_11_04_PM; dimensions 32543 × 132; nonempty rows 4205; data rows after candidate header 4204; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 6:  DC I, Kanal 7:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I, Kanal 12:  DC I, column_9, column_10, column_11, column_12, column_13, column_14, column_15, column_16, column_17, column_18, column_19, column_20, column_21, column_22, column_23, column_24, column_25, column_26, column_27, column_28, column_29, column_30, column_31, column_32, column_33, column_34, column_35, column_36, column_37, column_38, column_39, column_40, column_41, column_42, column_43, column_44, column_45, column_46, column_47, column_48, column_49, column_50, column_51, column_52, column_53, column_54, column_55, column_56, column_57, column_58, column_59, column_60, column_61, column_62, column_63, column_64, column_65, column_66, column_67, column_68, column_69, column_70, column_71, column_72, column_73, column_74, column_75, column_76, column_77, column_78, column_79, column_80, column_81, column_82, column_83, column_84, column_85, column_86, column_87, column_88, column_89, column_90, column_91, column_92, column_93, column_94, column_95, column_96, column_97, column_98, column_99, column_100, column_101, column_102, column_103, column_104, column_105, column_106, column_107, column_108, column_109, column_110, column_111, column_112, column_113, column_114, column_115, column_116, column_117, column_118, column_119, column_120, column_121, column_122, column_123, column_124, column_125, column_126, column_127, column_128, column_129, column_130, column_131, column_132
-
-- Sheet: 2024_11_05_PM; dimensions 15465 × 8; nonempty rows 425; data rows after candidate header 424; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 6:  DC I, Kanal 7:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I, Kanal 12:  DC I
-
-- Sheet: 2024_11_06_AM; dimensions 363 × 8; nonempty rows 363; data rows after candidate header 362; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 6:  DC I, Kanal 7:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I, Kanal 12:  DC I
-
-- Sheet: 2024_11_06_PM; dimensions 363 × 8; nonempty rows 363; data rows after candidate header 362; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 6:  DC I, Kanal 7:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I, Kanal 12:  DC I
-
-- Sheet: 2024_11_07; dimensions 279 × 8; nonempty rows 279; data rows after candidate header 278; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 6:  DC I, Kanal 7:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I, Kanal 12:  DC I
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- 2024_11_04_AM: 3769 nonempty data rows, 8 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-04T10:32:13 to 2024-11-04T11:34:59; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 6:  DC I=°C, Kanal 7:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C, Kanal 12:  DC I=°C
+- Numeric ranges: Kanal 6:  DC I [°C]: 6.376717567443848 to 134.61083984375; Kanal 7:  DC I [°C]: 6.376717567443848 to 131.12164306640625; Kanal 8:  DC I [°C]: 6.499178886413574 to 134.87530517578125; Kanal 9:  DC I [°C]: 6.254254341125488 to 32281.5859375; Kanal 10:  DC I [°C]: 6.744085311889648 to 114.29310607910156; Kanal 11:  DC I [°C]: 6.131786346435547 to 123.00773620605469; Kanal 12:  DC I [°C]: 6.131786346435547 to 60.83222198486328
+- 2024_11_04_PM: 4203 nonempty data rows, 10 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-04T14:40:00 to 2024-11-04T15:50:00; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 6:  DC I=°C, Kanal 7:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C, Kanal 12:  DC I=°C
+- Numeric ranges: Kanal 6:  DC I [°C]: 125.15696716308594 to 135.263916015625; Kanal 7:  DC I [°C]: 124.07406616210938 to 133.43194580078125; Kanal 8:  DC I [°C]: 125.51225280761719 to 510.35833740240196; Kanal 9:  DC I [°C]: 124.43545532226562 to 132.74166870117188; Kanal 10:  DC I [°C]: 106.27388000488281 to 123.40048217773438; Kanal 11:  DC I [°C]: 117.89878845214844 to 128.74795532226562; Kanal 12:  DC I [°C]: 57.315582275390625 to 63.78467559814453; column_128 [unit not stated]: 128.8343505859375 to 128.8343505859375; column_132 [unit not stated]: 46.24407958984375 to 46.24407958984375
+- 2024_11_05_PM: 423 nonempty data rows, 8 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-05T15:45:00 to 2024-11-05T16:55:10; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 6:  DC I=°C, Kanal 7:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C, Kanal 12:  DC I=°C
+- Numeric ranges: Kanal 6:  DC I [°C]: 126.21044921875 to 136.23605346679688; Kanal 7:  DC I [°C]: 127.28904724121094 to 135.1568603515625; Kanal 8:  DC I [°C]: 34.289459228515625 to 35.10565185546875; Kanal 9:  DC I [°C]: 126.92948913574219 to 135.99514770507812; Kanal 10:  DC I [°C]: 103.13058471679688 to 119.08015441894531; Kanal 11:  DC I [°C]: 81.22756958007812 to 86.17970275878906; Kanal 12:  DC I [°C]: 57.407318115234375 to 61.174217224121094
+- 2024_11_06_AM: 361 nonempty data rows, 8 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-06T10:20:00 to 2024-11-06T11:20:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 6:  DC I=°C, Kanal 7:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C, Kanal 12:  DC I=°C
+- Numeric ranges: Kanal 6:  DC I [°C]: 126.10787963867188 to 130.61056518554688; Kanal 7:  DC I [°C]: 126.06480407714844 to 130.01089477539062; Kanal 8:  DC I [°C]: 38.99183654785156 to 40.008445739746094; Kanal 9:  DC I [°C]: 126.23164367675781 to 130.97296142578125; Kanal 10:  DC I [°C]: 96.76119995117188 to 106.22615051269531; Kanal 11:  DC I [°C]: 44.86358642578125 to 46.49799346923828; Kanal 12:  DC I [°C]: 53.035858154296875 to 54.65081024169922
+- 2024_11_06_PM: 361 nonempty data rows, 8 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-06T16:20:00 to 2024-11-06T17:20:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 6:  DC I=°C, Kanal 7:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C, Kanal 12:  DC I=°C
+- Numeric ranges: Kanal 6:  DC I [°C]: 128.60311889648438 to 134.6019287109375; Kanal 7:  DC I [°C]: 127.52369689941406 to 132.3177490234375; Kanal 8:  DC I [°C]: 36.402015686035156 to 38.07392883300781; Kanal 9:  DC I [°C]: 126.15863037109375 to 133.7596435546875; Kanal 10:  DC I [°C]: 84.47721862792969 to 90.045166015625; Kanal 11:  DC I [°C]: 43.774192810058594 to 45.25019073486328; Kanal 12:  DC I [°C]: 55.058876037597656 to 56.80863952636719
+- 2024_11_07: 277 nonempty data rows, 8 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-07T10:00:00 to 2024-11-07T10:46:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 6:  DC I=°C, Kanal 7:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C, Kanal 12:  DC I=°C
+- Numeric ranges: Kanal 6:  DC I [°C]: 106.88569641113281 to 132.93365478515625; Kanal 7:  DC I [°C]: 107.12266540527344 to 128.850830078125; Kanal 8:  DC I [°C]: 42.04102325439453 to 43.21087646484375; Kanal 9:  DC I [°C]: 101.56324768066406 to 131.34033203125; Kanal 10:  DC I [°C]: 60.67333221435547 to 106.94650268554688; Kanal 11:  DC I [°C]: 76.57235717773438 to 78.10954284667969; Kanal 12:  DC I [°C]: 31.409656524658203 to 55.02949523925781
 
 ### 2024_11_Raw_data_TS_pressure drop_long-term.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: 2024_11_15_AM; dimensions 3004 × 3; nonempty rows 3004; data rows after candidate header 3003; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_15_PM; dimensions 3955 × 3; nonempty rows 3955; data rows after candidate header 3954; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_16_PM; dimensions 4436 × 3; nonempty rows 4436; data rows after candidate header 4435; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_17_PM; dimensions 3623 × 3; nonempty rows 3623; data rows after candidate header 3622; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_18_AM; dimensions 3717 × 3; nonempty rows 3717; data rows after candidate header 3716; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_18_PM; dimensions 3496 × 3; nonempty rows 3496; data rows after candidate header 3495; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
-
-- Sheet: 2024_11_19_AM; dimensions 2989 × 3; nonempty rows 2989; data rows after candidate header 2988; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219]
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- 2024_11_15_AM: 3003 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-15T10:15:23 to 2024-11-15T11:05:25; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 130.0 to 179.0
+- 2024_11_15_PM: 3954 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-15T15:09:10 to 2024-11-15T16:15:03; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 158.0 to 201.0
+- 2024_11_16_PM: 4435 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-16T14:48:12 to 2024-11-16T16:02:06; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 281.0 to 350.0
+- 2024_11_17_PM: 3622 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-17T16:05:40 to 2024-11-17T17:06:01; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 376.0 to 483.0
+- 2024_11_18_AM: 3716 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-18T09:58:30 to 2024-11-18T11:00:25; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 415.0 to 507.0
+- 2024_11_18_PM: 3495 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-18T15:07:36 to 2024-11-18T16:05:50; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 420.0 to 492.0
+- 2024_11_19_AM: 2988 nonempty data rows, 3 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-19T10:30:31 to 2024-11-19T11:20:18; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 520.0 to 611.0
 
 ### 2024_11_Raw_data_TS_pressure drop_short-term.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: 20241113_deltaP; dimensions 7130 × 5; nonempty rows 7128; data rows after candidate header 7127; formulas 0; duplicate full rows 0.
-- Candidate headers: Datum, Čas, Pa [219], column_4, column_5
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- 20241113_deltaP: 7127 nonempty data rows, 3 effective columns, 2 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-13T14:02:35 to 2024-11-13T16:01:21; median positive sampling step 1.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Numeric ranges: Pa [219] [unit not stated]: 19.0 to 83.0
 
 ### 2024_11_Raw_data_TS_temperatures_long-term.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: 2024_11_15_AM; dimensions 1339 × 9; nonempty rows 324; data rows after candidate header 323; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
-
-- Sheet: 2024_11_15_PM; dimensions 14877 × 9; nonempty rows 364; data rows after candidate header 363; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
-
-- Sheet: 2024_11_16_PM; dimensions 343 × 9; nonempty rows 343; data rows after candidate header 342; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
-
-- Sheet: 2024_11_17_PM; dimensions 360 × 9; nonempty rows 360; data rows after candidate header 359; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
-
-- Sheet: 2024_11_18_AM; dimensions 14603 × 9; nonempty rows 424; data rows after candidate header 423; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
-
-- Sheet: 2024_11_18_PM; dimensions 423 × 9; nonempty rows 423; data rows after candidate header 422; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
-
-- Sheet: 2024_11_19; dimensions 363 × 9; nonempty rows 363; data rows after candidate header 362; formulas 0; duplicate full rows 0.
-- Candidate headers: DATUM, Kanal 1:  DC I, Kanal 2:  DC I, Kanal 3:  DC I, Kanal 6:  DC I, Kanal 8:  DC I, Kanal 9:  DC I, Kanal 10:  DC I, Kanal 11:  DC I
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- 2024_11_15_AM: 322 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-15T10:11:40 to 2024-11-15T11:05:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 79.63462829589844 to 87.86846923828125; Kanal 2:  DC I [°C]: 77.87353515625 to 80.53556823730469; Kanal 3:  DC I [°C]: 81.6910400390625 to 86.09498596191406; Kanal 6:  DC I [°C]: 74.00025939941406 to 80.67875671386719; Kanal 8:  DC I [°C]: 51.95942687988281 to 55.193809509277344; Kanal 9:  DC I [°C]: 54.729339599609375 to 59.293235778808594; Kanal 10:  DC I [°C]: 58.947181701660156 to 68.44937133789062; Kanal 11:  DC I [°C]: 65.43736267089844 to 72.56028747558594
+- 2024_11_15_PM: 362 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-15T15:05:00 to 2024-11-15T16:05:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 81.18472290039062 to 89.22227478027344; Kanal 2:  DC I [°C]: 81.72618103027344 to 87.73062133789062; Kanal 3:  DC I [°C]: 87.29058837890625 to 92.59201049804688; Kanal 6:  DC I [°C]: 77.66622924804688 to 87.56547546386719; Kanal 8:  DC I [°C]: 51.436546325683594 to 55.95497131347656; Kanal 9:  DC I [°C]: 53.62275695800781 to 58.79375457763672; Kanal 10:  DC I [°C]: 60.95026397705078 to 66.18135070800781; Kanal 11:  DC I [°C]: 64.28536987304688 to 68.82435607910156
+- 2024_11_16_PM: 341 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-16T14:58:20 to 2024-11-16T15:55:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 59.70172119140625 to 74.04641723632812; Kanal 2:  DC I [°C]: 70.86833190917969 to 78.94729614257812; Kanal 3:  DC I [°C]: 80.33363342285156 to 89.1156005859375; Kanal 6:  DC I [°C]: 58.3878173828125 to 65.34034729003906; Kanal 8:  DC I [°C]: 47.92973327636719 to 49.614418029785156; Kanal 9:  DC I [°C]: 48.870758056640625 to 50.66936492919922; Kanal 10:  DC I [°C]: 71.53767395019531 to 80.25144958496094; Kanal 11:  DC I [°C]: 57.322776794433594 to 60.65563201904297
+- 2024_11_17_PM: 358 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-17T15:55:00 to 2024-11-17T16:54:30; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 69.93879699707031 to 76.62080383300781; Kanal 2:  DC I [°C]: 77.48255920410156 to 81.07241821289062; Kanal 3:  DC I [°C]: 87.09320068359375 to 92.34129333496094; Kanal 6:  DC I [°C]: 69.732666015625 to 77.1561279296875; Kanal 8:  DC I [°C]: 42.530120849609375 to 44.98278045654297; Kanal 9:  DC I [°C]: 42.76063537597656 to 44.386863708496094; Kanal 10:  DC I [°C]: 57.78358459472656 to 60.678138732910156; Kanal 11:  DC I [°C]: 53.179351806640625 to 55.20171356201172
+- 2024_11_18_AM: 422 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-18T09:50:00 to 2024-11-18T11:00:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 70.61148071289062 to 79.59834289550781; Kanal 2:  DC I [°C]: 73.92524719238281 to 85.11317443847656; Kanal 3:  DC I [°C]: 82.54940795898438 to 90.72998046875; Kanal 6:  DC I [°C]: 71.53544616699219 to 77.79437255859375; Kanal 8:  DC I [°C]: 38.90776824951172 to 42.44499206542969; Kanal 9:  DC I [°C]: 38.224822998046875 to 41.59984588623047; Kanal 10:  DC I [°C]: 33.571434020996094 to 68.24748229980469; Kanal 11:  DC I [°C]: 52.94202423095703 to 56.08477783203125
+- 2024_11_18_PM: 421 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-18T14:55:00 to 2024-11-18T16:05:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 73.57328796386719 to 83.59846496582031; Kanal 2:  DC I [°C]: 74.51882934570312 to 85.29104614257812; Kanal 3:  DC I [°C]: 83.56690979003906 to 88.92066955566406; Kanal 6:  DC I [°C]: 73.22604370117188 to 79.59303283691406; Kanal 8:  DC I [°C]: 39.63731384277344 to 42.935028076171875; Kanal 9:  DC I [°C]: 39.281341552734375 to 41.62574768066406; Kanal 10:  DC I [°C]: 66.32290649414062 to 70.90858459472656; Kanal 11:  DC I [°C]: 56.225372314453125 to 60.08216094970703
+- 2024_11_19: 361 nonempty data rows, 9 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows; time range 2024-11-19T10:20:00 to 2024-11-19T11:20:00; median positive sampling step 10.0 s; duplicate timestamps 0; non-monotonic steps 0.
+- Units row: Kanal 1:  DC I=°C, Kanal 2:  DC I=°C, Kanal 3:  DC I=°C, Kanal 6:  DC I=°C, Kanal 8:  DC I=°C, Kanal 9:  DC I=°C, Kanal 10:  DC I=°C, Kanal 11:  DC I=°C
+- Numeric ranges: Kanal 1:  DC I [°C]: 52.38225555419922 to 59.44104766845703; Kanal 2:  DC I [°C]: 54.50677490234375 to 60.133262634277344; Kanal 3:  DC I [°C]: 62.86444091796875 to 70.32911682128906; Kanal 6:  DC I [°C]: 51.43754577636719 to 60.699493408203125; Kanal 8:  DC I [°C]: 42.1602783203125 to 46.70801544189453; Kanal 9:  DC I [°C]: 42.037147521972656 to 44.322845458984375; Kanal 10:  DC I [°C]: 69.69602966308594 to 79.80148315429688; Kanal 11:  DC I [°C]: 64.13581848144531 to 69.14555358886719
 
 ### 2025_08_Raw_data_configuration for mathematical model.txt
-- JSON configuration; 13 radius values; 2 temperature cases.
+- JSON configuration; 13 radius values; cases: 25 °C; 130 °C
 
 ### 2025_11_Raw_data_Sensitivity analysis.xlsx
-- Sheet: METADATA; dimensions 23 × 5; nonempty rows 18; data rows after candidate header 17; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, Name, ORCID, email, column_5
-
-- Sheet: List1; dimensions 65 × 30; nonempty rows 43; data rows after candidate header 42; formulas 27; duplicate full rows 0.
-- Candidate headers: column_1, radius, radius_2, ash 25, cement 25, cement 130, column_7, column_8, column_9, column_10, column_11, column_12, column_13, column_14, column_15, column_16, column_17, column_18, column_19, column_20, column_21, column_22, column_23, column_24, column_25, column_26, column_27, column_28, column_29, column_30
-
-- Sheet: List2; dimensions 56 × 7; nonempty rows 55; data rows after candidate header 54; formulas 0; duplicate full rows 0.
-- Candidate headers: column_1, density, cap force, temperature, z0, Hamaker, speed
+- METADATA: 17 nonempty data rows, 4 effective columns, 1 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Metadata fields: Name=ORCID; Authors:=Ján Daxner; Dominika Babička Fialová=0000-0001-6916-5514; Bohuslav Kilkovský=0000-0003-4825-3771; Xuexiu Jia=0000-0002-8644-5136; Zdeněk Jegla=0000-0002-6067-4758; Affiliation:=Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic; Funding:=The research leading to these results has received funding within a project co-financed from the state budget by the Technological Agency of the Czech Republic (TAČR) under the SIGMA Programme (Project ID: TK05020076), GA BUT within research project FSI-S-26-8968 and by the EU project Strategic Partnership for Environmental Technologies and Energy Production, funded as project No. CZ.02.1.01/0.0/0.0/16_026/0008413 by Czech Republic Operational Programme Research, Development and Education.; Licence:=CC BY 4.0; Publication date:=2th of March 2026; Language:=English; Keywords:=Waste heat recovery, heat exchanger, gaseous stream, particulate fouling, mathematical model, testing device, environmental assessment
+- List1: 41 nonempty data rows, 23 effective columns, 0 trailing formatted-empty columns, 27 formulas, 0 duplicate full rows.
+- Units row: radius=mm, radius_2=m, ash 25=m/s, cement 25=m/s, cement 130=m/s
+- Numeric ranges: radius [mm]: 0.001 to 1.0; radius_2 [m]: 1e-06 to 0.001; ash 25 [m/s]: 0.001 to 137.434; cement 25 [m/s]: 1e-06 to 137.434; cement 130 [m/s]: 2.545 to 525.647; column_7 [unit not stated]: 2.551 to 525.647; column_8 [unit not stated]: 2.245 to 442.695; column_14 [unit not stated]: 1.0 to 2.551; column_15 [unit not stated]: 0.75 to 3.284; column_16 [unit not stated]: 0.5 to 4.68; column_17 [unit not stated]: 0.25 to 8.509; column_18 [unit not stated]: 0.1 to 18.519
+- List2: 54 nonempty data rows, 6 effective columns, 0 trailing formatted-empty columns, 0 formulas, 0 duplicate full rows.
+- Numeric ranges: density [unit not stated]: 551.4 to 711.2; cap force [unit not stated]: 0.0 to 1.0; temperature [unit not stated]: 25.0 to 250.0; z0 [unit not stated]: 0.165 to 0.6; Hamaker [unit not stated]: 0.4 to 40.0; speed [unit not stated]: 3.226 to 57.999
 
 ## Interpretation boundary
 
-This is a structural inventory only. Candidate headers and row counts must be reviewed before assigning units, interpreting tube-side/shell-side abbreviations, joining short- and long-term tests, or deriving fouling rates. The workbook profile does not validate sensors, experimental boundary conditions, repeatability, uncertainty or transferability to refinery service.
+The workbook structure contains multiple date/session sheets and time-stamped measurements. The profile is not yet a harmonized time series: sheet-specific clocks, sampling intervals, missing intervals, channel identity, sensor calibration and operating conditions must be reconciled before merging. Do not infer the meaning of SS/TS or the units of pressure channel Pa [219] beyond the literal workbook label until the paper or metadata confirms them.
