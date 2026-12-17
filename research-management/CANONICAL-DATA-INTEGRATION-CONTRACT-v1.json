@@ -1,0 +1,96 @@
+{
+  "schema_id": "refinery-heat-integration-canonical-contract",
+  "schema_version": "1.0.0",
+  "status": "metadata_contract_only_not_a_universal_row_level_merge",
+  "required_lineage_fields": [
+    "dataset_id",
+    "source_reference",
+    "source_location",
+    "data_origin",
+    "data_status",
+    "license_status",
+    "transformation_id",
+    "unit_original",
+    "unit_canonical"
+  ],
+  "data_origin": [
+    "measured",
+    "derived",
+    "digitized",
+    "simulated",
+    "synthetic",
+    "reported_summary",
+    "reconstructed",
+    "laboratory_measured",
+    "unknown"
+  ],
+  "data_status": [
+    "raw",
+    "transcribed",
+    "digitized",
+    "reconciled",
+    "derived",
+    "simulated",
+    "synthetic",
+    "reported_summary",
+    "quarantined"
+  ],
+  "temporal_grain": [
+    "continuous_time_series",
+    "regular_sampled_time_series",
+    "irregular_event_series",
+    "single_operating_point",
+    "multi_operating_point",
+    "published_aggregate",
+    "laboratory_experiment",
+    "not_temporal",
+    "unknown"
+  ],
+  "timestamp_policy": {
+    "required_for_time_series": true,
+    "format": "ISO-8601 with offset when known",
+    "no_inferred_calendar_time": true,
+    "relative_index_requires_sampling_interval": true
+  },
+  "unit_policy": {
+    "preserve_source_value_and_unit": true,
+    "canonical_value_is_separate": true,
+    "no_unit_inference_from_name_only": true,
+    "temperature_difference_unit": "K",
+    "absolute_temperature_unit": "K or °C with explicit scale",
+    "fouling_resistance_unit": "m²·K/W only when source definition and basis are verified"
+  },
+  "fouling_target_policy": {
+    "Rf_must_have_definition": true,
+    "required_metadata": [
+      "equation_or_measurement_method",
+      "unit",
+      "side_or_basis",
+      "area_basis",
+      "clean_or_fouled_reference",
+      "source_or_derivation",
+      "uncertainty_if_reported"
+    ],
+    "forbid_target_circularity": true
+  },
+  "validation_policy": {
+    "split_by_time_before_scaling": true,
+    "group_split_by_exchanger_for_cross_asset_tests": true,
+    "no_window_crossing_cleaning_or_shutdown_boundaries": true,
+    "retain_missingness_and_imputation_flags": true,
+    "do_not_merge_measured_with_derived_or_synthetic": true,
+    "source_rows_are_immutable": true
+  },
+  "join_keys": [
+    "dataset_id",
+    "site_id",
+    "unit_id",
+    "exchanger_id",
+    "timestamp_or_source_row",
+    "variable_id",
+    "data_origin"
+  ],
+  "null_policy": "Unknown is null with missing_reason; never coerce to zero.",
+  "license_policy": "Repository availability does not imply redistribution rights; preserve source attribution and licence status.",
+  "canonicalization_policy": "Only metadata/provenance can be unified across incompatible datasets. Row-level observations may be merged only after semantic, temporal, unit, asset and licence compatibility gates pass."
+}
