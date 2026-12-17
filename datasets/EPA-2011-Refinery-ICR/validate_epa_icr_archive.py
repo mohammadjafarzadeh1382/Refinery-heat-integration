@@ -194,6 +194,9 @@ def validate_crosswalk() -> int:
     rows = read_csv(CROSSWALK)
     if len(rows) < 18:
         raise AssertionError(f"Expected at least 18 EPA crosswalk entries, found {len(rows)}")
+    required = {"repository_path", "archive_match_status"}
+    if not required.issubset(rows[0]):
+        raise AssertionError("EPA crosswalk is missing repository_path/archive_match_status fields")
     docket_ids = {r["docket_document_id"] for r in rows if r["docket_document_id"]}
     if not EXPECTED_PDF_IDS.issubset(docket_ids):
         raise AssertionError("Crosswalk is missing one or more mirrored docket memorandum IDs")
@@ -201,6 +204,33 @@ def validate_crosswalk() -> int:
         raise AssertionError("Crosswalk must explicitly retain the missing Component 3 workbook")
     if not any(r["component"] == "1-4" and r["download_status"] == "not_mirrored" for r in rows):
         raise AssertionError("Crosswalk must explicitly retain access/review boundary for facility submissions")
+    manifest_rows = [r for r in read_csv(MANIFEST) if r["path"].startswith("EPA/")]
+    manifest_paths = {r["path"] for r in manifest_rows}
+    crosswalk_paths = []
+    for row in rows:
+        rel = row["repository_path"].strip()
+        match_status = row["archive_match_status"].strip()
+        if match_status == "MIRRORED":
+            if not rel.startswith("datasets/raw-public-binaries/"):
+                raise AssertionError(f"Mirrored crosswalk row lacks repository path: {row['document_title']}")
+            target = ROOT / rel
+            if not target.is_file():
+                raise AssertionError(f"Crosswalk claims a missing binary is mirrored: {rel}")
+            manifest_rel = rel.removeprefix("datasets/raw-public-binaries/")
+            if manifest_rel not in manifest_paths:
+                raise AssertionError(f"Crosswalk path is absent from acquisition manifest: {rel}")
+            crosswalk_paths.append(manifest_rel)
+        elif match_status == "NOT_MIRRORED":
+            if rel:
+                raise AssertionError(f"Non-mirrored crosswalk row has a repository path: {rel}")
+        else:
+            raise AssertionError(f"Unknown archive match status: {match_status}")
+    if len(crosswalk_paths) != len(set(crosswalk_paths)):
+        raise AssertionError("The same archived EPA binary is referenced more than once in the docket crosswalk")
+    if set(crosswalk_paths) != manifest_paths:
+        missing = sorted(manifest_paths - set(crosswalk_paths))
+        extra = sorted(set(crosswalk_paths) - manifest_paths)
+        raise AssertionError(f"EPA manifest/crosswalk mismatch; missing={missing}, extra={extra}")
     return len(rows)
 
 
