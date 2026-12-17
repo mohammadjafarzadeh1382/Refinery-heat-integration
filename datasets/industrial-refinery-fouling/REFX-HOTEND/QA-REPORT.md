@@ -53,3 +53,8 @@ The 2022 article is CC BY-NC-ND 4.0. Preserve attribution and do not publish alt
 4. Obtain cleaning-event dates and raw measured outlet temperatures to reproduce the 445/729 temporal test.
 5. Reconcile tube-side and shell-side heat duties independently and inspect ±10% balance residuals.
 6. Obtain written permission before redistributing derivative figures or datasets.
+
+
+## 2020 publication cross-check
+
+Lozano Santamaria & Macchietto (2020), *Processes* 8(12), 1623, DOI 10.3390/pr8121623, is an additional same-network publication. It reports five physical exchangers represented by nine model sections and 1,240 daily-average operating days; Tables A2/A3 provide geometry, fouling, cleaning and economic parameters transcribed in `datasets/refinery-preheat-train-2020/` under CC BY 4.0. The 2022 dynamic-model paper is a related publication of the same network and must not be counted as an independent plant. The 2019 E04 paper shares the E04/E02AB/E05AB hot-end context; exact row overlap remains unverified.
