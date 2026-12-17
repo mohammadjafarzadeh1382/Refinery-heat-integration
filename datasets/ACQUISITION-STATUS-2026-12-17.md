@@ -233,3 +233,13 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Static findings: absolute Windows paths, unresolved/mismatched input filenames, unpinned package dependencies and no set.seed calls in stochastic scripts. Numerical reproduction is not approved until these are resolved.
 - Reports and exports: datasets/open-data-2022-plus/validation/18142145/ and datasets/open-data-2022-plus/validation/18142127/.
 - CI run 50026754709 SUCCESS; workbook profile, static-code-audit.json/MD and the 1,062-row refinery-ID crosswalk were generated; zero unmatched IDs. This source is refinery/process-unit context, not HEN stream data.
+
+
+## 10. Correction — 1,240-day refinery preheat-train measurements (source lineage audited)
+
+- The existence of published industrial measurements is confirmed by Lozano Santamaria & Macchietto (2020), *Processes* 8(12), 1623, DOI 10.3390/pr8121623: daily-average plant flow and stream-temperature measurements over 1,240 days for the hot end of a real refinery preheat train (five exchanger units, four double-shell units, nine shell-level model units).
+- The 2021/2022 dynamic-model assessment independently repeats the 1,240-day measurement coverage. The 2010 Coletti Imperial College thesis documents model validation against plant data from four units in two refineries over 4–16 months.
+- Important correction to earlier wording: the 1,240-day measurement history is not merely an unverified dataset lead; its use in published industrial case studies is confirmed.
+- The complete raw historian export, row-level tag dictionary, refinery identity and redistribution permission were not found in the inspected public records. Therefore status remains **published industrial measurement evidence; raw file not acquired; reuse permission not established**.
+- Do not digitize figures and label them as raw data, and do not conflate this nine-shell case with the separate three-year, 26-exchanger refinery dataset reported by Trafczynski et al. (2023).
+- Detailed lineage and acquisition requirements: `literature/1240-DAY-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md`.
