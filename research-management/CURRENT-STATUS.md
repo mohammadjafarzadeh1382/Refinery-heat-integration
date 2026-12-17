@@ -1120,3 +1120,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - فایل‌های جدید: دو CSV رونویسی، README، QA report و validator. CI اختصاصی `50098457045` SUCCESS.
 - محدودیت حقوقی: گزارش 2014 copyright دارد و مجوز بازتوزیع آزاد احراز نشده؛ transcriptions برای traceability پژوهشی داخلی نگهداری می‌شوند، نه انتشار عمومی.
 - وضعیت full-site workbook 2013 همچنان NOT RECEIVED؛ درخواست CIT باز است.
+
+
+### نتیجه جدید crosswalk بین 2014 و 2015 Preem ICR/HCU
+
+- 19 ردیف Table 9.1 پایان‌نامه 2015 با 19 ردیف Table 5 گزارش 2014 به‌صورت یک‌به‌یک تطبیق داده شد.
+- 19/19 دمای ورودی و 19/19 دمای هدف پس از گردکردن مقادیر 2015 به دقت صحیح چاپ‌شده در 2014 منطبق‌اند.
+- 18/19 بار حرارتی پس از گردکردن به 0.1 MW منطبق است. استثنا: stream 810-5B؛ مقدار 2015 برابر 23.36435 MW و مقدار 2014 برابر 23.3 MW است؛ مقدار 2015 به 23.4 MW گرد می‌شود. اختلاف +0.06435 MW حفظ شده است.
+- نتیجه: دو انتشار یک مجموعه 19‌ردیفی ICR/HCU را با دقت عددی بالا بازتاب می‌دهند؛ مستقل نیستند. 32 قرائت دمایی Table 9.2 در پایان‌نامه، مقادیر کمکی با bounds هستند، نه time series.
+- فایل crosswalk: `datasets/Preem-LYR-2013/part-ii-2014/ICR-810-2014-vs-HCU-2015-LINEAGE-CROSSWALK.csv`.
+- گزارش QA جدید: `datasets/Preem-LYR-HCU-2015-transcription/QA-REPORT.md`.
