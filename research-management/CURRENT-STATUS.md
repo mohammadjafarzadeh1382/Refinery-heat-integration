@@ -886,3 +886,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - 93 ردیف refinery دارای حداقل یک Concawe lineage tag هستند؛ شمار مستقیم در id_feed/coord_feed/coord_source برابر 4/4/4 است. هیچ نام، شناسه یا مختصات plant در خروجی aggregate منتشر نشده؛ مجوز هویت‌های مشتق‌شده از Concawe همچنان نیازمند بررسی است.
 - این منبع فقط برای انرژی/تولید/انتشار سالانه و غربالگری سطح بالا مناسب است؛ دما، دبی، duty، Rf، cleaning و historian ندارد. Carrier layer با plant master جمع زده نمی‌شود؛ useful heat و hydrogen نباید به‌عنوان سوخت اضافه شوند.
 - CI IndustryForge: run `50075562206` SUCCESS.
+
+
+## ممیزی تکرار شدت انتشار واحدهای فرایندی پالایشگاه — Zenodo 18142145 v11
+
+- crosswalk دارای 1,062 ردیف و 1,062 شناسه یکتای پالایشگاه است.
+- شش فیلد شدت انتشار/خروجی واحد فرایندی فقط 52 بردار یکتای شش‌فیلدی دارند؛ 1,052 ردیف (99.06%) در گروه‌هایی با بردار تکراری قرار می‌گیرند؛ بزرگ‌ترین گروه 166 پالایشگاه را شامل می‌شود.
+- در هر یک از ده پیکربندی تفصیلی فقط 3 تا 6 بردار شدت یکتا دیده می‌شود. این الگو با شدت‌های model/archetype-derived سازگار است و نباید 1,062 مشاهده مستقل سنسوری تلقی شود.
+- مقاله 2026 مبنای انتشار سال 2020 را PRELIM-model-based توصیف می‌کند. این داده برای baseline انتشار و اولویت‌بندی فناوری‌های کاهش مصرف/انتشار مفید است، نه طراحی HEN یا پیش‌بینی fouling.
+- پروتکل ارزیابی مدل به‌روزرسانی شد: split گروهی بر اساس hash بردار شدت، leave-one-configuration-out و leave-one-region-out؛ پاک‌سازی بردارهای مشترک از train برای جلوگیری از leakage.
+- چهار فناوری کارایی مرتبط با heat integration در PROCESS-UNIT-TECHNOLOGY-MAP.csv نگاشت شدند: بهبود تقطیر، بازیافت گرمای دودکش، بهینه‌سازی آب خنک‌کننده گردشی و بهبود راندمان کوره/بویلر.
+- گزارش: `datasets/open-data-2022-plus/validation/18142145/process-unit-intensity-replication/QA-REPORT.md`; CI run `50076438377` SUCCESS.
