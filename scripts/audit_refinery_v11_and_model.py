@@ -126,13 +126,6 @@ def compare_v3_v11():
                     if name not in a.sheetnames or name not in b.sheetnames:
                         diffs.append({"sheet":name,"status":"sheet_added_or_removed"});continue
                     ar=list(a[name].iter_rows(values_only=True));br=list(b[name].iter_rows(values_only=True))
-                    changed=0
-                    for ri in range(max(len(ar),len(br))):
-                        ra=ar[ri] if ri<len(ar) else ()
-                        rb=br[ri] if ri<len(br) else ()
-                        for ci in range(max(len(ra),len(rb))):
-                            va=ra[ci] if ci<len(ra) else None;vb=rb[ci] if ci<len(rb) else None
-                            if va!=vb:changed+=1
                     ar_nonempty=[r for r in ar if any(nonempty(v) for v in r)]
                     br_nonempty=[r for r in br if any(nonempty(v) for v in r)]
                     changed=0
