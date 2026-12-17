@@ -232,4 +232,4 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Model archive 18142127: 54 ZIP entries, 33,619,878 compressed bytes, 236,471,790 uncompressed bytes; SHA-256 verified. Thirteen R scripts and one MATLAB file were statically inspected; none were executed.
 - Static findings: absolute Windows paths, unresolved/mismatched input filenames, unpinned package dependencies and no set.seed calls in stochastic scripts. Numerical reproduction is not approved until these are resolved.
 - Reports and exports: datasets/open-data-2022-plus/validation/18142145/ and datasets/open-data-2022-plus/validation/18142127/.
-- CI static audit is running from the updated audit script; its final run result will be recorded after completion. This source is refinery/process-unit context, not HEN stream data.
+- CI run 50026754709 SUCCESS; workbook profile, static-code-audit.json/MD and the 1,062-row refinery-ID crosswalk were generated; zero unmatched IDs. This source is refinery/process-unit context, not HEN stream data.
