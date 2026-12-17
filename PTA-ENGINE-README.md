@@ -1,0 +1,39 @@
+# PTA engine v0.1.0
+
+The repository-root \`pta.py\` implements the constant-CP sensible-heat Problem Table Algorithm. It reports interval heat balances, the heat cascade, minimum hot/cold utility, heat recovery, and internal pinch candidates/zones. It is not an HEN network synthesizer or a fouling simulator.
+
+## Reproduce the reference cases
+
+From the repository root:
+
+\`\`\`bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python -m compileall -q pta.py tests scripts
+python scripts/run_pta_reference_cases.py
+\`\`\`
+
+The case runner verifies the Git blob SHA-1 of each source CSV before calculating. It writes a combined JSON batch containing six runs (one Shiraz baseline and five Zawia ΔTmin sensitivity runs), a summary CSV and a SHA-256/Git-blob provenance manifest under \`results/pta/\`.
+
+## Run an individual case
+
+\`\`\`bash
+python pta.py \\
+  --input datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv \\
+  --dtmin 22.3 \\
+  --case-id SHIRAZ_DISTILLATION_2016 \\
+  --source-ref 'Khorshidi et al. (2016), Table I, printed p.1270' \\
+  --output results/pta/shiraz-dtmin-22_3.json
+\`\`\`
+
+The CSV reader detects the archived Shiraz and Zawia header variants. Required fields are stream ID, role, supply temperature, target temperature and CP. Blank or invalid required fields stop the run; values are not imputed. The output schema is \`schema/pta_output_schema.json\`.
+
+## Method and claim limits
+
+Hot stream temperatures are shifted down by \`ΔTmin/2\`; cold streams are shifted up by the same amount. Intervals are processed from highest to lowest shifted temperature. For each interval:
+
+\`ΔH = (ΣCP_hot − ΣCP_cold) × ΔT_interval\`
+
+The initial heat cascade is zero. \`QHmin\` is the minimum non-negative correction needed to keep the cascade from going below zero; \`QCmin\` is the final corrected cascade. Pinch candidates are internal zero-cascade boundaries with both shifted composites present. A terminal zero alone is not called a pinch. A flat zero-cascade overlap is reported as a pinch zone.
+
+The engine is restricted to constant-CP sensible-heat streams. It does not infer CP from Q and ΔT, impute missing properties, or reconstruct phase-change enthalpy curves. Published case runs are algorithmic reproductions from transcribed tables, not raw historian analyses or independent sensor validations. See \`research-management/PTA-IMPLEMENTATION-AND-CASE-RUN-REPORT-2026-12-18.md\` for results and caveats.
