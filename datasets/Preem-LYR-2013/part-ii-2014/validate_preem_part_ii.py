@@ -47,8 +47,37 @@ for unit, spec in FILES.items():
 icr = (ROOT / FILES["ICR 810"][0]).read_text(encoding="utf-8-sig")
 mhc = (ROOT / FILES["MHC 240"][0]).read_text(encoding="utf-8-sig")
 assert "R-1802 to V-8102" in icr
-assert "fictional cooler" in mhc.lower() or "calculated/potential" in mhc.lower()
+assert "fictional/assumed cooler" in mhc.lower()
 assert "H-2401 Flue gas, after heater" in mhc
-print(json.dumps({"status":"PASS","total_rows":31,"units":summary,
-                  "note":"source transcription integrity only; no physical balance closure or licence clearance claimed"},
+
+# Cross-source lineage audit against the 2015 HCU thesis transcription.
+HCU = ROOT.parents[1] / "Preem-LYR-HCU-2015-transcription"
+def read_csv(path):
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle))
+hcu_streams = read_csv(HCU / "streams-table-9-1-source-transcription.csv")
+hcu_temps = read_csv(HCU / "temperature-measurements-table-9-2-source-transcription.csv")
+crosswalk = read_csv(ROOT / "ICR-810-2014-vs-HCU-2015-LINEAGE-CROSSWALK.csv")
+assert len(hcu_streams) == 19
+assert len(hcu_temps) == 32
+assert len(crosswalk) == 19
+assert all(None not in row and all(v is not None for v in row.values()) for row in hcu_streams+hcu_temps+crosswalk)
+assert len({r["stream_id"] for r in hcu_streams}) == 19
+assert len({r["temperature_variable"] for r in hcu_temps}) == 32
+assert sum("/" in r["measured_temperature_source_literal_C"] for r in hcu_temps) == 4
+assert all(r["estimate_highlight_flag"] == "NOT_ASSESSED_FROM_TEXT_EXTRACTION" for r in hcu_temps)
+assert {r["stream_id"] for r in hcu_streams if "truncated" in r["source_extraction_note"].lower()} == {"810-5B", "810-16"}
+assert sum(r["tin_2015_rounds_to_2014_integer"] == "True" for r in crosswalk) == 19
+assert sum(r["target_2015_rounds_to_2014_integer"] == "True" for r in crosswalk) == 19
+assert sum(r["duty_2015_rounds_to_2014_0p1MW"] == "True" for r in crosswalk) == 18
+duty_exceptions = [r for r in crosswalk if r["duty_2015_rounds_to_2014_0p1MW"] != "True"]
+assert len(duty_exceptions) == 1 and duty_exceptions[0]["hcu_2015_stream_id"] == "810-5B"
+assert abs(float(duty_exceptions[0]["duty_delta_2015_minus_2014_MW"]) - 0.06435) < 1e-8
+
+print(json.dumps({"status":"PASS","part_ii_rows":31,"hcu_thesis_stream_rows":19,
+                  "hcu_temperature_rows":32,"crosswalk_rows":19,
+                  "tin_rounding_matches":19,"target_rounding_matches":19,
+                  "duty_rounding_matches":18,"duty_exception":"810-5B +0.06435 MW",
+                  "units":summary,
+                  "note":"transcription and lineage QA only; not physical balance closure or licence clearance"},
                  indent=2))
