@@ -1,0 +1,9 @@
+variant_id,source_table,stream_id,deltaT_shift_K,source_note
+Base_Table_8_1,Table 8.1,H1,,No stream-specific shift value recorded in current transcription
+Base_Table_8_1,Table 8.1,H2,,No stream-specific shift value recorded in current transcription
+Base_Table_8_1,Table 8.1,C1,,No stream-specific shift value recorded in current transcription
+Base_Table_8_1,Table 8.1,C2,,No stream-specific shift value recorded in current transcription
+Crisscross_Table_8_2,Table 8.2,H1,1,Reported crisscross stream shift
+Crisscross_Table_8_2,Table 8.2,H2,14.2,Reported crisscross stream shift
+Crisscross_Table_8_2,Table 8.2,C1,0,Reported crisscross stream shift
+Crisscross_Table_8_2,Table 8.2,C2,13.9,Reported crisscross stream shift
