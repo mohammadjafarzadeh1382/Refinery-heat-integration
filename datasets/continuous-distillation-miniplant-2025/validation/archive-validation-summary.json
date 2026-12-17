@@ -1,0 +1,18 @@
+{
+  "archive_path_in_repository": "datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip",
+  "archive_size_bytes": 3563071,
+  "source_md5_expected": "9d57e894374486e130ff9885cd741f7e",
+  "source_md5_actual": "9d57e894374486e130ff9885cd741f7e",
+  "source_sha256_actual": "8076e5cec0c1137ab0902c305a2603a4c4ec672308db563ff9749a9b9a7a34ec",
+  "md5_verified": true,
+  "zip_crc_verified": true,
+  "member_count": 98,
+  "csv_file_count": 45,
+  "yaml_file_count": 28,
+  "total_csv_rows": 69817,
+  "total_csv_columns": 1812,
+  "duplicate_rows_screened": 6,
+  "malformed_csv_rows_screened": 0,
+  "archive_committed_in_repository": true,
+  "row_level_scientific_validation_status": "initial structural profile only; time-grid, experiment, anomaly-window and material-balance reconciliation still require a deeper pass"
+}
