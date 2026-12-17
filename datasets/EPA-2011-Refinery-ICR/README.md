@@ -52,3 +52,10 @@ A dataset-specific QA report is now available at `QA-REPORT.md`. The new `valida
 ## CI verification — 17 December 2026
 
 The dedicated EPA ICR workflow completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49936085138 (tested commit `0d5958d99c306dda103f96d7c6b57028b8fabdab`). It verified the 15 archived EPA binary files against the acquisition manifest, checked PDF/ZIP/ACCDB signatures and integrity, validated the docket crosswalk, and ran the Component 3 CSV checks. This confirms archive integrity and transcription consistency, not missing raw historian or stream-level HEN data.
+
+
+## Component 1 schema and scientific suitability
+
+A read-only inventory of the public Component 1 ACCDB is complete. It identifies facility/process-unit context, throughput and steam-demand fields, process-heater and boiler capacity/operating fields, cooling-water flow/make-up fields and facility fuel-consumption categories. It does not expose a complete set of hot/cold process streams, exchanger-level data or historian time series.
+
+See `component1-schema/SCIENTIFIC-SUITABILITY-REVIEW.md` for the interpretation and limitations, and `component1-schema/generated/` for the schema outputs. CI run [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) passed. This schema pass did not export or validate any database row values.
