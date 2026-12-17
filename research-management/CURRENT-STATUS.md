@@ -1179,3 +1179,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 - تغییرات در مخزن ذخیره و بازخوانی شدند. اجرای workflowهای اختصاصی Rijeka و master register برای commitهای این سری آغاز شد، اما jobها با `runner_id=0`، `runner_name=""` و آرایه `steps=[]` خاتمه یافتند.
 - این نتیجه خطای تخصیص Runner در GitHub Actions است؛ نه شکست validator و نه موفقیت CI. تا اجرای job واقعی، وضعیت CI این تغییرات را تأییدشده اعلام نمی‌کنیم.
+
+## Cross-publication fouling lineage audit — 2026-12-17
+
+- New report: `literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md`.
+- Three Rijeka publications (2022, online 2024/issue 2025, and Sensors 2025) are classified as one linked plant/research publication family. Shared refinery acknowledgement and method lineage are confirmed; exact exchanger tags, time windows and row overlap are not. Do not count three independent datasets.
+- The 2025 Sensors paper remains the only source with a detailed public series boundary: one AES exchanger, six channels, 61,170 five-minute records over slightly more than seven months. Raw rows are available on request only.
+- The 2020 open-access deposit-ageing visualization article is a generic modelled 22-shell network based on Panchal & Huang-Fu (2000), not another measured refinery time series.
+- The 2017 HEFC and journal versions of the Preem/US deposit-aging work describe the same two case studies, not independent datasets.
+- New US-case discrepancy: event E is dated 2008-10-28 to 2009-01-02, but Figure 6's x-axis is described as ending around 2008-11-06 and the text notes a shutdown at end-2008. The date remains source-literal; post-clean recovery cannot be assumed from the plotted series.
+- Derived Rf, deposit thickness and conductivity in Preem/US are calculated/inferred; the paper states deposit samples were not analyzed. The 2020 model study and the Preem monitoring study are not interchangeable evidence.
+- No raw Historian data were acquired, no source values corrected, and no new independent dataset was created.
