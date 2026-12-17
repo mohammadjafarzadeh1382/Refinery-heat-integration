@@ -897,3 +897,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - پروتکل ارزیابی مدل به‌روزرسانی شد: split گروهی بر اساس hash بردار شدت، leave-one-configuration-out و leave-one-region-out؛ پاک‌سازی بردارهای مشترک از train برای جلوگیری از leakage.
 - چهار فناوری کارایی مرتبط با heat integration در PROCESS-UNIT-TECHNOLOGY-MAP.csv نگاشت شدند: بهبود تقطیر، بازیافت گرمای دودکش، بهینه‌سازی آب خنک‌کننده گردشی و بهبود راندمان کوره/بویلر.
 - گزارش: `datasets/open-data-2022-plus/validation/18142145/process-unit-intensity-replication/QA-REPORT.md`; CI run `50076438377` SUCCESS.
+
+
+## بازبینی تطبیقی EPA و EU28 — 2026-12-17
+- گزارش ممیزی تطبیقی: `datasets/REPOSITORY-RECONCILIATION-EPA-EU28-2026-12-17.md`.
+- EPA ICR: 15 باینری عمومی، موجودی schema کامپوننت 1 و رونویسی‌های جزئی PDF کامپوننت 3 از قبل در مخزن موجود بودند؛ فایل Excel اصلی کامپوننت 3 و صفحات گسترده همراه کامپوننت 4 همچنان دریافت نشده‌اند.
+- EU28 Mendeley 2020: فایل XLSX اصلی از قبل در `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx` آرشیو شده و SHA-256 آن در README ثبت شده است؛ ادعای قدیمی «فایل منتقل نشده» در DOWNLOAD-STATUS اصلاح شد.
+- رجیستر مرکزی برای هر دو دیتاست از قبل رکورد داشت؛ ردیف تکراری اضافه نشد.
+- تغییرات GitHub: اصلاح `datasets/DOWNLOAD-STATUS.md` و افزودن گزارش تطبیقی فوق. داده خام جدیدی دریافت یا تغییر داده نشد.
+- CI جدید در این اقدام اجرا نشده است؛ تغییرات مستندسازی هستند و نباید به‌عنوان اعتبارسنجی محاسباتی جدید گزارش شوند.
+- محدودیت اصلی پژوهش پابرجاست: EPA و EU28 هیچ‌کدام داده مستقل و زمان‌مند Historian برای اعتبارسنجی مدل Fouling/HEN فراهم نمی‌کنند.
