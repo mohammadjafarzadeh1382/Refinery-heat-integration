@@ -1096,3 +1096,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 ## Automated verification
 - Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
 - Master dataset register integrity CI: run 50087894041 — SUCCESS.
+
+
+## پیگیری ممیزی IndustryForge — 2026-12-17
+
+- دیتاست Zenodo 23158813 در نسخه ثابت `2023_20261003-1738` ممیزی شد: 36 فایل در کل مجموعه open-data، 23 فایل Parquet، 4,488 ردیف facility master و 30 کنترل checksum موفق.
+- زیرمجموعه پالایشگاه: 117 ردیف در 24 کشور؛ 93 ردیف دارای هر دو مقدار تولید و حرارت فرایندی.
+- یافته مهم: هر 93 ردیف دارای تولید و حرارت، نسبت دقیق `heat_demand_mwh_per_yr / production_t_per_yr = 0.600 MWh/t` دارند. مستندات روش IndustryForge نیز heat demand را حاصل `production × route intensity` معرفی می‌کنند؛ بنابراین این مقدار مدل‌مبنا/مشتق‌شده است، نه اندازه‌گیری مستقل مصرف حرارت پالایشگاه.
+- خروجی جدید: `datasets/open-data-2022-plus/validation/23158813/REFINERY-HEAT-INTENSITY-AUDIT.csv`؛ گزارش QA و رجیستر مرکزی نیز به‌روزرسانی شدند.
+- CI اجرای ممیزی تکمیلی: run `50097381766` SUCCESS؛ commit تولید خروجی `db54414de2`.
+- نتیجه کاربرد: IndustryForge برای زمینه سالانه تولید/انتشار و سناریوهای کلان مناسب است؛ برای استخراج duty مبدل، stream table، fouling یا اعتبارسنجی تجربی heat intensity مناسب نیست.
+- موارد باز: اصلاح build ID و schema قدیمی data dictionary؛ اخذ مجوز کتبی برای lineageهای Concawe؛ بررسی کیفیت و مبنای تخمین تولید/حرارت پیش از هر تحلیل حساسیت.
