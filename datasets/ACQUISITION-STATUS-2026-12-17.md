@@ -221,3 +221,15 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Derived CO2/water pressure drops and temperature differences generated from paired inlet/outlet values for all 302 records; all derived deltas non-negative.
 - CI 50018044750 SUCCESS; source review and data-quality report committed. Not refinery/fouling data.
 - Remaining: sensor uncertainty mapping and independent reproduction of heat-transfer / pressure-drop correlations.
+
+
+## 17. Zenodo 14059681 / 18142145 / 18142127 — refinery decarbonization v3/v11 and model archive
+
+- v3 record 14059681 and v11 record 18142145 share concept DOI 10.5281/zenodo.11200978; model-code record 18142127 is the associated model artifact under the same concept DOI. A prior repository metadata value 10.5281/zenodo.11200961 was incorrect and has been corrected against the official Zenodo record pages.
+- v11 data: seven XLSX workbooks and two uncertainty CSVs. v3 is retained separately; raw source files were not overwritten.
+- Process-unit emissions workbook: 1,062 unique refinery IDs; 10 regions; 10 configuration labels; no blank cells in the nine data fields. IDs match Figure 4a exactly for all 1,062 records.
+- Version comparison: process-unit emissions workbook has zero changed non-empty cells; technology-cost workbook has 720 changed cells; Figure 4a has 962 changed cells; Figure 4d/4g/4j/4m have substantial row-count changes; two uncertainty CSVs are new in v11.
+- Model archive 18142127: 54 ZIP entries, 33,619,878 compressed bytes, 236,471,790 uncompressed bytes; SHA-256 verified. Thirteen R scripts and one MATLAB file were statically inspected; none were executed.
+- Static findings: absolute Windows paths, unresolved/mismatched input filenames, unpinned package dependencies and no set.seed calls in stochastic scripts. Numerical reproduction is not approved until these are resolved.
+- Reports and exports: datasets/open-data-2022-plus/validation/18142145/ and datasets/open-data-2022-plus/validation/18142127/.
+- CI static audit is running from the updated audit script; its final run result will be recorded after completion. This source is refinery/process-unit context, not HEN stream data.
