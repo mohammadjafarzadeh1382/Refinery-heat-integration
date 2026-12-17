@@ -2,6 +2,8 @@
 """Static profile of refinery decarbonization data v11 and its model archive."""
 from __future__ import annotations
 import csv, json, hashlib, statistics, re, zipfile
+from io import BytesIO
+from pypdf import PdfReader
 from collections import Counter
 from pathlib import Path
 from openpyxl import load_workbook
@@ -131,7 +133,16 @@ def compare_v3_v11():
                         for ci in range(max(len(ra),len(rb))):
                             va=ra[ci] if ci<len(ra) else None;vb=rb[ci] if ci<len(rb) else None
                             if va!=vb:changed+=1
-                    diffs.append({"sheet":name,"v3_rows":len(ar),"v11_rows":len(br),"changed_cells":changed})
+                    ar_nonempty=[r for r in ar if any(nonempty(v) for v in r)]
+                    br_nonempty=[r for r in br if any(nonempty(v) for v in r)]
+                    changed=0
+                    for ri in range(max(len(ar_nonempty),len(br_nonempty))):
+                        ra=ar_nonempty[ri] if ri<len(ar_nonempty) else ()
+                        rb=br_nonempty[ri] if ri<len(br_nonempty) else ()
+                        for ci in range(max(len(ra),len(rb))):
+                            va=ra[ci] if ci<len(ra) else None;vb=rb[ci] if ci<len(rb) else None
+                            if va!=vb:changed+=1
+                    diffs.append({"sheet":name,"v3_nonempty_rows":len(ar_nonempty),"v11_nonempty_rows":len(br_nonempty),"changed_nonempty_cells":changed})
                 a.close();b.close()
                 row["cell_diff_summary"]=json.dumps(diffs,ensure_ascii=False)
                 row["comparison"]="xlsx_cell_level_compared"
@@ -146,7 +157,9 @@ def compare_v3_v11():
 
 def inventory_code():
     OUT_CODE.mkdir(parents=True,exist_ok=True)
-    items=[];readmes=[]
+    items=[];readmes=[];source_files=[];readme_pdf_pages=0;readme_pdf_text_chars=0
+    source_dir=OUT_CODE/"source"
+    source_dir.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(CODE) as z:
         for info in z.infolist():
             if info.is_dir():continue
@@ -154,14 +167,29 @@ def inventory_code():
             ext=Path(name).suffix.lower()
             item={"path":name,"bytes_compressed":info.compress_size,"bytes_uncompressed":info.file_size,"extension":ext,"crc32":f"{info.CRC:08x}"}
             items.append(item)
-            if Path(name).name.lower() in {"readme","readme.md","readme.txt","requirements.txt","environment.yml","pyproject.toml","package.json","license","license.txt"} and info.file_size<=200000:
+            base=Path(name).name
+            if base.lower()=="readme.pdf" and info.file_size<=2000000:
+                data=z.read(info)
+                (OUT_CODE/"README.pdf").write_bytes(data)
+                try:
+                    reader=PdfReader(BytesIO(data))
+                    pages=[page.extract_text() or "" for page in reader.pages]
+                    readme_pdf_pages=len(pages);readme_pdf_text_chars=sum(len(x) for x in pages)
+                    readmes.append("## README.pdf\n\n"+"\n\n".join(pages)[:50000])
+                except Exception as exc:
+                    readmes.append(f"## README.pdf\n\nPDF text extraction failed: {exc}")
+            elif base.lower() in {"readme","readme.md","readme.txt","requirements.txt","environment.yml","pyproject.toml","package.json","license","license.txt"} and info.file_size<=200000:
                 try:readmes.append(f"## {name}\n\n"+z.read(info).decode("utf-8",errors="replace")[:20000])
                 except Exception:pass
+            if Path(name).suffix.lower() in {".r",".m",".rhistory"}:
+                target=source_dir/re.sub(r"[^A-Za-z0-9_.-]+","_",base)
+                target.write_bytes(z.read(info))
+                source_files.append({"archive_path":name,"extracted_path":str(target.relative_to(OUT_CODE)),"bytes":info.file_size})
     with (OUT_CODE/"archive-inventory.csv").open("w",newline="",encoding="utf-8-sig") as f:
         writer=csv.DictWriter(f,fieldnames=list(items[0].keys()) if items else ["path","bytes_compressed","bytes_uncompressed","extension","crc32"])
         writer.writeheader();writer.writerows(items)
     ext_counts=dict(Counter(x["extension"] or "[no extension]" for x in items))
-    summary={"archive":CODE.name,"bytes":CODE.stat().st_size,"sha256":sha256(CODE),"file_count":len(items),"uncompressed_total_bytes":sum(x["bytes_uncompressed"] for x in items),"extension_counts":ext_counts,"largest_files":sorted(items,key=lambda x:x["bytes_uncompressed"],reverse=True)[:30],"executable_or_script_extensions":[x for x in items if x["extension"] in {".exe",".dll",".so",".bat",".ps1",".sh",".py",".ipynb",".r",".m"}],"readme_or_dependency_files":[x["path"] for x in items if Path(x["path"]).name.lower() in {"readme","readme.md","readme.txt","requirements.txt","environment.yml","pyproject.toml","package.json","license","license.txt"}]}
+    summary={"archive":CODE.name,"bytes":CODE.stat().st_size,"sha256":sha256(CODE),"file_count":len(items),"uncompressed_total_bytes":sum(x["bytes_uncompressed"] for x in items),"extension_counts":ext_counts,"largest_files":sorted(items,key=lambda x:x["bytes_uncompressed"],reverse=True)[:30],"executable_or_script_extensions":[x for x in items if x["extension"] in {".exe",".dll",".so",".bat",".ps1",".sh",".py",".ipynb",".r",".m"}],"readme_or_dependency_files":[x["path"] for x in items if Path(x["path"]).name.lower() in {"readme","readme.md","readme.txt","readme.pdf","requirements.txt","environment.yml","pyproject.toml","package.json","license","license.txt"}],"extracted_source_files":source_files,"readme_pdf_pages":readme_pdf_pages,"readme_pdf_text_chars":readme_pdf_text_chars}
     (OUT_CODE/"archive-summary.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     (OUT_CODE/"README-AND-CONFIG-EXCERPTS.md").write_text("\n\n".join(readmes) if readmes else "No README or common dependency manifest was found in the archive inventory.\n",encoding="utf-8")
     return summary
