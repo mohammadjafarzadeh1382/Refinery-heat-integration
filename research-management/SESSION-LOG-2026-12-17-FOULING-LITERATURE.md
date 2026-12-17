@@ -100,3 +100,11 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Added `GERMAN-REFINERY-THERMAL-CRACKING-E1-E9-FOULING-DATASET-AUDIT-2015-2026-12-17.md`: one year temperature/flow for nine thermal-cracking exchanger positions; first 100 days E1–E4 excluded as unstable; derived fouling/mechanism analysis.
 - Added master catalogue families DF-21 to DF-24, matrix sources FOU-40 to FOU-43, README index, acquisition register Sections 26–29.
 - No raw ExxonMobil, Argentina, TotalEnergies or German refinery historian files acquired; no author/company requests were sent and no reuse licenses were confirmed.
+
+
+## Esfahan and TOTAL two-refinery evidence — 2026-12-17
+
+- Added `ESFAHAN-REFINERY-CRUDE-PREHEATER-FOULING-DATA-LINEAGE-AUDIT-2013-2017-2026-12-17.md`: links the 2013 24-preheater operational/maintenance study, 2015 two-operating-period post-desalter/preflash model study and 2017 end-of-run tube SEM/EDX deposit analysis. The cluster is related by refinery but lacks a complete exchanger/tag/date crosswalk.
+- Added `TOTAL-NORMANDY-GRANDPUITS-FOULING-MANAGEMENT-DATA-AUDIT-2019-2026-12-17.md`: 2019 source has two distinct French refinery cases—Normandy 12-shell post-desalter train and Grandpuits E31AB/E31CD insert/hydraulic comparison. Normandy scheduling savings are modeled scenarios; Grandpuits hydraulic model is preliminary and still under validation.
+- Added DF-25 (Esfahan cluster), DF-26 (TOTAL Normandy), DF-27 (TOTAL Grandpuits); added matrix entries FOU-44 and FOU-45; updated README and acquisition status Sections 30–31.
+- No raw refinery historian data or permissions acquired; no author or company contact made.
