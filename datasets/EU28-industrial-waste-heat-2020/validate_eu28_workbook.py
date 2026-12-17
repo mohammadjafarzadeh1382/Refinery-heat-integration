@@ -77,7 +77,8 @@ def main():
         "structured_source_rows": len(records),
         "sector_row_counts": counts,
         "process_product_group_count": len(groups),
-        "sector_summary_rows": len(summary),\n        "sector_summary_formula_cache_checks": "PASS",
+        "sector_summary_rows": len(summary),
+        "sector_summary_formula_cache_checks": "PASS",
         "checks": [
             "original file size and SHA-256",
             "XLSX ZIP package integrity",
