@@ -101,3 +101,23 @@ The recalculation closes the arithmetic rerun of the archived 180-row audit, but
 All 180 archived audit rows were recalculated. Two source-provenance crosswalks were verified and made explicit: PINCHCO Case 15 mCp is reported in Case 4 Table 4.1 for the same nine-stream dataset; PINCHCO Case 22 mCp is reported in Case 20 Table 20.1 Problem 1 for the same six-stream dataset. Neither set is derived from Q/ΔT. Updated totals remain 137 direct source CP/Q checks, 42 derived/non-independent rows and 1 missing/other prerequisite. See [the full rerun report](ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md), [Case 15 crosswalk](../PINCHCO-Benchmarks/Case-15-9SP-Aromatics-Revisited/PRIMARY-SOURCE-REVIEW.md) and [Case 22 crosswalk](../PINCHCO-Benchmarks/Case-22-Example-1-Gundersen-Grossmann/PRIMARY-SOURCE-REVIEW.md).
 
 The arithmetic rerun is complete, but fresh PDF/page-level re-transcription of every source group remains incomplete. It must not be described as complete primary-source re-extraction or independent plant validation.
+
+
+## Addendum — Kaduna VDU independent PDM utility-target reconstruction (17 December 2026)
+
+A second, distinct validation step now complements the row-level CP×|ΔT| arithmetic audit. A shifted-temperature heat cascade was implemented using the eight published PFD-derived stream records for both ΔTmin=10°C and ΔTmin=25°C.
+
+| ΔTmin | Utility | Reconstructed from published CP | Paper-reported target | Relative difference |
+|---:|---|---:|---:|---:|
+| 10°C | Hot | 41.313 million kJ/h | 41.26 million kJ/h | 0.128454% |
+| 10°C | Cold | 18.169 million kJ/h | 18.08 million kJ/h | 0.492257% |
+| 25°C | Hot | 49.668 million kJ/h | 49.62 million kJ/h | 0.096735% |
+| 25°C | Cold | 26.524 million kJ/h | 26.44 million kJ/h | 0.317700% |
+
+A secondary sensitivity uses CP = source ΔH / |ΔT|, resulting in smaller differences; because ΔH is itself calculated from the same CP and endpoints, this sensitivity is not an independent dataset or measurement.
+
+The utility differences are retained as a source-rounding / reproduction review item. The 0.6% screen is only a gross mismatch threshold, not a physical uncertainty bound and not evidence that the paper's Aspen model has been validated. Literature-reported PDM targets remain separately labelled as source-reported.
+
+The paper's TAC at ΔTmin=25°C is stated as 1.662 × 10⁶ USD/year in the trade-off prose but 1.663 × 10⁶ USD/year in the abstract, evaluation text and Figure 6. The front matter says received 10 August 2021 and accepted 05 August 2021. Both inconsistencies have been recorded without correction.
+
+See [Kaduna PDM target reconciliation](../Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md) and [scientific suitability review](../Kaduna-refinery-VDU-pinch-2021/SCIENTIFIC-SUITABILITY-REVIEW.md). All eight source duties remain in the derived/non-independent category.
