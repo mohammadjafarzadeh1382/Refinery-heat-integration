@@ -18,6 +18,7 @@ Generated from the raw files present in this repository.
 | fouling_experimental | 36 | 63109 | 353 |
 | heat_exchanger_experimental | 1 | 303 | 22 |
 | heat_pump_experimental | 2 | 183 | 64 |
+| process_dynamic_experimental | 3 | 61994 | 800 |
 | refinery_context | 45 | 59704 | 686 |
 | refinery_real | 1 | 223 | 25 |
 

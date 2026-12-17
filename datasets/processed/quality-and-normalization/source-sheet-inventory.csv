@@ -84,3 +84,6 @@ refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 
 refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,7,3,1,6,3,18,18,0,read
 refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,7,4,1,6,4,24,24,0,read
 refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,224,25,1,223,25,,,,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,19011,266,1,19010,266,4999630,5056660,0,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,24617,267,1,24616,267,6498624,6572472,0,read
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,18369,267,1,18368,267,4849152,4904256,0,read
