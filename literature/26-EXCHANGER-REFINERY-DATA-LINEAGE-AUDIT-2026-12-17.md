@@ -1,0 +1,145 @@
+# 26-exchanger refinery HEN — dataset lineage and reproducibility audit
+
+**Audit date:** 2026-12-17  
+**Scope:** Resolve whether the 2021 and 2023 studies describe independent refinery datasets; trace earlier records from the same research group; separate plant measurements from inferred fouling indicators and simulated schedules.
+
+## 1. Confirmed primary studies
+
+### A. Trafczynski et al. (2021)
+
+M. Trafczynski, M. Markowski, K. Urbaniec, P. Trzcinski, S. Alabrudzinski & W. Suchecki, *Estimation of thermal effects of fouling growth for application in the scheduling of heat exchangers cleaning*, Applied Thermal Engineering, 2021, article 116103. DOI: https://doi.org/10.1016/j.applthermaleng.2020.116103.
+
+The publisher record states:
+- a real-life crude-distillation-unit heat-exchanger network;
+- 26 shell-and-tube, multi-pass, floating-head exchangers;
+- CDU crude throughput of 220 kg/s;
+- historical measurement data from three years of continuous network operation;
+- three methods to infer fouling thermal resistance from measured operating parameters;
+- hypothetical cleaning schedules and simulated attainable energy/economic savings.
+
+The measured channels are not direct fouling-resistance sensors. Fouling thermal resistance is estimated from process measurements and calculated overall heat-transfer coefficients. Thus the raw measured inputs, calculated U values, inferred Rf histories and simulated cleaning outcomes are four different evidence layers.
+
+### B. Trafczynski, Markowski & Urbaniec (2023)
+
+M. Trafczynski, M. Markowski & K. Urbaniec, *Energy saving and pollution reduction through optimal scheduling of cleaning actions in a heat exchanger network*, Renewable and Sustainable Energy Reviews 173 (2023), 113072. DOI: https://doi.org/10.1016/j.rser.2022.113072.
+
+The publisher's introduction explicitly states that:
+- its fouling-monitoring method is the same least-squares method as reference [42] in the article;
+- reference [42] is the authors' previous measurement-aided monitoring study;
+- that previous study used the database of operating parameters recorded over three years;
+- the 2023 paper uses the same measurement-aided method and tests the optimization on real-life measurement data from a 26-unit HEN recorded during a three-year production period.
+
+Reference [42] is the 2021 Applied Thermal Engineering study listed above. The evidence therefore supports treating the 2021 and 2023 papers as the **same underlying three-year, 26-exchanger dataset family**, not as two independent industrial datasets. The 2023 article adds a new cleaning-schedule optimization analysis; it does not establish a second independent historian acquisition.
+
+The 2023 case description further identifies:
+- a CDU-connected 26-unit network;
+- crude throughput of 220 kg/s;
+- shell-and-tube, multi-pass, floating-head exchangers;
+- crude heating from ambient temperature to approximately 370 °C using heat recovered from hot distillation products and pump-around streams.
+
+### C. Trafczynski, Markowski & Urbaniec (2018)
+
+M. Trafczynski, M. Markowski & K. Urbaniec, *Monitoring of Important Variables Affecting the Formation of Fouling in Crude Oil Heat Exchangers*, Chemical Engineering Transactions 70 (2018), 1921–1926. DOI: https://doi.org/10.3303/CET1870321.
+
+The publisher abstract reports process-data records acquired during five years of operation of a heat-exchanger network coupled to a CDU. The study considers flow velocities on shell and tube sides, tube-wall temperatures and shear rates, and estimates their influence on fouling growth.
+
+**Lineage status:** Same research group and same broad CDU/HEN research theme as the later 26-exchanger studies. However, the accessible 2018 abstract does not establish that its five-year records are the exact same network, asset tags or time window as the three-year 26-exchanger series. Treat as a related industrial evidence record with possible overlap, not as confirmed identical data and not as confirmed independent data, until authors or full paper establish asset identity and date ranges.
+
+## 2. Dataset family and independence determination
+
+| Record | Reported scope | Relation to other records | Dataset count treatment |
+|---|---|---|---|
+| 2018 CET | Five years of HEN/CDU operating records; monitored fouling-related variables | Same research group; exact asset/time overlap with later studies unconfirmed | Related record; do not count as independent until asset/date lineage is resolved |
+| 2021 Applied Thermal Engineering | Three years; real CDU HEN; 26 exchangers; 220 kg/s | Primary detailed measurement-aided fouling-resistance estimation study | One industrial dataset family |
+| 2023 Renewable & Sustainable Energy Reviews | Three years; same 26-unit HEN; explicitly reuses 2021 study's least-squares monitoring method/data basis | Direct continuation / optimization extension of the 2021 evidence | Same dataset family; not a new independent dataset |
+
+**Confirmed minimum:** one three-year, 26-exchanger industrial measurement dataset family used in both 2021 and 2023 publications.
+
+**Potential additional evidence:** the 2018 five-year CDU/HEN records, pending verification of asset identity and overlap.
+
+## 3. What is measured, inferred and simulated?
+
+| Layer | Examples | Evidence label |
+|---|---|---|
+| Raw plant measurements | Temperatures, flow rates and other operating parameters used by the authors | Measured historian/process data (exact full tag dictionary not publicly confirmed) |
+| Calculated process quantities | Overall heat-transfer coefficients, interval averages and heat duties | Derived/calculated |
+| Fouling state | Thermal fouling resistance trajectories obtained by measurement-aided methods, including least-squares estimation | Inferred state, not a direct sensor measurement |
+| Cleaning scenarios | Assumed or optimized dates/frequencies of online cleaning | Hypothetical/retrospective decision scenario |
+| Energy and emissions benefits | HEN performance and avoided-cost estimates under cleaning scenarios | Model-derived counterfactual, not observed realized savings |
+
+The 2023 article's objective is the avoided operating cost associated with a proposed cleaning schedule. Its results are retrospective optimization based on historical process data and simulated network performance. They are not a prospective controlled field trial of an automatically deployed schedule.
+
+## 4. Data acquisition and reproducibility status
+
+| Item | Status |
+|---|---|
+| Published existence of three-year industrial operating records | Confirmed |
+| Number of exchangers and CDU context | Confirmed: 26 exchangers, 220 kg/s |
+| Measurement-to-fouling estimation methodology | Published and described at method level |
+| Full raw historian CSV / row-level records | Not located in the inspected public publisher records |
+| Complete tag dictionary, units, sampling frequency and quality flags | Not confirmed |
+| Exact timestamps and operating/maintenance event log | Not confirmed |
+| Exact correspondence of 2018 five-year data to 2021/2023 26-exchanger data | Unresolved |
+| Raw-data reuse/redistribution licence | Not established |
+| Independent reproduction of 26 exchanger Rf trajectories | Not possible from publisher abstract/metadata alone |
+
+The 2021 and 2023 publisher pages do not provide a confirmed public download of the underlying historian records. A paper's detailed methods and figures are not equivalent to access to its raw CSV.
+
+## 5. Additional related cleaning-scheduling studies (not new measured datasets)
+
+### Huda et al. (2020) — unit cleanability
+
+Huda, H., Handogo, R., Biyanto, T. R., Wu, W. & Adi, V. S. K. (2020). *Oil Refinery Heat Exchanger Network Cleaning Scheduling Strategy with Unit Cleanability Consideration*. ASEAN Journal of Chemical Engineering 20(1), 31–48. DOI: https://doi.org/10.22146/ajche.51880.
+
+The study considers 11 operating refinery heat exchangers and investigates cleaning thresholds based on overall heat-transfer coefficient, the number of units available for cleaning per day, and the extra heating demand while an exchanger is offline. It is relevant to practical maintenance-capacity constraints. The abstract and publisher record do not establish an openly released raw historian dataset; do not add it to the raw industrial dataset count without a full-text provenance audit.
+
+### De Cesaro et al. (2025) — tube- and shell-side fouling
+
+De Cesaro, J. P. V., Ravagnani, M. A. S. S., Mele, F. D. & Costa, C. B. B. (2025). *Cleaning Schedule Optimization of Heat Exchangers with Fouling on Tube and Shell Sides: A Metaheuristic Approach*. Energies 18(1), 71. DOI: https://doi.org/10.3390/en18010071.
+
+The article develops an integer particle-swarm optimization approach and considers fouling on both tube and shell sides plus tube-side ageing. It evaluates five HEN case studies over a one-year modeled horizon, with ten-day intervals, specified physical/economic assumptions and supplementary files S1/S2. This is a valuable modeling/optimization reference, but its five cases are model case studies, not five newly acquired refinery historian datasets. The article's Data Availability Statement points to programming logic and case-study variable values, with further information available from the authors.
+
+### Markowski et al. (2022) — non-random schedule optimization
+
+Markowski, M., Trzcinski, P. & Markowska, D. (2022). *The Non-Random Method of Cleaning Schedule Optimization for Heat Exchangers in a HEN*. Chemical Engineering Transactions 94, 1243–1248. DOI: https://doi.org/10.3303/CET2294207.
+
+The study reports a 26-exchanger CDU network processing 800 t/h and compares a non-random sensitivity-based scheduling method with Monte Carlo. The case reports USD 2.33 million/year versus USD 2.19 million/year in savings and 36 versus 49 cleaning interventions. The reported case has the same 26-unit scale as the Trafczynski network, but the accessible abstract does not establish identical asset identity, source historian or data period. Do not merge or count it as the same raw dataset without full-text provenance confirmation.
+
+## 6. Research implications
+
+1. Dataset counts must be based on independent plant assets and measurement periods, not publication counts.
+2. The 2021 and 2023 papers count as one dataset family with two analytical contributions.
+3. The 2018 five-year record and 2022 Markowski 26-unit case need asset/date provenance checks before independence can be claimed.
+4. Fouling resistance labels should be tagged as inferred from process measurements, not directly measured.
+5. Cleaning dates in optimization studies must be separated into historical observed maintenance events, assumed hypothetical actions and algorithmically optimized recommendations.
+6. Energy/emissions savings must be reported as simulated counterfactual estimates unless actual post-implementation measurements are supplied.
+7. Raw data acquisition requests should seek the exact historian tags, units, sampling interval, timestamp range, missingness flags, asset mapping, cleaning history and permission conditions.
+
+## 7. Recommended author-data request
+
+Request from the corresponding authors of the 2021/2023 papers:
+
+- raw or appropriately anonymized three-year measurement table for all 26 exchangers;
+- exact start/end dates and time resolution;
+- tag/variable dictionary, units and exchanger-to-tag mapping;
+- raw quality flags, missing-value handling and sensor calibration/replacement history;
+- exact algorithm and interval aggregation settings used to estimate U and Rf;
+- the three measurement-aided Rf estimation methods and any scripts/workbooks;
+- observed maintenance and cleaning dates, scope and method, if available;
+- confirmation whether the 2018 five-year data cover the same refinery/network and whether any periods overlap;
+- written data-use, citation and redistribution conditions.
+
+No author contact has been sent by this audit. No raw plant data are claimed to have been downloaded.
+
+## 8. Sources
+
+- 2021 Applied Thermal Engineering publisher record: https://doi.org/10.1016/j.applthermaleng.2020.116103
+- 2023 Renewable and Sustainable Energy Reviews publisher record: https://doi.org/10.1016/j.rser.2022.113072
+- 2018 Chemical Engineering Transactions publisher record: https://doi.org/10.3303/CET1870321
+- 2020 ASEAN Journal of Chemical Engineering article: https://doi.org/10.22146/ajche.51880
+- 2022 Chemical Engineering Transactions article: https://doi.org/10.3303/CET2294207
+- 2025 Energies article: https://doi.org/10.3390/en18010071
+
+## 9. Audit conclusion
+
+**2021 and 2023 are one confirmed three-year, 26-exchanger industrial dataset family, not two independent datasets.** The 2018 five-year CDU/HEN evidence is related but cannot yet be confidently merged or counted independently. The 2025 five-case study is model-based and should not be counted as five real plant datasets. The raw 26-exchanger historian files and reuse permission remain unacquired/unconfirmed.
