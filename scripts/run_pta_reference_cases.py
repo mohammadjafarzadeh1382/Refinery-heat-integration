@@ -88,6 +88,8 @@ def main() -> int:
                 f"expected {spec['source_blob_sha1']}, got {actual_blob}"
             )
         streams, input_meta = load_streams_csv(input_path)
+        # Store a repository-relative source path so generated JSON is portable across runners.
+        input_meta["path"] = spec["relative_input"]
         input_meta.update({
             "source_reference": spec["source_reference"],
             "source_url": spec["source_url"],
