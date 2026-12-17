@@ -177,3 +177,15 @@
 - README، scientific-suitability review، validator scripts، CI، PDM reconciliation outputs، master register و checklist به‌روزرسانی شدند.
 - CI stream QA run 49960478279 SUCCESS؛ CI combined heat-cascade run 49960792411 SUCCESS؛ workflow جدید برای artifact-only output به‌روزرسانی شده و run نهایی در صف اجرا است.
 - disposition: CLOSED_FOR_PUBLISHED_PFD_DERIVED_VDU_PINCH_CASE_QA; NOT_RAW_HISTORIAN; NOT_INDEPENDENT_MEASURED_DUTY_VALIDATION; RIGHTS_REVIEW_REQUIRED.
+
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست یازدهم: Kuwait refinery CDU HEN retrofit
+- مقاله Alhajri et al. (2021)، DOI 10.1016/j.csite.2021.101030، CC BY 4.0 تأیید شد.
+- Table A3: هشت hot process streams و چهار مرحله یک crude-feed path؛ Table A2: 19 exchanger؛ Appendix A1: 16 نقطه crude TBP؛ Table1 و Tables3/4 نیز استخراج و ثبت شدند.
+- دو مقدار مشتق‌شده CP با فرمول مستند |ΔH|/|ΔT| سازگار نبودند: H8 از0.12810 به0.12795 و C1-HEN1 از0.57921 به0.58020 MW/K اصلاح شد؛ source temperatures/enthalpy تغییر نکردند و مقادیر قبلی در audit باقی ماند.
+- Table3 cost row sum برابر443,763 USD؛ دو additional-area rounding discrepancy یک مترمربعی ثبت شد.
+- Table4 row cost sum برابر1,774,514 USD در برابر total متن1,774,598 USD؛ اختلاف84 USD حفظ شد، تکرار rowهای E5/E7/E8/E9 deduplicate نشد.
+- hot-side Table A3 sum=236.23 MW و crude-feed-stage sum=253.67 MW، boundaries متفاوت و not a closed balance.
+- README، scientific suitability review، crude TBP CSV، Table3/Table4 CSVs، validator code و QA report ثبت شدند.
+- CI run 49961913581 SUCCESS؛ هر دو validator (stream/targets/assay/exchangers و retrofit-area/cost) اجرا شدند و artifact QA تولید شد.
+- disposition: CLOSED_FOR_PUBLISHED_CDU_HEN_RETROFIT_CASE_QA; DERIVED_CP_CORRECTED; NOT_RAW_HISTORIAN; NOT_INDEPENDENT_MEASURED_DUTY_VALIDATION.
