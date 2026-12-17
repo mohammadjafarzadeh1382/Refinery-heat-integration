@@ -143,3 +143,53 @@ The accepted manuscript explicitly states that the methodology is tested in a si
 - Derivative FoulingAI project: https://github.com/qamarshafiq/FoulingAI
 
 **Status:** New industrial evidence is source-verified at paper level; no new raw historian files were acquired. E-03 candidate rejected for current model-validation use. Systematic review and data acquisition remain IN_PROGRESS.
+
+
+## Source-level expansion — Ishiyama et al. 2017 and related 2020 paper
+
+### Preem Göteborg — measured scope and derived deposit state
+
+The full 2017 conference PDF confirms the following evidence chain:
+- Plant instrumentation records stream temperatures, flow rates and gauge pressures where available.
+- Pressure taps are located at the entrance and exit of exchanger groups; tube-side crude pressure drop is used to infer deposit thickness.
+- The analysis calculates fouling resistance Rf and deposit thickness δ from coupled thermal/hydraulic performance, then estimates effective deposit thermal conductivity as λf = δ/Rf.
+- This is not a direct deposit mass or laboratory composition measurement. The inferred thermal conductivity depends on the assumed tube roughness and pressure-drop model.
+- The paper assumes no significant shell-side product fouling for the three illustrated groups because the shell-side product streams were less prone to fouling and little product-side deposit was seen during cleaning.
+
+The three Preem groups and reported average conditions are:
+
+| Group | Effective area per shell | Clean U range | Crude-side surface temperature | Wall shear-stress range |
+|---|---:|---:|---:|---:|
+| E45 | 730 m² | 150–300 W m⁻² K⁻¹ | 220–260 °C | 5–15 Pa |
+| E5AB | 405 m² | 80–200 W m⁻² K⁻¹ | 180–240 °C | 0.1–5 Pa |
+| E50ABC | 260 m² | 100–500 W m⁻² K⁻¹ | 160–235 °C | 0.1–4 Pa |
+
+E45 comprises approximately 1,500 tubes per shell and four tube-side passes. The monitoring analysis uses two roughness assumptions (43 μm and 200 μm) and ±10% uncertainty in measured pressure drop. The crude blend remained relatively similar within each analyzed interval but changed between periods; exact composition is withheld for commercial confidentiality.
+
+For E45 Period A, the inferred surface temperature is 220–240 °C and wall shear stress 7–15 Pa. The fitted deposition coefficient α is 50 h⁻¹ assuming activation energy 43.3 kJ/mol. The fresh deposit conductivity λg is estimated around 0.18–0.22 W m⁻¹ K⁻¹ depending on the roughness assumption. For Period B, inferred deposit thickness stays nearly constant while Rf declines and effective conductivity increases. The fitted distributed-ageing model estimates that the deposit at the start of Period B was already about 20–23 days old, with decay constant ka = 0.04–0.07 day⁻¹. These are fitted/inferred model states, not laboratory-confirmed deposit ages or conductivities.
+
+The authors explicitly state that deposit samples were not chemically/materially analyzed; direct confirmation would require samples collected during shutdown or laboratory experiments. Thus this is strong thermo-hydraulic field evidence for deposit-aging hypotheses, but not a direct material-analysis dataset.
+
+### US refinery — cleaning event record and operational limitations
+
+The second case covers one anonymized exchanger downstream of a desalter. Three years of monitoring data were reconciled into performance plots. The paper discloses five cleaning events:
+- 17–22 March 2006: hydroblasting;
+- 22 July–9 August 2006: gas-oil wash;
+- 25 March–5 April 2007: gas-oil wash;
+- 8–17 January 2008: gas-oil wash;
+- 28 October 2008–2 January 2009: hydroblasting.
+
+The source notes a plant shutdown at the end of 2008 and says some bypass actions were not recorded and were therefore omitted from calculations. Repeated gas-oil washes produce higher post-cleaning Rf, interpreted as residual aged/coke sublayer and reduced restoration. The authors propose periodic mechanical cleaning after a succession of chemical washes. Their illustrative optimal super-cycle is approximately 350 days; an illustrative cost comparison is about US$600/day versus US$710/day and a net annual difference around US$40,000. These are case-specific calculations based on plant data and an assumed cleaning strategy, not an observed saving after an implemented intervention.
+
+### Data lineage and limitations
+
+- Preem and the US refinery are two separate real refinery case studies in one publication; the paper does not disclose raw time-stamped rows.
+- The Preem group tags are disclosed (E45, E5AB, E50ABC), but exact historian tag IDs, row count, sampling cadence and complete time-window metadata are not.
+- The US exchanger tag/site identity, row count and cadence are withheld.
+- Crude-blend composition is commercially confidential; exact blends cannot be reconstructed.
+- The derived δ and λf depend on assumed roughness, pressure-drop uncertainty and model structure.
+- No direct material sample validates the inferred aging state.
+
+### Do not merge this with the Ishiyama et al. (2020) visualization paper
+
+Ishiyama, Pugh and Wilson (2020), “Incorporating Deposit Ageing into Visualisation of Crude Oil Preheat Train Fouling,” *Process Integration and Optimization for Sustainability*, 4, 187–200, DOI 10.1007/s41660-019-00104-8, is a separate **model-based visualization study**, not a second release of the Preem/US historian data. Its demonstration case is a 22-shell (six-group) preheat train based on Panchal and Huang-Fu (2000), with modeled three-year behavior, assumed flow/temperature inputs and fouling rates. It uses aging assumptions and deposit-conductivity scenarios to show that heat-duty loss can plateau while hydraulic pressure-drop penalty continues to rise. It is methodologically important, but must be classified as simulation/visualization rather than a new industrial historian dataset.
