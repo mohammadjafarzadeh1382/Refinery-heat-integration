@@ -243,3 +243,13 @@
 - Normalized pressure/temperature CSVs, per-session summary, sensitivity cell audit and unmapped-cell file generated; raw workbooks unchanged.
 - 18 fixed-version assertions pass in CI run 50014998921. Master dataset register now 15 records / 20 columns.
 - Disposition: cement-plant industrial test-rig fouling dataset; useful for experimental fouling-model development; not refinery historian; physical model and domain-transfer validation remain open.
+
+
+## 2026-12-17 — Zenodo 14258572 variable-capacity heat-pump dataset
+- Peer-reviewed article Ortega et al. (2024), Science and Technology for the Built Environment 30(6), 611–625; DOI 10.1080/23744731.2024.2312798; Zenodo license CC BY-NC 4.0.
+- Workbook profile corrected to actual header row; 2 sheets, B0W35=96 and B0W45=79, total175 rows, matching the article's 175 test conditions. Zenodo description says75; discrepancy recorded.
+- Eight refrigerant charge levels per sheet (1.149–1.504 kg); derived within-sheet charge forward-fill added without changing raw data.
+- T06 [°C] is '-' in all 175 rows; zero duplicate full rows.
+- Per-sheet CSVs and normalized-test-matrix.csv generated; source review and data-quality report added.
+- CI run 50016486954 SUCCESS. Master register now 16 data records / 20 columns.
+- Remaining: sensor mapping and accuracy table transcription, COP/SCOP reproduction, uncertainty propagation, author clarification for 75-vs-175 and T06.
