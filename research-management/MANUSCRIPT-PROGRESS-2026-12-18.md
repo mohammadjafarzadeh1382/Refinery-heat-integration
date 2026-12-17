@@ -176,3 +176,14 @@ Two additional SVG figures were committed and described in Results §4.7:
 - `FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg` compares the published 2022 versus 2024/2026 utility targets. It labels the 2022 values as comparison-only because the 2022 cold-stream enthalpy column is inconsistent with its own published CP and temperature endpoints.
 
 The Results draft now states these quantitative discrepancies explicitly and preserves the non-reproduction boundary. Figure review is still required for axis annotation, scale interpretation, grayscale reproduction and final journal sizing.
+
+
+## 12. Quantified publication-version comparison — 18 December 2026
+
+Results §4.4 was tightened to report the source-published Zawiya CDU utility-target differences explicitly:
+- 2022 reported QHmin 23,831.5 kW versus 2024/2026 23,457.156 kW: −374.344 kW in the newer published result.
+- 2022 reported QCmin 10,882.8 kW versus 2024/2026 10,882.814 kW: +0.014 kW.
+- These remain descriptive reported-target differences, not a controlled sensitivity experiment or independent reproduction of the 2022 target. The 2022 C-1/C-2 enthalpy column conflicts with its own CP×ΔT basis, and the original HINT input is unavailable.
+- The 2026 nine-stream table remains the sole canonical PTA input; 2024/2026 are one matching lineage.
+
+Current figure set: five SVG drafts. Current PR remains Draft/unmerged. Final branch head at this checkpoint: `b111ff66053b3b8c91ed831c90ecd9f46ddf2f80`.
