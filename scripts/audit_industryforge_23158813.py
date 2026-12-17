@@ -86,7 +86,7 @@ def main():
                 "columns":len(pf.schema_arrow.names),
                 "schema_names":"|".join(pf.schema_arrow.names),
                 "schema_types":"|".join(str(f.type) for f in pf.schema_arrow),
-                "metadata_keys":"|".join(sorted((meta.metadata or {}).keys()))
+                "metadata_keys":"|".join(sorted(k.decode("utf-8","replace") if isinstance(k,bytes) else str(k) for k in (meta.metadata or {}).keys()))
             })
             if name == base+"industry/facilities.parquet":
                 facilities_table = pq.read_table(pa.BufferReader(data))
