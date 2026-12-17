@@ -29,7 +29,9 @@ RECORDS = [
     ("18755474", "2026", "fouling experimental data; long/short-term pressure-drop and temperature measurements"),
     ("14258572", "2024", "75 variable-capacity heat-pump experiments; temperature, pressure, flow and electric power"),
     ("6405324", "2022", "three brazed-plate CO2 gas-cooler operating modes; pressure, temperature and mass-flow factors"),
-    ("14059681", "2024", "plant-level refinery decarbonization pathways and process-unit emissions; contextual, not exchanger-stream data"),
+    ("14059681", "2024", "historical v3 of global refinery plant-level decarbonization pathways and process-unit emissions; retain for version comparison"),
+    ("18142145", "2026", "latest v11 refinery plant-level decarbonization data; process-unit emissions, technology costs and uncertainty CSVs; direct refinery context"),
+    ("18142127", "2026", "model-code archive supporting the global refinery plant-level decarbonization pathways and mitigation-cost study"),
     ("15862451", "2025", "DLR CoBra high-temperature heat-pump 1-Hz sensor data; representative tests only, non-refinery validation"),
     ("23158813", "2026", "European plant-level 2023 energy demand, production and CO2 data; industrial context, refinery-sector subset to be checked"),
 ]
@@ -129,6 +131,10 @@ def main() -> int:
                 rows.append({
                     "record_id": record_id,
                     "doi": metadata.get("doi", ""),
+                    "version_doi": record.get("doi", ""),
+                    "concept_doi": record.get("conceptdoi", ""),
+                    "version": metadata.get("version", ""),
+                    "publication_date": metadata.get("publication_date", ""),
                     "publication_year": year,
                     "title": metadata.get("title", ""),
                     "creators": "; ".join(c.get("name", "") for c in metadata.get("creators", [])),
@@ -147,7 +153,7 @@ def main() -> int:
             failures.append([record_id, "", f"{type(exc).__name__}: {exc}"])
             print(f"ERROR {record_id}: {exc}", file=sys.stderr)
 
-    fields = ["record_id","doi","publication_year","title","creators","filename","local_path",
+    fields = ["record_id","doi","version_doi","concept_doi","version","publication_date","publication_year","title","creators","filename","local_path",
               "bytes","zenodo_checksum","sha256","license","source_url","research_use","status"]
     with MANIFEST.open("w", newline="", encoding="utf-8-sig") as handle:
         writer = csv.DictWriter(handle, fieldnames=fields)
