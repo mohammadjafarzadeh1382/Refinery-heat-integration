@@ -47,9 +47,9 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - `datasets/EPA-2011-Refinery-ICR/`: public non-CBI Component 1–4 source register and facility-docket acquisition route; not a stream-HEN table.
 - `datasets/continuous-distillation-miniplant-2025/`: open 30-second laboratory distillation time series on Zenodo (28 experiments, 630 hours); not a refinery or fouling dataset; original ZIP mirrored under `datasets/raw-public-binaries/Ancillary-lab-data/`.
 - `datasets/Swedish-refinery-2020/`: 212 streams reported; site-level energy data, Table 1 targets, utility conditions and a structured published aggregate-evidence CSV stored; detailed rows unavailable.
-- `datasets/synthetic-refinery-data/OIL-019-XpertSystems/`: provenance only; explicitly synthetic, with material limitations. Not industrial validation evidence.
-- `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx`: original EU28 multi-sector workbook recovered (83,341 bytes; SHA-256 verified); its refinery entries are distillation reboiler/condenser heat aggregates. `datasets/IndustryHeat-EU-2026/` remains metadata/source-register only; its ZIP binary has not been transferred.
-- `datasets/Oilfield-treatment-stabilization-2026/`: aggregate oil-field treatment results; not a refinery stream dataset.
+- `datasets/synthetic-refinery-data/OIL-019-XpertSystems/`: eight original CSVs (210,820 rows) with pinned source revision, manifest, structural QA and row-level physical-domain flag; synthetic only, with one impossible conversion_pct value (102.17%). Not industrial validation evidence.
+`datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx`: original EU28 multi-sector workbook recovered (83,341 bytes; SHA-256 verified); its refinery entries are distillation reboiler/condenser heat aggregates. `datasets/IndustryHeat-EU-2026/`: pinned v1.2.0 archive extracted and validated, 56 CSVs, 28 geographic regions and 313 process mappings; macro context only, not HEN stream data.
+- `datasets/Oilfield-treatment-stabilization-2026/`: published Table 1 six-stream transcription and Tables 2–4 exchanger/energy transcriptions, with independent CP/duty and exchanger-area QA; oil-field OPSU, not refinery or raw historian.
 
 ## Research folders
 | Path | Contents |
@@ -143,3 +143,10 @@ There is no blanket licence for all third-party content. Each source retains its
 ## Research management and master checklist
 
 The research workflow is controlled through the [Research Management System](research-management/README.md). Start each work session from [Current Status](research-management/CURRENT-STATUS.md), follow the [Master Roadmap](research-management/MASTER-ROADMAP.md), and update the [Master Checklist](research-management/MASTER-CHECKLIST.md). Evidence, decisions, external data requests, experiments and session changes are recorded in dedicated registers under research-management/. Tasks are not marked complete without verifiable evidence and acceptance criteria.
+
+
+## Verified dataset processing update — 17 December 2026
+- IndustryHeat-EU v1.2.0: archive acquisition/inventory CI passed; 56 CSV tables, 28 geographic regions and 313 process mappings.
+- OIL-019: eight original synthetic CSVs / 210,820 rows archived and structurally checked; one physically impossible conversion value is flagged. Synthetic-only use.
+- Oil-field OPSU 2026: six published streams and exchanger tables transcribed; independent CP/duty and exchanger-area checks passed. Table 4 scale/arithmetic conflicts and Table 1 notation ambiguity remain explicitly unresolved; Table 5 is not transcribed.
+- Acquisition tracker, dataset index, source register and validation-status notes were updated. Raw industrial historian blockers remain open; no external data requests were sent.
