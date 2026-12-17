@@ -250,3 +250,20 @@ Minimum required columns per exchanger and timestamp:
 - Independent reproduction: not performed; raw datasets unavailable.
 - Novelty: no novelty claim established.
 - Next step: source verification of Tehran full text and 2024/2025 Rijeka lineage, then dataset/feature crosswalk and experiment specification.
+
+
+## 9. Additional lineage check — Petroleum Science and Technology (online 2024 / issue 2025)
+
+**Citation:** Rimac, N., & Ujević Andrijić, Ž. *Monitoring of heat exchangers in preheat trains using neural networks*. Petroleum Science and Technology, 43(19), 2609–2627. DOI: https://doi.org/10.1080/10916466.2024.2399738. Published online 8 September 2024.
+
+Publisher abstract and institutional publication records confirm:
+- Same two authors as the Sensors 2025 study.
+- Same INA/MOL Refinery Rijeka acknowledgement.
+- Same clean-outlet-temperature virtual-sensing objective.
+- Same derived fouling-resistance trend and approximately 20% effectiveness decline.
+- Includes neural-network models and a moving-window neural network.
+
+**Lineage decision:** These are very strong indicators of a closely related Rijeka evidence family and likely overlapping plant campaign, but the available abstracts do not prove that the exact same exchanger tags, time range or 61,170 rows were reused. Until full-text comparison of equipment, dates, sample count and figures is complete, count them as **one potentially overlapping industrial evidence family**, not two independent refinery datasets. The 2025 Sensors paper adds explicit LSTM/XGB comparison and a detailed 61,170-point description; the 2024-online paper appears to cover an earlier/parallel neural-network and moving-window analysis.
+
+A further related 2022 paper by the same research group was identified: *Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models*, Heat Transfer Engineering, 43(21), 1852 (DOI: https://doi.org/10.1080/01457632.2021.2016149). It should be reviewed next to establish whether it also belongs to the same refinery/exchanger data lineage.
+
