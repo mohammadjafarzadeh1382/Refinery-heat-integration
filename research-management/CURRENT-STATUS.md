@@ -1174,3 +1174,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Table 4 طول تاریخچه LSTM را 2–25 ثبت می‌کند، ولی متن روش 2–24 را ذکر می‌کند. مقدار مدل منتخب 12 است.
 - جزئیات time-aware CV، جهت پنجره imputation و اتصال زمان‌مند آزمایش‌های نفت خام به historian منتشر نشده است؛ این‌ها ریسک بازتولیدند، نه اثبات leakage.
 - Rf خروجی استنباطی مدل است، کانال افت فشار وجود ندارد و تطبیق موازنه hot/cold بدون داده خام و Cp هم‌زمان ممکن نیست. این پرونده همچنان فقط source-evidence QA است، نه اعتبارسنجی مستقل.
+
+### وضعیت اجرای CI برای ممیزی تکمیلی Rijeka
+
+- تغییرات در مخزن ذخیره و بازخوانی شدند. اجرای workflowهای اختصاصی Rijeka و master register برای commitهای این سری آغاز شد، اما jobها با `runner_id=0`، `runner_name=""` و آرایه `steps=[]` خاتمه یافتند.
+- این نتیجه خطای تخصیص Runner در GitHub Actions است؛ نه شکست validator و نه موفقیت CI. تا اجرای job واقعی، وضعیت CI این تغییرات را تأییدشده اعلام نمی‌کنیم.
