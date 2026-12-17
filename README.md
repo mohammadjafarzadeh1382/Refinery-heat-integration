@@ -151,3 +151,5 @@ The research workflow is controlled through the [Research Management System](res
 - OIL-019: eight original synthetic CSVs / 210,820 rows archived and structurally checked; one physically impossible conversion value is flagged. Synthetic-only use.
 - Oil-field OPSU 2026: six published streams and exchanger tables transcribed; independent CP/duty and exchanger-area checks passed. Table 4 scale/arithmetic conflicts and Table 1 notation ambiguity remain explicitly unresolved; Table 5 is not transcribed.
 - Acquisition tracker, dataset index, source register and validation-status notes were updated. Raw industrial historian blockers remain open; no external data requests were sent.
+
+- OpenHENS: 18 mixed-sector benchmark CSVs / 213 process streams independently profiled; canonical stream view, SHA-256 inventory and zero-flag QA committed (CI 49949351813). Not refinery-only.
