@@ -418,3 +418,15 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Grandpuits hydraulic analysis is described by authors as preliminary and still under validation.
 - Raw row counts, cadence, timestamp windows, complete tags/geometry, cleaning work orders, raw data and use permission remain undisclosed. The 2023 anonymous TotalEnergies SmartPM project cannot be merged to either case without site/asset evidence.
 - Status: both case boundaries and source evidence classified; raw acquisition remains OPEN.
+
+
+## 20. Polish CDU — five-year fouling evidence (Trafczynski et al., 2018)
+
+- Primary source full text reviewed: https://www.aidic.it/cet/18/70/321.pdf; DOI 10.3303/CET1870321.
+- The paper reports a Polish CDU processing 220 kg/s REBCO and three selected pre-desalter exchangers: E25, E09 and E05.
+- Operating windows: 2006-08-15–2009-05-07 and 2009-06-10–2011-10-04; the selected exchangers were cleaned between periods.
+- Source-level findings and evidence classes are archived at `datasets/Polish-CDU-26-exchanger-fouling-2018/`. No raw historian file was acquired; no plotted curves were digitized into pseudo-raw time series.
+- 2018 is high-confidence same physical network family as the 2011 26-exchanger CDU anchor. The exact row/date overlap with the 2021/2023 shared three-year all-26 dataset is unresolved.
+- Derived/inferred layers: (R_f=1/U_f-1/U_c); wall temperature, velocities and shear stresses are calculated. They must not be labelled as direct sensor channels.
+- Acquisition status: published evidence acquired; underlying raw historian, tag dictionary, cadence, quality flags, calibration history, full geometry and cleaning work orders not acquired. Rights for underlying plant data not established.
+- CI workflow added: `.github/workflows/validate-polish-cdu-fouling-2018.yml`.
