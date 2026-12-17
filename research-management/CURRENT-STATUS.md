@@ -1520,3 +1520,16 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - These are academic teaching benchmarks, not refinery/experimental validation. The regression tests are committed but GitHub Actions execution remains unverified: run 50163022471 failed with empty step payloads and no logs URL.
 - The seven-row summary CSV and three-source manifest have been updated. The full batch JSON remains uncommitted pending a diagnosable exact runner execution and artifact verification.
 - CI workflow now attempts to upload the three PTA result files as a run artifact, allowing the generated batch and provenance files to be retained when the runner reaches those steps.
+
+
+## PTA seven-case reproduction completed locally — 2026-12-18
+
+- Normalized the runner's result input paths to repository-relative paths for portable, deterministic output. Updated runner Git blob SHA-1: `5884a547500a3e63a29b7bab962c819cbd08cdcd`.
+- Executed the exact branch runner locally using exact fetched branch copies of the PTA engine, runner, original tests, schema and three source CSVs. Runner exit code 0; all seven cases completed.
+- All three source hash guards passed. All 7 result objects passed Draft 2020-12 schema validation (0 errors). Full pytest suite: **14 passed**. `compileall`: passed.
+- Maximum absolute energy identity residual: 3.637978807091713e-12 kW.
+- Seven-row summary CSV is committed and its Git blob SHA-1 matches local runner output exactly: `25805765bca5a3954d3bc0a4bf39cbab10a5d7c7`.
+- Provenance manifest is committed and its Git blob SHA-1 matches local runner output exactly: `07ee254c759d9e6e4cc15de9393905bd297da4a2`.
+- Full interval-level JSON batch was generated locally and its SHA-256/Git blob hash are recorded in the manifest, but the 67 KB JSON batch file is not yet committed. The workflow includes an artifact upload step to retain it when CI can run.
+- Latest GitHub Actions run `50163111462` still failed with empty job-step payloads, no log URLs and no artifacts. Local validation is complete; GitHub-hosted CI remains unverified and the infrastructure cause is unresolved.
+- PR #3 remains open, draft and unmerged. Next gates: obtain a diagnosable/passing GitHub Actions run, commit the full batch JSON (or retrieve it from the workflow artifact), and complete independent review.
