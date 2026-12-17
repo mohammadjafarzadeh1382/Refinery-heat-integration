@@ -69,3 +69,23 @@ The current evidence supports a reproducible computational assessment of selecte
 - guaranteed Q1 journal acceptance.
 
 **Release rule:** keep PR #3 draft and unmerged until the full batch artifact is restored and verified, CI is diagnosable/passing or its limitation is explicitly resolved, and independent technical review is complete.
+
+
+## 6. Source-version audit and figure-data checkpoint — 2026-12-18
+
+### Zawiya CDU 2022 versus 2024/2026
+- Reviewed the archived 2022 and 2026 stream tables, row-level duty-reconciliation CSVs, QA reports, PTA reproduction QA and the existing 2022–2026 crosswalk.
+- Confirmed the 2024 and 2026 nine-stream tables match at displayed precision and represent one source-data lineage for the same CDU.
+- Confirmed the 2022 C-1 and C-2 published duties conflict with the same table's CP × endpoint-temperature calculations. The 2022 reported QHmin therefore cannot be independently reproduced from its published CP/T table using the constant-CP PTA basis.
+- Added `research-management/ZAWIYA-CDU-2022-VS-2026-PTA-ELIGIBILITY-AND-SENSITIVITY-2026-12-18.md`. It distinguishes reported target differences from a controlled sensitivity experiment and explicitly rejects a hybrid 2022 input.
+- The 2026 base case remains unchanged. No alternate 2022 PTA run was fabricated.
+
+### Figure-data files
+- Added `results/pta/FIGURE-DATA-ZAWIA-REFORMER-DTMIN-SENSITIVITY-2026-12-18.csv` with the five verified ΔTmin sensitivity rows. Its source SHA-256 values were checked against the canonical PTA summary after correcting a transcription error in the first draft of this figure-data file.
+- Added `results/pta/FIGURE-DATA-ZAWIYA-CDU-SOURCE-VERSION-COMPARISON-2026-12-18.csv` for the published 2022/2024/2026 target comparison. Each row explicitly marks its eligibility and lineage; the 2022 row is comparison-only.
+- These are figure-ready data tables, not yet rendered publication figures. The full interval-level PTA batch JSON remains absent from the branch and is still a reproducibility blocker.
+
+### Latest branch / PR state at this checkpoint
+- Branch head after these additions: `90130f2df97f3ad606cfb8257a7cdba18549a1bf`.
+- PR #3 remains open, draft and unmerged.
+- No hosted GitHub Actions run is being reported as passing.
