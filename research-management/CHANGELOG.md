@@ -128,3 +128,15 @@
 - افزودن SOURCE-REVIEW، QA-REPORT، DATA-DERIVATION، DATA-AVAILABILITY، licence/attribution review، validator و CI.
 - GitHub Actions run 49879451515 SUCCESS؛ tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd؛ artifact 17037643252.
 - disposition: CLOSED_FOR_LITERATURE_CASE_REPRODUCTION; NOT_INDEPENDENT_REFINERY; NOT_RAW_HISTORIAN.
+
+
+## 2026-12-17 — ممیزی شِمای Component 1 از دیتاست هفتم EPA-2011-Refinery-ICR
+- تکمیل archive integrity rerun برای 15 فایل اصلی عمومی EPA؛ run 49959101862 SUCCESS.
+- افزودن برنامه Java/Jackcess برای بازکردن ACCDB در حالت read-only؛ هیچ مقدار رکوردی export یا sample نشد.
+- inventory پایگاه Component 1: 209 جدول، 1,010 تعریف فیلد، 8 نوع داده و 0 خطای inventory؛ SHA-256 با manifest منطبق.
+- شناسایی متغیرهای زمینه‌ای process throughput، steam demand، process heater heat-input/air-preheat، boiler/steam generation، cooling-water flow و facility fuel consumption.
+- نتیجه علمی: داده برای facility/unit/energy-context مفید است؛ جدول روشن hot/cold stream، exchanger-level HEN و timestamped historian در schema شناسایی نشد.
+- ایجاد `component1-schema/generated/` و `SCIENTIFIC-SUITABILITY-REVIEW.md`.
+- CI schema run 49959125872 SUCCESS؛ خروجی inventory با commit 3b2e0c6318211740244cf587f2924b12340de0d8 ثبت شد.
+- به‌روزرسانی QA-REPORT، COMPONENT-REGISTER، README، MASTER-DATASET-REGISTER، MASTER-CHECKLIST و CURRENT-STATUS.
+- موارد باز: Component 3 full workbook / full non-CBI transcription، Component 4 spreadsheets، دو Component 2 Access database بزرگ، screening اسناد facility submissions؛ no CBI; no raw historian.
