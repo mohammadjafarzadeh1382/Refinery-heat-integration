@@ -2,7 +2,7 @@
 
 **Dataset ID:** BRAZIL-CDU-FOULING-2025  
 **Status:** source-evidence review complete; raw CSV not acquired.  
-**Canonical audit:** `literature/BRAZIL-2025-25-EXCHANGER-INDUSTRIAL-DATASET-AUDIT-2026-12-17.md`
+**Canonical audits:** `literature/BRAZIL-2025-25-EXCHANGER-INDUSTRIAL-DATASET-AUDIT-2026-12-17.md`; cross-case closeout and arithmetic: `literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md`
 
 ## Primary source
 
@@ -32,6 +32,10 @@ The 57,225 figure is not independently verified against the raw CSV. Sampling ca
 - Rows with Rf≤0 and other inconsistent values were removed, but counts and row IDs are not supplied.
 - A sharp Rf decline near observation index 2,000 is attributed speculatively to cleaning/maintenance or operating change; no event log confirms it.
 
+## Published metric arithmetic re-check
+
+The published RMSE values reproduce sqrt(MSE) to rounding for DNN, LSTM and Hybrid. DNN has the best reported MSE/RMSE/R², while Hybrid has the lowest MAE; therefore the paper's model-ranking prose must be interpreted metric-by-metric. The 2,520-day inclusive date span gives 22.708 records per calendar day in aggregate, but this is not a sampling cadence or row-grain inference.
+
 ## Evidence and validation
 
 - `source-evidence.csv`: 45 source-attributed claims and limitations.
@@ -44,7 +48,7 @@ Run:
 python datasets/industrial-refinery-fouling/BRAZIL-CDU/validate_source_evidence.py
 ```
 
-This dataset is accepted as an industrial multi-exchanger evidence family and data-access lead. It is **not** raw historian data, a validated time-series benchmark, or an independently reproduced ML result.
+The calculation ledger is `literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv`. This dataset is accepted as an industrial multi-exchanger evidence family and data-access lead. It is **not** raw historian data, a validated time-series benchmark, or an independently reproduced ML result.
 
 ## Separate Brazilian CDU publication
 
