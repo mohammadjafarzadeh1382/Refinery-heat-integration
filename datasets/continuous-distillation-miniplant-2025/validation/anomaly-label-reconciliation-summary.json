@@ -1,0 +1,13 @@
+{
+  "event_count": 37,
+  "matched_clock_window_events": 37,
+  "events_with_single_calendar_day_candidate": 8,
+  "clock_only_events": 23,
+  "events_with_multiple_calendar_day_candidates": 5,
+  "events_with_no_calendar_day_candidate": 1,
+  "events_with_complete_perturbation_window": 3,
+  "events_with_observed_advanced_phase_pattern_1_2_3": 3,
+  "events_with_no_common_all_positive_in_candidate_window": 0,
+  "qa_review_flag_count": 6,
+  "phase_pattern_rows": 37
+}
