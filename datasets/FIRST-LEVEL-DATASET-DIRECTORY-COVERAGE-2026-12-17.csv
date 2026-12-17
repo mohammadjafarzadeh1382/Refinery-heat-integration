@@ -9,7 +9,7 @@
 "datasets/EU28-Industrial-Waste-Heat","1","2148","true","0","","0","","NAVIGATION_ALIAS"
 "datasets/EU28-industrial-waste-heat-2020","14","128925","true","1","QA-REPORT.md","8","csv;json","HAS_REVIEW_OR_QA_ARTIFACT"
 "datasets/INA-MOL-Rijeka-2025","4","11793","true","1","QA-REPORT.md","1","csv","HAS_REVIEW_OR_QA_ARTIFACT"
-"datasets/independent-historian-validation","8","28025","false","0","","3","csv","NO_REVIEW_ARTIFACT"
+"datasets/independent-historian-validation","15","41826","false","1","QA-REPORT.md","8","csv","HAS_REVIEW_OR_QA_ARTIFACT"
 "datasets/industrial-case-studies","2","3061","false","0","","0","","NO_REVIEW_ARTIFACT"
 "datasets/industrial-refinery-fouling","47","138055","true","9","ALGIERS-REFINERY/SOURCE-LINEAGE-REVIEW-2026-12-17.md; BRAZIL-CDU/APIO-2023/QA-REPORT.md; BRAZIL-CDU/QA-REPORT-2026-12-17.md; BRAZIL-CDU/QA-REPORT.md; EORC-ESFAHAN/QA-REPORT.md; PETROBRAS-FOULINGTR/QA-REPORT.md; PREEM-US/QA-REPORT.md; REFX-HOTEND/QA-REPORT.md; TOTAL-NORMANDY-GRANDPUITS/QA-REPORT.md","17","csv","HAS_REVIEW_OR_QA_ARTIFACT"
 "datasets/IndustryHeat-EU-2026","82","351386","true","1","QA-REPORT.md","68","csv;json;zip","HAS_REVIEW_OR_QA_ARTIFACT"
