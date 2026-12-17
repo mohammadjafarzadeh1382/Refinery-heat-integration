@@ -24,3 +24,9 @@ Run:
 ```bash
 python scripts/audit_normalized_observation_shards.py
 ```
+
+## CI verification — 2026-12-17
+
+The canonical validation workflow completed successfully in run [50075442783](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50075442783). All four validation steps passed: canonical contract/matrix, all 17 manifest-listed shard integrity checks, workbook sampling coverage, and the 223-row refinery stream arithmetic-audit validator.
+
+This confirms the staging artifacts match their current manifest and deterministic structural rules. It does not certify physical harmonization, model suitability or redistribution rights.
