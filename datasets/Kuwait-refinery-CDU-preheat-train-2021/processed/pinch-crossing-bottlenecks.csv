@@ -1,0 +1,7 @@
+equipment_id,equipment_type,heat_load_MW,heat_transferred_across_pinch,source_table,source_provenance,interpretation
+E1,Heat exchanger,5.45,All,Table 2,source_published,Existing exchanger crossing the pinch
+E2,Heat exchanger,6.34,Almost all,Table 2,source_published,Existing exchanger crossing the pinch
+E3,Heat exchanger,1.81,Part,Table 2,source_published,Existing exchanger crossing the pinch
+C1,Air cooler,3.24,Part,Table 2,source_published,Improper use of cold utility above the pinch; cannot fully integrate below pinch because hot-side CP is lower than crude CP
+C2,Air cooler,21.27,Part,Table 2,source_published,Improper use of cold utility above the pinch; limited retrofit recovers part of this duty
+E0,Heat exchanger,19.27,Part,Table 2,source_published,Existing exchanger crossing the pinch; Table A2 has E0 and parallel E0c but Table 2 explicitly names E0 only
