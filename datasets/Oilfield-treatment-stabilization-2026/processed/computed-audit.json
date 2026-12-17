@@ -1,0 +1,196 @@
+{
+  "dataset_class": "published_industrial_case_table_transcription",
+  "case_classification": "oil_field_preparation_and_stabilization_not_petroleum_refinery",
+  "source_doi": "10.3390/en19030685",
+  "source_data_availability": "supporting_data_available_from_corresponding_author_on_request",
+  "stream_count": 6,
+  "stream_audit": [
+    {
+      "stream_id": "1",
+      "derived_CP_kW_K": 139.479,
+      "source_CP_kW_K": 139.5,
+      "CP_difference_pct": 0.015056,
+      "Q_from_source_CP_kW": 5063.85,
+      "Q_from_mass_flow_Cp_kW": 5063.0877,
+      "interpreted_source_Q_kW": 5063.1,
+      "mass_flow_duty_difference_pct": -0.000243,
+      "source_notation": "5063.1",
+      "flag": "within_rounding"
+    },
+    {
+      "stream_id": "2",
+      "derived_CP_kW_K": 274.369333,
+      "source_CP_kW_K": 274.0,
+      "CP_difference_pct": -0.134612,
+      "Q_from_source_CP_kW": 9151.6,
+      "Q_from_mass_flow_Cp_kW": 9163.935733,
+      "interpreted_source_Q_kW": 9151.6,
+      "mass_flow_duty_difference_pct": 0.134793,
+      "source_notation": "9151.6",
+      "flag": "within_rounding"
+    },
+    {
+      "stream_id": "3",
+      "derived_CP_kW_K": 1.00925,
+      "source_CP_kW_K": 1.01,
+      "CP_difference_pct": 0.074313,
+      "Q_from_source_CP_kW": 178.467,
+      "Q_from_mass_flow_Cp_kW": 178.334475,
+      "interpreted_source_Q_kW": 178.3,
+      "mass_flow_duty_difference_pct": 0.019335,
+      "source_notation": "178.3",
+      "flag": "within_rounding"
+    },
+    {
+      "stream_id": "4",
+      "derived_CP_kW_K": 423.5,
+      "source_CP_kW_K": 423.5,
+      "CP_difference_pct": 0.0,
+      "Q_from_source_CP_kW": 15373.05,
+      "Q_from_mass_flow_Cp_kW": 15373.05,
+      "interpreted_source_Q_kW": 15373.0,
+      "mass_flow_duty_difference_pct": 0.000325,
+      "source_notation": "15.373",
+      "flag": "within_rounding"
+    },
+    {
+      "stream_id": "5",
+      "derived_CP_kW_K": 0.286806,
+      "source_CP_kW_K": 0.3,
+      "CP_difference_pct": 4.600484,
+      "Q_from_source_CP_kW": 268.5,
+      "Q_from_mass_flow_Cp_kW": 256.690972,
+      "interpreted_source_Q_kW": 268.5,
+      "mass_flow_duty_difference_pct": -4.398148,
+      "source_notation": "268.5",
+      "flag": "rounding_or_source_notation_review"
+    },
+    {
+      "stream_id": "6",
+      "derived_CP_kW_K": 0.673493,
+      "source_CP_kW_K": 0.7,
+      "CP_difference_pct": 3.935827,
+      "Q_from_source_CP_kW": 626.5,
+      "Q_from_mass_flow_Cp_kW": 602.775788,
+      "interpreted_source_Q_kW": 626.5,
+      "mass_flow_duty_difference_pct": -3.786786,
+      "source_notation": "626.5",
+      "flag": "rounding_or_source_notation_review"
+    }
+  ],
+  "exchanger_area_audits": {
+    "published-exchanger-table-2.csv": [
+      {
+        "exchanger_id": "T1",
+        "area_published_m2": 3071.0,
+        "area_calculated_m2": 3070.768095,
+        "absolute_difference_pct": 0.007551,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "T2",
+        "area_published_m2": 3603.0,
+        "area_calculated_m2": 3602.592593,
+        "absolute_difference_pct": 0.011307,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "T3",
+        "area_published_m2": 208.0,
+        "area_calculated_m2": 208.333333,
+        "absolute_difference_pct": 0.160256,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "T4",
+        "area_published_m2": 10.1,
+        "area_calculated_m2": 10.10101,
+        "absolute_difference_pct": 0.010001,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "T5",
+        "area_published_m2": 24.0,
+        "area_calculated_m2": 23.597627,
+        "absolute_difference_pct": 1.676555,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "C1",
+        "area_published_m2": 619.0,
+        "area_calculated_m2": 619.650542,
+        "absolute_difference_pct": 0.105096,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "C2",
+        "area_published_m2": 489.4,
+        "area_calculated_m2": 489.239239,
+        "absolute_difference_pct": 0.032849,
+        "status": "PASS"
+      }
+    ],
+    "published-exchanger-table-3.csv": [
+      {
+        "exchanger_id": "T1",
+        "area_published_m2": 3071.0,
+        "area_calculated_m2": 3070.768095,
+        "absolute_difference_pct": 0.007551,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "T2",
+        "area_published_m2": 3603.0,
+        "area_calculated_m2": 3602.592593,
+        "absolute_difference_pct": 0.011307,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "T3",
+        "area_published_m2": 196.7,
+        "area_calculated_m2": 196.700717,
+        "absolute_difference_pct": 0.000365,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "C1",
+        "area_published_m2": 620.3,
+        "area_calculated_m2": 620.334981,
+        "absolute_difference_pct": 0.005639,
+        "status": "PASS"
+      },
+      {
+        "exchanger_id": "C2",
+        "area_published_m2": 489.8,
+        "area_calculated_m2": 489.77549,
+        "absolute_difference_pct": 0.005004,
+        "status": "PASS"
+      }
+    ]
+  },
+  "table4": {
+    "source_hot_utility_capacity_kW": [
+      177780.0,
+      40811.0,
+      136969.0
+    ],
+    "possible_scale_normalized_capacity_kW": [
+      17778.0,
+      4081.1,
+      13696.9
+    ],
+    "scale_factor_suspected": 10,
+    "cost_difference_USD": 2739440.0,
+    "reported_saving_USD": 2739380.0,
+    "arithmetic_difference_USD": 60.0,
+    "status": "SOURCE_REVIEW_REQUIRED; source values preserved unchanged"
+  },
+  "source_issues": [
+    "Table 1 stream 4 duty is printed as 15.373; 15373 kW is supported by CP times temperature change but needs author/workbook confirmation.",
+    "Table 4 hot-utility capacities appear ten times the loads implied by annual cost rows and USD 200 per kW-year.",
+    "Table 4 current minus project annual costs differ from the printed saving by USD 60.",
+    "Table 5 remains image-only in the accessible HTML extraction and was not transcribed.",
+    "Discussion/conclusion report 4076/4076.1 kW hot utility while scale-normalized Table 4 implies 4081.1 kW."
+  ],
+  "disposition": "PUBLISHED STREAM-LEVEL HEN BENCHMARK WITH EXPLICIT SOURCE CAVEATS; NOT RAW HISTORIAN OR FOULING TIME SERIES"
+}
