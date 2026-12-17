@@ -67,7 +67,7 @@ Do not overwrite v3 with v11. Retain the comparison file, source checksums and v
 
 ## 4. Technology-cost table: screening flags
 
-The technology-cost workbook contains 51 annual rows covering 2021–2070. It reports multiple cost series in 2020 US dollars per barrel, per tonne of CO₂ and per kilogram of hydrogen. Several learning-rate columns contain negative values; one recorded value is approximately -0.478. Negative values are not automatically errors, but the unusually large magnitude must be traced to its formula/source and checked against the paper and uncertainty assumptions before use. Do not clip or replace it during cleaning.
+The technology-cost workbook contains 51 annual rows covering 2021–2070. It reports multiple cost series in 2020 US dollars per barrel, per tonne of CO₂ and per kilogram of hydrogen. Several learning-rate columns contain negative values. The largest-magnitude value is -0.47758 in the final US2020/bbl series for 2022; its associated predicted value rises from 66.46 in 2021 to 98.2 in 2022. This is a source-recorded increase, not proof of corruption. The workbook does not identify the technology for this final series in its extracted header, so map it to the supplementary table/model input before interpreting it as a technology learning rate. Do not clip or replace it.
 
 ## 5. Real-world examples
 
