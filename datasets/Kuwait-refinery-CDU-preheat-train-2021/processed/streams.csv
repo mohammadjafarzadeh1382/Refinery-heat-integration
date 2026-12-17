@@ -6,8 +6,8 @@ H4,Kerosene,hot,process,167,40,3.88,0.03055,derived_from_enthalpy_deltaT,Table A
 H5,Heavy gas oil pump-around,hot,process,320,221,13.19,0.13323,derived_from_enthalpy_deltaT,Table A3
 H6,Heavy gas oil,hot,process,305,60,8.68,0.03543,derived_from_enthalpy_deltaT,Table A3
 H7,Light gas oil pump-around,hot,process,241,182,15.47,0.26220,derived_from_enthalpy_deltaT,Table A3
-H8,Light gas oil,hot,process,226,60,21.24,0.12810,derived_from_enthalpy_deltaT,Table A3
-C1-HEN1,Crude oil feed,cold,HEN1,27,128,58.60,0.57921,derived_from_enthalpy_deltaT,Table A3
+H8,Light gas oil,hot,process,226,60,21.24,0.12795,derived_from_enthalpy_deltaT,Table A3
+C1-HEN1,Crude oil feed,cold,HEN1,27,128,58.60,0.58020,derived_from_enthalpy_deltaT,Table A3
 C1-HEN2,Crude oil feed,cold,HEN2,123,226,75.07,0.72883,derived_from_enthalpy_deltaT,Table A3
 C1-HEN3,Crude oil feed after flash drum,cold,HEN3,226,265,26.94,0.69077,derived_from_enthalpy_deltaT,Table A3
 C1-Furnace,Crude oil feed,cold,fired_furnace,265,365,93.06,0.93060,derived_from_enthalpy_deltaT,Table A3
