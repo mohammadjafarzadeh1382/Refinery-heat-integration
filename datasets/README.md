@@ -29,7 +29,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | Folder | Archived status | Limitation |
 |---|---|---|
 | `Nynas-refinery-2011` | 22 published Table 5 segments, PI ProcessBook averages / HYSYS simulated condensing segments / derived stream-8 CP; 22 rows mapped into 223-row canonical table | Not raw historian; 5B/10B/11B phase-change and segment 8 source-derived CP excluded from sensible check; stream 9 Table5 label conflicts with Figure14; period wording not reconciled |
-| `Oilfield-treatment-stabilization-2026` | Published Table 1 six-stream transcription, Table 2/3 exchanger records, Table 4 energy comparison and reproducible CP/area QA | Oil-field OPSU, not refinery; not raw historian; Table 4 scale/arithmetic discrepancies and Table 1 stream-4 notation remain open; Table 5 not transcribed |
+| `Oilfield-treatment-stabilization-2026` | Tables 1–5 transcribed: 6 streams, 7 Table 2 exchangers, 5 Table 3 entries, energy + economic comparisons; reproducible stream/area/economic QA | Oil-field OPSU, not refinery; not raw historian; Table 4 capacity scale and USD 60 arithmetic mismatch; Table 5 NPV conflicts with narrative; author workbook still needed |
 | `EU28-industrial-waste-heat-2020` | Original XLSX, 213 aggregate records across four sectors, 34 refinery process/waste-heat rows across 9 groups; raw-grid exports and sector-sum QA | EU28-scale and generic/anonymized; refinery heat concerns distillation reboilers/condensers, not plant-level HEN streams; no historian/fouling data; uppercase path is a navigation alias only |
 | `IndustryHeat-EU-2026` | Zenodo v1.2.0; 56 EU27/member-state final/useful-energy tables, 12 subsectors, 313 process mappings and reproducible archive QA | Macro-level EU27 context only; no refinery subsector or refinery stream/HEN data; 100–400°C cannot be split at 200°C |
 
@@ -208,3 +208,4 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 
 - [Nynas scientific suitability and provenance review](Nynas-refinery-2011/SCIENTIFIC-SUITABILITY-REVIEW.md).
+- [OPSU 2026 scientific suitability review](Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md).
