@@ -1,0 +1,48 @@
+name: Validate Nynas refinery 2011 stream transcription
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/Nynas-refinery-2011/**'
+      - 'datasets/normalized/core-streams-canonical-v1.csv'
+      - '.github/workflows/validate-nynas-refinery.yml'
+  pull_request:
+    paths:
+      - 'datasets/Nynas-refinery-2011/**'
+      - 'datasets/normalized/core-streams-canonical-v1.csv'
+      - '.github/workflows/validate-nynas-refinery.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-nynas-refinery
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate source rows, provenance exclusions and canonical crosswalk
+        run: python datasets/Nynas-refinery-2011/validate_nynas_streams.py
+
+      - name: Upload QA outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: nynas-refinery-stream-qa
+          path: |
+            datasets/Nynas-refinery-2011/validation/validation-summary.json
+            datasets/Nynas-refinery-2011/validation/QA-REPORT.md
+            datasets/Nynas-refinery-2011/validation/stream-screen-recalculation.csv
+          if-no-files-found: error
+          retention-days: 90
