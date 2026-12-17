@@ -36,3 +36,5 @@ IndustryForge record 23158813 archive audit run 50074973482 completed successful
 
 
 The canonical workflow passed in run 50075442783 (completed/success). All steps passed: metadata contract and matrix validation, 17-shard SHA/gzip/CSV audit, 84-sheet/21-incomplete/201,579-omission sampling audit, and the 223-row energy-balance exception validator. The IndustryForge archive workflow passed in run 50075562206 (completed/success). QA reports now link to these runs and explicitly limit the interpretation to structural and arithmetic reproducibility.
+
+Final documentation-triggered verification: canonical workflow run 50075816496 completed with conclusion=success after the QA notes and reports were committed. The underlying data/validation inputs were unchanged after the earlier successful full run 50075442783; the latest run confirms the final documentation snapshot still passes all checks.
