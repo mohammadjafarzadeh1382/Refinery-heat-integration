@@ -26,6 +26,6 @@ for n in range(31, 36):
     assert by_id[f"JPN22-{n:03d}"]["value"] in {
         "not_published", "not_disclosed", "not_established"
     }
-assert "not raw row count" in by_id["JPN22-010"]["qualification"]
+assert "not 31 plants or raw files" in by_id["JPN22-010"]["qualification"]
 print("PASS: 35 evidence records; site counts 14+12+3+2=31; threshold, validation scope and limitations verified.")
 print("LIMITATION: published-source QA only; no raw historian rows, cadence or independent plant validation.")
