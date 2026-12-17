@@ -155,6 +155,15 @@ def main():
     dict_rows = re.search(r"([0-9][0-9, ]+) rows in the canonical build", dictionary)
     dict_columns = re.search(r"([0-9]+) columns, [0-9][0-9, ]+ rows in the canonical build", dictionary)
     doc_mismatch = bool(dict_build and readme_build and dict_build.group(1) != readme_build.group(1))
+    assert manifest.get("version") == "2023_20261003-1738"
+    assert len(rows) == 4488 and len({r.get("facility_id") for r in rows if r.get("facility_id")}) == 4488
+    assert len(refinery_rows) == 117 and len(refinery_by_country) == 24
+    assert rights_sensitive == 93
+    assert dict_build and dict_build.group(1) == "2023_20260815-0517"
+    assert dict_rows and dict_rows.group(1).strip() == "4 645"
+    assert dict_columns and dict_columns.group(1) == "82"
+    assert readme_rows and readme_rows.group(1).strip() == "4 488"
+    assert qa_statuses.get("pass",0) == 75 and qa_statuses.get("warn",0) == 16 and qa_statuses.get("n/a",0) == 5
 
     write_csv(OUT/"CHECKSUM-VALIDATION.csv",checks,["path","expected_sha256","observed_sha256","status"])
     write_csv(OUT/"PARQUET-INVENTORY.csv",parquet_rows,["member","rows","row_groups","columns","schema_names","schema_types","metadata_keys"])
