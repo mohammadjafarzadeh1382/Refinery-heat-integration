@@ -178,6 +178,37 @@ def main():
      else:qa.append({"dataset_class":label,"file":full,"sheet":"","status":"non_tabular_member","details":f"{len(data)} bytes; preserved in source ZIP"})
     except Exception as e:qa.append({"dataset_class":"process_dynamic_experimental","file":full,"sheet":"","status":"member_read_error","details":str(e)})
  write_csv(OUT/"source-sheet-inventory.csv",inv);write_csv(OUT/"column-dictionary.csv",cols)
+ sampling_audit=[]
+ for x in inv:
+  lim=x.get("sampling_limit","all")
+  try: total_cells=int(x.get("nonempty_cells") or 0)
+  except (TypeError,ValueError): total_cells=0
+  try: retained=int(x.get("sampled_cells_retained") or 0)
+  except (TypeError,ValueError): retained=0
+  omitted=max(0,total_cells-retained)
+  sampling_audit.append({"dataset_class":x["dataset_class"],"source_file":x["source_file"],"sheet":x["sheet"],
+   "nonempty_cells_profiled":total_cells if total_cells else "not_reported","sampling_limit":lim,
+   "cells_retained_in_staging":retained if retained else "not_reported",
+   "omitted_cells_lower_bound":omitted if total_cells else "not_calculable",
+   "coverage_complete":x.get("coverage_complete",False)})
+ write_csv(OUT/"sampling-coverage-audit.csv",sampling_audit)
+ xlsx_rows=[x for x in inv if str(x.get("source_file","")).lower().endswith((".xlsx",".xlsm"))]
+ partial_xlsx=[x for x in xlsx_rows if x.get("coverage_complete") is False]
+ omitted_lower_bound=sum(max(0,int(x.get("nonempty_cells") or 0)-int(x.get("sampled_cells_retained") or 0)) for x in partial_xlsx)
+ coverage_report=["# Staging sampling coverage report","",
+  f"- Workbook sheets profiled: {len(xlsx_rows)}",
+  f"- Workbook sheets with bounded/incomplete cell extraction: {len(partial_xlsx)}",
+  f"- Omitted nonempty cells lower bound across incomplete sheets: {omitted_lower_bound:,}",
+  "- Workbook sampling is deterministic row-major extraction, not random sampling.",
+  "- The long-form staging table is a source-cell staging artifact, not a row-level process-observation dataset.",
+  "- CSV sources are extracted in full; workbook sheets over their configured cap are incomplete in this staging layer.",
+  "- Use dataset-specific normalized exports when available; do not train on this bounded staging table as if it were complete.","",
+  "| Dataset class | Source file | Sheet | Profiled nonempty cells | Retained cells | Omitted lower bound |",
+  "|---|---|---|---:|---:|---:|"]
+ for x in partial_xlsx:
+  omitted=max(0,int(x.get("nonempty_cells") or 0)-int(x.get("sampled_cells_retained") or 0))
+  coverage_report.append(f"| {x['dataset_class']} | {x['source_file']} | {x['sheet']} | {int(x.get('nonempty_cells') or 0)} | {int(x.get('sampled_cells_retained') or 0)} | {omitted} |")
+ (OUT/"STAGING-SAMPLING-COVERAGE-REPORT.md").write_text("\\n".join(coverage_report)+"\\n",encoding="utf-8")
  shard_size=1000000
  fields=list(obs[0]) if obs else []
  shard_manifest=[]
