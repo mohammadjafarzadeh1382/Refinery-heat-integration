@@ -35,19 +35,24 @@ def main():
         unit_idx=None
         if header_idx+1<len(rows):
             tokens={str(v).strip() for v in rows[header_idx+1] if nonempty(v)}
-            known={"°C","K","bar","kPa","Pa","%","W","kW","kg/s","kg/h","kg·h-1","kg·m-3","m3/h","L/min","rpm","s","min","m/s","m","mm","-"}
-            if tokens and tokens.issubset(known):unit_idx=header_idx+1
+            known={"℃","°C","K","bar","kPa","MPa","Pa","%","W","kW","kg/s","kg/h","kg·h-1","kg·m-3","m3/h","L/min","rpm","s","min","m/s","m","mm"}
+            hits=sum(1 for v in tokens if v in known)
+            if len(tokens)>=8 and hits>=5 and hits/len(tokens)>=0.6:unit_idx=header_idx+1
         data_start=unit_idx+1 if unit_idx is not None else header_idx+1
-        max_col=max(len(r) for r in rows)
-        active=[j for j in range(max_col) if any(j<len(r) and nonempty(r[j]) for r in rows)]
-        last=max(active) if active else -1
+        last=max((j for j,v in enumerate(header) if nonempty(v)),default=-1)
+        active=[j for j in range(last+1) if any(j<len(r) and nonempty(r[j]) for r in rows)]
         headers=[]
         seen=Counter()
         for j in range(last+1):
             h=str(header[j]).strip() if j<len(header) and nonempty(header[j]) else f"column_{j+1}"
             seen[h]+=1;headers.append(h if seen[h]==1 else f"{h}_{seen[h]}")
         units=[str(rows[unit_idx][j]).strip() if unit_idx is not None and j<len(rows[unit_idx]) and nonempty(rows[unit_idx][j]) else "" for j in range(last+1)]
-        data=[r for r in rows[data_start:] if any(nonempty(v) for v in r)]
+        data=[r for r in rows[data_start:] if any(nonempty(v) for v in r[:last+1])]
+        footnotes=[]
+        for ri,r in enumerate(rows[data_start:],start=data_start+1):
+            for j in range(last+1,len(r)):
+                if nonempty(r[j]):
+                    footnotes.append({"source_row_1based":ri,"column_index_1based":j+1,"text":str(r[j]).strip()})
         stats=[]
         for j,h in enumerate(headers):
             vals=[r[j] for r in data if j<len(r) and r[j] is not None]
@@ -66,11 +71,47 @@ def main():
                 if any(nonempty(v) for v in r):
                     writer.writerow([k]+[clean(r[j]) if j<len(r) else "" for j in range(last+1)])
                     all_rows.append({"sheet":ws.title,"source_row_1based":k,"values":[clean(r[j]) if j<len(r) else "" for j in range(last+1)]})
+        group_counts={}
+        for field in ("HX no.","Mode","pass type"):
+            idx=next((j for j,h in enumerate(headers) if h.strip().lower()==field.lower()),None)
+            if idx is not None:
+                group_counts[field]=dict(Counter(str(r[idx]).strip() for r in data if idx<len(r) and nonempty(r[idx])))
         exports.append({"sheet":ws.title,"csv":outpath.name,"data_rows":len(data)})
-        profiles.append({"sheet":ws.title,"max_row":ws.max_row,"max_column":ws.max_column,"nonempty_rows":len(nonempty_rows),"header_row_1based":header_idx+1,"unit_row_1based":unit_idx+1 if unit_idx is not None else None,"data_rows":len(data),"effective_columns":len(active),"headers":headers,"units":units,"duplicate_full_rows":duplicates,"formula_cells":formulas,"columns":stats,"preview":[[clean(v) for v in r[:min(last+1,20)]] for r in rows[:6]]})
+        profiles.append({"sheet":ws.title,"max_row":ws.max_row,"max_column":ws.max_column,"nonempty_rows":len(nonempty_rows),"header_row_1based":header_idx+1,"unit_row_1based":unit_idx+1 if unit_idx is not None else None,"data_rows":len(data),"effective_columns":len(active),"headers":headers,"units":units,"duplicate_full_rows":duplicates,"formula_cells":formulas,"columns":stats,"group_counts":group_counts,"footnotes":footnotes,"preview":[[clean(v) for v in r[:min(last+1,20)]] for r in rows[:6]]})
     wbv.close();wbf.close()
     total_rows=sum(x.get("data_rows",0) for x in profiles)
-    summary={"status":"PROFILED","zenodo_record":"6405324","article_doi":"10.1016/j.ijheatmasstransfer.2021.121641","raw_file_bytes":RAW.stat().st_size,"sheet_count":len(profiles),"data_rows_across_sheets":total_rows,"duplicate_full_rows":sum(x.get("duplicate_full_rows",0) for x in profiles),"sheets":profiles,"exports":exports,"raw_file_modified":False,"boundary":"Steady-state supercritical-CO2 brazed-plate heat-exchanger gas-cooler benchmark; not refinery process data."}
+    # Derive pressure and temperature differences from paired inlet/outlet source columns; retain all raw fields.
+    normalized=[]
+    for p in profiles:
+        if not p.get("headers"):continue
+        ws=wbv[p["sheet"]]
+        rows=list(ws.iter_rows(values_only=True))
+        hrow=p["header_row_1based"]-1
+        header=rows[hrow]
+        unit_row=p.get("unit_row_1based")
+        start=(unit_row if unit_row is not None else hrow+1)
+        headers=[str(v).strip() if nonempty(v) else f"column_{j+1}" for j,v in enumerate(header[:len(p["headers"])])]
+        idx={h.lower():j for j,h in enumerate(headers)}
+        for ri,r in enumerate(rows[start:],start=start+1):
+            if not any(nonempty(v) for v in r[:len(headers)]):continue
+            def num(key):
+                j=idx.get(key.lower())
+                if j is None or j>=len(r):return None
+                return float(r[j]) if isinstance(r[j],(int,float)) and not isinstance(r[j],bool) else None
+            co2dp=(num("CO2 inlet pressure")-num("CO2 outlet pressure")) if num("CO2 inlet pressure") is not None and num("CO2 outlet pressure") is not None else None
+            waterdp=(num("water inlet pressure")-num("water outlet pressure")) if num("water inlet pressure") is not None and num("water outlet pressure") is not None else None
+            c2dt=(num("CO2 inlet temperature")-num("CO2 outlet temperature")) if num("CO2 inlet temperature") is not None and num("CO2 outlet temperature") is not None else None
+            wdt=(num("water outlet temperature")-num("water inlet temperature")) if num("water outlet temperature") is not None and num("water inlet temperature") is not None else None
+            normalized.append({"source_sheet":p["sheet"],"source_row_1based":ri,"No":num("No."),"HX_no":r[idx["hx no."]] if "hx no." in idx else "","Mode":r[idx["mode"]] if "mode" in idx else "","pass_type":r[idx["pass type"]] if "pass type" in idx else "","CO2_pressure_drop_MPa_derived":co2dp,"water_pressure_drop_MPa_derived":waterdp,"CO2_temperature_drop_C_derived":c2dt,"water_temperature_rise_C_derived":wdt})
+    with (OUT/"derived-deltas.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        writer=csv.DictWriter(f,fieldnames=list(normalized[0].keys()))
+        writer.writeheader();writer.writerows(normalized)
+    all_group_counts=profiles[0].get("group_counts",{}) if profiles else {}
+    all_footnotes=[x for p in profiles for x in p.get("footnotes",[])]
+    if total_rows!=302 or all_group_counts.get("HX no.")!={"HX1":105,"HX3":105,"HX2":92} or all_group_counts.get("Mode")!={"DHW":106,"SH":35,"DHW+SH":161} or all_group_counts.get("pass type")!={"twopass":86,"onepass":216}:
+        raise AssertionError(f"Unexpected sCO2 workbook inventory: rows={total_rows}, groups={all_group_counts}")
+    summary={"status":"PASS_WITH_MODE_AND_METADATA_FLAGS","zenodo_record":"6405324","article_doi":"10.1016/j.ijheatmasstransfer.2021.121641","raw_file_bytes":RAW.stat().st_size,"sheet_count":len(profiles),"data_rows_across_sheets":total_rows,"duplicate_full_rows":sum(x.get("duplicate_full_rows",0) for x in profiles),"group_counts":all_group_counts,"footnotes":all_footnotes,"derived_delta_rows":len(normalized),"sheets":profiles,"exports":exports+[{"sheet":"derived","csv":"derived-deltas.csv","data_rows":len(normalized)}],"raw_file_modified":False,"boundary":"Steady-state supercritical-CO2 brazed-plate heat-exchanger gas-cooler benchmark; not refinery process data."}
+    (OUT/"validation-summary.json").write_text(json.dumps({"status":summary["status"],"data_rows":total_rows,"expected_data_rows":302,"group_counts":all_group_counts,"duplicate_full_rows":summary["duplicate_full_rows"],"footnotes":all_footnotes,"derived_delta_rows":len(normalized)},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     (OUT/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# Zenodo 6405324 — supercritical CO2 tripartite gas-cooler workbook profile","",
            "- Zenodo: https://zenodo.org/records/6405324",
