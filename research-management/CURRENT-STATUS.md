@@ -955,3 +955,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - workflow مشترک Brazil اصلاح شد تا validator هر دو ledger را اجرا کند.
 - رجیستر مرکزی یک ردیف مستقل Apio دریافت کرد؛ شمار رکوردهای معتبر رجیستر از 29 به 30 رسید. رکورد Soares 2025 حفظ شد و محدودیت lineage به آن افزوده شد.
 - DOWNLOAD-STATUS نیز اصلاح و هر دو وضعیت acquisition جدا ثبت شدند.
+
+ 
+### نتیجه CI خانواده‌های Brazil
+- اجرای workflow مشترک با run 50081440117 موفق شد.
+- validator Soares 2025: 45 ردیف شواهد، 25 مبدل، 7 شاخه، 57,225 رکورد گزارش‌شده، بازه تاریخ و متریک‌های مقاله را تأیید کرد.
+- validator Apio 2023: ده ردیف شواهد، DOI، روش و محدودیت داده را تأیید کرد.
+- هر دو PASS فقط مربوط به ledgerهای منبع هستند؛ raw data و بازتولید مدل تأیید نشده‌اند.
