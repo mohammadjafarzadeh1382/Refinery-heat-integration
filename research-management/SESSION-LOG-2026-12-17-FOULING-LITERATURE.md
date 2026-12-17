@@ -90,3 +90,13 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Added explicit duplicate-publication and cross-paper dataset lineage rules, raw acquisition status, readiness tiers A/B/C/D/X, per-dataset acceptance gates, normalized schema, acquisition priorities and model-design implications.
 - Indexed the catalog in literature README and acquisition register Section 25.
 - Clarification: DF IDs denote evidence-family tracking units; not all are confirmed independent datasets. The audited literature raw-data acquisition count remains zero, and no new raw historian files or reuse licences are claimed.
+
+
+## Additional industrial programmes and lineage audits — 2026-12-17
+
+- Added `REPSOL-ARGENTINA-18-HX-PHT-DATASET-AUDIT-2009-2011-2026-12-17.md`: linked 2009 Argentine 18-HX/9-month source and 2011 Repsol Argentina SmartPM case; 30–85% heat-balance acceptance; no raw row counts/cadence.
+- Added `EXXONMOBIL-SEVEN-TRAIN-THERMAL-HYDRAULIC-FOULING-DATA-AUDIT-2016-2017-2026-12-17.md`: seven train programme, 25 HX/two train/five-year daily thermal-hydraulic phase, 14/25 retained, 61/108 operating-years, 58 fit cycles and separate 12-HX/23-cycle validation cohort.
+- Added `TOTALENERGIES-HTRI-SMARTPM-CDU-CLEANING-PROJECT-PROPOSAL-AUDIT-2023-2026-12-17.md`: historian-linked SmartPM project proposal; distinguishes 12 upstream shell positions, 14 downstream exchanger elements and 18 cleaning-campaign shells; scenarios are not measured realized savings.
+- Added `GERMAN-REFINERY-THERMAL-CRACKING-E1-E9-FOULING-DATASET-AUDIT-2015-2026-12-17.md`: one year temperature/flow for nine thermal-cracking exchanger positions; first 100 days E1–E4 excluded as unstable; derived fouling/mechanism analysis.
+- Added master catalogue families DF-21 to DF-24, matrix sources FOU-40 to FOU-43, README index, acquisition register Sections 26–29.
+- No raw ExxonMobil, Argentina, TotalEnergies or German refinery historian files acquired; no author/company requests were sent and no reuse licenses were confirmed.
