@@ -23,6 +23,15 @@
 8. The sharp drop around observation index 2,000 is not matched to a timestamp or maintenance record. It must not be labelled a cleaning event.
 9. The source narrative is inconsistent about whether DNN or Hybrid is best overall; the metric table shows DNN has the best MSE/RMSE/R² and Hybrid the best MAE.
 
+## Published metric arithmetic re-check
+
+Recomputed sqrt(MSE) from the three published MSE values:
+- DNN: 0.135462 versus published RMSE 0.13549.
+- LSTM: 0.136492 versus published RMSE 0.13649.
+- Hybrid: 0.136235 versus published RMSE 0.13624.
+
+All differences are consistent with rounded MSE values. DNN has the lowest MSE/RMSE and highest R²; Hybrid has the lowest MAE. This is a metric-specific ordering, not a universal model winner. The article's narrative inconsistency should be corrected by specifying which metric is meant. The full arithmetic and cross-case disposition are in `literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md` and `literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv`.
+
 ## Acceptance
 
 **PASS — source-evidence ledger structure and transcription consistency.**  
