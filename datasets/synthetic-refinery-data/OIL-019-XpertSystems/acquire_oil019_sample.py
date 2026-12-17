@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import quote
 import requests
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / "datasets/synthetic-refinery-data/OIL-019-XpertSystems"
 RAW = BASE / "raw"
 PROCESSED = BASE / "processed"
