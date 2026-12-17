@@ -19,5 +19,13 @@ The abstract reports:
 ## Data availability and limitations
 The stream and exchanger tables are now transcribed from the publisher's indexed article text: six process streams (Table 1), seven exchanger/utility entries (Table 2), five evolved-network entries (Table 3), and the source energy comparison (Table 4). The article's Data Availability Statement says the supporting data are available from the corresponding author upon request. These are published table transcriptions, not raw historian exports. Table 5 remains image-only in the accessible HTML extraction and has not been transcribed. See processed/QA-REPORT.md for independent checks and unresolved source inconsistencies.
 
-## Archived transcriptions\n- [Published six-stream table](streams/published-stream-table.csv)\n- [Published exchanger table 2](processed/published-exchanger-table-2.csv)\n- [Evolved exchanger table 3](processed/published-exchanger-table-3.csv)\n- [Energy comparison table 4](processed/published-energy-comparison-table-4.csv)\n- [Stream CP/duty reconciliation](processed/stream-energy-balance-audit.csv)\n- [Independent QA report](processed/QA-REPORT.md)\n\n## Research value
+## Archived transcriptions
+- [Published six-stream table](streams/published-stream-table.csv)
+- [Published exchanger table 2](processed/published-exchanger-table-2.csv)
+- [Evolved exchanger table 3](processed/published-exchanger-table-3.csv)
+- [Energy comparison table 4](processed/published-energy-comparison-table-4.csv)
+- [Stream CP/duty reconciliation](processed/stream-energy-balance-audit.csv)
+- [Independent QA report](processed/QA-REPORT.md)
+
+## Research value
 This study may be useful for testing transfer of HEN retrofit methods to oil-field treatment systems and for discussing process constraints that differ from refinery distillation. Keep it separate from refinery cases when reporting industrial validation.
