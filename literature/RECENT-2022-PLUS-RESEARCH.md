@@ -94,7 +94,7 @@ Curated on 2026-12-15. Priority is given to studies from 2022 onward. The table 
 ### 14. DLR CoBra high-temperature heat-pump demonstrator (2024–2025)
 - DOI: https://doi.org/10.82481/cobra.2025
 - Record: https://zenodo.org/records/15862451
-- Sensor/actuator readings sampled at 1 Hz across 23 test days, with CSVs, test protocols, P&IDs and summaries. A correction appendix was added in November 2026 for heat-sink mass-flow sensor BFB003.
+- Sensor/actuator readings sampled at 1 Hz across 23 test days, with CSVs, test protocols, P&IDs and summaries. The repository currently retains only three representative test-day ZIPs. No primary-source November 2026 correction appendix for heat-sink mass-flow sensor BFB003 has been verified; preserve the original readings and do not apply an undocumented correction.
 - Data status: selected test-day archives are being acquired by the repository workflow; full record is about 327 MB.
 - Project use: dynamic thermal-system validation only; not refinery data.
 
