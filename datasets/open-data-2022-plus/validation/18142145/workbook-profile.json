@@ -16213,7 +16213,7 @@
       "v3_bytes": 11850,
       "v3_sha256": "98deca733b5ccbdeac8a3c802d321e18fe2a02c6d459b0df3b990c891e0d6ed0",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Figure 3a\", \"v3_rows\": 11, \"v11_rows\": 11, \"changed_cells\": 9}, {\"sheet\": \"Figure 3b\", \"v3_rows\": 7, \"v11_rows\": 7, \"changed_cells\": 0}, {\"sheet\": \"Figure 3c\", \"v3_rows\": 7, \"v11_rows\": 7, \"changed_cells\": 0}]",
+      "cell_diff_summary": "[{\"sheet\": \"Figure 3a\", \"v3_nonempty_rows\": 11, \"v11_nonempty_rows\": 11, \"changed_nonempty_cells\": 9}, {\"sheet\": \"Figure 3b\", \"v3_nonempty_rows\": 7, \"v11_nonempty_rows\": 7, \"changed_nonempty_cells\": 0}, {\"sheet\": \"Figure 3c\", \"v3_nonempty_rows\": 7, \"v11_nonempty_rows\": 7, \"changed_nonempty_cells\": 0}]",
       "identical_sha256": false
     },
     {
@@ -16224,7 +16224,7 @@
       "v3_bytes": 31371,
       "v3_sha256": "28cd993cb4e5cc8adc3f1ab0e9798525b6c1fda6a46a6e557483f615ccd56d30",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Figure 3a\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 13}, {\"sheet\": \"Figure 3b\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 17}, {\"sheet\": \"Figure 3c\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 14}, {\"sheet\": \"Figure 3d\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 24}, {\"sheet\": \"Figure 3e\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 14}, {\"sheet\": \"Figure 3f\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 12}, {\"sheet\": \"Figure 3g\", \"v3_rows\": 5, \"v11_rows\": 6, \"changed_cells\": 33}, {\"sheet\": \"Figure 3h\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 16}, {\"sheet\": \"Figure 3i\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 11}, {\"sheet\": \"Figure 3j\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 13}, {\"sheet\": \"Figure 3k\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 12}, {\"sheet\": \"Figure 3l\", \"v3_rows\": 5, \"v11_rows\": 10, \"changed_cells\": 31}, {\"sheet\": \"Figure 3m\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 8}, {\"sheet\": \"Figure 3n\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 13}, {\"sheet\": \"Figure 3o\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 8}, {\"sheet\": \"Figure 3p\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 12}, {\"sheet\": \"Figure 3q\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 14}, {\"sheet\": \"Figure 3r\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 17}, {\"sheet\": \"Figure 3s\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 14}, {\"sheet\": \"Figure 3t\", \"v3_rows\": 5, \"v11_rows\": 5, \"changed_cells\": 15}]",
+      "cell_diff_summary": "[{\"sheet\": \"Figure 3a\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 13}, {\"sheet\": \"Figure 3b\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 17}, {\"sheet\": \"Figure 3c\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 14}, {\"sheet\": \"Figure 3d\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 24}, {\"sheet\": \"Figure 3e\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 14}, {\"sheet\": \"Figure 3f\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 12}, {\"sheet\": \"Figure 3g\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 6, \"changed_nonempty_cells\": 33}, {\"sheet\": \"Figure 3h\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 16}, {\"sheet\": \"Figure 3i\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 11}, {\"sheet\": \"Figure 3j\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 13}, {\"sheet\": \"Figure 3k\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 12}, {\"sheet\": \"Figure 3l\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 8, \"changed_nonempty_cells\": 31}, {\"sheet\": \"Figure 3m\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 8}, {\"sheet\": \"Figure 3n\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 13}, {\"sheet\": \"Figure 3o\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 8}, {\"sheet\": \"Figure 3p\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 12}, {\"sheet\": \"Figure 3q\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 14}, {\"sheet\": \"Figure 3r\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 17}, {\"sheet\": \"Figure 3s\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 14}, {\"sheet\": \"Figure 3t\", \"v3_nonempty_rows\": 5, \"v11_nonempty_rows\": 5, \"changed_nonempty_cells\": 15}]",
       "identical_sha256": false
     },
     {
@@ -16235,7 +16235,7 @@
       "v3_bytes": 833308,
       "v3_sha256": "2e45ed1c48f2f340484e28e5999dcaf462bac7c07b62a6e27d52bfa0f8de78a4",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Figure 4a\", \"v3_rows\": 1063, \"v11_rows\": 1063, \"changed_cells\": 962}, {\"sheet\": \"Figure 4b\", \"v3_rows\": 130, \"v11_rows\": 130, \"changed_cells\": 108}, {\"sheet\": \"Figure 4c\", \"v3_rows\": 52, \"v11_rows\": 52, \"changed_cells\": 500}, {\"sheet\": \"Figure 4d\", \"v3_rows\": 14055, \"v11_rows\": 5938, \"changed_cells\": 20141}, {\"sheet\": \"Figure 4e\", \"v3_rows\": 130, \"v11_rows\": 130, \"changed_cells\": 108}, {\"sheet\": \"Figure 4f\", \"v3_rows\": 52, \"v11_rows\": 52, \"changed_cells\": 500}, {\"sheet\": \"Figure 4g\", \"v3_rows\": 14055, \"v11_rows\": 4828, \"changed_cells\": 20141}, {\"sheet\": \"Figure 4h\", \"v3_rows\": 130, \"v11_rows\": 130, \"changed_cells\": 108}, {\"sheet\": \"Figure 4i\", \"v3_rows\": 52, \"v11_rows\": 52, \"changed_cells\": 500}, {\"sheet\": \"Figure 4j\", \"v3_rows\": 14055, \"v11_rows\": 5938, \"changed_cells\": 20141}, {\"sheet\": \"Figure 4k\", \"v3_rows\": 130, \"v11_rows\": 130, \"changed_cells\": 108}, {\"sheet\": \"Figure 4l\", \"v3_rows\": 52, \"v11_rows\": 52, \"changed_cells\": 500}, {\"sheet\": \"Figure 4m\", \"v3_rows\": 14055, \"v11_rows\": 4828, \"changed_cells\": 20141}]",
+      "cell_diff_summary": "[{\"sheet\": \"Figure 4a\", \"v3_nonempty_rows\": 1063, \"v11_nonempty_rows\": 1063, \"changed_nonempty_cells\": 962}, {\"sheet\": \"Figure 4b\", \"v3_nonempty_rows\": 130, \"v11_nonempty_rows\": 130, \"changed_nonempty_cells\": 108}, {\"sheet\": \"Figure 4c\", \"v3_nonempty_rows\": 52, \"v11_nonempty_rows\": 52, \"changed_nonempty_cells\": 500}, {\"sheet\": \"Figure 4d\", \"v3_nonempty_rows\": 14055, \"v11_nonempty_rows\": 356, \"changed_nonempty_cells\": 20141}, {\"sheet\": \"Figure 4e\", \"v3_nonempty_rows\": 130, \"v11_nonempty_rows\": 130, \"changed_nonempty_cells\": 108}, {\"sheet\": \"Figure 4f\", \"v3_nonempty_rows\": 52, \"v11_nonempty_rows\": 52, \"changed_nonempty_cells\": 500}, {\"sheet\": \"Figure 4g\", \"v3_nonempty_rows\": 14055, \"v11_nonempty_rows\": 356, \"changed_nonempty_cells\": 20141}, {\"sheet\": \"Figure 4h\", \"v3_nonempty_rows\": 130, \"v11_nonempty_rows\": 130, \"changed_nonempty_cells\": 108}, {\"sheet\": \"Figure 4i\", \"v3_nonempty_rows\": 52, \"v11_nonempty_rows\": 52, \"changed_nonempty_cells\": 500}, {\"sheet\": \"Figure 4j\", \"v3_nonempty_rows\": 14055, \"v11_nonempty_rows\": 356, \"changed_nonempty_cells\": 20141}, {\"sheet\": \"Figure 4k\", \"v3_nonempty_rows\": 130, \"v11_nonempty_rows\": 130, \"changed_nonempty_cells\": 108}, {\"sheet\": \"Figure 4l\", \"v3_nonempty_rows\": 52, \"v11_nonempty_rows\": 52, \"changed_nonempty_cells\": 500}, {\"sheet\": \"Figure 4m\", \"v3_nonempty_rows\": 14055, \"v11_nonempty_rows\": 356, \"changed_nonempty_cells\": 20141}]",
       "identical_sha256": false
     },
     {
@@ -16246,7 +16246,7 @@
       "v3_bytes": 41761,
       "v3_sha256": "f5bfb354f830162ea0ceefbb70c5b1f1e6a31314008db802d380a121cd02a1a2",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Figure 5a\", \"v3_rows\": 66, \"v11_rows\": 66, \"changed_cells\": 1000}, {\"sheet\": \"Figure 5b\", \"v3_rows\": 104, \"v11_rows\": 105, \"changed_cells\": 1144}, {\"sheet\": \"Figure 5c\", \"v3_rows\": 105, \"v11_rows\": 106, \"changed_cells\": 1144}, {\"sheet\": \"Figure 5d\", \"v3_rows\": 88, \"v11_rows\": 88, \"changed_cells\": 1000}]",
+      "cell_diff_summary": "[{\"sheet\": \"Figure 5a\", \"v3_nonempty_rows\": 53, \"v11_nonempty_rows\": 53, \"changed_nonempty_cells\": 1000}, {\"sheet\": \"Figure 5b\", \"v3_nonempty_rows\": 52, \"v11_nonempty_rows\": 53, \"changed_nonempty_cells\": 1144}, {\"sheet\": \"Figure 5c\", \"v3_nonempty_rows\": 52, \"v11_nonempty_rows\": 53, \"changed_nonempty_cells\": 1144}, {\"sheet\": \"Figure 5d\", \"v3_nonempty_rows\": 53, \"v11_nonempty_rows\": 53, \"changed_nonempty_cells\": 1000}]",
       "identical_sha256": false
     },
     {
@@ -16257,7 +16257,7 @@
       "v3_bytes": 18110,
       "v3_sha256": "7110f74d0a7ad05ad5eb7a54e36530334237495f7e5c7aca40caaa7f4ec3d0b1",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Sheet1\", \"v3_rows\": 15, \"v11_rows\": 15, \"changed_cells\": 0}]",
+      "cell_diff_summary": "[{\"sheet\": \"Sheet1\", \"v3_nonempty_rows\": 14, \"v11_nonempty_rows\": 14, \"changed_nonempty_cells\": 0}]",
       "identical_sha256": true
     },
     {
@@ -16268,7 +16268,7 @@
       "v3_bytes": 41109,
       "v3_sha256": "b5606b072aeaa99ea5b6d4f591e43fb4f944afef8a093928cbde25cb70b575b2",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Sheet1\", \"v3_rows\": 53, \"v11_rows\": 53, \"changed_cells\": 720}]",
+      "cell_diff_summary": "[{\"sheet\": \"Sheet1\", \"v3_nonempty_rows\": 53, \"v11_nonempty_rows\": 53, \"changed_nonempty_cells\": 720}]",
       "identical_sha256": false
     },
     {
@@ -16279,7 +16279,7 @@
       "v3_bytes": 65810,
       "v3_sha256": "12220f9fd2eacbd5e4ed6168fc9a6521fead020fb82da4b388a05145969c9a7b",
       "comparison": "xlsx_cell_level_compared",
-      "cell_diff_summary": "[{\"sheet\": \"Sheet1\", \"v3_rows\": 1063, \"v11_rows\": 1063, \"changed_cells\": 0}]",
+      "cell_diff_summary": "[{\"sheet\": \"Sheet1\", \"v3_nonempty_rows\": 1063, \"v11_nonempty_rows\": 1063, \"changed_nonempty_cells\": 0}]",
       "identical_sha256": false
     },
     {
@@ -16627,7 +16627,83 @@
         "crc32": "5372c8b2"
       }
     ],
-    "readme_or_dependency_files": []
+    "readme_or_dependency_files": [
+      "refinery cost/README.pdf"
+    ],
+    "extracted_source_files": [
+      {
+        "archive_path": "refinery cost/Accelerated deployment scenario.R",
+        "extracted_path": "source/Accelerated_deployment_scenario.R",
+        "bytes": 38637
+      },
+      {
+        "archive_path": "refinery cost/Accelerated deployment with bio-refinery scenario.R",
+        "extracted_path": "source/Accelerated_deployment_with_bio-refinery_scenario.R",
+        "bytes": 40459
+      },
+      {
+        "archive_path": "refinery cost/Bio-refinery scenario.R",
+        "extracted_path": "source/Bio-refinery_scenario.R",
+        "bytes": 40336
+      },
+      {
+        "archive_path": "refinery cost/CCS and clean hydrogen scenario.R",
+        "extracted_path": "source/CCS_and_clean_hydrogen_scenario.R",
+        "bytes": 38383
+      },
+      {
+        "archive_path": "refinery cost/CCS retrofitting scenario.R",
+        "extracted_path": "source/CCS_retrofitting_scenario.R",
+        "bytes": 38514
+      },
+      {
+        "archive_path": "refinery cost/Moore’s Law with the Stochastic Exponent Method.m",
+        "extracted_path": "source/Moore_s_Law_with_the_Stochastic_Exponent_Method.m",
+        "bytes": 2044
+      },
+      {
+        "archive_path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment scenario.R",
+        "extracted_path": "source/Uncertainty_and_sensitivity_of_Accelerated_deployment_scenario.R",
+        "bytes": 244113
+      },
+      {
+        "archive_path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment with bio-refinery scenario.R",
+        "extracted_path": "source/Uncertainty_and_sensitivity_of_Accelerated_deployment_with_bio-refinery_scenario.R",
+        "bytes": 252884
+      },
+      {
+        "archive_path": "refinery cost/Uncertainty and sensitivity of CCS and clean hydrogen scenario.R",
+        "extracted_path": "source/Uncertainty_and_sensitivity_of_CCS_and_clean_hydrogen_scenario.R",
+        "bytes": 240123
+      },
+      {
+        "archive_path": "refinery cost/Uncertainty and sensitivity of bio-refinery scenario.R",
+        "extracted_path": "source/Uncertainty_and_sensitivity_of_bio-refinery_scenario.R",
+        "bytes": 252545
+      },
+      {
+        "archive_path": "refinery cost/data processing for oil refining costs.R",
+        "extracted_path": "source/data_processing_for_oil_refining_costs.R",
+        "bytes": 33646
+      },
+      {
+        "archive_path": "refinery cost/decarbonization pathway model for stated policy scenario.R",
+        "extracted_path": "source/decarbonization_pathway_model_for_stated_policy_scenario.R",
+        "bytes": 274737
+      },
+      {
+        "archive_path": "refinery cost/mitigation cost and mitigation potential of oil refineries.R",
+        "extracted_path": "source/mitigation_cost_and_mitigation_potential_of_oil_refineries.R",
+        "bytes": 30368
+      },
+      {
+        "archive_path": "refinery cost/retirement and new refinery model.R",
+        "extracted_path": "source/retirement_and_new_refinery_model.R",
+        "bytes": 10009
+      }
+    ],
+    "readme_pdf_pages": 7,
+    "readme_pdf_text_chars": 13603
   },
   "raw_files_modified": false,
   "scientific_boundary": "Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."

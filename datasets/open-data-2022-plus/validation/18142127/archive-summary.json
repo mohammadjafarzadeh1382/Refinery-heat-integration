@@ -324,5 +324,81 @@
       "crc32": "5372c8b2"
     }
   ],
-  "readme_or_dependency_files": []
+  "readme_or_dependency_files": [
+    "refinery cost/README.pdf"
+  ],
+  "extracted_source_files": [
+    {
+      "archive_path": "refinery cost/Accelerated deployment scenario.R",
+      "extracted_path": "source/Accelerated_deployment_scenario.R",
+      "bytes": 38637
+    },
+    {
+      "archive_path": "refinery cost/Accelerated deployment with bio-refinery scenario.R",
+      "extracted_path": "source/Accelerated_deployment_with_bio-refinery_scenario.R",
+      "bytes": 40459
+    },
+    {
+      "archive_path": "refinery cost/Bio-refinery scenario.R",
+      "extracted_path": "source/Bio-refinery_scenario.R",
+      "bytes": 40336
+    },
+    {
+      "archive_path": "refinery cost/CCS and clean hydrogen scenario.R",
+      "extracted_path": "source/CCS_and_clean_hydrogen_scenario.R",
+      "bytes": 38383
+    },
+    {
+      "archive_path": "refinery cost/CCS retrofitting scenario.R",
+      "extracted_path": "source/CCS_retrofitting_scenario.R",
+      "bytes": 38514
+    },
+    {
+      "archive_path": "refinery cost/Moore’s Law with the Stochastic Exponent Method.m",
+      "extracted_path": "source/Moore_s_Law_with_the_Stochastic_Exponent_Method.m",
+      "bytes": 2044
+    },
+    {
+      "archive_path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment scenario.R",
+      "extracted_path": "source/Uncertainty_and_sensitivity_of_Accelerated_deployment_scenario.R",
+      "bytes": 244113
+    },
+    {
+      "archive_path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment with bio-refinery scenario.R",
+      "extracted_path": "source/Uncertainty_and_sensitivity_of_Accelerated_deployment_with_bio-refinery_scenario.R",
+      "bytes": 252884
+    },
+    {
+      "archive_path": "refinery cost/Uncertainty and sensitivity of CCS and clean hydrogen scenario.R",
+      "extracted_path": "source/Uncertainty_and_sensitivity_of_CCS_and_clean_hydrogen_scenario.R",
+      "bytes": 240123
+    },
+    {
+      "archive_path": "refinery cost/Uncertainty and sensitivity of bio-refinery scenario.R",
+      "extracted_path": "source/Uncertainty_and_sensitivity_of_bio-refinery_scenario.R",
+      "bytes": 252545
+    },
+    {
+      "archive_path": "refinery cost/data processing for oil refining costs.R",
+      "extracted_path": "source/data_processing_for_oil_refining_costs.R",
+      "bytes": 33646
+    },
+    {
+      "archive_path": "refinery cost/decarbonization pathway model for stated policy scenario.R",
+      "extracted_path": "source/decarbonization_pathway_model_for_stated_policy_scenario.R",
+      "bytes": 274737
+    },
+    {
+      "archive_path": "refinery cost/mitigation cost and mitigation potential of oil refineries.R",
+      "extracted_path": "source/mitigation_cost_and_mitigation_potential_of_oil_refineries.R",
+      "bytes": 30368
+    },
+    {
+      "archive_path": "refinery cost/retirement and new refinery model.R",
+      "extracted_path": "source/retirement_and_new_refinery_model.R",
+      "bytes": 10009
+    }
+  ],
+  "readme_pdf_pages": 7,
+  "readme_pdf_text_chars": 13603
 }
