@@ -1,55 +1,54 @@
 {
   "manifest_id": "PTA-PROVENANCE-2026-12-18-v0.1.0",
+  "repository": "Japharzadeh/Refinery-heat-integration",
+  "publication_branch": "feature/pta-engine-v0.1",
   "generated_by": "scripts/run_pta_reference_cases.py",
   "engine_version": "0.1.0",
   "source_files": {
     "datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv": {
       "source_url": "https://zenodo.org/records/1128147/files/10006068.pdf",
       "source_reference": "Khorshidi, Zare & Khademi (2016), Table I, printed p.1270; DOI not assigned in repository source record.",
-      "source_blob_sha1": "517449f5b97118bf472761694cd8baef8b596498",
-      "input_sha256": "927506a5e973efa522fbd7628c68cb8c33213957c7d96dc14854ec64cec75e5d",
+      "git_blob_sha1": "517449f5b97118bf472761694cd8baef8b596498",
+      "sha256": "927506a5e973efa522fbd7628c68cb8c33213957c7d96dc14854ec64cec75e5d",
       "evidence_class": "published_operating_data_table_transcription; stream duties author-calculated from operating inputs",
-      "dTmin_values_run": [22.3]
+      "delta_T_min_values_run": [
+        22.3
+      ]
     },
     "datasets/Zawia-refinery-2026/processed/streams.csv": {
       "source_url": "https://doi.org/10.26629/jtr.2026.03",
       "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
-      "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
-      "input_sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+      "git_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+      "sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
       "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
-      "dTmin_values_run": [10.0, 15.0, 20.0, 25.0, 30.0]
+      "delta_T_min_values_run": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ]
     }
   },
-  "software_artifacts": {
+  "repository_artifacts": {
     "pta.py": {
-      "sha256": "6337536c699ea7181a882d381ae572b581649e4f17be956ab54ebc15fd39728b",
-      "git_blob_sha1": "b55d5480e629a863969a1610012f6fe58d9f2ea1"
+      "git_blob_sha1": "5de638dd2651bff5cacb646777c579c954442bc3"
     },
     "tests/test_pta.py": {
-      "sha256": "0049a7e0b74933ef505e9103200c51d0bcf683f940edbdbfc1384ab3854c8001",
-      "git_blob_sha1": "f84cf2ca1fd9b8979f233610828ee42428b598e3"
+      "git_blob_sha1": "575208dbd320984f48839ed7c2989c44a5728148"
     },
     "scripts/run_pta_reference_cases.py": {
-      "sha256": "c099cf5405713d0d8bfb2f9678d7516e5475a5e07c87dfd3e37dd4afa200f1a0",
       "git_blob_sha1": "139c2080b8aa6774360fd0ab72fa69cceb7c54c7"
     },
     "schema/pta_output_schema.json": {
-      "sha256": "864d4d230aa340361d003a1cbe890c5b1192c99bc1b1ac9ef0aa0f5822a8ebdb",
       "git_blob_sha1": "249f830e00b27bb64be91c0dcafe0996900bca0a"
-    }
-  },
-  "result_files": {
-    "results/pta/CASE-RUNS-2026-12-18.json": {
-      "sha256": "c05b5cc8fae6dd7a959a97e828feb0fccc1ed9bcc754341418ab2ec669e0a4f1",
-      "git_blob_sha1": "9af39b3988415ebfc89326f1f1aec3c55924ec4c"
-    }
-  },
-  "result_csv_files": {
+    },
     "results/pta/CASE-SUMMARY-2026-12-18.csv": {
-      "sha256": "68bf6dee98c610600dafc1de39e8adad6204e73c7391f6e5b5e794069279b342",
-      "git_blob_sha1": "e4c54f790e46d4e95fde86be2379e54fb22b08e5"
+      "git_blob_sha1": "d210d79e85171e8e9b834de7c122516b9f8c154c"
     }
   },
   "reproducible_command": "python scripts/run_pta_reference_cases.py",
-  "note": "Hashes identify exact source bytes and generated artifacts; Git blob SHA-1s are integrity identifiers, not cryptographic authenticity proofs."
+  "generated_batch_output": "results/pta/CASE-RUNS-2026-12-18.json",
+  "generated_batch_output_committed": false,
+  "note": "Git blob SHA-1 values identify exact repository file bytes. Source SHA-256 values identify the downloaded/transcribed CSV bytes. No claims of hash authenticity are made."
 }
