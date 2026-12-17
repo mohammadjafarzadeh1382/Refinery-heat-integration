@@ -38,12 +38,6 @@
 ## Data-quality flags
 
 - Critical physical-domain flags: 1.
-- conversion_pct above 100% is physically impossible and is retained in the source file but excluded from valid-range modelling unless corrected by the publisher.
-- Row-level details are in data-quality-flags.csv.
-
-## Data-quality flags
-
-- Critical physical-domain flags: 1.
 - conversion_pct above 100% is physically impossible; the original row is retained and flagged, not silently corrected.
 - Row-level details are in data-quality-flags.csv.
 
