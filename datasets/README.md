@@ -89,7 +89,7 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 
 ## Additional refinery data source transcription
-- [Preem HCU 2015 appendix transcription](Preem-LYR-HCU-2015-transcription/README.md): 19 Table 9.1 stream rows and 32 Table 9.2 temperature measurements. Limited historical HCU appendix data only; source caveats and unit ambiguity are documented.
+- [Preem HCU 2015 appendix transcription](Preem-LYR-HCU-2015-transcription/README.md): 19 Table 9.1 stream rows and 32 Table 9.2 temperature measurements. A 19/19 crosswalk shows the Table 9.1 rows are the same ICR/HCU stream set as the 2014 Part II Table 5 (18/19 duties match at 0.1 MW precision); not an independent dataset. Source caveats and unit ambiguity are documented.
 
 
 ## Additional public refinery stream transcription
