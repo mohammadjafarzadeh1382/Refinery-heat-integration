@@ -1205,3 +1205,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Eng 2025 and SAGE 2025 both identify E101 CBA and 2019-03-14 to 2019-12-17 (290 days); treat as one likely overlapping campaign until raw-row crosswalk.
 - Brazil Apio 2023 and Soares 2025 are maintained as separate evidence families. Public sources do not establish same refinery, tags or row overlap. Apio is a constrained-EKF/smoothing case with undisclosed plant boundary; Soares reports 25 exchangers and 57,225 records but raw CSV is not acquired.
 - Updated Algiers source-lineage review and README, Brazil QA reports, industrial-fouling README and master register. No raw data were acquired, no records were generated, and no model was rerun.
+
+## EORC and TOTAL thermo-hydraulic data-boundary audit — 2026-12-17
+
+- New report: `literature/EORC-TOTAL-THERMOHYDRAULIC-FOULING-AUDIT-2026-12-17.md`.
+- EORC E155AB: the 2017 paper's 1,256-day window is between two major shutdowns. Measured channels include tube-side ΔP, tube inlet/outlet temperatures and flow, shell flow and intermittent shell outlet temperature. About 9% gross-error measurements were removed; shell outlet temperatures were interpolated and shell inlet temperatures heat-balance reconciled. The analysis data are therefore filtered/reconstructed, not an untouched raw Historian export.
+- EORC reported duty falls from about 30 MW to 9–10 MW after ~700 days; tube-side ΔP rises from ~1.7 to nearly 4.5 bar. These are source-reported trend values. Apparent deposit thickness/conductivity/composition histories are model-inferred, distinct from measured tags and end-of-run laboratory chemistry.
+- EORC source-evidence ledger increased from 25 to 32 records; validator updated to check processing state and model-output provenance. No raw CSV, timestamps or sampling cadence acquired.
+- TOTAL: 2019 conference and 2022 journal papers are versions of the same two-site case family, not separate datasets. Normandy cleaning schedule is illustrative; Grandpuits hydraulic model preliminary/under validation.
+- TotalEnergies' official sources establish Grandpuits crude refining ceased in March 2021. The repository suffix `2019-2022` is publication lineage, not a proven process-data period. TOTAL source ledger increased from 22 to 24 records and validator updated.
+- Master register updated. No raw historian acquired, no synthetic observations created, and no model independently reproduced.
