@@ -281,3 +281,13 @@
 - Classified folders by artifact presence only: 21 with at least one QA/review-named file, 18 README-only, and 4 with neither.
 - Explicitly documented that containers, aliases and supporting stores are not equivalent to canonical datasets; artifact presence is not scientific completion.
 - No source data or existing folder content was modified.
+
+## 2026-12-17 — PINCHCO Case 24 independent source re-extraction and QA
+
+- Transcribed Tables 24.2–24.4 and Figure 24.5; created separate network-results and reduced-grid CSVs.
+- Added 23 source-result records, 15 reduced-grid band rows and 13 stream-duty reconciliation rows.
+- Verified all 13 process-stream duties using mCp × ΔT (maximum absolute residual 0.05 kW) and overall process/utility balance (−0.02 kW).
+- Reproduced Table 24.2 utility cost (2,123.4398), area/investment cost (1,161.9167) and total annual cost (3,285.3565 kUSD/y) within printed rounding.
+- Dedicated Case 24 GitHub Actions run 50046880287 completed SUCCESS.
+- Updated Case 24 README, dataset index, source/acquisition trackers, master dataset register and evidence register.
+- P1-12 source re-extraction closed. P7-02 full independent HEN synthesis remains open; no global-optimality or industrial validation claim.

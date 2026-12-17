@@ -720,3 +720,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - raw historian الجزایر دریافت نشده و اعتبارسنجی مستقل صنعتی انجام نشده است.
 
 - پوشش مستندات 43 پوشه سطح اول datasets در FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv ثبت شده است؛ این فقط ممیزی وجود فایل‌های مستندات است، نه تأیید علمی یا بستن همه بررسی‌ها.
+
+## جلسه کاری افزوده — 2026-12-17: PINCHCO Case 24 source re-extraction and benchmark QA
+
+- منبع اصلی 21 صفحه‌ای PINCHCO بازبینی شد؛ Tables 24.1–24.4 و Figure 24.5 بازاستخراج و به CSVهای مستقل تبدیل شدند.
+- 13 stream (11 hot/2 cold)، دو utility، 18 ردیف Table 24.3، 15 ردیف reduced-grid و 23 رکورد نتایج شبکه ثبت شدند.
+- بیشینه اختلاف (mCp\Delta T-Q) برابر 0.05 kW؛ aggregate process/utility balance برابر −0.02 kW.
+- utility cost = 2,123.4398، area/investment = 1,161.9167 و TAC = 3,285.3565 kUSD/y؛ با اعداد Table 24.2 در precision چاپی منطبق‌اند.
+- CI Case 24 با run 50046880287 با نتیجه SUCCESS اجرا شد.
+- P1-12 بسته شد؛ P7-02 عمداً باز ماند، زیرا بازسنتز مستقل match-level و اثبات global optimality انجام نشده است.
+- Case 24 به‌عنوان steady-state HEN benchmark ثبت شد؛ نه historian، نه fouling dataset و نه industrial validation.
