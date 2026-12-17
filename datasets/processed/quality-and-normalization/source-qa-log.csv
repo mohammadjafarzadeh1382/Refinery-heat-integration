@@ -84,17 +84,17 @@ refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 
 refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,profiled,6 nonempty rows; 3 columns; numeric cells=18
 refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,profiled,6 nonempty rows; 4 columns; numeric cells=24
 refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,profiled,223 rows
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,profiled,19010 rows; 266 columns; sample cells retained=5056660
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,,member_read_error,name 'numeric' is not defined
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125_ExamplePlot.png,,non_tabular_member,731186 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/Experiment_description_CoBra20241125.pdf,,non_tabular_member,736544 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/protocol_CoBra20241125.pdf,,non_tabular_member,366330 bytes; preserved in source ZIP
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,profiled,24616 rows; 267 columns; sample cells retained=6572472
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,,member_read_error,name 'numeric' is not defined
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217_ExamplePlot.png,,non_tabular_member,720971 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/Experiment_description_CoBra20250217.pdf,,non_tabular_member,903481 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/Protocol_CoBra20250217.pdf,,non_tabular_member,2535369 bytes; preserved in source ZIP
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,profiled,18368 rows; 267 columns; sample cells retained=4904256
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,,member_read_error,name 'numeric' is not defined
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218_ExamplePlot.png,,non_tabular_member,719233 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/Experiment_description_CoBra20250218.pdf,,non_tabular_member,673850 bytes; preserved in source ZIP
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/PID_CoBra20241015.pdf,,non_tabular_member,713968 bytes; preserved in source ZIP
