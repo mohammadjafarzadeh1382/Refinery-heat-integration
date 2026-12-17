@@ -1,0 +1,170 @@
+{
+  "classification": "synthetic",
+  "source_revision": "a57667616d96ded1ea754097b08ae5c0871013b8",
+  "license": "CC-BY-NC-4.0",
+  "total_rows": 210820,
+  "raw_csv_bytes": 14750463,
+  "row_counts": {
+    "refinery_units.csv": 360,
+    "distillation_columns.csv": 25500,
+    "cracking_operations.csv": 18400,
+    "process_control_loops.csv": 108000,
+    "heat_exchanger_network.csv": 43200,
+    "refinery_alarm_events.csv": 5000,
+    "blending_operations.csv": 10000,
+    "refinery_labels.csv": 360
+  },
+  "refinery_count": 30,
+  "unit_count": 360,
+  "unit_type_counts": {
+    "Reformer": 56,
+    "CDU": 45,
+    "VDU": 57,
+    "Coker": 51,
+    "Hydrotreater": 59,
+    "FCC": 42,
+    "Hydrocracker": 50
+  },
+  "operating_status_counts": {
+    "ONLINE": 275,
+    "MAINTENANCE": 85
+  },
+  "distillation_unit_type_counts": {
+    "CDU": 11250,
+    "VDU": 14250
+  },
+  "cracking_unit_type_counts": {
+    "FCC": 8400,
+    "Hydrocracker": 10000
+  },
+  "alarm_type_counts": {
+    "High Pressure": 832,
+    "High Temperature": 812,
+    "Compressor Surge": 902,
+    "Sensor Fault": 837,
+    "Low Flow": 785,
+    "Pump Failure": 832
+  },
+  "alarm_priority_counts": {
+    "LOW": 1683,
+    "MEDIUM": 1626,
+    "HIGH": 1691
+  },
+  "numeric_profiles": {
+    "throughput_bpd": {
+      "n": 360,
+      "min": 143968.32,
+      "max": 321318.29,
+      "mean": 225041.337,
+      "median": 225832.2,
+      "stdev": 23747.530433
+    },
+    "distillation_temperature_f": {
+      "n": 25500,
+      "min": 496.32,
+      "max": 815.92,
+      "mean": 649.99755,
+      "median": 649.975,
+      "stdev": 39.949802
+    },
+    "distillation_pressure_psi": {
+      "n": 25500,
+      "min": 12.67,
+      "max": 57.4,
+      "mean": 34.975087,
+      "median": 34.925,
+      "stdev": 5.005215
+    },
+    "cracking_conversion_pct": {
+      "n": 18400,
+      "min": 50.89,
+      "max": 102.17,
+      "mean": 74.045372,
+      "median": 74.04,
+      "stdev": 6.058558
+    },
+    "control_tracking_error": {
+      "n": 108000,
+      "min": -8.827,
+      "max": 8.507,
+      "mean": 0.002127,
+      "median": -0.001,
+      "stdev": 1.999762
+    },
+    "hx_delta_t_f": {
+      "n": 43200,
+      "min": 25.0,
+      "max": 120.0,
+      "mean": 72.536405,
+      "median": 72.46,
+      "stdev": 27.414912
+    },
+    "hx_fouling_factor": {
+      "n": 43200,
+      "min": 0.001,
+      "max": 0.04,
+      "mean": 0.020514,
+      "median": 0.0205,
+      "stdev": 0.011292
+    },
+    "hx_heat_duty_mmbtu_hr": {
+      "n": 43200,
+      "min": 5.0,
+      "max": 75.0,
+      "mean": 39.826081,
+      "median": 39.775,
+      "stdev": 20.146684
+    },
+    "blend_octane_rating": {
+      "n": 10000,
+      "min": 82.0,
+      "max": 98.0,
+      "mean": 90.020881,
+      "median": 90.02,
+      "stdev": 4.60757
+    },
+    "blend_sulfur_content_ppm": {
+      "n": 10000,
+      "min": 5.04,
+      "max": 499.93,
+      "mean": 249.316444,
+      "median": 247.65,
+      "stdev": 143.730178
+    }
+  },
+  "diagnostic_correlations_not_validation": {
+    "distillation_tray_number_vs_temperature": 0.005449,
+    "hx_fouling_factor_vs_heat_duty": -0.005822,
+    "unit_label_optimization_score_vs_throughput": -0.012546
+  },
+  "unit_label_anomaly_rate": 0.041667,
+  "timestamp_ranges": {
+    "distillation_columns.csv": {
+      "min": "2026-05-22 09:51:08.535836",
+      "max": "2026-05-22 14:00:09.000907"
+    },
+    "cracking_operations.csv": {
+      "min": "2026-05-22 10:41:09.037831",
+      "max": "2026-05-22 14:00:09.364463"
+    },
+    "process_control_loops.csv": {
+      "min": "2026-05-22 13:10:19.390094",
+      "max": "2026-05-22 14:00:10.949303"
+    },
+    "refinery_alarm_events.csv": {
+      "min": "2026-05-19 02:41:13.154559",
+      "max": "2026-05-22 14:00:11.660081"
+    }
+  },
+  "structural_checks": {
+    "all_schemas_and_rows_match_manifest": true,
+    "30_refineries_12_units_each": true,
+    "detail_keys_resolve_to_unit_master": true,
+    "300_control_rows_per_unit": true,
+    "120_hx_rows_per_unit": true,
+    "all_hx_inlet_above_outlet": true,
+    "one_label_per_unit": true,
+    "blending_has_no_refinery_linkage": true
+  },
+  "disposition": "SYNTHETIC SOFTWARE TEST FIXTURE ONLY; EXCLUDE FROM MEASURED REFINERY DATA AND INDUSTRIAL VALIDATION"
+}
