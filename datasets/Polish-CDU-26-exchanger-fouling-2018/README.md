@@ -50,3 +50,21 @@ Use as industrial fouling evidence for asset-level lineage, method review, quali
 - Related network anchor (2011): https://repo.pw.edu.pl/info/article/WUT291647/
 - Related 2021 study: https://doi.org/10.1016/j.applthermaleng.2020.116103
 - Related 2023 study: https://doi.org/10.1016/j.rser.2022.113072
+
+
+## Cross-publication lineage verification (2026-12-17)
+
+The 2018 article does not publish the complete 26-exchanger network table, but its case can be linked to the established Polish CDU network family with high confidence:
+
+1. **2011 network anchor:** Markowski and Trafczynski, *Diagnozowanie wpływu osadów na strumień regenerowanego ciepła w sieci wymienników* (2011), Warsaw University of Technology repository, describes a CDU processing 220 kg/s of crude, a heat-recovery network of 26 shell-and-tube floating-head exchangers, and a flowsheet containing tags E-25, E-05 and E-09. Repository record: https://repo.pw.edu.pl/info/article/WUT291647/; PDF: https://repo.pw.edu.pl/docstore/download/WUT291646/PDT2011_Markowski_Trafczynski.pdf.
+2. **2018 selected-exchanger evidence:** Trafczynski et al. (2018), DOI 10.3303/CET1870321, independently states 220 kg/s REBCO CDU service, identifies E25/E09/E05 as selected pre-desalter exchangers, and reports two separated operating windows with an intervening cleaning period.
+3. **2021 three-year network study:** Trafczynski et al. (2021), DOI 10.1016/j.applthermaleng.2020.116103, describes a real-life 26-exchanger CDU network processing 220 kg/s and three years of historical operating measurements.
+4. **2023 cleaning-optimization study:** Trafczynski et al. (2023), DOI 10.1016/j.rser.2022.113072, uses the same stated 26-unit, 220 kg/s network family and three-year operating-record basis for cleaning-schedule optimization.
+
+**Lineage decision:** count these publications as related evidence for one Polish CDU / 26-exchanger network family, not as four independent refinery datasets. The 2018 article contributes a five-year *calendar span across two production campaigns* for three selected exchangers; it is not a continuous five-year panel. The 2021/2023 publications describe a separate three-year continuous measurement window for the 26-unit network. The exact overlap of source timestamps, rows, tags, and campaign dates between the 2018 and later three-year dataset has not been demonstrated from publicly available row-level data. Keep the records in separate evidence layers and do not concatenate them.
+
+## Methodological boundary
+
+The paper's reported fouling resistance is inferred from calculated dirty and clean overall heat-transfer coefficients, not measured by a dedicated sensor. Its workflow explicitly requires raw mass flow, inlet/outlet temperatures, stream composition/properties, exchanger geometry, gross-error filtering, time averaging and data reconciliation before calculating heat-transfer coefficients. The current repository extract contains only 11 attributed evidence statements/figure approximations, not those underlying inputs. It therefore cannot support an independent recalculation of Q, U, Rf, or a full energy balance.
+
+The 2011 source also reports simplifying assumptions in its exchanger model (including negligible pressure drop and heat loss, no phase change, and temperature-dependent properties); these assumptions must not be silently imported into a future model without checking their suitability for the target case.
