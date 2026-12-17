@@ -1195,3 +1195,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 - Workflowهای Preem/US و Master Register اجرا شدند اما jobها با runner_id=0، runner_name خالی و steps خالی خاتمه یافتند.
 - Runها: 50118280805 (Preem/US evidence QA) و 50118280709 (master register). این‌ها تخصیص‌نیافتن Runner هستند؛ هیچ validator step اجرا نشده و CI موفق اعلام نمی‌شود.
+
+## Algiers and Brazil cross-case fouling audit — 2026-12-17
+
+- New report: `literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
+- Rechecked the primary publisher records for Algiers Eng 2025, Algiers SAGE 2025, Brazil Apio 2023 and Brazil Soares 2025.
+- New internal SAGE discrepancy: Table 2 MFC range 23.50–46.09 kg/s versus Table 3 narrative 23.50–92.72 kg/s; Table 2 MFH 38.98–80.10 kg/s versus Table 3 narrative 23.22–91.42 kg/s. No correction applied.
+- SAGE process narrative mentions E102 CBA downstream, but the experimental dataset is identified as E101 CBA. This is now an open measurement-boundary clarification, not evidence that E102 records are included.
+- Eng 2025 and SAGE 2025 both identify E101 CBA and 2019-03-14 to 2019-12-17 (290 days); treat as one likely overlapping campaign until raw-row crosswalk.
+- Brazil Apio 2023 and Soares 2025 are maintained as separate evidence families. Public sources do not establish same refinery, tags or row overlap. Apio is a constrained-EKF/smoothing case with undisclosed plant boundary; Soares reports 25 exchangers and 57,225 records but raw CSV is not acquired.
+- Updated Algiers source-lineage review and README, Brazil QA reports, industrial-fouling README and master register. No raw data were acquired, no records were generated, and no model was rerun.
