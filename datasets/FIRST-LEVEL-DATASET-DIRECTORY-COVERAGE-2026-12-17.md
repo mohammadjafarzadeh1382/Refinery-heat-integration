@@ -140,3 +140,8 @@ README navigation was also added for the industrial-case-studies, processed, rec
 **SCIENTIFIC DATA VALIDATION AND RAW-DATA ACQUISITION: NOT COMPLETE.**
 
 The audit does not claim independent industrial validation, raw historian acquisition, author confirmation or a fresh binary-level hash run.
+
+
+## CI check for final audit tree — 2026-12-17
+
+The push-triggered master-register workflow run `50134520351` concluded `failure`. Its only job returned `steps=[]` / `steps=null`; the validator did not execute. This is an unverified runner/workflow execution failure, not a demonstrated CSV assertion failure and not a PASS. The final audit claims are based on the recursive Git tree, file read-backs, CSV structure and the source-specific QA evidence described above. No fresh Actions validation is claimed.
