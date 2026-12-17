@@ -13,7 +13,7 @@ python -m compileall -q pta.py tests scripts
 python scripts/run_pta_reference_cases.py
 \`\`\`
 
-The case runner verifies the Git blob SHA-1 of each source CSV before calculating. It writes a combined JSON batch containing six runs (one Shiraz baseline and five Zawia ΔTmin sensitivity runs), a summary CSV and a SHA-256/Git-blob provenance manifest under \`results/pta/\`.
+The case runner verifies the Git blob SHA-1 of each source CSV before calculating. It writes a combined JSON batch containing seven runs (one Shiraz baseline, five Zawia reformer ΔTmin sensitivity runs, and one Zawiya CDU case at ΔTmin=20 °C), a summary CSV and a SHA-256/Git-blob provenance manifest under \`results/pta/\`.
 
 ## Run an individual case
 
