@@ -1,0 +1,3 @@
+indicator,unit,current_HEN_source_text,project_HEN_source_text,saving_source_text,percent_saving_source_text,possible_scale_interpretation,qa_note
+Hot utilities capacity,kW,"177,780","40,811","136,969","77","17778.0;4081.1;13696.9","Printed magnitudes are 10x the hot-utility loads implied by annual cost rows at the stated 200 USD per kW-year; preserve source values and do not silently correct"
+Annual energy cost use,USD,"3,555,660","816,220","2,739,380","77","","Current minus project equals 2739440 USD, which differs from the printed saving 2739380 USD by 60 USD"
