@@ -11,9 +11,11 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - C10 has an unresolved ~13.044% sensible-heat balance discrepancy; do not treat it as validated.
 
 ### PINCHCO Case 24 – Crude fractionation
-- Source PDF: https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf
-- 11 hot and 2 cold streams; source table and utilities archived.
+- Source: Declercq / PINCHCO, *Benchmark solutions for a crude fractionation unit*, 21-page PDF: https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf
 - Repository: `datasets/PINCHCO-Case-24-Crude-Fractionation/`.
+- Extraction covers Table 24.1 (13 process streams, 2 utilities), Tables 24.2–24.4 and Figure 24.5; reduced-grid bands and source-result records are separate CSVs.
+- QA: maximum stream-duty residual 0.05 kW; aggregate process/utility balance −0.02 kW; Table 24.2 utility/area/TAC checks reproduce within printed rounding; CI 50046880287 SUCCESS.
+- This is a steady-state HEN benchmark, not raw refinery Historian/fouling data. Full independent network synthesis remains open (P7-02). Source PDF is linked, not mirrored; reuse rights for its numerical transcription require verification.
 
 ### Zawia refinery – catalytic naphtha reforming (2026)
 - Eltnay et al. (2026), “Heat Exchanger Network Retrofit for Energy Savings in a Catalytic Reforming Naphtha Unit at Zawia Oil Refinery Using Pinch Technology,” *Journal of Technology Research*, 4, 24–33. DOI: https://doi.org/10.26629/jtr.2026.03.

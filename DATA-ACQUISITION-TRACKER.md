@@ -207,3 +207,12 @@ The three additions above do not close the outstanding raw-data requests. Preem 
 - Component 1 schema: 209 tables / 1,010 fields, no row values exported. Component 3 remains a partial PDF-derived transcription; the original workbook is not mirrored. Component 4 companion summary spreadsheets are not mirrored.
 - CI: EPA archive/member audit [49962011794](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49962011794) success; Component 2 schema [49961782408](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961782408) success; latest keyword-screen regeneration CI is [see current workflow runs].
 - Disposition: public multi-refinery facility/emissions context and selected feed chemistry only; not a complete stream-level HEN, exchanger inventory or refinery Historian dataset. CBI is excluded. No row-level database data exported.
+
+
+## PINCHCO Case 24 — source extraction and data boundary (17 December 2026)
+
+- Source PDF is publicly reachable from PINCHCO at https://www.pinchco.com/images/site/case24-benchmarksolutionsforacrudefractionationunit.pdf; the 21-page source itself is linked, not committed as a binary.
+- Table 24.1 process stream/utility rows and Tables 24.2–24.4 plus Figure 24.5 numeric results have been transcribed into the repository. The source QA report and dedicated CI are under `datasets/PINCHCO-Case-24-Crude-Fractionation/validation/`.
+- This case is a steady-state published HEN benchmark; it is not a historian time series and contains no fouling/cleaning observation series.
+- Source-transcription arithmetic and aggregate energy/cost checks pass. The independent HEN synthesis and match-level reproduction remain open under P7-02.
+- Explicit reuse licence for the source PDF/transcribed numerical tables was not established in this audit. Preserve citation; do not infer open redistribution rights from public URL availability.
