@@ -253,3 +253,8 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 - [Suez scenario recalculation](Suez-refinery-ADU-2023/validation/scenario-recalculation.csv): transparent arithmetic for hot/cold utility savings.
 - [Swedish refinery 2020 QA report](Swedish-refinery-2020/QA-REPORT.md): verifies aggregate heat accounting and documents the Preem source-family relationship without claiming row-level overlap.
 - [Swedish aggregate reconciliation](Swedish-refinery-2020/validation/aggregate-reconciliation.csv): machine-readable checks of the reported totals. The 212-row stream table remains unavailable.
+
+## INA/MOL Rijeka 2025 — expanded method QA
+
+- [Detailed methodology review](INA-MOL-Rijeka-2025/METHODOLOGY-REVIEW-2026-12-17.md) records the model split, clean-baseline assumption, derived-Rf dependency, missing hydraulic channel and feedstock-alignment limitations.
+- [Published metric reconciliation](INA-MOL-Rijeka-2025/model-metric-reconciliation.csv) flags internal differences between the article's frequency tables and narrative claims. These are source-level checks; raw historian and independent validation remain unavailable.
