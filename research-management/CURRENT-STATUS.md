@@ -1312,3 +1312,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - موانع اصلی باقی‌مانده: raw historian، فایل‌های EPA، جدول کامل 212 جریان Swedish، workbook کامل Preem، داده Rijeka و REF-X و Soares، مجوزهای حقوقی، اختلاف‌های source-level و اجرای واقعی CI روی runner فعال.
 - سه run اخیر Brazil/Petrobras/master به علت `runner_id=0` و `steps=[]` اجرا نشده‌اند؛ PASS یا شکست validator اعلام نمی‌شود.
 - هیچ raw data، پاسخ نویسنده، مجوز جدید، بازبینی مستقل یا اعتبارسنجی بین پالایشگاه‌ها در این مرحله ادعا نمی‌شود.
+
+
+### پیگیری CI پس از اصلاح رجیسترها — 2026-12-17
+
+- run رجیستر مرکزی: `50132554247`؛ run رجیستر fouling: `50132544242`؛ هر دو conclusion=failure.
+- jobها `steps=null` برگرداندند و دریافت log با `BlobNotFound` ناموفق بود؛ بنابراین اجرای validator قابل اثبات نیست. این رخداد شکست assertion داده‌ها محسوب نمی‌شود و PASS هم نیست.
+- کنترل ساختاری مستقل متن CSV: رجیستر مرکزی 47 رکورد با 20 ستون؛ رجیستر fouling 9 رکورد با 10 ستون. این کنترل جایگزین اجرای CI نیست.
