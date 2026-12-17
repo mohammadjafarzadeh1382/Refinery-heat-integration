@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر ایجاد شده و رکورد HEN-BENCH-10SP1 ثبت شده؛ پوشش کل مخزن هنوز ناقص است.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 7 مجموعه بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -295,3 +295,25 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] CRUDE-6H1C-D20 اجرای CI موفق: run 49879451515، tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd، artifact 17037643252.
 
 **Gate: CLOSED FOR LITERATURE CASE REPRODUCTION / HRAT AND PATH-COMBINATION REGRESSION ONLY.** This does not mark the dataset as an independent refinery or raw Historian validation source.
+
+
+## رکورد ممیزی دیتاست هفتم — EPA-2011-Refinery-ICR — 2026-12-17
+
+- [x] EPA-ICR-D01 شناسایی منبع رسمی EPA، ساختار چهار Component و مرز public non-CBI در برابر CBI.
+- [x] EPA-ICR-D02 تطبیق 15 باینری عمومی آرشیوشده با manifest، byte size و SHA-256؛ اجرای archive CI با موفقیت.
+- [x] EPA-ICR-D03 تطبیق docket crosswalk شامل اسناد 0074، 0076 و 0078–0086 و ثبت فایل‌های همراه دریافت‌نشده.
+- [x] EPA-ICR-D04 ثبت و QA رونویسی موجود Component 3: 9 ردیف منتخب از IV-1A/IV-1B و جدول‌های تجمیعی V-1/V-2/V-3؛ دامنه 9 ردیف به‌عنوان استخراج کامل 130 submission معرفی نشد.
+- [x] EPA-ICR-D05 ساخت ابزار read-only برای Component 1 ACCDB با Jackcess و Java 17؛ عدم export/sample/print کردن مقادیر رکوردی.
+- [x] EPA-ICR-D06 استخراج inventory شامل 209 جدول، 1,010 field definition، هشت نوع داده و صفر خطای جدول.
+- [x] EPA-ICR-D07 تطبیق SHA-256 پایگاه Component 1 با acquisition manifest؛ ساخت table/field inventory و summary.
+- [x] EPA-ICR-D08 مرور علمی نام فیلدهای throughput، heater, boiler/steam, cooling water و fuel consumption؛ تفکیک زمینه فرایندی از داده stream/HEN.
+- [x] EPA-ICR-D09 ثبت محدودیت عدم مشاهده جداول روشن exchanger/hot-cold stream/HEN/time-series در schema؛ عدم ادعای historian یا fouling validation.
+- [x] EPA-ICR-D10 ایجاد scientific suitability review و به‌روزرسانی QA report، component register و README.
+- [x] EPA-ICR-D11 اجرای CI اختصاصی schema: run 49959125872 SUCCESS؛ archive validator rerun: 49959101862 SUCCESS؛ خروجی metadata در مخزن commit شد.
+- [x] EPA-ICR-D12 افزودن EPA ICR به master dataset register و changelog/current status.
+- [ ] EPA-ICR-D13 دریافت فایل کامل Component 3 Excel و انجام استخراج/QA همه داده‌های عمومی مجاز؛ در حال حاضر فقط 9 نمونه facility-level transcribed است.
+- [ ] EPA-ICR-D14 دریافت و بررسی صفحه‌گسترده‌های همراه Component 4 و تعیین وضعیت دو ACCDB بزرگ Component 2.
+- [ ] EPA-ICR-D15 غربالگری جداگانه اسناد facility submissions 0064–0069 از نظر non-CBI و حقوق استفاده؛ هیچ CBI نباید دریافت یا بازسازی شود.
+- [ ] EPA-ICR-D16 بررسی کامل data dictionary، واحدها، دوره گزارش‌دهی و missingness فیلدهای Component 1؛ هنوز هیچ مقدار رکوردی تحلیل نشده است.
+
+**Gate:** CLOSED FOR PUBLIC FACILITY / UNIT / ENERGY-CONTEXT AND SCHEMA REVIEW; OPEN FOR EXPANDED SOURCE ACQUISITION. NOT A STREAM-LEVEL HEN DATASET; NOT RAW HISTORIAN; NOT INDEPENDENT INDUSTRIAL VALIDATION.
