@@ -8,7 +8,7 @@
 - Successful downloads recorded in manifest: 22.
 - Failed attempts: 3.
 - Sum of manifest byte counts for successful downloads: 163,089,034 bytes.
-- The directory tree contains 22 binary objects plus README.md and ACQUISITION-MANIFEST.csv.
+- The directory tree contains 22 binary objects plus README.md, ACQUISITION-MANIFEST.csv and this QA report.
 - The successful paths comprise 15 EPA binaries, six refinery publication PDFs and one TUM laboratory archive.
 - Failed attempts remain failed and are not represented as acquired. Large Component 2 ACCDB files and author-only historian datasets remain outside this archive.
 
