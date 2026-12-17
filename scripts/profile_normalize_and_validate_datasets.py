@@ -211,7 +211,7 @@ def main():
       status="not_testable"
       interpretation="Excluded from constant-Cp sensible-heat check by source-specific phase/enthalpy provenance; source values retained."
      else:
-      if cp_basis=="source_simulation_segment_Cp" and err>1:
+      if cp_basis=="source_simulation_segment_cp" and err>1:
        status="review"
        interpretation="Simulation-derived condensing-stream segment; retain as a source-specific review flag, not a measured-data failure."
       else:
