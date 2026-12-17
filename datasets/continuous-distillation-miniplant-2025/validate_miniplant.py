@@ -17,6 +17,7 @@ import sys
 import statistics
 import zipfile
 from datetime import datetime
+import yaml
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
@@ -119,8 +120,11 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     timestamp_candidates = [h for h in headers if re.search(r"time|timestamp|zeit|clock", h, re.I)]
     time_column = "Time" if "Time" in headers else (timestamp_candidates[0] if timestamp_candidates else None)
     time_points = []
+    timestamp_parse_failures = []
+    timestamp_formats = Counter()
     label_counts = {}
     label_allowed = {}
+    label_invalid_details = []
     for h in headers:
         if "label" not in h.lower():
             continue
@@ -148,11 +152,29 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
                     pass
             if h in label_counts and value != "":
                 label_counts[h][value] += 1
+                allowed = label_allowed[h]
+                if allowed is not None and value not in allowed:
+                    label_invalid_details.append({
+                        "path": info.filename,
+                        "row_number": row_number,
+                        "label_column": h,
+                        "invalid_value": value,
+                        "timestamp_source": (row.get(time_column) or "").strip() if time_column else "",
+                        "allowed_values": "|".join(sorted(allowed)),
+                    })
             values.append(value)
         if time_column:
-            t = time_to_seconds((row.get(time_column) or "").strip())
+            raw_time = (row.get(time_column) or "").strip()
+            t, fmt, has_date = time_to_seconds(raw_time)
             if t is not None:
-                time_points.append((row_number, t, (row.get(time_column) or "").strip()))
+                timestamp_formats[fmt] += 1
+                time_points.append((row_number, t, raw_time, has_date))
+            elif raw_time and len(timestamp_parse_failures) < 100:
+                timestamp_parse_failures.append({
+                    "path": info.filename,
+                    "row_number": row_number,
+                    "time_source": raw_time,
+                })
         row_digest = hashlib.sha256("\x1f".join(values).encode("utf-8")).hexdigest()
         if row_digest in duplicate_hashes:
             duplicate_rows += 1
@@ -169,21 +191,25 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     time_deltas = []
     out_of_order = 0
     if time_points:
-        for (_, prev, _), (_, current, _) in zip(time_points, time_points[1:]):
+        for (_, prev, _, prev_has_date), (_, current, _, current_has_date) in zip(time_points, time_points[1:]):
             delta = current - prev
-            if delta < -12 * 3600:
+            if not (prev_has_date or current_has_date) and delta < -12 * 3600:
                 delta += 24 * 3600
             elif delta < 0:
                 out_of_order += 1
             time_deltas.append(delta)
-    timestamp_duplicates = len(time_points) - len({(x[1] % 86400) for x in time_points}) if time_points else 0
+    timestamp_keys = [x[1] if x[3] else (x[1] % 86400) for x in time_points]
+    timestamp_duplicates = len(time_points) - len(set(timestamp_keys)) if time_points else 0
     time_profile = {
         "path": info.filename,
         "time_column": time_column or "",
+        "timestamp_formats_json": json.dumps(dict(timestamp_formats), ensure_ascii=False),
+        "timestamp_parse_failure_count": len(timestamp_parse_failures),
+        "timestamp_parse_failure_samples_json": json.dumps(timestamp_parse_failures[:10], ensure_ascii=False),
         "parsed_timestamp_count": len(time_points),
         "first_time_source": time_points[0][2] if time_points else "",
         "last_time_source": time_points[-1][2] if time_points else "",
-        "unique_time_count": len({(x[1] % 86400) for x in time_points}) if time_points else 0,
+        "unique_time_count": len(set(timestamp_keys)) if time_points else 0,
         "duplicate_timestamp_count": timestamp_duplicates,
         "interval_count": len(time_deltas),
         "interval_min_seconds": min(time_deltas) if time_deltas else "",
@@ -239,7 +265,7 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             "numeric_min": min(nums) if nums else "",
             "numeric_max": max(nums) if nums else "",
         })
-    return profile, col_profiles, time_profile, label_profiles, duplicate_details
+    return profile, col_profiles, time_profile, label_profiles, duplicate_details, label_invalid_details
 
 
 def validate_metadata() -> dict:
@@ -294,8 +320,10 @@ def validate_archive() -> bool:
     column_profiles = []
     time_profiles = []
     label_profiles = []
+    label_invalid_details = []
     duplicate_details = []
     yaml_inventory = []
+    yaml_structure_profiles = []
     with zipfile.ZipFile(archive_path) as archive:
         bad_member = archive.testzip()
         require(bad_member is None, f"ZIP CRC failure in member: {bad_member}")
@@ -316,21 +344,41 @@ def validate_archive() -> bool:
             if info.is_dir():
                 continue
             if info.filename.lower().endswith(".csv"):
-                profile, columns, time_profile, label_rows, duplicate_rows_detail = inspect_csv_member(archive, info)
+                profile, columns, time_profile, label_rows, duplicate_rows_detail, label_invalid = inspect_csv_member(archive, info)
                 csv_profiles.append(profile)
                 column_profiles.extend(columns)
                 time_profiles.append(time_profile)
                 label_profiles.extend(label_rows)
                 duplicate_details.extend(duplicate_rows_detail)
+                label_invalid_details.extend(label_invalid)
             elif info.filename.lower().endswith((".yaml", ".yml")):
                 raw = archive.read(info.filename)
-                yaml_inventory.append({
+                yaml_record = {
                     "path": info.filename,
                     "compressed_bytes": info.compress_size,
                     "uncompressed_bytes": info.file_size,
                     "sha256": sha256_bytes(raw),
                     "utf8_decode_ok": _utf8_ok(raw),
-                })
+                }
+                try:
+                    parsed_docs = list(yaml.safe_load_all(raw.decode("utf-8-sig")))
+                    yaml_record["yaml_parse_status"] = "PASS"
+                    yaml_record["document_count"] = len(parsed_docs)
+                    yaml_record["top_level_document_types_json"] = json.dumps([type(x).__name__ for x in parsed_docs])
+                    for doc_index, doc in enumerate(parsed_docs):
+                        keys, leaves, nodes = yaml_structure(doc)
+                        yaml_structure_profiles.append({
+                            "path": info.filename,
+                            "document_index": doc_index,
+                            "top_level_keys_json": json.dumps(keys, ensure_ascii=False),
+                            "leaf_count": leaves,
+                            "node_count": nodes,
+                            "top_level_type": type(doc).__name__,
+                        })
+                except Exception as exc:
+                    yaml_record["yaml_parse_status"] = "FAIL"
+                    yaml_record["yaml_parse_error"] = str(exc)
+                yaml_inventory.append(yaml_record)
 
     def write_csv_file(name: str, data: list[dict]) -> None:
         if not data:
@@ -345,8 +393,10 @@ def validate_archive() -> bool:
     write_csv_file("csv-column-profile.csv", column_profiles)
     write_csv_file("time-grid-profile.csv", time_profiles)
     write_csv_file("label-domain-profile.csv", label_profiles)
+    write_csv_file("label-invalid-values.csv", label_invalid_details)
     write_csv_file("duplicate-row-audit.csv", duplicate_details)
     write_csv_file("yaml-file-inventory.csv", yaml_inventory)
+    write_csv_file("yaml-structure-profile.csv", yaml_structure_profiles)
 
     summary = {
         "archive_path_in_repository": str(archive_path.relative_to(REPO_ROOT)),
@@ -359,11 +409,14 @@ def validate_archive() -> bool:
         "member_count": len(member_inventory),
         "csv_file_count": len(csv_profiles),
         "yaml_file_count": len(yaml_inventory),
+        "yaml_parse_failures": sum(1 for x in yaml_inventory if x.get("yaml_parse_status") != "PASS"),
+        "yaml_document_count": sum(x.get("document_count", 0) for x in yaml_inventory),
         "total_csv_rows": sum(x["row_count"] for x in csv_profiles),
         "total_csv_columns": sum(x["column_count"] for x in csv_profiles),
         "duplicate_rows_screened": sum(x["duplicate_row_count_exact"] for x in csv_profiles),
         "malformed_csv_rows_screened": sum(x["malformed_rows_extra_columns"] for x in csv_profiles),
         "timestamped_csv_count": sum(1 for x in time_profiles if x["time_column"]),
+        "timestamp_parse_failures": sum(x["timestamp_parse_failure_count"] for x in time_profiles),
         "time_interval_count": sum(x["interval_count"] for x in time_profiles),
         "intervals_exact_30_seconds": sum(x["interval_exact_30s_count"] for x in time_profiles),
         "intervals_exact_20_seconds": sum(x["interval_exact_20s_count"] for x in time_profiles),
@@ -372,6 +425,7 @@ def validate_archive() -> bool:
         "out_of_order_time_transitions": sum(x["out_of_order_transitions"] for x in time_profiles),
         "label_columns_screened": len(label_profiles),
         "invalid_label_values": sum(x["invalid_value_count"] for x in label_profiles),
+        "invalid_label_value_rows": len(label_invalid_details),
         "archive_committed_in_repository": True,
         "row_level_scientific_validation_status": "initial structural profile only; time-grid, experiment, anomaly-window and material-balance reconciliation still require a deeper pass",
     }
@@ -382,7 +436,9 @@ def validate_archive() -> bool:
     print(f"PASS: SHA-256: {actual_sha256}")
     print(f"PASS: CSV rows: {summary['total_csv_rows']}; exact duplicate rows: {summary['duplicate_rows_screened']}; malformed rows: {summary['malformed_csv_rows_screened']}")
     print(f"TIME_GRID: timed CSVs={summary['timestamped_csv_count']}; intervals={summary['time_interval_count']}; 30s={summary['intervals_exact_30_seconds']}; 20s={summary['intervals_exact_20_seconds']}; other={summary['intervals_other_or_irregular']}; duplicate timestamps={summary['duplicate_timestamps']}; out-of-order={summary['out_of_order_time_transitions']}")
-    print(f"LABELS: columns={summary['label_columns_screened']}; invalid values={summary['invalid_label_values']}")
+    print(f"LABELS: columns={summary['label_columns_screened']}; invalid values={summary['invalid_label_values']}; invalid rows={summary['invalid_label_value_rows']}")
+    print(f"YAML: files={summary['yaml_file_count']}; documents={summary['yaml_document_count']}; parse failures={summary['yaml_parse_failures']}")
+    print(f"TIME_PARSE: timestamp parse failures={summary['timestamp_parse_failures']}")
     for info in member_inventory:
         print(f"ARCHIVE_MEMBER: {info['uncompressed_bytes']}\t{info['path']}")
     return True
