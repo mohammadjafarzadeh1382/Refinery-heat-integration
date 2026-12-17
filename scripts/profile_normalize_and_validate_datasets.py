@@ -116,12 +116,24 @@ def parse_csv_bytes(data,label,name,inv,cols,obs,qa,sample_limit=None):
   delimiter=max(counts,key=counts.get)
   dialect=csv.excel(); dialect.delimiter=delimiter
  rd=csv.DictReader(io.StringIO(text),dialect=dialect); fields=rd.fieldnames or []
- n=0; sampled=0
+ for k in fields:
+  cols.append({"dataset_class":label,"source_file":name,"sheet":"CSV","column_name":k,
+   "variable_class":classify(k),"unit_from_header":unit_hint(k)})
+ n=0; sampled=0; numeric=0; nonempty=0; missing=0
  for i,row in enumerate(rd,start=2):
-  if not any(v is not None and str(v).strip() for v in row.values()): continue
+  if not any(v is not None and str(v).strip() for v in row.values()):continue
   n+=1
-  for k,v in row.items():
-   if v is None or str(v).strip()=="": continue
+  for k in fields:
+   v=row.get(k)
+   if v is None or str(v).strip()=="":
+    missing+=1
+    continue
+   nonempty+=1
+   try:
+    float(str(v).strip().replace(",","."))
+    numeric+=1
+   except (ValueError,TypeError):
+    pass
    if sample_limit is None or sampled < sample_limit:
     obs.append({"dataset_class":label,"source_file":name,"sheet":"CSV","source_row":i,
      "source_column":k,"variable_class":classify(k),"unit_from_header":unit_hint(k),
@@ -129,9 +141,11 @@ def parse_csv_bytes(data,label,name,inv,cols,obs,qa,sample_limit=None):
     sampled+=1
  inv.append({"dataset_class":label,"source_file":name,"sheet":"CSV","max_row_reported":n+1,
   "max_column_reported":len(fields),"header_row_detected":1,"data_rows_nonempty":n,
-  "columns_detected":len(fields),"numeric_cells":numeric,"nonempty_cells":nonempty,"missing_cells_in_nonempty_rows":missing,"read_status":"read"})
+  "columns_detected":len(fields),"numeric_cells":numeric,"nonempty_cells":nonempty,
+  "missing_cells_in_nonempty_rows":missing,"read_status":"read"})
  qa.append({"dataset_class":label,"file":name,"sheet":"CSV","status":"profiled",
   "details":"{} rows; {} columns; numeric cells={}; nonempty cells={}; missing cells={}; sample cells retained={}".format(n,len(fields),numeric,nonempty,missing,sampled)})
+
 def main():
  inv=[]; cols=[]; obs=[]; qa=[]
  for label,path in SOURCES:
