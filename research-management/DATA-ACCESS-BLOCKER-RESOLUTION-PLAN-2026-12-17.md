@@ -68,3 +68,28 @@ Missing items are recorded as missing; they are not imputed into provenance.
 ## 7. Release gate
 
 Until a qualifying raw cohort and written rights are obtained, manuscript claims must be limited to published-case-study synthesis, reproducible arithmetic/model benchmarking and clearly bounded methodological demonstrations. No claim of independent industrial validation, real-time historian validation, or broad refinery generalization is permitted.
+
+
+## 8. Additional public-source screening — 2026-12-17
+
+The following newly surfaced sources were screened for whether they remove the refinery fouling / HEN historian blocker:
+
+| Candidate | Publicly described content | Decision for this project |
+|---|---|---|
+| Industrial Production Time-Series Dataset from a Beverage Bottling Line, Zenodo 18146866 (2026) | Real IIoT production-line hourly/daily records, production, uptime and downtime | Not refinery, not heat-exchanger/fouling data, no process-stream thermal variables; may support generic time-series pipeline tests only |
+| Continuous distillation mini-plant, Scientific Data 13, 1369 (2026), DOI 10.1038/s41597-026-08308-7 | Open time series from an industry-like continuous distillation mini-plant with anomaly labels | Useful for process time-series/anomaly-method testing; not an operating refinery and not a fouling/HEN cohort; cannot close refinery validation |
+| Arab Potash centrifuge monitoring dataset, Scientific Data (2026), Zenodo 17885723 | One-year, one-minute DCS data from industrial centrifuge | Real industrial historian-style data but wrong asset/process; possible generic data-engineering benchmark only |
+| HSSED extractive-distillation dataset (2025) | 39-variable simulated time series across normal and fault scenarios | Simulation benchmark only; not field historian or refinery evidence |
+| Vegetable-oil refinery plate-HX fouling preprint surfaced on Sciety (2026) | Describes 30-second raw historian measurements and 5-minute averages from two exchangers | Potentially relevant lead, but the surfaced record is an experimental preprint index, not proof that raw files are openly downloadable or licensed; do not treat as acquired or independently validated |
+
+### Screening conclusion
+
+No newly screened source qualifies as an openly available raw crude-refinery heat-exchanger historian cohort with timestamps, tag dictionary, process properties and cleaning events. The distillation mini-plant and centrifuge sources can only support carefully labelled generic process-data method tests. The vegetable-oil refinery study should be investigated as a lead, but its raw data access and rights must be verified before use. This screen does not change any request status or the independent-validation gate.
+
+### Source links
+
+- https://zenodo.org/records/18146866
+- https://www.nature.com/articles/s41597-026-08308-7
+- https://www.nature.com/articles/s41597-026-07665-7
+- https://www.sciencedirect.com/science/article/pii/S0957582025011516
+- https://labs.sciety.org/articles/by?article_doi=10.31224/8107
