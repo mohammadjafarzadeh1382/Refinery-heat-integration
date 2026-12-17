@@ -18,14 +18,14 @@ The study evaluates four energy-efficiency improvement measures: distillation ef
 
 ## 2. Version lineage and repository policy
 
-The repository also contains Zenodo record 14059681, shown as v3 and published in November 2024, but its concept DOI is 10.5281/zenodo.11200978. Record 18142145 has a different concept DOI, 10.5281/zenodo.11200961, and is paired with the separate model-code record 18142127 under that same concept DOI. Therefore these are related deposits with similar titles/authors, not a single DOI version chain. Record 18142145 is the v11 data release reported in the Zenodo record listing and is associated with the final 2026 peer-reviewed paper.
+The repository also contains Zenodo record 14059681, version v3, published in November 2024. The acquisition API metadata confirms that both 14059681 and 18142145 share concept DOI 10.5281/zenodo.11200961. Record 18142145 is version v11, published in January 2026, and is the later data release associated with the final 2026 peer-reviewed paper. Preserve v3 and v11 separately for reproducibility. The separate model-code record 18142127 is also archived independently and its API metadata reports the same concept DOI.
 
-**Do not merge or overwrite either deposit.** Preserve the distinct records separately:
-- Record 14059681 (v3, concept DOI 10.5281/zenodo.11200978): `raw/14059681/` — 2024 related deposit.
-- Record 18142145 (v11, concept DOI 10.5281/zenodo.11200961): `raw/18142145/` — 2026 data release associated with the final article.
-- Record 18142127 (concept DOI 10.5281/zenodo.11200961): `raw/18142127/` — associated model-code archive.
+**Do not overwrite v3.** Preserve both versions under the same concept DOI:
+- v3: record 14059681, concept DOI 10.5281/zenodo.11200961, `raw/14059681/`.
+- v11: record 18142145, concept DOI 10.5281/zenodo.11200961, `raw/18142145/`.
+- Model-code record: 18142127, archived independently under `raw/18142127/`.
 
-A file-level comparison between 14059681 and 18142145 is still useful, but it must be described as a comparison of related deposits, not a version-to-version diff within one concept DOI.
+The v3/v11 comparison is a true version-lineage comparison within one concept DOI; retain exact version DOI, file checksums and version labels.
 
 ## 3. v11 files and intended content
 
