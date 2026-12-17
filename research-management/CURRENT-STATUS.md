@@ -255,7 +255,7 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 
 ### محدودیت و وضعیت کلی
 این Gate فقط برای بازتولید ادبیات و آزمون HRAT/path-combination بسته است. این مورد یک پالایشگاه مستقل جدید نیست؛ داده خام Historian، تاریخچه Fouling/Cleaning، فشارافت متغیر و تأیید اپراتور پالایشگاه در دسترس نیست. Phase 1 کل مخزن همچنان IN_PROGRESS است.
-- پوشه بعدی طبق ترتیب الفبایی فهرست واقعی datasets/ برای مرحله بعد: EU28-Industrial-Waste-Heat.
+- پوشه بعدی طبق ترتیب الفبایی فهرست واقعی datasets/ برای مرحله بعد: EU28-Industrial-Waste-Heat؛ بررسی شد و فقط alias برای canonical EU28-industrial-waste-heat-2020 بود.
 
 
 ## بسته‌شدن ممیزی دیتاست هفتم — EPA-2011-Refinery-ICR — 2026-12-17
@@ -289,3 +289,37 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 
 ### مرحله بعد
 طبق ترتیب الفبایی پوشه‌های واقعی، مورد بعدی `EU28-Industrial-Waste-Heat` است. این یک منبع زمینه‌ای انرژی صنعتی است و باید از داده‌های واقعی پالایشگاهی و stream-level HEN جدا طبقه‌بندی شود.
+
+
+## ممیزی دیتاست هشتم — EU28 Industrial Process and Waste Heat — 2026-12-17
+
+**Canonical folder:** `datasets/EU28-industrial-waste-heat-2020/`  
+**Alias:** `datasets/EU28-Industrial-Waste-Heat/` (فقط README / navigation؛ دیتاست دوم نیست).  
+**Disposition:** CLOSED FOR SECTOR-LEVEL WASTE-HEAT / INDUSTRIAL HEAT-PUMP SCREENING; NOT PLANT-LEVEL HEN; NOT RAW HISTORIAN.
+
+### منبع و آرشیو
+- Marina, Spoelstra, Zondag و Wemmers، Mendeley Data Version 1، منتشرشده 25 نوامبر 2020؛ DOI: 10.17632/gyxjmvzbx8.1؛ مجوز CC BY 4.0.
+- workbook اصلی `Dataset_Industrial_Process_and_Waste_Heat.xlsx` در `datasets/recovered-public/` حفظ شده؛ 83,341 بایت؛ SHA-256 `c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e`.
+- دو worksheet به‌صورت raw cell-grid صادر شده‌اند؛ workbook اصلی تغییر نکرده است.
+
+### پوشش و کنترل عددی
+- 213 ردیف منبع در چهار بخش: Paper=40، Chemical=90، Refinery=34، Food and Beverage=49؛ 62 گروه process/product.
+- بخش refinery دارای 34 ردیف و 9 گروه فرایندی است؛ این‌ها 34 stream از یک پالایشگاه نیستند.
+- در refinery، مجموع process heat در همه دماها 668.426400 PJ/a و waste heat برابر 639.036072 PJ/a است.
+- در باند 15–200°C، process heat برابر 219.069864 PJ/a و waste heat برابر 464.890905 PJ/a است.
+- تمام دماها/باند 15–200°C جدا نگه داشته شدند. missing markerها و بازه‌های دما به‌صورت source text حفظ شدند.
+- مجموع‌های مستقل از 213 ردیف با 5 خلاصه cached formula workbook و preview عمومی تطبیق شدند؛ validator PASS.
+
+### تفسیر علمی
+- منبع برای screening حرارت اتلافی بخش‌های صنعتی و ارزیابی فرصت heat-pump مناسب است.
+- داده شیمیایی/پالایشگاهی مشخصاً از reboiler و condenser ستون‌های تقطیر می‌آید؛ مجموعه‌ای generic/anonymized و upscaled است و تولید EU28 آن عمدتاً بر آمار 2016 تکیه دارد.
+- فاقد مشخصات کامل hot/cold stream، mass flow، Cp، enthalpy curve، exchanger tag/area/U/pressure drop، شبکه HEN، historian timestamps و fouling/cleaning data است.
+- بنابراین نباید آن را به‌عنوان 34 stream پالایشگاهی مستقل، یک HEN کامل، یا داده اعتبارسنجی صنعتی استفاده کرد.
+
+### CI و ثبت
+- GitHub Actions: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171 — SUCCESS.
+- خروجی‌ها و گزارش QA در پوشه canonical ثبت هستند؛ alias فقط به آن ارجاع می‌دهد.
+- این منبع یک بار و تحت canonical path به master dataset register افزوده شد؛ P1-04 همچنان IN_PROGRESS چون همه پوشه‌های مخزن inventory/register نشده‌اند.
+
+### مرحله بعد
+طبق ترتیب پوشه‌های مخزن، مورد بعدی `IndustryHeat-EU-2026` است؛ باید آن را از EU28 dataset و از داده‌های واقعی پالایشگاهی جدا نگه داشت.
