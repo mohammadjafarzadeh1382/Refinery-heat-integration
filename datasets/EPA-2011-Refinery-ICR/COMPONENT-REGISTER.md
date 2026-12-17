@@ -63,3 +63,18 @@ Official EPA landing page: https://www.epa.gov/stationary-sources-air-pollution/
 ## Archive-state reconciliation — 17 December 2026
 
 The repository tree and binary manifest were rechecked. The current committed archive contains 15 EPA binaries: Component 1 ACCDB (1), Component 2 ZIP packages (3), and public docket memorandum PDFs (11; IDs 0074, 0076 and 0078–0086). This confirms the “mirrored” statuses above. The original Component 3 Excel workbook, separate Component 4 summary spreadsheets and two oversized Component 2 ACCDB files remain unmirrored. Facility submissions 0064–0069 have not been screened and mirrored as a set; each must be checked for public/non-CBI status. See `QA-REPORT.md` and `validate_epa_icr_archive.py` for the reproducible archive check.
+
+
+## Component 1 Access database — schema inventory (17 December 2026)
+
+The archived public non-CBI ACCDB has now received a reproducible read-only schema inventory.
+
+- Source file: `datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb`, 59,506,688 bytes.
+- SHA-256: `3a0a542b630cab09691b6514e696439e38d476410848d552bbd0cb2542faa171` (matches acquisition manifest).
+- Result: 209 user tables, 1,010 field definitions, eight Access field types, zero table-inventory errors.
+- Selected tables expose process-unit throughput and steam-demand context; fired-heater heat-input and air-preheat fields; boiler/steam-generation capacity and steam pressure; cooling-water flow and make-up rates; facility-level fuel consumption; and refinery unit descriptors.
+- The inspection was read-only. No database record values or facility-level rows were exported.
+- Reproducible outputs are in `component1-schema/generated/`; interpretation and limitations are in `component1-schema/SCIENTIFIC-SUITABILITY-REVIEW.md`.
+- CI: schema run [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) and archive-validation run [49959101862](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862), both SUCCESS.
+
+**Disposition:** useful as facility, unit and energy-system context. The metadata inventory did not identify dedicated exchanger / hot-cold stream / HEN-connectivity or time-indexed historian tables. Component 1 is therefore not a stream-level HEN dataset and must not be used to infer missing thermal duties, Cp, enthalpy, exchanger performance or fouling history.
