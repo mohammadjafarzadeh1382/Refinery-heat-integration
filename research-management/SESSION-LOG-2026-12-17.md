@@ -70,3 +70,8 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Dedicated run 50087568082 completed SUCCESS.
 - The first attempt correctly exposed a validator-side expected-column mismatch in the Table 3 transcription (11 columns = 2 descriptors + 9 exchanger sections). The validator expectation was fixed; the source CSV was not modified.
 - Passing checks are structural/provenance checks only. Raw historian acquisition and independent model validation remain blocked.
+
+
+## Automated verification
+- Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
+- Master dataset register integrity CI: run 50087894041 — SUCCESS.
