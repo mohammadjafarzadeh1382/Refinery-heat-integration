@@ -71,3 +71,9 @@ The primary-source crosswalk was rechecked:
 The 2018 Fuel article states CC BY-NC-ND 4.0. The structured table transcriptions are factual source extractions; do not create or redistribute altered figures or derivative visualizations without rights review. The 2019 ACS article's figures are used by permission from the 2017 article; no digitized graph values have been added.
 
 The 1,256-day E155AB operating period is described in the 2017 paper, but the complete timestamped raw historian series is not publicly linked or stored here. The seven 2018 samples are deposit-chemistry records, not process time series.
+
+## 2026-12-17 raw-versus-reconciled data boundary
+
+The 2017 E155AB paper's 1,256-day period is between two major shutdowns. Its analysis set is not an untouched raw export: about 9% gross-error measurements were removed; shell-side outlet temperatures were intermittent and interpolated; shell-side inlet temperatures were reconciled using a heat balance. Preserve measured, excluded, interpolated and reconciled states separately. The paper does not publish timestamps, timezone, tag IDs, exact cadence or complete raw rows.
+
+The reported duty and pressure-drop trends are calculated from primary measurements. Apparent deposit thickness, effective conductivity and radial composition histories are inverse/model outputs, not sensor readings. End-of-run laboratory composition remains a separate evidence layer. See `QA-REPORT.md` and `literature/EORC-TOTAL-THERMOHYDRAULIC-FOULING-AUDIT-2026-12-17.md`.
