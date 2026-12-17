@@ -322,4 +322,38 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 - این منبع یک بار و تحت canonical path به master dataset register افزوده شد؛ P1-04 همچنان IN_PROGRESS چون همه پوشه‌های مخزن inventory/register نشده‌اند.
 
 ### مرحله بعد
-طبق ترتیب پوشه‌های مخزن، مورد بعدی `IndustryHeat-EU-2026` است؛ باید آن را از EU28 dataset و از داده‌های واقعی پالایشگاهی جدا نگه داشت.
+طبق ترتیب پوشه‌های مخزن، مورد بعدی `IndustryHeat-EU-2026` است؛ این منبع ممیزی و ثبت شد و باید از EU28 dataset و از داده‌های واقعی پالایشگاهی جدا نگه داشته شود.
+
+
+## ممیزی دیتاست نهم — IndustryHeat-EU v1.2.0 — 2026-12-17
+
+**Disposition: CLOSED FOR EU27 MACRO-LEVEL INDUSTRIAL ENERGY CONTEXT; NOT A REFINERY DATASET; NOT STREAM-LEVEL HEN; NOT RAW HISTORIAN.**
+
+### Source and archive
+- منبع: Gjorgievski، Cundeva، Markovska و Duić؛ Zenodo record 22728673؛ نسخه 1.2.0؛ انتشار 12 سپتامبر 2026؛ مرجع زمانی JRC-IDEES 2023؛ CC BY 4.0.
+- Version DOI: `10.5281/zenodo.22728673`; concept DOI: `10.5281/zenodo.17414345`.
+- شناسه DOI موجود در metadata داخلی اصلی `10.5281/zenodo.17414346` به نسخه 1.0.0 اشاره دارد؛ فایل‌های اصلی بدون تغییر حفظ شده‌اند و citation اصلاح‌شده v1.2.0 در processed قرار دارد.
+- ZIP اصلی 79,524 بایت است؛ MD5 برابر `cfbd67e25fb59fd0923f93e5f76b6c13` و SHA-256 برابر `e7766bbedf7cd8c43141a2652bb02f6f8f96b454122dfee581d675a4ec907c30`؛ 62 عضو آرشیو حفظ شده‌اند.
+
+### Coverage and independent checks
+- 56 جدول CSV شامل EU27 aggregate و 27 کشور عضو؛ برای هر نوع انرژی 28 جغرافیا.
+- هر جدول 7 دسته تقاضا × 12 subsector دارد؛ جمعاً 392 category rows و 4,704 مقدار عددی.
+- Process-to-category mapping دارای 313 ردیف است؛ دسته Feedstock در خروجی تقاضای انرژی نهایی/مفید حذف شده است.
+- EU27 final energy = 2,222.588337 TWh؛ useful energy = 1,266.026254 TWh.
+- Chemicals final energy = 513.096678 TWh؛ useful energy = 299.707184 TWh.
+- همه مقادیر finite و non-negative؛ validator و CI run 49938852294 موفق.
+
+### Scientific boundary
+- این منبع داده macro-level برای انرژی نهایی و مفید EU27 است؛ شامل petroleum refining به‌عنوان subsector مستقل نیست. Chemicals جایگزین refinery نیست.
+- دسته 100–400°C را نمی‌توان با داده حاضر در 200°C شکست؛ استخراج subtotal 15–200°C از آن معتبر نیست.
+- فاقد جریان‌های hot/cold پالایشگاه، mass flow، Cp، enthalpy، exchanger، HEN connectivity، historian، fouling یا cleaning است.
+- فایل‌های JRC-IDEES 2023 که برای بازسازی کامل mapping/script لازم هستند در Zenodo archive قرار ندارند.
+
+### Evidence and registration
+- CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294 — SUCCESS.
+- QA report: `datasets/IndustryHeat-EU-2026/QA-REPORT.md`.
+- Citation reconciliation: `datasets/IndustryHeat-EU-2026/processed/CITATION-RECONCILIATION.md`.
+- Source archive, metadata and outputs are preserved under canonical folder; master dataset register now contains this source once.
+
+### Next dataset
+طبق ترتیب پوشه‌های واقعی، مورد بعدی `Kaduna-refinery-VDU-pinch-2021` است.
