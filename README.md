@@ -176,3 +176,9 @@ See [datasets/open-industrial-historian/README.md](datasets/open-industrial-hist
 ## Current dataset inventory and evidence coverage
 
 The authoritative 46-record inventory, folder-alias crosswalk, review-status counts, raw time-series availability and independent refinery-Historian gap are documented in [`research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md`](research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md). The master record is [`research-management/MASTER-DATASET-REGISTER.csv`](research-management/MASTER-DATASET-REGISTER.csv). A CLOSED evidence-review status does not mean raw Historian acquisition or independent validation is complete.
+
+
+## External AI dataset-download search — 17 December 2026
+- [Independent audit of external AI download leads](literature/EXTERNAL-AI-DATASET-LEADS-AND-DOWNLOAD-LINKS-AUDIT-2026-12-17.md) documents all eight priority refinery sources, the alternative datasets, verification limits and next actions.
+- [Machine-readable candidate register](literature/EXTERNAL-AI-DATASET-LEADS-AND-DOWNLOAD-LINKS-REGISTER-2026-12-17.csv) separates public pages, direct files, access blockers, data class, licence and verification status.
+- No new raw refinery Historian binary was acquired in this pass. RareTech is only a potential PHE auxiliary benchmark; the claimed 11-HX Figshare record remains unverified; GitHub optimization outputs are simulated/calculated; Petrobras 3W is upstream oil-well data already documented under `datasets/open-industrial-historian/`.
