@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 11 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 12 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -396,3 +396,24 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] KWT-14 ثبت منبع در master dataset register؛ رجیستر شامل 11 منبع canonical با 20 ستون.
 
 **Gate:** CLOSED FOR PUBLISHED CDU HEN / RETROFIT CASE QA; DERIVED CP CORRECTED; NOT RAW HISTORIAN; NOT INDEPENDENT MEASURED-DUTY VALIDATION; NO LONGITUDINAL FOULING DATA.
+
+
+## رکورد ممیزی دیتاست دوازدهم — min-matches-benchmarks — 2026-12-17
+
+- [x] MMB-01 تثبیت upstream repository و revision برابر 669fd082c747f886c949aacc427f00e80d0c5291؛ commit dated 2019-02-18 و signature verified.
+- [x] MMB-02 ثبت primary citation: Letsios, Kouyialis & Misener (2018), Computers & Chemical Engineering 113, 57–85, DOI 10.1016/j.compchemeng.2018.03.002.
+- [x] MMB-03 تطبیق Apache License 2.0 برای upstream repository و تفکیک attribution منبع‌های ادبیات اولیه.
+- [x] MMB-04 تأیید inventory: 51 raw MUC، 54 derived MNM، 18 GAMS و 123 فایل SHA-256.
+- [x] MMB-05 بررسی 48 core cases + سه MUC snapshot اضافی large-scale؛ تفکیک 6 خروجی MNM large-scale.
+- [x] MMB-06 parse و کنترل 1,537 رکورد MUC؛ بررسی 51 same-name raw/MNM crosswalk.
+- [x] MMB-07 تطبیق شش crosswalk با حذف utilityهای unused؛ جلوگیری از false positive dimension mismatch.
+- [x] MMB-08 بازحساب 1,750 رابطه residual interval؛ صفر شکست و صفر MNM structural error.
+- [x] MMB-09 ثبت 10 review flags و صفر critical flag؛ حفظ دو ناهنجاری Furman-Sahinidis بدون اصلاح.
+- [x] MMB-10 تطبیق generator lineage برای large_scale4–6؛ ثبت نبود MUC snapshot متناظر.
+- [x] MMB-11 ثبت چهار GAMS clock-seeded scripts و تناقض آن با fixed-seed wording در upstream README.
+- [x] MMB-12 ثبت عدم صراحت واحدهای MUC؛ هیچ تبدیل یا تفسیر واحدی انجام نشد.
+- [x] MMB-13 تصریح اینکه CI solver run نیست؛ GAMS/Pyomo/CPLEX/Gurobi و optimality دوباره اجرا نشده‌اند.
+- [x] MMB-14 تهیه scientific-suitability review، اصلاح README/QA report و افزودن ردیف master dataset register.
+- [x] MMB-15 طبقه‌بندی فقط algorithmic benchmark و حذف از شمارش داده واقعی پالایشگاه/stream/historian.
+
+**Gate:** CLOSED FOR ALGORITHMIC MUC/MNM BENCHMARK AUDIT; NOT A REFINERY OR HISTORIAN DATASET; NO SOLVER REPRODUCTION CLAIM.
