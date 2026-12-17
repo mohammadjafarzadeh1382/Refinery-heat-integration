@@ -1,0 +1,4 @@
+﻿test_day,source_archive,csv_member,rows,columns,timestamp_source,parsed_timestamp_count,first_timestamp,last_timestamp,strictly_increasing,duplicate_or_nonincreasing_intervals,median_interval_seconds,min_interval_seconds,max_interval_seconds,intervals_near_1s,gaps_over_1_5s,timestamp_parse_status
+20241125,CoBra20241125.zip,CoBra20241125/CoBra20241125.csv,19010,266,timestamp,19010,2024-11-25T10:42:16,2024-11-25T15:59:05,True,0,1.0,1.0,1.0,19009,0,parsed
+20250217,CoBra20250217.zip,CoBra20250217/CoBra20250217.csv,24616,267,timestamp,24616,2025-02-17T09:32:46,2025-02-17T16:23:02,True,0,1.0,1.0,2.0,24614,1,parsed
+20250218,CoBra20250218.zip,CoBra20250218/CoBra20250218.csv,18368,267,timestamp,18368,2025-02-18T08:16:53,2025-02-18T13:23:03,True,0,1.0,1.0,2.0,18364,3,parsed

@@ -1,0 +1,4 @@
+﻿test_day,source_archive,csv_member,column_name,variable_class,unit_from_header,nonempty_count,missing_count,numeric_count,non_numeric_count,zero_count,min,max,mean,sample_std
+20241125,CoBra20241125.zip,CoBra20241125/CoBra20241125.csv,BFB003-[Kg/s],mass_flow,Kg/s,19010,0,19004,6,1625,0.0,0.34,0.272336350242054,0.09655633661531493
+20250217,CoBra20250217.zip,CoBra20250217/CoBra20250217.csv,BFB003-[Kg/s],mass_flow,Kg/s,24616,0,24603,13,3374,0.0,0.3,0.21624870950697098,0.09110917229220837
+20250218,CoBra20250218.zip,CoBra20250218/CoBra20250218.csv,BFB003-[Kg/s],mass_flow,Kg/s,18368,0,18355,13,15354,0.0,0.01,0.0011302642331789809,0.002739493369128347
