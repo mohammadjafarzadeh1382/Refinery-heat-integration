@@ -1,0 +1,474 @@
+{
+  "status": "PROFILED",
+  "zenodo_record": "6405324",
+  "article_doi": "10.1016/j.ijheatmasstransfer.2021.121641",
+  "raw_file_bytes": 348855,
+  "sheet_count": 1,
+  "data_rows_across_sheets": 303,
+  "duplicate_full_rows": 0,
+  "sheets": [
+    {
+      "sheet": "Sheet1",
+      "max_row": 304,
+      "max_column": 22,
+      "nonempty_rows": 304,
+      "header_row_1based": 1,
+      "unit_row_1based": null,
+      "data_rows": 303,
+      "effective_columns": 15,
+      "headers": [
+        "No.",
+        "HX no.",
+        "Mode",
+        "pass type",
+        "CO2 inlet temperature",
+        "CO2 inlet pressure",
+        "CO2 outlet temperature",
+        "CO2 outlet pressure",
+        "CO2 mass flow rate",
+        "water inlet temperature",
+        "water inlet pressure",
+        "water outlet temperature",
+        "water outlet pressure",
+        "water mass flow rate",
+        "column_15",
+        "column_16",
+        "column_17",
+        "column_18",
+        "column_19",
+        "column_20",
+        "column_21",
+        "column_22"
+      ],
+      "units": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "duplicate_full_rows": 0,
+      "formula_cells": 0,
+      "columns": [
+        {
+          "column": "No.",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "order of data points": 1
+          },
+          "min": 1.0,
+          "max": 302.0,
+          "mean": 151.5
+        },
+        {
+          "column": "HX no.",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 0,
+          "nonnumeric_markers": {
+            "heat exchanger ": 1,
+            "HX1": 105,
+            "HX3": 105,
+            "HX2": 92
+          },
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "Mode",
+          "unit": "",
+          "nonempty_count": 302,
+          "numeric_count": 0,
+          "nonnumeric_markers": {
+            "DHW": 106,
+            "SH": 35,
+            "DHW+SH": 161
+          },
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "pass type",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 0,
+          "nonnumeric_markers": {
+            "one-pass or two pass ": 1,
+            "twopass": 86,
+            "onepass": 216
+          },
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "CO2 inlet temperature",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "℃": 1
+          },
+          "min": 26.597911046511626,
+          "max": 100.4982191,
+          "mean": 61.77459110779292
+        },
+        {
+          "column": "CO2 inlet pressure",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "MPa": 1
+          },
+          "min": 7.910839263915134,
+          "max": 10.1306,
+          "mean": 8.963179913507465
+        },
+        {
+          "column": "CO2 outlet temperature",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "℃": 1
+          },
+          "min": 14.66276,
+          "max": 62.81866484,
+          "mean": 34.803810272855166
+        },
+        {
+          "column": "CO2 outlet pressure",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "MPa": 1
+          },
+          "min": 7.88257354652383,
+          "max": 10.1249043143,
+          "mean": 8.957316810954683
+        },
+        {
+          "column": "CO2 mass flow rate",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "kg/s": 1
+          },
+          "min": 0.0272902826842039,
+          "max": 0.0640902757,
+          "mean": 0.04072092280024666
+        },
+        {
+          "column": "water inlet temperature",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "℃": 1
+          },
+          "min": 10.47559211,
+          "max": 57.23879832,
+          "mean": 27.253721096451564
+        },
+        {
+          "column": "water inlet pressure",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "MPa": 1
+          },
+          "min": 0.15230306818181824,
+          "max": 0.4,
+          "mean": 0.3849653306155087
+        },
+        {
+          "column": "water outlet temperature",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "℃": 1
+          },
+          "min": 21.767792564102557,
+          "max": 86.51547074,
+          "mean": 47.51256864522394
+        },
+        {
+          "column": "water outlet pressure",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "MPa": 1
+          },
+          "min": 0.10685206818181824,
+          "max": 0.4,
+          "mean": 0.3574899521319616
+        },
+        {
+          "column": "water mass flow rate",
+          "unit": "",
+          "nonempty_count": 303,
+          "numeric_count": 302,
+          "nonnumeric_markers": {
+            "kg/s": 1
+          },
+          "min": 0.016058872599587427,
+          "max": 4.185239168246316,
+          "mean": 1.2957836547850012
+        },
+        {
+          "column": "column_15",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_16",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_17",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_18",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_19",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_20",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_21",
+          "unit": "",
+          "nonempty_count": 0,
+          "numeric_count": 0,
+          "nonnumeric_markers": {},
+          "min": null,
+          "max": null,
+          "mean": null
+        },
+        {
+          "column": "column_22",
+          "unit": "",
+          "nonempty_count": 2,
+          "numeric_count": 0,
+          "nonnumeric_markers": {
+            "Figures and data link to: Alireza Zendehboudi, Zuliang Ye, Armin Hafner, Trond Andresen, Geir Skaugen. Heat transfer and pressure drop of supercritical CO2 in brazed plate heat exchangers of the tri-partite gas cooler. International Journal of Heat and Mass Transfer 178 (2021) 121641. ": 1,
+            "https://doi.org/10.1016/j.ijheatmasstransfer.2021.121641": 1
+          },
+          "min": null,
+          "max": null,
+          "mean": null
+        }
+      ],
+      "preview": [
+        [
+          "No.",
+          "HX no.",
+          "Mode",
+          "pass type ",
+          "CO2 inlet temperature ",
+          "CO2 inlet pressure",
+          "CO2 outlet temperature",
+          "CO2 outlet pressure",
+          "CO2 mass flow rate",
+          "water inlet temperature ",
+          "water inlet pressure ",
+          "water outlet temperature ",
+          "water outlet pressure ",
+          "water mass flow rate",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "order of data points",
+          "heat exchanger ",
+          "",
+          "one-pass or two pass ",
+          "℃",
+          "MPa",
+          "℃",
+          "MPa",
+          "kg/s",
+          "℃",
+          "MPa",
+          "℃",
+          "MPa",
+          "kg/s",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          1,
+          "HX1",
+          "DHW",
+          "twopass",
+          95.29774426470587,
+          9.430439411764706,
+          52.703312941176456,
+          9.426225039542484,
+          0.034408235294117635,
+          48.13454470588237,
+          0.3765703846153846,
+          73.97703073529411,
+          0.370980254985755,
+          0.0297948529411765,
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          2,
+          "HX1",
+          "DHW",
+          "twopass",
+          97.23811020833334,
+          9.374462916666669,
+          49.988135624999984,
+          9.370280080128207,
+          0.03476833333333333,
+          45.54838208333334,
+          0.26542458333333335,
+          72.11855958333332,
+          0.23413766025641028,
+          0.032501666666666665,
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          3,
+          "HX1",
+          "DHW",
+          "twopass",
+          97.28741770833336,
+          9.360465833333334,
+          48.456263750000005,
+          9.356374116666668,
+          0.035324497600479905,
+          44.03283,
+          0.23230611111111116,
+          70.099715625,
+          0.19671579861111116,
+          0.03660019097222224,
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          4,
+          "HX1",
+          "DHW",
+          "twopass",
+          97.32668062500001,
+          9.415595208333333,
+          47.56340312500001,
+          9.411525974404762,
+          0.03622464743162478,
+          42.95776999999999,
+          0.20283176470588238,
+          68.827338125,
+          0.1627073004201681,
+          0.04037413194444444,
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "sheet": "Sheet1",
+      "csv": "Sheet1.csv",
+      "data_rows": 303
+    }
+  ],
+  "raw_file_modified": false,
+  "boundary": "Steady-state supercritical-CO2 brazed-plate heat-exchanger gas-cooler benchmark; not refinery process data."
+}
