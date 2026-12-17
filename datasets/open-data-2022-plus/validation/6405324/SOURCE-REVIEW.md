@@ -60,3 +60,13 @@ Before calculating heat-transfer coefficients, Nusselt numbers, pressure-drop co
 - Human profile: `validation/6405324/WORKBOOK-PROFILE.md`
 
 **Interim disposition:** ACCEPTED AS A PEER-REVIEWED SUPERCRITICAL-CO2 BRAZED-PLATE HEAT-EXCHANGER BENCHMARK; NOT REFINERY OR FOULING DATA.
+
+
+## 6. Workbook profiling result
+
+- One sheet with 302 data rows and 14 named variables; zero duplicate full rows.
+- HX distribution: HX1=105, HX2=92, HX3=105.
+- Operating modes: DHW=106, SH=35, DHW+SH=161; pass types: one-pass=216, two-pass=86.
+- Unit row and two article citation footnotes were separated from the measurement table.
+- Derived inlet/outlet pressure and temperature differences are available in `derived-deltas.csv`; all 302 values in each derived column are non-negative.
+- See `DATA-QUALITY-REPORT.md` and `WORKBOOK-PROFILE.md`.
