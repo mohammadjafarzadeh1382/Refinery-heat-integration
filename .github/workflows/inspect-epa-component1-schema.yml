@@ -73,23 +73,32 @@ jobs:
       - name: Commit generated metadata-only outputs
         if: success() && github.event_name == 'push'
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datasets/EPA-2011-Refinery-ICR/component1-schema/generated/
-          if git diff --cached --quiet; then
-            echo "Generated schema inventory is unchanged."
-            exit 0
-          fi
-          git commit -m "Archive EPA Component 1 schema inventory"
           for attempt in 1 2 3 4 5; do
-            git pull --rebase origin main
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p datasets/EPA-2011-Refinery-ICR/component1-schema/generated
+            python datasets/EPA-2011-Refinery-ICR/validate_epa_icr_archive.py
+            java -Xmx2g -cp "datasets/EPA-2011-Refinery-ICR/component1-schema/target/classes:datasets/EPA-2011-Refinery-ICR/component1-schema/target/dependency/*" \
+              org.refineryresearch.audit.EpaAccessInventory \
+              datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb \
+              datasets/EPA-2011-Refinery-ICR/component1-schema/generated
+            python datasets/EPA-2011-Refinery-ICR/component1-schema/validate_component1_schema_inventory.py \
+              --source datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb \
+              --output datasets/EPA-2011-Refinery-ICR/component1-schema/generated
+            git add datasets/EPA-2011-Refinery-ICR/component1-schema/generated/
+            if git diff --cached --quiet; then
+              echo "Generated schema inventory is unchanged."
+              exit 0
+            fi
+            git commit -m "Archive EPA Component 1 schema inventory"
             if git push origin HEAD:main; then
               echo "Generated inventory committed."
               exit 0
             fi
-            git rebase --abort || true
-            git fetch origin main
-            git rebase origin/main
+            echo "Push race on attempt $attempt; refresh and regenerate from the latest main."
           done
           echo "Could not push schema inventory after five attempts." >&2
           exit 1
