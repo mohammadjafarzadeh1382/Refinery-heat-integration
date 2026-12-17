@@ -77,3 +77,13 @@ The 2018 Fuel article states CC BY-NC-ND 4.0. Attribute the source and do not di
 4. Obtain the 17-point A–D radial SEM-EDX numeric files if available; do not digitize copyrighted figure curves without permission.
 5. Obtain the 2013/2015 original technical/maintenance reports and any supplementary spreadsheets.
 6. Obtain written research-use and redistribution permissions where required.
+
+## 2026-12-17 measurement-boundary extension
+
+The 2017 Applied Energy full manuscript was rechecked. Its 1,256-day interval is explicitly between two major shutdowns. The measured set includes tube-side pressure drop, tube inlet/outlet temperatures and flow, shell-side flow, and intermittently available shell-side outlet temperature. About 9% of gross-error measurements were excluded; shell-side outlet temperatures were interpolated and shell-side inlet temperatures reconciled by heat balance. Thus the paper's analysis inputs are processed/reconciled data, not an untouched raw Historian export.
+
+The article reports duty decreasing from about 30 MW to 9–10 MW after approximately 700 days and tube-side pressure drop increasing from about 1.7 bar to nearly 4.5 bar. These are source-reported trend values, not row-level raw data. Apparent deposit thickness, effective conductivity and radial composition histories are model-inferred outputs. Keep them separate from measured process tags and end-of-run laboratory chemistry. The measured tube-side inorganic content (58.6 wt% average) and the model-inferred estimate (e.g. 52.0 wt% for the co-continuous model) are not duplicate independent lab results.
+
+The source-evidence ledger now has 32 rows and the validator checks the new data-state distinctions. Raw Historian remains not acquired; no cadence or timestamped rows are inferred from the plots.
+
+Comparative audit: `literature/EORC-TOTAL-THERMOHYDRAULIC-FOULING-AUDIT-2026-12-17.md`.
