@@ -1,4 +1,4 @@
 fraction_wt_percent,sample_VGTO_1,sample_VGTO_2,sample_VGTO_3,sample_VGTO_4,sample_VGTO_5,sample_VBTO_1,sample_VBTI_2,source_table,source_doi,provenance
 Maltenes,24.76,19.74,18.18,17.98,15.86,14.56,7.35,Table 2,10.1016/j.fuel.2018.03.077,Exact published values; source labels preserved
-Asphaltenes,0,0,0,0,0,2.47,3.21,Table 2,10.1016/j.fuel.2018.03.077,Dash in source interpreted as not detected/zero for numeric convenience; consult original table
+Asphaltenes,\u2014,\u2014,\u2014,\u2014,\u2014,2.47,3.21,Table 2,10.1016/j.fuel.2018.03.077,Source em dash preserved for VGO; authors state VGO is asphaltenes-free and minor measured increases were adjusted into insoluble fraction
 Insoluble,75.24,80.26,81.82,82.02,84.14,82.96,89.44,Table 2,10.1016/j.fuel.2018.03.077,Exact published values; source labels preserved
