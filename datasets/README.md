@@ -62,7 +62,9 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 - `synthetic-refinery-data/OIL-019-XpertSystems/processed/QA-REPORT.md`: structural profile and scientific disposition for the 210,820-row synthetic sample; one impossible conversion_pct value is flagged.
 - `IndustryHeat-EU-2026/`: 56 CSV tables, 28 geographic regions and 313 process-to-energy mappings from pinned v1.2.0 archive; macro industrial context only, not HEN streams.
 
-- `OpenHENS-benchmarks/processed/canonical-process-streams.csv`: 213 process streams from 18 immutable source cases, with case profiles, SHA-256 inventory and independent QA; mixed-sector and not refinery-only (CI 49949351813).\n\n## Newly structured published-source evidence (15 December 2026)
+- `OpenHENS-benchmarks/processed/canonical-process-streams.csv`: 213 process streams from 18 immutable source cases, with case profiles, SHA-256 inventory and independent QA; mixed-sector and not refinery-only (CI 49949351813).
+
+## Newly structured published-source evidence (15 December 2026)
 
 - `Swedish-refinery-2020/processed/published-site-energy-evidence.csv`: machine-readable aggregate evidence for the 212-stream refinery case; explicitly not individual stream rows.
 - `refinery-fouling-2025/processed/published-source-metadata.csv`: six-channel/61,170-point scope and exchanger geometry metadata; not the chronological raw data.
