@@ -324,3 +324,27 @@ Section 11's original statement that the 2018 five-year study's physical network
 - A related 2023 Brazilian real-CDU study by Apio et al. is known, but a shared refinery, process tags or historian archive have not been established. Keep their lineage separate pending evidence.
 - No raw CSV was downloaded or committed. No author contact was sent. Data licence/reuse permission remains unknown.
 - Status: full seven-page article extraction and methodological audit completed; raw data acquisition remains OPEN.
+
+
+## 23. TÜPRAŞ İzmir — linked DHP/CDU fouling-monitoring program (2011–2013)
+
+- Detailed lineage audit: `literature/TUPRAS-IZMIR-2011-2013-INDUSTRIAL-FOULING-LINEAGE-AUDIT-2026-12-17.md`; comparative review row FOU-38.
+- 2011 DHP application: TÜPRAŞ İzmir, E-2 four-shell S&T installation; calculated Rf trend over 1,710 days. The paper discloses 45 feasible hourly observations only for the first two days used to fit the clean Uc baseline, not the full-series count. Full cadence/absolute start-end dates/raw tags are not disclosed.
+- 2013 CDU application: two trains with 18 numbered positions E-1–E-18; real-time inlet/outlet temperature indicators on both shell/tube sides; operational vs simulated clean outlet-temperature plots cover roughly 2011-02-26 to 2012-10-18 (some shorter traces). No raw row count or cadence is published.
+- The 2013 AIChE abstract mentions both CDU and DHP uses and is a software-program summary, not an additional data acquisition.
+- DHP and CDU are distinct process trains/equipment groups at the same refinery. They are separate physical applications but one site/software lineage.
+- Rf is derived as 1/Ud−1/Uc, with Uc modelled from first-two-day operating data / simulated clean process conditions, not direct deposit-thickness measurement.
+- No raw historian CSV, tag dictionary, detailed maintenance orders or data-use permission was acquired. No TÜPRAŞ contact was made.
+- Status: full source-lineage extraction completed; source-data acquisition remains OPEN.
+
+## 24. Petrobras FoulingTR — multi-site industrial evidence lineage (2005–2024)
+
+- Detailed audit: `literature/PETROBRAS-FOULINGTR-MULTIREFINERY-DATA-LINEAGE-AUDIT-2005-2024-2026-12-17.md`; comparative review row FOU-39.
+- FoulingTR integrates PI System process data (flow, pressure, temperature), Petrobras Petrox and HTRI Xist to compare operational/dirty and simulated-clean exchanger performance.
+- 2007 Liporace & Oliveira paper: largest Petrobras refinery at 360,000 bpd, 25-HX preheat train deployment; no raw data row count/cadence.
+- 2011 Costa et al. HEATMODEL: same 360,000-bpd refinery, 200,000-bpd CDU, one post-desalter exchanger; estimation period 378 points/604 days (Apr2005–Dec2006), prediction period 77 points/245 days (Dec2008–Aug2009), total 455 published points across two separated periods; cadence and raw timestamps not disclosed. Likely same site/program as the 2007 deployment, but exact exchanger tag/row overlap is unconfirmed.
+- Separate 2011 environmental/economic paper: three anonymized refinery preheat trains at 190k/105k/308k bpd; time-series spans 2,076/1,250/1,574 days; no raw row counts/cadence or mapping of anonymized sites to the 360k plant.
+- 2024 review: 18-year deployment history and >20 distillation units. This is system deployment footprint, not >20 raw independent datasets.
+- Rf is computed from process-data/simulation-derived U; no direct deposit mass/thickness sensor. The 455-point series is engineering-derived Rf, not a direct deposit assay.
+- No raw PI historian file, full tag dictionary, maintenance work orders, raw timestamps or reuse licence was obtained. No author/Petrobras contact was made.
+- Status: source-lineage reconciliation and full-text extraction completed; raw data acquisition remains OPEN.
