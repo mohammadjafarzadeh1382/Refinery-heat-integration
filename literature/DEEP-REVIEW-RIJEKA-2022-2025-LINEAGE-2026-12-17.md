@@ -2,7 +2,7 @@
 
 **Review date:** 2026-12-17  
 **Evidence status:** Full-text review of the 2025 Sensors paper; publisher abstract/full-text landing-page review of the 2022 Heat Transfer Engineering paper. The 2022 publisher full text was not accessible in this review session.  
-**Purpose:** Determine what can safely be inferred about the industrial evidence base, methods, data provenance and implications for Mahras.
+**Purpose:** Determine what can safely be inferred about the industrial evidence base, methods, data provenance and implications for the independent refinery-fouling project.
 
 ## 1. Bibliographic records
 
@@ -83,7 +83,7 @@ The article reports an upward Rf trend to approximately 0.004 m²·K/W and an ef
 
 **Disposition:** Count these publications as a single potentially overlapping Rijeka industrial evidence family for evidence synthesis, not as three independent refinery datasets. The 2022 and 2025 studies are demonstrably linked by refinery, authors and methods; exact row-level identity remains unproven. Do not inflate the number of independent industrial datasets by counting papers.
 
-## 5. Methodological implications for Mahras
+## 5. Methodological implications for the independent refinery-fouling project
 
 1. **Separate model outputs from ground truth.** A model-derived Rf is not an independent supervised target. Preserve it as a derived engineering indicator with uncertainty and provenance.
 2. **Freeze the clean reference.** Train a baseline on a verified post-cleaning period; do not let an adaptive model silently absorb gradual degradation.
