@@ -63,3 +63,8 @@ These are filename/presence flags only. A directory can contain other useful doc
 See FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv for all 47 directories and the current file/byte counts, artifact paths, data-like counts and formats.
 
 **Status:** FIRST-LEVEL DIRECTORY COVERAGE RECONCILED AGAINST THE CURRENT MAIN TREE; SCIENTIFIC SOURCE REVIEWS, RAW-DATA ACQUISITION AND MASTER-REGISTER RECONCILIATION REMAIN OPEN.
+
+
+## Automated verification
+- Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
+- Master dataset register integrity CI: run 50087894041 — SUCCESS.
