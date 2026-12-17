@@ -159,3 +159,10 @@ The full Preem LYR workbook, Rijeka 61,170-row time series, Swedish 212-stream t
 - OIL-019 acquisition, integrity, structural QA and row-level physical-domain flag CI: [49948623540](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49948623540) — SUCCESS. The source remains explicitly synthetic.
 - OPSU 2026 published stream/exchanger transcription recalculation CI: [49948574169](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49948574169) — SUCCESS. Table 2/3 exchanger area calculations reproduce within 2%; source discrepancies remain open.
 - No raw Historian or author workbook was acquired in these three additions. Preem, Rijeka, 1,240-day fouling, Swedish 212-stream and Suez detailed stream-data blockers remain open. No external requests have been sent.
+
+
+### OpenHENS mixed-sector benchmark archive — 17 December 2026
+- Independent CI run [49949351813](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49949351813) — SUCCESS.
+- Verified 18 immutable CSV cases / 213 process streams (123 hot, 90 cold), plus one XLSX practice workbook; 16 semicolon and 2 comma delimiters.
+- Canonical derived stream view, case-level profiles, SHA-256 file inventory and QA report committed. Zero structural/temperature-direction flags.
+- Mixed-sector algorithmic benchmark, not refinery-only. The upstream MIT software licence does not automatically license the underlying third-party benchmark data.
