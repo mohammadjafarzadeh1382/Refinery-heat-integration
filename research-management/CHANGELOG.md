@@ -164,3 +164,16 @@
 - CI run 49938852294 SUCCESS؛ archive manifest, extracted files, quality summary و corrected v1.2.0 citation ثبت شدند.
 - افزودن canonical row به master register، checklist و dataset index؛ عدم ادغام با EU28-2020 یا refinery stream datasets.
 - disposition: CLOSED_FOR_EU27_MACRO_ENERGY_CONTEXT; NOT_REFINERY; NOT_STREAM_HEN; NOT_RAW_HISTORIAN.
+
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست دهم: Kaduna Refinery VDU Pinch Case
+- تأیید منبع ناشر IOSR و بازبینی PDF اصلی، Table 1 و نتایج شکل‌های CC/GCC و TAC.
+- هشت جریان PFD-derived (چهار hot / چهار cold) و جداول original/shifted temperatures و CP/ΔH تطبیق شدند.
+- validator مستقل: maximum row-level CP×|ΔT| discrepancy = 0.334129%; conversions and signed-duty conventions passed.
+- hot/cold stream duty sums = 77.62 / 100.82 million kJ/h, matching the TDE column of Table 3.
+- ابزار دوم برای shifted-temperature heat-cascade at ΔTmin=10°C/25°C اضافه شد؛ residualهای نسبت به PDM targets چاپی (0.10–0.49%) شفاف حفظ شدند؛ sensitivity با Q-normalized CP به‌عنوان مستقل تلقی نشد.
+- اختلاف TAC (1.662 vs 1.663 million USD/year) و chronology ناسازگار Received/Accepted در front matter ثبت شد؛ هیچ مقدار منبع بی‌صدا اصلاح نشد.
+- نبود historian/uncertainty/composition/exchanger/fouling data و نبود open-data licence صریح ثبت شد.
+- README، scientific-suitability review، validator scripts، CI، PDM reconciliation outputs، master register و checklist به‌روزرسانی شدند.
+- CI stream QA run 49960478279 SUCCESS؛ CI combined heat-cascade run 49960792411 SUCCESS؛ workflow جدید برای artifact-only output به‌روزرسانی شده و run نهایی در صف اجرا است.
+- disposition: CLOSED_FOR_PUBLISHED_PFD_DERIVED_VDU_PINCH_CASE_QA; NOT_RAW_HISTORIAN; NOT_INDEPENDENT_MEASURED_DUTY_VALIDATION; RIGHTS_REVIEW_REQUIRED.
