@@ -58,3 +58,18 @@ The 2022 article is CC BY-NC-ND 4.0. Preserve attribution and do not publish alt
 ## 2020 publication cross-check
 
 Lozano Santamaria & Macchietto (2020), *Processes* 8(12), 1623, DOI 10.3390/pr8121623, is an additional same-network publication. It reports five physical exchangers represented by nine model sections and 1,240 daily-average operating days; Tables A2/A3 provide geometry, fouling, cleaning and economic parameters transcribed in `datasets/refinery-preheat-train-2020/` under CC BY 4.0. The 2022 dynamic-model paper is a related publication of the same network and must not be counted as an independent plant. The 2019 E04 paper shares the E04/E02AB/E05AB hot-end context; exact row overlap remains unverified.
+
+
+## Comprehensive primary-source audit closeout (2026-12-17)
+
+Full findings: literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md.
+
+Key corrections and controls:
+- 1,240-day/22-channel network record = 5 flow + 17 temperature indicators; 27,280 channel-time values. Figure 15 is a 10-channel inlet subset, not the complete dataset.
+- Thesis model-fitting subset of days 250–450 is 200 days. Keep distinct from 2019 E04 paper's 445-day P1 estimation + 729-day P2/P3 forward prediction (1,174 days).
+- The E04 article's remaining heat-balance residual is within ±10% after gross-error filtering; analysis duty is the average of tube-side and shell-side calculations. The thesis separately notes nonzero systematic duty mismatch potentially due to physical-property specifications or unmodelled heat loss.
+- Pressure drop is not a direct measured plant validation variable in the thesis; soft-sensor/model predictions are not measured pressure.
+- E04's shell-side 40% Rf share, ~2.5 mm deposit and 120-day tube-to-baffle blockage are model estimates, not measured deposit/clearance observations.
+- 2022 37 exchangers/eight HENs refers to model comparison; it is not 37 independent plant datasets. The 1.4% cost comparison is Model B optimization versus Model A simulation of the same decisions.
+- The Table 3 CSV is a transcription from the rendered table; publisher CSV export was not obtained. Table 4 is separate. 2020 A2/A3 tables are model inputs/assumptions, not raw historian.
+- Closeout: public-source review complete; raw historian and author-confirmed overlap crosswalk remain unavailable.
