@@ -147,3 +147,10 @@ A session-safe pressure/temperature candidate panel is now generated separately 
 The builder produced 275,458 nearest-time pressure/channel pairs across 11 same-configuration matched sessions, stored in six gzip CSV shards with SHA-256 hashes. Three pressure-only sessions, two temperature-only sessions and 20,571 unmatched pressure/channel pairs are explicitly recorded. No interpolation or cross-session joins were used. This is Mokrá cement-plant mobile test-rig evidence, not refinery historian data. Every row remains ineligible for scientific model training until sensor calibration, SS/TS semantics, equipment geometry, gas flow, particle loading and event history are resolved.
 
 Candidate-panel CI run 50073344529 succeeded.
+
+
+## Important scientific-use restriction — refinery heat-demand field
+
+A follow-on audit found that all 24 country-level refinery heat-demand/production ratios are exactly 0.600 MWh/t. IndustryForge's own method documentation explains that refinery process heat is a bottom-up production × route-intensity estimate, not an independently measured heat-demand series. The 328.88 TWh/y total must therefore be treated as model-derived scenario context, not empirical plant heat consumption or exchanger duty. See [the detailed QA report](validation/23158813/QA-REPORT.md) and [the new heat-intensity audit](validation/23158813/REFINERY-HEAT-INTENSITY-AUDIT.csv).
+
+The source documentation also explicitly distinguishes the plant-master pre-anchoring recipe from the anchored carrier layer; never combine their totals. Method source: https://git.persee.minesparis.psl.eu/energy-alternatives/industryforge/-/tree/main
