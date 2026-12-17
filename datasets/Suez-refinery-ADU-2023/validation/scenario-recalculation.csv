@@ -1,0 +1,6 @@
+mode,comparison,baseline_hot_MW,target_hot_MW,hot_reduction_pct,baseline_cold_MW,target_cold_MW,cold_reduction_pct,interpretation
+Mode1,Table3_base_to_graphical,23.94,20.71,13.491228,25.816,22.80,11.690269,"Hot reproduces published 13.5%; cold does not reproduce published 12.3% using Table 3 pair"
+Mode1,narrative_cooler_sum_to_narrative_target,,,"",26.0941,22.86,12.394,"Narrative cooler components 3.5081+22.586=26.0941 MW; near published 12.3%; different basis from Table 3"
+Mode2,Table4_base_to_graphical_without_HP_steam,28.24,22.2743,21.126771,30.3941,24.412,19.682324,"Reproduces published 21.1% and 19.6% at rounding"
+Mode2,Table4_base_to_manual_without_HP_steam,28.24,23.207,17.822592,30.3941,25.347,16.606389,"Published manual savings 17.8% and 16.6%"
+Mode2,Table4_graphical_vs_conclusion,,,,"",,"","Conclusion targets 22.2/24.35 MW differ from Table4 22.2743/24.412 MW"
