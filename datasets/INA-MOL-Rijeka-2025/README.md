@@ -37,3 +37,10 @@ Related INA/MOL Rijeka studies from 2022 and 2025 are cross-referenced in the ca
 - Emissions/economic results are estimates based on assumed furnace efficiency and fuel-gas properties.
 
 See the expanded technical limitations in `QA-REPORT.md` and the cross-publication lineage audit in `../../literature/INA-MOL-RIJEKA-REFINERY-FOULING-DATASET-AUDIT-2021-2025-2026-12-17.md`.
+
+## Expanded model-method audit (2026-12-17)
+
+- [Methodology review](METHODOLOGY-REVIEW-2026-12-17.md) documents the initiation-baseline assumption, validation design, feedstock confounding, derived-Rf dependency, heat-capacity assumption, missing pressure-drop channel, and acquisition requirements.
+- [Published metric reconciliation](model-metric-reconciliation.csv) checks the LSTM/XGB error-frequency tables against the article narrative. It flags the Table 9 XGB-cold 98.48% vs 95.1% claim, the Table 10 XGB-hot 89.90% vs 83.6% claim, and the 114/166 unrepresented frequency-bin counts.
+- Table 4 history-length range differs from the method text (2–25 vs 2–24); retained as an unresolved source discrepancy.
+- The review is still source-level. It does not create row-level data or establish external refinery validation.
