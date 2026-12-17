@@ -37,3 +37,33 @@ The upstream repository contains an Apache License 2.0 notice, preserved as `LIC
 
 ## Data handling
 All imported `.dat` and `.gms` files are archived as source text without normalization. Do not silently modify values. Any parser output, normalized tables, corrections or synthetic perturbations should be stored in a separate `processed/` or `scenarios/` folder with provenance and validation notes.
+
+
+## Independent archive audit — 17 December 2026
+
+CI run [49953005759](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953005759) successfully parsed and profiled the archived MUC, MNM and GAMS inputs. The updated audit that clarifies large-scale generation provenance is being rerun under CI run [49953349492](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953349492).
+
+Verified archive metrics:
+- 51 MUC original inputs, 54 derived MNM instances, 18 GAMS source files, 1,537 parsed MUC records.
+- 123 source files hashed (51 + 54 + 18).
+- 1,750 MNM temperature-interval residual-cascade checks; zero recurrence failures.
+- Zero MIP structural errors and zero critical QA flags.
+- All 51 same-name raw/MNM pairs are dimension-compatible when the MNM active utility count is allowed to be lower than the available MUC utilities. Six instances omit one or more utilities that are unused in the optimized network; this is expected behavior, not a dimension error.
+- Ten review flags remain: two source-level anomalies in Furman–Sahinidis digitized inputs, three large-scale MIP outputs with no archived generated MUC snapshot, and four random-parameter GAMS scripts using a clock-based seed.
+
+### Source-level anomalies retained without correction
+
+1. `raw/furman_sahinidis/6sp1.dat`: hot utility HU1 is transcribed as 450→499, opposite the usual hot-utility temperature direction. The same values appear in the upstream original file. Keep unchanged pending primary-source verification.
+2. `raw/furman_sahinidis/7sp4.dat`: HU1 and CU1 have a fifth numeric field (174.022 and 4.634) beyond the four-field MUC record format described in the upstream README. The extra values are now preserved in `muc-source-records.csv` and flagged, not silently discarded or interpreted.
+3. `Random_Parameters_*.gms` for the four Grossmann-random parameter scripts use `execseed = 1 + gmillisec(jnow)`; exact recreation from the scripts alone is not deterministic.
+
+### Large-scale MNM provenance clarification
+
+The upstream generator `lib/instance_generation/large_scale_instance_generator.py` explicitly creates instances 4, 5 and 6 using 80 hot and 80 cold random process streams, `DTmin=10`, process temperatures in 30–400, maximum FCp 15, and specified hot/cold utility conditions. Their derived MNM files are present, but the generated MUC snapshots are not archived. The generator lineage is known; the exact MUC inputs are not recoverable from the MIP files alone. Details are in `UPSTREAM-LARGE-SCALE-GENERATOR-PROVENANCE.md`.
+
+### Interpretation boundary
+
+- These are algorithmic MUC/MNM benchmarks, manually digitized literature cases and synthetic random test sets, not process historian records.
+- The MUC file format does not state engineering units explicitly; the audit does not guess units or perform conversions.
+- MNM is a derived network representation. Its files must not be added as new process-stream observations or independent plant cases.
+- CI parsing and residual checks do not replace compilation/solving of the original Python 2.7.6/Pyomo 4.4.1/GAMS/CPLEX/Gurobi workflows. No solver run was performed in this audit.
