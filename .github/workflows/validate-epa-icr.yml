@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   validate-epa-icr:
@@ -27,5 +27,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate archived source binaries and Component 3 transcriptions
+      - name: Validate archived binaries, ZIP members, Component 1 schema outputs and Component 3 transcriptions
         run: python datasets/EPA-2011-Refinery-ICR/validate_epa_icr_archive.py
+      - name: Upload EPA archive inventory and QA outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: epa-2011-refinery-icr-deep-audit
+          path: datasets/EPA-2011-Refinery-ICR/validation/
+      - name: Commit reproducible EPA archive inventory
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python datasets/EPA-2011-Refinery-ICR/validate_epa_icr_archive.py
+            git add datasets/EPA-2011-Refinery-ICR/validation/
+            if ! git diff --cached --quiet; then
+              git commit -m 'Add EPA ICR Component 2 ZIP member inventory'
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push race on attempt $attempt; refresh main and rerun EPA audit"
+            sleep 2
+          done
+          exit 1
