@@ -1,21 +1,40 @@
 DATA DERIVATION AND PROVENANCE — continuous distillation mini-plant
 
-Review date: 2026-12-16.
+Review date: 17 December 2026.
 
-No original archive bytes have been acquired in this execution. Therefore:
-- No source CSV or YAML rows have been copied, normalized, merged or transformed.
-- No time-series records have been fabricated from figures, article text, or preview screenshots.
-- No per-file metadata, exact column headers, experiment counts by scenario, row counts, or data-derived statistics are asserted in this repository.
-- Structured files under this directory are source-level metadata summaries and audit plans only.
+## Original source and preservation
+- The original Zenodo ZIP is committed byte-for-byte once at `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip`.
+- MD5 and SHA-256 match the archive manifest; ZIP CRC passed.
+- The source ZIP is not duplicated in this directory. The CSV/YAML members have not been materialized as a second extracted raw-data tree.
+- The validator reads the immutable ZIP and creates metadata profiles/QA outputs only under `validation/`. It does not overwrite or rewrite any source member.
 
-Source-reported distinctions to retain after acquisition:
-- The F-series Coriolis flow-meter columns identified in the paper are direct meter readings.
-- The bottoms-flow M103/M203 values are calculated from buffer-vessel mass balances and must be marked derived.
-- A-series buffer vessel mass values are measurement signals.
-- PDIC101/201 are differential-pressure measurements used as proxies for reboiler level, not direct level instruments.
-- PDIC102/202 are differential-pressure measurements across packing.
-- Thermostat setpoints, controller setpoints, valve states and actuator commands are not direct measurements of process-fluid temperature or flow.
-- GC/Karl Fischer concentration results in Scenario B are offline sample analyses, not continuous sensor streams.
+## Source inventory
+- 45 CSV files (69,817 rows total); 28 timestamped experiment files (69,528 rows); 17 non-time CSV files (289 rows).
+- 28 YAML files, all parseable; 37 anomaly events and 140 condition fields extracted.
+- Timestamp parse errors: 0; exact whole-row duplicates: 6; invalid schema-domain label values: 1.
+- The row-implied duration is 579.4 hours at the published 30-second cadence. The sum of file first-to-last durations is 579.156 hours. Source-version discrepancy with the 630-hour Zenodo description is retained.
 
-After binary acquisition, all transformations must be stored as separate derivatives with:
-source file; source column; unit; direct/derived class; formula; time alignment; missingness handling; filtering; anomaly label mapping; code version; output hash; and QA status.
+## Current derived QA artifacts
+The following are derived profiling outputs, not normalized process-time-series data:
+- ZIP member inventory, byte counts and CRC values.
+- SHA-256 for each CSV/YAML member.
+- per-file and per-column CSV profiles (missingness, unique counts, numeric ranges);
+- timestamp precision / interval profiles and row-level interval audit;
+- exact duplicate-row audit and label-domain profiles;
+- YAML structural profile, extracted anomaly events and experiment conditions;
+- event-to-CSV clock-window crosswalk and advanced phase-pattern summary.
+
+No original source CSV/YAML values have been changed. No invalid label has been rounded, no duplicate record has been removed, and no minute-only timestamp has been expanded or interpolated to 30-second timestamps.
+
+## Measurement provenance distinctions
+- The F-series Coriolis flow-meter columns identified by the paper are direct meter readings.
+- Bottoms-flow values M103/M203 are calculated from buffer-vessel mass balances.
+- A-series buffer-vessel mass values are measurement signals.
+- PDIC101/201 are differential-pressure proxies for reboiler level, not direct level instruments; PDIC102/202 are packing differential-pressure signals.
+- Thermostat/controller setpoints, valve states and actuator commands are not direct measurements of process-fluid temperature/flow.
+- Scenario B GC/Karl Fischer concentration results are offline analyses, not continuous sensor streams.
+
+## No synthetic or imputed values
+No missing source CSV/YAML rows, sensor measurements, timestamps, labels or material-balance corrections have been generated. No synthetic replacement archive or rows derived from paper figures has been created.
+
+Any future transformation must be stored as a separate derivative with source file, source column, unit, direct/derived class, formula, time alignment, missingness handling, filtering, label mapping, code revision, output hash and QA status.
