@@ -16,7 +16,7 @@ These sources are strongly linked by Esfahan refinery identity, unit scope and r
 
 ### 2.1 2013: 24-preheater field study
 
-**Citation:** Mozdianfard, M. R., & Behranvand, E. (2013). “A Field Study of Fouling in CDU Preheaters.” *Applied Thermal Engineering*, 51, 908–917. DOI: https://doi.org/10.1016/j.applthermaleng.2012.10.031.  
+**Citation:** Mozdianfard, M. R., & Behranvand, E. (2013). “A Field Study of Fouling in CDU Preheaters.” *Applied Thermal Engineering*, 51, 908–917. DOI: https://doi.org/10.1016/j.applthermaleng.2012.08.025. *Applied Thermal Engineering*, 50(1), 908–917; published 10 January 2013.  
 **Publisher page:** https://www.sciencedirect.com/science/article/pii/S1359431112005480
 
 The study is based on operational and maintenance data from **24 crude-oil preheaters** in an Iranian refinery, identified in related research as Esfahan Oil Refinery. The article examines fouling-rate variation between preheaters and between preheater types. The study also discusses possible fouling mechanisms, including particulate and chemical/organic contributions and the role of operating conditions.
@@ -27,7 +27,7 @@ No downloadable raw 24-exchanger CSV, exact per-exchanger row counts, full tag d
 
 ### 2.2 2015: post-desalter and preflash-drum exchangers over two operating periods
 
-**Citation:** Mozdianfard, M. R., & Behranvand, E. (2015). “Fouling at Post Desalter and Preflash Drum Heat Exchangers of CDU Preheat Train.” *Applied Thermal Engineering* (publisher record; confirm final volume/pages from publisher metadata before manuscript submission).  
+**Citation:** Mozdianfard, M. R., & Behranvand, E. (2015). “Fouling at Post Desalter and Preflash Drum Heat Exchangers of CDU Preheat Train.” *Applied Thermal Engineering*, 89, 783–794. DOI: https://doi.org/10.1016/j.applthermaleng.2015.06.045.  
 **Publisher record / full text:** https://www.sciencedirect.com/science/article/pii/S1359431115005883
 
 The 2015 study explicitly describes the operational performance and fouling of preheat exchangers in **two operating periods** at Esfahan Oil Refinery. It applies the Ebert–Panchal fouling model to a post-desalter exchanger and a preflash-drum exchanger. The article finds that the fouling-rate response is dependent on the operating period and feed/process conditions; a model fitted to one period does not automatically transfer to another.
@@ -93,3 +93,8 @@ No author or Esfahan refinery representative has been contacted by this audit. N
 **Completed:** 2013 24-preheater source review, 2015 two-period operating-model review, 2017 SEM/EDX end-of-run deposit source review, measured/reconstructed/derived/material-sample distinction, and related-refinery lineage assessment.
 
 **Open:** exact tag/date/cycle crosswalk, raw historian acquisition, per-signal completeness and cadence, full cleaning history, sample-to-asset mapping and data-use permission.
+
+
+## 8.1 Bibliographic cross-check correction — 2026-12-17
+
+A publisher-metadata recheck corrected the 2013 DOI in the earlier audit draft: the correct DOI is **10.1016/j.applthermaleng.2012.08.025** (Applied Thermal Engineering 50(1), 908–917), not 10.1016/j.applthermaleng.2012.10.031. The 2015 source is confirmed as Applied Thermal Engineering 89, 783–794, DOI 10.1016/j.applthermaleng.2015.06.045. The publisher currently identifies the 2015 item as a research paper and reports its abstract and citations; no publisher retraction notice was identified in this check. A third-party metadata label suggesting withdrawal is therefore not adopted as a fact without a formal publisher/Crossmark notice.
