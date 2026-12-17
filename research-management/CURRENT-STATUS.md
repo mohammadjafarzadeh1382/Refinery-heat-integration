@@ -993,3 +993,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - workflow run 50082772112 با conclusion=success پایان یافت.
 - 22 ردیف شواهد، تفکیک دو سایت، وضعیت illustrative برنامه Normandy و preliminary بودن مدل هیدرولیکی Grandpuits تأیید شد.
 - این PASS فقط validator منبع است و اعتبارسنجی Historian یا مدل نیست.
+
+
+## ممیزی Petrobras FoulingTR — 2026-12-17
+- منبع اصلی: keynote در Proceedings of PSE-BR 2024، صفحه 11.
+- واقعیت‌های تأییدشده: برنامه 18 ساله؛ بیش از 20 واحد تقطیر؛ ورودی‌های عملیاتی real-time شامل flow و temperature؛ digital twin دقیق PHT/HX؛ خروجی‌های PHT efficiency، HX efficiency، U تمیز/عملیاتی و Rf.
+- مرزبندی داده: U، efficiency و Rf خروجی‌های FoulingTR/digital twin هستند و نباید با تگ‌های اندازه‌گیری مستقیم یکی گرفته شوند.
+- هیچ CSV خام، cadence، timestamp، tag dictionary واحدها یا جدول cleaning events در keynote ارائه نشده است؛ «18 سال برنامه» به معنی فایل پیوسته 18 ساله نیست.
+- 15 ردیف source-evidence، QA-REPORT، validator و workflow CI ساخته شدند؛ README و دو رجیستر به‌روزرسانی شدند.
