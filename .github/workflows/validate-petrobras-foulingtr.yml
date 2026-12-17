@@ -1,0 +1,19 @@
+name: Validate Petrobras FoulingTR source evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/industrial-refinery-fouling/PETROBRAS-FOULINGTR/**'
+      - '.github/workflows/validate-petrobras-foulingtr.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate Petrobras FoulingTR evidence
+        run: python datasets/industrial-refinery-fouling/PETROBRAS-FOULINGTR/validate_source_evidence.py
