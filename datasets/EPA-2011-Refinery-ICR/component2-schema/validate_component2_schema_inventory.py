@@ -58,8 +58,6 @@ def main():
         if k in seen: raise AssertionError(f"Duplicate field {k}")
         seen.add(k); int(x["ordinal"])
     type_counts=Counter(x["access_data_type"] for x in fields)
-    field_keyword_match_count=sum(1 for x in matches if x["field_topic_tags"])
-    table_context_only_count=sum(1 for x in matches if not x["field_topic_tags"])
     with (out/"field-type-summary.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["access_data_type","field_count"]);w.writerows(sorted(type_counts.items()))
     matches=[]
@@ -80,6 +78,8 @@ def main():
                 "access_data_type":x["access_data_type"],
                 "semantic_status":"name_based_screening_only",
             })
+    field_keyword_match_count=sum(1 for x in matches if x["field_topic_tags"])
+    table_context_only_count=sum(1 for x in matches if not x["field_topic_tags"])
     with (out/"schema-keyword-screening.csv").open("w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=["table_name","table_topic_tags","column_name","field_topic_tags","access_data_type","semantic_status"]);w.writeheader();w.writerows(matches)
     with (out/"source-integrity.csv").open("w",encoding="utf-8",newline="") as f:
