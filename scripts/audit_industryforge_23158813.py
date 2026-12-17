@@ -124,6 +124,9 @@ def main():
         if "concawe" in tags.lower():
             rights_sensitive += 1
 
+    assert len(parquet_rows) == 22, f"expected 22 Parquet files, got {len(parquet_rows)}"
+    assert len(checks) == 26, f"expected 26 checksum checks, got {len(checks)}"
+    assert all(x["status"] == "PASS" for x in checks), "one or more package/archive checksums failed"
     qa_checks = qa.get("checks", []) if isinstance(qa, dict) else []
     if isinstance(qa_checks, dict):
         qa_statuses = Counter(str(v).lower() for v in qa_checks.values())
@@ -135,8 +138,8 @@ def main():
     dictionary = (RAW/"data_dictionary.md").read_text(encoding="utf-8-sig")
     readme_build = re.search(r"(2023_[0-9-]+)", readme)
     dict_build = re.search(r"results/dataset/(\d{4}_[0-9-]+)/", dictionary)
-    readme_rows = re.search(r"([0-9,]+) installations", readme)
-    dict_rows = re.search(r"([0-9,]+) plant rows", dictionary)
+    readme_rows = re.search(r"([0-9][0-9, ]+) installations", readme)
+    dict_rows = re.search(r"([0-9][0-9, ]+) plant rows", dictionary)
     doc_mismatch = bool(dict_build and readme_build and dict_build.group(1) != readme_build.group(1))
 
     write_csv(OUT/"CHECKSUM-VALIDATION.csv",checks,["path","expected_sha256","observed_sha256","status"])
