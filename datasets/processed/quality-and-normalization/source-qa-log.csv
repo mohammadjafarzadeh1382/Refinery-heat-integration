@@ -1,88 +1,88 @@
 ﻿dataset_class,file,sheet,status,details
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,profiled,323 nonempty rows; 9 columns; numeric cells=2569
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,profiled,363 nonempty rows; 9 columns; numeric cells=2889
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,profiled,342 nonempty rows; 9 columns; numeric cells=2728
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,profiled,359 nonempty rows; 9 columns; numeric cells=2864
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,profiled,423 nonempty rows; 9 columns; numeric cells=3366
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,profiled,422 nonempty rows; 9 columns; numeric cells=3368
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,profiled,362 nonempty rows; 9 columns; numeric cells=2888
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,profiled,7127 nonempty rows; 5 columns; numeric cells=7127
-heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,profiled,100 nonempty rows; 32 columns; numeric cells=2696
-heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,profiled,83 nonempty rows; 32 columns; numeric cells=2220
-heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,profiled,303 nonempty rows; 22 columns; numeric cells=3322
-refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,profiled,241 nonempty rows; 29 columns; numeric cells=991
-refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,profiled,30 nonempty rows; 10 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,profiled,3003 nonempty rows; 3 columns; numeric cells=3003
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,profiled,3954 nonempty rows; 3 columns; numeric cells=3954
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,profiled,4435 nonempty rows; 3 columns; numeric cells=4435
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,profiled,3622 nonempty rows; 3 columns; numeric cells=3622
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,profiled,3716 nonempty rows; 3 columns; numeric cells=3716
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,profiled,3495 nonempty rows; 3 columns; numeric cells=3495
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,profiled,2988 nonempty rows; 3 columns; numeric cells=2988
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,profiled,3390 nonempty rows; 3 columns; numeric cells=5340
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,profiled,3635 nonempty rows; 3 columns; numeric cells=6075
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,profiled,2882 nonempty rows; 3 columns; numeric cells=3816
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,profiled,3321 nonempty rows; 3 columns; numeric cells=5133
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,profiled,3129 nonempty rows; 3 columns; numeric cells=3843
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,profiled,3770 nonempty rows; 8 columns; numeric cells=26365
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,profiled,4204 nonempty rows; 132 columns; numeric cells=29401
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,profiled,424 nonempty rows; 8 columns; numeric cells=2954
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,profiled,362 nonempty rows; 8 columns; numeric cells=2527
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,profiled,362 nonempty rows; 8 columns; numeric cells=2527
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,profiled,278 nonempty rows; 8 columns; numeric cells=1939
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,profiled,2203 nonempty rows; 5 columns; numeric cells=2203
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,profiled,42 nonempty rows; 30 columns; numeric cells=183
-fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,profiled,54 nonempty rows; 7 columns; numeric cells=324
-refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,profiled,1062 nonempty rows; 9 columns; numeric cells=7434
-refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,profiled,52 nonempty rows; 43 columns; numeric cells=2150
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,profiled,13 nonempty rows; 18 columns; numeric cells=47
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,profiled,52 nonempty rows; 23 columns; numeric cells=1122
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,profiled,51 nonempty rows; 23 columns; numeric cells=1122
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,profiled,51 nonempty rows; 23 columns; numeric cells=1122
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,profiled,52 nonempty rows; 23 columns; numeric cells=1122
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,profiled,1062 nonempty rows; 4 columns; numeric cells=2124
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,profiled,129 nonempty rows; 3 columns; numeric cells=129
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,profiled,51 nonempty rows; 11 columns; numeric cells=550
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,profiled,129 nonempty rows; 3 columns; numeric cells=129
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,profiled,51 nonempty rows; 11 columns; numeric cells=550
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,profiled,129 nonempty rows; 4 columns; numeric cells=129
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,profiled,51 nonempty rows; 11 columns; numeric cells=550
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,profiled,129 nonempty rows; 4 columns; numeric cells=129
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,profiled,51 nonempty rows; 11 columns; numeric cells=550
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,profiled,14054 nonempty rows; 3 columns; numeric cells=20141
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,profiled,4 nonempty rows; 20 columns; numeric cells=32
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,profiled,4 nonempty rows; 20 columns; numeric cells=32
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,profiled,4 nonempty rows; 20 columns; numeric cells=32
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,profiled,4 nonempty rows; 20 columns; numeric cells=32
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,profiled,4 nonempty rows; 20 columns; numeric cells=42
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,profiled,10 nonempty rows; 4 columns; numeric cells=30
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,profiled,6 nonempty rows; 3 columns; numeric cells=18
-refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,profiled,6 nonempty rows; 4 columns; numeric cells=24
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_AM,profiled,323 nonempty rows; 9 columns; numeric cells=2569; sampled cells retained=2898; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_15_PM,profiled,363 nonempty rows; 9 columns; numeric cells=2889; sampled cells retained=3258; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_16_PM,profiled,342 nonempty rows; 9 columns; numeric cells=2728; sampled cells retained=3077; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_17_PM,profiled,359 nonempty rows; 9 columns; numeric cells=2864; sampled cells retained=3230; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_AM,profiled,423 nonempty rows; 9 columns; numeric cells=3366; sampled cells retained=3795; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_18_PM,profiled,422 nonempty rows; 9 columns; numeric cells=3368; sampled cells retained=3797; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_temperatures_long-term.xlsx,2024_11_19,profiled,362 nonempty rows; 9 columns; numeric cells=2888; sampled cells retained=3257; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,profiled,7127 nonempty rows; 5 columns; numeric cells=7127; sampled cells retained=5000; sampling limit=5000
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W35,profiled,100 nonempty rows; 32 columns; numeric cells=2696; sampled cells retained=2826; sampling limit=5000
+heat_pump_experimental,datasets/open-data-2022-plus/raw/14258572/Experimental data.xlsx,B0W45,profiled,83 nonempty rows; 32 columns; numeric cells=2220; sampled cells retained=2333; sampling limit=5000
+heat_exchanger_experimental,datasets/open-data-2022-plus/raw/6405324/Tri-Partite Gas Cooler Dataset.xlsx,Sheet1,profiled,303 nonempty rows; 22 columns; numeric cells=3322; sampled cells retained=4243; sampling limit=5000
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,Dataset,profiled,241 nonempty rows; 29 columns; numeric cells=991; sampled cells retained=1827; sampling limit=5000
+refinery_context,datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx,References,profiled,30 nonempty rows; 10 columns; numeric cells=0; sampled cells retained=48; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_AM,profiled,3003 nonempty rows; 3 columns; numeric cells=3003; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_15_PM,profiled,3954 nonempty rows; 3 columns; numeric cells=3954; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_16_PM,profiled,4435 nonempty rows; 3 columns; numeric cells=4435; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_17_PM,profiled,3622 nonempty rows; 3 columns; numeric cells=3622; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_AM,profiled,3716 nonempty rows; 3 columns; numeric cells=3716; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_18_PM,profiled,3495 nonempty rows; 3 columns; numeric cells=3495; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_19_AM,profiled,2988 nonempty rows; 3 columns; numeric cells=2988; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_04_AM,profiled,3390 nonempty rows; 3 columns; numeric cells=5340; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_4_PM,profiled,3635 nonempty rows; 3 columns; numeric cells=6075; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,profiled,2882 nonempty rows; 3 columns; numeric cells=3816; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_PM,profiled,3321 nonempty rows; 3 columns; numeric cells=5133; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_6_AM,profiled,3129 nonempty rows; 3 columns; numeric cells=3843; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_AM,profiled,3770 nonempty rows; 8 columns; numeric cells=26365; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,profiled,4204 nonempty rows; 132 columns; numeric cells=29401; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_05_PM,profiled,424 nonempty rows; 8 columns; numeric cells=2954; sampled cells retained=3384; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_AM,profiled,362 nonempty rows; 8 columns; numeric cells=2527; sampled cells retained=2895; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,profiled,362 nonempty rows; 8 columns; numeric cells=2527; sampled cells retained=2895; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,profiled,278 nonempty rows; 8 columns; numeric cells=1939; sampled cells retained=2223; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,profiled,2203 nonempty rows; 5 columns; numeric cells=2203; sampled cells retained=5000; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,METADATA,profiled,17 nonempty rows; 5 columns; numeric cells=0; sampled cells retained=38; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List1,profiled,42 nonempty rows; 30 columns; numeric cells=183; sampled cells retained=219; sampling limit=5000
+fouling_experimental,datasets/open-data-2022-plus/raw/18755474/2025_11_Raw_data_Sensitivity analysis.xlsx,List2,profiled,54 nonempty rows; 7 columns; numeric cells=324; sampled cells retained=324; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The plant-level_ process unit-based carbon emission data for global refineries.xlsx,Sheet1,profiled,1062 nonempty rows; 9 columns; numeric cells=7434; sampled cells retained=5000; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx,Sheet1,profiled,52 nonempty rows; 43 columns; numeric cells=2150; sampled cells retained=2193; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx,Sheet1,profiled,13 nonempty rows; 18 columns; numeric cells=47; sampled cells retained=194; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5a,profiled,52 nonempty rows; 23 columns; numeric cells=1122; sampled cells retained=1142; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5b,profiled,51 nonempty rows; 23 columns; numeric cells=1122; sampled cells retained=1122; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5c,profiled,51 nonempty rows; 23 columns; numeric cells=1122; sampled cells retained=1122; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 5.xlsx,Figure 5d,profiled,52 nonempty rows; 23 columns; numeric cells=1122; sampled cells retained=1142; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4a,profiled,1062 nonempty rows; 4 columns; numeric cells=2124; sampled cells retained=4248; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4b,profiled,129 nonempty rows; 3 columns; numeric cells=129; sampled cells retained=387; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4c,profiled,51 nonempty rows; 11 columns; numeric cells=550; sampled cells retained=560; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4d,profiled,14054 nonempty rows; 3 columns; numeric cells=20141; sampled cells retained=5000; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4e,profiled,129 nonempty rows; 3 columns; numeric cells=129; sampled cells retained=387; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4f,profiled,51 nonempty rows; 11 columns; numeric cells=550; sampled cells retained=560; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4g,profiled,14054 nonempty rows; 3 columns; numeric cells=20141; sampled cells retained=5000; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4h,profiled,129 nonempty rows; 4 columns; numeric cells=129; sampled cells retained=387; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4i,profiled,51 nonempty rows; 11 columns; numeric cells=550; sampled cells retained=560; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4j,profiled,14054 nonempty rows; 3 columns; numeric cells=20141; sampled cells retained=5000; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4k,profiled,129 nonempty rows; 4 columns; numeric cells=129; sampled cells retained=387; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4l,profiled,51 nonempty rows; 11 columns; numeric cells=550; sampled cells retained=560; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx,Figure 4m,profiled,14054 nonempty rows; 3 columns; numeric cells=20141; sampled cells retained=5000; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3a,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3b,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3c,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3d,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3e,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3f,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3g,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3h,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3i,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3j,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3k,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3l,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3m,profiled,4 nonempty rows; 20 columns; numeric cells=32; sampled cells retained=51; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3n,profiled,4 nonempty rows; 20 columns; numeric cells=32; sampled cells retained=51; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3o,profiled,4 nonempty rows; 20 columns; numeric cells=32; sampled cells retained=51; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3p,profiled,4 nonempty rows; 20 columns; numeric cells=32; sampled cells retained=51; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3q,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3r,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3s,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 3.xlsx,Figure 3t,profiled,4 nonempty rows; 20 columns; numeric cells=42; sampled cells retained=61; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3a,profiled,10 nonempty rows; 4 columns; numeric cells=30; sampled cells retained=40; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,profiled,6 nonempty rows; 3 columns; numeric cells=18; sampled cells retained=18; sampling limit=5000
+refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,profiled,6 nonempty rows; 4 columns; numeric cells=24; sampled cells retained=24; sampling limit=5000
 refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,profiled,223 rows
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,profiled,19010 rows; 266 columns; numeric cells=4999630; nonempty cells=5056660; missing cells=0; sample cells retained=5056660
 process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125_ExamplePlot.png,,non_tabular_member,731186 bytes; preserved in source ZIP
