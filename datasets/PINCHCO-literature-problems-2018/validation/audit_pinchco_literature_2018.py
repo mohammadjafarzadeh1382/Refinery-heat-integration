@@ -7,7 +7,7 @@ from pathlib import Path
 
 BASE=Path(__file__).resolve().parents[1]
 OUT=BASE/"validation"
-VERSION="2026-12-17.2"
+VERSION="2026-12-17.3"
 
 def rows(path):
     with path.open(encoding="utf-8-sig",newline="") as f:
