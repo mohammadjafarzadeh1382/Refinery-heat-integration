@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: validate-kaduna-vdu
@@ -48,30 +48,3 @@ jobs:
             datasets/Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md
           if-no-files-found: error
           retention-days: 90
-
-      - name: Commit generated QA summary
-        if: success() && github.event_name == 'push'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/validation-summary.json
-          git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/VALIDATION-REPORT.md
-          git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/pdm-target-reconstruction.csv
-          git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md
-          if git diff --cached --quiet; then
-            echo "Kaduna VDU QA outputs are unchanged."
-            exit 0
-          fi
-          git commit -m "Archive Kaduna VDU stream validation results"
-          for attempt in 1 2 3 4 5; do
-            git pull --rebase origin main
-            if git push origin HEAD:main; then
-              echo "Kaduna VDU QA outputs committed."
-              exit 0
-            fi
-            git rebase --abort || true
-            git fetch origin main
-            git rebase origin/main
-          done
-          echo "Could not push Kaduna VDU QA outputs after five attempts." >&2
-          exit 1
