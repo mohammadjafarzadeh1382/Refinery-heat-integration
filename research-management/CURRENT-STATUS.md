@@ -1166,3 +1166,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 - Both new aggregate CSV files were read back from GitHub and manually checked: Suez has 5 well-formed 9-column rows; Swedish has 5 reconciliation rows with expected PASS/DIAGNOSTIC_ONLY statuses.
 - Dedicated GitHub Actions workflow run 50113312117 did not execute its job steps: both attempts ended with runner_id=0, no runner name and no steps. Record as runner-assignment/infrastructure failure, not as CI success and not as a failed arithmetic test. Re-run when a GitHub-hosted runner is available.
+
+## ممیزی تکمیلی روش و اعداد مدل Rijeka 2025 — 2026-12-17
+
+- ممیزی روش‌شناختی تفصیلی در `datasets/INA-MOL-Rijeka-2025/METHODOLOGY-REVIEW-2026-12-17.md` و جدول کنترل اعداد در `model-metric-reconciliation.csv` ثبت شد.
+- ناسازگاری‌های داخلی مقاله: Table 9 برای XGB-cold از binها مقدار 98.48% در ±0.3 K می‌دهد، درحالی‌که متن 95.1% می‌گوید؛ Table 10 برای XGB-hot مقدار 89.90% در ±1 K می‌دهد، درحالی‌که متن 83.6% می‌گوید. در Table 8 تعداد 114 residual و در Table 10 تعداد 166 residual در binهای چاپ‌شده پوشش داده نشده‌اند.
+- Table 4 طول تاریخچه LSTM را 2–25 ثبت می‌کند، ولی متن روش 2–24 را ذکر می‌کند. مقدار مدل منتخب 12 است.
+- جزئیات time-aware CV، جهت پنجره imputation و اتصال زمان‌مند آزمایش‌های نفت خام به historian منتشر نشده است؛ این‌ها ریسک بازتولیدند، نه اثبات leakage.
+- Rf خروجی استنباطی مدل است، کانال افت فشار وجود ندارد و تطبیق موازنه hot/cold بدون داده خام و Cp هم‌زمان ممکن نیست. این پرونده همچنان فقط source-evidence QA است، نه اعتبارسنجی مستقل.
