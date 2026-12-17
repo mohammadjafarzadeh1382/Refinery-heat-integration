@@ -19,6 +19,9 @@ Two cross-source checks were explicitly documented:
 
 The canonical table, source CSV headers and audit detail now explicitly record these cross-source CP references. This replaces the earlier provisional classification that had treated Case 15 mCp as derived from Q/ΔT.
 
+## Validator provenance correction — 2026-12-17
+
+A code review found that the rerun script's direct-provenance allowlist omitted reported_source_CP_and_enthalpy_change. Nine Zawiya CDU 2026 rows already carried source-reported CP and enthalpy-change values and had direct-check statuses in the archived output, but the script did not recompute them. The allowlist now includes this explicit source provenance. The nine rows reproduce the archived values; all 180 row-level outputs and all 19 dataset-summary rows were independently recalculated and matched the stored outputs after this correction. The total remains 137 direct checks (134 pass, 2 review, 1 fail), 42 derived/non-independent and 1 missing-prerequisite row. This is a script coverage correction, not a change to the source values or the scientific acceptance boundary.
 ## Recalculated 180-row result
 
 Machine-readable outputs: [180-row rerun CSV](stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](stream-energy-balance-audit-rerun-summary-2026-12-16.csv).
