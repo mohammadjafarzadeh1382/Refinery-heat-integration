@@ -1533,3 +1533,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Full interval-level JSON batch was generated locally and its SHA-256/Git blob hash are recorded in the manifest, but the 67 KB JSON batch file is not yet committed. The workflow includes an artifact upload step to retain it when CI can run.
 - Latest GitHub Actions run `50163111462` still failed with empty job-step payloads, no log URLs and no artifacts. Local validation is complete; GitHub-hosted CI remains unverified and the infrastructure cause is unresolved.
 - PR #3 remains open, draft and unmerged. Next gates: obtain a diagnosable/passing GitHub Actions run, commit the full batch JSON (or retrieve it from the workflow artifact), and complete independent review.
+
+
+## Latest CI observation — 2026-12-18
+
+- Latest Actions run `50164063231` failed for both Python matrix jobs. Both jobs expose no steps or log URLs, and the run produced no artifacts; the configured artifact-upload step was not reached.
+- The GitHub-hosted CI failure remains an observability/runner blocker with unknown cause. Do not infer a code failure from the empty job payload.
+- Local seven-case runner execution, 14 pytest tests, compileall and 7/7 schema validation are complete and recorded above. The full interval-level JSON batch remains generated locally but not committed.
