@@ -27,7 +27,7 @@ The repository tree and `datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv` 
 
 Original files are stored under `datasets/raw-public-binaries/EPA/`; the manifest records the original URL, byte count, SHA-256, HTTP result, reuse note and exact relative path. The files are preserved unchanged.
 
-The dedicated validator checks every EPA manifest row against the repository file, verifies byte size and SHA-256, checks PDF signatures, runs ZIP integrity tests and checks the Access database compound-file signature. It also checks the docket crosswalk and runs the Component 3 transcription validator.
+The dedicated validator checks every EPA manifest row against the repository file, verifies byte size and SHA-256, checks PDF signatures, runs ZIP integrity tests and checks the Microsoft ACE Access database signature. It also checks the docket crosswalk and runs the Component 3 transcription validator.
 
 ## 3. Component 3 — distillation-feed chemistry
 
@@ -86,7 +86,7 @@ HHV, density and API gravity must not be used as substitutes for heat capacity, 
 
 | Item | Status |
 |---|---|
-| Component 1 non-CBI ACCDB | Archived; schema/content extraction not yet completed |
+| Component 1 non-CBI ACCDB | Archived; read-only schema inventory completed (209 tables / 1,010 fields); database row values not exported or analysed |
 | Component 2 public ZIP packages | Archived; not thermal stream data |
 | Component 2 all-pollutant ACCDB (569.78 MB) | Not mirrored; exceeds repository single-file policy |
 | Component 2 HAP-only ACCDB (220.07 MB) | Not mirrored; exceeds repository single-file policy |
@@ -108,8 +108,8 @@ A draft EPA crosswalk clarification request is stored under `requests/`; it is n
 | PDF/ZIP/ACCDB integrity checks implemented | PASS — dedicated validator |
 | Component 3 selected and aggregate transcriptions documented | PASS |
 | Component 3 structural/arithmetic QA implemented | PASS |
-| Dedicated path-filtered GitHub Actions workflow | ADDED — run result pending |
-| Full Component 3 Excel workbook acquired | NOT AVAILABLE |
+| Dedicated path-filtered archive GitHub Actions workflow | PASS — run 49936085138 SUCCESS |
+| Component 1 read-only schema inventory | PASS — 209 tables, 1,010 fields, 0 inventory errors; no row values exported |\n| Full Component 3 Excel workbook acquired | NOT AVAILABLE |
 | Component 4 companion spreadsheets acquired | NOT AVAILABLE |
 | Full facility-level non-CBI source submissions screened | NOT COMPLETE |
 | Complete stream-level HEN data acquired | NO |
@@ -128,3 +128,23 @@ Dedicated workflow: `.github/workflows/validate-epa-icr.yml`
 - The ACCDB check uses the Microsoft ACE database header (`00 01 00 00` followed by `Standard ACE DB`), not an OLE compound-file signature.
 
 A passing CI run establishes integrity of the committed files and internal transcription checks only. It does not remove the data-availability limits in Sections 5–6.
+
+
+## 9. Component 1 read-only schema inventory — 17 December 2026
+
+**Result: PASS — schema inventory complete; database record-value analysis not performed.**
+
+- Source: `datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb`.
+- Size: 59,506,688 bytes; SHA-256 `3a0a542b630cab09691b6514e696439e38d476410848d552bbd0cb2542faa171`, matching the acquisition manifest.
+- Reader: Jackcess 5.0.4 / Java 17; source opened read-only.
+- 209 user tables, 1,010 field definitions, eight Access field types, zero table inventory errors.
+- Selected contextual tables include process_units (5,067 rows), process_heaters (3,168), generation_units (1,774), cooling_water_systems (779), cooling_water_system_process_units (2,361), fuel_consumption (59), hydrogen_plant_vents (89), catalytic_cracking_units (115), catalytic_reforming_units (160), delayed_coking_units (75) and facility_information (146).
+- Relevant schema fields include process-unit throughput capacity / actual throughput / steam demand; process-heater rated heat-input capacity / average heat-input rate / operating hours / air-preheat temperature; boiler heat-input and steam-generation capacity / steam pressure; cooling-water flow / make-up rates; and facility fuel-consumption categories.
+- No obvious dedicated exchanger, hot/cold stream, HEN-connectivity or timestamped historian tables were identified from the schema inventory. These contextual fields do not establish exchanger duty, stream Cp, enthalpy, U-value, pressure drop or fouling behaviour.
+- No record values, facility identifiers or sample rows were exported. Table row counts and schema names alone do not certify representativeness, field units, measurement provenance or completeness.
+- Generated outputs: `component1-schema/generated/`; scientific-suitability review: `component1-schema/SCIENTIFIC-SUITABILITY-REVIEW.md`.
+- Schema workflow: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872 — SUCCESS.
+- Archive validator rerun: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862 — SUCCESS.
+- Generated inventory commit: `3b2e0c6318211740244cf587f2924b12340de0d8`.
+
+The dataset is accepted for public refinery facility/unit and energy-context use, alongside the limited Component 3 feed-chemistry transcriptions. It is **not** accepted as a stream-level HEN benchmark or raw historian validation dataset.
