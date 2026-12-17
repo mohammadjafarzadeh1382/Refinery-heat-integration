@@ -58,3 +58,20 @@ Do not combine all these tasks into one target or one training dataset. Use sepa
 - 2024 thesis repository record: https://www.croris.hr/crosbi/publikacija/ocjenski-rad/864676
 - 2024-online/2025-issue paper: https://doi.org/10.1080/10916466.2024.2399738
 - 2025 full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12390047/
+
+
+## 7. Additional full-abstract extraction: 2022 E005A/E005B poster
+
+The complete abstract and graphical summary are available in the official 2022 conference Book of Abstracts (printed page 43; PDF text lines 1953–2009). This enables a more specific extraction than the initial metadata-only entry:
+
+- Title: “Fouling Deposition Monitoring Using Neural Network Models with Estimated Unmeasured Process Variables in Crude Oil Pre-Heat Heat Exchangers”.
+- Authors: Nikola Rimac and Željka Ujević Andrijić, University of Zagreb, Faculty of Chemical Engineering and Technology.
+- The abstract describes an exchanger set in the crude-oil preheat section. The process schematic explicitly labels two serial exchangers E005A and E005B.
+- The measured variables include hot-stream inlet temperatures; the authors state these were estimated from known surrounding variables, exchanger design equations and crude-oil physicochemical properties.
+- The neural-network procedure estimates the fouling factor and provides information about fouling rate/trend for cleaning planning.
+- The plotted timeline spans approximately 0–60,000 minutes (about 41.7 days). This is only the graph's displayed time axis; it is **not** a confirmed raw row count, sampling interval or exact data-period length.
+- The abstract does not name the refinery, provide an asset tag crosswalk beyond E005A/E005B, identify exact predictor variables, report dataset row count or describe train/test validation. It cites Kashani et al. (2012) and Jafari Nasr & Majidi Givi (2006).
+
+**Important boundary:** This is a multi-exchanger soft-sensor/fouling-monitoring poster. It cannot yet be identified with the single exchanger / 61,170-row Sensors 2025 case. It may represent a separate asset configuration or an earlier/related analysis; tag and historian lineage remain unverified.
+
+Official source: https://www.fkit.unizg.hr/images/50011342/KNJIGA_SAZETAKA_XIV_SMLKI_2022.pdf (printed page 43).
