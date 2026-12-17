@@ -55,8 +55,6 @@ def main():
   v=num(r,"conversion_pct")
   if v<0 or v>100:
    quality_flags.append({"table":"cracking_operations.csv","row_number":row_no,"record_key":r["unit_id"],"field":"conversion_pct","value":r["conversion_pct"],"severity":"critical","rule":"conversion_pct must be within 0..100 percent"})
- for row_no,r in enumerate(labels if "labels" in locals() else [],start=2):
-  pass
  controls=d["process_control_loops.csv"]; control_uids=[]
  for r in controls:
   assert "_LOOP_" in r["loop_id"]; control_uids.append(r["loop_id"].rsplit("_LOOP_",1)[0])
@@ -127,6 +125,9 @@ def main():
   "- All supplied timestamps parse; ranges are recorded in profile-summary.json.","",
   "## Data-quality flags","",f"- Critical physical-domain flags: {len(quality_flags)}.",
   "- conversion_pct above 100% is physically impossible and is retained in the source file but excluded from valid-range modelling unless corrected by the publisher.",
+  "- Row-level details are in data-quality-flags.csv.","",
+  "## Data-quality flags","",f"- Critical physical-domain flags: {len(quality_flags)}.",
+  "- conversion_pct above 100% is physically impossible; the original row is retained and flagged, not silently corrected.",
   "- Row-level details are in data-quality-flags.csv.","",
   "## Diagnostic results (not physical validation)","",
   f"- Tray number vs. distillation temperature Pearson r: {profile['diagnostic_correlations_not_validation']['distillation_tray_number_vs_temperature']}.",
