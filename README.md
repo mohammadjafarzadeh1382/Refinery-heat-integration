@@ -159,3 +159,10 @@ The research workflow is controlled through the [Research Management System](res
 - [Independent MUC/MNM/GAMS QA report](datasets/min-matches-benchmarks/validation/QA-REPORT.md): 51 MUC inputs, 54 derived MNM instances and 18 GAMS files; 1,750 interval residual checks passed.
 - [Large-scale generator provenance](datasets/min-matches-benchmarks/UPSTREAM-LARGE-SCALE-GENERATOR-PROVENANCE.md) explains the 3 MIP-only large-scale outputs whose generated MUC snapshots are not archived.
 - The archive is algorithmic benchmark data only, not refinery historian evidence.
+
+
+## Repository-wide data staging and integration controls
+
+The generated source-cell staging layer is documented under [`datasets/processed/quality-and-normalization/`](datasets/processed/quality-and-normalization/README.md). It contains 16,705,742 manifest-listed source-cell records in 17 compressed shards; these are **not** process observations. Workbook extraction is bounded (84 sheets profiled, 21 incomplete; at least 201,579 nonempty cells omitted). The staging data are not approved for direct model training.
+
+Read the [pipeline methods and limitations](datasets/processed/quality-and-normalization/PIPELINE-METHODS-AND-LIMITATIONS.md), [staging data dictionary](datasets/processed/quality-and-normalization/STAGING-DATA-DICTIONARY.md), [canonical integration contract](research-management/CANONICAL-DATASET-SCHEMA-AND-INTEGRATION-v1.md) and [current research status](research-management/CURRENT-STATUS.md) before constructing a modelling cohort. Laboratory, cement-rig, process-dynamic, refinery-context and refinery-stream records must remain separate unless physical, temporal, provenance and licence compatibility are demonstrated.
