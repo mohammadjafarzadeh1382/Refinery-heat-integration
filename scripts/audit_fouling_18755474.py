@@ -4,8 +4,10 @@ from __future__ import annotations
 import json, statistics
 from collections import Counter
 from datetime import date, datetime, time
+import re
 from pathlib import Path
 from openpyxl import load_workbook
+from openpyxl.utils.datetime import from_excel, WINDOWS_EPOCH
 
 ROOT = Path("datasets/open-data-2022-plus")
 RAW = ROOT / "raw/18755474"
@@ -37,6 +39,12 @@ def parse_date(value):
         return value
     if isinstance(value, date):
         return datetime.combine(value, time.min)
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        try:
+            converted = from_excel(value, epoch=WINDOWS_EPOCH)
+            return converted if isinstance(converted, datetime) else None
+        except (ValueError, OverflowError):
+            return None
     if isinstance(value, str):
         try:
             return datetime.fromisoformat(value.strip())
@@ -49,6 +57,15 @@ def parse_time(value):
         return value
     if isinstance(value, datetime):
         return value.time()
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        try:
+            converted = from_excel(value, epoch=WINDOWS_EPOCH)
+            if isinstance(converted, datetime):
+                return converted.time()
+            if isinstance(converted, time):
+                return converted
+        except (ValueError, OverflowError):
+            return None
     if isinstance(value, str):
         try:
             return time.fromisoformat(value.strip())
@@ -103,6 +120,13 @@ def profile_workbook(path: Path) -> dict:
             profile = {"column":name,"unit":units[j],"nonempty_count":len(vals)}
             if nums:
                 profile.update({"numeric_count":len(nums),"min":min(nums),"max":max(nums),"mean":statistics.fmean(nums)})
+            if nums and units[j] == "°C":
+                extreme = [{"source_row_1based":data_start+i+1,"value":float(r[j])}
+                           for i,r in enumerate(data_nonempty)
+                           if j < len(r) and isinstance(r[j],(int,float)) and (float(r[j]) > 300 or float(r[j]) < -50)]
+                profile["extreme_temperature_candidates_gt300_or_lt_minus50_C"] = extreme
+            if nums and "pa" in name.lower():
+                profile["negative_pressure_reading_count"] = sum(1 for r in data_nonempty if j < len(r) and isinstance(r[j],(int,float)) and float(r[j]) < 0)
             column_profiles.append(profile)
 
         lower = [h.strip().lower() for h in headers]
@@ -114,10 +138,11 @@ def profile_workbook(path: Path) -> dict:
                 d = parse_date(r[date_idx]) if date_idx < len(r) else None
                 if d is None:
                     continue
-                if time_idx is not None and time_idx < len(r):
-                    t = parse_time(r[time_idx])
-                    if t is not None:
-                        d = datetime.combine(d.date(),t)
+                if time_idx is not None:
+                    t = parse_time(r[time_idx]) if time_idx < len(r) else None
+                    if t is None:
+                        continue
+                    d = datetime.combine(d.date(),t)
                 timestamps.append(d)
         deltas = [(b-a).total_seconds() for a,b in zip(timestamps,timestamps[1:])]
         positive = [x for x in deltas if x > 0]
@@ -125,6 +150,7 @@ def profile_workbook(path: Path) -> dict:
         if timestamps:
             timestamp_stats = {
                 "count":len(timestamps),
+                "missing_timestamp_row_count":len(data_nonempty)-len(timestamps),
                 "first":min(timestamps).isoformat(),
                 "last":max(timestamps).isoformat(),
                 "duplicate_timestamp_count":len(timestamps)-len(set(timestamps)),
@@ -142,7 +168,7 @@ def profile_workbook(path: Path) -> dict:
                 if len(vals) < 2:
                     continue
                 key, value = vals[0], vals[1]
-                if key.lower() in {"orcid","email","e-mail"} or "@" in value:
+                if key.lower() in {"orcid","email","e-mail","name"} or "@" in value or re.fullmatch(r"\\d{4}-\\d{4}-\\d{4}-\\d{4}", value):
                     continue
                 metadata_kv.append({"field":key,"value":value})
 
