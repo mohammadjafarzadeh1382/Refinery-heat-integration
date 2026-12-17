@@ -48,13 +48,21 @@ def main():
             raise AssertionError(f"Missing inherited process/product label at source row {row['source_excel_row']}")
     if counts != EXPECTED_COUNTS:
         raise AssertionError(f"Unexpected sector row counts: {counts}")
-    if len(summary) != 4 or len(groups) < 4:
+    if len(summary) != 5 or len(groups) != 62:
         raise AssertionError("Sector reconciliation or product-group inventory is incomplete")
     for row in summary:
         process_diff = abs(float(row["process_heat_difference_vs_preview_PJ_per_year"]))
         waste_diff = abs(float(row["waste_heat_difference_vs_preview_PJ_per_year"]))
+        cached_process = float(row["cached_formula_process_heat_PJ_per_year"])
+        cached_waste = float(row["cached_formula_waste_heat_PJ_per_year"])
+        calculated_process = float(row["calculated_process_heat_15_200_PJ_per_year"])
+        calculated_waste = float(row["calculated_waste_heat_15_200_PJ_per_year"])
         if process_diff > 0.5 or waste_diff > 0.5:
             raise AssertionError(f"Calculated sector total differs from rounded public preview: {row['sector']}")
+        if abs(cached_process - calculated_process) > 1e-8 or abs(cached_waste - calculated_waste) > 1e-8:
+            raise AssertionError(f"Cached workbook formula result does not match independent sum: {row['sector']}")
+        if row["status"] != "PASS":
+            raise AssertionError(f"Sector reconciliation not marked PASS: {row['sector']}")
     if not (OUT / "raw-grid-01-dataset.csv").is_file() or not (OUT / "raw-grid-02-references.csv").is_file():
         raise AssertionError("Raw-grid sheet exports are missing")
     if not (OUT / "WORKBOOK-INSPECTION.md").read_text(encoding="utf-8").startswith("# EU28 workbook inspection"):
@@ -69,7 +77,7 @@ def main():
         "structured_source_rows": len(records),
         "sector_row_counts": counts,
         "process_product_group_count": len(groups),
-        "sector_summary_rows": len(summary),
+        "sector_summary_rows": len(summary),\n        "sector_summary_formula_cache_checks": "PASS",
         "checks": [
             "original file size and SHA-256",
             "XLSX ZIP package integrity",
