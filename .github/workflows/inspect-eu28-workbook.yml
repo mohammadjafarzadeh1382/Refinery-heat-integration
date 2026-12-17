@@ -6,6 +6,7 @@ on:
     paths:
       - 'datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx'
       - 'datasets/EU28-industrial-waste-heat-2020/extract_workbook.py'
+      - 'datasets/EU28-industrial-waste-heat-2020/validate_eu28_workbook.py'
       - '.github/workflows/inspect-eu28-workbook.yml'
   pull_request:
     paths:
@@ -34,6 +35,7 @@ jobs:
           set +e
           python datasets/EU28-industrial-waste-heat-2020/extract_workbook.py > /tmp/eu28-inspection.log 2>&1
           rc=$?
+          if [ $rc -eq 0 ]; then python datasets/EU28-industrial-waste-heat-2020/validate_eu28_workbook.py >> /tmp/eu28-inspection.log 2>&1; rc=$?; fi
           cat /tmp/eu28-inspection.log
           exit $rc
       - name: Preserve diagnostic log when inspection fails
