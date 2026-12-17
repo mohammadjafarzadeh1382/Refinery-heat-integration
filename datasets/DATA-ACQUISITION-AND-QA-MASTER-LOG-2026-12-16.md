@@ -264,3 +264,13 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Generated outputs commit: 2e2330f5ad4a53ddda95a8cf2d486d314f2d6bf9.
 - The workflow verified original XLSX size/hash/package integrity, both worksheet exports, 213 unique records, 62 groups, independent all-temperature and 15–200°C sums, all five formula-cache comparisons, and preview rounding. The validator result is PASS.
 \n\n- Dedicated workflow run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171 — SUCCESS.\n- Tested workflow commit: 59611dced12902ccf53e9dfce52864b7c93d114a.\n- Generated outputs commit: 2e2330f5ad4a53ddda95a8cf2d486d314f2d6bf9.\n- The workflow verified original XLSX size/hash/package integrity, both worksheet exports, 213 unique records, 62 groups, independent all-temperature and 15–200°C sums, all five formula-cache comparisons, and preview rounding. The validator result is PASS.\n
+
+## 2026-12-17 — IndustryHeat-EU v1.2.0 acquisition, analysis and QA
+
+- Acquired original Zenodo v1.2.0 archive from record 22728673 (version DOI 10.5281/zenodo.22728673; concept DOI 10.5281/zenodo.17414345; CC BY 4.0).
+- Original ZIP: 79,524 bytes; MD5 cfbd67e25fb59fd0923f93e5f76b6c13; SHA-256 e7766bbedf7cd8c43141a2652bb02f6f8f96b454122dfee581d675a4ec907c30. ZIP CRC validation passed; all 62 members extracted unchanged.
+- Inventory: 56 CSV tables (final energy/useful energy for EU27 aggregate plus 27 Member States), each 7 category rows x 13 columns; 12 subsectors; 313 process-category mappings.
+- EU27 totals: final energy 2,222.588337 TWh; useful energy 1,266.026254 TWh. Chemicals final energy 513.096678 TWh; useful energy 299.707184 TWh.
+- Citation audit found original embedded JSON and BibTeX point to 10.5281/zenodo.17414346 (v1.0.0). The v1.2.0 version DOI is 10.5281/zenodo.22728673; concept DOI is 10.5281/zenodo.17414345. Original source metadata remains unchanged; corrected citation is supplied.
+- Scientific boundary: EU27 sector-level context only. No separate petroleum-refining subsector; 100–400°C cannot be split at 200°C; no plant-level streams, HEN, exchanger or fouling/historian data.
+- Detailed report: datasets/IndustryHeat-EU-2026/QA-REPORT.md. Dedicated CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294 SUCCESS; tested commit 5a161b9bc0e42efe9453d2d37976281b293d21d6; generated archive/analysis outputs commit f7c5db581158ab0665408fe858207f120a729f3c.
