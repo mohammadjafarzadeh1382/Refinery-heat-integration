@@ -1160,3 +1160,9 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - These two source packages improve aggregate refinery evidence and literature lineage documentation; they do not supply raw timestamps, tag dictionaries, fouling resistance trends, cleaning events or pressure-drop histories.
 - Independent refinery Historian validation remains blocked. Keep all aggregate, published-table, calculated, digitized, simulated and synthetic evidence classes separate.
 - Next source audit: time-resolved industrial deposit-aging/fouling evidence under `industrial-refinery-fouling/PREEM-US`; treat as pending until full source and data boundaries are verified.
+
+
+### Verification note — aggregate QA workflow
+
+- Both new aggregate CSV files were read back from GitHub and manually checked: Suez has 5 well-formed 9-column rows; Swedish has 5 reconciliation rows with expected PASS/DIAGNOSTIC_ONLY statuses.
+- Dedicated GitHub Actions workflow run 50113312117 did not execute its job steps: both attempts ended with runner_id=0, no runner name and no steps. Record as runner-assignment/infrastructure failure, not as CI success and not as a failed arithmetic test. Re-run when a GitHub-hosted runner is available.
