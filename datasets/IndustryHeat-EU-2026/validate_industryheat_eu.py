@@ -84,8 +84,10 @@ def main():
         raise AssertionError("Concept DOI reconciliation missing")
     if summary["citation_reconciliation"]["embedded_json_citation_doi"] != "10.5281/zenodo.17414346":
         raise AssertionError("Expected stale embedded v1.0.0 DOI was not detected")
-    if not (PROCESSED / "citation-v1.2.0.bib").is_file():
-        raise AssertionError("Corrected v1.2.0 citation missing")
+    if summary["citation_reconciliation"]["embedded_bibtex_doi"] != "10.5281/zenodo.17414346":
+        raise AssertionError("Expected stale embedded BibTeX v1.0.0 DOI was not detected")
+    if not (PROCESSED / "citation-v1.2.0.bib").is_file() or not (PROCESSED / "CITATION-RECONCILIATION.md").is_file():
+        raise AssertionError("Corrected v1.2.0 citation or reconciliation note missing")
 
     print("IndustryHeat-EU validation PASS")
     print("Original ZIP: MD5/SHA-256 and CRC PASS")
