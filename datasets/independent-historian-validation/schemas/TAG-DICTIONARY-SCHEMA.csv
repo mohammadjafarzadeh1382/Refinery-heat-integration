@@ -1,0 +1,1 @@
+dataset_id,source_tag,canonical_variable,equipment_id,stream_id,measurement_location,process_side,measurement_role,raw_unit,canonical_unit,conversion_factor,conversion_offset,conversion_expression,valid_min,valid_max,expected_cadence,timezone,calibration_reference,measurement_uncertainty,source_reference,mapping_status
