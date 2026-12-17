@@ -7,7 +7,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | Folder | What is archived | Important limitation |
 |---|---|---|
 | `PINCHCO-Case-23-Bandar-Imam` | 6 hot + 10 cold streams; utility data and balance checks | Source describes a simplified grass-roots study; C10 has ~13.044% balance discrepancy |
-| `PINCHCO-Case-24-Crude-Fractionation` | 11 hot + 2 cold streams; utility data and balance checks | Source PDF binary not mirrored |
+| `PINCHCO-Case-24-Crude-Fractionation` | 13 streams (11 hot/2 cold); 2 utilities; Tables 24.2–24.4 and Figure 24.5; reduced-grid bands | 13/13 stream-duty checks pass (max residual 0.05 kW); aggregate balance −0.02 kW; Table 24.2 utility/area/TAC arithmetic reproduced; CI 50046880287 SUCCESS; independent HEN synthesis still open |
 | `Zawia-refinery-2026` | 3 hot + 4 cold streams, reported mCp, energy-balance validation, retrofit targets/economics | CC BY-NC 4.0; table/prose count inconsistency flagged in README |
 | `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot streams + 4 sequential crude-feed stages; 19 exchangers; 16 TBP points; utility targets; detailed Tables 3/4 retrofit area and cost records | Two derived CP values corrected; source Table 4 cost rows are USD 84 below stated total; not raw historian or fouling time series |
 | `Canadian-FCC-refinery-2012` | 15 exchanger service rows, operating/economic inputs, utility targets | Simplified plant-based case; mCp not published; non-commercial reproduction with attribution |
@@ -228,3 +228,5 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [Algiers refinery evidence-family record](industrial-refinery-fouling/ALGIERS-REFINERY/README.md): E101 CBA/FED, E102 and 2019 E101 CBA lineage; literature-derived metadata only, no raw historian.
 - [Source lineage review](industrial-refinery-fouling/ALGIERS-REFINERY/SOURCE-LINEAGE-REVIEW-2026-12-17.md): five-publication audit, exact 2019 cross-paper period, flow-range mismatch and 10^3 reciprocal-U unit-basis issue.
 - [Data availability and request status](industrial-refinery-fouling/ALGIERS-REFINERY/DATA-AVAILABILITY-AND-REQUEST-STATUS.md): no raw rows acquired; request remains DRAFT / NOT SENT.
+
+Case 24 full QA: `PINCHCO-Case-24-Crude-Fractionation/validation/PREPROCESSING-AND-BENCHMARK-QA-REPORT.md`; the original PINCHCO PDF remains linked, not mirrored.
