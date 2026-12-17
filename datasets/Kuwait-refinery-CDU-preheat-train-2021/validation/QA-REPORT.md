@@ -1,7 +1,7 @@
 # Kuwait CDU preheat-train — source transcription and QA report
 
 - Status: **PASS_WITH_TWO_DERIVED_CP_CORRECTIONS**
-- Generated UTC: 2026-12-17T02:58:25+00:00
+- Generated UTC: 2026-12-17T02:58:46+00:00
 - Source: Alhajri et al. (2021), Case Studies in Thermal Engineering 26, 101030.
 - DOI: https://doi.org/10.1016/j.csite.2021.101030; article licence CC BY 4.0.
 
