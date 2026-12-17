@@ -14,7 +14,7 @@ This is a refinery-specific global plant-level decarbonization dataset associate
 
 The article reports coverage of 1,062 detailed refineries, including 855 operational refineries in 2020 representing 99.66% of global refining capacity, and 207 projected new refineries through 2035.
 
-The study evaluates four energy-efficiency improvement measures and nine decarbonization technologies. This is directly relevant to refinery-level energy efficiency and decarbonization context, but it does not automatically provide exchanger-level process-stream measurements for Pinch/HEN design.
+The study evaluates four energy-efficiency improvement measures: distillation efficiency, flue-gas waste-heat recovery, circulating cooling-water optimization, and furnace/boiler efficiency. It also evaluates nine decarbonization options: bio-crude, post-combustion CCS and oxy-combustion for furnaces/boilers, post-combustion CCS and oxy-combustion for FCC, post-combustion CCS for SMRs, eSMR with CCS, biomass gasification and solar-PV electrolysis. The model projects pathways from 2021 to 2070. The paper's stated process-emission boundary focuses on furnaces/boilers, FCC and SMR; emissions from electricity consumption are excluded. This is directly relevant to refinery-level energy efficiency and decarbonization context, but it does not automatically provide exchanger-level process-stream measurements for Pinch/HEN design.
 
 ## 2. Version lineage and repository policy
 
@@ -58,7 +58,7 @@ The process-unit workbook is the key source for refinery plant/process-unit emis
 - validating fouling, coking or heat-transfer degradation;
 - designing an exchanger network without stream-level temperatures, flows, heat capacities and exchanger mapping.
 
-Do not convert annual plant/process-unit emissions into stream-level heat duties. Preserve the distinction between plant-level emissions, process-unit emissions, energy-efficiency scenarios and actual process-stream measurements.
+Do not convert annual plant/process-unit emissions into stream-level heat duties. Preserve the distinction between plant-level emissions, process-unit emissions, energy-efficiency scenarios and actual process-stream measurements. Also preserve the paper's stated boundary that electricity-consumption emissions are excluded; do not describe the reported process emissions as a complete refinery carbon footprint.
 
 ## 5. Model-code relationship
 
