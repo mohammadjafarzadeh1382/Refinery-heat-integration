@@ -1,0 +1,19 @@
+name: Validate REF-X hot-end refinery evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/industrial-refinery-fouling/REFX-HOTEND/**'
+      - '.github/workflows/validate-refx-hotend.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate REF-X evidence
+        run: python datasets/industrial-refinery-fouling/REFX-HOTEND/validate_source_evidence.py
