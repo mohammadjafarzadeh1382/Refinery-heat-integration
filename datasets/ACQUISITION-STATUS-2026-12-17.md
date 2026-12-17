@@ -309,3 +309,18 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Cleaning-timing validation is limited to seven threshold-crossing data sets from refinery A. Option 1 had three predictions within ±10%; Option 2 had six within ±10%, one >±20%. One non-monotonic Rf drop created a large forecast error.
 - Raw row counts, sampling cadence, calendar date ranges, tag dictionary, detailed cleaning logs, company-to-refinery mapping and redistribution permission are not public in the article. No raw plant data were acquired.
 - Status: full six-page source reviewed and quantitative tables extracted; author/company raw-data access remains OPEN.
+
+
+## 22. Brazil 2025 — 25-exchanger, 57,225-record field dataset claim
+
+- Primary source: Soares et al. (2025), *Journal of Bioengineering, Technologies and Health* 8(4), 363–369, DOI 10.34178/jbth.v8i4.523.
+- Detailed audit: `literature/BRAZIL-2025-25-EXCHANGER-INDUSTRIAL-DATASET-AUDIT-2026-12-17.md`; comparative review row FOU-37.
+- Article reports one southeastern Brazilian refinery, 25 shell-and-tube HXs in seven branches, and 57,225 CSV records from 2014-09-01 to 2021-07-25. The raw CSV is not made public and is described as confidential.
+- Signals named in the paper: hot/cold inlet/outlet temperatures, hot/cold flow rates, operational U coefficients and Rf target. Full data dictionary, Rf equation, units, row allocation by exchanger and sample cadence are not disclosed.
+- Data preprocessing order in paper: remove Rf≤0; build X from all non-Rf fields; apply MinMaxScaler then StandardScaler; subsequently split 80/20. Train-only scaling is not documented and possible test leakage is flagged.
+- 80/20 split is not described as chronological. LSTM/Hybrid model diagrams show sequence dimension 1; true multi-time-window design is not documented.
+- Reported R²: DNN 0.3049, LSTM 0.29458, Hybrid 0.29720. Do not interpret as strong predictive validation.
+- U fields are predictor variables but their relationship to target Rf is not specified; target circularity remains an unproven but material risk requiring author clarification.
+- A related 2023 Brazilian real-CDU study by Apio et al. is known, but a shared refinery, process tags or historian archive have not been established. Keep their lineage separate pending evidence.
+- No raw CSV was downloaded or committed. No author contact was sent. Data licence/reuse permission remains unknown.
+- Status: full seven-page article extraction and methodological audit completed; raw data acquisition remains OPEN.
