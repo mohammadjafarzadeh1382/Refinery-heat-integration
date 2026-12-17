@@ -189,3 +189,13 @@ The three additions above do not close the outstanding raw-data requests. Preem 
 - Independent CI run 49949351813 succeeded: 18 CSV cases, 213 process streams (123 hot/90 cold), one XLSX workbook, 16 semicolon-delimited and 2 comma-delimited CSVs; zero QA flags.
 - Derived canonical view, case profiles, SHA-256 file inventory and non-destructive QA report are archived under datasets/OpenHENS-benchmarks/processed/.
 - Mixed-sector academic/industrial benchmark archive; not refinery-only. The upstream MIT software licence does not automatically grant data rights for all third-party literature cases.
+
+
+### Minimum-matches MUC/MNM benchmark archive — 17 December 2026
+- Independent audit CI [49953349492](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953349492) completed successfully.
+- 51 original MUC files / 1,537 parsed records, 54 derived MNM instances, 18 GAMS files; SHA-256 inventory covers 123 files.
+- 1,750 temperature-interval residual recurrences checked; zero failures. Zero MIP structural errors and zero critical flags.
+- All 51 same-name raw/MNM pairs are dimension-compatible when MNM is allowed to omit unused utility streams (6 cases).
+- Three MNM large-scale files (4–6) were confirmed in the upstream generator source; their generated MUC snapshots are not archived. The generator method and source revision are documented under datasets/min-matches-benchmarks/.
+- Review flags: reversed hot utility temperature direction in Furman–Sahinidis 6sp1; two extra numeric fields in 7sp4; four GAMS parameter scripts use clock-based seeds. Raw values remain unchanged.
+- This is an algorithmic benchmark archive, not refinery historian evidence. No solver compilation/run was performed.
