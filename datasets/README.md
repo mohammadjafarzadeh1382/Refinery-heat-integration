@@ -28,7 +28,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 
 | Folder | Archived status | Limitation |
 |---|---|---|
-| `Oilfield-treatment-stabilization-2026` | Published aggregate energy-saving and payback results | Oil-field facility, not refinery; stream data available from authors on request |
+| `Oilfield-treatment-stabilization-2026` | Published Table 1 six-stream transcription, Table 2/3 exchanger records, Table 4 energy comparison and reproducible CP/area QA | Oil-field OPSU, not refinery; not raw historian; Table 4 scale/arithmetic discrepancies and Table 1 stream-4 notation remain open; Table 5 not transcribed |
 
 ## Academic HEN / Pinch benchmark archives
 
@@ -46,13 +46,21 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 |---|---|---|
 | `EU28-industrial-waste-heat-2020` | Original CC BY 4.0 XLSX recovered (83,341 bytes; SHA-256 verified) plus preview aggregates | Refinery subset is distillation reboiler/condenser aggregate data, not full stream table |
 | `IndustryHeat-EU-2026` | Original v1.2.0 ZIP archived (79,524 bytes; MD5/SHA-256 verified), 62 members extracted, 56 CSVs and 313-row process mapping validated | EU27 sector-level context only; no refinery-specific subsector or stream/HEN data |
-| `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
+| `synthetic-refinery-data/OIL-019-XpertSystems` | 8 original CSVs, 210,820 rows, 30 refinery IDs / 360 units, pinned manifest, structural QA, profile JSON and row-level quality flags | Synthetic CC-BY-NC-4.0 sample only; one FCC conversion value is 102.17%; labels are uncoupled and no industrial validation claim is allowed |
 | `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
 
 ## Raw refinery data acquisition register
 
 - `RAW-REFINERY-DATA-PRIORITY-REGISTER.csv`: machine-readable list of public, downloaded, partially downloaded and access-gated refinery data sources, with explicit suitability for heat-integration analysis.
 - `RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md`: details the newly verified EPA Component 3 raw distillation-feed route (130 facility submissions) and the remaining data-access barriers.
+
+## Newly structured published-source evidence (17 December 2026)
+
+- `Oilfield-treatment-stabilization-2026/streams/published-stream-table.csv`: six published OPSU streams transcribed from Table 1; stream 4 source notation “15.373” is separately interpreted as 15,373 kW based on CP×ΔT and remains flagged for author confirmation.
+- `Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-2.csv` and `published-exchanger-table-3.csv`: published exchanger/utility entries; independent areas recalculated within 2%.
+- `Oilfield-treatment-stabilization-2026/processed/computed-audit.json`: reproducible stream CP/duty and exchanger-area audit; Table 4 scale/arithmetic conflicts preserved.
+- `synthetic-refinery-data/OIL-019-XpertSystems/processed/QA-REPORT.md`: structural profile and scientific disposition for the 210,820-row synthetic sample; one impossible conversion_pct value is flagged.
+- `IndustryHeat-EU-2026/`: 56 CSV tables, 28 geographic regions and 313 process-to-energy mappings from pinned v1.2.0 archive; macro industrial context only, not HEN streams.
 
 ## Newly structured published-source evidence (15 December 2026)
 
