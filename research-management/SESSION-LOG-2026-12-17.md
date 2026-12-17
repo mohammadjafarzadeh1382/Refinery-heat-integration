@@ -135,3 +135,10 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - The Suez and Swedish source packages are now documented at aggregate level. Neither closes the central raw-Historian acquisition gap.
 - Next technical priority remains auditing sources that may expose time-resolved fouling/deposit-aging behaviour (including the Preem/US deposit-aging publication already catalogued under `industrial-refinery-fouling/PREEM-US`). Before adding records, verify the exact source, measurement cadence, data availability, reuse rights and whether reported time windows are raw observations or derived summaries.
 - Do not claim that the 2018 deposit-aging paper has been newly audited in this session; it is a next-step candidate only.
+
+
+### Aggregate QA verification status
+
+- Manually re-read both new CSV outputs from GitHub after commit. Suez recalculation CSV: 5 data rows, 9 columns on every row; the principal Mode 1 and Mode 2 percentages match the documented calculations. Swedish reconciliation CSV: 5 data rows; three aggregate identities and stream count pass; the 146 MW inventory difference remains DIAGNOSTIC_ONLY.
+- Added dedicated workflow `.github/workflows/validate-aggregate-refinery-qa.yml` and validator `scripts/validate_aggregate_refinery_qa.py`.
+- Workflow run [50113312117](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50113312117) was triggered, but both attempts failed before any job step: GitHub reported runner_id=0, empty runner_name and no steps. This is recorded as a runner-assignment/infrastructure failure; it is **not** represented as a data-test failure or a successful CI run. Retry remains subject to runner availability.
