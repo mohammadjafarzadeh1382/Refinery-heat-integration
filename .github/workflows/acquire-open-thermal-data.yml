@@ -7,6 +7,7 @@ on:
     paths:
       - "scripts/acquire_open_thermal_datasets.py"
       - "scripts/validate_open_data_manifest.py"
+      - "scripts/audit_fouling_18755474.py"
       - ".github/workflows/acquire-open-thermal-data.yml"
 
 permissions:
@@ -26,11 +27,13 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install downloader dependency
-        run: python -m pip install --disable-pip-version-check requests
+        run: python -m pip install --disable-pip-version-check requests openpyxl
       - name: Download datasets and verify Zenodo checksums
         run: python scripts/acquire_open_thermal_datasets.py
       - name: Re-validate every archived file against manifest
         run: python scripts/validate_open_data_manifest.py
+      - name: Profile raw fouling experiment workbooks
+        run: python scripts/audit_fouling_18755474.py
       - name: Commit acquired data
         run: |
           git config user.name "github-actions[bot]"
