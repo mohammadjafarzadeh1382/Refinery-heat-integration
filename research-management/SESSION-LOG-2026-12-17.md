@@ -172,3 +172,13 @@ Continue the alphabetical dataset audit from the repository's master directory i
 
 - Preem/US source-evidence workflow [50118280805](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50118280805) and master-register workflow [50118280709](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50118280709) were triggered.
 - Both jobs returned runner_id=0, blank runner name and no execution steps. This is a runner allocation/infrastructure failure, not a validator result. No CI success is claimed. All affected files were fetched back from GitHub after commit.
+
+## Algiers and Brazil cross-case audit
+
+- Rechecked publisher sources for Kouidri et al. (2025) Eng DOI 10.3390/eng6050085, Kouidri et al. (2025) SAGE DOI 10.1177/16878132251344071, Apio et al. (2023) DOI 10.1080/00986445.2023.2202316 and Soares et al. (2025) DOI 10.34178/jbth.v8i4.523.
+- Created `literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
+- Found an internal SAGE Table 2 vs Table 3 flow-range conflict for both MFC and MFH; preserved all printed values and flagged for author clarification.
+- Flagged E101/E102 process narrative versus experimental dataset boundary in SAGE; no inference that E102 records are part of the E101 campaign.
+- Confirmed two Algiers 2025 papers share E101 CBA and the same stated 290-day period; they remain one likely overlapping campaign, not two independent datasets.
+- Kept Apio 2023 and Soares 2025 Brazil records separate because no common refinery, tags or historian overlap is established. Distinguished EKF-estimated/smoothed values from measurements.
+- Updated Algiers source-lineage report/README, Brazil Soares and Apio QA, industrial fouling README and master register. No raw Historian data or synthetic observations acquired/created.
