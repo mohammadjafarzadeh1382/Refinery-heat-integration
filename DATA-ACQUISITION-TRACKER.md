@@ -196,3 +196,14 @@ The three additions above do not close the outstanding raw-data requests. Preem 
 - Three MNM large-scale files (4–6) were confirmed in the upstream generator source; their generated MUC snapshots are not archived. The generator method and source revision are documented under datasets/min-matches-benchmarks/.
 - Review flags: reversed hot utility temperature direction in Furman–Sahinidis 6sp1; two extra numeric fields in 7sp4; four GAMS parameter scripts use clock-based seeds. Raw values remain unchanged.
 - This is an algorithmic benchmark archive, not refinery historian evidence. No solver compilation/run was performed.
+
+
+## EPA 2011 Refinery ICR — verified Component 2 archive and schema (17 December 2026)
+
+- 15 original public binaries are now checked against the acquisition manifest: one Component 1 ACCDB, three Component 2 ZIPs and eleven docket PDFs (0074, 0076, 0078–0086).
+- Three Component 2 ZIPs contain 248 file members plus 9 directory entries, 695,910,325 uncompressed bytes. All member SHA-256 values are recorded; CRC, duplicate names, unsafe paths and encryption checks pass.
+- The all-pollutants ZIP embeds one ACCDB member (597,458,944 bytes). It was extracted only to a temporary CI path and opened read-only with Jackcess. Schema: one table, 350,743 rows, 66 fields, 13 indexes, four Access field types; zero table metadata errors; no row values exported.
+- Field names include facility/emission-unit/process/release-point IDs, pollutants, emissions per year, exit-gas temperature/velocity/flow rate, stack dimensions and source/default flags. These are emissions/stack-source descriptors, not process hot/cold stream or HEN data. Row-level measurement/default provenance remains unreviewed.
+- Component 1 schema: 209 tables / 1,010 fields, no row values exported. Component 3 remains a partial PDF-derived transcription; the original workbook is not mirrored. Component 4 companion summary spreadsheets are not mirrored.
+- CI: EPA archive/member audit [49962011794](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49962011794) success; Component 2 schema [49961782408](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961782408) success; latest keyword-screen regeneration CI is [see current workflow runs].
+- Disposition: public multi-refinery facility/emissions context and selected feed chemistry only; not a complete stream-level HEN, exchanger inventory or refinery Historian dataset. CBI is excluded. No row-level database data exported.
