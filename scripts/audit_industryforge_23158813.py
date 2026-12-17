@@ -131,6 +131,32 @@ def main():
             rec["derived_heat_intensity_mwh_per_t"] = heat/prod if isinstance(prod,(int,float)) and prod>0 and isinstance(heat,(int,float)) else ""
         aggregate.append(rec)
 
+    # Audit whether the refinery heat-demand column contains independent
+    # plant-level variation or is generated from a fixed production intensity.
+    heat_intensity_audit = []
+    ratios_by_country = defaultdict(list)
+    for r in refinery_rows:
+        prod = r.get("production_t_per_yr")
+        heat = r.get("heat_demand_mwh_per_yr")
+        if isinstance(prod, (int, float)) and math.isfinite(float(prod)) and prod > 0 and \\
+           isinstance(heat, (int, float)) and math.isfinite(float(heat)):
+            ratios_by_country[str(r.get("country") or "NA")].append(float(heat) / float(prod))
+    all_heat_ratios = [v for vals in ratios_by_country.values() for v in vals]
+    for country, vals in sorted(ratios_by_country.items()):
+        ordered = sorted(vals)
+        heat_intensity_audit.append({
+            "country": country,
+            "refinery_rows_with_production_and_heat": len(vals),
+            "heat_intensity_min_mwh_per_t": min(vals),
+            "heat_intensity_median_mwh_per_t": ordered[len(ordered)//2] if len(ordered)%2 else (ordered[len(ordered)//2-1]+ordered[len(ordered)//2])/2,
+            "heat_intensity_max_mwh_per_t": max(vals),
+            "rows_matching_0_6_within_1e-9": sum(1 for v in vals if abs(v-0.6) <= 1e-9),
+            "distinct_values_rounded_9dp": len({round(v,9) for v in vals}),
+            "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT" if all(abs(v-0.6)<=1e-9 for v in vals) else "VARIABLE_INTENSITY_REQUIRES_SOURCE_REVIEW"
+        })
+    heat_ratio_match_count = sum(1 for v in all_heat_ratios if abs(v-0.6) <= 1e-9)
+    heat_ratio_unique = len({round(v,9) for v in all_heat_ratios})
+
     rights_sensitive = 0
     for r in refinery_rows:
         tags = " ".join(str(r.get(k) or "") for k in ("coord_source","coord_feed","merge_sources","production_source"))
@@ -168,6 +194,7 @@ def main():
     write_csv(OUT/"CHECKSUM-VALIDATION.csv",checks,["path","expected_sha256","observed_sha256","status"])
     write_csv(OUT/"PARQUET-INVENTORY.csv",parquet_rows,["member","rows","row_groups","columns","schema_names","schema_types","metadata_keys"])
     write_csv(OUT/"REFINERY-AGGREGATE-SUMMARY.csv",aggregate)
+    write_csv(OUT/"REFINERY-HEAT-INTENSITY-AUDIT.csv",heat_intensity_audit)
     provenance_rows = []
     provenance_columns = ["data_basis","subprocess_basis","quantity_confidence","production_derivation",
         "energy_calibration_basis","coord_source","coord_feed","id_feed","merge_sources","production_source","merge_events","emissions_basis","co2_basis"]
@@ -233,6 +260,11 @@ def main():
         "refinery_sector_or_route_rows":len(refinery_rows),
         "refinery_unique_facility_ids":len({r.get("facility_id") for r in refinery_rows if r.get("facility_id")}),
         "refinery_country_count":len(refinery_by_country),
+        "heat_intensity_audit":heat_intensity_audit,
+        "heat_intensity_rows_with_production_and_heat":len(all_heat_ratios),
+        "heat_intensity_rows_matching_0_6":heat_ratio_match_count,
+        "heat_intensity_unique_values_rounded_9dp":heat_ratio_unique,
+        "heat_intensity_interpretation":"fixed 0.6 MWh/t recipe/model assumption; not independent plant heat measurement" if all_heat_ratios and heat_ratio_match_count == len(all_heat_ratios) and heat_ratio_unique == 1 else "variable or mixed values; review source lineage",
         "refinery_aggregate_totals":sanitize_json(aggregate_totals),
         "refinery_rows_with_any_concawe_lineage_tag":rights_sensitive,
         "concawe_field_counts":concawe_counts,
@@ -276,6 +308,11 @@ def main():
         "- The plant master is bottom-up pre-anchoring energy data. Carrier files are a separate anchored layer; do not sum them into the master.",
         "- Useful heat and hydrogen are not fuel carriers to add into totals; accounting_basis must be filtered before summing.",
         "- The aggregate production-to-anchor comparison is a scope/reconciliation check, not independent validation; annual heat intensity is a derived screening ratio, not a unit-operation parameter.",
+        "",
+        "## Critical heat-intensity lineage finding",
+        f"- Refinery rows with both production and heat demand: {len(all_heat_ratios)}; rows matching 0.600 MWh/t within 1e-9: {heat_ratio_match_count}; distinct ratios rounded to 9 decimals: {heat_ratio_unique}.",
+        "- If all rows match 0.600 MWh/t, treat heat demand as a fixed model recipe (production × 0.6), not an independently measured plant-level heat-demand observation. It must not be used as empirical refinery heat-intensity variability or independent model validation.",
+        "- Country-level details are in REFINERY-HEAT-INTENSITY-AUDIT.csv.",
         "",
         "## Scientific-use boundary",
         "- Suitable for annual refinery energy-demand, production and emissions context, country-level comparison and heat-integration screening.",
