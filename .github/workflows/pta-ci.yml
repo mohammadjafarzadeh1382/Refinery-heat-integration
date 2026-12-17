@@ -26,7 +26,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   tests:
@@ -70,6 +70,18 @@ jobs:
                   validator.validate(data)
           print(f'Validated PTA JSON outputs from {len(paths)} files')
           PY
+      - name: Commit regenerated PTA outputs to the working branch
+        if: success() && github.event_name == 'push' && matrix.python-version == '3.12'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/pta/CASE-RUNS-2026-12-18.json results/pta/CASE-SUMMARY-2026-12-18.csv results/pta/PROVENANCE-MANIFEST-2026-12-18.json
+          if git diff --cached --quiet; then
+            echo "PTA artifacts already match the committed versions"
+          else
+            git commit -m "chore(data): regenerate PTA reference outputs [skip ci]"
+            git push
+          fi
       - name: Upload PTA reproduction outputs
         if: always()
         uses: actions/upload-artifact@v4
