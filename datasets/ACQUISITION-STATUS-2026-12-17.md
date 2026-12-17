@@ -48,3 +48,13 @@ This report records three newly completed acquisition/review workstreams. It doe
 | OPSU original workbook/Table 5 | Published transcriptions only | Full-precision workbook, Table 5 and source clarifications |
 
 No emails or external requests have been sent. Drafts are stored under requests/. Synthetic samples, published table transcriptions, academic benchmarks, measured plant data and raw historian series remain separate. Overall collection and independent industrial validation are **not complete**.
+
+
+## 4. OpenHENS mixed-sector benchmark archive
+
+- Upstream HEAD checked against pinned revision 5081babe185e2b9c415970de7d269849ac02300b.
+- Independent QA CI: [49949351813](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49949351813) — SUCCESS.
+- 18 CSV cases / 213 process streams (123 hot, 90 cold), 16 semicolon-delimited and 2 comma-delimited CSVs, plus one XLSX practice workbook.
+- Canonical derived process-stream view, per-case profiles, SHA-256 integrity inventory and QA outputs committed under datasets/OpenHENS-benchmarks/processed/.
+- Zero structural or simple temperature-direction QA flags. Walmsley milk-evaporator Number values are reused; composite identifiers retain the distinct descriptions and original numbering.
+- This is a mixed-sector algorithmic benchmark, not 18 refineries. The upstream MIT software licence does not automatically grant data rights for all underlying third-party literature datasets.
