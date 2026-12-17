@@ -235,3 +235,13 @@ Case 24 full QA: `PINCHCO-Case-24-Crude-Fractionation/validation/PREPROCESSING-A
 ## Current dataset inventory and evidence coverage
 
 The authoritative 46-record inventory, folder-alias crosswalk, review-status counts, raw time-series availability and independent refinery-Historian gap are documented in [`research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md`](research-management/DATASET-COVERAGE-AUDIT-2026-12-17.md). The master record is [`research-management/MASTER-DATASET-REGISTER.csv`](research-management/MASTER-DATASET-REGISTER.csv). A CLOSED evidence-review status does not mean raw Historian acquisition or independent validation is complete.
+
+
+## Open industrial Historian and process time-series source register
+
+- `open-industrial-historian/` contains an eight-entry acquisition register covering refinery DCS, chemical/potash plant historians, offshore oil-and-gas operations, well-production time series and a laboratory mini-plant.
+- These sources are not interchangeable with refinery heat-exchanger or fouling Historian data. In particular, Petrobras 3W contains real and simulated/drawn instances that require a real-only manifest; Aker BP Valhall is access-gated; Volve is a large multi-file field archive; and the Gelfilter source's Historian origin remains unconfirmed.
+- Motor Oil Greece is a refinery compressor DCS source, not a heat-exchanger fouling dataset. Arab Potash and Zhejiang are non-refinery industrial DCS sources.
+- TUM continuous-distillation mini-plant data are already archived and checksum-verified under `continuous-distillation-miniplant-2025/`; do not download a second copy.
+- No new binary was acquired by the directory-coverage reconciliation. Check the acquisition register and verify licence, checksums and local destination before any future transfer.
+- See [open industrial Historian source register](open-industrial-historian/README.md) and [machine-readable acquisition register](open-industrial-historian/ACQUISITION-REGISTER.csv).
