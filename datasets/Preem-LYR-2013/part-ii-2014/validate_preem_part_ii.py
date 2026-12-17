@@ -67,10 +67,10 @@ assert len({r["temperature_variable"] for r in hcu_temps}) == 32
 assert sum("/" in r["measured_temperature_source_literal_C"] for r in hcu_temps) == 4
 assert all(r["estimate_highlight_flag"] == "NOT_ASSESSED_FROM_TEXT_EXTRACTION" for r in hcu_temps)
 assert {r["stream_id"] for r in hcu_streams if "truncated" in r["source_extraction_note"].lower()} == {"810-5B", "810-16"}
-assert sum(r["tin_2015_rounds_to_2014_integer"] == "True" for r in crosswalk) == 19
-assert sum(r["target_2015_rounds_to_2014_integer"] == "True" for r in crosswalk) == 19
-assert sum(r["duty_2015_rounds_to_2014_0p1MW"] == "True" for r in crosswalk) == 18
-duty_exceptions = [r for r in crosswalk if r["duty_2015_rounds_to_2014_0p1MW"] != "True"]
+assert sum(r["tin_2015_rounds_to_2014_integer"].lower() == "true" for r in crosswalk) == 19
+assert sum(r["target_2015_rounds_to_2014_integer"].lower() == "true" for r in crosswalk) == 19
+assert sum(r["duty_2015_rounds_to_2014_0p1MW"].lower() == "true" for r in crosswalk) == 18
+duty_exceptions = [r for r in crosswalk if r["duty_2015_rounds_to_2014_0p1MW"].lower() != "true"]
 assert len(duty_exceptions) == 1 and duty_exceptions[0]["hcu_2015_stream_id"] == "810-5B"
 assert abs(float(duty_exceptions[0]["duty_delta_2015_minus_2014_MW"]) - 0.06435) < 1e-8
 
