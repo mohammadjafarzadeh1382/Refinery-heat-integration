@@ -601,7 +601,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 **Disposition: PASS FOR SOURCE ACQUISITION, STRUCTURAL COMPLETENESS AND REFINERY-ID CROSSWALK; OPEN FOR COST-OUTLIER / FIGURE-4 VERSION RECONCILIATION; MODEL STATIC AUDIT ONLY; NOT HEN STREAM DATA.**
 
 - مقاله: Ma et al. (2026), *Nature Chemical Engineering*, 3, 298–310; DOI 10.1038/s44286-026-00394-z.
-- Zenodo v3: record 14059681؛ v11: record 18142145؛ model archive: record 18142127. بررسی صفحه رسمی هر سه رکورد نشان داد concept DOI مشترک 10.5281/zenodo.11200978 است. مقدار اشتباه 11200961 که در manifest و چند سند قبلی وارد شده بود، در manifest، downloader، audit script و source reviews اصلاح شد.
+- Zenodo v3: record 14059681؛ v11: record 18142145؛ model archive: record 18142127. فیلد conceptdoi در metadata رکوردهای Zenodo برای هر سه رکورد 10.5281/zenodo.11200961 را نشان می‌دهد. مقدار 10.5281/zenodo.11200978 که در صفحه‌ها زیر related-work/identifier دیده می‌شود، شناسه مرتبط جداگانه است و نباید با concept DOI اشتباه شود.
 - نسخه v11 شامل 7 XLSX و 2 CSV است؛ نسخه v3 جداگانه حفظ شده و هیچ فایل خامی بازنویسی نشده است.
 - جدول process-unit emissions دارای 1,062 refinery ID یکتا، 10 region و 10 label پیکربندی است؛ در 9 ستون داده هیچ خانه خالی وجود ندارد.
 - refinery IDهای جدول process-unit emissions با Figure 4a برای هر 1,062 ردیف دقیقاً منطبق‌اند. 10 label تفصیلی به labelهای Figure 4a crosswalk شدند؛ مقدار منبعی «Mediumn» در 66 ردیف بدون اصلاح خاموش حفظ و flag شد.
