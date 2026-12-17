@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Compare Figure 4 workbook structure and content between Zenodo v3 and v11."""
-import csv, json
+import csv, json, statistics
 from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
@@ -48,6 +48,8 @@ def main():
     details=[]
     samples=[]
     figure4a_changes=Counter()
+    figure4a_deltas=[]
+    distribution_rows=[]
     for name in sheets:
         if name not in wb3.sheetnames or name not in wb11.sheetnames:
             summaries.append({"sheet":name,"present_v3":name in wb3.sheetnames,"present_v11":name in wb11.sheetnames})
@@ -109,9 +111,34 @@ def main():
                     if x!=y:
                         field=str(header[i]) if i<len(header) else f"column_{i+1}"
                         figure4a_changes[field]+=1
+                        if field=="Cumulative CO2 emissions (Mt)" and isinstance(x,(int,float)) and isinstance(y,(int,float)):
+                            figure4a_deltas.append({"v3":float(x),"v11":float(y),"delta":float(y)-float(x),
+                                                    "absolute_delta":abs(float(y)-float(x)),
+                                                    "relative_delta_percent":((float(y)-float(x))/float(x)*100) if x else None})
             details.append({"sheet":"Figure 4a","comparison":"refinery_id_keyed","v3_ids":len(ka),"v11_ids":len(kb),
                             "shared_ids":len(set(ka)&set(kb)),"v3_only_ids":len(set(ka)-set(kb)),"v11_only_ids":len(set(kb)-set(ka))})
         if name in {"Figure 4d","Figure 4g","Figure 4j","Figure 4m"}:
+            for col_index in range(3):
+                values_by_version={}
+                for version,data in [("v3",a),("v11",b)]:
+                    vals=[float(row[col_index]) for _,row in data[2:] if len(row)>col_index and isinstance(row[col_index],(int,float))]
+                    values_by_version[version]=vals
+                    if vals:
+                        ordered=sorted(vals)
+                        def quantile(q):
+                            pos=(len(ordered)-1)*q
+                            lo=int(pos);hi=min(lo+1,len(ordered)-1);frac=pos-lo
+                            return ordered[lo]*(1-frac)+ordered[hi]*frac
+                        distribution_rows.append({"sheet":name,"version":version,"column_index":col_index+1,
+                            "header":str(data[1][1][col_index]) if len(data)>1 and len(data[1][1])>col_index else "",
+                            "n":len(vals),"unique_values":len(set(vals)),"min":min(vals),"p05":quantile(0.05),
+                            "median":statistics.median(vals),"mean":statistics.mean(vals),"p95":quantile(0.95),
+                            "max":max(vals),"stdev":statistics.stdev(vals) if len(vals)>1 else 0})
+                v3set=set(values_by_version["v3"]);v11set=set(values_by_version["v11"])
+                details.append({"sheet":name,"comparison":"column_value_overlap","column_index":col_index+1,
+                    "v3_unique_values":len(v3set),"v11_unique_values":len(v11set),
+                    "shared_unique_values":len(v3set&v11set),"v3_only_unique_values":len(v3set-v11set),
+                    "v11_only_unique_values":len(v11set-v3set)})
             for version, data in [("v3",a),("v11",b)]:
                 samples.append(f"## {name} — {version}\n")
                 samples.append(f"Non-empty rows: {len(data)}; first source row: {data[0][0] if data else 'n/a'}; last source row: {data[-1][0] if data else 'n/a'}.\n")
@@ -124,7 +151,18 @@ def main():
                 samples.append("")
     write_csv(OUT/"FIGURE4-VERSION-SHEET-SUMMARY.csv",summaries,list(summaries[0]))
     write_csv(OUT/"FIGURE4A-CHANGED-FIELDS.csv",[{"field":k,"changed_refinery_cells":v} for k,v in sorted(figure4a_changes.items())],["field","changed_refinery_cells"])
-    write_csv(OUT/"FIGURE4-VERSION-DETAILS.csv",details,["sheet","comparison","v3_ids","v11_ids","shared_ids","v3_only_ids","v11_only_ids"])
+    write_csv(OUT/"FIGURE4-VERSION-DETAILS.csv",details,["sheet","comparison","v3_ids","v11_ids","shared_ids","v3_only_ids","v11_only_ids","column_index","v3_unique_values","v11_unique_values","shared_unique_values","v3_only_unique_values","v11_only_unique_values"])
+    write_csv(OUT/"FIGURE4-COST-VARIATION-DISTRIBUTION.csv",distribution_rows,["sheet","version","column_index","header","n","unique_values","min","p05","median","mean","p95","max","stdev"])
+    if figure4a_deltas:
+        absd=[x["absolute_delta"] for x in figure4a_deltas]
+        reld=[x["relative_delta_percent"] for x in figure4a_deltas if x["relative_delta_percent"] is not None]
+        change_summary={"changed_refinery_values":len(figure4a_deltas),"absolute_delta_min":min(absd),
+            "absolute_delta_median":statistics.median(absd),"absolute_delta_mean":statistics.mean(absd),
+            "absolute_delta_max":max(absd),"relative_delta_percent_median":statistics.median(reld),
+            "relative_delta_percent_min":min(reld),"relative_delta_percent_max":max(reld)}
+    else:
+        change_summary={"changed_refinery_values":0}
+    (OUT/"FIGURE4A-CUMULATIVE-CO2-CHANGE-SUMMARY.json").write_text(json.dumps(change_summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (OUT/"FIGURE4-SHEET-SAMPLES.md").write_text("\n".join(samples)+"\n",encoding="utf-8")
     target={x["sheet"]:x for x in summaries}
     summary={
@@ -156,7 +194,8 @@ def main():
         "",
         "## Figure 4a refinery-ID comparison",
         f"- Matched refinery IDs: {details[0]['shared_ids'] if details else 0}; v3-only IDs: {details[0]['v3_only_ids'] if details else 0}; v11-only IDs: {details[0]['v11_only_ids'] if details else 0}.",
-        "- Changed field counts are in FIGURE4A-CHANGED-FIELDS.csv.",
+        "- Changed field counts are in FIGURE4A-CHANGED-FIELDS.csv; absolute/relative cumulative-CO2 deltas are in FIGURE4A-CUMULATIVE-CO2-CHANGE-SUMMARY.json.",
+        "- Numeric distribution comparisons for the four 14,055-to-356-row sheets are in FIGURE4-COST-VARIATION-DISTRIBUTION.csv; value overlap is in FIGURE4-VERSION-DETAILS.csv.",
         "",
         "## Interpretation boundary",
         "- A row-count collapse is not automatically a deletion or correction. Compare sheet headers, units, row signatures and source figure meaning before treating v3 and v11 as interchangeable.",
