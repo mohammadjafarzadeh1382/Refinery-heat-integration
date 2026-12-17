@@ -1,2 +1,14 @@
-﻿sheet,comparison,v3_ids,v11_ids,shared_ids,v3_only_ids,v11_only_ids
-Figure 4a,refinery_id_keyed,1062,1062,1062,0,0
+﻿sheet,comparison,v3_ids,v11_ids,shared_ids,v3_only_ids,v11_only_ids,column_index,v3_unique_values,v11_unique_values,shared_unique_values,v3_only_unique_values,v11_only_unique_values
+Figure 4a,refinery_id_keyed,1062,1062,1062,0,0,,,,,,
+Figure 4d,column_value_overlap,,,,,,1,6806,351,0,6806,351
+Figure 4d,column_value_overlap,,,,,,2,2714,121,0,2714,121
+Figure 4d,column_value_overlap,,,,,,3,1319,148,0,1319,148
+Figure 4g,column_value_overlap,,,,,,1,6200,351,0,6200,351
+Figure 4g,column_value_overlap,,,,,,2,2406,121,0,2406,121
+Figure 4g,column_value_overlap,,,,,,3,1267,148,0,1267,148
+Figure 4j,column_value_overlap,,,,,,1,10228,351,0,10228,351
+Figure 4j,column_value_overlap,,,,,,2,2714,121,0,2714,121
+Figure 4j,column_value_overlap,,,,,,3,1319,148,0,1319,148
+Figure 4m,column_value_overlap,,,,,,1,10708,351,0,10708,351
+Figure 4m,column_value_overlap,,,,,,2,2406,121,0,2406,121
+Figure 4m,column_value_overlap,,,,,,3,1267,148,0,1267,148

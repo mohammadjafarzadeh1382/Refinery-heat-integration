@@ -1,0 +1,10 @@
+{
+  "changed_refinery_values": 962,
+  "absolute_delta_min": 9.685899999999949e-05,
+  "absolute_delta_median": 2.275453013999999,
+  "absolute_delta_mean": 24.737913169903326,
+  "absolute_delta_max": 570.1160070999999,
+  "relative_delta_percent_median": 3.202004759442168,
+  "relative_delta_percent_min": -100.0,
+  "relative_delta_percent_max": 334120.213914313
+}

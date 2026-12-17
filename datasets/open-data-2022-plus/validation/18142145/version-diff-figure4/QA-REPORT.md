@@ -10,7 +10,8 @@ This audit compares the preserved Zenodo v3 workbook (14059681) with v11 (181421
 
 ## Figure 4a refinery-ID comparison
 - Matched refinery IDs: 1062; v3-only IDs: 0; v11-only IDs: 0.
-- Changed field counts are in FIGURE4A-CHANGED-FIELDS.csv.
+- Changed field counts are in FIGURE4A-CHANGED-FIELDS.csv; absolute/relative cumulative-CO2 deltas are in FIGURE4A-CUMULATIVE-CO2-CHANGE-SUMMARY.json.
+- Numeric distribution comparisons for the four 14,055-to-356-row sheets are in FIGURE4-COST-VARIATION-DISTRIBUTION.csv; value overlap is in FIGURE4-VERSION-DETAILS.csv.
 
 ## Interpretation boundary
 - A row-count collapse is not automatically a deletion or correction. Compare sheet headers, units, row signatures and source figure meaning before treating v3 and v11 as interchangeable.
