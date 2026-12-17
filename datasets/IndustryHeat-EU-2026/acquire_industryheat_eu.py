@@ -63,6 +63,7 @@ def inspect_csv(path):
 def main():
     RAW.mkdir(parents=True, exist_ok=True)
     PROCESSED.mkdir(parents=True, exist_ok=True)
+    (PROCESSED / "ACQUISITION-ERROR.log").unlink(missing_ok=True)
     metadata_bytes = request_bytes(API_URL)
     record = json.loads(metadata_bytes.decode("utf-8"))
     if str(record.get("id")) != RECORD_ID:
