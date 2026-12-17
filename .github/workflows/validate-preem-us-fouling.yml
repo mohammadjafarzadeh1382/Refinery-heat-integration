@@ -1,0 +1,19 @@
+name: Validate Preem and US refinery deposit-aging evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/industrial-refinery-fouling/PREEM-US/**'
+      - '.github/workflows/validate-preem-us-fouling.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate Preem and US evidence
+        run: python datasets/industrial-refinery-fouling/PREEM-US/validate_source_evidence.py
