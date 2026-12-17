@@ -24,7 +24,7 @@ assert by_group["E50ABC"]["effective_area_per_shell_m2"] == "260"
 events = read("us-refinery-cleaning-events.csv")
 assert len(events) == 5
 assert [r["event_id"] for r in events] == ["A", "B", "C", "D", "E"]
-assert events[-1]["method"].lower().find("hydro") >= 0
+assert events[-1]["cleaning_method"].lower().find("hydro") >= 0
 assert "2009-01-02" in str(events[-1])
 
 by = {r["evidence_id"]: r for r in evidence}
