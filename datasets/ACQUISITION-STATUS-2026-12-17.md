@@ -430,3 +430,16 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Derived/inferred layers: (R_f=1/U_f-1/U_c); wall temperature, velocities and shear stresses are calculated. They must not be labelled as direct sensor channels.
 - Acquisition status: published evidence acquired; underlying raw historian, tag dictionary, cadence, quality flags, calibration history, full geometry and cleaning work orders not acquired. Rights for underlying plant data not established.
 - CI workflow added: `.github/workflows/validate-polish-cdu-fouling-2018.yml`.
+
+
+## 21. INA/MOL Rijeka — 2025 single-exchanger fouling evidence
+
+- Primary source: Ujević Andrijić & Rimac (2025), Sensors 25(16), 4936, DOI 10.3390/s25164936; publisher full text https://www.mdpi.com/1424-8220/25/16/4936.
+- The article describes 61,170 real plant-history process records at 5-minute intervals, representing slightly more than seven months after overhaul/cleaning; six process channels (four temperatures, two mass flows).
+- The article reports four anonymized crude types A–D and lab properties (density, BSW, asphaltene, nitrogen, salt and water). First 5,000 points are the assumed initiation phase; next 1,000 are blind test.
+- Article data availability: on request from corresponding authors. No raw historian file received; no author contact/data transfer claimed.
+- Existing article PDF remains preserved at `datasets/raw-public-binaries/Papers/Rijeka-fouling-2025/sensors-25-04936.pdf`.
+- Related 2022 and 2025 publications acknowledging INA/MOL Rijeka were cross-referenced; exact exchanger/time/row overlap remains unresolved, so do not count as separate independent datasets.
+- Dedicated source evidence files: `datasets/INA-MOL-Rijeka-2025/`; audit: `literature/INA-MOL-RIJEKA-REFINERY-FOULING-DATASET-AUDIT-2021-2025-2026-12-17.md`.
+- Acquisition status: publication/source evidence acquired; 61,170-row raw historian, timestamps, tag dictionary, lab sample timestamps, cleaning work orders, full HEN topology and written data permission not acquired.
+- CI workflow added: `.github/workflows/validate-ina-mol-rijeka-2025.yml`.
