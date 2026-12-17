@@ -1,0 +1,25 @@
+name: Validate independent refinery historian intake package
+
+on:
+  push:
+    paths:
+      - 'datasets/independent-historian-validation/**'
+      - '.github/workflows/validate-independent-historian-package.yml'
+  pull_request:
+    paths:
+      - 'datasets/independent-historian-validation/**'
+      - '.github/workflows/validate-independent-historian-package.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  historian-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate schemas, source-count boundaries and acquisition status
+        run: python datasets/independent-historian-validation/validate_validation_package.py
