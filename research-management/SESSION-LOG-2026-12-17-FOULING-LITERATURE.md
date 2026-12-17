@@ -81,3 +81,12 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Important counting correction: the 2024 “>20 distillation units” refers to software implementation footprint, not >20 released raw datasets; publications from one FoulingTR software lineage must not be added as independent datasets without row/tag provenance.
 - Updated FOU-38/FOU-39, literature README, and acquisition register Sections 23–24.
 - No raw TÜPRAŞ or Petrobras records were obtained and no author/company contact was made. Both acquisition items remain OPEN.
+
+
+## Master data catalog and lineage crosswalk — 2026-12-17
+
+- Created `datasets/INDUSTRIAL-DATASET-CATALOG-AND-LINEAGE-2026-12-17.md` (DF-01…DF-20 candidate families). It separates publication/site/process/asset-cycle/dataset counts and defines measured, reconciled, derived, simulated and plot-only evidence classes.
+- Catalog includes 20 refinery evidence families/candidates: Rijeka; Polish CDU; 1,240-day hot-end HEN; Tehran; Malaysia; Japan; Preem; US refinery; Algiers E101/E102/2019 campaign; Dologlu; Apio; Brazil 25-HX; TÜPRAŞ DHP/CDU; Petrobras 360k plant and three anonymous trains; ENAP Concón; Coletti thesis auxiliary evidence.
+- Added explicit duplicate-publication and cross-paper dataset lineage rules, raw acquisition status, readiness tiers A/B/C/D/X, per-dataset acceptance gates, normalized schema, acquisition priorities and model-design implications.
+- Indexed the catalog in literature README and acquisition register Section 25.
+- Clarification: DF IDs denote evidence-family tracking units; not all are confirmed independent datasets. The audited literature raw-data acquisition count remains zero, and no new raw historian files or reuse licences are claimed.
