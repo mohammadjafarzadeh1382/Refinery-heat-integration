@@ -18,7 +18,6 @@ import statistics
 import zipfile
 from datetime import datetime
 import yaml
-import yaml
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
@@ -127,7 +126,7 @@ def time_to_seconds(value: str) -> tuple[float | None, str, bool]:
         return None, "unparsed", False
 
 
-def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict]]:
+def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict], list[dict]]:
     raw = archive.read(info.filename)
     text = raw.decode("utf-8-sig", errors="replace")
     delim = delimiter_for(text[:8192])
