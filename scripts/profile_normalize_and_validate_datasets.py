@@ -142,7 +142,7 @@ def parse_csv_bytes(data,label,name,inv,cols,obs,qa,sample_limit=None):
  inv.append({"dataset_class":label,"source_file":name,"sheet":"CSV","max_row_reported":n+1,
   "max_column_reported":len(fields),"header_row_detected":1,"data_rows_nonempty":n,
   "columns_detected":len(fields),"numeric_cells":numeric,"nonempty_cells":nonempty,
-  "missing_cells_in_nonempty_rows":missing,"read_status":"read"})
+  "missing_cells_in_nonempty_rows":missing,"sampled_cells_retained":sampled,"sampling_limit":sample_limit if sample_limit is not None else "all","coverage_complete":(sample_limit is None or sampled==nonempty),"read_status":"read"})
  qa.append({"dataset_class":label,"file":name,"sheet":"CSV","status":"profiled",
   "details":"{} rows; {} columns; numeric cells={}; nonempty cells={}; missing cells={}; sample cells retained={}".format(n,len(fields),numeric,nonempty,missing,sampled)})
 
