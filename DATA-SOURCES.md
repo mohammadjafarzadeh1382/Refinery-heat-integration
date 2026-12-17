@@ -156,7 +156,7 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 ### PINCHCO literature problems (2018 compilation)
 - *Benchmark Solutions for Literature Problems*, PDF: https://pinchco.com/images/site/benchmarksolutionsforliteratureproblems.pdf
 - Repository: `datasets/PINCHCO-literature-problems-2018/`.
-- Includes multiple small/medium/large academic HEN problems and reported results. Source-table units vary; some quantities are derived and labelled. The PDF is not mirrored.
+- Seven academic cases / 46 streams with stream, utility, design-result and heat-pump records. CI [49951522314](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49951522314) validates source direction, directly reported mCp balances, Case 4 MJ/h-to-kW conversions, and near-isothermal exclusions. Five direct mCp checks pass; two stored derived mCp values in Case 2 are flagged (H2 +0.1851%, C2 −0.5518%) and kept separate from recalculated Q/|ΔT| values. Case 2’s 376°C hot utility remains unusual/unexplained; Cases 5.2/5.3 include near-isothermal latent services; Case 7 is 4H3C and distinct from the separate 3H3C Case 7 in PINCHCO-Benchmarks. Outputs are under `datasets/PINCHCO-literature-problems-2018/validation/`. The source PDF is linked, not mirrored; this is a secondary academic compilation, not refinery historian data.
 
 ### OpenHENS
 - Repository: https://github.com/waikato-ahuora-smart-energy-systems/OpenHENS
