@@ -42,7 +42,7 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Literature review matrix: **first-pass created and committed**.
 - Systematic search protocol and PRISMA screening: **not complete**.
 - Full-text extraction of all included studies: **in progress**; Tehran 2012 and Polish CDU lineage now have dedicated source-level audits.
-- Raw industrial historian acquisition: **not complete**; no raw Tehran, Rijeka, Polish CDU, Malaysian or Japanese historian export has been acquired in this pass.
+- Raw industrial historian acquisition: **not complete**; no raw Tehran, Rijeka, Polish CDU, Malaysian, Japanese, Preem/US or Brazil 2025 historian export has been acquired in this pass.
 - Independent industrial model validation: **not complete**.
 
 
@@ -63,3 +63,12 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Added `JAPAN-FOUR-REFINERIES-2022-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md`: full six-page extraction of four named contributing oil companies, four anonymized refinery sites, 31 operational data sets, U/Rf definitions, cumulative processed-volume model, cleaning threshold, all Table 1/2 statistics and validation limits. Updated FOU-04, README and acquisition register.
 - Confirmed the Japanese model is validated quantitatively on seven qualifying records from refinery A only; it is not external validation across all four refineries. The article does not publish raw row counts, cadence, timestamp coverage or tag dictionaries.
 - Component 1 CI retry/fix: see latest workflow run ID 50044751614; final result still to be checked.
+
+
+## Brazil 2025 full-text model audit — 2026-12-17
+
+- Added `BRAZIL-2025-25-EXCHANGER-INDUSTRIAL-DATASET-AUDIT-2026-12-17.md`; Soares et al. report 25 HXs, seven branches, 57,225 rows, 2014-09-01–2021-07-25 and a confidential source CSV.
+- Inspected all seven article pages including the model diagrams, preprocessing flowchart, results and conclusion.
+- Flagged: scalers applied before the 80/20 split in the documented flow; no chronology for split; Rf formula/units not disclosed despite U coefficients being predictor columns; model tensor sequence length 1; R² about 0.30; DNN/Hybrid narrative ranking inconsistency.
+- Updated FOU-37, literature README, acquisition register Section 22 and marked relationship with Apio et al. (2023) as unresolved rather than assuming same refinery.
+- No raw CSV or licence obtained; no author contacted.
