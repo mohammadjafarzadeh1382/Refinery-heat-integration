@@ -101,6 +101,6 @@ These are observed ranges, not independently validated physical bounds. Sensor m
 - Profiler/exporter: `scripts/audit_heatpump_14258572.py`
 - CI workflow: `.github/workflows/audit-heatpump-14258572.yml`
 - Raw workbook: `raw/14258572/Experimental data.xlsx`
-- CI run for workbook profile: 50016214252 — SUCCESS; row-count and charge-group normalization are recorded in the machine profile.
+- CI run: 50016486954 — SUCCESS; 175-row split, eight charge levels per sheet, zero duplicate rows and 175 missing T06 markers validated.
 
 **Final gate:** CLOSED FOR WORKBOOK STRUCTURE, 175-ROW TRANSCRIPTION AND CHARGE-GROUP NORMALIZATION; OPEN FOR SENSOR-ACCURACY MAPPING AND INDEPENDENT COP/SCOP REPRODUCTION; NOT REFINERY OR FOULING DATA.
