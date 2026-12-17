@@ -36,7 +36,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 |---|---|---|
 | `PINCHCO-Benchmarks` | 20 additional case folders, 173 process-stream rows before de-duplication; plus Cases 23/24 elsewhere | Multiple versions, variants and source cases; not 20 industrial plants |
 | `PINCHCO-small-network-benchmarks-2018` | Ten 2H/2C benchmark systems, 40 process-stream rows | Secondary compilation; examples share literature ancestry and some duplicate existing cases |
-| `PINCHCO-literature-problems-2018` | Seven problem folders with 46 process-stream rows | Secondary compilation; units vary and some fields are derived |
+| `PINCHCO-literature-problems-2018` | Seven literature cases / 46 process streams; 7 stream and utility tables, 4 results tables and 1 heat-pump scenario; canonical normalized stream view, SHA-256 inventory and independent QA | Secondary compilation, not plant historian data. Five direct mCp checks pass; two stored derived mCp values in Case 2 are flagged and separately recomputed; 12 near-isothermal streams excluded from sensible-mCp inference |
 | `OpenHENS-benchmarks` | 18 CSVs (213 process-stream records: 123 hot/90 cold), one XLSX workbook, immutable raw files, canonical derived stream CSV, case profiles, SHA-256 manifest and independent QA | Mixed sectors; not refinery-only. Three false duplicate-number flags were resolved using composite stream identity; original stream numbering is retained |
 | `min-matches-benchmarks` | 51 MUC inputs, 54 derived MNM instances, 18 GAMS models | MUC files include synthetic cases; MNM are derived network representations |
 
