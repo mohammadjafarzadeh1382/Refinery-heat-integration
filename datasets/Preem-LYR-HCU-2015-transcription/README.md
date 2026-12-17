@@ -29,3 +29,16 @@ This folder is a **source-table transcription**, not a copy of the complete Pree
 
 ## Reproducible checks
 `validate_hcu_transcription.py` checks the expected row counts and verifies the reported FCP numbers against the independently calculated numerical ratio Q/absolute endpoint temperature span. This check is numerical consistency only; it is not an independent field validation.
+
+
+## Cross-source lineage audit against Preem LYR Part II (2014)
+
+A row-level crosswalk was completed against Åsblad et al. (2014), Table 5 (ICR 810):
+- **19/19** Table 9.1 stream rows match one-to-one by stream identity and source labels.
+- All 19 inlet temperatures and all 19 target temperatures agree after rounding the 2015 thesis values to the integer precision printed in the 2014 report.
+- **18/19** duties agree after rounding the 2015 thesis values to 0.1 MW. One exception is stream 810-5B: 2014 prints 23.3 MW, while the 2015 thesis prints 23.36435 MW (which rounds to 23.4 MW). The 0.06435 MW discrepancy is preserved, not silently reconciled.
+- Crosswalk: `datasets/Preem-LYR-2013/part-ii-2014/ICR-810-2014-vs-HCU-2015-LINEAGE-CROSSWALK.csv`.
+
+This confirms that the two publications contain the same 19-row ICR/HCU stream set to a high degree of numerical agreement. They are **not independent datasets**. The 2015 thesis provides greater numeric precision for most rows and adds a separate 32-reading temperature-measurement table, but does not provide timestamps or a historian series.
+
+See `QA-REPORT.md` for the detailed comparison, the 810-5B exception and data-use boundary.
