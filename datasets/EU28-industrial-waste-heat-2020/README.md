@@ -59,7 +59,7 @@ The updated validator independently sums both sets of columns from source record
 ## CI status
 
 The dedicated workbook extraction and validation workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171. The final validator result is PASS.
-\n\nThe dedicated workbook extraction and validation workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171. The final validator result is PASS.\n
+\n\nThe dedicated workbook extraction and validation workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171. The final validator result is PASS.
 
 ## Canonical source and duplicate-folder control
 
