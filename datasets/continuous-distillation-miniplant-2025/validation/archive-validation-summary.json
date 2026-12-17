@@ -13,6 +13,15 @@
   "total_csv_columns": 1812,
   "duplicate_rows_screened": 6,
   "malformed_csv_rows_screened": 0,
+  "timestamped_csv_count": 28,
+  "time_interval_count": 8226,
+  "intervals_exact_30_seconds": 8222,
+  "intervals_exact_20_seconds": 0,
+  "intervals_other_or_irregular": 4,
+  "duplicate_timestamps": 1,
+  "out_of_order_time_transitions": 0,
+  "label_columns_screened": 224,
+  "invalid_label_values": 1,
   "archive_committed_in_repository": true,
   "row_level_scientific_validation_status": "initial structural profile only; time-grid, experiment, anomaly-window and material-balance reconciliation still require a deeper pass"
 }
