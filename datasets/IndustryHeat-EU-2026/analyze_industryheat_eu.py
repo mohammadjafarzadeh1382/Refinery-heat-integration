@@ -155,6 +155,19 @@ def main():
 }
 """
     (PROCESSED / "citation-v1.2.0.bib").write_text(corrected_bib, encoding="utf-8")
+    citation_note = [
+        "# IndustryHeat-EU citation reconciliation", "",
+        f"- Zenodo v1.2.0 version DOI (use this for the archived release): {manifest['version_doi']}",
+        f"- Zenodo concept DOI: {manifest['concept_doi']}",
+        f"- DOI embedded in original dataset_description.json: {citation_doi}",
+        f"- DOI embedded in original citation.bib: {citation_reconciliation['embedded_bibtex_doi']}",
+        "",
+        "The original embedded citation fields point to 10.5281/zenodo.17414346, which is the v1.0.0 record, rather than the v1.2.0 record. The current record API identifies 10.5281/zenodo.22728673 as the version DOI and 10.5281/zenodo.17414345 as the concept DOI.",
+        "",
+        "The original JSON and BibTeX files are preserved byte-for-byte in the extracted source tree. Use processed/citation-v1.2.0.bib for citations to v1.2.0.",
+        "",
+    ]
+    (PROCESSED / "CITATION-RECONCILIATION.md").write_text(chr(10).join(citation_note), encoding="utf-8")
 
     quality = {
         "status": "PASS",
