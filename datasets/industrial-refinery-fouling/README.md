@@ -108,3 +108,12 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - The SAGE 2025 Algiers E101 CBA paper has an internal mismatch between Table 2 and Table 3 MFC/MFH ranges and an E101/E102 process-boundary clarification issue. Do not harmonize ranges without author/source data.
 - Brazil Apio 2023 and Soares 2025 remain separate publication evidence families. Soares reports 25 exchangers and 57,225 records; Apio reports an EKF/smoothing method for an actual CDU but public metadata do not disclose the plant boundary or row count.
 - Comparative audit: `../../literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
+
+
+## Cross-case dataset selection and validation plan (2026-12-17)
+
+- The new decision matrix ranks acquisition targets and assigns defensible roles for temporal testing, multi-exchanger testing, hydraulic QA and external validation.
+- Highest-priority requests: Rijeka 2025, Algiers E101 CBA 2019 and Soares Brazil 2025; priority is based on disclosed data scope and potential scientific value, not guaranteed access.
+- None currently provides a raw historian file in this repository. Independent cross-refinery raw validation is therefore not yet possible.
+- Algiers and Soares Brazil have separate rows in `dataset-register.csv`; Apio 2023 remains a separate Brazil case.
+- Full plan: `literature/INDUSTRIAL-FOULING-DATASET-SELECTION-AND-VALIDATION-MATRIX-2026-12-17.md`.
