@@ -51,7 +51,7 @@ jobs:
         run: |
           mkdir -p datasets/EPA-2011-Refinery-ICR/component1-schema/generated
           java -Xmx2g -cp "datasets/EPA-2011-Refinery-ICR/component1-schema/target/classes:datasets/EPA-2011-Refinery-ICR/component1-schema/target/dependency/*" \
-            org.mahras.research.EpaAccessInventory \
+            org.refineryresearch.audit.EpaAccessInventory \
             datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb \
             datasets/EPA-2011-Refinery-ICR/component1-schema/generated
 
