@@ -128,3 +128,15 @@ The command regenerates \`CASE-RUNS-2026-12-18.json\` (six complete runs with in
 - Both benchmark tables were manually re-evaluated with an independent interval-cascade calculation from their published Ts/Tt/CP values; expected targets and pinch temperatures agree exactly at the reported precision.
 - The benchmark cases are academic teaching examples, not peer-reviewed industrial validation or refinery data. They validate arithmetic/implementation only; they do not validate refinery stream transcriptions or industrial performance.
 - The new regression test file is committed, but its GitHub Actions execution is not yet verified. Run 50163022471 also failed with both jobs exposing empty steps and no logs URL.
+
+
+## Seven-case local reproduction and benchmark test execution — 2026-12-18
+
+- The runner now writes repository-relative input paths into each result, avoiding machine-specific absolute paths. The updated runner blob is `5884a547500a3e63a29b7bab962c819cbd08cdcd` and its local Git blob hash matches the branch file.
+- Executed `python scripts/run_pta_reference_cases.py` locally from a workspace populated with the exact fetched branch versions of `pta.py`, the runner, original tests, schema and all three source CSVs. Exit code 0; seven result objects generated (Shiraz ×1, Zawia reformer ×5, Zawiya CDU ×1).
+- All three source CSV Git blob SHA-1 guards matched exactly. The result JSON contains interval-level cascades and source metadata; its SHA-256 is `9b946291ae3a8e4894acb1e647c786fb6fc8a1efc01e5e3f48c8db0a0e43f4a7` and local Git blob SHA-1 is `0760d8fe2b78f32231b56eb43a5dbec4f91ee181`.
+- Draft 2020-12 schema validation passed for all 7 result objects (0 validation errors). Full local pytest suite passed: **14 passed** (12 existing tests + 2 new literature benchmark tests). `compileall` completed with exit code 0.
+- Maximum absolute energy identity residual across the seven cases: `3.637978807091713e-12 kW`.
+- The seven-row summary CSV is committed and its Git blob SHA-1 matches the locally generated CSV exactly: `25805765bca5a3954d3bc0a4bf39cbab10a5d7c7`. The provenance manifest is also committed and its blob matches the locally generated manifest exactly: `07ee254c759d9e6e4cc15de9393905bd297da4a2`.
+- The full interval-level batch JSON was generated locally and its hash is recorded in the manifest, but the JSON file itself is **not yet committed** to the branch. The workflow now uploads it as an artifact when a runner reaches the upload step.
+- GitHub Actions run `50163111462` failed again for both matrix jobs with empty step lists, no log URLs and no artifacts. Therefore local execution/verification is successful, but GitHub-hosted CI remains unverified; do not conflate these statuses.
