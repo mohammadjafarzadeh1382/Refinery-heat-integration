@@ -225,3 +225,11 @@
 - CI runs 50010848189 و 50010813597 هر دو SUCCESS؛ Python recalculation، artifact upload و QA output commit موفق.
 - Remaining: درخواست author workbook برای full precision stream/HEN، Table5 NPV/IRR/DPP و تأیید تناقض‌های Table4/stream4.
 - disposition: CLOSED_FOR_PUBLISHED_TABLE_AND_ARITHMETIC_QA; OPEN_FOR_AUTHOR_SOURCE_RECONCILIATION; NOT_REFINERY; NOT_RAW_HISTORIAN; NOT_FOULING_TIMESERIES.
+
+## 2026-12-17 — open-data-2022-plus collection acquisition audit
+- 6 Zenodo records, 26 raw files, total 47,515,365 bytes; raw folder inventory exactly matches manifest.
+- Found downloader status overstated integrity: previous code computed SHA-256 and stored Zenodo checksum but did not compare source checksum. Fixed downloader to compare Zenodo digest and re-download same-size mismatches.
+- Added independent manifest validator for unique paths, existence, size, SHA-256, source checksum and truthful status. CI run 50011691100 SUCCESS: 26/26 verified, zero failures, zero acquisition issues.
+- License separation: five CC BY 4.0, record 14258572 CC BY-NC 4.0. No collection-wide license assumed.
+- Added record 23158813 (IndustryForge) to README; flagged README/data-dictionary version directory and facility-count mismatch.
+- Added collection QA report, updated index, current status, checklist and README. Individual scientific audits remain separate; first constituent source 18755474 is the direct fouling dataset.
