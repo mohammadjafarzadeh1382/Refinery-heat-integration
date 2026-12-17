@@ -3,7 +3,7 @@
   "case_folder_count": 20,
   "stream_table_file_count": 25,
   "utility_table_file_count": 21,
-  "raw_csv_file_count": 48,
+  "raw_csv_file_count": 50,
   "stream_rows_across_all_variants": 198,
   "unique_direction_temperature_duty_signatures_within_PINCHCO": 165,
   "source_row_balance_checks_include_repeated_variants": true,
