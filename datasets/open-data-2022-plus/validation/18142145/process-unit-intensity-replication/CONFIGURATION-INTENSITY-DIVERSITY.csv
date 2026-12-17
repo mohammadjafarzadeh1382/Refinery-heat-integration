@@ -1,0 +1,11 @@
+﻿process_unit_configuration_raw,refinery_rows,unique_intensity_vectors,rows_in_repeated_vectors,singleton_vectors,largest_vector_group
+Deep coking (FCC&GO-HC),147,6,147,0,69
+Deep coking (FCC),70,5,69,1,40
+Deep coking (GO-HC),3,3,0,3,1
+Deep cracking (FCC&GO-HC),110,6,110,0,44
+Deep cracking (FCC),51,6,50,1,22
+Deep cracking (GO-HC),4,3,2,2,2
+Hydroskimming,503,6,503,0,166
+Medium (FCC),96,6,96,0,50
+Medium (GO-HC),12,5,10,2,5
+Mediumn (FCC&GO-HC),66,6,65,1,23

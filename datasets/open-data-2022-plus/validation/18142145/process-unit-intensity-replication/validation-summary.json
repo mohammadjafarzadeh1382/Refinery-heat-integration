@@ -1,0 +1,103 @@
+{
+  "dataset_id": "ZENODO_18142145_V11",
+  "source_file": "REFINERY-ID-CROSSWALK.csv",
+  "rows": 1062,
+  "unique_refinery_ids": 1062,
+  "intensity_fields": [
+    "furnace_boiler_co2_kg_per_bbl",
+    "smr_co2_kg_per_bbl",
+    "fcc_co2_kg_per_bbl",
+    "h2_produced_kg_per_bbl",
+    "coke_produced_kg_per_bbl",
+    "rfg_co2_kg_per_bbl"
+  ],
+  "unique_six_field_vectors": 52,
+  "rows_belonging_to_repeated_vectors": 1052,
+  "singleton_vectors": 10,
+  "largest_vector_group": 166,
+  "replication_fraction": 0.9905838041431262,
+  "per_configuration": [
+    {
+      "process_unit_configuration_raw": "Deep coking (FCC&GO-HC)",
+      "refinery_rows": 147,
+      "unique_intensity_vectors": 6,
+      "rows_in_repeated_vectors": 147,
+      "singleton_vectors": 0,
+      "largest_vector_group": 69
+    },
+    {
+      "process_unit_configuration_raw": "Deep coking (FCC)",
+      "refinery_rows": 70,
+      "unique_intensity_vectors": 5,
+      "rows_in_repeated_vectors": 69,
+      "singleton_vectors": 1,
+      "largest_vector_group": 40
+    },
+    {
+      "process_unit_configuration_raw": "Deep coking (GO-HC)",
+      "refinery_rows": 3,
+      "unique_intensity_vectors": 3,
+      "rows_in_repeated_vectors": 0,
+      "singleton_vectors": 3,
+      "largest_vector_group": 1
+    },
+    {
+      "process_unit_configuration_raw": "Deep cracking (FCC&GO-HC)",
+      "refinery_rows": 110,
+      "unique_intensity_vectors": 6,
+      "rows_in_repeated_vectors": 110,
+      "singleton_vectors": 0,
+      "largest_vector_group": 44
+    },
+    {
+      "process_unit_configuration_raw": "Deep cracking (FCC)",
+      "refinery_rows": 51,
+      "unique_intensity_vectors": 6,
+      "rows_in_repeated_vectors": 50,
+      "singleton_vectors": 1,
+      "largest_vector_group": 22
+    },
+    {
+      "process_unit_configuration_raw": "Deep cracking (GO-HC)",
+      "refinery_rows": 4,
+      "unique_intensity_vectors": 3,
+      "rows_in_repeated_vectors": 2,
+      "singleton_vectors": 2,
+      "largest_vector_group": 2
+    },
+    {
+      "process_unit_configuration_raw": "Hydroskimming",
+      "refinery_rows": 503,
+      "unique_intensity_vectors": 6,
+      "rows_in_repeated_vectors": 503,
+      "singleton_vectors": 0,
+      "largest_vector_group": 166
+    },
+    {
+      "process_unit_configuration_raw": "Medium (FCC)",
+      "refinery_rows": 96,
+      "unique_intensity_vectors": 6,
+      "rows_in_repeated_vectors": 96,
+      "singleton_vectors": 0,
+      "largest_vector_group": 50
+    },
+    {
+      "process_unit_configuration_raw": "Medium (GO-HC)",
+      "refinery_rows": 12,
+      "unique_intensity_vectors": 5,
+      "rows_in_repeated_vectors": 10,
+      "singleton_vectors": 2,
+      "largest_vector_group": 5
+    },
+    {
+      "process_unit_configuration_raw": "Mediumn (FCC&GO-HC)",
+      "refinery_rows": 66,
+      "unique_intensity_vectors": 6,
+      "rows_in_repeated_vectors": 65,
+      "singleton_vectors": 1,
+      "largest_vector_group": 23
+    }
+  ],
+  "interpretation": "These six process-unit intensity fields are highly repeated across refinery IDs. Treat them as model/archetype-derived intensity features, not 1,062 independent measured sensor observations. Group-aware validation is mandatory.",
+  "source_method_note": "The associated 2026 paper describes its 2020 baseline process-unit emissions inventory as PRELIM-model-based; these fields are not exchanger historian measurements."
+}
