@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install workbook parser
-        run: python -m pip install --disable-pip-version-check openpyxl
+        run: python -m pip install --disable-pip-version-check openpyxl pypdf
       - name: Static audit of v11 workbooks, uncertainty CSVs and model archive
         run: python scripts/audit_refinery_v11_and_model.py
       - name: Commit profiles and exports
