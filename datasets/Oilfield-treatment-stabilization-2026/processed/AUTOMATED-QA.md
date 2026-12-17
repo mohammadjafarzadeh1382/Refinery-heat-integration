@@ -1,9 +1,9 @@
 # OPSU 2026 automated transcription QA
 
-- Six published streams checked; CP derived independently as mass flow × Cp / 3.6.
-- Table 2 and Table 3 exchanger areas recalculated using A = Q / (LMTD × K × 0.9).
+- Six published streams checked; CP independently derived as mass flow × Cp / 3.6.
+- Table 2 and Table 3 areas recalculated using A = Q / (LMTD × K × 0.9).
 - All published exchanger areas are within 2% of recalculated values.
-- Source stream 4 notation and Table 4 discrepancies are preserved as review flags, not silently corrected.
+- Table 1 stream 4 source notation and Table 4/5 internal conflicts remain explicitly flagged.
 
 ## Stream CP and duty review
 
@@ -18,11 +18,18 @@
 
 ## Table 4 review
 
-- Cost-row difference: USD 2,739,440.
-- Printed savings: USD 2,739,380.
+- Annual cost subtraction: USD 2,739,440.
+- Printed saving: USD 2,739,380.
 - Unreconciled difference: USD 60.
-- Printed hot-utility capacities are retained; divide-by-ten values are only a diagnostic hypothesis.
+- A factor-of-ten correction is only a hypothesis; source magnitudes are unchanged in the transcription.
+
+## Table 5 economic review
+
+| Interest rate | Table 5 NPV (USD) | Narrative NPV (USD) | Difference (USD) | IRR (%) | DPP (years) |
+|---:|---:|---:|---:|---:|---:|
+| 15 | 9,458,333 | 9,453,314 | 5,019 | 63 | 3 |
+| 21 | 6,814,714 | 6,810,660 | 4,054 | 63 | 3.5 |
 
 ## Disposition
 
-Automated arithmetic and area checks passed within stated tolerances. The case remains a published table transcription, not raw historian data. The source inconsistencies listed in computed-audit.json remain open and must be resolved from the author workbook or corresponding author.
+Automated stream and exchanger arithmetic checks completed. Economic source conflicts remain open and are not repaired by inference. This is a published literature case, not raw historian data.

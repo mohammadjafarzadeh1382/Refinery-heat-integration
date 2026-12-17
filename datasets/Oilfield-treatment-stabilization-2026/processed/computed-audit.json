@@ -3,7 +3,13 @@
   "case_classification": "oil_field_preparation_and_stabilization_not_petroleum_refinery",
   "source_doi": "10.3390/en19030685",
   "source_data_availability": "supporting_data_available_from_corresponding_author_on_request",
-  "stream_count": 6,
+  "table_counts": {
+    "table1_streams": 6,
+    "table2_exchanger_entries": 7,
+    "table3_evolved_network_entries": 5,
+    "table4_indicators": 2,
+    "table5_economic_scenarios": 2
+  },
   "stream_audit": [
     {
       "stream_id": "1",
@@ -15,6 +21,7 @@
       "interpreted_source_Q_kW": 5063.1,
       "mass_flow_duty_difference_pct": -0.000243,
       "source_notation": "5063.1",
+      "interpretation_status": "source_value_as_printed",
       "flag": "within_rounding"
     },
     {
@@ -27,6 +34,7 @@
       "interpreted_source_Q_kW": 9151.6,
       "mass_flow_duty_difference_pct": 0.134793,
       "source_notation": "9151.6",
+      "interpretation_status": "source_value_as_printed",
       "flag": "within_rounding"
     },
     {
@@ -39,6 +47,7 @@
       "interpreted_source_Q_kW": 178.3,
       "mass_flow_duty_difference_pct": 0.019335,
       "source_notation": "178.3",
+      "interpretation_status": "source_value_as_printed",
       "flag": "within_rounding"
     },
     {
@@ -51,6 +60,7 @@
       "interpreted_source_Q_kW": 15373.0,
       "mass_flow_duty_difference_pct": 0.000325,
       "source_notation": "15.373",
+      "interpretation_status": "interpreted_as_thousands_separator_from_CP_times_deltaT",
       "flag": "within_rounding"
     },
     {
@@ -63,6 +73,7 @@
       "interpreted_source_Q_kW": 268.5,
       "mass_flow_duty_difference_pct": -4.398148,
       "source_notation": "268.5",
+      "interpretation_status": "source_value_as_printed; CP_rounded_to_0.1",
       "flag": "rounding_or_source_notation_review"
     },
     {
@@ -75,6 +86,7 @@
       "interpreted_source_Q_kW": 626.5,
       "mass_flow_duty_difference_pct": -3.786786,
       "source_notation": "626.5",
+      "interpretation_status": "source_value_as_printed; CP_rounded_to_0.1",
       "flag": "rounding_or_source_notation_review"
     }
   ],
@@ -179,18 +191,49 @@
       4081.1,
       13696.9
     ],
-    "scale_factor_suspected": 10,
+    "scale_factor_hypothesis": 10,
+    "current_capacity_implied_by_annual_cost_kW_at_200_USD_per_kW_year": 17778.3,
+    "project_capacity_implied_by_annual_cost_kW_at_200_USD_per_kW_year": 4081.1,
     "cost_difference_USD": 2739440.0,
     "reported_saving_USD": 2739380.0,
     "arithmetic_difference_USD": 60.0,
     "status": "SOURCE_REVIEW_REQUIRED; source values preserved unchanged"
   },
+  "reported_hot_utility_targets_kW": {
+    "problem_statement": 4074,
+    "results_section": 4076,
+    "conclusion": 4076.1,
+    "table4_divide_by_10_hypothesis": 4081.1,
+    "status": "INTERNAL_SOURCE_CONFLICT"
+  },
+  "table5_economic_audit": [
+    {
+      "interest_rate_percent": 15,
+      "table5_npv_USD": 9458333.0,
+      "narrative_npv_USD": 9453314.0,
+      "npv_difference_table5_minus_narrative_USD": 5019.0,
+      "irr_percent": 63.0,
+      "discounted_payback_years": 3.0,
+      "status": "SOURCE_INTERNAL_NPV_CONFLICT"
+    },
+    {
+      "interest_rate_percent": 21,
+      "table5_npv_USD": 6814714.0,
+      "narrative_npv_USD": 6810660.0,
+      "npv_difference_table5_minus_narrative_USD": 4054.0,
+      "irr_percent": 63.0,
+      "discounted_payback_years": 3.5,
+      "status": "SOURCE_INTERNAL_NPV_CONFLICT"
+    }
+  ],
   "source_issues": [
     "Table 1 stream 4 duty is printed as 15.373; 15373 kW is supported by CP times temperature change but needs author/workbook confirmation.",
     "Table 4 hot-utility capacities appear ten times the loads implied by annual cost rows and USD 200 per kW-year.",
-    "Table 4 current minus project annual costs differ from the printed saving by USD 60.",
-    "Table 5 remains image-only in the accessible HTML extraction and was not transcribed.",
-    "Discussion/conclusion report 4076/4076.1 kW hot utility while scale-normalized Table 4 implies 4081.1 kW."
+    "Table 4 current minus project annual costs equal USD 2739440, differing from printed saving USD 2739380 by USD 60.",
+    "Hot utility target appears as 4074 kW in problem statement, 4076 kW in results, 4076.1 kW in conclusion and 4081.1 kW under the Table 4 divide-by-ten hypothesis.",
+    "Table 5 is transcribed from the publisher's article HTML text; confirm against the source PDF/table image before treating as high-precision economic ground truth.",
+    "Narrative NPV values differ from Table 5: at 15%, USD 9453314 versus USD 9458333; at 21%, USD 6810660 versus USD 6814714.",
+    "The article's Table 5 economic values and narrative NPV values are preserved separately; no value is silently selected as correct."
   ],
-  "disposition": "PUBLISHED STREAM-LEVEL HEN BENCHMARK WITH EXPLICIT SOURCE CAVEATS; NOT RAW HISTORIAN OR FOULING TIME SERIES"
+  "disposition": "PUBLISHED STREAM-LEVEL HEN AND ECONOMIC LITERATURE CASE WITH INTERNAL SOURCE CONFLICTS; NOT RAW HISTORIAN OR FOULING TIME SERIES"
 }
