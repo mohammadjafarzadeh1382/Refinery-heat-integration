@@ -30,9 +30,9 @@ RECORDS = [
     ("18755474", "2026", "fouling experimental data; long/short-term pressure-drop and temperature measurements"),
     ("14258572", "2024", "75 variable-capacity heat-pump experiments; temperature, pressure, flow and electric power"),
     ("6405324", "2022", "three brazed-plate CO2 gas-cooler operating modes; pressure, temperature and mass-flow factors"),
-    ("14059681", "2024", "2024 v3 of refinery decarbonization dataset concept DOI 10.5281/zenodo.11200978; preserve as historical version"),
-    ("18142145", "2026", "latest v11 refinery plant-level decarbonization data; process-unit emissions, technology costs and uncertainty CSVs; direct refinery context"),
-    ("18142127", "2026", "model-code archive supporting the global refinery plant-level decarbonization pathways and mitigation-cost study"),
+    ("14059681", "2024", "2024 v3 of refinery decarbonization dataset; API concept DOI 10.5281/zenodo.11200961; preserve as historical version (landing-page related identifier 10.5281/zenodo.11200978 is distinct)"),
+    ("18142145", "2026", "latest v11 refinery plant-level decarbonization data; API concept DOI 10.5281/zenodo.11200961; process-unit emissions, technology costs and uncertainty CSVs; direct refinery context"),
+    ("18142127", "2026", "model-code archive supporting the global refinery plant-level decarbonization pathways and mitigation-cost study; API concept DOI 10.5281/zenodo.11200961; landing-page related identifier 10.5281/zenodo.11200978 is distinct"),
     ("15862451", "2025", "DLR CoBra high-temperature heat-pump 1-Hz sensor data; representative tests only, non-refinery validation"),
     ("23158813", "2026", "European plant-level 2023 energy demand, production and CO2 data; industrial context, refinery-sector subset to be checked"),
 ]
