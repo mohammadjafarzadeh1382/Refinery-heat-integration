@@ -13,6 +13,7 @@ import math
 from collections import Counter, defaultdict
 from pathlib import Path
 
+AUDIT_VERSION = "2026-12-17.2"
 BASE = Path(__file__).resolve().parents[1]
 OUT = BASE / "validation"
 
@@ -312,10 +313,18 @@ def main():
     write_csv(OUT/"cross-archive-lineage-review.csv", external_lineage)
     write_csv(OUT/"data-quality-flags.csv", flags_all, ["file","row","stream_id","severity","issue"])
 
+    unique_stream_signatures = {
+      (r["direction"], round(r["supply_temperature_C"], 6), round(r["target_temperature_C"], 6),
+       round(r["heat_duty_source_value"], 6))
+      for r in normalized_all
+    }
     summary = {
+      "audit_version":AUDIT_VERSION,
       "case_folder_count":len(case_dirs),"stream_table_file_count":len(stream_files),
       "utility_table_file_count":len(utility_files),"raw_csv_file_count":len(raw_csv),
       "stream_rows_across_all_variants":len(normalized_all),
+      "unique_direction_temperature_duty_signatures_within_PINCHCO":len(unique_stream_signatures),
+      "source_row_balance_checks_include_repeated_variants":True,
       "hot_rows":sum(x["hot_rows"] for x in file_profiles),
       "cold_rows":sum(x["cold_rows"] for x in file_profiles),
       "independent_mCp_Q_checks":len(direct_checks),
@@ -343,10 +352,11 @@ def main():
       f"- Utility-table CSV files (including variants): {len(utility_files)}",
       f"- All case CSV inputs hashed: {len(raw_csv)}",
       f"- Stream rows across all stream-table variants: {len(normalized_all)} (do not sum as independent streams)",
+      f"- Unique direction/temperature/duty signatures within PINCHCO: {len(unique_stream_signatures)} (exact source-value signature; not necessarily unique plant observations)",
       "",
       "## Independent mCp × |ΔT| checks",
       "",
-      f"- Directly source-reported mCp/Q pairs checked: {len(direct_checks)}",
+      f"- Directly source-reported mCp/Q pairs checked across CSV records: {len(direct_checks)} (repeated variants are included; not an independent-plant count)",
       f"- Failed checks (>1% difference): {len(failed_checks)}",
       f"- Maximum absolute relative difference: {summary['max_absolute_relative_difference_percent']}%",
       f"- Rows without directly reported mCp: {summary['uncheckable_rows_without_reported_mCp']}",
