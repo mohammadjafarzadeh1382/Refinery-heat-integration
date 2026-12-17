@@ -236,7 +236,9 @@ def main():
         "limits":[
             "All repository CP values are derived interval averages from |DeltaH|/|DeltaT|; the paper does not publish an independent Table A3 CP column.",
             "The four crude-feed entries are stages of one feed path, not four independent cold streams.",
-            "The hot-stream and crude-feed stage enthalpy sums cover unlike process boundaries and are not a closed HEN balance.",
+            "The aggregate HEN1-HEN3 plus total-cooling reconciliation leaves 0.12 MW residual against 236.23 MW hot streams; this is an arithmetic check on published aggregates, not independent validation.",
+            "The 19 Table A2 exchanger loads sum to 158.61 MW, 2.00 MW below the Table A3 HEN1-HEN3 crude demand; this cross-table difference remains unresolved.",
+            "Throughput text differs (>400,000 bbl/day vs about 170,000 bbl/day) and one furnace outlet temperature sentence gives 356 C versus 365 C in Table A3 and repeated text."
             "The 19 exchanger heat loads are listed Table A2 records, not raw historian-measured duties or a closed refinery energy balance.",
             "The source has no raw time-stamped historian or longitudinal fouling/cleaning data in the archived package.",
             "The crude assay TBP curve is not a full crude composition/property package.",
