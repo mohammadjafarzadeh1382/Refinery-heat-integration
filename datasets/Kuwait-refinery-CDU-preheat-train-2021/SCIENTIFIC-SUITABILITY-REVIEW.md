@@ -57,11 +57,17 @@ The reproducible validation scripts check:
 - the derived CP recalculation and the old-to-new correction audit;
 - the detailed area/cost entries in Tables 3 and 4.
 
-The sums of Table A3 enthalpy changes are 236.23 MW for the eight hot process streams and 253.67 MW across the four crude-feed stages. They span different process boundaries and must **not** be presented as a closed HEN or refinery energy balance. The crude stages include desalter/flash separation and furnace duty, whereas Table A3 does not provide every cooler/utility boundary as a like-for-like stream record.
+The eight hot process streams in Table A3 sum to 236.23 MW. The crude preheat requirement in HEN1-HEN3 is 160.61 MW (58.60+75.07+26.94), excluding the fired furnace. Section 3.1 reports total current cooling duty of 75.50 MW. The aggregate reconciliation 236.23−160.61−75.50 leaves 0.12 MW (0.0508% of the hot sum). This is a near-closure arithmetic check across published aggregate boundaries, subject to source rounding; it is not independent measurement or uncertainty validation.
 
-The 19 Table A2 heat loads sum to 158.61 MW and the listed exchanger areas sum to 8,446 m². These are inventory sums of equipment rows, not a closed plant heat balance.
+The 19 Table A2 exchanger heat loads sum to 158.61 MW and the listed exchanger areas sum to 8,446 m². The Table A2 sum is 2.00 MW lower than the Table A3 HEN1-HEN3 crude preheat demand (160.61 MW). This cross-table difference remains unresolved; do not correct either source table to force closure. The four crude-feed rows including furnace sum to 253.67 MW and should not be directly compared with the recovered hot-process heat without separating the external furnace duty.
 
-## 5. Energy targets
+## 5. Pinch-crossing bottlenecks and cooler inventory
+
+Table 2 identifies six pinch-related bottlenecks: E1 (5.45 MW, all across pinch), E2 (6.34 MW, almost all), E3 (1.81 MW, part), C1 air cooler (3.24 MW, part), C2 air cooler (21.27 MW, part) and E0 (19.27 MW, part). Table 2 explicitly names E0; the parallel E0c record remains in Table A2 but is not added as a second Table 2 bottleneck.
+
+Section 3.1 reports two water coolers and four air coolers with total cooling duty 75.50 MW. Individual Table 2 duties are known for C1 and C2 only (24.51 MW combined). The remaining C3-C6 cooling duty is preserved as an unallocated 50.99 MW aggregate residual; no individual C3-C6 values are assigned.
+
+## 6. Energy targets
 
 The paper reports the following targets:
 
@@ -74,7 +80,7 @@ The paper reports the following targets:
 
 At the existing ΔTmin of 12.5°C, the paper gives hot and cold pinch temperatures of 135.8°C and 123.3°C. The baseline fired-heater duty is 93 MW and total cooling duties are 75.5 MW.
 
-## 6. Retrofit scenarios
+## 7. Retrofit scenarios
 
 ### Limited-modification case
 
@@ -88,13 +94,13 @@ The paper considers both trains, splitting the Train 2 crude stream into the sta
 
 **Table 4 cost discrepancy:** the sum of the 15 printed capital-cost rows is USD 1,774,514, which is USD 84 below the USD 1,774,598 total stated in the body text. The repeated E5, E7, E8 and E9 rows are preserved exactly as printed; they are not deduplicated. No row value or headline total is silently altered.
 
-## 7. Crude assay and supplementary material
+## 8. Crude assay and supplementary material
 
 Appendix Table A1 contains 16 pairs of liquid-volume percent and true-boiling-point temperature in °F. The source Fahrenheit values are retained in processed/crude-assay-tbp.csv and a derived Celsius column is added using (°F − 32) × 5/9. This curve supports crude assay / boiling-range context, but it is not a full compositional assay, mass-flow specification or thermodynamic property package.
 
 The publisher page lists a separate 44 KB supplementary Word document. Its external CDN endpoint was not retrievable in this acquisition pass. No content from that unavailable supplementary file is claimed or inferred. The Appendix A1 crude assay above is directly visible in the published article and is transcribed from it.
 
-## 8. Scientific suitability
+## 9. Scientific suitability
 
 **Suitable for:**
 - CDU HEN retrofit benchmarking and literature comparison;
@@ -113,7 +119,7 @@ The publisher page lists a separate 44 KB supplementary Word document. Its exter
 
 The paper provides published plant-case data, not a raw historian dump. Exchanger duties and temperature values are literature-reported values; measurement traceability, timestamp coverage and uncertainty are not supplied in the archived tables.
 
-## 9. Reproducibility
+## 10. Reproducibility
 
 - Stream / target / exchanger / crude assay QA: python datasets/Kuwait-refinery-CDU-preheat-train-2021/validate_kuwait_cdu.py
 - Detailed Table 3 / Table 4 area and cost reconciliation: python datasets/Kuwait-refinery-CDU-preheat-train-2021/validate_kuwait_retrofit_costs.py
