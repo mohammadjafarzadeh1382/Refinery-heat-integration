@@ -95,7 +95,9 @@ def main():
       "- Access mode: read-only","- Raw row values exported: NO",
       f"- User tables: {len(tables)}",f"- Field definitions: {len(fields)}",
       f"- Access field types: {len(type_counts)}",f"- Table metadata errors: {len(failures)}",
-      f"- Name-based topic matches: {len(matches)}","","## Interpretation boundary","",
+      f"- Rows carrying the table-level emissions tag: **{len(matches)}**",
+      f"- Field names with their own keyword matches: **{field_keyword_match_count}**",
+      f"- Rows tagged only because of table context: **{table_context_only_count}**","",
       "schema-keyword-screening.csv is a name-based discovery aid only. It does not prove that a matching field is a measured process variable, energy balance, heat duty, exchanger record or HEN stream.",
       "This is the public emissions inventory, not a stream-level HEN or refinery Historian database. No source row values were exported. The original ACCDB remains embedded in the immutable ZIP and is not committed as a duplicate binary.","",
       "## Table inventory","",*rows,""
