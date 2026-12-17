@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: validate-nynas-refinery
@@ -46,3 +46,25 @@ jobs:
             datasets/Nynas-refinery-2011/validation/stream-screen-recalculation.csv
           if-no-files-found: error
           retention-days: 90
+
+      - name: Commit reproducible Nynas QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python datasets/Nynas-refinery-2011/validate_nynas_streams.py
+            git add datasets/Nynas-refinery-2011/validation/validation-summary.json \
+              datasets/Nynas-refinery-2011/validation/QA-REPORT.md \
+              datasets/Nynas-refinery-2011/validation/stream-screen-recalculation.csv
+            if ! git diff --cached --quiet; then
+              git commit -m 'Add reproducible Nynas stream and canonical crosswalk QA'
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push race on attempt $attempt; refresh and rerun Nynas QA."
+            sleep 2
+          done
+          exit 1
