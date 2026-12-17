@@ -1297,3 +1297,18 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - محدودیت‌ها: raw Historian/CSV، cadence، timestamp، tag dictionary، cleaning logs و مجوز بازتوزیع دریافت نشده‌اند؛ 25 در برابر 35 مبدل همچنان حل‌نشده است؛ هیچ اعتبارسنجی مستقل بین پالایشگاه‌ها انجام نشده است.
 - وضعیت CI این تغییرات: سه workflow مربوط به Petrobras، Brazil و master register با conclusion=failure خاتمه یافتند، اما jobها runner_id=0 و steps=[] داشتند؛ اسکریپت‌های QA اصلاً اجرا نشده‌اند. این شکست زیرساختی/عدم تخصیص runner است، نه شکست assertionهای validator. موفقیت CI ادعا نمی‌شود.
 - گام بعد: بازخوانی فایل‌های تغییرکرده و commit نهایی، سپس بررسی وضعیت واقعی Actions.
+
+
+## بستن موارد باز رجیستر و مستندات — 2026-12-17
+
+- گزارش تعیین تکلیف: `research-management/REGISTER-AND-DOCUMENTATION-CLOSEOUT-2026-12-17.md`.
+- رجیستر مرکزی: 47 رکورد داده؛ رجیستر صنعتی fouling: 9 خانواده شواهد؛ پوشه‌های سطح اول datasets: 47. این شمارش‌ها واحدهای متفاوت‌اند.
+- P0-05 (تطبیق مسیرهای شواهد برای پرونده‌های ممیزی‌شده): CLOSED در محدوده اسناد بررسی‌شده؛ این به معنی ممیزی علمی مجدد تمام فایل‌های تاریخی نیست.
+- P0-07 (ثبت baseline): CLOSED برای baseline بررسی‌شده `26835e8a75427cc11a88317c4d3bcd9b8c02e043`؛ تغییرات بعدی با commitهای Git دنبال می‌شوند.
+- P0-06 (تعیین بازبین مستقل): OPEN / BLOCKED؛ نام و پذیرش بازبین انسانی دوم ثبت نشده است.
+- رجیستر fouling اصلاح شد: Petrobras از 52 به 70 ردیف evidence ledger همگام شد.
+- وضعیت EPA در Master Register به «ممیزی منابع عمومی موجود بسته؛ acquisition و attachment screening باز» تفکیک شد.
+- رجیستر درخواست‌ها از نظر اداری بازبینی شد؛ 13 درخواست فاقد رسید همچنان DRAFT / NOT SENT هستند. هیچ مکاتبه بیرونی ارسال نشده است.
+- موانع اصلی باقی‌مانده: raw historian، فایل‌های EPA، جدول کامل 212 جریان Swedish، workbook کامل Preem، داده Rijeka و REF-X و Soares، مجوزهای حقوقی، اختلاف‌های source-level و اجرای واقعی CI روی runner فعال.
+- سه run اخیر Brazil/Petrobras/master به علت `runner_id=0` و `steps=[]` اجرا نشده‌اند؛ PASS یا شکست validator اعلام نمی‌شود.
+- هیچ raw data، پاسخ نویسنده، مجوز جدید، بازبینی مستقل یا اعتبارسنجی بین پالایشگاه‌ها در این مرحله ادعا نمی‌شود.
