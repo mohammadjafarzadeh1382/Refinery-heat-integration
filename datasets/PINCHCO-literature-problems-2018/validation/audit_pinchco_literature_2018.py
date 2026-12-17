@@ -150,6 +150,18 @@ def main():
                 u_kW=u_value
             elif u_source_field=="U_f_source_unit" and "U_f_MJ_per_h_m2_K_calculated" in r:
                 u_kW=num(r["U_f_MJ_per_h_m2_K_calculated"])
+            # Independently verify published convenience conversions without replacing source values.
+            if q_field=="heat_duty_MJ_per_h" and "heat_duty_kW_calculated" in r:
+                q_conversion_check=num(r["heat_duty_kW_calculated"])
+                q_conversion_error=abs(100*(q_kw-q_conversion_check)/max(abs(q_kw),1e-12))
+                if q_conversion_error>0.01:
+                    flags.append({"case":case,"file":path.name,"row":row_no,"stream_id":sid,"severity":"review","issue":f"MJ/h-to-kW conversion column differs from source/3.6 by {q_conversion_error:.5f}%"})
+            if u_source_field=="U_f_MJ_per_h_m2_K" and "U_f_kW_m2_K_calculated" in r:
+                u_conversion_check=num(r["U_f_kW_m2_K_calculated"])
+                expected_u=u_value/3.6 if u_value is not None else None
+                u_conversion_error=abs(100*(u_kW-u_conversion_check)/max(abs(expected_u or 0),1e-12))
+                if expected_u is not None and u_conversion_error>0.01:
+                    flags.append({"case":case,"file":path.name,"row":row_no,"stream_id":sid,"severity":"review","issue":f"MJ/(h·m²·K)-to-kW/(m²·K) conversion column differs from source/3.6 by {u_conversion_error:.5f}%"})
             canonical.append({
                 "case":case,"source_file":str(path.relative_to(BASE)),"source_row":row_no,
                 "stream_id":sid,"direction":st,"supply_temperature_source":ts,"target_temperature_source":tt,
@@ -168,7 +180,7 @@ def main():
                 "case":case,"stream_id":sid,"direction":st,"source_temperature_unit":unit,
                 "source_deltaT":dt,"source_Q":q_source,"source_Q_unit":q_source_unit,
                 "standardized_Q_kW":q_standard,"mCp_field":reported_field or derived_field or "",
-                "mCp_value":reported if reported is not None else derived if derived is not None else "",
+                "mCp_value":reported if reported is not None else derived_mcp_value if derived_mcp_value is not None else "",
                 "mCp_basis":source_basis,"Q_from_direct_reported_mCp_kW":"" if calculated_q is None else round(calculated_q,8),
                 "relative_difference_percent":"" if rel is None else round(rel,8),"status":status
             })
