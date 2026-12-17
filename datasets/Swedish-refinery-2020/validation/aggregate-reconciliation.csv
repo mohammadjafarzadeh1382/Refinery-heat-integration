@@ -1,0 +1,6 @@
+check_id,formula,calculated_value,reported_value,unit,status,interpretation
+SWE-01,1226-409,817,817,MW,PASS,"Non-furnace process heat requirement"
+SWE-02,650+167,817,817,MW,PASS,"Direct process recovery plus process steam equals non-furnace process heat"
+SWE-03,409+25,434,434,MW,PASS,"Furnace heat plus HP boiler steam equals current hot utility"
+SWE-04,1372-1226,146,NOT_APPLICABLE,MW,DIAGNOSTIC_ONLY,"Difference between aggregate hot and cold stream inventories; not a closed network balance residual"
+SWE-05,122+90,212,212,streams,PASS,"Reported hot plus cold stream count"
