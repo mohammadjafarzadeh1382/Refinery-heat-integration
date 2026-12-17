@@ -38,3 +38,29 @@ Suitable as an additional named-refinery published VDU stream case for pinch-tar
 ## Citation
 
 Bello, M.N., and Zangeri, S.A. (2021). “Pinch Analysis of Vacuum Distillation Unit of Kaduna Refinery and Petrochemical Company.” IOSR Journal of Engineering, 11(8), Series II, 20–26.
+
+
+## Independent QA and scientific-suitability review (17 December 2026)
+
+A reproducible Python validator and GitHub Actions workflow now check:
+
+- all eight stream identifiers and four-hot / four-cold roles;
+- initial ΔTmin=10°C shifting (hot −5°C; cold +5°C);
+- source CP × absolute unshifted temperature interval against every published ΔH;
+- conversion from million kJ/h to kW and million kJ/(h·K) to kW/K;
+- signed-duty convention (cold positive, hot negative);
+- hot/cold source-duty sums against the TDE column of Table 3;
+- a separate shifted-temperature heat-cascade reconstruction of utility targets at ΔTmin=10°C and 25°C.
+
+The maximum source-row CP×|ΔT| residual is 0.334129%. It is an arithmetic check only: the paper itself defines ΔH as CP×(Tt−Ts), so the published duties are not independent measurements. The independent heat-cascade reconstruction is close to, but not identical to, the paper's PDM targets; residuals are preserved in a separate review table and are not silently corrected.
+
+**New outputs**
+- `validate_kaduna_vdu.py`: row, unit and arithmetic validator.
+- `reconstruct_pdm_targets.py`: independent shifted-temperature heat-cascade calculation.
+- `validation/validation-summary.json` and `validation/VALIDATION-REPORT.md`.
+- `validation/pdm-target-reconstruction.csv` and `validation/PDM-TARGET-RECONCILIATION.md`.
+- `SCIENTIFIC-SUITABILITY-REVIEW.md`: use boundaries, source discrepancies and reproducibility.
+
+**Source discrepancies preserved:** TAC at ΔTmin=25°C is 1.662 × 10⁶ USD/year in the trade-off prose but 1.663 × 10⁶ USD/year in the abstract/results/Figure 6. The front matter also lists an acceptance date earlier than the received date. No explicit open redistribution licence was identified; citation and rights review remain necessary.
+
+**Research classification:** useful as a named-refinery, PFD-derived VDU pinch literature case for algorithm regression and arithmetic tests; not raw historian, not independent measured-duty validation, and not a fouling dataset.
