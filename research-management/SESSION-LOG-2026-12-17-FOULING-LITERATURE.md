@@ -42,7 +42,7 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Literature review matrix: **first-pass created and committed**.
 - Systematic search protocol and PRISMA screening: **not complete**.
 - Full-text extraction of all included studies: **in progress**; Tehran 2012 and Polish CDU lineage now have dedicated source-level audits.
-- Raw industrial historian acquisition: **not complete**; no raw Tehran, Rijeka or Polish CDU historian export has been acquired in this pass.
+- Raw industrial historian acquisition: **not complete**; no raw Tehran, Rijeka, Polish CDU, Malaysian or Japanese historian export has been acquired in this pass.
 - Independent industrial model validation: **not complete**.
 
 
@@ -55,3 +55,11 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Removed cross-project naming from the working literature and code documentation; migrated the EPA Access inventory utility from the old unrelated Java package namespace to `org.refineryresearch.audit` and updated its Maven and CI references.
 - CI: Component 2 schema inventory completed successfully; Component 1 archive validation completed successfully. The latest Component 1 schema inventory run was still in progress at the last poll and must be checked before being marked complete.
 - Remaining: acquire raw historian files and use permissions; exact timestamp/row-count reconciliation; finish systematic-review search/deduplication and remaining full-text checks.
+
+
+## Additional full-text dataset audits — 2026-12-17
+
+- Added `MALAYSIA-2007-REFINERY-FOULING-DATASET-AUDIT-2026-12-17.md`: full extraction of 996 × 44 daily-average Data Set A, 63 PCA outliers / 933 retained, cleaning-method history, ANN results, later Data Set B and confirmed drift after a CDU operating change. Updated FOU-06, supplementary FOU-35, README and acquisition register.
+- Added `JAPAN-FOUR-REFINERIES-2022-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md`: full six-page extraction of four named contributing oil companies, four anonymized refinery sites, 31 operational data sets, U/Rf definitions, cumulative processed-volume model, cleaning threshold, all Table 1/2 statistics and validation limits. Updated FOU-04, README and acquisition register.
+- Confirmed the Japanese model is validated quantitatively on seven qualifying records from refinery A only; it is not external validation across all four refineries. The article does not publish raw row counts, cadence, timestamp coverage or tag dictionaries.
+- Component 1 CI retry/fix: see latest workflow run ID 50044751614; final result still to be checked.
