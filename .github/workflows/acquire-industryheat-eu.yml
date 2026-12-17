@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'datasets/IndustryHeat-EU-2026/**'
+      - 'datasets/IndustryHeat-EU-2026/analyze_industryheat_eu.py'
+      - 'datasets/IndustryHeat-EU-2026/validate_industryheat_eu.py'
       - '.github/workflows/acquire-industryheat-eu.yml'
   pull_request:
     paths:
@@ -36,6 +38,8 @@ jobs:
           set +e
           python datasets/IndustryHeat-EU-2026/acquire_industryheat_eu.py > /tmp/industryheat-acquisition.log 2>&1
           rc=$?
+          if [ $rc -eq 0 ]; then python datasets/IndustryHeat-EU-2026/analyze_industryheat_eu.py >> /tmp/industryheat-acquisition.log 2>&1; rc=$?; fi
+          if [ $rc -eq 0 ]; then python datasets/IndustryHeat-EU-2026/validate_industryheat_eu.py >> /tmp/industryheat-acquisition.log 2>&1; rc=$?; fi
           cat /tmp/industryheat-acquisition.log
           exit $rc
       - name: Preserve acquisition diagnostic on failure
