@@ -1,0 +1,45 @@
+name: Audit IndustryForge 2023 refinery context archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/audit_industryforge_23158813.py"
+      - ".github/workflows/audit-industryforge-23158813.yml"
+      - "datasets/open-data-2022-plus/raw/23158813/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: industryforge-23158813-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Parquet reader
+        run: python -m pip install --disable-pip-version-check pyarrow
+      - name: Verify archive checksums and profile Parquet files
+        run: python scripts/audit_industryforge_23158813.py
+      - name: Commit audit outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/open-data-2022-plus/validation/23158813
+          if git diff --cached --quiet; then
+            echo "No audit changes."
+          else
+            git commit -m "Audit IndustryForge 2023 refinery context archive"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
