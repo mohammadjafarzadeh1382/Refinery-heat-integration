@@ -1,0 +1,52 @@
+name: Validate OPSU 2026 published HEN tables
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/Oilfield-treatment-stabilization-2026/streams/**'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-2.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-3.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-energy-comparison-table-4.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py'
+      - '.github/workflows/validate-opsu-2026.yml'
+  pull_request:
+    paths:
+      - 'datasets/Oilfield-treatment-stabilization-2026/streams/**'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-2.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-3.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-energy-comparison-table-4.csv'
+      - 'datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py'
+      - '.github/workflows/validate-opsu-2026.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recalculate stream and exchanger checks
+        run: python datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py
+      - name: Upload computed audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: opsu-2026-computed-audit
+          path: datasets/Oilfield-treatment-stabilization-2026/processed/computed-audit.json
+      - name: Commit reproducible QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/Oilfield-treatment-stabilization-2026/processed/computed-audit.json datasets/Oilfield-treatment-stabilization-2026/processed/AUTOMATED-QA.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add reproducible OPSU 2026 stream and exchanger QA'
+            git pull --rebase origin main
+            git push
+          fi
