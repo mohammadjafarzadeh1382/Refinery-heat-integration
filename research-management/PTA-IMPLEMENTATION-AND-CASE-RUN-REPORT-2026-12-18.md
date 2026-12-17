@@ -140,3 +140,10 @@ The command regenerates \`CASE-RUNS-2026-12-18.json\` (six complete runs with in
 - The seven-row summary CSV is committed and its Git blob SHA-1 matches the locally generated CSV exactly: `25805765bca5a3954d3bc0a4bf39cbab10a5d7c7`. The provenance manifest is also committed and its blob matches the locally generated manifest exactly: `07ee254c759d9e6e4cc15de9393905bd297da4a2`.
 - The full interval-level batch JSON was generated locally and its hash is recorded in the manifest, but the JSON file itself is **not yet committed** to the branch. The workflow now uploads it as an artifact when a runner reaches the upload step.
 - GitHub Actions run `50163111462` failed again for both matrix jobs with empty step lists, no log URLs and no artifacts. Therefore local execution/verification is successful, but GitHub-hosted CI remains unverified; do not conflate these statuses.
+
+
+## Latest Actions check — 2026-12-18
+
+- After the local seven-run verification and documentation updates, GitHub Actions run `50164063231` also concluded failure for both Python matrix jobs.
+- Both jobs again returned `steps=null`, empty step lists on detail retrieval, and `logs_url=null`; the run has no workflow artifacts. This confirms the artifact-upload step was not reached. The cause remains undiagnosed and must not be attributed to the PTA code.
+- Local seven-run execution, 14 passing pytest tests, compileall and schema validation remain verified independently of GitHub-hosted CI.
