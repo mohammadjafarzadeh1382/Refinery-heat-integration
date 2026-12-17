@@ -769,3 +769,15 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - وضعیت داده خام: فایل CSV، timestamp، cadence، row count هر سری، tag dictionary و cleaning work orders در مقاله منتشر نشده‌اند؛ داده خام دریافت/ذخیره نشده؛ درخواست نویسنده/شرکت ارسال نشده است.
 - وضعیت ممیزی: CLOSED_FOR_PUBLISHED_EVIDENCE_AUDIT؛ RAW_DATA_ACQUISITION_OPEN. این پرونده برای بازبینی شواهد مقاله بسته است، نه برای اعتبارسنجی خام یا cross-site.
 - گام بعدی: ادامه به پرونده بعدی طبق ترتیب رجیستر؛ raw-data access و مجوز استفاده از داده ژاپن به‌عنوان پیگیری باز باقی می‌ماند.
+
+
+## ممیزی مجموعه برزیل ۲۰۲۵ — 2026-12-17
+
+- منبع: Soares et al. (2025), JBTH 8(4), 363–369, DOI 10.34178/jbth.v8i4.523.
+- مقاله یک پالایشگاه ناشناس در جنوب‌شرق برزیل، ۲۵ مبدل پوسته‌ولوله در ۷ شاخه A–G، بازه 2014-09-01 تا 2021-07-25 و ۵۷٬۲۲۵ رکورد در CSV را گزارش می‌کند. شمار رکوردها فقط ادعای مقاله است و با فایل خام مستقل تأیید نشده است.
+- پوشه `datasets/industrial-refinery-fouling/BRAZIL-CDU/` دارای evidence ledger با ۴۵ ردیف، QA report و validator است؛ workflow اختصاصی CI اضافه شد.
+- متغیرهای گزارش‌شده: دماهای ورودی/خروجی سیال گرم و سرد، دبی‌های دو طرف، ضرایب کلی انتقال حرارت عملیاتی و Rf. تعریف/واحد دقیق Rf و schema کامل منتشر نشده است.
+- ریسک‌های روش‌شناختی ثبت‌شده: scaling پیش از split؛ نبود split زمانی مستند؛ توالی ورودی LSTM/Hybrid با بعد زمانی ۱ در خلاصه مدل؛ احتمال circularity بین U و Rf که هنوز اثبات نشده؛ حذف Rf≤0 بدون شمارش/ردیف‌های حذف‌شده.
+- نتایج R² منتشرشده: DNN=0.3049، LSTM=0.29458، Hybrid=0.29720؛ این نتایج اثبات‌کننده تعمیم زمانی یا بین‌مبدلی نیستند.
+- داده خام CSV، cadence، row allocation هر مبدل، timestamps/timezone، تگ‌ها، واحدها و cleaning log در دسترس عمومی نیستند؛ هیچ داده خامی دریافت یا تولید نشده است.
+- وضعیت: CLOSED_FOR_PUBLISHED_EVIDENCE_AUDIT؛ RAW_DATA_ACQUISITION_OPEN؛ TEMPORAL_VALIDATION_NOT_DEMONSTRATED.
