@@ -1,0 +1,13 @@
+stream_id,source_deltaH_MW,deltaT_C,previous_archive_derived_CP_MW_per_K,recomputed_deltaH_over_deltaT_MW_per_K,absolute_difference_MW_per_K,relative_difference_percent,status,provenance
+H1,40.77,61,0.66836,0.66836,0.00000066,0.000098,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H2,94.46,267,0.35378,0.35378,0.00000277,0.000783,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H3,38.54,83,0.46434,0.46434,0.00000265,0.000571,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H4,3.88,127,0.03055,0.03055,0.00000118,0.003866,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H5,13.19,99,0.13323,0.13323,0.00000232,0.001744,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H6,8.68,245,0.03543,0.03543,0.00000143,0.004032,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H7,15.47,59,0.26220,0.26220,0.00000339,0.001293,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+H8,21.24,166,0.12810,0.12795,0.00014819,0.115819,CORRECTED_NONTRIVIAL_DERIVED_FIELD_MISMATCH,"Prior archived derived CP did not equal the documented absolute DeltaH / absolute DeltaT calculation. Source Table A3 values (21.24 MW; 226 to 60 C) are unchanged."
+C1-HEN1,58.60,101,0.57921,0.58020,0.00098802,0.170290,CORRECTED_NONTRIVIAL_DERIVED_FIELD_MISMATCH,"Prior archived derived CP did not equal the documented absolute DeltaH / absolute DeltaT calculation. Source Table A3 values (58.60 MW; 27 to 128 C) are unchanged."
+C1-HEN2,75.07,103,0.72883,0.72883,0.00000495,0.000679,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+C1-HEN3,26.94,39,0.69077,0.69077,0.00000077,0.000111,ROUNDING_ONLY,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
+C1-Furnace,93.06,100,0.93060,0.93060,0.00000000,0.000000,EXACT_AT_STORED_PRECISION,"CP is derived as absolute Table A3 enthalpy change divided by absolute temperature interval."
