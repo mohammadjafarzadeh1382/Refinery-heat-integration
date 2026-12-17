@@ -243,7 +243,13 @@ def write_csv(path, rows, fields=None):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     case_dirs = sorted(p for p in BASE.glob("Case-*") if p.is_dir())
-    stream_files = sorted(p for d in case_dirs for p in d.glob("streams*.csv"))
+    derived_case9_names = {
+        "streams-process-boundary-view.csv",
+        "utility-related-boundary-rows.csv",
+        "energy-balance-reconciliation-enhanced.csv"
+    }
+    stream_files = sorted(p for d in case_dirs for p in d.glob("streams*.csv")
+                          if p.name not in derived_case9_names)
     if len(case_dirs) != 20:
         raise AssertionError(f"Expected 20 PINCHCO case folders, found {len(case_dirs)}")
     if len(stream_files) < 20:
@@ -272,8 +278,48 @@ def main():
 
     utility_files = sorted(p for d in case_dirs for p in d.glob("utilities*.csv"))
     utility_all = [r for p in utility_files for r in utility_profile(p)]
-    raw_csv = sorted(p for d in case_dirs for p in d.glob("*.csv"))
-    integrity = [{"source_file":str(p.relative_to(BASE)),"bytes":p.stat().st_size,"sha256":sha256(p)} for p in raw_csv]
+    case9 = BASE / "Case-9-Castillo-11-stream"
+    process_view = read_rows(case9 / "streams-process-boundary-view.csv")
+    utility_view = read_rows(case9 / "utility-related-boundary-rows.csv")
+    enhanced_balance = read_rows(case9 / "energy-balance-reconciliation-enhanced.csv")
+    expected_process_ids = {"H1","H2","H3","H6","C1","C2","C3"}
+    expected_utility_ids = {"H4","H5","C4","C5","CW"}
+    process_ids = {r["stream_id"] for r in process_view}
+    utility_ids = {r["stream_id"] for r in utility_view}
+    if len(process_view) != 7 or process_ids != expected_process_ids:
+        raise AssertionError("Case 9 process-boundary view must contain H1/H2/H3/H6/C1/C2/C3 only")
+    if len(utility_view) != 5 or utility_ids != expected_utility_ids:
+        raise AssertionError("Case 9 utility-boundary view must contain H4/H5/C4/C5/CW only")
+    legacy_c4 = next(r for r in read_rows(case9 / "streams.csv") if r["stream_id"] == "C4")
+    enhanced_c4 = next(r for r in utility_view if r["stream_id"] == "C4")
+    if abs(float(legacy_c4["heat_duty_kW"]) - 54.87) > 1e-6 or abs(float(enhanced_c4["heat_duty_kW"]) - 493.21) > 1e-6:
+        raise AssertionError("Case 9 legacy vs. corrected C4 values changed unexpectedly")
+    case9_errors = []
+    for r in enhanced_balance:
+        qcalc = float(r["mCp_kW_K_reported"]) * abs(float(r["source_Tt_C"]) - float(r["source_Ts_C"]))
+        qsource = float(r["source_Q_kW"])
+        rel = abs(100 * (qcalc-qsource) / max(abs(qsource), 1e-12))
+        case9_errors.append(rel)
+    if len(enhanced_balance) != 12 or max(case9_errors) > 0.02:
+        raise AssertionError("Case 9 enhanced mCp/Q reconciliation failed or exceeded 0.02%")
+    case9_boundary_audit = {
+        "process_stream_count":len(process_view),"process_stream_ids":sorted(process_ids),
+        "utility_related_and_cooling_rows":len(utility_view),"utility_related_ids":sorted(utility_ids),
+        "enhanced_mCp_Q_checks":len(enhanced_balance),
+        "max_absolute_relative_difference_percent":round(max(case9_errors),8),
+        "legacy_compact_C4_duty_kW":float(legacy_c4["heat_duty_kW"]),
+        "enhanced_corrected_C4_duty_kW":float(enhanced_c4["heat_duty_kW"]),
+        "status":"PASS; source versions retained separately"
+    }
+    all_case_csv = sorted(p for d in case_dirs for p in d.glob("*.csv"))
+    derived_case_csv = [p for p in all_case_csv if p.name in derived_case9_names]
+    source_csv = [p for p in all_case_csv if p.name not in derived_case9_names]
+    integrity = [
+        {"source_file":str(p.relative_to(BASE)),
+         "file_role":"derived_case9_view" if p in derived_case_csv else "source_or_existing_case_table",
+         "bytes":p.stat().st_size,"sha256":sha256(p)}
+        for p in all_case_csv
+    ]
     overlaps = overlap_review(stream_tables)
 
     # Explicit lineage findings across the PINCHCO archive and the separately archived OpenHENS cases.
@@ -321,7 +367,10 @@ def main():
     summary = {
       "audit_version":AUDIT_VERSION,
       "case_folder_count":len(case_dirs),"stream_table_file_count":len(stream_files),
-      "utility_table_file_count":len(utility_files),"raw_csv_file_count":len(raw_csv),
+      "utility_table_file_count":len(utility_files),"raw_csv_file_count":len(source_csv),
+      "derived_case_view_csv_count":len(derived_case_csv),
+      "all_case_csv_files_hashed":len(all_case_csv),
+      "case9_boundary_view_audit":case9_boundary_audit,
       "stream_rows_across_all_variants":len(normalized_all),
       "unique_direction_temperature_duty_signatures_within_PINCHCO":len(unique_stream_signatures),
       "source_row_balance_checks_include_repeated_variants":True,
@@ -350,7 +399,9 @@ def main():
       f"- Case folders: {len(case_dirs)}",
       f"- Stream-table CSV files (including variants): {len(stream_files)}",
       f"- Utility-table CSV files (including variants): {len(utility_files)}",
-      f"- All case CSV inputs hashed: {len(raw_csv)}",
+      f"- Source/existing case CSV files: {len(source_csv)}",
+      f"- Derived Case 9 boundary/reconciliation CSV views: {len(derived_case_csv)}",
+      f"- All case CSVs hashed: {len(all_case_csv)}",
       f"- Stream rows across all stream-table variants: {len(normalized_all)} (do not sum as independent streams)",
       f"- Unique direction/temperature/duty signatures within PINCHCO: {len(unique_stream_signatures)} (exact source-value signature; not necessarily unique plant observations)",
       "",
@@ -363,6 +414,13 @@ def main():
       f"- Isothermal/phase-change rows excluded from sensible-heat checks: {summary['phase_change_or_isothermal_rows_excluded']}",
       "",
       "Only source-reported mCp is used for independent energy-balance checking. Fields explicitly named as derived are not treated as independent measurements. Derived mCp=Q/|ΔT| is provided separately for screening and is not counted as validation.",
+      "",
+      "## Case 9 process-boundary view verification",
+      "",
+      f"- Process-only rows: {case9_boundary_audit['process_stream_count']} ({', '.join(case9_boundary_audit['process_stream_ids'])})",
+      f"- Utility-related / cooling rows: {case9_boundary_audit['utility_related_and_cooling_rows']} ({', '.join(case9_boundary_audit['utility_related_ids'])})",
+      f"- Enhanced mCp/Q checks: {case9_boundary_audit['enhanced_mCp_Q_checks']}; maximum relative difference {case9_boundary_audit['max_absolute_relative_difference_percent']}%.",
+      f"- Legacy compact C4: {case9_boundary_audit['legacy_compact_C4_duty_kW']} kW; enhanced corrected C4: {case9_boundary_audit['enhanced_corrected_C4_duty_kW']} kW. Both source versions remain preserved separately.",
       "",
       "## Important source and boundary warnings",
       "",
@@ -405,7 +463,7 @@ def main():
     ]
     (OUT/"QA-REPORT.md").write_text("\n".join(lines),encoding="utf-8")
 
-    print(f"PINCHCO audit complete: {len(case_dirs)} folders; {len(stream_files)} stream tables; {len(raw_csv)} CSV source files")
+    print(f"PINCHCO audit complete: {len(case_dirs)} folders; {len(stream_files)} source stream tables; {len(source_csv)} source CSVs and {len(derived_case_csv)} derived views")
     print(f"Directly reported mCp/Q checks: {len(direct_checks)}; failed: {len(failed_checks)}; critical structural/direction flags: {len(critical_flags)}")
     if critical_flags or failed_checks:
         print("Review QA-REPORT.md and data-quality-flags.csv; raw source files remain unchanged.")
