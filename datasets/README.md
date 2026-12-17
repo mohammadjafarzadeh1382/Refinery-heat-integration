@@ -48,7 +48,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `EU28-industrial-waste-heat-2020` | Original CC BY 4.0 XLSX recovered (83,341 bytes; SHA-256 verified) plus preview aggregates | Refinery subset is distillation reboiler/condenser aggregate data, not full stream table |
 | `IndustryHeat-EU-2026` | Original v1.2.0 ZIP archived (79,524 bytes; MD5/SHA-256 verified), 62 members extracted, 56 CSVs and 313-row process mapping validated | EU27 sector-level context only; no refinery-specific subsector or stream/HEN data |
 | `synthetic-refinery-data/OIL-019-XpertSystems` | 8 original CSVs, 210,820 rows, 30 refinery IDs / 360 units, pinned manifest, structural QA, profile JSON and row-level quality flags | Synthetic CC-BY-NC-4.0 sample only; one FCC conversion value is 102.17%; labels are uncoupled and no industrial validation claim is allowed |
-| `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
+| `continuous-distillation-miniplant-2025` | Original ZIP mirrored once in shared raw-public-binaries (3.56 MB; MD5/SHA-256 and ZIP CRC verified); 45 CSVs / 28 YAMLs; 69,528 timestamped records / 579.4 h; 37 YAML events joined to candidate CSV clock windows | Laboratory mini-plant, not refinery/HEN/fouling. Six exact duplicate rows and one invalid 0.5 advanced label are preserved; 31,047 intervals have minute-only precision ambiguity; 5 event windows have ambiguous calendar days and only 3 have complete perturbation windows for a 1→2→3 phase check |
 
 ## Raw refinery data acquisition register
 
