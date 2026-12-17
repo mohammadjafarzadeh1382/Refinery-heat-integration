@@ -30,6 +30,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 |---|---|---|
 | `Oilfield-treatment-stabilization-2026` | Published Table 1 six-stream transcription, Table 2/3 exchanger records, Table 4 energy comparison and reproducible CP/area QA | Oil-field OPSU, not refinery; not raw historian; Table 4 scale/arithmetic discrepancies and Table 1 stream-4 notation remain open; Table 5 not transcribed |
 | `EU28-industrial-waste-heat-2020` | Original XLSX, 213 aggregate records across four sectors, 34 refinery process/waste-heat rows across 9 groups; raw-grid exports and sector-sum QA | EU28-scale and generic/anonymized; refinery heat concerns distillation reboilers/condensers, not plant-level HEN streams; no historian/fouling data; uppercase path is a navigation alias only |
+| `IndustryHeat-EU-2026` | Zenodo v1.2.0; 56 EU27/member-state final/useful-energy tables, 12 subsectors, 313 process mappings and reproducible archive QA | Macro-level EU27 context only; no refinery subsector or refinery stream/HEN data; 100–400°C cannot be split at 200°C |
 
 ## Academic HEN / Pinch benchmark archives
 
