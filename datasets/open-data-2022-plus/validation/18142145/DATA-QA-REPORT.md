@@ -3,14 +3,14 @@
 **Review date:** 17 December 2026  
 **Current data record:** Zenodo 18142145 (v11), https://doi.org/10.5281/zenodo.18142145  
 **Historical data record:** Zenodo 14059681 (v3)  
-**Shared concept DOI:** https://doi.org/10.5281/zenodo.11200978  
+**Shared concept DOI:** https://doi.org/10.5281/zenodo.11200961  
 **Associated article:** Ma et al. (2026), *Nature Chemical Engineering*, 3, 298–310. https://doi.org/10.1038/s44286-026-00394-z.
 
 ## 1. Acquisition and version lineage
 
 The v11 archive contains seven XLSX workbooks and two uncertainty CSV files. The seven workbooks have same-named counterparts in v3; the two uncertainty CSV files are new in v11. The original source workbooks remain unchanged in `raw/18142145/` and the v3 files remain preserved in `raw/14059681/`.
 
-The official Zenodo records identify v3, v11 and the model-code record 18142127 under concept DOI 10.5281/zenodo.11200978. This is a true version-lineage comparison, not two unrelated datasets.
+The Zenodo records API conceptdoi field identifies v3, v11 and model-code record 18142127 under concept DOI 10.5281/zenodo.11200961. The landing pages separately display 10.5281/zenodo.11200978 in related-work/identifier metadata; it is not the concept DOI for this version family. This is a true version-lineage comparison, not two unrelated datasets.
 
 ## 2. Process-unit emissions table
 
