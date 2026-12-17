@@ -17,14 +17,14 @@
 - Row 3 headers: 1:2021 | 2:137.440315917709 | 3:137.440315917709 | 4:137.440315917709 | 6:30.185287 | 7:75.3718703322385 | 8:188.638522 | 10:47.1696889519954 | 11:114.489536291251 | 12:181.809383630507 | 14:70.764602 | 15:120.828831610089 | 16:209.141247 | 18:38.708077 | 19:76.1970019169505 | 20:113.685927 | 22:9.78943260512274 | 23:48.8543526746738 | 24:231.208252712772 | 26:1.19501913662974 | 27:2.20706993449634 | 28:4.16024482108232 | 30:1.13 | 31:2.4250429647733 | 32:5.55 | 34:1.87909881801438 | 35:2.88830255744011 | 36:4.49428518343584 | 38:1.23033208459975 | 39:1.96397306519683 | 40:3.11113192129241 | 42:66.46
 
 ## Final US2020/bbl series
-- The final two columns are not mapped to a technology name in the extracted header. This audit inspects workbook merged cells, hidden metadata, charts and defined names before assigning a technology.
+- The final series is mapped by its row-1 group header to Crude oil; it is a commodity-price series, not a technology learning curve.
 - Values and learning rates are compared by year in FINAL-BBL-SERIES-V3-V11.csv.
 - Negative learning-rate cells are listed without clipping or replacement in NEGATIVE-LEARNING-RATE-CELLS.csv.
 
 ## Interpretation boundary
-- A negative learning rate is not automatically an error: a cost series can rise between years because of changing system assumptions, capacity mix or model structure.
-- The 2022 value -0.4775805 is a large one-year change and requires source-formula/model-input mapping. Do not assign a technology name based only on units or adjacent columns.
-- If workbook headers, merged cells and chart metadata do not identify the series, leave it explicitly unmapped and request the model input mapping/supplementary source.
+- A negative learning rate is not automatically an error: a commodity cost series can rise between years because of price shocks or changing system assumptions.
+- The 2022 crude-oil value rises from 66.46 to 98.20 US2020/bbl; the formula 1 - current/previous yields -0.4775805 (a 47.758% one-year cost increase). This is a crude-oil price escalation, not negative technology learning.
+- Exclude the crude-oil cost/learning-rate series from technology learning-rate aggregation; retain it as a separate feedstock/commodity-price assumption.
 
 ## Reproducibility
 - Original v3 and v11 workbooks remain unchanged.

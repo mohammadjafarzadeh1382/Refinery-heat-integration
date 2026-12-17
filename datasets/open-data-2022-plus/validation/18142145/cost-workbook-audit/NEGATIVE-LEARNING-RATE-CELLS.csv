@@ -1,1 +1,103 @@
 ﻿version,cell,year,column,header,learning_rate
+v3,I5,2023,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.000502687494945198
+v3,I7,2025,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00655906588876443
+v3,I8,2026,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00675741934474772
+v3,I11,2029,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0174959404713282
+v3,I14,2032,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0031096123920753
+v3,I15,2033,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00162133325266289
+v3,I16,2034,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00612359410007324
+v3,I20,2038,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0162023871181476
+v3,I27,2045,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00292118246480833
+v3,I29,2047,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00517767040404959
+v3,I32,2050,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.000520562861327178
+v3,I33,2051,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00272818663760632
+v3,I34,2052,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00572808800203273
+v3,I37,2055,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00149014753138599
+v3,I39,2057,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00487237086654191
+v3,I40,2058,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0165690816017303
+v3,I41,2059,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.000574980220211962
+v3,I44,2062,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0122792973878894
+v3,I45,2063,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0168368735197015
+v3,I47,2065,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0149883107722477
+v3,I48,2066,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00938007109547767
+v3,I50,2068,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0117922974480944
+v3,I51,2069,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0061175284501771
+v3,Q24,2042,17,Post-combustion CCS at FCC / Learning rate,-0.000140812543839797
+v3,Q33,2051,17,Post-combustion CCS at FCC / Learning rate,-0.00134347929221246
+v3,Q46,2064,17,Post-combustion CCS at FCC / Learning rate,-0.00852029987266767
+v3,Q51,2069,17,Post-combustion CCS at FCC / Learning rate,-0.00281270777911513
+v3,AC7,2025,29,eSMR / Learning rate,-0.00593537667611588
+v3,AC12,2030,29,eSMR / Learning rate,-0.00413579739845837
+v3,AC15,2033,29,eSMR / Learning rate,-0.00165018491453761
+v3,AC18,2036,29,eSMR / Learning rate,-0.00299810478852081
+v3,AC21,2039,29,eSMR / Learning rate,-0.0121687250839271
+v3,AC24,2042,29,eSMR / Learning rate,-0.0114619095114046
+v3,AC27,2045,29,eSMR / Learning rate,-0.00714930245620748
+v3,AC30,2048,29,eSMR / Learning rate,-0.0176402634506088
+v3,AC34,2052,29,eSMR / Learning rate,-0.00891034618170972
+v3,AC42,2060,29,eSMR / Learning rate,-0.00147155225721129
+v3,AC44,2062,29,eSMR / Learning rate,-0.0144569348934833
+v3,AG28,2046,33,Biomass gasification / Learning rate,-0.0168505312775495
+v3,AG33,2051,33,Biomass gasification / Learning rate,-0.00160484735616251
+v3,AG39,2057,33,Biomass gasification / Learning rate,-0.013357406858189
+v3,AG42,2060,33,Biomass gasification / Learning rate,-0.00735260374905233
+v3,AG47,2065,33,Biomass gasification / Learning rate,-0.0245700612399966
+v3,AO28,2046,41,SMR / Learning rate,-0.00555010004197443
+v3,AO39,2057,41,SMR / Learning rate,-0.00300094256452721
+v3,AO47,2065,41,SMR / Learning rate,-0.0111754540861819
+v3,AQ4,2022,43,Crude oil / Learning rate,-0.477580499548601
+v11,I5,2023,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.000502687494945198
+v11,I7,2025,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00655906588876443
+v11,I8,2026,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00675741934474772
+v11,I11,2029,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0174959404713282
+v11,I14,2032,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0031096123920753
+v11,I15,2033,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00162133325266289
+v11,I16,2034,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00612359410007324
+v11,I20,2038,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0162023871181476
+v11,I27,2045,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00292118246480833
+v11,I29,2047,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00517767040404959
+v11,I32,2050,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.000520562861327178
+v11,I33,2051,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00272818663760632
+v11,I34,2052,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00572808800203273
+v11,I37,2055,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00149014753138599
+v11,I39,2057,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00487237086654191
+v11,I40,2058,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0165690816017303
+v11,I41,2059,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.000574980220211962
+v11,I44,2062,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0122792973878894
+v11,I45,2063,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0168368735197015
+v11,I47,2065,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0149883107722477
+v11,I48,2066,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.00938007109547767
+v11,I50,2068,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0117922974480944
+v11,I51,2069,9,Post-combustion CCS at furnaces and biolers / Learning rate,-0.0061175284501771
+v11,Q24,2042,17,Post-combustion CCS at FCC / Learning rate,-0.000140812543839797
+v11,Q33,2051,17,Post-combustion CCS at FCC / Learning rate,-0.00134347929221246
+v11,Q46,2064,17,Post-combustion CCS at FCC / Learning rate,-0.00852029987266767
+v11,Q51,2069,17,Post-combustion CCS at FCC / Learning rate,-0.00281270777911513
+v11,AC11,2029,29,eSMR / Learning rate,-0.00965658535472724
+v11,AC16,2034,29,eSMR / Learning rate,-0.00263047167284558
+v11,AC21,2039,29,eSMR / Learning rate,-0.0049566718520857
+v11,AC26,2044,29,eSMR / Learning rate,-0.0158516110177156
+v11,AC29,2047,29,eSMR / Learning rate,-0.0172017815096632
+v11,AC31,2049,29,eSMR / Learning rate,-0.021059955912905
+v11,AC36,2054,29,eSMR / Learning rate,-0.00567304875399866
+v11,AC39,2057,29,eSMR / Learning rate,-0.0199187521760256
+v11,AC40,2058,29,eSMR / Learning rate,-0.00355381854629777
+v11,AC44,2062,29,eSMR / Learning rate,-0.0180299823300458
+v11,AC46,2064,29,eSMR / Learning rate,-0.00231913357857882
+v11,AC49,2067,29,eSMR / Learning rate,-0.0178646457943934
+v11,AC51,2069,29,eSMR / Learning rate,-0.000423928430261622
+v11,AC52,2070,29,eSMR / Learning rate,-0.0147591973995584
+v11,AG11,2029,33,Biomass gasification / Learning rate,-0.00253264739644643
+v11,AG15,2033,33,Biomass gasification / Learning rate,-0.032807928968732
+v11,AG18,2036,33,Biomass gasification / Learning rate,-0.00049456048091967
+v11,AG19,2037,33,Biomass gasification / Learning rate,-0.00426849656140016
+v11,AG24,2042,33,Biomass gasification / Learning rate,-0.0360839506753761
+v11,AG27,2045,33,Biomass gasification / Learning rate,-0.0293802014580509
+v11,AG31,2049,33,Biomass gasification / Learning rate,-0.0315739258131056
+v11,AG33,2051,33,Biomass gasification / Learning rate,-0.0392926467415291
+v11,AG39,2057,33,Biomass gasification / Learning rate,-0.0268407817307119
+v11,AG44,2062,33,Biomass gasification / Learning rate,-0.0294629719003265
+v11,AG46,2064,33,Biomass gasification / Learning rate,-0.0585667771561162
+v11,AG51,2069,33,Biomass gasification / Learning rate,-0.0432207656991206
+v11,AG52,2070,33,Biomass gasification / Learning rate,-0.00504062433250785
+v11,AQ4,2022,43,Crude oil / Learning rate,-0.477580499548601
