@@ -1,0 +1,23 @@
+name: Validate Preem LYR 2014 Part II stream transcriptions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/Preem-LYR-2013/part-ii-2014/**"
+      - ".github/workflows/validate-preem-lyr-part-ii-2014.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source-table transcriptions
+        run: python datasets/Preem-LYR-2013/part-ii-2014/validate_preem_part_ii.py
