@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | اسناد مرکزی و README موجود؛ تطبیق رجیستر شواهد، تعیین مسئول/بازبین و ثبت نهایی baseline مدیریتی هنوز باز است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | snapshot تاریخی 1,062 فایل و 210 پوشه در commit مبنا ثبت شده است؛ بازبینی مستقیم Git tree در main با commit `52827bdaef92c8988b9b388a969bcdf01b6bc762` تعداد 1,217 فایل، 223 directory entry و 47 پوشه سطح اول datasets را نشان داد؛ پوشش 47 پوشه بازسازی و کنترل CI افزوده شد؛ پوشش علمی منابع و raw Historianها همچنان ناقص است |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | snapshot تاریخی 1,062 فایل و 210 پوشه در commit مبنا ثبت شده است؛ بازبینی مستقیم Git tree در main با commit `52827bdaef92c8988b9b388a969bcdf01b6bc762` تعداد 1,219 فایل، 223 directory entry و 47 پوشه سطح اول datasets را نشان داد؛ پوشش 47 پوشه بازسازی و کنترل CI افزوده شد؛ پوشش علمی منابع و raw Historianها همچنان ناقص است |
 | 2 | مرور نظام‌مند ادبیات | IN_PROGRESS | دو مرور نظام‌مند 2026 با خروجی‌های 43 و 51 مطالعه نقد شده‌اند؛ جست‌وجوی چندپایگاهی مستقل، deduplication و غربالگری PRISMA خود پروژه هنوز باقی است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -1056,7 +1056,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 ## اصلاح ممیزی پوشه‌های سطح اول — 2026-12-17
 
-- بازشماری recursive Git tree روی main در commit `52827bdaef92c8988b9b388a969bcdf01b6bc762`: 1,217 فایل، 223 directory entry و 47 پوشه مستقیم زیر `datasets/`.
+- بازشماری recursive Git tree روی main در commit `52827bdaef92c8988b9b388a969bcdf01b6bc762`: 1,219 فایل، 223 directory entry و 47 پوشه مستقیم زیر `datasets/`.
 - فایل coverage قبلی 43 ردیف داشت و چهار پوشه موجود را جا انداخته بود: INA-MOL-Rijeka-2025، Japan-four-refineries-2022، Polish-CDU-26-exchanger-fouling-2018 و open-industrial-historian.
 - سه پوشه اول از قبل دارای README، source-evidence، validator و QA report بودند؛ مورد چهارم README و acquisition register دارد.
 - مسیر EU28 uppercase فقط alias است و با پوشه canonical سال 2020 یک منبع محسوب می‌شود.
