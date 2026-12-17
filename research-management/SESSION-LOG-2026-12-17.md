@@ -182,3 +182,13 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Confirmed two Algiers 2025 papers share E101 CBA and the same stated 290-day period; they remain one likely overlapping campaign, not two independent datasets.
 - Kept Apio 2023 and Soares 2025 Brazil records separate because no common refinery, tags or historian overlap is established. Distinguished EKF-estimated/smoothed values from measurements.
 - Updated Algiers source-lineage report/README, Brazil Soares and Apio QA, industrial fouling README and master register. No raw Historian data or synthetic observations acquired/created.
+
+## EORC / TOTAL thermo-hydraulic data-boundary audit
+
+- Reviewed the EORC 2017 Applied Energy full manuscript and official TotalEnergies Grandpuits chronology, in addition to the 2013 EORC and 2022 SmartPM publisher records.
+- Created `literature/EORC-TOTAL-THERMOHYDRAULIC-FOULING-AUDIT-2026-12-17.md`.
+- EORC E155AB 1,256-day window: 9% gross-error exclusions; intermittent shell-side outlet temperature; interpolation and heat-balance reconciliation; measured and model-derived outputs explicitly separated.
+- Extended EORC source evidence from 25 to 32 rows and validator assertions for the new data states.
+- TOTAL: retained Normandy and Grandpuits as separate sites and the 2019 conference / 2022 journal versions as one publication family. Added official Grandpuits March 2021 refining cessation and clarified that 2019–2022 is a publication identifier, not the historian time span.
+- Extended TOTAL source evidence from 22 to 24 rows and updated validator, QA and README.
+- Updated master register and current status. No raw Historian data, synthetic time series or graph-digitized values were added.
