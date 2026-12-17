@@ -33,3 +33,12 @@ The narrative in Section 3.2.3.2 instead gives 22.937 MW hot utility and 7.497 M
 
 ## Licence and reuse
 The article is CC BY-NC-ND 4.0. This permits non-commercial redistribution of the unmodified article with attribution, but restricts adapted/derivative redistribution. This folder contains independently authored metadata and aggregate transcription, not a copy of the article or the confidential supplementary stream table. Review the original licence before distributing derivatives or using the source commercially.
+
+
+## Engineering QA update — 17 December 2026
+
+- Detailed aggregate scenario and provenance review: [QA-REPORT.md](QA-REPORT.md).
+- Transparent recalculation of published utility savings: [validation/scenario-recalculation.csv](validation/scenario-recalculation.csv).
+- Mode 1 Table 3 hot saving reproduces (13.49%); cold saving from Table 3 values is 11.69%, not the published 12.3%. The prose cooler sum and narrative target give 12.40%, indicating a different source basis.
+- Mode 2 Table 4 graphical savings reproduce at 21.13% hot and 19.68% cold. Conflicting Section 3.2.3.2 and conclusion values are retained, not corrected.
+- No confidential S1 stream table, raw Historian or stream-level values were obtained. The case remains aggregate-only.
