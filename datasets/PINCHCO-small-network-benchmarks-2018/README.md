@@ -38,6 +38,22 @@ Most source tables do not publish mCp; the corresponding CSV field is intentiona
 
 The 2018 PINCHCO document is a secondary compilation of earlier studies. Cite the compilation and the original source paper for the selected example. Its reuse/redistribution terms are not assumed to be open merely because the PDF is publicly accessible; verify the terms before redistribution. The PDF itself is linked, not mirrored.
 
-## Validation status
+## Independent audit and validation status — 17 December 2026
 
-The numerical stream tables have been transcribed from the source compilation's tables and page screenshots. A second independent extraction and full unit/cost harmonization pass is still required. No mCp, missing temperature, utility cost currency or raw plant measurements have been fabricated.
+CI run [49952195503](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49952195503) completed successfully. The non-destructive audit verified all ten examples:
+- 40 process streams (20 hot / 20 cold), 10 stream files and 10 utility files.
+- All 40 source mCp cells are blank. No mCp values were inferred, so an independent mCp·ΔT energy-balance check is not possible for these cases.
+- All stream direction checks, utility row completeness, positive U*f and explicit annual-price presence passed; no critical or review flags remain.
+- Temperature units were normalized to °C in the derived convenience view, while source values and source units are preserved.
+- All 20 utility currencies are still marked `source_units`; they are not assumed to be USD.
+
+## Cross-archive lineage findings
+
+- Example 03 Adjiman has an exact process-stream and U*f fingerprint match with OpenHENS' Four-stream Yee–Grossmann 1990 file after K-to-°C conversion. This is a source-attribution discrepancy between secondary compilations and needs primary-paper verification before separate citation or counting as independent problems.
+- Example 09 Gundersen–Grossmann shares the four H1/H2/C1/C2 temperature/duty records with PINCHCO Case 20 Problem 1. Case 20 includes H3/C3 and has different U*f/mCp fields. Treat this as a shared thermodynamic subset rather than independent stream evidence.
+- Example 10 Ponce–Ortega and Example 12 Björk–Westerlund share author/problem families with larger literature cases elsewhere in the archive, but the stream topologies differ.
+- Example 08 Tables 8.1 and 8.2 are two utility/shift scenarios over one four-stream set. Separate machine-readable variant files now record both scenarios; they are not counted as two process datasets.
+
+Audit outputs are under `validation/`: canonical source-preserving streams, case and utility profiles, source-file SHA-256 inventory, lineage review, QA flags, summary and QA report. The raw source transcriptions remain unchanged.
+
+This is an academic benchmark collection, not plant historian evidence. The 2018 PINCHCO compilation is secondary literature; verify primary citations and source-specific redistribution rights before publication. No mCp, missing temperature, currency, utility condition or raw plant measurement has been fabricated.
