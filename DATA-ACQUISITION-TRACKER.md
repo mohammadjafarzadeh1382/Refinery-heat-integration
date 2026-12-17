@@ -182,3 +182,10 @@ Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/496800
 
 ### Current acquisition boundary
 The three additions above do not close the outstanding raw-data requests. Preem LYR, Rijeka 61,170-point series, the 1,240-day fouling series, Swedish 212-stream table and Suez detailed stream table remain unavailable pending author/owner delivery and reuse permission. No emails have been sent. Do not mark the overall collection or independent industrial validation as complete.
+
+
+### OpenHENS benchmark archive — 17 December 2026
+- Upstream HEAD matched pinned revision 5081babe185e2b9c415970de7d269849ac02300b.
+- Independent CI run 49949351813 succeeded: 18 CSV cases, 213 process streams (123 hot/90 cold), one XLSX workbook, 16 semicolon-delimited and 2 comma-delimited CSVs; zero QA flags.
+- Derived canonical view, case profiles, SHA-256 file inventory and non-destructive QA report are archived under datasets/OpenHENS-benchmarks/processed/.
+- Mixed-sector academic/industrial benchmark archive; not refinery-only. The upstream MIT software licence does not automatically grant data rights for all third-party literature cases.
