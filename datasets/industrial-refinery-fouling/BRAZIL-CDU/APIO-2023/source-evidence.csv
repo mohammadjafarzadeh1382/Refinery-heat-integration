@@ -1,0 +1,11 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+APIO23-001,Publisher metadata,Publication year,2023,year,source_reported,Published online 22 April 2023
+APIO23-002,Publisher metadata,Journal,Chemical Engineering Communications,text,source_reported,Volume 210 issue 12 pages 2229-2248
+APIO23-003,Publisher metadata,DOI,10.1080/00986445.2023.2202316,doi,source_reported,Primary source identifier
+APIO23-004,Abstract,Industrial process,Crude oil distillation unit preheating train,text,source_reported,Real refinery case study
+APIO23-005,Abstract,Method,Constrained extended Kalman filter with smoothing,text,source_reported,Estimates unavailable measurements and fouling resistance
+APIO23-006,Abstract,Missing-data challenge,Temperatures and flow rates may be unavailable,text,source_reported,No per-tag missingness table in accessible abstract
+APIO23-007,Abstract,Property-data challenge,Oil physical-chemical properties incompletely known,text,source_reported,Exact assay/property list not disclosed in abstract
+APIO23-008,Funding,Funding bodies,ANP and Petrobras,text,source_reported,Funding acknowledgement; does not identify refinery operator
+APIO23-009,Availability,Raw historian data,not_publicly_obtained,status,repository_assessment,No public row-level data or repository identified
+APIO23-010,Availability,Sampling cadence and observation count,not_disclosed,status,repository_assessment,Do not infer from publication or related Brazil study
