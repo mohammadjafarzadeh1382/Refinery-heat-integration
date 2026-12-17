@@ -60,3 +60,7 @@ The updated validator independently sums both sets of columns from source record
 
 The dedicated workbook extraction and validation workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171. The final validator result is PASS.
 \n\nThe dedicated workbook extraction and validation workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171. The final validator result is PASS.\n
+
+## Canonical source and duplicate-folder control
+
+The uppercase path `datasets/EU28-Industrial-Waste-Heat/` is a navigation alias only and points to this canonical dataset folder. It must not be counted as an independent dataset or copied into a second analysis table.
