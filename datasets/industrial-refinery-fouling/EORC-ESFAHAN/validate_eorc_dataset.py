@@ -10,9 +10,13 @@ def read(name):
         return list(csv.DictReader(f))
 
 evidence = read("source-evidence.csv")
-assert len(evidence) == 25
-assert len({r["evidence_id"] for r in evidence}) == 25
+assert len(evidence) == 32
+assert len({r["evidence_id"] for r in evidence}) == 32
 assert all(all(v.strip() for v in r.values()) for r in evidence)
+by_evidence = {r["evidence_id"]: r for r in evidence}
+assert by_evidence["EORC-027"]["value"] == "about_9"
+assert by_evidence["EORC-029"]["value"] == "interpolation_and_heat_balance_reconciliation"
+assert by_evidence["EORC-031"]["provenance"] == "derived_model_output"
 
 samples = read("eorc-foulant-sample-operating-context.csv")
 assert len(samples) == 7
@@ -52,5 +56,5 @@ assert by["E155X_inorganic_content"]["value"] == "43"
 assert by["E155AB_modelled_inorganic_content"]["value"] == "52"
 assert by["E155AB_measured_inorganic_content"]["value"] == "59"
 
-print("PASS: 25 source-evidence records; 7 foulant samples; solvent fractions reconcile; 13 elemental rows sum to 100 wt% within rounding; E155X/E155AB DOI lineage verified.")
+print("PASS: 32 source-evidence records; 7 foulant samples; solvent fractions reconcile; 13 elemental rows sum to 100 wt% within rounding; E155X/E155AB DOI lineage verified.")
 print("LIMITATION: published table/metadata QA only; no raw E155AB Historian; E155X graph profiles not digitized; 2018 licence is CC BY-NC-ND 4.0.")
