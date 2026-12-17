@@ -24,11 +24,12 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties, exchanger geometry and a structured source metadata CSV | Raw time series available on request, not stored |
 | `industrial-refinery-fouling` | Cross-paper lineage register for Rijeka, REF-X/E04, EORC/Esfahan, Preem/US, Brazil and Petrobras; exact published Rijeka summary tables; per-case acquisition dossiers and author-request templates | Raw Historian time series not publicly obtained; duplicate paper lineages are explicitly flagged |
 
-## Other industrial process case (not a refinery)
+## Other industrial process and sector-level energy datasets (not plant-level refinery HEN)
 
 | Folder | Archived status | Limitation |
 |---|---|---|
 | `Oilfield-treatment-stabilization-2026` | Published Table 1 six-stream transcription, Table 2/3 exchanger records, Table 4 energy comparison and reproducible CP/area QA | Oil-field OPSU, not refinery; not raw historian; Table 4 scale/arithmetic discrepancies and Table 1 stream-4 notation remain open; Table 5 not transcribed |
+| `EU28-industrial-waste-heat-2020` | Original XLSX, 213 aggregate records across four sectors, 34 refinery process/waste-heat rows across 9 groups; raw-grid exports and sector-sum QA | EU28-scale and generic/anonymized; refinery heat concerns distillation reboilers/condensers, not plant-level HEN streams; no historian/fouling data; uppercase path is a navigation alias only |
 
 ## Academic HEN / Pinch benchmark archives
 
