@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a provisional, session-safe pressure/temperature panel for Zenodo 18755474."""
 from __future__ import annotations
-import bisect, csv, json, re, statistics
+import bisect, csv, gzip, hashlib, json, re, statistics
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -40,6 +40,12 @@ def stamp(value):
 
 def write_csv(path, rows, fields):
     with path.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+def write_gzip_csv(path, rows, fields):
+    with gzip.open(path, "wt", encoding="utf-8-sig", newline="", compresslevel=9) as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
@@ -211,7 +217,15 @@ def main():
         "nearest_match_tolerance_seconds","measurement_quality_eligible",
         "scientific_model_training_eligible","model_gate_reason"
     ]
-    write_csv(OUT/"pressure-temperature-candidate-panel.csv", panel, panel_fields)
+    shard_size = 50000
+    shard_manifest = []
+    for start in range(0, len(panel), shard_size):
+        chunk = panel[start:start+shard_size]
+        shard_path = OUT / ("pressure-temperature-candidate-panel-part-%03d.csv.gz" % (start // shard_size + 1))
+        write_gzip_csv(shard_path, chunk, panel_fields)
+        digest = hashlib.sha256(shard_path.read_bytes()).hexdigest()
+        shard_manifest.append({"file":shard_path.name,"first_row":start+1,"last_row":start+len(chunk),
+            "rows":len(chunk),"compressed_bytes":shard_path.stat().st_size,"sha256":digest})
     write_csv(OUT/"session-join-summary.csv", summaries, list(summaries[0]) if summaries else [])
     write_csv(OUT/"unmatched-session-inventory.csv", unmatched_sessions,
         ["side","configuration","session_date","session_period","source_file","sheet_name","records","first_timestamp","last_timestamp","reason"])
@@ -231,6 +245,8 @@ def main():
         "pressure_only_session_count":sum(1 for r in unmatched_sessions if r["side"]=="pressure_only"),
         "temperature_only_session_count":sum(1 for r in unmatched_sessions if r["side"]=="temperature_only"),
         "candidate_long_rows":len(panel),
+        "shard_size_target":shard_size,
+        "shards":shard_manifest,
         "unmatched_pressure_channel_pairs":len(unmatched),
         "measurement_quality_eligible_rows":sum(1 for r in panel if r["measurement_quality_eligible"]=="true"),
         "scientific_model_training_eligible_rows":0,
@@ -260,7 +276,7 @@ def main():
         "The panel is a synchronized candidate table for exploratory pressure/temperature response analysis. Repeated pressure readings across temperature channels are not independent samples. scientific_model_training_eligible is deliberately false for every row until sensor calibration, SS/TS semantics, equipment geometry, flow, particle loading and cleaning/event history are resolved.",
         "",
         "## Outputs",
-        "- pressure-temperature-candidate-panel.csv: long-form nearest-time candidate pairs with raw source locators.",
+        "- pressure-temperature-candidate-panel-part-*.csv.gz: gzip-compressed 50,000-row shards of long-form nearest-time candidate pairs; verify against candidate-panel-manifest.json.",
         "- session-join-summary.csv: matched session coverage and time-offset diagnostics.",
         "- unmatched-session-inventory.csv: pressure-only and temperature-only sessions excluded from joining.",
         "- unmatched-pressure-temperature-pairs.csv: pressure/channel pairs not matched within tolerance.",
