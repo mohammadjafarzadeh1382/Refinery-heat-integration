@@ -1,0 +1,19 @@
+name: Validate Polish CDU 2018 source evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/Polish-CDU-26-exchanger-fouling-2018/**'
+      - '.github/workflows/validate-polish-cdu-fouling-2018.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source-evidence register
+        run: python datasets/Polish-CDU-26-exchanger-fouling-2018/validate_source_evidence.py
