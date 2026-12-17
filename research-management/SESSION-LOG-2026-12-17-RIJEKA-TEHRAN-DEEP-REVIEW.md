@@ -29,7 +29,7 @@
 ## Technical interpretation
 - Rijeka demonstrates a clean-state virtual-sensor method.
 - Tehran demonstrates adaptive moving-window modeling for monotonic fouling.
-- Proposed Mahras design keeps a frozen clean reference and a separately versioned adaptive model; adaptive updates must not silently absorb fouling into the clean baseline.
+- Proposed the independent refinery-fouling project design keeps a frozen clean reference and a separately versioned adaptive model; adaptive updates must not silently absorb fouling into the clean baseline.
 - Derived Rf must not be used as if it were independent ground truth when generated from the same model's outlet predictions.
 - Validation must separate chronological forecasting accuracy, fouling-onset detection and physical Rf estimation.
 
