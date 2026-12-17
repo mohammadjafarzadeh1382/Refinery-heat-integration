@@ -1,0 +1,1 @@
+dataset_id,event_id,equipment_id,stream_id,event_type,start_timestamp,end_timestamp,timestamp_timezone,operating_mode_before,operating_mode_after,feed_or_crude_blend,throughput_value,throughput_unit,event_scope,description,source_record_id,source_reference,verification_status,confidence
