@@ -200,16 +200,29 @@ def main():
  if src.exists():
   with src.open(encoding="utf-8-sig",newline="") as f:
    for r in csv.DictReader(f):
+    phase=(r.get("phase_or_service") or "").lower()
+    cp_basis=(r.get("cp_basis") or "").lower()
+    excluded=(phase=="phase_change_or_isothermal" or phase=="condensing_multicomponent" or
+      cp_basis in {"source_simulation_condensation_representation","derived_from_source_energy_balance"})
     try:
      ts=float(r["supply_temperature_C"]);tt=float(r["target_temperature_C"]);q=float(r["heat_duty_kW"]);cp=float(r["cp_kW_per_K"])
      calc=cp*abs(tt-ts);err=abs(calc-q)/max(abs(q),1e-12)*100
-     status="pass" if err<=1 else ("review" if err<=5 else "fail")
+     if excluded:
+      status="not_testable"
+      interpretation="Excluded from constant-Cp sensible-heat check by source-specific phase/enthalpy provenance; source values retained."
+     else:
+      status="pass" if err<=1 else ("review" if err<=5 else "fail")
+      interpretation=("Material source-table discrepancy; preserve source values and consult dataset-specific source review." if err>5 else
+       "Source-table discrepancy; preserve source values and review precision/basis." if err>1 else
+       "Within 1% arithmetic screening tolerance; not independent measurement validation.")
      audit.append({"dataset_id":r["dataset_id"],"site":r["site"],"stream_id":r["stream_id"],
       "source_heat_duty_kW":q,"cp_kW_per_K":cp,"supply_C":ts,"target_C":tt,
       "recomputed_cp_deltaT_kW":round(calc,6),"relative_error_percent":round(err,6),
-      "audit_status":status,"source_file":r["source_file"]})
+      "audit_status":status,"source_file":r["source_file"],"cp_basis":cp_basis,
+      "phase_or_service":phase,"interpretation":interpretation})
     except Exception:audit.append({"dataset_id":r.get("dataset_id",""),"site":r.get("site",""),
-      "stream_id":r.get("stream_id",""),"audit_status":"not_testable","source_file":r.get("source_file","")})
+      "stream_id":r.get("stream_id",""),"audit_status":"not_testable","source_file":r.get("source_file",""),
+      "interpretation":"Missing or non-numeric inputs prevent the arithmetic screen."})
  write_csv(OUT/"refinery-stream-energy-balance-audit.csv",audit)
  summary=[]
  for label in sorted(set(x["dataset_class"] for x in inv)):
