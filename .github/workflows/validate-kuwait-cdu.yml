@@ -34,6 +34,9 @@ jobs:
       - name: Validate Table A3 stream transcription and derived CP values
         run: python datasets/Kuwait-refinery-CDU-preheat-train-2021/validate_kuwait_cdu.py
 
+      - name: Reconcile detailed retrofit area and cost tables
+        run: python datasets/Kuwait-refinery-CDU-preheat-train-2021/validate_kuwait_retrofit_costs.py
+
       - name: Upload source and derived-field QA outputs
         uses: actions/upload-artifact@v4
         with:
@@ -42,5 +45,7 @@ jobs:
             datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/validation-summary.json
             datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/QA-REPORT.md
             datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/derived-cp-reconciliation.csv
+            datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/retrofit-cost-summary.json
+            datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/RETROFIT-COST-RECONCILIATION.md
           if-no-files-found: error
           retention-days: 90
