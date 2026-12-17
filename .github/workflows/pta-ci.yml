@@ -75,7 +75,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "PTA artifacts already match the committed versions"
           else
-            git commit -m "chore(data): regenerate PTA reference outputs [skip ci]"
+            git commit -m "chore(data): regenerate PTA reference outputs"
             git push
           fi
       - name: Upload PTA reproduction outputs
