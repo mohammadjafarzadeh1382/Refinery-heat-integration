@@ -99,3 +99,13 @@ python scripts/run_pta_reference_cases.py
 \`\`\`
 
 The command regenerates \`CASE-RUNS-2026-12-18.json\` (six complete runs with interval cascades), \`CASE-SUMMARY-2026-12-18.csv\` and \`PROVENANCE-MANIFEST-2026-12-18.json\` under \`results/pta/\`. The case runner verifies the source CSV Git blob SHA-1 values before execution.
+
+
+## Superseding update — third refinery case and source audit (2026-12-18)
+
+- The source-hash-guarded runner now declares seven executions: one Shiraz case, five Zawia naphtha-reformer sensitivity points, and one Zawiya CDU 2026 case at ΔTmin=20 °C.
+- The canonical Zawiya CDU input is `datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv`, Git blob SHA-1 `43756ac2f8000cfc8e6afa002b7a5a6ef28bee08`. Its expected PTA target reproduces the 2026 article: QHmin=23,457.156 kW; QCmin=10,882.814 kW; heat recovery=47,800.391 kW; pinch 126/106 °C.
+- The existing summary CSV and provenance manifest still describe the earlier six executions. They have **not** been regenerated after adding the seventh execution; do not use them as the final seven-run batch record.
+- A direct 2022/2024/2026 source-table crosswalk is complete. The 2024 and 2026 tables match at displayed precision. The 2022 C-1/C-2 source enthalpy entries conflict with its own CP×|ΔT| calculations; its reported QHmin is not reproducible from the published CP/T table. See `research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md`.
+- The CI workflow path filters now include the CDU CSV. Latest run after that change: `50157358447`, failure; both matrix jobs had `steps=null` and `logs_url=null`. No code assertion failure is established. CI is still not passing/verified.
+- PR #3 remains open, draft and unmerged. The 12 local tests/compile/schema results previously reported apply to the prior six-run state and are not a substitute for executing the updated seven-run script.
