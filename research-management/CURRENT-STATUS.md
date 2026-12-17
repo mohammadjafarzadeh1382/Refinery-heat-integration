@@ -1,6 +1,6 @@
 # وضعیت جاری پژوهش — داشبورد اصلی
 
-**آخرین به‌روزرسانی:** 2026-12-17 — inventory snapshot و ممیزی lineage الجزایر  
+**آخرین به‌روزرسانی:** 2026-12-17 — تکمیل مستندات staging، ثبت رجیستر، ممیزی IndustryForge و تثبیت گیت‌های canonical  
 **مخزن:** Japharzadeh/Refinery-heat-integration
 
 ## وضعیت کلان
@@ -815,3 +815,43 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - فایل توضیح استثناها: `datasets/processed/quality-and-normalization/ENERGY-BALANCE-EXCEPTIONS-REVIEW.md`.
 - validator مستقل انرژی: `scripts/validate_refinery_stream_energy_balance_audit.py`.
 - وضعیت CI پس از این اصلاحات باید در اجرای جدید بررسی شود؛ نتیجه قبلی CI به‌عنوان شکست تاریخی نگهداری می‌شود.
+
+
+## تکمیل مستندات لایه staging و گیت‌های یکپارچه‌سازی — 2026-12-17
+
+### وضعیت لایه staging
+- مسیر اصلی: `datasets/processed/quality-and-normalization/`.
+- خروجی authoritative: 16,705,742 ردیف source-cell در 17 فایل gzip که در `normalized-observations-manifest.json` ثبت شده‌اند. هر ردیف یک سلول غیرخالی منبع است، نه یک مشاهده عملیاتی.
+- inventory فعلی: 88 sheet/table در شش کلاس منبع؛ مجموع 185,516 ردیف داده منبع و 1,950 ستون جمع‌شده در سطح sheet/table. این اعداد شمارش inventory هستند و معادل تعداد مشاهدات یکتای فرایندی نیستند.
+- پوشش workbook: 84 sheet بررسی شده؛ 21 sheet به‌علت سقف استخراج ناقص‌اند؛ حداقل 201,579 سلول غیرخالی در لایه staging وارد نشده است.
+- سقف استخراج: 5,000 سلول غیرخالی برای هر sheet در workbookهای مستقیم و 200 سلول برای هر sheet داخل ZIP؛ CSVها طبق pipeline کامل خوانده می‌شوند.
+- فایل `normalized-observations-long.csv.gz` در manifest نیست و legacy/unmanifested باقی می‌ماند؛ 17 shard manifest-backed مرجع authoritative هستند.
+- این staging به‌علت واحدهای تأییدنشده، طبقه‌بندی heuristic، دامنه‌های فیزیکی متفاوت و پوشش ناقص، برای آموزش مستقیم مدل تأیید نشده است.
+
+### مستندات اضافه/به‌روزشده
+- `datasets/processed/quality-and-normalization/README.md`: راهنمای پوشه و مسیرهای بازتولید.
+- `PIPELINE-METHODS-AND-LIMITATIONS.md`: الگوریتم استخراج، دامنه منابع، نمونه‌برداری، خروجی‌ها، محدودیت‌ها و قواعد استفاده.
+- `STAGING-DATA-DICTIONARY.md`: تعریف فیلدهای 9گانه و واژگان provenance.
+- `REPORT.md`: نتایج و تفسیر علمی/مهندسی به‌روزرسانی شد.
+- README اصلی مخزن به مستندات staging و قرارداد canonical پیوند خورد.
+- رکورد `REPO-WIDE-SOURCE-CELL-STAGING-2026-12-17` در `MASTER-DATASET-REGISTER.csv` اضافه شد.
+
+### گیت انرژی جریان‌ها
+- ممیزی 223 ردیف: 207 pass، 10 review، 2 fail و 4 not_testable.
+- pass فقط به معنی سازگاری حسابی Cp·ΔT در تلورانس تعیین‌شده است؛ اعتبارسنجی مستقل تجهیزات یا داده‌های plant نیست.
+- دو مغایرت عمده PINCHCO Case 23/C10 و Zawiya 2022/C-1 بدون اصلاح خودکار مقادیر منبع حفظ شده‌اند.
+- استثناهای تغییر فاز/تراکم و موارد مشتق‌شده طبق `ENERGY-BALANCE-EXCEPTIONS-REVIEW.md` مدیریت می‌شوند.
+
+### IndustryForge 2023 — refinery context
+- نسخه آرشیوی بررسی‌شده: `2023_20261003-1738`، رکورد Zenodo 23158813.
+- CI آرشیو و Parquet در run `50074973482` با وضعیت completed/success تأیید شد.
+- 30 checksum بررسی شد؛ 23 فایل Parquet پروفایل شد؛ جدول facilities دارای 4,488 ردیف و 4,488 شناسه یکتا است.
+- 117 ردیف facility به‌عنوان refinery در sector/route شناسایی شد؛ 24 کشور؛ 93 ردیف دارای source tag مرتبط با Concawe.
+- README آرشیو به build `2023_20261003-1738` اشاره می‌کند، اما data dictionary به `2023_20260815-0517` و تعداد متفاوتی از ردیف‌ها ارجاع می‌دهد؛ این ناسازگاری مستند شده و dictionary قدیمی برای این نسخه مرجع محسوب نمی‌شود.
+- خروجی تجمیعی فقط در سطح کشور نگهداری شده و نام، شناسه و مختصات تأسیسات refinery را بازتوزیع نمی‌کند. مجوز فیلدهای هویتی مرتبط با Concawe هنوز نیازمند تأیید است.
+- این مجموعه برای زمینه سالانه انرژی/تولید/انتشار و screening مناسب است؛ برای دما، دبی، duty مبدل، Rf، cleaning cycle یا transient historian مناسب نیست.
+
+### وضعیت نهایی این مرحله
+- مستندات metadata/provenance تکمیل‌تر شده‌اند؛ ادغام ردیفی جهانی انجام نشده و نباید انجام شود تا زمانی که گیت‌های فیزیکی، زمانی، واحدی، asset، target و licence پاس شوند.
+- گام بعد: ساخت adapterهای مجزا برای هر منبع قابل دسترس و واجد صلاحیت؛ شروع با sourceهای دارای فایل خام واقعی و تعریف متغیر/واحد روشن. آزمایشگاه، cement-rig، dynamic process، refinery context و refinery streams در cohortهای جدا باقی می‌مانند.
+- CI نهایی قرارداد canonical پس از آخرین commitهای مستندات باید جداگانه بررسی و فقط در صورت conclusion=success بسته اعلام شود.
