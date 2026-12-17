@@ -127,3 +127,14 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - CI run [49961913581](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961913581) SUCCESS; both source/derived-field QA and detailed retrofit-cost reconciliation passed with explicit source discrepancy flags.
 - Detailed review: datasets/Kuwait-refinery-CDU-preheat-train-2021/SCIENTIFIC-SUITABILITY-REVIEW.md.
 - Limitation: this is a published CDU HEN retrofit case, not a raw historian export, no timestamped fouling/cleaning data, and not independent measured-duty validation.
+
+
+## 8. EPA 2011 Refinery ICR — Component 2 member and schema audit
+
+- 15 original public binaries are manifest-verified: one Component 1 ACCDB, three Component 2 ZIPs and eleven docket PDFs.
+- Component 2 ZIP contents: 248 file members plus 9 directories, 695,910,325 uncompressed bytes. No duplicate names, unsafe paths, encrypted members or nested archives; each file member has SHA-256.
+- The all-pollutant ZIP contains one Access database member, 597,458,944 bytes. It was extracted only to temporary CI storage and inventoried in read-only mode: one table (Actual_HAPs+CAPs+Other), 350,743 rows, 66 fields and 13 indexes; 50 TEXT, 13 DOUBLE, 2 LONG and 1 BOOLEAN. No row values were exported.
+- Stack-source fields include exit-gas temperature, velocity and flow rate, stack height/diameter, release-point IDs, emission-unit/process identifiers, pollutant codes and emissions per year. These are emissions-stack descriptors, not process stream supply/target data or exchanger duty.
+- Source/default flags exist in the schema; their row-level values and units have not been checked, so none of the stack fields is claimed as a direct sensor measurement.
+- Component 1 schema remains 209 tables / 1,010 fields. Component 3 workbook and Component 4 companion spreadsheets remain unmirrored; facility submissions 0064–0069 require per-item non-CBI screening.
+- Use this ICR as public multi-refinery facility/emissions/stack and selected feed-chemistry context only. It is not a complete HEN or raw historian dataset; CBI excluded.
