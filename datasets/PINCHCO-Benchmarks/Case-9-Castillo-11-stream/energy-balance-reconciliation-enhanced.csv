@@ -1,0 +1,13 @@
+stream_id,direction,source_Ts_C,source_Tt_C,deltaT_C,mCp_kW_K_reported,source_Q_kW,Q_calculated_kW,relative_difference_percent,source_classification
+H1,hot,840,40,800,4.9894,3991.52,3991.52,0.0000,process
+H2,hot,76,45,31,4.6840,145.20,145.2040,0.0028,process
+H3,hot,50,40,10,0.7720,7.72,7.7200,0.0000,process
+H4,hot,180,77,103,0.6097,62.799,62.7991,0.0002,utility_related
+H5,hot,180,179,1,292.7,292.70,292.7000,0.0000,utility_related
+H6,hot,90,45,45,3.0660,137.97,137.9700,0.0000,process
+C1,cold,24,25,1,329.8,329.80,329.8000,0.0000,process
+C2,cold,25,70,45,0.5383,24.22,24.2235,0.0145,process
+C3,cold,35,122,87,3.7270,324.25,324.2490,-0.0003,process
+C4,cold,90,180,90,5.4801,493.21,493.2090,-0.0002,utility_related_corrected
+C5,cold,180,181,1,2581.1,2581.10,2581.1000,0.0000,utility_related
+CW,cold,20,40,20,44.267,885.34,885.3400,0.0000,cold_utility
