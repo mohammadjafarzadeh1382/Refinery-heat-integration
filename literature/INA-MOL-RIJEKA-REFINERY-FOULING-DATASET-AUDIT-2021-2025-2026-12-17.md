@@ -175,3 +175,13 @@ The full 2025 publisher article was re-checked against the repository's evidence
 - The approximate 175 t CO2 and EUR 12,000 impact uses assumed 95% furnace efficiency and assumed fuel-gas composition, calorific value and emission factor; it is a scenario estimate, not direct stack measurement or audited financial loss.
 
 **Disposition remains:** high-value industrial single-exchanger source evidence and acquisition target; not a local raw dataset, not independent temporal/external validation, and not a validated heat-balance dataset. The 16 evidence rows pass structural/provenance checks only.
+
+## 10. Expanded cross-publication lineage review (2026-12-17)
+
+A new comparative audit is available at [RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md](RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md).
+
+Key clarification:
+- The 2022, 2024-online/2025-issue and 2025 Sensors publications all acknowledge INA/MOL Rijeka and use real operating-data methods, but they are one linked publication family, not three proven independent datasets.
+- The 2025 Sensors study alone gives a detailed public data boundary (61,170 × 6 at five-minute cadence); exact asset/time overlap with earlier papers remains unresolved.
+- The 2020 deposit-ageing visualization paper is a generic 22-shell simulated network based on Panchal and Huang-Fu (2000), not another plant Historian dataset.
+- The 2017 HEFC and journal versions of the Preem/US deposit-aging work are one case-study source family. The US event-E date versus Figure 6 time-axis boundary is flagged in the Preem/US QA report; no date was corrected.
