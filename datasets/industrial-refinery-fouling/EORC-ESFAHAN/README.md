@@ -53,3 +53,21 @@ Request from Mohammad Reza Mozdianfard and Elaheh Behranvand:
 - data dictionary, missing-data notes and permission for research use/redistribution.
 
 No request has been sent by this repository update.
+
+
+## Source-lineage and transcription QA update (2026-12-17)
+
+The primary-source crosswalk was rechecked:
+- The 2017 Applied Energy case and 2019 IECR fouling-rate paper concern E155AB and the same underlying four-year operating-data lineage; the 2019 paper describes the latter as a companion analysis.
+- The 2019 IECR intact-tube paper concerns E155X, a separate exchanger in a parallel preheat train at the same refinery, processing the same crude feed under similar conditions. Its four-year operating period partially overlaps the E155AB record period; it is not the same exchanger.
+- The 2018 Fuel paper reports seven deposit samples from the same EORC refinery context after a four-year operating period. Its sample tags are E1A–E5 and are not directly mapped to E155AB/E155X in the public paper.
+
+### Corrections made
+- In `e155x-intact-tube-published-summary.csv`, the E155X rows now cite the correct 2019 DOI `10.1021/acs.iecr.9b01202`; the two E155AB comparison rows cite the 2017 Applied Energy DOI `10.1016/j.apenergy.2017.10.018`.
+- In `eorc-foulant-solvent-fractions.csv`, the five source em-dash markers for VGO asphaltenes are preserved as em dashes rather than silently converted to numeric zero. The article explains that VGO is asphaltenes-free and minor measured increases were adjusted into the insoluble fraction.
+- The VB sample-label discrepancy between Table 1 (VBTI-1/VBTO-2) and Tables 2–3/figures (VBTO-1/VBTI-2) remains explicitly unresolved. No automatic cross-table relabeling was performed.
+
+### Rights and data type
+The 2018 Fuel article states CC BY-NC-ND 4.0. The structured table transcriptions are factual source extractions; do not create or redistribute altered figures or derivative visualizations without rights review. The 2019 ACS article's figures are used by permission from the 2017 article; no digitized graph values have been added.
+
+The 1,256-day E155AB operating period is described in the 2017 paper, but the complete timestamped raw historian series is not publicly linked or stored here. The seven 2018 samples are deposit-chemistry records, not process time series.
