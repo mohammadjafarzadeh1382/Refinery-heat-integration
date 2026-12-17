@@ -38,3 +38,8 @@ The 2022 five-exchanger network reports daily-average plant flow and stream temp
 The two papers share hot-end network context and identifiers E04/E02AB/E05AB, but exact row/timestamp overlap between the 1,240-day and 1,174-day histories is not established. Do not concatenate the windows.
 
 The 2022 article is CC BY-NC-ND 4.0. Preserve attribution; no altered figures or derived graph datasets are added. See QA-REPORT.md for the full source audit and open acquisition actions.
+
+
+### Additional same-network publication (2020)
+
+Lozano Santamaria & Macchietto (2020), *Processes* 8(12), 1623, DOI 10.3390/pr8121623, describes the same hot-end refinery preheat-train case: five physical exchangers represented by nine model sections and daily-average plant flow/temperature measurements over 1,240 days. Its Table A2/A3 geometry, fouling, cleaning and economic parameters are transcribed in `datasets/refinery-preheat-train-2020/` under CC BY 4.0. The 2022 dynamic-model paper is a related publication, not an independent plant dataset. The 2019 E04 1,174-day paper shares the hot-end E04/E02AB/E05AB context; exact row overlap remains unverified.
