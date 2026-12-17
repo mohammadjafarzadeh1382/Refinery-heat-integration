@@ -88,3 +88,14 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Added deterministic validator and GitHub Actions workflow. CI run 50098457045 SUCCESS.
 - Updated Preem and Swedish README files, QA report, master dataset register and CURRENT-STATUS.
 - Rights boundary: 2014 report is copyright-protected with no open redistribution licence identified; preserve private research traceability only pending permission. Full-site 2013 workbook remains unreceived.
+
+
+## Preem ICR/HCU 2014–2015 source-lineage crosswalk
+
+- Compared 2014 Part II Table 5 against 2015 thesis Table 9.1 by stream identity and all published temperature/duty fields.
+- One-to-one mapping: 19/19 rows.
+- Inlet temperatures: 19/19 match after rounding 2015 values to 1°C; target temperatures: 19/19.
+- Duties: 18/19 match after rounding to 0.1 MW. Stream 810-5B is the sole exception: 23.3 MW (2014) versus 23.36435 MW (2015), +0.06435 MW difference; both retained.
+- Four slash-separated readings in Table 9.2 remain literal; 810-5B and 810-16 names remain flagged for visual verification; estimate-highlight flags remain unassessed.
+- Added crosswalk CSV, HCU QA report, stronger validator checks and expanded CI path filters.
+- Data classification: same underlying 19-row ICR/HCU stream set, not independent datasets; the additional 32 temperature points are not time-series observations.
