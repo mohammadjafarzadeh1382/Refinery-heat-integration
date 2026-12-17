@@ -1319,3 +1319,17 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - run رجیستر مرکزی: `50132554247`؛ run رجیستر fouling: `50132544242`؛ هر دو conclusion=failure.
 - jobها `steps=null` برگرداندند و دریافت log با `BlobNotFound` ناموفق بود؛ بنابراین اجرای validator قابل اثبات نیست. این رخداد شکست assertion داده‌ها محسوب نمی‌شود و PASS هم نیست.
 - کنترل ساختاری مستقل متن CSV: رجیستر مرکزی 47 رکورد با 20 ستون؛ رجیستر fouling 9 رکورد با 10 ستون. این کنترل جایگزین اجرای CI نیست.
+
+
+## ممیزی سراسری تمام پوشه‌های دیتاست و اسناد QA — 2026-12-17
+
+- گزارش کامل: datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md.
+- ماتریس ماشینی: datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv.
+- درخت GitHub در پایان این مرحله: 47 پوشه سطح اول و 1,106 فایل زیر datasets/؛ README سطح اول برای هر 47 پوشه موجود است.
+- 47 سند QA موجود پیش از این ممیزی بازخوانی شدند؛ 15 سند QA استاندارد/تعیین‌تکلیف alias افزوده شد؛ مجموع فعلی 62 سند QA در 46 پوشه است. industrial-case-studies تنها پوشه بدون QA مستقل است و نقش container دارد؛ دو پرونده فرزند آن README اختصاصی دارند و داده stream machine-readable ندارند.
+- پوشه‌های بدون QA استاندارد قبلی که بررسی/مستندسازی شدند شامل normalized، Kaduna، Zawia، دو نسخه Zawiya، Rijeka published-summary، REF-X/2020، آرشیو binary، recovered-public و open-industrial-historian بودند.
+- یافته مهم normalized: 223 ردیف؛ 207 pass، 10 review، 2 fail و 4 not testable. Case 23 C10 همچنان اختلاف عمده دارد.
+- Zawiya 2022 C-1/C-2 اختلاف منبعی دارند؛ نسخه‌های 2024/2026 برای همان پالایشگاه و همان خانواده داده‌اند، نه سایت‌های مستقل.
+- Rijeka 61,170 و REF-X 1,240 روز صرفاً اعداد گزارش‌شده در منبع‌اند؛ ردیف‌های خام در مخزن موجود نیستند.
+- raw-public-binaries manifest: 25 تلاش، 22 دانلود موفق، 3 ناموفق، جمع حجم manifest برای دانلودهای موفق 163,089,034 بایت؛ در این ممیزی hash تازه باینری‌ها انجام نشد.
+- این ممیزی ساختاری و مستنداتی تکمیل شد؛ اعتبارسنجی فیزیکی همه منابع، دریافت داده خام و اعتبارسنجی مستقل بین پالایشگاه‌ها تکمیل نشده‌اند.
