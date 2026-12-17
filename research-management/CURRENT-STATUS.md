@@ -692,3 +692,16 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Graph axis spans approximately 0–60,000 minutes. It is not a verified raw row count, sampling cadence or complete observation period.
 - Refinery identity, exact tag mapping, feature list, data period and validation split are not provided. This poster must remain separate from the single-exchanger 61,170-row Sensors 2025 dataset pending lineage proof.
 - Added FOU-13 to literature matrix and expanded research chronology. Thesis full text remains unavailable through the public CroRIS record; only 69-page bibliographic metadata and Croatian abstract are verified.
+
+
+## به‌روزرسانی ممیزی ادبیات و داده صنعتی — 2026-12-17 (Preem / US / E-03)
+
+- مقاله کامل Ishiyama et al. (2017) بررسی شد: دو مطالعه موردی واقعی شامل Preem Göteborg (گروه‌های E45، E5AB، E50ABC با داده‌های دما، دبی و افت فشار) و یک مبدل در پالایشگاه ناشناس آمریکا با سه سال تاریخچه عملکرد و رخدادهای شست‌وشو.
+- برای مطالعه Preem، E45 حدود 1500 لوله در هر پوسته و چهار پاس لوله‌ای دارد؛ جزئیات نمونه‌برداری/تعداد ردیف‌ها و فایل خام منتشر نشده است.
+- مطالعه آمریکا پنج رویداد تمیزکاری را مستند می‌کند: hydroblasting و gas-oil wash در بازه 2006 تا 2009؛ کاهش اثربخشی شست‌وشوهای متوالی در مقاله تحلیل شده است.
+- پرونده تفصیلی: `literature/INDUSTRIAL-FIELD-DATA-AND-E03-AUDIT-2026-12-17.md`.
+- پروژه عمومی E-03 از مخزن BITS Pilani بررسی شد. README حدود 64,000 ردیف می‌گوید، اما خروجی نوت‌بوک 6,400 ردیف است؛ CSV خام در مسیرهای بررسی‌شده موجود نیست و LICENSE ندارد.
+- ممیزی نوت‌بوک نشان داد HEPR از دبی × Cp × ΔT / design duty محاسبه می‌شود، اما همان متغیرها در ورودی مدل قرار دارند؛ split و KFold نیز shuffle شده‌اند. بنابراین دقت بالای گزارش‌شده شاهد پیش‌بینی آینده رسوب نیست. این پرونده برای اعتبارسنجی supervised fouling رد شد تا داده، مجوز و هدف مستقل ارائه شوند.
+- طبقه‌بندی Loyola-Fuentes 2018 و 2019 اصلاح شد: هر دو روش reconciliation/fouling-model را روی داده‌های شبیه‌سازی‌شده آزموده‌اند، نه raw historian مستقل.
+- ماتریس ادبیات با شناسه‌های تکمیلی FOU-30 تا FOU-33 و README به‌روز شد.
+- هیچ فایل خام پالایشگاهی جدید دریافت نشده است. Phase 1 و Phase 2 همچنان IN_PROGRESS؛ اعتبارسنجی مستقل صنعتی همچنان انجام نشده است.
