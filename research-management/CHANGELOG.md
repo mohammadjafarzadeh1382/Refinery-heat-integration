@@ -253,3 +253,12 @@
 - Per-sheet CSVs and normalized-test-matrix.csv generated; source review and data-quality report added.
 - CI run 50016486954 SUCCESS. Master register now 16 data records / 20 columns.
 - Remaining: sensor mapping and accuracy table transcription, COP/SCOP reproduction, uncertainty propagation, author clarification for 75-vs-175 and T06.
+
+
+## 2026-12-17 — Zenodo 6405324 supercritical-CO2 tripartite gas cooler
+- Peer-reviewed source paper: Zendehboudi et al. (2021), International Journal of Heat and Mass Transfer 178, 121641; DOI 10.1016/j.ijheatmasstransfer.2021.121641.
+- Corrected mixed header/units row and isolated two citation footnotes; workbook contains 302 data rows and 14 named variables.
+- HX distribution: HX1 105, HX2 92, HX3 105; operating modes DHW 106, SH 35, DHW+SH 161; pass type one-pass 216 / two-pass 86.
+- Zero duplicate full rows. Derived inlet/outlet CO2/water pressure drops and temperature differences generated for all 302 records; all are non-negative.
+- Source review, data-quality report, sheet export and derived-delta export committed. CI run 50018044750 SUCCESS.
+- Master register now 17 records / 20 columns. Not refinery or fouling data.
