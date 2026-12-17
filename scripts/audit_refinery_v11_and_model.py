@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Static profile of refinery decarbonization data v11 and its model archive."""
+from __future__ import annotations
+import csv, json, hashlib, statistics, re, zipfile
+from collections import Counter
+from pathlib import Path
+from openpyxl import load_workbook
+
+ROOT=Path("datasets/open-data-2022-plus")
+V11=ROOT/"raw/18142145"
+V3=ROOT/"raw/14059681"
+CODE=ROOT/"raw/18142127/refinery cost.zip"
+OUT_DATA=ROOT/"validation/18142145"
+OUT_CODE=ROOT/"validation/18142127"
+
+def clean(v):
+    if v is None:return ""
+    if isinstance(v,(str,int,float,bool)):return v
+    return str(v)
+
+def nonempty(v):
+    return v is not None and str(v).strip()!=""
+
+def sha256(path):
+    h=hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda:f.read(1024*1024),b""):h.update(chunk)
+    return h.hexdigest()
+
+def xlsx_profile(path:Path):
+    wb=load_workbook(path,read_only=True,data_only=True)
+    wbf=load_workbook(path,read_only=True,data_only=False)
+    profiles=[]; exports=[]
+    for ws in wb.worksheets:
+        rows=list(ws.iter_rows(values_only=True))
+        nonempty_rows=[i for i,r in enumerate(rows) if any(nonempty(v) for v in r)]
+        candidates=[]
+        for i in nonempty_rows[:30]:
+            vals=[v for v in rows[i] if nonempty(v)]
+            strings=sum(1 for v in vals if isinstance(v,str))
+            if len(vals)>=3 and strings>=3 and strings/len(vals)>=0.5:
+                candidates.append({"row":i+1,"nonempty":len(vals),"string_cells":strings,"preview":[clean(v) for v in rows[i][:20]]})
+        header_idx=max((x["row"]-1 for x in candidates),key=lambda i:sum(nonempty(v) for v in rows[i]),default=(nonempty_rows[0] if nonempty_rows else None))
+        if header_idx is None:
+            profiles.append({"sheet":ws.title,"data_rows":0,"max_row":ws.max_row,"max_column":ws.max_column,"header_candidates":candidates})
+            continue
+        header=rows[header_idx]
+        last=max((j for j,v in enumerate(header) if nonempty(v)),default=-1)
+        unit_idx=None
+        if header_idx+1<len(rows):
+            unit_values=[str(v).strip() for v in rows[header_idx+1] if nonempty(v)]
+            known={"°C","℃","K","bar","kPa","MPa","Pa","%","W","kW","kg/s","kg/h","kg·h-1","kg·m-3","m3/h","L/min","rpm","s","min","m/s","m","mm","Mt","MtCO2","tCO2","US$/tCO2","billion US$","million US$","year"}
+            hits=sum(1 for v in unit_values if v in known)
+            if len(unit_values)>=4 and hits>=3 and hits/len(unit_values)>=0.5:unit_idx=header_idx+1
+        data_start=unit_idx+1 if unit_idx is not None else header_idx+1
+        headers=[]
+        seen=Counter()
+        for j in range(last+1):
+            h=str(header[j]).strip() if j<len(header) and nonempty(header[j]) else f"column_{j+1}"
+            seen[h]+=1;headers.append(h if seen[h]==1 else f"{h}_{seen[h]}")
+        units=[str(rows[unit_idx][j]).strip() if unit_idx is not None and j<len(rows[unit_idx]) and nonempty(rows[unit_idx][j]) else "" for j in range(last+1)]
+        data=[r for r in rows[data_start:] if any(nonempty(v) for v in r[:last+1])]
+        stats=[]
+        for j,h in enumerate(headers):
+            vals=[r[j] for r in data if j<len(r) and r[j] is not None]
+            nums=[float(v) for v in vals if isinstance(v,(int,float)) and not isinstance(v,bool)]
+            markers=dict(Counter(str(v) for v in vals if isinstance(v,str) and not re.fullmatch(r"[-+]?\d*\.?\d+",v.strip())))
+            item={"column":h,"unit":units[j],"nonempty_count":len(vals),"numeric_count":len(nums),"nonnumeric_markers":markers}
+            if nums:item.update({"min":min(nums),"max":max(nums),"mean":statistics.fmean(nums)})
+            distinct={str(v) for v in vals}
+            if 1<len(distinct)<=30 and not nums:item["category_counts"]=dict(Counter(str(v) for v in vals))
+            stats.append(item)
+        keys=[tuple(clean(v) for v in r[:last+1]) for r in data]
+        duplicates=len(keys)-len(set(keys))
+        wsf=wbf[ws.title]
+        formulas=sum(1 for row in wsf.iter_rows() for c in row if isinstance(c.value,str) and c.value.startswith("="))
+        footnotes=[]
+        for ri,r in enumerate(rows[data_start:],start=data_start+1):
+            for j in range(last+1,len(r)):
+                if nonempty(r[j]):footnotes.append({"row":ri,"column":j+1,"value":str(r[j])})
+        out=OUT_DATA/(re.sub(r"[^A-Za-z0-9_-]+","_",path.stem+"_"+ws.title)+".csv")
+        with out.open("w",newline="",encoding="utf-8-sig") as f:
+            writer=csv.writer(f);writer.writerow(["source_row_1based"]+headers)
+            if unit_idx is not None:writer.writerow(["UNITS"]+units)
+            for ri,r in enumerate(rows[data_start:],start=data_start+1):
+                if any(nonempty(v) for v in r[:last+1]):writer.writerow([ri]+[clean(r[j]) if j<len(r) else "" for j in range(last+1)])
+        exports.append({"sheet":ws.title,"csv":out.name,"data_rows":len(data)})
+        profiles.append({"sheet":ws.title,"max_row":ws.max_row,"max_column":ws.max_column,"nonempty_rows":len(nonempty_rows),"header_row_1based":header_idx+1,"unit_row_1based":unit_idx+1 if unit_idx is not None else None,"data_rows":len(data),"effective_columns":sum(1 for j in range(last+1) if any(j<len(r) and nonempty(r[j]) for r in rows)),"headers":headers,"units":units,"duplicate_full_rows":duplicates,"formula_cells":formulas,"columns":stats,"header_candidates":candidates,"footnotes":footnotes,"preview":[[clean(v) for v in r[:min(last+1,20)]] for r in rows[:8]]})
+    wb.close();wbf.close()
+    return profiles,exports
+
+def csv_profile(path:Path):
+    text=path.read_text(encoding="utf-8-sig",errors="replace")
+    try:dialect=csv.Sniffer().sniff(text[:4096],delimiters=",;\t")
+    except csv.Error:dialect=csv.excel
+    with path.open(newline="",encoding="utf-8-sig",errors="replace") as f:rows=list(csv.reader(f,dialect))
+    nonempty=[r for r in rows if any(nonempty(v) for v in r)]
+    header=nonempty[0] if nonempty else []
+    data=nonempty[1:] if len(nonempty)>1 else []
+    cols=[]
+    for j,h in enumerate(header):
+        vals=[r[j] for r in data if j<len(r) and r[j]!=""]
+        nums=[]
+        for v in vals:
+            try:nums.append(float(v))
+            except ValueError:pass
+        cols.append({"column":h,"nonempty_count":len(vals),"numeric_count":len(nums),"min":min(nums) if nums else None,"max":max(nums) if nums else None,"mean":statistics.fmean(nums) if nums else None})
+    return {"file":path.name,"bytes":path.stat().st_size,"delimiter":dialect.delimiter,"rows":len(data),"columns":len(header),"headers":header,"duplicate_full_rows":len(data)-len({tuple(r) for r in data}),"column_stats":cols,"preview":nonempty[:5]}
+
+def compare_v3_v11():
+    records=[]
+    for new in sorted(V11.iterdir()):
+        old=V3/new.name
+        if not new.is_file():continue
+        row={"v11_file":new.name,"v11_bytes":new.stat().st_size,"v11_sha256":sha256(new)}
+        if not old.exists():
+            row.update({"v3_match":"not_present","v3_bytes":"","v3_sha256":"","comparison":"new_file_in_v11"})
+        else:
+            row.update({"v3_match":"same_filename","v3_bytes":old.stat().st_size,"v3_sha256":sha256(old),"comparison":"same_filename_different_or_same_content"})
+            if new.suffix.lower()==".xlsx" and old.suffix.lower()==".xlsx":
+                a=load_workbook(old,read_only=True,data_only=True);b=load_workbook(new,read_only=True,data_only=True)
+                diffs=[]
+                for name in sorted(set(a.sheetnames)|set(b.sheetnames)):
+                    if name not in a.sheetnames or name not in b.sheetnames:
+                        diffs.append({"sheet":name,"status":"sheet_added_or_removed"});continue
+                    ar=list(a[name].iter_rows(values_only=True));br=list(b[name].iter_rows(values_only=True))
+                    changed=0
+                    for ri in range(max(len(ar),len(br))):
+                        ra=ar[ri] if ri<len(ar) else ()
+                        rb=br[ri] if ri<len(br) else ()
+                        for ci in range(max(len(ra),len(rb))):
+                            va=ra[ci] if ci<len(ra) else None;vb=rb[ci] if ci<len(rb) else None
+                            if va!=vb:changed+=1
+                    diffs.append({"sheet":name,"v3_rows":len(ar),"v11_rows":len(br),"changed_cells":changed})
+                a.close();b.close()
+                row["cell_diff_summary"]=json.dumps(diffs,ensure_ascii=False)
+                row["comparison"]="xlsx_cell_level_compared"
+            else:
+                row["comparison"]="content_hash_compared"
+            row["identical_sha256"]=row["v11_sha256"]==row["v3_sha256"]
+        records.append(row)
+    with (OUT_DATA/"RELATED-DEPOSIT-COMPARISON.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        fields=list(records[0].keys()) if records else []
+        writer=csv.DictWriter(f,fieldnames=fields);writer.writeheader();writer.writerows(records)
+    return records
+
+def inventory_code():
+    OUT_CODE.mkdir(parents=True,exist_ok=True)
+    items=[];readmes=[]
+    with zipfile.ZipFile(CODE) as z:
+        for info in z.infolist():
+            if info.is_dir():continue
+            name=info.filename
+            ext=Path(name).suffix.lower()
+            item={"path":name,"bytes_compressed":info.compress_size,"bytes_uncompressed":info.file_size,"extension":ext,"crc32":f"{info.CRC:08x}"}
+            items.append(item)
+            if Path(name).name.lower() in {"readme","readme.md","readme.txt","requirements.txt","environment.yml","pyproject.toml","package.json","license","license.txt"} and info.file_size<=200000:
+                try:readmes.append(f"## {name}\n\n"+z.read(info).decode("utf-8",errors="replace")[:20000])
+                except Exception:pass
+    with (OUT_CODE/"archive-inventory.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        writer=csv.DictWriter(f,fieldnames=list(items[0].keys()) if items else ["path","bytes_compressed","bytes_uncompressed","extension","crc32"])
+        writer.writeheader();writer.writerows(items)
+    ext_counts=dict(Counter(x["extension"] or "[no extension]" for x in items))
+    summary={"archive":CODE.name,"bytes":CODE.stat().st_size,"sha256":sha256(CODE),"file_count":len(items),"uncompressed_total_bytes":sum(x["bytes_uncompressed"] for x in items),"extension_counts":ext_counts,"largest_files":sorted(items,key=lambda x:x["bytes_uncompressed"],reverse=True)[:30],"executable_or_script_extensions":[x for x in items if x["extension"] in {".exe",".dll",".so",".bat",".ps1",".sh",".py",".ipynb",".r",".m"}],"readme_or_dependency_files":[x["path"] for x in items if Path(x["path"]).name.lower() in {"readme","readme.md","readme.txt","requirements.txt","environment.yml","pyproject.toml","package.json","license","license.txt"}]}
+    (OUT_CODE/"archive-summary.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    (OUT_CODE/"README-AND-CONFIG-EXCERPTS.md").write_text("\n\n".join(readmes) if readmes else "No README or common dependency manifest was found in the archive inventory.\n",encoding="utf-8")
+    return summary
+
+def main():
+    OUT_DATA.mkdir(parents=True,exist_ok=True);OUT_CODE.mkdir(parents=True,exist_ok=True)
+    xlsx_files=sorted(V11.glob("*.xlsx"));csv_files=sorted(V11.glob("*.csv"))
+    if len(xlsx_files)!=7 or len(csv_files)!=2:raise SystemExit(f"Expected 7 XLSX and 2 CSV files; found {len(xlsx_files)} XLSX and {len(csv_files)} CSV")
+    xlsx_results={};exports=[]
+    for path in xlsx_files:
+        profiles,outs=xlsx_profile(path);xlsx_results[path.name]=profiles;exports.extend([{"file":path.name,**x} for x in outs])
+    csv_results=[csv_profile(p) for p in csv_files]
+    comparisons=compare_v3_v11()
+    code_summary=inventory_code()
+    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200961","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200978","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200961","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
+    (OUT_DATA/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    lines=["# Refinery decarbonization v11 — data workbook profile","",
+           "- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200961.",
+           "- Separate related 2024 deposit: record 14059681, concept DOI 10.5281/zenodo.11200978 (not the same DOI version chain).",
+           "- Associated model-code record: 18142127, concept DOI 10.5281/zenodo.11200961.",
+           f"- Files: {len(xlsx_files)} XLSX and {len(csv_files)} CSV; raw files unchanged.",
+           "- The workbook sheets are exported with source row numbers. Candidate headers and units are profiled; verify semantic column definitions against the article before using them.",
+           "",
+           "## Workbook inventory",""]
+    for name,profiles in xlsx_results.items():
+        lines.append(f"### {name}")
+        for p in profiles:
+            lines.append(f"- Sheet {p['sheet']}: {p['data_rows']} candidate data rows; {p['effective_columns']} effective columns; {p['duplicate_full_rows']} duplicate full rows; header row {p['header_row_1based']}; units row {p['unit_row_1based']}.")
+            if p.get("headers"):lines.append("  - Candidate columns: "+", ".join(p["headers"]))
+            if p.get("footnotes"):lines.append(f"  - Non-table footnote cells: {len(p['footnotes'])}")
+        lines.append("")
+    lines.append("## Uncertainty CSVs")
+    for p in csv_results:lines.append(f"- {p['file']}: {p['rows']} rows × {p['columns']} columns; duplicate rows {p['duplicate_full_rows']}.")
+    lines += ["","## Related deposit comparison","","The v3 and v11 records have different concept DOIs. The file-level comparison is a reproducibility comparison between related deposits, not a Zenodo version diff within one concept record.","",
+              "## Model code archive","","See `validation/18142127/archive-summary.json`, `archive-inventory.csv` and `README-AND-CONFIG-EXCERPTS.md`. The archive was inventoried statically; no code was executed.","",
+              "## Scientific boundary","","This dataset supports plant-level and process-unit-level refinery decarbonization, emissions and mitigation-cost analysis. It does not contain a complete hot/cold stream table or exchanger-level temperatures, mass flows and heat-capacity flow rates. Do not use it as a substitute for process-stream or historian data."]
+    (OUT_DATA/"WORKBOOK-PROFILE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    print(f"Profiled {len(xlsx_files)} XLSX, {len(csv_files)} CSV and {code_summary['file_count']} code-archive entries.")
+
+if __name__=="__main__":main()
