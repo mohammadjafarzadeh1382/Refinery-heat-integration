@@ -1,0 +1,54 @@
+name: Validate OpenHENS benchmark archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/OpenHENS-benchmarks/raw/**'
+      - 'datasets/OpenHENS-benchmarks/case-manifest.csv'
+      - 'datasets/OpenHENS-benchmarks/validate_openhens_archive.py'
+      - '.github/workflows/validate-openhens.yml'
+  pull_request:
+    paths:
+      - 'datasets/OpenHENS-benchmarks/raw/**'
+      - 'datasets/OpenHENS-benchmarks/case-manifest.csv'
+      - 'datasets/OpenHENS-benchmarks/validate_openhens_archive.py'
+      - '.github/workflows/validate-openhens.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Profile immutable source cases and validate manifest
+        run: python datasets/OpenHENS-benchmarks/validate_openhens_archive.py
+      - name: Upload QA outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: openhens-independent-qa
+          path: datasets/OpenHENS-benchmarks/processed/
+      - name: Commit reproducible QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/OpenHENS-benchmarks/processed/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add independent OpenHENS archive QA and canonical stream view'
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push race on attempt $attempt; retrying"
+              sleep 2
+            done
+            exit 1
+          fi
