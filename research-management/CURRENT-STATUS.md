@@ -613,3 +613,18 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - رجیستر مرکزی اکنون 18 رکورد و 20 ستون دارد.
 - منبع بعدی طبق ترتیب manifest: Zenodo 15862451 (DLR CoBra high-temperature heat-pump demonstrator)؛ سپس 23158813 (IndustryForge).
 
+
+## شروع ممیزی DLR CoBra — Zenodo 15862451 — 2026-12-17
+
+**Source review: COMPLETE. Sensor-level QA and physical balance checks: IN PROGRESS.**
+
+- منبع رسمی: DLR CoBra High Temperature Heat Pump Demonstrator – Experimental Dataset 2024–2025، DOI 10.82481/cobra.2025؛ 23 روز آزمایش با نمونه‌برداری 1 Hz.
+- فقط سه روز آزمایش در مخزن mirror شده‌اند: 20241125، 20250217 و 20250218؛ مجموع 61,994 ردیف و 16,533,388 سلول داده. 20 روز دیگر در mirror فعلی نیستند.
+- سه ZIP خام حفظ شده‌اند؛ اندازه مجموع 40,817,557 بایت. پروتکل‌ها، P&IDها، توضیحات آزمایش و نمودارهای هر روز داخل ZIPها باقی مانده‌اند.
+- CoBra یک heat pump با چرخه Brayton بسته و سیال کاری هوای خشک است؛ دارای یک مدار اصلی و دو مدار ثانویه منبع/چاهک است. داده آن برای اعتبارسنجی روش‌های دینامیکی و موازنه حرارتی مفید است، نه به‌عنوان داده پالایشگاه.
+- مقاله ASME 2025 در شرایط آزمایش خود تا 55 kW گرمایش، 170°C و COP=1.39 گزارش می‌کند؛ این اعداد را نباید به همه روزهای آزمایش یا ظرفیت طراحی تعمیم داد.
+- ادعای وجود correction appendix در نوامبر 2026 برای BFB003 در منبع اولیه قابل تأیید نشد؛ هیچ correction یا scale factor اعمال نشده و مقادیر خام دست‌نخورده می‌مانند.
+- گزارش‌های جدید: validation/15862451/SOURCE-REVIEW.md و DATA-QA-REPORT.md. رجیستر مرکزی اکنون 19 رکورد دارد.
+- CI run 71 موفق شد، اما در QA log برای سه CSV خطای parser (متغیر numeric تعریف نشده) ثبت شد. کد parser اصلاح شده و run 72 در حال اجرای مجدد است؛ تا پایان run 72، sensor dictionary و missingness audit را نهایی اعلام نمی‌کنیم.
+- پس از تکمیل QA این منبع، دیتاست بعدی برای ممیزی علمی IndustryForge، Zenodo 23158813 خواهد بود.
+
