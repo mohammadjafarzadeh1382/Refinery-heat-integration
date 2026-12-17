@@ -1,0 +1,4 @@
+publication_year,source_version,delta_T_min_C,QHmin_kW,QCmin_kW,net_utility_target_kW,stream_count,independent_case_id,eligibility,note
+2022,Rahouma et al. (2022),20,23831.5,10882.8,12948.7,9,ZAWIYA_CDU,comparison_only,"Reported targets only; 2022 C-1/C-2 duties conflict with published CP and endpoint temperatures; not independently reproduced"
+2024,Rashed et al. (2024),20,23457.156,10882.814,12574.342,9,ZAWIYA_CDU,lineage_corroboration,"Published stream table matches 2026 at displayed precision; same plant lineage, not independent case"
+2026,Ali et al. (2026),20,23457.156,10882.814,12574.342,9,ZAWIYA_CDU,canonical_PTA_base,"Canonical published stream table; PTA reproduced from CP and endpoint temperatures"
