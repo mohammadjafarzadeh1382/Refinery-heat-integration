@@ -213,3 +213,15 @@
 - data-period ambiguity بین روش (5 May–August2010) و uncertainty section (یک summer month / one mode) ثبت شد؛ هیچ time series فرض نشد.
 - validator پایتون، read-only CI workflow، scientific suitability review، README، master register، checklist، status و dataset index به‌روزرسانی شدند.
 - disposition: CLOSED_FOR_PUBLISHED_AVERAGED_DISTILLATION_CASE_QA; MIXED_MEASURED_SIMULATED_DERIVED_PROVENANCE; NOT_RAW_HISTORIAN; NOT_FOULING_TIMESERIES.
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست چهاردهم: Oilfield Treatment & Stabilization OPSU 2026
+- منبع Kaldybayeva et al., Energies 19(3), 685، DOI 10.3390/en19030685؛ تاریخ انتشار 28 Jan 2026 و CC BY تأیید شد؛ طبقه‌بندی به‌عنوان upstream oil-field OPSU و نه refinery ثبت شد.
+- Tables 1–5 ثبت شدند: 6 stream، 7 exchanger row در Table2، 5 evolved-network row در Table3، دو شاخص انرژی در Table4 و دو سناریوی اقتصادی Table5.
+- Table5 از متن HTML ناشر transcribe شد: NPV=9,458,333 (15%) و 6,814,714 (21%)؛ اختلاف با narrative NPV به‌ترتیب 5,019 و 4,054 USD ثبت شد.
+- شش stream از نظر CP/Duty بازحساب شدند؛ stream4 notation “15.373” با CP×|ΔT| به 15,373 kW تفسیر شد ولی اصل متن و نیاز به author workbook حفظ شد.
+- 7 area جدول2 با حداکثر خطای 1.6766% (T5) و 5 area جدول3 با خطای کمتر از0.01% بازتولید شدند.
+- Table4 factor-of-ten hot utility scale hypothesis، اختلاف 60 USD در تفریق annual costs و target values 4074/4076/4076.1/4081.1 kW ثبت شدند؛ source values تغییر نکردند.
+- validator، machine-readable audit، automated QA، scientific suitability review، README، index و master register به‌روزرسانی شدند؛ master register اکنون 14 data records دارد.
+- CI runs 50010848189 و 50010813597 هر دو SUCCESS؛ Python recalculation، artifact upload و QA output commit موفق.
+- Remaining: درخواست author workbook برای full precision stream/HEN، Table5 NPV/IRR/DPP و تأیید تناقض‌های Table4/stream4.
+- disposition: CLOSED_FOR_PUBLISHED_TABLE_AND_ARITHMETIC_QA; OPEN_FOR_AUTHOR_SOURCE_RECONCILIATION; NOT_REFINERY; NOT_RAW_HISTORIAN; NOT_FOULING_TIMESERIES.
