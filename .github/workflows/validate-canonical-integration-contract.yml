@@ -7,6 +7,7 @@ on:
       - 'research-management/CANONICAL-DATASET-SCHEMA-AND-INTEGRATION-v1.md'
       - 'research-management/FOULING-DATASET-INTEGRATION-MATRIX-v1.csv'
       - 'scripts/validate_canonical_integration_contract.py'
+      - 'scripts/audit_normalized_observation_shards.py'
       - '.github/workflows/validate-canonical-integration-contract.yml'
   pull_request:
     paths:
@@ -30,3 +31,5 @@ jobs:
           python-version: '3.12'
       - name: Validate canonical contract and integration matrix
         run: python scripts/validate_canonical_integration_contract.py
+      - name: Audit normalized observation shards
+        run: python scripts/audit_normalized_observation_shards.py
