@@ -99,3 +99,15 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Four slash-separated readings in Table 9.2 remain literal; 810-5B and 810-16 names remain flagged for visual verification; estimate-highlight flags remain unassessed.
 - Added crosswalk CSV, HCU QA report, stronger validator checks and expanded CI path filters.
 - Data classification: same underlying 19-row ICR/HCU stream set, not independent datasets; the additional 32 temperature points are not time-series observations.
+
+
+## Shiraz refinery 2016 preheat-train HEN — engineering QA
+
+- Rechecked seven stream rows and six Table III exchanger schedule rows against the public PDF.
+- All seven stream Q values agree with FCP × absolute endpoint temperature span within 0.01683%.
+- Hot/cold stream totals: 25,813.2/25,813.4 kW; exchanger schedule duty total: 25,813.2 kW; overall residual 0.2 kW.
+- LMTD-based area reproduction agrees with all six reported areas within 0.038 m².
+- Cost formula reproduces E101–E105. E129's reported USD 300,134.9 matches three units of 230 m² each (E129 A/B/C) rather than one 690 m² unit; recorded as a supported grouping inference, while source's six-exchanger wording is retained.
+- Open discrepancy: applying global stream FCP to each individual exchanger terminal-temperature segment yields residuals up to 1,156.9 kW despite good stream/network total reconciliation. No source values adjusted; possible flow split/basis/temperature-table issue unresolved.
+- Added side-duty and design/cost reproduction CSVs, QA report, deterministic validator and dedicated workflow. CI 50101113860 SUCCESS.
+- Classification remains published steady-state benchmark; author-calculated Q from operating inputs, not raw Historian or independent duty measurement.
