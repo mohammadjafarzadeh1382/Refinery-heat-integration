@@ -264,3 +264,12 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 - [Rijeka / Preem / US lineage and deposit-ageing audit](../literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md) distinguishes three linked Rijeka publications from independent datasets, classifies the 2020 generic 22-shell case as modelled rather than measured, and documents the US event-E date versus Figure 6 axis boundary.
 - The 2017 HEFC and journal versions of the deposit-aging paper are one source family, not independent data.
 - The exact exchanger and row overlap among the three Rijeka papers remains unresolved; raw Historian data remain unavailable.
+
+
+## Full directory and QA audit — 17 December 2026
+
+- [Full first-level folder and QA-document audit](FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md): all 47 first-level directories under datasets/ were inventoried; the current tree contains 1,106 tracked files beneath datasets/.
+- [Machine-readable folder coverage matrix](FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv): per-folder README, QA, validator, review-artifact, file-count and byte-count status.
+- 47 pre-existing QA-named documents were reviewed; 15 standardized QA/alias reports were added, giving 62 current QA-named artifacts across 46 first-level folders. industrial-case-studies remains a container-only folder; its two child case studies have individual README files and no complete machine-readable stream tables.
+- Root README navigation is now present in all 47 first-level folders. Presence of a QA report does not mean scientific acceptance or raw-data validation; see each report's scope and disposition.
+- Scientific blockers remain: no authorized raw refinery Historian cohort, no independent cross-refinery validation, unresolved source discrepancies, and source-specific licence restrictions.
