@@ -208,7 +208,7 @@ def main():
  for x in partial_xlsx:
   omitted=max(0,int(x.get("nonempty_cells") or 0)-int(x.get("sampled_cells_retained") or 0))
   coverage_report.append(f"| {x['dataset_class']} | {x['source_file']} | {x['sheet']} | {int(x.get('nonempty_cells') or 0)} | {int(x.get('sampled_cells_retained') or 0)} | {omitted} |")
- (OUT/"STAGING-SAMPLING-COVERAGE-REPORT.md").write_text("\\n".join(coverage_report)+"\\n",encoding="utf-8")
+ (OUT/"STAGING-SAMPLING-COVERAGE-REPORT.md").write_text("\n".join(coverage_report)+"\n",encoding="utf-8")
  shard_size=1000000
  fields=list(obs[0]) if obs else []
  shard_manifest=[]
