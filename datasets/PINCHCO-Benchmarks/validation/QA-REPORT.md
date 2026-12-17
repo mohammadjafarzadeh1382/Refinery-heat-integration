@@ -3,9 +3,9 @@
 ## Coverage
 
 - Case folders: 20
-- Stream-table CSV files (including variants): 24
+- Stream-table CSV files (including variants): 25
 - Utility-table CSV files (including variants): 21
-- All case CSV inputs hashed: 47
+- All case CSV inputs hashed: 48
 - Stream rows across all stream-table variants: 198 (do not sum as independent streams)
 - Unique direction/temperature/duty signatures within PINCHCO: 165 (exact source-value signature; not necessarily unique plant observations)
 

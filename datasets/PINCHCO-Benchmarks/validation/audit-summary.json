@@ -1,9 +1,9 @@
 {
   "audit_version": "2026-12-17.2",
   "case_folder_count": 20,
-  "stream_table_file_count": 24,
+  "stream_table_file_count": 25,
   "utility_table_file_count": 21,
-  "raw_csv_file_count": 47,
+  "raw_csv_file_count": 48,
   "stream_rows_across_all_variants": 198,
   "unique_direction_temperature_duty_signatures_within_PINCHCO": 165,
   "source_row_balance_checks_include_repeated_variants": true,
