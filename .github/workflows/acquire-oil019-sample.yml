@@ -72,8 +72,15 @@ jobs:
           git add datasets/synthetic-refinery-data/OIL-019-XpertSystems/raw datasets/synthetic-refinery-data/OIL-019-XpertSystems/processed
           if ! git diff --cached --quiet; then
             git commit -m 'Archive and QA OIL-019 synthetic sample'
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push race on attempt $attempt; retrying after refreshing main"
+              sleep 2
+            done
+            echo "Unable to push QA outputs after three attempts"
+            exit 1
           fi
       - name: Fail job if acquisition or QA failed
         if: steps.acquire.outcome == 'failure'
