@@ -191,3 +191,6 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 
 ## Fouling model design audit — 17 December 2026
 - [REF-X model input sufficiency audit](research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md): separates a possible nominal/scenario model from unavailable 1,240-day reproduction and independent validation.
+
+- [Computational method specification v1](research-management/COMPUTATIONAL-METHOD-SPECIFICATION-v1.md): canonical units, Pinch targeting, evidence classification, uncertainty scenarios, conditional fouling equations and verification tests.
+- [REF-X model input sufficiency audit](research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md): separates a possible nominal/scenario model from unavailable 1,240-day reproduction and independent validation.
