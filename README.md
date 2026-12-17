@@ -90,7 +90,8 @@ There is no blanket licence for all third-party content. Each source retains its
 - [EPA 2011 refinery ICR component register](datasets/EPA-2011-Refinery-ICR/COMPONENT-REGISTER.md) describes the official non-CBI files and their limits.
 - [Thermophysical-property request template](requests/07_STREAM_THERMOPHYSICAL_PROPERTY_DATA_DICTIONARY_REQUEST.md) standardizes missing property and sensor-metadata requests.
 
-## Current acquisition status (15 December 2026)
+## Current acquisition status (17 December 2026)
+- [Verified 17 December acquisition and QA update](datasets/ACQUISITION-STATUS-2026-12-17.md): IndustryHeat-EU, OIL-019 and OPSU 2026 additions, with their scientific boundaries and outstanding source discrepancies.
 - [Verified eight-item acquisition status](datasets/ACQUISITION-STATUS-2026-12-15.md) separates archived data from author-access blockers and binaries that could not be mirrored.
 - [EPA Component 3 public extraction notes](datasets/EPA-2011-Refinery-ICR/COMPONENT-3-EXTRACTION-NOTES.md) and [selected nine-record feed chemistry CSV](datasets/EPA-2011-Refinery-ICR/processed/component3-feed-chemistry-selected-9-records.csv) contain a traceable partial transcription of official non-CBI published tables; this is not the complete ICR workbook.
 - [Primary source binary download index](literature/SOURCE-BINARY-DOWNLOAD-INDEX.csv) lists verified public source URLs, size/licence notes and whether each original binary is actually mirrored.
