@@ -17,9 +17,13 @@
 ## Refinery relevance
 - Facility-master rows classified as refinery by sector or route: 117.
 - Unique refinery facility IDs: 117; countries represented: 24.
-- Refinery rows with Concawe source tags: 93; no facility names, IDs or coordinates are exported in the aggregate summary. Provenance distributions are in REFINERY-PROVENANCE-SUMMARY.csv; refinery-specific anchor coverage is in REFINERY-ANCHOR-COVERAGE.json.
+- Refinery rows with any Concawe lineage tag: 93; direct Concawe id_feed/coord_feed/coord_source counts are 4/4/4. No facility names, IDs or coordinates are exported. Provenance distributions, anchor coverage and aggregate totals are separately recorded.
+- Plant-master production total: 548.14 Mt/y versus reported national refinery anchor 546.11 Mt/y; difference 0.371% (scope/reconciliation check only).
+- Annual refinery heat demand: 328.88 TWh/y; direct electricity: 59.20 TWh/y; ETS-verified CO2: 121.93 Mt/y.
+- Derived aggregate heat intensity: 0.600 MWh/t; this is an annual screening ratio, not exchanger duty or measured process intensity.
 - The plant master is bottom-up pre-anchoring energy data. Carrier files are a separate anchored layer; do not sum them into the master.
 - Useful heat and hydrogen are not fuel carriers to add into totals; accounting_basis must be filtered before summing.
+- The aggregate production-to-anchor comparison is a scope/reconciliation check, not independent validation; annual heat intensity is a derived screening ratio, not a unit-operation parameter.
 
 ## Scientific-use boundary
 - Suitable for annual refinery energy-demand, production and emissions context, country-level comparison and heat-integration screening.

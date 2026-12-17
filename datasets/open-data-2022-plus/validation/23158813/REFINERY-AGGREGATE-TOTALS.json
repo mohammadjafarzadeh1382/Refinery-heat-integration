@@ -1,0 +1,46 @@
+{
+  "production_t_per_yr": {
+    "sum_nonnull": 548137988.78176,
+    "nonnull_count": 116
+  },
+  "capacity_t_per_yr": {
+    "sum_nonnull": 657467000.0,
+    "nonnull_count": 93
+  },
+  "heat_demand_mwh_per_yr": {
+    "sum_nonnull": 328882793.26905596,
+    "nonnull_count": 116
+  },
+  "electricity_direct_mwh": {
+    "sum_nonnull": 59201010.335967846,
+    "nonnull_count": 94
+  },
+  "verified_emissions_t_co2": {
+    "sum_nonnull": 121925717.0,
+    "nonnull_count": 101
+  },
+  "reported_emissions_t_co2": {
+    "sum_nonnull": 5751445.44,
+    "nonnull_count": 6
+  },
+  "co2_verified_t": {
+    "sum_nonnull": 121925717.0,
+    "nonnull_count": 101
+  },
+  "co2_process_t": {
+    "sum_nonnull": "",
+    "nonnull_count": 0
+  },
+  "co2_combustion_t": {
+    "sum_nonnull": 121925717.0,
+    "nonnull_count": 101
+  },
+  "production_anchor_reconciliation": {
+    "plant_master_production_mt": 548.13798878176,
+    "reported_national_anchor_mt": 546.11,
+    "difference_mt": 2.027988781759973,
+    "difference_percent": 0.37135170236032533,
+    "interpretation": "scope/reconciliation check only; not independent validation"
+  },
+  "derived_heat_intensity_mwh_per_t": 0.6
+}

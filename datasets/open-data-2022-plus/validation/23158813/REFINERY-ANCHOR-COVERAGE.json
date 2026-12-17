@@ -1,1 +1,10 @@
-{}
+[
+  {
+    "sector": "refinery",
+    "year": 2023,
+    "reported_countries": 23,
+    "reported_mt": 546.11,
+    "sources": "Eurostat nrg_bal_c TI_RPI_RI_E x O4100_T; UK DUKES 3.1 'Primary oil: commodity bal",
+    "fallback": ""
+  }
+]
