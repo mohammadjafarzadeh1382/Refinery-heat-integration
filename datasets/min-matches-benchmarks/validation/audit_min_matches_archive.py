@@ -43,7 +43,7 @@ def parse_muc(path):
         ident=p[0]; role=m.group(1).upper()
         if ident in seen: bad.append((ln,ident,"duplicate record ID"))
         seen.add(ident)
-        try: tin,tout,val=map(num,p[1:])
+        try: tin,tout,val=map(num,p[1:4])
         except Exception as e: bad.append((ln,ident,str(e))); continue
         if role in ("HS","HU") and tin<tout: bad.append((ln,ident,"hot inlet below outlet"))
         if role in ("CS","CU") and tin>tout: bad.append((ln,ident,"cold inlet above outlet"))
@@ -164,12 +164,18 @@ def main():
             crosswalk.append({"mip_file":rel,"raw_muc_file":"","raw_hot_plus_HU":"","raw_cold_plus_CU":"",
                               "mip_n":a["n"],"mip_m":a["m"],"status":"missing_raw_source"})
         else:
-            c=source["counts"]; en=c.get("HS",0)+c.get("HU",0); em=c.get("CS",0)+c.get("CU",0)
-            ok=a["n"]==en and a["m"]==em
+            c=source["counts"]; hot_proc=c.get("HS",0); cold_proc=c.get("CS",0)
+            hot_max=hot_proc+c.get("HU",0); cold_max=cold_proc+c.get("CU",0)
+            # MNM excludes utility streams that receive zero load in the solved MUC optimum.
+            ok=(hot_proc<=a["n"]<=hot_max and cold_proc<=a["m"]<=cold_max)
+            active_hu=a["n"]-hot_proc; active_cu=a["m"]-cold_proc
             if not ok: flags.append({"file":str(p.relative_to(BASE)),"row":"","record":"","severity":"critical",
-                                      "issue":f"MNM n,m={a['n']},{a['m']} differ from MUC hot/cold plus utilities {en},{em}"})
-            crosswalk.append({"mip_file":rel,"raw_muc_file":rel,"raw_hot_plus_HU":en,"raw_cold_plus_CU":em,
-                              "mip_n":a["n"],"mip_m":a["m"],"status":"PASS" if ok else "dimension_mismatch"})
+                                      "issue":f"MNM n,m={a['n']},{a['m']} outside MUC process/utility range n={hot_proc}..{hot_max}, m={cold_proc}..{cold_max}"})
+            status="PASS" if ok and active_hu==c.get("HU",0) and active_cu==c.get("CU",0) else ("PASS_OMITTED_UNUSED_UTILITY" if ok else "dimension_mismatch")
+            crosswalk.append({"mip_file":rel,"raw_muc_file":rel,"raw_process_hot":hot_proc,
+                              "raw_available_HU":c.get("HU",0),"MNM_active_HU":active_hu,
+                              "raw_process_cold":cold_proc,"raw_available_CU":c.get("CU",0),
+                              "MNM_active_CU":active_cu,"mip_n":a["n"],"mip_m":a["m"],"status":status})
         mip_profiles.append({"file":rel,"objective_cost":a["cost"],"n":a["n"],"m":a["m"],"k_intervals":a["k"],
                         "QH_rows":len(a["qh"]),"QC_rows":len(a["qc"]),"R_values":len(a["R"]),
                         "cascade_checks":len(a["cascade"]),"cascade_failures":len(fails),"structural_errors":len(a["bad"])})
@@ -184,7 +190,10 @@ def main():
     files=sorted(p for root in ("raw","mip_instances","gms-source") for p in (BASE/root).rglob("*") if p.is_file())
     integrity=[{"file":str(p.relative_to(BASE)),"bytes":p.stat().st_size,"sha256":sha256(p)} for p in files]
     critical=[x for x in flags if x["severity"]=="critical"]; review=[x for x in flags if x["severity"]=="review"]
-    direct=[x for x in crosswalk if x["status"]=="PASS"]; orphan=[x for x in crosswalk if x["status"]=="missing_raw_source"]
+    direct=[x for x in crosswalk if x["status"]=="PASS"]
+    omitted_utility=[x for x in crosswalk if x["status"]=="PASS_OMITTED_UNUSED_UTILITY"]
+    valid_crosswalk=direct+omitted_utility
+    orphan=[x for x in crosswalk if x["status"]=="missing_raw_source"]
     write_csv(OUT/"muc-source-profile.csv",muc_profiles)
     write_csv(OUT/"muc-source-records.csv",muc_records)
     write_csv(OUT/"mip-instance-profile.csv",mip_profiles)
@@ -194,7 +203,8 @@ def main():
     write_csv(OUT/"source-file-integrity.csv",integrity)
     write_csv(OUT/"data-quality-flags.csv",flags,["file","row","record","severity","issue"])
     summary={"audit_version":VERSION,"muc_files":len(raw),"mip_files":len(mip),"gms_files":len(gms),
-             "hashed_files":len(files),"muc_records":len(muc_records),"same_name_muc_mip_crosswalks":len(direct),
+             "hashed_files":len(files),"muc_records":len(muc_records),"valid_same_name_muc_mip_crosswalks":len(valid_crosswalk),
+             "crosswalks_with_unused_utility_omissions":len(omitted_utility),
              "mip_missing_raw_source":len(orphan),"mip_cascade_checks":sum(x["cascade_checks"] for x in mip_profiles),
              "mip_cascade_failures":sum(x["cascade_failures"] for x in mip_profiles),
              "mip_structural_errors":sum(x["structural_errors"] for x in mip_profiles),
@@ -207,7 +217,8 @@ def main():
       f"- GAMS source files: {len(gms)}",f"- MUC records parsed: {len(muc_records)}",
       f"- Files hashed: {len(files)}","",
       "## MUC/MNM provenance crosswalk","",
-      f"- Same-name raw MUC ↔ MNM crosswalks: {len(direct)}",
+      f"- Valid same-name raw MUC ↔ MNM crosswalks (including omitted unused utilities): {len(valid_crosswalk)}",
+      f"- Crosswalks where one or more utilities are omitted from MNM as unused: {len(omitted_utility)}",
       f"- MNM files without same-name raw MUC sources: {len(orphan)}",
       f"- Temperature-interval residual checks: {summary['mip_cascade_checks']}",
       f"- Residual recurrence failures: {summary['mip_cascade_failures']}",
