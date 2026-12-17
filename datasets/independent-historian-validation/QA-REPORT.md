@@ -60,3 +60,11 @@ This is a documentation/schema integrity check only. It cannot certify any unsee
 **NOT RUN — independent industrial model validation.**
 
 No RMSE, MAE, bias, R², heat-balance closure or fouling prediction accuracy can be reported until authorized raw observations and their metadata are received.
+
+
+## CI verification
+
+- Dedicated GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50087568082 — **SUCCESS**.
+- The first run exposed a validator expectation error: the Table 3 CSV has 11 columns (Parameter, Unit and nine exchanger sections), not 10. The validator was corrected; the source CSV was not changed.
+- The passing CI checks schema uniqueness/required fields, header-only templates, ten Figure 15 plotted series, six Table 3 parameter rows and the blocked/not-run acquisition status.
+- This CI pass certifies package structure only; it does not validate unseen historian observations or model performance.
