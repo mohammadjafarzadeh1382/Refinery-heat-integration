@@ -199,3 +199,14 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Normalized pressure/temperature CSVs, session summary and sensitivity cell audit committed under datasets/open-data-2022-plus/validation/18755474/.
 - CI run 50014998921 SUCCESS; 18 fixed-version checks pass.
 - Remaining: sensor calibration, SS/TS definitions, gas flow, dust loading, particle size, cleaning history and independent model reproduction. Not a refinery historian.
+
+
+## 15. Zenodo 14258572 — variable-capacity heat-pump experiment benchmark
+
+- Peer-reviewed article: Ortega et al. (2024), Science and Technology for the Built Environment 30(6), 611–625; DOI https://doi.org/10.1080/23744731.2024.2312798.
+- Zenodo version DOI 10.5281/zenodo.14258572; license CC BY-NC 4.0 (non-commercial only).
+- Workbook: two sheets, B0W35=96 rows and B0W45=79 rows; 175 total test conditions, matching the article. Zenodo description says 75 experiments; record this discrepancy, do not silently alter metadata.
+- Eight charge levels per sheet (1.149–1.504 kg); normalized matrix uses explicit within-sheet forward-fill and retains raw blank charge cells.
+- T06 [°C] is missing (“-”) in all 175 rows; zero duplicate full rows. Data are steady-state, not a time series.
+- CI 50016486954 SUCCESS; source review, workbook profile, per-sheet exports, normalized matrix and QA report committed.
+- Remaining: Figure 1 sensor map, Table 2 accuracy, COP/SCOP reproduction and author clarification. Not refinery/fouling data.
