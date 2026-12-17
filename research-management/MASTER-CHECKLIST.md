@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 12 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 13 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -417,3 +417,23 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] MMB-15 طبقه‌بندی فقط algorithmic benchmark و حذف از شمارش داده واقعی پالایشگاه/stream/historian.
 
 **Gate:** CLOSED FOR ALGORITHMIC MUC/MNM BENCHMARK AUDIT; NOT A REFINERY OR HISTORIAN DATASET; NO SOLVER REPRODUCTION CLAIM.
+
+
+## رکورد ممیزی دیتاست سیزدهم — Nynas-refinery-2011 — 2026-12-17
+
+- [x] NYN-01 تأیید منبع Chalmers، عنوان پایان‌نامه، نویسندگان Gunnarsson/Magnusson و نسخه 2011.
+- [x] NYN-02 بازبینی PDF اصلی، Table 5 و Figure 14؛ ثبت source-label/figure conflict برای segment 9.
+- [x] NYN-03 کنترل دقیق 22 segment و 22 duty-reconciliation row؛ حفظ 15 Hot / 7 Cold در ستون اصلی.
+- [x] NYN-04 تفکیک 16 hot / 6 cold نرمال‌شده و حفظ ردیف 9 با منبع Cold و نقش canonical hot_process.
+- [x] NYN-05 ثبت 9 قطعه HYSYS simulation و سه segment تغییر فاز 5B/10B/11B؛ حذف این سه از screen ساده sensible mCpΔT.
+- [x] NYN-06 ثبت stream 8 به‌عنوان CP مشتق‌شده از process energy balance و حذف از independent CP screen.
+- [x] NYN-07 بازحساب mCpΔT، absolute/relative residual و تطبیق duty reconciliation برای 22 ردیف.
+- [x] NYN-08 ثبت 18 eligible row، 9 اختلاف بیش از 1% و 3 اختلاف بیش از 5% به‌عنوان consistency flags نه measurement errors.
+- [x] NYN-09 crosswalk یک‌به‌یک 22 ردیف Nynas با canonical stream dataset؛ کنترل 7 فیلد عددی در هر ردیف.
+- [x] NYN-10 اصلاح عدد اشتباه README: canonical file دارای 223 data row است نه 190؛ 22 متعلق به Nynas است.
+- [x] NYN-11 ثبت ambiguity دوره داده: روش 5 May–August 2010؛ uncertainty discussion یک ماه تابستان/یک mode.
+- [x] NYN-12 ایجاد validator و workflow read-only برای source/reconciliation/canonical crosswalk.
+- [x] NYN-13 تهیه scientific suitability review و به‌روزرسانی README/QA/index.
+- [x] NYN-14 ثبت canonical source در master dataset register؛ رجیستر اکنون 13 ردیف data و 20 ستون دارد.
+
+**Gate:** CLOSED FOR PUBLISHED AVERAGED DISTILLATION-SECTION STREAM CASE QA; NOT RAW HISTORIAN; NOT TIME-SERIES OR FOULING VALIDATION; STREAM 9 CLASSIFICATION REQUIRES SOURCE CLARIFICATION.
