@@ -9,6 +9,7 @@ on:
       - 'schema/pta_output_schema.json'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
+      - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
       - 'results/pta/**'
       - '.github/workflows/pta-ci.yml'
   pull_request:
@@ -19,6 +20,7 @@ on:
       - 'schema/pta_output_schema.json'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
+      - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
       - 'results/pta/**'
       - '.github/workflows/pta-ci.yml'
   workflow_dispatch:
