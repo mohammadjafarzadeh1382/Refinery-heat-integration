@@ -67,5 +67,5 @@ PTBR-065,HEFC 2011 environmental study Abstract and Results,Three refinery cases
 PTBR-066,HEFC 2011 environmental study Results,Refinery throughputs,190000;105000;308000,bbl_per_day,source_reported,"Ordered Refineries 1-3; source values"
 PTBR-067,HEFC 2011 environmental study Results,Time-series horizons,2076;1250;1574,days,source_reported,"Refineries A-C; row counts and cadence not disclosed"
 PTBR-068,HEFC 2011 environmental study Results,Mean absorbed-energy reduction,10.5;16.2;6.9,percent,source_reported,"Refineries 1-3 respectively; clean-versus-dirty total preheat-train heat load"
-PTBR-069,HEFC 2011 environmental study Figures 4-5,Approximate fuel cost and CO2 values,0.083;0.115;0.042 US$/bbl and 0.86;1.28;0.47 kg_CO2/bbl,figure_digitized,"Approximate figure-derived means for Refineries 1-3; not exact table data"
+PTBR-069,HEFC 2011 environmental study Figures 4-5,Approximate fuel cost and CO2 values,0.083;0.115;0.042 and 0.86;1.28;0.47,US$/bbl; kg_CO2/bbl,figure_digitized,"Approximate figure-derived means for Refineries 1-3; not exact table data"
 PTBR-070,Availability,2011 hydraulic and three-refinery raw rows,not_publicly_obtained,status,repository_assessment,"No timestamped raw export, row counts, cadence, complete tags or event logs acquired; retain as published-summary evidence only"
