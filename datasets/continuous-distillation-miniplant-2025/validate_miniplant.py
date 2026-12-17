@@ -137,7 +137,7 @@ def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float |
         return None, "unparsed", False
 
 
-def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict], list[dict]]:
+def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict], list[dict], list[dict]]:
     raw = archive.read(info.filename)
     text = raw.decode("utf-8-sig", errors="replace")
     delim = delimiter_for(text[:8192])
