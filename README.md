@@ -34,7 +34,7 @@ The 2020/2022 fouling studies add published engineering and model information. T
 - `datasets/PINCHCO-Benchmarks/`: 20 additional case folders (173 process-stream rows before de-duplication) plus the original Case 23 and 24 folders (29 rows). Related variants and repeated stream systems are flagged in the case index.
 - `datasets/PINCHCO-small-network-benchmarks-2018/`: 10 distinct 2H/2C literature systems (40 stream rows); several overlap with existing PINCHCO cases or have shared literature ancestry.
 - `datasets/PINCHCO-literature-problems-2018/`: 7 distinct literature problem folders (46 process-stream rows in the source tables), including reported network results, phase-change cases and derived variables clearly labelled.
-- `datasets/OpenHENS-benchmarks/`: 18 CSVs (213 stream records) and one XLSX practice file; mixed industrial sectors and academic tests.
+- `datasets/OpenHENS-benchmarks/`: 18 immutable CSV cases (213 process streams: 123 hot/90 cold) and one XLSX practice workbook; canonical derived stream view, case profiles, SHA-256 manifest and CI QA; mixed sectors, not refinery-only.
 - `datasets/min-matches-benchmarks/`: 51 minimum-utility-cost input cases, 54 derived minimum-number-of-matches instances and 18 GAMS source files. Random cases are synthetic; MNM inputs are derived representations.
 
 These counts describe rows and benchmark instances, not independent refineries. Benchmark overlap is explicitly noted in each directory.
