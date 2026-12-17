@@ -1476,3 +1476,15 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - \`datasets/Zawia-refinery-2026/processed/streams.csv\`
 
 محدودیت‌ها: داده‌ها رونویسی جداول منتشرشده‌اند، نه raw Historian. مجوز بازنشر مقاله Shiraz مشخص نیست و برای Zawia مجوز CC BY-NC 4.0 درج شده است. اختلاف صفحه‌بندی منبع Shiraz و اختلاف جزئی targetهای Zawia ثبت شده‌اند. PR #3 باز و ادغام‌نشده است.
+
+
+## PTA case expansion — Zawiya CDU 2026 — 2026-12-18
+
+- Added Ali et al. (2026) Zawiya CDU Unit 10 as the third steady-state PTA case; canonical nine-stream input already existed at `datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv` and was not duplicated.
+- Verified source locations: Table 1, printed pp.157–158; Table 2/Section 4.1, printed p.163; journal landing identifies CC BY-NC 4.0.
+- Independent constant-CP heat-cascade calculation at ΔTmin=20 °C reproduces QHmin=23,457.156 kW, QCmin=10,882.814 kW, heat recovery=47,800.391 kW and pinch 126/106 °C.
+- Source duty QA: cold CP×ΔT exceeds source ΔH sum by 0.014 kW due to displayed CP rounding; hot rows match to printed precision. This is not independent sensor validation.
+- 2022 hot-utility target remains 23,831.5 kW, about 374.4 kW higher; the 2026 article attributes this to stream-data/net-balance differences. 2022 remains a separate source version; 2024 and 2026 are treated as one matching data lineage.
+- Added case QA, source-version audit, and a source-hash-guarded run entry to `scripts/run_pta_reference_cases.py`.
+- The summary CSV and provenance manifest have not yet been regenerated after the runner update. GitHub Actions remains unresolved; latest run 50154647784 failed with both jobs returning no steps and log downloads 404. Do not claim CI pass.
+- Raw Historian/time-series/fouling data and independent refinery validation remain unavailable.
