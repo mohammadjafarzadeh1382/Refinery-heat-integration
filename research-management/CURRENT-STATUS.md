@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | فایل‌های کنترل ایجاد شده و README پیوند داده شده؛ تطبیق رجیسترها باقی است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | ممیزی 10SP1، Aramco Yanbu، Azzawiya، Canadian FCC، 6H1C و EPA ICR ثبت شده؛ TUM mini-plant فقط metadata-reviewed است؛ inventory کل مخزن و شکاف‌های Historian ادامه دارد |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | ممیزی 10SP1، Aramco Yanbu، Azzawiya، Canadian FCC، 6H1C، EPA ICR و Kaduna VDU ثبت شده؛ TUM mini-plant فقط metadata-reviewed است؛ inventory کل مخزن و شکاف‌های Historian ادامه دارد |
 | 2 | مرور نظام‌مند ادبیات | NOT_STARTED | منابع پراکنده موجود؛ پروتکل نظام‌مند لازم است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -356,4 +356,38 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 - Source archive, metadata and outputs are preserved under canonical folder; master dataset register now contains this source once.
 
 ### Next dataset
-طبق ترتیب پوشه‌های واقعی، مورد بعدی `Kaduna-refinery-VDU-pinch-2021` است.
+طبق ترتیب پوشه‌های واقعی، مورد بعدی طبق ترتیب پوشه‌ها `Kuwait-refinery-CDU-preheat-train-2021` است.
+
+
+## ممیزی دیتاست دهم — Kaduna Refinery VDU Pinch Case (2021) — 2026-12-17
+
+**Disposition: CLOSED FOR PUBLISHED PFD-DERIVED 8-STREAM VDU PINCH CASE QA AND ALGORITHM REGRESSION; NOT RAW HISTORIAN; NOT INDEPENDENT MEASURED-DUTY VALIDATION; REUSE RIGHTS REVIEW REQUIRED.**
+
+### Source and stream coverage
+- مقاله: Bello و Zangeri (2021)، IOSR Journal of Engineering، 11(8)، Series II، صفحات 20–26؛ منبع ناشر: https://www.iosrjen.org/Papers/vol11_issue8/Series-2/D1108022026.pdf.
+- دامنه: VDU پالایشگاه Kaduna در نیجریه. منبع می‌گوید داده‌های ترمودینامیکی از PFD استخراج شده‌اند: چهار hot و چهار cold stream.
+- هشت ردیف جدول 1 به همراه Ts/Tt، shifted temperatures، CP اصلی، ΔH چاپی و تبدیل kW/kW-K در مخزن نگهداری شده است.
+- انتقال دمایی اولیه ΔTmin=10°C با جابه‌جایی 5 درجه برای hot/cold انجام می‌شود.
+
+### QA و بازسازی
+- row-level CP×|ΔT| برای هر هشت stream کنترل شد؛ حداکثر residual = 0.334129%.
+- مجموع ΔH سمت hot/cold برابر 77.62/100.82 million kJ/h است و با TDE Table 3 تطبیق دارد.
+- همه Qها derived/non-independent هستند؛ مقاله خود Q=CP×(Tt−Ts) را تعریف می‌کند.
+- بازسازی heat cascade مستقل با CPهای منتشرشده: ΔTmin=10°C به ترتیب hot/cold برابر 41.313/18.169؛ ΔTmin=25°C برابر 49.668/26.524 million kJ/h. منبع به‌ترتیب 41.26/18.08 و 49.62/26.44 گزارش می‌کند؛ اختلاف‌ها 0.10–0.49% ثبت شده‌اند.
+- sensitivity با CP=source ΔH/|ΔT| نزدیک‌تر می‌شود، اما همچنان مستقل نیست، زیرا از همان مقادیر مشتق شده است.
+- خروجی‌ها: `validation/VALIDATION-REPORT.md`، `validation/validation-summary.json`، `validation/pdm-target-reconstruction.csv` و `validation/PDM-TARGET-RECONCILIATION.md`.
+
+### Literature discrepancies and caveats
+- TAC در ΔTmin=25°C در متن trade-off مقدار 1.662 و در abstract / results / Figure 6 مقدار 1.663 million USD/year است؛ هر دو حفظ شدند.
+- تاریخ front matter: Received 10 Aug 2021 / Accepted 05 Aug 2021؛ ناسازگاری زمانی به همان شکل چاپ‌شده ثبت شد.
+- مجوز بازنشر صریح در مقاله شناسایی نشد؛ برای انتشار عمومی داده‌های رونویسی‌شده، بررسی حقوقی/مجوز لازم است.
+- historian tags/timestamps، uncertainty، compositions، exchanger records/connectivity و fouling/cleaning data در این بسته موجود نیست.
+
+### CI and registration
+- CI اولیه stream QA: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49960478279 — SUCCESS.
+- CI ترکیبی با heat-cascade: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49960792411 — SUCCESS (workflow included the PDM reconstruction; artifact and outputs were archived). 
+- A later duplicate output-commit attempt failed due Git rebase conflicts; generated outputs are present in the repository. Workflow was then revised to upload artifacts without a competing auto-commit step; its new run is pending.
+- Master dataset register اکنون شامل این مورد به‌عنوان literature/PFD-derived stream case است؛ صنعتی یا historian validation eligible نیست.
+
+### Next dataset
+طبق ترتیب پوشه‌های واقعی، مورد بعدی `Kuwait-refinery-CDU-preheat-train-2021` است.
