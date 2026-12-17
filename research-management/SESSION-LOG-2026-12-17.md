@@ -151,3 +151,9 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Table 4's LSTM history range is 2–25, whereas the method text says 2–24; selected history length is 12.
 - Documented unresolved methodological limits: operator-assumed clean baseline, non-conventional 1,000-row onset window, incomplete time-aware CV description, no pressure-drop channel, inferred/model-dependent Rf, no row-aligned crude assays, unverified Cmin assumption and scenario-based CO2/economic estimates.
 - Updated the dataset QA/README and master register. No raw historian data was acquired, no model was rerun, no values were corrected, and no external validation is claimed.
+
+### CI verification note — Rijeka method review
+
+- The dedicated Rijeka source-evidence workflow and master-register workflow were triggered by the commits, but their jobs completed with `runner_id=0`, blank runner name and no execution steps.
+- Workflow runs: [50114526010](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114526010), [50114536074](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114536074), [50114526069](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114526069), [50114536161](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114536161), [50114581009](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114581009).
+- These are runner-assignment/infrastructure failures, not executed validator failures. No CI success is claimed. Files were independently fetched back from GitHub after commit; the metric reconciliation arithmetic was manually rechecked.
