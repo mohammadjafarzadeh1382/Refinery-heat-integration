@@ -6,7 +6,7 @@
 - Raw files including practice workbook: 19
 - Raw bytes: 31,292
 - Delimiters: {'semicolon': 16, 'comma': 2}
-- QA flags: 3 (0 critical)
+- QA flags: 0 (0 critical)
 
 ## Parsing and preservation
 
@@ -42,9 +42,7 @@
 
 ## QA flags
 
-- REVIEW: Fifteen-stream-Walmsley-et-al-2022-1.csv row 12 stream 1: duplicate stream number within designation
-- REVIEW: Fifteen-stream-Walmsley-et-al-2022-1.csv row 13 stream 2: duplicate stream number within designation
-- REVIEW: Fifteen-stream-Walmsley-et-al-2022-1.csv row 14 stream 3: duplicate stream number within designation
+No structural or simple physical-direction flags were detected in the process-stream rows.
 
 ## Scientific and licensing boundary
 

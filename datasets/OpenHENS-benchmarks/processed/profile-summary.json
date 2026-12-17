@@ -7,7 +7,7 @@
   "cold_stream_count": 90,
   "raw_file_count": 19,
   "raw_bytes": 31292,
-  "qa_flag_count": 3,
+  "qa_flag_count": 0,
   "critical_flag_count": 0,
   "delimiter_counts": {
     "semicolon": 16,
