@@ -267,3 +267,16 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Reviewed license boundary: 2020 Processes article CC BY 4.0 does not release underlying refinery historian; thesis and 2022 journal content have NC-ND restrictions as documented.
 - Created literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md; appended detailed closeout to both dataset README/QA pairs; updated industrial dataset register and CURRENT-STATUS.md.
 - Status: available-public-evidence audits closed for Preem and REF-X. Raw Historian exports, complete event logs, Table 4 source export, and author-confirmed overlap crosswalk remain acquisition blockers. No new CI run or raw data acquisition is claimed.
+
+
+## Brazil and Petrobras public-source audit closeout
+
+- Added the consolidated audit report `literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md` and machine-readable arithmetic ledger `literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv`.
+- Rechecked Soares et al. (2025): sqrt(MSE) reproduces the three published RMSE values to rounding. DNN leads MSE/RMSE/R² while Hybrid has the lowest MAE; this is metric-dependent, not a universal model ranking. The 2,520-day inclusive calendar span and 57,225 records yield 22.708 records/day in aggregate, explicitly not a sampling cadence.
+- Kept Apio et al. (2023) separate from Soares 2025 and Petrobras because public evidence does not establish common refinery, equipment tags or row overlap.
+- Added the overlooked Tavares et al. (2011) hydraulic branch case to Petrobras evidence: seven exchangers, eight pipe segments, two branch-end pressure indicators, 2007-02 to 2008-03, model-fitted effective fouling thickness 0.12–0.54 mm.
+- Recalculated cylindrical fouling resistance endpoints from published rounded inputs (Di 14.85 mm; assumed kf 0.5 W/m K): 0.0002419605 and 0.0011212872 m² K/W. Residuals against approximate printed endpoints are -2.44% and +0.29%; this is not pointwise validation.
+- Added Costa et al. (2011) three-refinery aggregate impact evidence: throughput 190k/105k/308k bpd; time horizons 2076/1250/1574 days; average absorbed-energy penalties 10.5/16.2/6.9%. Graph-derived costs/emissions remain approximate.
+- Extended Petrobras source-evidence ledger from 52 to 70 rows, updated validator/README/QA, and updated the master dataset register and CURRENT-STATUS.
+- Raw historian exports and confidential Soares CSV remain unavailable; no data request was sent; no raw records were fabricated; no independent cross-refinery validation is claimed.
+- CI was not claimed successful; inspect the actual Actions run/logs before any PASS statement.
