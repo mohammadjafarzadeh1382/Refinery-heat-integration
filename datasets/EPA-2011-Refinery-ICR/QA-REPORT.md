@@ -197,3 +197,12 @@ The schema is not an exchanger or hot/cold stream dataset:
 - Actual rows, unit conventions, default-flag distributions and measurement provenance remain unexamined. Therefore these schema names cannot yet be described as measured thermal operating data.
 
 The table name itself carries the emissions context tag. The separate field-name screen is a discovery aid only; field-level names must not be interpreted without source metadata and row-level provenance. See component2-schema/SCIENTIFIC-SUITABILITY-REVIEW.md.
+
+
+## 10. EPA landing-page attachment reconciliation — 17 December 2026
+
+The current EPA landing page was re-opened and its Component 3, Component 4 and raw-submission sections were checked against the repository archive. EPA lists the Component 3 Excel workbook separately from its memo and lists eight Component 4 summary spreadsheets paired with eight memo PDFs. The repository has the memo PDFs but not the companion spreadsheet attachments. EPA directs users to docket documents 0064–0069 for individual facility submissions; those attachments have not been screened and archived as a complete public/non-CBI set. The two standalone Component 2 ACCDB databases also remain unmirrored.
+
+This is an asset-completeness finding, not a failed binary-integrity test. The 15 archived files remain the verified archive subset. The Component 3 workbook and Component 4 sheets must be obtained and hashed individually; the shared docket URL does not establish that the attachment itself was downloaded. Do not include CBI material.
+
+The full attachment-level crosswalk and scientific disposition are in EPA-DOCKET-ITEM-CROSSWALK.csv and EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md.
