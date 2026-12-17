@@ -1,0 +1,3 @@
+variant_id,source_table,process_stream_file,process_stream_count,variant_type,independent_process_stream_set,notes
+Base_Table_8_1,Table 8.1,streams.csv,4,base,yes,Base 2H2C process-stream set
+Crisscross_Table_8_2,Table 8.2,streams.csv,4,no,yes,Same process-stream set; alternative shifts and utility duties; not a second independent process dataset
