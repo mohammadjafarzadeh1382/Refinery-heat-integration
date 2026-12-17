@@ -67,3 +67,16 @@ The upstream generator `lib/instance_generation/large_scale_instance_generator.p
 - The MUC file format does not state engineering units explicitly; the audit does not guess units or perform conversions.
 - MNM is a derived network representation. Its files must not be added as new process-stream observations or independent plant cases.
 - CI parsing and residual checks do not replace compilation/solving of the original Python 2.7.6/Pyomo 4.4.1/GAMS/CPLEX/Gurobi workflows. No solver run was performed in this audit.
+
+
+## Upstream revision and scope confirmation (17 December 2026)
+
+The pinned upstream commit `669fd082c747f886c949aacc427f00e80d0c5291` is dated 18 February 2019; GitHub reports its commit signature as verified. This is the archived source revision used for the inventory and the large-scale generator cross-check, not an assertion that it is the upstream project's latest revision.
+
+The upstream collection describes 48 core cases (26 Furman–Sahinidis, 10 Chen–Grossmann–Miller, 12 Grossmann-random); the three archived `large_scale0–2` MUC snapshots are counted separately, giving 51 MUC source files. Six large-scale MNM outputs are archived: three have same-name MUC snapshots (0–2), while 4–6 have upstream generator provenance but no generated MUC snapshots.
+
+The upstream README states that Grossmann random cases were generated with fixed seeds. Four archived GAMS parameter scripts nevertheless contain `execseed = 1 + gmillisec(jnow)`. This discrepancy is recorded as a reproducibility review flag; do not claim exact re-generation from those GAMS scripts alone.
+
+The audit is intentionally limited to source-file integrity, record parsing, provenance crosswalks, MNM structure and interval residual recurrence. It does **not** compile GAMS, run CPLEX/Gurobi, execute the original Python 2.7.6 / Pyomo 4.4.1 solver workflow, or verify heuristic solution quality/optimality.
+
+See [Scientific Suitability Review](SCIENTIFIC-SUITABILITY-REVIEW.md) for the full algorithmic-use boundary, limitations and source citation policy.
