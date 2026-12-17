@@ -68,6 +68,12 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - [Raw refinery data acquisition report](datasets/RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md): distinguishes public raw submissions, aggregates, historian series requiring author access and laboratory/benchmark data.
 - [Machine-readable raw-data priority register](datasets/RAW-REFINERY-DATA-PRIORITY-REGISTER.csv): source URLs, acquisition status, refinery specificity and suitability for heat-integration research.
 
+## Research design — 17 December 2026
+- [Provisional research design charter v1](research-management/RESEARCH-DESIGN-CHARTER-v1.md): scope, work packages, data boundaries, methods, validation hierarchy and stop/go gates.
+- [Research questions and testable hypotheses v1](research-management/RESEARCH-QUESTIONS-HYPOTHESES-v1.md): operational research questions, hypotheses, endpoints and analysis safeguards.
+- [Provisional case-selection and claim-boundaries register](research-management/CASE-SELECTION-AND-CLAIM-BOUNDARIES-v1.csv): candidate cases, provenance, QA constraints and permitted claims.
+- [Provisional novelty and prior-work map](research-management/PROVISIONAL-NOVELTY-AND-PRIOR-WORK-MAP-v1.md): closest prior work, non-novelty boundaries and remaining novelty checks.
+
 ## Start here
 - [Dataset index](datasets/README.md)
 - [Acquisition and validation status](datasets/DOWNLOAD-STATUS.md)
