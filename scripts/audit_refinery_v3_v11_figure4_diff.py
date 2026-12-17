@@ -63,14 +63,20 @@ def main():
         changed_cells=0
         added_cells=0
         removed_cells=0
-        for ri in range(1,max_rows+1):
-            for ci in range(1,max_cols+1):
-                va=norm(wb3[name].cell(ri,ci).value) if ri <= (wb3[name].max_row or 0) and ci <= (wb3[name].max_column or 0) else None
-                vb=norm(wb11[name].cell(ri,ci).value) if ri <= (wb11[name].max_row or 0) and ci <= (wb11[name].max_column or 0) else None
+        a_by_row={idx:vals for idx,vals in a}
+        b_by_row={idx:vals for idx,vals in b}
+        for ri in set(a_by_row)|set(b_by_row):
+            va_row=a_by_row.get(ri,[])
+            vb_row=b_by_row.get(ri,[])
+            for ci in range(max(len(va_row),len(vb_row))):
+                va=va_row[ci] if ci<len(va_row) else None
+                vb=vb_row[ci] if ci<len(vb_row) else None
                 if va != vb:
                     changed_cells += 1
-                    if va is None and vb is not None: added_cells += 1
-                    elif va is not None and vb is None: removed_cells += 1
+                    va_empty=va is None or va==""
+                    vb_empty=vb is None or vb==""
+                    if va_empty and not vb_empty: added_cells += 1
+                    elif not va_empty and vb_empty: removed_cells += 1
         formulas3=sum(1 for _,vals in a for v in vals if isinstance(v,str) and v.startswith("="))
         formulas11=sum(1 for _,vals in b for v in vals if isinstance(v,str) and v.startswith("="))
         summaries.append({
