@@ -102,5 +102,5 @@ def main():
     ]
     (out/"SCHEMA-SUMMARY.md").write_text("\n".join(md),encoding="utf-8")
     print(f"EPA Component 2 schema inventory passed: {len(tables)} tables / {len(fields)} fields / {len(type_counts)} types.")
-    print(f"Name-based topic matches: {len(matches)}; row values exported: no.")
+    print(f"Table-context rows: {len(matches)}; field-name matches: {field_keyword_match_count}; table-context-only rows: {table_context_only_count}; row values exported: no.")
 if __name__=="__main__":main()
