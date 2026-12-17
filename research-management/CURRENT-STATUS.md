@@ -781,3 +781,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - نتایج R² منتشرشده: DNN=0.3049، LSTM=0.29458، Hybrid=0.29720؛ این نتایج اثبات‌کننده تعمیم زمانی یا بین‌مبدلی نیستند.
 - داده خام CSV، cadence، row allocation هر مبدل، timestamps/timezone، تگ‌ها، واحدها و cleaning log در دسترس عمومی نیستند؛ هیچ داده خامی دریافت یا تولید نشده است.
 - وضعیت: CLOSED_FOR_PUBLISHED_EVIDENCE_AUDIT؛ RAW_DATA_ACQUISITION_OPEN؛ TEMPORAL_VALIDATION_NOT_DEMONSTRATED.
+
+
+## تکمیل ممیزی‌های باقی‌مانده و اصلاح lineage — 2026-12-17
+
+- برزیل: CI نهایی موفق شد؛ run `50066649220` با conclusion=success. اجرای قبلی `50066594207` به علت assertion نادرست در validator شکست خورد و نسخه اصلاح‌شده در run نهایی موفق شد.
+- ژاپن: validator اصلاح شد؛ run نهایی `50066473857` با conclusion=success. run اولیه شکست داشت و به‌عنوان اجرای ناموفق تاریخی باقی می‌ماند.
+- اصفهان/EORC: ممیزی lineage 2013/2015/2017/2018/2019 قبلاً در مخزن موجود بود. بازبینی ناشر DOI مقاله 2013 را به‌طور قطعی `10.1016/j.applthermaleng.2012.08.025` تأیید کرد؛ DOI اشتباه در نسخه قبلی گزارش اصلاح شد. مقاله 2015 نیز به مشخصات کامل *Applied Thermal Engineering* 89, 783–794 با DOI `10.1016/j.applthermaleng.2015.06.045` اصلاح شد. در بررسی ناشر، اطلاعیه رسمی retract پیدا نشد؛ برچسب مبهم یک نمایه ثالث مبنای اعلام retraction قرار نگرفت.
+- Normandy/Grandpuits: ممیزی دو سایت از قبل وجود داشت. cross-check کتابشناختی اضافه شد: نسخه کنفرانسی 2019 و نسخه ژورنالی Ishiyama et al. (2022), DOI `10.1080/01457632.2021.1963542` دو نسخه از یک خانواده مطالعاتی‌اند، نه دو دیتاست مستقل.
+- رجیستر اصلی اکنون رکوردهای صریح EORC/Esfahan و TOTAL Normandy/Grandpuits را نیز دارد؛ هر دو به‌عنوان evidence case ثبت شده‌اند، نه raw historian datasets.
+- محدودیت مشترک: هیچ‌یک از این سه خانواده (ژاپن، برزیل، EORC، Normandy/Grandpuits) با صرف انتشار مقاله تبدیل به داده خام قابل آموزش یا اعتبارسنجی مستقل نمی‌شود؛ raw historian و حقوق استفاده همچنان باز هستند.
