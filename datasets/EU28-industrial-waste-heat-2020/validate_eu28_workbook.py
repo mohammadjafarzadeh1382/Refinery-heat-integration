@@ -14,6 +14,16 @@ def read_csv(path):
     with path.open("r", encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
 
+def sum_tj_per_year(rows, field):
+    total = 0.0
+    for row in rows:
+        value = row.get(field, "")
+        try:
+            total += float(value)
+        except (TypeError, ValueError):
+            continue
+    return total / 1000.0
+
 def main():
     if SOURCE.stat().st_size != 83341:
         raise AssertionError("Original workbook byte size changed")
@@ -51,6 +61,16 @@ def main():
     if len(summary) != 5 or len(groups) != 62:
         raise AssertionError("Sector reconciliation or product-group inventory is incomplete")
     for row in summary:
+        subset = records if row["sector"] == "Total" else [r for r in records if r["sector"] == row["sector"]]
+        for field, column in [
+            ("process_heat_TJ_per_year", "calculated_process_heat_all_temperature_PJ_per_year"),
+            ("waste_heat_TJ_per_year", "calculated_waste_heat_all_temperature_PJ_per_year"),
+            ("process_heat_15_200C_TJ_per_year", "calculated_process_heat_15_200_PJ_per_year"),
+            ("waste_heat_15_200C_TJ_per_year", "calculated_waste_heat_15_200_PJ_per_year"),
+        ]:
+            independently_summed = sum_tj_per_year(subset, field)
+            if abs(independently_summed - float(row[column])) > 1e-8:
+                raise AssertionError(f"Independent source-row sum mismatch for {row['sector']} / {field}")
         process_diff = abs(float(row["process_heat_difference_vs_preview_PJ_per_year"]))
         waste_diff = abs(float(row["waste_heat_difference_vs_preview_PJ_per_year"]))
         cached_process = float(row["cached_formula_process_heat_PJ_per_year"])
@@ -79,6 +99,7 @@ def main():
         "process_product_group_count": len(groups),
         "sector_summary_rows": len(summary),
         "sector_summary_formula_cache_checks": "PASS",
+        "sector_summaries": summary,
         "checks": [
             "original file size and SHA-256",
             "XLSX ZIP package integrity",
@@ -86,7 +107,9 @@ def main():
             "source row count and unique row identifiers",
             "sector-specific row counts",
             "inherited process/product labels",
+            "independent all-temperature and 15–200°C sums from the structured source rows",
             "recalculated 15–200°C sector totals versus rounded public preview",
+            "cached workbook formula results versus independent sums",
             "raw-grid exports and workbook inspection report",
         ],
         "limitations": [
