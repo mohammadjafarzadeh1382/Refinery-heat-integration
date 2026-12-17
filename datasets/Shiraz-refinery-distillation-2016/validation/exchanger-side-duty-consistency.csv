@@ -1,0 +1,13 @@
+exchanger_id,side,stream_id,stream_inlet_C,stream_outlet_C,FCP_kW_per_K,calculated_duty_from_FCP_kW,reported_exchanger_duty_kW,residual_calculated_minus_reported_kW,residual_percent_of_reported,source_note
+E101,hot,H1,182.2,48.9,22.63,3016.5789999999993,3016.9,-0.3210000000008222,-0.01064006098978495,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E101,cold,C1,26.6,48.9,133.2,2970.359999999999,3016.9,-46.54000000000087,-1.5426431104776714,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E102,hot,H2,193.3,157.2,81.14,2929.154000000002,2929,0.15400000000181535,0.0052577671560879264,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E102,cold,C1,48.9,72.2,133.2,3103.5600000000004,2929,174.5600000000004,5.959713212700594,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E103,hot,H3,251.6,126.6,21.39,2673.75,2674.2,-0.4499999999998181,-0.016827462418660462,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E103,cold,C1,72.2,100,133.2,3702.959999999999,2674.2,1028.7599999999993,38.469822750729165,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E104,hot,H4,193.3,141.7,80.98,4178.568000000002,3954.1,224.46800000000212,5.676841759186721,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E104,cold,C1,100,121,133.2,2797.2,3954.1,-1156.9,-29.258238284312487,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E105,hot,H4,273.9,193.3,80.98,6526.987999999998,6751.3,-224.31200000000263,-3.322500851687862,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E105,cold,C2,118.3,164.4,153.76,7088.336000000001,6751.3,337.03600000000097,4.992164472027624,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E129,hot,H5,398.9,254.4,44.9,6488.049999999998,6487.7,0.3499999999985448,0.005394824051644571,Published FCP applied to exchanger terminal temperatures; diagnostic only.
+E129,cold,C2,164,204.4,153.76,6211.904,6487.7,-275.79599999999937,-4.251059697581567,Published FCP applied to exchanger terminal temperatures; diagnostic only.
