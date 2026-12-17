@@ -1,0 +1,20 @@
+name: Validate Brazil CDU 2025 source evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/industrial-refinery-fouling/BRAZIL-CDU/**'
+      - 'literature/BRAZIL-2025-25-EXCHANGER-INDUSTRIAL-DATASET-AUDIT-2026-12-17.md'
+      - '.github/workflows/validate-brazil-cdu-2025.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate Brazil source evidence
+        run: python datasets/industrial-refinery-fouling/BRAZIL-CDU/validate_source_evidence.py
