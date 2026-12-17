@@ -152,3 +152,15 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Static parsing/recurrence CI does not compile or run GAMS, legacy Python/Pyomo, CPLEX or Gurobi. No solution optimality or runtime reproduction is claimed.
 - CI [49953005759](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953005759) and [49953349492](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49953349492) — SUCCESS.
 - Classification: algorithmic benchmark only; exclude from refinery/plant/historian observation counts.
+
+
+## 11. Nynas refinery distillation-area stream case — audited
+
+- Source: Gunnarsson and Magnusson (2011), Chalmers University of Technology Master's thesis; source PDF https://publications.lib.chalmers.se/records/fulltext/142245.pdf.
+- Table 5: 22 stream segments; original labels 15 Hot / 7 Cold. Canonical normalized roles 16 hot / 6 cold; segment 9 remains flagged because Table 5 says Cold while 110→45°C, Q=−83 kW and Figure 14 depicts red/hot.
+- HYSYS simulation segments 5A/B/C, 10A/B/C and 11A/B/C; three B segments are phase-change intervals and excluded from sensible mCpΔT screen. Segment 8 CP is source-derived from a process energy balance and excluded from independent CP-duty screen.
+- 22/22 Nynas segment IDs and seven numeric fields were checked against the central canonical CSV. Total canonical master count is 223 records (not 190).
+- Of 18 rows eligible for arithmetic screening, 9 differ by >1% and 3 by >5%; these are consistency flags, not proof of measurement errors.
+- Source period wording is ambiguous between average process data collected 5 May–August 2010 and a later uncertainty statement describing one summer month / one operating mode; no time series is claimed.
+- Dedicated validator: `datasets/Nynas-refinery-2011/validate_nynas_streams.py`; CI: `.github/workflows/validate-nynas-refinery.yml`; scientific review under the canonical dataset directory.
+- Limitation: the Chalmers thesis source record reviewed does not state an explicit CC/open-data licence; verify reuse rights before redistribution. No raw historian timestamps or longitudinal fouling/cleaning series.
