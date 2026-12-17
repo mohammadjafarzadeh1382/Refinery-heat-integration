@@ -239,11 +239,12 @@ def main():
       cp_basis in {"source_simulation_condensation_representation","derived_from_source_energy_balance"})
     try:
      ts=float(r["supply_temperature_C"]);tt=float(r["target_temperature_C"]);q=float(r["heat_duty_kW"]);cp=float(r["cp_kW_per_K"])
-     calc=cp*abs(tt-ts);err=abs(calc-q)/max(abs(q),1e-12)*100
      if excluded:
+      calc=None;err=None
       status="not_testable"
       interpretation="Excluded from constant-Cp sensible-heat check by source-specific phase/enthalpy provenance; source values retained."
      else:
+      calc=cp*abs(tt-ts);err=abs(calc-q)/max(abs(q),1e-12)*100
       if cp_basis=="source_simulation_segment_cp" and err>1:
        status="review"
        interpretation="Simulation-derived condensing-stream segment; retain as a source-specific review flag, not a measured-data failure."
@@ -254,7 +255,7 @@ def main():
        "Within 1% arithmetic screening tolerance; not independent measurement validation.")
      audit.append({"dataset_id":r["dataset_id"],"site":r["site"],"stream_id":r["stream_id"],
       "source_heat_duty_kW":q,"cp_kW_per_K":cp,"supply_C":ts,"target_C":tt,
-      "recomputed_cp_deltaT_kW":round(calc,6),"relative_error_percent":round(err,6),
+      "recomputed_cp_deltaT_kW":round(calc,6) if calc is not None else "","relative_error_percent":round(err,6) if err is not None else "",
       "audit_status":status,"source_file":r["source_file"],"cp_basis":cp_basis,
       "phase_or_service":phase,"interpretation":interpretation})
     except Exception:audit.append({"dataset_id":r.get("dataset_id",""),"site":r.get("site",""),
