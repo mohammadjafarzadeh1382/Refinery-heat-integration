@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Acquire selected open-access thermal/process datasets from Zenodo.
 
-Files are downloaded from the Zenodo record API, checked against the
-repository-provided checksum when available, and indexed in a CSV manifest.
-The script intentionally caps individual files to avoid GitHub's 100 MB limit.
+Every downloaded or already-present file is checked against the checksum
+published by Zenodo when available, and SHA-256 is recorded for repository
+integrity tracking. Files larger than MAX_BYTES are not mirrored.
 """
 from __future__ import annotations
-import csv, hashlib, json, os, re, sys, time
+import csv, hashlib, json, re, sys
 from pathlib import Path
 import requests
 from requests.adapters import HTTPAdapter
@@ -18,7 +18,6 @@ MANIFEST = ROOT / "ACQUISITION-MANIFEST.csv"
 MAX_BYTES = 80 * 1024 * 1024
 ZENODO = "https://zenodo.org/api/records/"
 
-# For CoBra, retain representative tests rather than mirroring the full 327 MB record.
 SELECTED = {
     "15862451": {
         "CoBra20241125.zip",
@@ -36,40 +35,70 @@ RECORDS = [
 ]
 
 def safe_name(name: str) -> str:
-    name = name.replace("/", "_").replace("\\\\", "_")
+    name = name.replace("/", "_").replace("\\", "_")
     return re.sub(r"[^A-Za-z0-9._() -]+", "_", name).strip(" .")
 
-def sha256_file(path: Path) -> str:
-    h = hashlib.sha256()
+def digest_file(path: Path, algorithm: str) -> str:
+    h = hashlib.new(algorithm)
     with path.open("rb") as f:
         for chunk in iter(lambda: f.read(1024 * 1024), b""):
             h.update(chunk)
     return h.hexdigest()
+
+def verify_source_checksum(path: Path, checksum: str) -> tuple[bool, str]:
+    if not checksum:
+        return False, "no source checksum supplied"
+    if ":" not in checksum:
+        raise ValueError(f"unrecognized Zenodo checksum format: {checksum}")
+    algorithm, expected = checksum.split(":", 1)
+    algorithm = algorithm.lower()
+    if algorithm not in hashlib.algorithms_available:
+        raise ValueError(f"unsupported Zenodo checksum algorithm: {algorithm}")
+    actual = digest_file(path, algorithm)
+    return actual.lower() == expected.lower(), f"{algorithm}:{actual}"
+
+def download_file(session: requests.Session, url: str, out: Path, expected_size: int) -> None:
+    tmp = out.with_suffix(out.suffix + ".part")
+    try:
+        with session.get(url, stream=True, timeout=(30, 180)) as response:
+            response.raise_for_status()
+            with tmp.open("wb") as target:
+                for chunk in response.iter_content(1024 * 1024):
+                    if chunk:
+                        target.write(chunk)
+        actual_size = tmp.stat().st_size
+        if expected_size and actual_size != expected_size:
+            raise RuntimeError(f"size mismatch: {actual_size} != {expected_size}")
+        tmp.replace(out)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
 
 def main() -> int:
     RAW.mkdir(parents=True, exist_ok=True)
     rows = []
     failures = []
     session = requests.Session()
-    retry = Retry(total=5, connect=5, read=5, backoff_factor=3, status_forcelist=[429, 500, 502, 503, 504], allowed_methods=["GET"])
+    retry = Retry(total=5, connect=5, read=5, backoff_factor=3,
+                  status_forcelist=[429, 500, 502, 503, 504], allowed_methods=["GET"])
     adapter = HTTPAdapter(max_retries=retry)
     session.mount("https://", adapter)
     session.mount("http://", adapter)
-    session.headers.update({"User-Agent": "Refinery-Heat-Integration-Research/1.0"})
+    session.headers.update({"User-Agent": "Refinery-Heat-Integration-Research/1.1"})
+
     for record_id, year, use in RECORDS:
         try:
-            r = session.get(ZENODO + record_id, timeout=90)
-            r.raise_for_status()
-            rec = r.json()
-            meta = rec.get("metadata", {})
-            files = rec.get("files", [])
+            response = session.get(ZENODO + record_id, timeout=90)
+            response.raise_for_status()
+            record = response.json()
+            metadata = record.get("metadata", {})
             chosen = SELECTED.get(record_id)
-            for item in files:
+            for item in record.get("files", []):
                 key = item.get("key") or item.get("filename") or ""
                 if chosen is not None and key not in chosen:
                     continue
                 size = int(item.get("size") or 0)
-                license_obj = meta.get("license") or {}
+                license_obj = metadata.get("license") or {}
                 license_id = license_obj.get("id", "") if isinstance(license_obj, dict) else str(license_obj)
                 file_url = (item.get("links") or {}).get("self")
                 if not file_url:
@@ -78,55 +107,58 @@ def main() -> int:
                 if size > MAX_BYTES:
                     failures.append([record_id, key, f"skipped: {size} bytes exceeds 80 MiB GitHub limit"])
                     continue
+
                 outdir = RAW / record_id
                 outdir.mkdir(parents=True, exist_ok=True)
                 out = outdir / safe_name(key)
-                if not out.exists() or out.stat().st_size != size:
-                    with session.get(file_url, stream=True, timeout=(30, 180)) as fr:
-                        fr.raise_for_status()
-                        tmp = out.with_suffix(out.suffix + ".part")
-                        with tmp.open("wb") as f:
-                            for chunk in fr.iter_content(1024 * 1024):
-                                if chunk:
-                                    f.write(chunk)
-                        if size and tmp.stat().st_size != size:
-                            raise RuntimeError(f"size mismatch for {key}: {tmp.stat().st_size} != {size}")
-                        tmp.replace(out)
-                digest = sha256_file(out)
                 checksum = item.get("checksum", "")
+                valid_existing = out.exists() and (not size or out.stat().st_size == size)
+                if valid_existing and checksum:
+                    valid_existing, _ = verify_source_checksum(out, checksum)
+                if not valid_existing:
+                    if out.exists():
+                        out.unlink()
+                    download_file(session, file_url, out, size)
+
+                source_ok, source_check = verify_source_checksum(out, checksum)
+                if checksum and not source_ok:
+                    out.unlink(missing_ok=True)
+                    raise RuntimeError(f"Zenodo source checksum mismatch for {key}: expected {checksum}, actual {source_check}")
+                sha256 = digest_file(out, "sha256")
+                status = "downloaded_source_checksum_and_sha256_verified" if checksum else "sha256_computed_no_source_checksum"
                 rows.append({
                     "record_id": record_id,
-                    "doi": meta.get("doi", ""),
+                    "doi": metadata.get("doi", ""),
                     "publication_year": year,
-                    "title": meta.get("title", ""),
-                    "creators": "; ".join(c.get("name", "") for c in meta.get("creators", [])),
+                    "title": metadata.get("title", ""),
+                    "creators": "; ".join(c.get("name", "") for c in metadata.get("creators", [])),
                     "filename": key,
-                    "local_path": str(out).replace("\\\\", "/"),
+                    "local_path": out.as_posix(),
                     "bytes": out.stat().st_size,
                     "zenodo_checksum": checksum,
-                    "sha256": digest,
+                    "sha256": sha256,
                     "license": license_id,
                     "source_url": f"https://zenodo.org/records/{record_id}",
                     "research_use": use,
-                    "status": "downloaded_and_sha256_verified",
+                    "status": status,
                 })
-                print(f"OK {record_id} {key} {out.stat().st_size} bytes")
+                print(f"OK {record_id} {key} {out.stat().st_size} bytes; {status}")
         except Exception as exc:
             failures.append([record_id, "", f"{type(exc).__name__}: {exc}"])
             print(f"ERROR {record_id}: {exc}", file=sys.stderr)
-    MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-    fields = ["record_id","doi","publication_year","title","creators","filename","local_path","bytes","zenodo_checksum","sha256","license","source_url","research_use","status"]
-    with MANIFEST.open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
-        w.writeheader()
-        w.writerows(rows)
-    failfile = ROOT / "ACQUISITION-ISSUES.csv"
-    with failfile.open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["record_id","filename","issue"])
-        w.writerows(failures)
-    print(f"Downloaded {len(rows)} files; {len(failures)} issues.")
-    return 0 if rows else 1
+
+    fields = ["record_id","doi","publication_year","title","creators","filename","local_path",
+              "bytes","zenodo_checksum","sha256","license","source_url","research_use","status"]
+    with MANIFEST.open("w", newline="", encoding="utf-8-sig") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+    with (ROOT / "ACQUISITION-ISSUES.csv").open("w", newline="", encoding="utf-8-sig") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["record_id","filename","issue"])
+        writer.writerows(failures)
+    print(f"Verified {len(rows)} files; {len(failures)} acquisition issues.")
+    return 0 if rows and not failures else 1
 
 if __name__ == "__main__":
     raise SystemExit(main())
