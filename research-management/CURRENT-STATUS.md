@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | فایل‌های کنترل ایجاد شده و README پیوند داده شده؛ تطبیق رجیسترها باقی است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | ممیزی 10SP1، Aramco Yanbu، Azzawiya، Canadian FCC، 6H1C، EPA ICR و Kaduna VDU ثبت شده؛ TUM mini-plant فقط metadata-reviewed است؛ inventory کل مخزن و شکاف‌های Historian ادامه دارد |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | ممیزی 10SP1، Aramco Yanbu، Azzawiya، Canadian FCC، 6H1C، EPA ICR، Kaduna VDU و Kuwait CDU ثبت شده؛ TUM mini-plant فقط metadata-reviewed است؛ inventory کل مخزن و شکاف‌های Historian ادامه دارد |
 | 2 | مرور نظام‌مند ادبیات | NOT_STARTED | منابع پراکنده موجود؛ پروتکل نظام‌مند لازم است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -319,7 +319,7 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 ### CI و ثبت
 - GitHub Actions: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171 — SUCCESS.
 - خروجی‌ها و گزارش QA در پوشه canonical ثبت هستند؛ alias فقط به آن ارجاع می‌دهد.
-- این منبع یک بار و تحت canonical path به master dataset register افزوده شد؛ P1-04 همچنان IN_PROGRESS چون همه پوشه‌های مخزن inventory/register نشده‌اند.
+- این منبع یک بار و تحت canonical path به master dataset register افزوده شد؛ P1-04 همچنان IN_PROGRESS چون همه پوشه‌های مخزن inventory/register نشده‌اند. تا این تاریخ 11 منبع canonical در رجیستر مرکزی ثبت شده‌اند.
 
 ### مرحله بعد
 طبق ترتیب پوشه‌های مخزن، مورد بعدی `IndustryHeat-EU-2026` است؛ این منبع ممیزی و ثبت شد و باید از EU28 dataset و از داده‌های واقعی پالایشگاهی جدا نگه داشته شود.
@@ -391,3 +391,35 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 
 ### Next dataset
 طبق ترتیب پوشه‌های واقعی، مورد بعدی `Kuwait-refinery-CDU-preheat-train-2021` است.
+
+
+## ممیزی دیتاست یازدهم — Kuwait CDU Preheat Train / HEN Retrofit — 2026-12-17
+
+**Disposition: CLOSED FOR PUBLISHED CDU HEN / RETROFIT CASE QA; DERIVED CP CORRECTED; NOT RAW HISTORIAN; NOT INDEPENDENT MEASURED-DUTY VALIDATION; NO LONGITUDINAL FOULING DATA.**
+
+### Source and coverage
+- مقاله Alhajri et al. (2021)، Case Studies in Thermal Engineering 26, 101030، DOI 10.1016/j.csite.2021.101030، CC BY 4.0.
+- Table A3: هشت hot stream و چهار stage از یک مسیر feed سرد؛ این چهار سطر چهار cold stream مستقل نیستند.
+- Table A2: 19 exchanger record؛ 10 رکورد Train 1 و 9 رکورد Train 2.
+- Appendix Table A1: 16 نقطه liquid-volume / TBP؛ Fahrenheit خام حفظ و Celsius مشتق شده.
+- Table1: چهار نقطه utility target؛ Tables3/4: جزئیات retrofit area/cost.
+- منبع دو عبارت ظرفیت >400,000 و حدود170,000 bbl/day دارد که scope آن‌ها به‌صورت صریح آشتی داده نشده؛ هیچ‌کدام به‌عنوان throughput قطعی رجیستر نشده‌اند.
+
+### Data QA and corrections
+- دو CP مشتق‌شده قبلی با |ΔH|/|ΔT| سازگار نبودند: H8 از0.12810 به0.12795 و C1-HEN1 از0.57921 به0.58020 MW/K اصلاح شد؛ source temperatures/enthalpy تغییر نکردند و مقادیر قدیمی در audit نگهداری شدند.
+- مجموع enthalpy سمت hot برابر236.23 MW و چهار crude-feed stage برابر253.67 MW است؛ این دو boundary متفاوت‌اند و closed balance نیستند.
+- 19 مبدل با شناسه، مساحت، terminal temperature و load تطبیق شدند؛ مجموع area inventory 8,446 m² و load inventory برابر158.61 MW است، نه closed balance.
+- Table3 هزینه‌های ردیف‌ها دقیقاً443,763 USD است؛ additional area دو ردیف E1/E4 هر کدام 1 m² با تفاضل مساحت‌های گرد‌شده اختلاف دارد.
+- Table4 مجموع ردیف‌ها1,774,514 USD است در برابر متن1,774,598 USD؛ اختلاف −84 USD حفظ شده و rowهای تکراری E5/E7/E8/E9 deduplicate نشدند.
+- crude TBP 16 نقطه و دو سناریوی retrofit نیز ثبت شده‌اند.
+
+### CI and evidence
+- CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961913581 — SUCCESS.
+- CI اجرای بعد از README: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49961945078 — SUCCESS.
+- QA report: datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/QA-REPORT.md.
+- Cost reconciliation: datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/RETROFIT-COST-RECONCILIATION.md.
+- Scientific suitability: datasets/Kuwait-refinery-CDU-preheat-train-2021/SCIENTIFIC-SUITABILITY-REVIEW.md.
+- Master dataset register اکنون 11 منبع canonical دارد؛ همه ردیف‌ها به‌صورت 20 ستونی نگهداری می‌شوند.
+
+### Next folder
+طبق ترتیب پوشه‌های واقعی، مورد بعدی `min-matches-benchmarks` است. این مورد باید به‌عنوان benchmark الگوریتمی/بهینه‌سازی بررسی شود و تا زمانی که شواهد خلاف آن وجود نداشته باشد، داده عملیاتی پالایشگاه محسوب نمی‌شود.
