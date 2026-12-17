@@ -253,3 +253,16 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - A 2018 CET paper by the same research group reports five years of CDU/HEN operating records, but exact asset identity and date overlap with the later 26-exchanger dataset are not established. Treat it as related, lineage unresolved.
 - A 2025 five-case HEN cleaning-optimization paper is model-based and must not be counted as five new plant datasets.
 - Detailed source-level findings and author data-request fields: `literature/26-EXCHANGER-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md`.
+
+
+## 18. Polish CDU 26-exchanger lineage reconciliation — 2011–2025
+
+- Added full cross-publication audit: `literature/POLISH-CDU-26-EXCHANGER-LINEAGE-RECONCILIATION-2011-2025-2026-12-17.md`.
+- Markowski & Trafczynski (2011) describes a 220 kg/s, approximately 150 MW, 26-unit floating-head shell-and-tube CDU HEN; its network drawing includes E-05, E-09 and E-25.
+- Trafczynski et al. (2018) reports five years of operating evidence for E25/E09/E05 at a 220 kg/s CDU, in two windows (2006-08-15–2009-05-07 and 2009-06-10–2011-10-04), separated by cleaning. The shared capacity, equipment construction and exact tag matches establish high-confidence physical-network-family linkage with the 2011 anchor.
+- The 2021 and 2023 studies are one three-year, 26-exchanger data family; 2023 explicitly reuses the 2021 measurement-aided method/data basis. Their publication count must not be mistaken for two independent datasets.
+- The exact calendar/row-level overlap between 2018's two-window E05/E09/E25 data and the 2021/2023 three-year all-26 archive remains unresolved because full dates and a tag crosswalk for the latter are not public.
+- The 2022 26-exchanger scheduling article is a modeled case (800 t/h Ural crude, estimated properties and explicit economic assumptions); no separate raw historian export is established.
+- The 2025 five-case metaheuristic paper contains modeled HEN configurations; S1 describes programming logic and S2 case-study parameter values, not five new industrial historian datasets.
+- No raw Polish CDU historian CSV was acquired in this pass. No author contact was sent. Data-use/redistribution permission remains unconfirmed.
+- Status: source-level lineage reconciliation completed; raw data acquisition and exact period crosswalk remain OPEN.
