@@ -166,3 +166,9 @@ The full Preem LYR workbook, Rijeka 61,170-row time series, Swedish 212-stream t
 - Verified 18 immutable CSV cases / 213 process streams (123 hot, 90 cold), plus one XLSX practice workbook; 16 semicolon and 2 comma delimiters.
 - Canonical derived stream view, case-level profiles, SHA-256 file inventory and QA report committed. Zero structural/temperature-direction flags.
 - Mixed-sector algorithmic benchmark, not refinery-only. The upstream MIT software licence does not automatically license the underlying third-party benchmark data.
+
+
+### Brazil — separate industrial fouling publication families (2023 and 2025)
+- **Soares et al. (2025), southeastern-Brazil 25-exchanger refinery:** source reports seven branches, 25 shell-and-tube exchangers, 57,225 records and period 2014-09-01 to 2021-07-25. Raw CSV is not publicly available; confidentiality is stated. The 45-row evidence ledger, corrected README, QA report and detailed literature audit are stored under `datasets/industrial-refinery-fouling/BRAZIL-CDU/` and `literature/BRAZIL-2025-25-EXCHANGER-INDUSTRIAL-DATASET-AUDIT-2026-12-17.md`.
+- **Apio et al. (2023), constrained-EKF CDU HEN case:** separate publication DOI 10.1080/00986445.2023.2202316. Public metadata/abstract confirms a real CDU preheat-train case and constrained Kalman filtering/smoothing for unavailable measurements and fouling resistance. Plant identity, exchanger count, row count, cadence and raw data are not disclosed. Separate source-evidence folder created at `datasets/industrial-refinery-fouling/BRAZIL-CDU/APIO-2023/`.
+- **Lineage rule:** do not merge the two papers or assume they describe the same refinery/asset/historian rows. No raw CSV from either source has been acquired.
