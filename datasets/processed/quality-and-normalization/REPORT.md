@@ -51,3 +51,29 @@ Before model fitting, manually verify unit systems, timestamps, sensor correctio
 ### Energy-balance method applicability and exceptions
 
 The constant-Cp screen is not physically applicable to Nynas streams 5B, 8, 10B and 11B because their source provenance identifies phase-change / enthalpy-based behavior; these four records are retained but marked not_testable with no pass/fail percentage. Nynas simulation-derived condensing segments 10C, 11A and 11C remain review flags even where the arithmetic difference exceeds 5%; they are not classified as measured-data failures. The two remaining major source discrepancies are PINCHCO Case 23 C10 and Zawiya 2022 C-1. Zawiya C-2 remains a cross-version review case. See ENERGY-BALANCE-EXCEPTIONS-REVIEW.md for the source-specific disposition.
+
+
+## Documentation and interpretation controls — 2026-12-17
+
+The detailed extraction algorithm, field semantics, source-domain boundaries and model-eligibility rules are now documented in:
+- [Pipeline methods and limitations](PIPELINE-METHODS-AND-LIMITATIONS.md)
+- [Staging data dictionary](STAGING-DATA-DICTIONARY.md)
+- [Directory README](README.md)
+
+### Current inventory interpretation
+The inventory covers 88 sheets/tables across six configured source classes, with 185,516 nonempty source-table rows and 1,950 summed columns. These are source-table inventory counts; they are not a count of unique process observations. The 16,705,742 manifest rows are source-cell values, not process observations.
+
+The source classes must remain separate:
+- `fouling_experimental` includes the Mokrá cement-plant particulate-fouling mobile test rig (Zenodo 18755474), not refinery historian data.
+- `heat_exchanger_experimental` and `heat_pump_experimental` are experimental non-refinery domains.
+- `process_dynamic_experimental` is a distinct dynamic-process data family.
+- `refinery_context` is annual/aggregate/context evidence, not exchanger time series.
+- `refinery_real` is a 223-row stream transcription with mixed reported/derived provenance, not a time series.
+
+### Engineering and legal gates
+- The source-cell staging layer remains **not model-ready**.
+- Unit hints are based only on explicit header tokens; no physical unit conversion has been performed by this staging step.
+- Header-based variable classes are heuristic discovery labels, not canonical variable identifiers.
+- Source-file presence in GitHub does not grant redistribution rights.
+- The 223-row Cp·ΔT screen is an arithmetic check only; its exceptions are controlled in `ENERGY-BALANCE-EXCEPTIONS-REVIEW.md`.
+- The 17 manifest-listed gzip shards are authoritative for this staging snapshot. The legacy combined gzip file is unmanifested and remains non-authoritative.
