@@ -511,3 +511,20 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] HP-11 دریافت توضیح نویسنده برای Zenodo 75 vs article/workbook 175 و T06 channel.
 
 **Gate:** CLOSED FOR 175-ROW WORKBOOK STRUCTURE AND CHARGE NORMALIZATION; OPEN FOR SENSOR UNCERTAINTY AND PERFORMANCE-CALCULATION REPRODUCTION; NOT REFINERY/FOULING.
+
+
+## ممیزی منبع هفدهم — Zenodo 6405324 supercritical CO2 gas cooler — 2026-12-17
+
+- [x] SCO2-01 تأیید Zenodo record 6405324، CC BY 4.0 و مقاله peer-reviewed DOI 10.1016/j.ijheatmasstransfer.2021.121641.
+- [x] SCO2-02 تأیید raw workbook size 348,855 bytes و checksum/SHA-256 از acquisition manifest.
+- [x] SCO2-03 اصلاح parser برای جدا کردن header، units row و footnote cells؛ 302 data rows و 14 variables.
+- [x] SCO2-04 تأیید HX1=105، HX2=92، HX3=105؛ DHW=106، SH=35، DHW+SH=161؛ onepass=216، twopass=86.
+- [x] SCO2-05 صفر duplicate full rows.
+- [x] SCO2-06 تولید Sheet1.csv و derived-deltas.csv با source row provenance.
+- [x] SCO2-07 بازحساب CO2/water pressure drops و temperature differences از inlet/outlet؛ 302 rows و همه non-negative.
+- [x] SCO2-08 تهیه SOURCE-REVIEW و DATA-QUALITY-REPORT؛ CI 50018044750 SUCCESS.
+- [ ] SCO2-09 استخراج دقیق sensor accuracy و test uncertainty از مقاله.
+- [ ] SCO2-10 بازتولید heat-transfer coefficients/Nusselt correlations و pressure-drop correlations.
+- [ ] SCO2-11 ارزیابی domain-transfer از sCO2/BPHE به refinery exchangers.
+
+**Gate:** CLOSED FOR STRUCTURAL / GROUP / DERIVED-DELTA QA; OPEN FOR SENSOR UNCERTAINTY AND CORRELATION REPRODUCTION; NOT REFINERY/FOULING.
