@@ -972,3 +972,9 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - دو اصلاح provenance: DOI ردیف‌های E155X به 10.1021/acs.iecr.9b01202 اصلاح شد؛ ردیف‌های مقایسه E155AB به 10.1016/j.apenergy.2017.10.018 برگشت. پنج em-dash asphaltenes در نمونه‌های VGO عین منبع نگهداری شد.
 - QA-REPORT، source-evidence ledger 25 ردیفی، validator و workflow CI اختصاصی ایجاد شدند؛ رجیستر مرکزی به‌روزرسانی شد.
 - محدودیت حقوقی: مقاله Fuel 2018 با CC BY-NC-ND 4.0 منتشر شده؛ انتشار مشتقات/شکل‌های تغییر‌یافته بدون بررسی حقوقی مجاز فرض نمی‌شود.
+
+ 
+### نتیجه CI خانواده EORC
+- workflow run 50082269176 با conclusion=success پایان یافت.
+- تأیید شد: 25 ردیف شواهد؛ هفت نمونه رسوب؛ موازنه سه جزء حلالی برای هفت نمونه؛ مجموع 13 عنصر برای هفت نمونه در محدوده خطای گردکردن؛ DOIهای E155X و E155AB درست.
+- این PASS به معنای اعتبارسنجی Historian یا مدل fouling نیست.
