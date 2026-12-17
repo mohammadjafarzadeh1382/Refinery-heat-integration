@@ -12,7 +12,8 @@
     "Food and Beverage": 49
   },
   "process_product_group_count": 62,
-  "sector_summary_rows": 4,
+  "sector_summary_rows": 5,
+  "sector_summary_formula_cache_checks": "PASS",
   "checks": [
     "original file size and SHA-256",
     "XLSX ZIP package integrity",
