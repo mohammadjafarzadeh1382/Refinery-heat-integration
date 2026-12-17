@@ -31,3 +31,7 @@
 | refinery_context | datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx | Figure 4g | 20144 | 5000 | 15144 |
 | refinery_context | datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx | Figure 4j | 20144 | 5000 | 15144 |
 | refinery_context | datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx | Figure 4m | 20144 | 5000 | 15144 |
+
+## Automated validation
+
+The sheet inventory, sampling audit and omitted-cell lower bound passed the deterministic validator in canonical CI run [50075442783](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50075442783). The reported 201,579 omitted cells remain a lower bound for the 21 incomplete workbook sheets; this does not imply the remaining sources are complete.
