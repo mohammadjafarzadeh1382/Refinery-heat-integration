@@ -15,7 +15,7 @@ Raw files are stored under `raw/<Zenodo-record-id>/`. The authoritative acquisit
 | 2026 | [Heat Exchanger Design Framework for Particle-Contaminated Waste Heat](https://zenodo.org/records/18755474), DOI [10.5281/zenodo.18755474](https://doi.org/10.5281/zenodo.18755474) | Short- and long-term pressure-drop and temperature measurements, including shell-side/tube-side tests and sensitivity data | **High** — direct fouling / pressure-drop / heat-transfer evidence for fouling-model development | Experimental waste-heat test rig, not refinery historian data; paper status and exact operating conditions must be checked before combining |
 | 2024 | [Variable-capacity heat-pump refrigerant-charge experiments](https://zenodo.org/records/14258572), DOI [10.5281/zenodo.14258572](https://doi.org/10.5281/zenodo.14258572) | 175 workbook test rows (96 B0W35, 79 B0W45) matching the article's 175 test conditions; Zenodo description says 75; temperatures, gauge pressures, volumetric flow rates, compressor power and atmospheric pressure | **Medium-high** — thermodynamic consistency, flow/temperature response and model testing | Heat-pump system, not refinery service; source metadata identifies CC BY-NC 4.0, so retain attribution and non-commercial restrictions |
 | 2022 | [Supercritical CO2 tri-partite gas-cooler experiments](https://zenodo.org/records/6405324), DOI [10.5281/zenodo.6405324](https://doi.org/10.5281/zenodo.6405324) | Experimental data for three brazed-plate heat exchangers across DHW, space-heating and combined modes; inlet pressure, temperature and mass-flow effects | **High for exchanger calculations** — thermal duty, pressure/temperature and flow-response checks | CO2/water heat-pump application, not refinery fluids; license must be read from record metadata and cited |
-| 2024 | [Global oil-refinery plant-level decarbonization pathways](https://zenodo.org/records/14059681), DOI [10.5281/zenodo.14059681](https://doi.org/10.5281/zenodo.14059681) | Supporting spreadsheets, including process-unit-based carbon emissions and plant-level mitigation pathways | **Medium for refinery context** — benchmarking and energy/emissions context | Not stream-by-stream exchanger data; record page currently does not display a clear license, so do not redistribute beyond permitted research use |
+| 2024 / 2026 | [Global oil-refinery plant-level decarbonization pathways](https://zenodo.org/records/18142145), current v11 DOI [10.5281/zenodo.18142145](https://doi.org/10.5281/zenodo.18142145); historical v3 [10.5281/zenodo.14059681](https://doi.org/10.5281/zenodo.14059681); shared concept DOI [10.5281/zenodo.11200978](https://doi.org/10.5281/zenodo.11200978) | Seven XLSX workbooks and two uncertainty CSVs; 1,062 refinery process-unit emissions records; associated model archive [18142127](https://zenodo.org/records/18142127) | **Medium for refinery context** — plant/process-unit emissions, decarbonization pathways, mitigation-cost and uncertainty analysis | Not stream-level HEN data; preserve v3 and v11 separately. CC BY 4.0 is recorded in the acquisition manifest; retain attribution and verify record-level terms before redistribution |
 | 2026 (base year 2023) | [IndustryForge plant-level energy demand, production and CO₂ emissions for European industry](https://zenodo.org/records/23158813), DOI [10.5281/zenodo.23158813](https://doi.org/10.5281/zenodo.23158813) | Plant/facility master and energy-carrier Parquet data, sector roll-ups, source inventory, data dictionary and QA metadata | **Medium for refinery context** — plant-level energy/emissions and production context; refinery subset requires sector and accounting-basis audit | Not exchanger-stream or historian data; README and data dictionary refer to different version directories/plant counts and require version-consistency review |
 | 2025 | [DLR CoBra high-temperature heat-pump demonstrator](https://zenodo.org/records/15862451), DOI [10.82481/cobra.2025](https://doi.org/10.82481/cobra.2025) | 1-Hz sensor/actuator readings across 23 test days: temperatures, pressures, speeds, mass flows, valve positions and operating protocols | **Medium** — dynamic thermal-system and time-series validation methods | Not a refinery and not an exchanger-only dataset; selected representative test days only; apply the author's 2026 correction for sink mass-flow sensor BFB003 |
 
@@ -50,7 +50,7 @@ Collection-level audit is now complete. The manifest contains 26 files across si
 
 Five records carry CC BY 4.0; record 14258572 carries CC BY-NC 4.0 and must remain non-commercial. Record 23158813 (IndustryForge) is included in the manifest and source summary; its README and data dictionary refer to different build directory names and facility counts, so its version-specific contents require review before extracting refinery-sector figures.
 
-See [COLLECTION-QA-REPORT.md](COLLECTION-QA-REPORT.md). Individual scientific audits remain open.
+See [COLLECTION-QA-REPORT.md](COLLECTION-QA-REPORT.md). Individual scientific reviews are complete for the 18755474, 14258572, 6405324 and refinery decarbonization v3/v11 source family. Remaining source-level review includes the DLR CoBra 15862451 and IndustryForge 23158813 datasets.
 
 
 ## Individual source review
@@ -107,3 +107,17 @@ This is a supercritical-CO2 brazed-plate heat-exchanger benchmark (DHW, SH and c
 - [Derived pressure/temperature deltas](validation/6405324/derived-deltas.csv)
 
 The 302 steady-state points are grouped by HX1/HX2/HX3 and DHW/SH/DHW+SH mode. This is a supercritical-CO2 thermal-hydraulic benchmark, not refinery or fouling data.
+
+
+### Zenodo 18142145 / 14059681 / 18142127 — refinery decarbonization v3/v11 and model archive
+
+- [Source and scientific-scope review](validation/18142145/SOURCE-REVIEW.md)
+- [Data-quality and scientific-suitability report](validation/18142145/DATA-QA-REPORT.md)
+- [Workbook profile and v3/v11 cell-level comparison](validation/18142145/WORKBOOK-PROFILE.md)
+- [Machine-readable workbook profile](validation/18142145/workbook-profile.json)
+- [v3/v11 file comparison](validation/18142145/RELATED-DEPOSIT-COMPARISON.csv)
+- [Model-code static review](validation/18142127/MODEL-CODE-REVIEW.md)
+- [Model archive inventory](validation/18142127/archive-inventory.csv)
+- [Static code audit](validation/18142127/STATIC-CODE-AUDIT.md)
+
+The 1,062 refinery IDs crosswalk exactly between the process-unit emissions workbook and Figure 4a. Configuration labels use different levels of detail and are crosswalked by refinery ID; the source typo “Mediumn” is retained and flagged. This source is not an exchanger-stream dataset. The model code has not been executed; Windows absolute paths, unresolved file references, unpinned dependencies and missing RNG seeds must be addressed before numerical reproduction.
