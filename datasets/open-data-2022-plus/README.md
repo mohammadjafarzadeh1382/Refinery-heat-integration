@@ -72,3 +72,16 @@ See [COLLECTION-QA-REPORT.md](COLLECTION-QA-REPORT.md). Individual scientific au
 - [Unmapped temperature cells](validation/18755474/unmapped-temperature-cells.csv)
 
 The raw workbooks remain unchanged. The normalized exports preserve source file, sheet, Excel row, timestamp, channel, value and QA flag. Physical interpretation and refinery transfer validation remain open.
+
+
+### Zenodo 14258572 — variable-capacity heat-pump benchmark
+
+- [Source and scientific-scope review](validation/14258572/SOURCE-REVIEW.md)
+- [Data-quality report](validation/14258572/DATA-QUALITY-REPORT.md)
+- [Workbook profile](validation/14258572/WORKBOOK-PROFILE.md)
+- [Machine validation summary](validation/14258572/validation-summary.json)
+- [Normalized 175-row test matrix](validation/14258572/normalized-test-matrix.csv)
+- [B0W35 source-sheet export](validation/14258572/B0W35.csv)
+- [B0W45 source-sheet export](validation/14258572/B0W45.csv)
+
+The workbook and article both contain 175 test conditions (96 B0W35 and 79 B0W45), while the Zenodo description says 75 experiments. This metadata discrepancy remains flagged. License is CC BY-NC 4.0; non-commercial use only. This is a heat-pump benchmark, not refinery or fouling data.
