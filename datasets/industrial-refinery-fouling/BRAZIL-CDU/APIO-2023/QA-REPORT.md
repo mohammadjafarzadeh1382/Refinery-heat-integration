@@ -18,3 +18,9 @@ The accessible source record does not disclose plant name, exchanger count, tags
 **NOT ACCEPTED AS — raw Historian, reproducible HEN dataset, or independent time-series validation.**
 
 For any future data acquisition, preserve measured inputs, missingness masks, Kalman estimates and smoothed outputs separately. Request model equations, constraints, covariance matrices, initialization and all preprocessing details.
+
+## Cross-publication separation check (2026-12-17)
+
+The Apio et al. (2023) case remains separate from Soares et al. (2025). No shared refinery identity, exchanger tags, historian export or row-level overlap is established by the public sources reviewed. Do not infer Apio's undisclosed plant boundary or record count from the Soares 25-exchanger / 57,225-record article.
+
+Comparative audit: `literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
