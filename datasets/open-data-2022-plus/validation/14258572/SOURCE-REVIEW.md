@@ -35,7 +35,7 @@ The Zenodo description directs users to Figure 1 of the article for sensor numbe
 
 ## 3. Source coverage discrepancy
 
-The Zenodo record describes 75 experiments, while the article's experimental-procedure section reports 175 different testing conditions. These figures may refer to different definitions or coverage, but the difference must not be silently reconciled. The workbook row count and sheet structure are being profiled; after that, compare the actual records with the article's test matrix and identify any omitted conditions.
+The Zenodo record describes 75 experiments, while the article's experimental-procedure section reports 175 different testing conditions. These figures may refer to different definitions or coverage, but the difference must not be silently reconciled. The workbook row count and sheet structure have been profiled; the 175 rows match the article's 175 test conditions. The 75-versus-175 difference in the Zenodo description remains open as a metadata discrepancy.
 
 ## 4. License restriction
 
@@ -66,4 +66,13 @@ The paper states that the experiments were conducted at steady state. Any derive
 - Workbook profile: `validation/14258572/workbook-profile.json`
 - Human profile: `validation/14258572/WORKBOOK-PROFILE.md`
 
-**Interim disposition:** ACCEPTED AS A PEER-REVIEWED VARIABLE-CAPACITY HEAT-PUMP BENCHMARK FOR NON-COMMERCIAL THERMAL-MODEL TESTING; NOT REFINERY OR FOULING DATA. RECONCILE THE 75-EXPERIMENT ZENODO DESCRIPTION WITH THE ARTICLE'S 175 TEST CONDITIONS AFTER WORKBOOK PROFILING.
+**Disposition after workbook profiling:** ACCEPTED AS A PEER-REVIEWED VARIABLE-CAPACITY HEAT-PUMP BENCHMARK FOR NON-COMMERCIAL THERMAL-MODEL TESTING; 175 WORKBOOK ROWS MATCH THE ARTICLE'S 175 TEST CONDITIONS; ZENODO DESCRIPTION SAYS 75 AND REQUIRES AUTHOR CLARIFICATION; NOT REFINERY OR FOULING DATA.
+
+
+## 7. Workbook profiling result
+
+- Two sheets: B0W35 (96 test rows) and B0W45 (79 test rows); total 175.
+- Eight charge levels per sheet, from 1.149 to 1.504 kg.
+- T06 [°C] is marked “-” for all 175 rows; other named measured columns are numeric.
+- Raw per-sheet CSV exports and a normalized combined test matrix are available. The normalized matrix forward-fills grouped charge values within each sheet only and retains raw charge cells.
+- See `DATA-QUALITY-REPORT.md` and `normalized-test-matrix.csv`.
