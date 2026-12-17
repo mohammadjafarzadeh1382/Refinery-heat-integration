@@ -143,3 +143,35 @@ No author contact has been sent by this audit. No raw plant data are claimed to 
 ## 9. Audit conclusion
 
 **2021 and 2023 are one confirmed three-year, 26-exchanger industrial dataset family, not two independent datasets.** The 2018 five-year CDU/HEN evidence is related but cannot yet be confidently merged or counted independently. The 2025 five-case study is model-based and should not be counted as five real plant datasets. The raw 26-exchanger historian files and reuse permission remain unacquired/unconfirmed.
+
+
+## 10. Addendum — 2011 network anchor and five-year 2018 asset cross-check (2026-12-17)
+
+A further source-level comparison materially sharpens the 2018 lineage assessment. Markowski and Trafczynski (2011), in the Warsaw University of Technology publication *Diagnozowanie wpływu osadów na strumień regenerowanego ciepła w sieci wymienników* (pp. 105–120), describes an industrial CDU network with 220 kg/s crude throughput, approximately 150 MW heat recovery, 26 shell-and-tube floating-head exchangers, and equipment tags including E-05, E-09 and E-25. Repository record: https://repo.pw.edu.pl/info/article/WUT291647/ ; full text: https://repo.pw.edu.pl/docstore/download/WUT291646/PDT2011_Markowski_Trafczynski.pdf.
+
+The 2018 full text identifies a Polish CDU case with the same 220 kg/s nominal throughput and straight-tube floating-head shell-and-tube exchangers, and names E25, E09 and E05 as the monitored equipment. It reports five years of operating records in two windows:
+- 2006-08-15 to 2009-05-07;
+- 2009-06-10 to 2011-10-04;
+with cleaning between the two periods.
+
+The exact same three exchanger tags in the 2011 network schematic and the 2018 monitored set, together with the distinctive 220 kg/s duty and floating-head configuration, provide **high-confidence evidence that the 2011 and 2018 sources refer to the same Polish CDU network family**. This changes the earlier conservative wording in Section 1C: the 2018 source is no longer merely a same-group / same-topic record with unconfirmed asset identity. Network-family linkage is strong. The exact raw-row overlap between the 2018 three-exchanger, two-window record and the 2021/2023 three-year, all-26-exchanger archive nevertheless remains unresolved because the later papers do not publish their exact calendar boundaries or tag-level crosswalk.
+
+Accordingly:
+- 2011 is an early physical-network and data-method description, not a separately established raw historian release.
+- 2018 provides five years of real operating evidence for E05/E09/E25 within the same high-confidence network family, in two windows separated by cleaning.
+- 2021 and 2023 are one shared three-year, 26-exchanger historian-data family.
+- The relationship between the 2018 two-window subset and the 2021/2023 three-year archive is **same network family; possible overlap or complementary period; exact row-level relation unresolved**. Do not count it as a different refinery, and do not claim identical observations.
+
+The 2022 Markowski et al. 26-exchanger cleaning-schedule paper reports 800 t/h crude feed (approximately 222.2 kg/s), Ural crude, estimated properties from ASTM D86, a modeled one-year period and explicit economic assumptions. It does not disclose a new raw historian export or confirm the same asset tags. Classify it as a model-based scheduling case with possible network-template relation, not as a newly acquired independent historian dataset.
+
+The 2025 de Cesaro et al. paper considers five modeled HEN configurations. Its supplementary-data statement describes S1 as programming logic and S2 as case-study variable values. These materials are useful for reproducing the optimization setup but do not constitute five new refinery historian datasets.
+
+### Revised determination
+
+The strongest defensible conclusion is one high-confidence Polish CDU physical-network family represented across the 2011/2018/2021/2023 sources; one confirmed shared three-year 26-exchanger measurement dataset family reused by the 2021 and 2023 papers; and a five-year E05/E09/E25 operational record in 2018 from the same network family whose row-level overlap with the later three-year archive is unknown. The 2022 and 2025 cleaning-schedule papers add model/optimization evidence, not independently confirmed raw industrial datasets.
+
+### Additional source-level references
+
+- Markowski & Trafczynski (2011), Warsaw University of Technology repository record and full text: https://repo.pw.edu.pl/info/article/WUT291647/ ; https://repo.pw.edu.pl/docstore/download/WUT291646/PDT2011_Markowski_Trafczynski.pdf
+- Trafczynski et al. (2018), full text and DOI: https://www.aidic.it/cet/18/70/321.pdf ; https://doi.org/10.3303/CET1870321
+- Markowski et al. (2022), full text: https://www.cetjournal.it/cet/22/94/207.pdf
