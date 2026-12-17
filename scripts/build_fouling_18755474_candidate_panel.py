@@ -81,6 +81,26 @@ def main():
             matched[pk] = t_day[0]
             used_t.add(t_day[0])
 
+    unmatched_sessions = []
+    for key, items in sorted(p_groups.items()):
+        if key not in matched:
+            cfg, day, period = key
+            unmatched_sessions.append({"side":"pressure_only","configuration":cfg,"session_date":day,
+                "session_period":period or "unspecified","source_file":items[0]["source_file"],
+                "sheet_name":items[0]["sheet_name"],"records":len(items),
+                "first_timestamp":min((r["timestamp"] for r in items if r["timestamp"]), default=""),
+                "last_timestamp":max((r["timestamp"] for r in items if r["timestamp"]), default=""),
+                "reason":"no unambiguous same-configuration temperature session"})
+    for key, items in sorted(t_groups.items()):
+        if key not in used_t:
+            cfg, day, period = key
+            unmatched_sessions.append({"side":"temperature_only","configuration":cfg,"session_date":day,
+                "session_period":period or "unspecified","source_file":items[0]["source_file"],
+                "sheet_name":items[0]["sheet_name"],"records":len(items),
+                "first_timestamp":min((r["timestamp"] for r in items if r["timestamp"]), default=""),
+                "last_timestamp":max((r["timestamp"] for r in items if r["timestamp"]), default=""),
+                "reason":"no unambiguous same-configuration pressure session"})
+
     panel = []
     unmatched = []
     summaries = []
@@ -193,6 +213,8 @@ def main():
     ]
     write_csv(OUT/"pressure-temperature-candidate-panel.csv", panel, panel_fields)
     write_csv(OUT/"session-join-summary.csv", summaries, list(summaries[0]) if summaries else [])
+    write_csv(OUT/"unmatched-session-inventory.csv", unmatched_sessions,
+        ["side","configuration","session_date","session_period","source_file","sheet_name","records","first_timestamp","last_timestamp","reason"])
     write_csv(OUT/"unmatched-pressure-temperature-pairs.csv", unmatched,
         ["configuration","session_date","session_period","pressure_source_row_1based","channel","reason"])
 
@@ -206,6 +228,8 @@ def main():
         "join_policy":"same configuration and normalized session; nearest timestamp only; no interpolation; no cross-session join",
         "tolerance_policy":"0.51 s for approximately 1 s temperature sampling; otherwise half the median temperature interval plus 0.1 s",
         "matched_session_count":len(summaries),
+        "pressure_only_session_count":sum(1 for r in unmatched_sessions if r["side"]=="pressure_only"),
+        "temperature_only_session_count":sum(1 for r in unmatched_sessions if r["side"]=="temperature_only"),
         "candidate_long_rows":len(panel),
         "unmatched_pressure_channel_pairs":len(unmatched),
         "measurement_quality_eligible_rows":sum(1 for r in panel if r["measurement_quality_eligible"]=="true"),
@@ -238,6 +262,7 @@ def main():
         "## Outputs",
         "- pressure-temperature-candidate-panel.csv: long-form nearest-time candidate pairs with raw source locators.",
         "- session-join-summary.csv: matched session coverage and time-offset diagnostics.",
+        "- unmatched-session-inventory.csv: pressure-only and temperature-only sessions excluded from joining.",
         "- unmatched-pressure-temperature-pairs.csv: pressure/channel pairs not matched within tolerance.",
         "- candidate-panel-manifest.json: machine-readable provenance, join policy and limitations."
     ].join("\n")+"\n";
