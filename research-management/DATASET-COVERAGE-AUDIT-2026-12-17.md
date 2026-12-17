@@ -115,3 +115,11 @@ The REF-X record was also cross-linked to the 2020 *Processes* article (DOI 10.3
 5. Maintain strict separation of measured, published-summary, figure-derived, calculated, model-generated and synthetic values.
 
 **Overall status:** repository inventory and evidence registry are now reconciled at 46 records. Published-source QA is largely complete; the main scientific bottleneck is still access to independent raw refinery Historian data.
+
+
+## 7. Automated repository checks
+
+- Master-register integrity CI: run 50086364038 — SUCCESS. It confirms 46 unique records, 54 registered folder paths, and zero missing paths.
+- Repository inventory CI: run 50086355871 — SUCCESS. It confirms 1,062 files, 210 directories, 511,536,369 tracked bytes, three exact duplicate groups, and exact representation of all 47 first-level dataset directories in the directory-coverage CSV.
+- Master-register repeat CI: run 50086355788 — SUCCESS.
+- The five directories not represented by master dataset records are intentional support structures, and are explicitly classified in the report above.
