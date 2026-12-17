@@ -92,3 +92,12 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - US case: three-year monitoring history and five cleaning events (A–E) transcribed. The source says some bypass actions were not recorded.
 - Published Rf, deposit thickness and thermal-conductivity profiles are derived from plant measurements; they are not raw Historian channels.
 - Dossier: `PREEM-US/QA-REPORT.md`; 25-row evidence ledger, validator and dedicated CI workflow committed.
+
+
+## REF-X / Imperial hot-end PHT (2019/2022 source family)
+
+- 2022 five-exchanger network: 1,240 daily-average plant flow/temperature observations; one-year optimization scenario compared Model B against Model A (1.4% simulated cost difference).
+- 2019 E04 single-shell study: 1,174 daily-average days, 445-day estimation and 729-day forward prediction; heat-balance residual reported within ±10%.
+- E04/E02AB/E05AB identifiers link both papers to the same hot-end network family; exact row/timestamp overlap between the 1,240- and 1,174-day windows remains unverified.
+- Same-site temporal prediction is not external refinery validation. Raw daily Historian exports are not public.
+- 24-row evidence ledger, QA report and dedicated CI: `REFX-HOTEND/`.
