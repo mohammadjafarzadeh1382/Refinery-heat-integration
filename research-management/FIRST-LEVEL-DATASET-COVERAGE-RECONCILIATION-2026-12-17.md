@@ -24,10 +24,10 @@ The first three directories were not newly created by this reconciliation; their
 
 ## Refreshed tree totals
 
-- Recursive Git tree files: 1219
-- Recursive Git tree directory entries: 223
+- Recursive Git tree files: 1228
+- Recursive Git tree directory entries: 224
 - First-level `datasets/` directories: 47
-- Coverage classes: HAS_REVIEW_OR_QA_ARTIFACT=27; NAVIGATION_ALIAS=1; NO_REVIEW_ARTIFACT=3; README_ONLY=16
+- Coverage classes: HAS_REVIEW_OR_QA_ARTIFACT=28; NAVIGATION_ALIAS=1; NO_REVIEW_ARTIFACT=2; README_ONLY=16
 
 The CSV was regenerated for every first-level directory from this snapshot. It also updates file counts, byte totals, data-like formats and matching review-artifact paths for existing folders. The review-artifact scan now includes nested QA/review artifacts that were added after the earlier inventory, including the expanded `industrial-refinery-fouling` and `open-data-2022-plus` dossiers.
 
@@ -35,6 +35,13 @@ The CSV was regenerated for every first-level directory from this snapshot. It a
 
 - `scripts/validate_dataset_directory_coverage.py` checks that the coverage CSV represents every first-level directory exactly once, verifies root README flags and review-artifact paths, and enforces the EU28 alias/canonical-folder rule.
 - `.github/workflows/validate-repository-inventory.yml` now runs this coverage check alongside the historical repository-inventory integrity check.
+
+## Follow-up audit: independent Historian validation package
+
+- Added a root QA report, deterministic validator and five companion header-only schemas for tag dictionary, event log, lab assay, property basis and file manifest.
+- Clarified that REF-X's 22-channel count is five flow plus seventeen temperature indicators, while Figure 15 shows only ten plotted inlet series.
+- The 1,240-day REF-X panel and 61,170-row Rijeka panel remain unavailable; no raw data or author permission was received.
+- Dedicated CI validates package structure only, not industrial model performance.
 
 ## Scientific boundary
 
