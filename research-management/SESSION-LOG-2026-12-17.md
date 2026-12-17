@@ -280,3 +280,10 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Extended Petrobras source-evidence ledger from 52 to 70 rows, updated validator/README/QA, and updated the master dataset register and CURRENT-STATUS.
 - Raw historian exports and confidential Soares CSV remain unavailable; no data request was sent; no raw records were fabricated; no independent cross-refinery validation is claimed.
 - CI was not claimed successful; inspect the actual Actions run/logs before any PASS statement.
+
+
+### GitHub Actions runner verification for this audit
+
+- Checked the actual push-triggered runs for Petrobras source evidence (run 50131641937), Brazil CDU evidence (run 50131688161) and master dataset register (run 50131705168).
+- All three runs concluded `failure`, but each job had `runner_id=0` and an empty `steps=[]` list. No Python validation step started; these are runner-assignment/infrastructure failures, not demonstrated validator assertion failures.
+- Job logs were not retrievable from the GitHub log endpoint. No CI PASS is claimed. The validator source was committed and re-read, but its execution remains pending a functioning Actions runner.
