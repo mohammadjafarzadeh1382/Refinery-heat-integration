@@ -18,7 +18,7 @@
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | بازبین انسانی مستقل هنوز منصوب نشده؛ بعضی وظایف حاکمیتی و مسئولیت‌ها باز هستند |
 | 1 | ممیزی منابع عمومی شناسایی‌شده | CLOSED_WITH_SCOPE_LIMITS | ممیزی منابع عمومی در دامنه فعلی بسته شد؛ موارد raw Historian و فایل‌های author-request-only به‌عنوان محدودیت بیرونی ثبت شده‌اند؛ جامعیت مطلق اینترنت ادعا نمی‌شود |
 | 2 | طراحی پژوهش و مرور شکاف ادبیات | IN_PROGRESS | منشور طراحی، سؤال‌ها/فرضیه‌ها، case-selection register و novelty map نسخه 1 در GitHub ثبت شده‌اند؛ PRISMA و جست‌وجوی چندپایگاهی هنوز تکمیل نشده |
-| 3 | مدل پایه | IN_PROGRESS — PTA v0.1.0 on feature branch; local tests/schema pass, GitHub Actions pending | پیاده‌سازی ثابت-CP و شش اجرای اولیه برای Shiraz/Zawia ثبت شده؛ benchmark خارجی مستقل و اجرای CI هنوز باز است |
+| 3 | مدل پایه | IN_PROGRESS — PTA v0.1.0 on feature branch; local tests/schema pass; PR #3 open; Actions runs fail before steps/logs | پیاده‌سازی ثابت-CP و شش اجرای اولیه برای Shiraz/Zawia ثبت شده؛ benchmark خارجی مستقل و اجرای CI هنوز باز است |
 | 4 | مدل Fouling | CONDITIONAL / INPUT_AUDIT_REQUIRED | REF-X تنها نامزد فعلی مدل‌سازی مشروط است؛ قبل از شبیه‌سازی باید کفایت متغیرهای ورودی تأیید شود |
 | 5 | Data Reconciliation و Uncertainty | DESIGN_IN_PROGRESS | پروتکل تفکیک variability، epistemic/source ambiguity و model-parameter uncertainty تعریف اولیه شده؛ پیاده‌سازی نشده |
 | 6 | Optimization | DEFERRED_PENDING_NOVELTY | از بازتولید صرف الگوریتم cleaning schedule اجتناب می‌شود؛ دامنه پس از novelty review تعیین می‌شود |
@@ -1461,5 +1461,5 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 ### وضعیت مرحله‌ای
 - PTA core + local tests: COMPLETED FOR v0.1.0 (local).
 - Source-hash-guarded case runner + six initial runs: COMPLETED locally.
-- GitHub publication: branch created; PR/merge and CI verification pending.
+- GitHub publication: branch created; draft PR #3 open and not merged; two Actions runs failed without step/log payload; CI infrastructure/runner cause unresolved.
 - External literature benchmark, third refinery case, independent review: PENDING.
