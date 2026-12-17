@@ -62,28 +62,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
@@ -183,6 +163,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 2203,
+            "missing_timestamp_row_count": 0,
             "first": "2024-10-29T14:56:22",
             "last": "2024-10-29T15:33:07",
             "duplicate_timestamp_count": 0,
@@ -210,7 +191,8 @@
               "numeric_count": 2203,
               "min": 173.0,
               "max": 227.0,
-              "mean": 196.5615070358602
+              "mean": 196.5615070358602,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -297,28 +279,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
@@ -417,9 +379,10 @@
           "duplicate_full_row_count": 0,
           "formula_cell_count": 0,
           "timestamp_stats": {
-            "count": 2415,
+            "count": 3390,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-04T10:36:02",
-            "last": "2024-11-04T11:16:16",
+            "last": "2024-11-04T11:32:31",
             "duplicate_timestamp_count": 0,
             "nonmonotonic_step_count": 0,
             "zero_step_count": 0,
@@ -453,7 +416,8 @@
               "numeric_count": 3390,
               "min": 2.0,
               "max": 196.0,
-              "mean": 151.78672566371682
+              "mean": 151.78672566371682,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -508,9 +472,10 @@
           "duplicate_full_row_count": 0,
           "formula_cell_count": 0,
           "timestamp_stats": {
-            "count": 2415,
+            "count": 3635,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-04T14:50:16",
-            "last": "2024-11-04T15:30:30",
+            "last": "2024-11-04T15:50:50",
             "duplicate_timestamp_count": 0,
             "nonmonotonic_step_count": 0,
             "zero_step_count": 0,
@@ -544,7 +509,8 @@
               "numeric_count": 3635,
               "min": -2.0,
               "max": 308.0,
-              "mean": 266.5215955983494
+              "mean": 266.5215955983494,
+              "negative_pressure_reading_count": 68
             }
           ],
           "metadata_fields": [],
@@ -599,9 +565,10 @@
           "duplicate_full_row_count": 0,
           "formula_cell_count": 0,
           "timestamp_stats": {
-            "count": 2415,
+            "count": 2882,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-05T10:33:38",
-            "last": "2024-11-05T11:13:52",
+            "last": "2024-11-05T11:21:39",
             "duplicate_timestamp_count": 0,
             "nonmonotonic_step_count": 0,
             "zero_step_count": 0,
@@ -635,7 +602,8 @@
               "numeric_count": 2882,
               "min": 376.0,
               "max": 506.0,
-              "mean": 428.617973629424
+              "mean": 428.617973629424,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -690,9 +658,10 @@
           "duplicate_full_row_count": 0,
           "formula_cell_count": 0,
           "timestamp_stats": {
-            "count": 2415,
+            "count": 3321,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-05T15:56:47",
-            "last": "2024-11-05T16:37:01",
+            "last": "2024-11-05T16:52:07",
             "duplicate_timestamp_count": 0,
             "nonmonotonic_step_count": 0,
             "zero_step_count": 0,
@@ -726,7 +695,8 @@
               "numeric_count": 3321,
               "min": -14.0,
               "max": 500.0,
-              "mean": 452.4853959650708
+              "mean": 452.4853959650708,
+              "negative_pressure_reading_count": 2
             }
           ],
           "metadata_fields": [],
@@ -781,9 +751,10 @@
           "duplicate_full_row_count": 0,
           "formula_cell_count": 0,
           "timestamp_stats": {
-            "count": 2415,
+            "count": 3129,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-06T10:30:13",
-            "last": "2024-11-06T11:10:27",
+            "last": "2024-11-06T11:22:21",
             "duplicate_timestamp_count": 0,
             "nonmonotonic_step_count": 0,
             "zero_step_count": 0,
@@ -813,7 +784,8 @@
               "numeric_count": 3129,
               "min": 477.0,
               "max": 653.0,
-              "mean": 584.010866091403
+              "mean": 584.010866091403,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -900,28 +872,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
@@ -1031,6 +983,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 3765,
+            "missing_timestamp_row_count": 4,
             "first": "2024-11-04T10:32:13",
             "last": "2024-11-04T11:34:59",
             "duplicate_timestamp_count": 0,
@@ -1053,7 +1006,8 @@
               "numeric_count": 3766,
               "min": 6.376717567443848,
               "max": 134.61083984375,
-              "mean": 129.94071872552152
+              "mean": 129.94071872552152,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 7:  DC I",
@@ -1062,7 +1016,8 @@
               "numeric_count": 3766,
               "min": 6.376717567443848,
               "max": 131.12164306640625,
-              "mean": 125.75365369901085
+              "mean": 125.75365369901085,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -1071,7 +1026,8 @@
               "numeric_count": 3768,
               "min": 6.499178886413574,
               "max": 134.87530517578125,
-              "mean": 128.55279159710412
+              "mean": 128.55279159710412,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -1080,7 +1036,13 @@
               "numeric_count": 3766,
               "min": 6.254254341125488,
               "max": 32281.5859375,
-              "mean": 134.02628045884853
+              "mean": 134.02628045884853,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": [
+                {
+                  "source_row_1based": 1660,
+                  "value": 32281.5859375
+                }
+              ]
             },
             {
               "column": "Kanal 10:  DC I",
@@ -1089,7 +1051,8 @@
               "numeric_count": 3765,
               "min": 6.744085311889648,
               "max": 114.29310607910156,
-              "mean": 106.61563145965548
+              "mean": 106.61563145965548,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -1098,7 +1061,8 @@
               "numeric_count": 3768,
               "min": 6.131786346435547,
               "max": 123.00773620605469,
-              "mean": 115.26006554472141
+              "mean": 115.26006554472141,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 12:  DC I",
@@ -1107,7 +1071,8 @@
               "numeric_count": 3766,
               "min": 6.131786346435547,
               "max": 60.83222198486328,
-              "mean": 57.07958411106836
+              "mean": 57.07958411106836,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -1446,6 +1411,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 4200,
+            "missing_timestamp_row_count": 3,
             "first": "2024-11-04T14:40:00",
             "last": "2024-11-04T15:50:00",
             "duplicate_timestamp_count": 0,
@@ -1468,7 +1434,8 @@
               "numeric_count": 4199,
               "min": 125.15696716308594,
               "max": 135.263916015625,
-              "mean": 131.89732321957004
+              "mean": 131.89732321957004,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 7:  DC I",
@@ -1477,7 +1444,8 @@
               "numeric_count": 4199,
               "min": 124.07406616210938,
               "max": 133.43194580078125,
-              "mean": 129.6497892528297
+              "mean": 129.6497892528297,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -1486,7 +1454,13 @@
               "numeric_count": 4201,
               "min": 125.51225280761719,
               "max": 510.35833740240196,
-              "mean": 132.36419295266512
+              "mean": 132.36419295266512,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": [
+                {
+                  "source_row_1based": 4125,
+                  "value": 510.35833740240196
+                }
+              ]
             },
             {
               "column": "Kanal 9:  DC I",
@@ -1495,7 +1469,8 @@
               "numeric_count": 4199,
               "min": 124.43545532226562,
               "max": 132.74166870117188,
-              "mean": 129.9358540276284
+              "mean": 129.9358540276284,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -1504,7 +1479,8 @@
               "numeric_count": 4200,
               "min": 106.27388000488281,
               "max": 123.40048217773438,
-              "mean": 115.97652755737313
+              "mean": 115.97652755737313,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -1513,7 +1489,8 @@
               "numeric_count": 4201,
               "min": 117.89878845214844,
               "max": 128.74795532226562,
-              "mean": 124.08406901932761
+              "mean": 124.08406901932761,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 12:  DC I",
@@ -1522,7 +1499,8 @@
               "numeric_count": 4200,
               "min": 57.315582275390625,
               "max": 63.78467559814453,
-              "mean": 62.34399934859503
+              "mean": 62.34399934859503,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "column_9",
@@ -2261,6 +2239,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 422,
+            "missing_timestamp_row_count": 1,
             "first": "2024-11-05T15:45:00",
             "last": "2024-11-05T16:55:10",
             "duplicate_timestamp_count": 0,
@@ -2283,7 +2262,8 @@
               "numeric_count": 422,
               "min": 126.21044921875,
               "max": 136.23605346679688,
-              "mean": 132.2132846778038
+              "mean": 132.2132846778038,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 7:  DC I",
@@ -2292,7 +2272,8 @@
               "numeric_count": 422,
               "min": 127.28904724121094,
               "max": 135.1568603515625,
-              "mean": 131.39713453681549
+              "mean": 131.39713453681549,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -2301,7 +2282,8 @@
               "numeric_count": 422,
               "min": 34.289459228515625,
               "max": 35.10565185546875,
-              "mean": 34.66106548580513
+              "mean": 34.66106548580513,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -2310,7 +2292,8 @@
               "numeric_count": 422,
               "min": 126.92948913574219,
               "max": 135.99514770507812,
-              "mean": 132.4983557027663
+              "mean": 132.4983557027663,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -2319,7 +2302,8 @@
               "numeric_count": 422,
               "min": 103.13058471679688,
               "max": 119.08015441894531,
-              "mean": 109.24570714579939
+              "mean": 109.24570714579939,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -2328,7 +2312,8 @@
               "numeric_count": 422,
               "min": 81.22756958007812,
               "max": 86.17970275878906,
-              "mean": 84.21223522023567
+              "mean": 84.21223522023567,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 12:  DC I",
@@ -2337,7 +2322,8 @@
               "numeric_count": 422,
               "min": 57.407318115234375,
               "max": 61.174217224121094,
-              "mean": 59.823323977502035
+              "mean": 59.823323977502035,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -2428,6 +2414,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 361,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-06T10:20:00",
             "last": "2024-11-06T11:20:00",
             "duplicate_timestamp_count": 0,
@@ -2450,7 +2437,8 @@
               "numeric_count": 361,
               "min": 126.10787963867188,
               "max": 130.61056518554688,
-              "mean": 128.65161766834206
+              "mean": 128.65161766834206,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 7:  DC I",
@@ -2459,7 +2447,8 @@
               "numeric_count": 361,
               "min": 126.06480407714844,
               "max": 130.01089477539062,
-              "mean": 128.10543814788565
+              "mean": 128.10543814788565,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -2468,7 +2457,8 @@
               "numeric_count": 361,
               "min": 38.99183654785156,
               "max": 40.008445739746094,
-              "mean": 39.589615227443026
+              "mean": 39.589615227443026,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -2477,7 +2467,8 @@
               "numeric_count": 361,
               "min": 126.23164367675781,
               "max": 130.97296142578125,
-              "mean": 128.5430739553351
+              "mean": 128.5430739553351,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -2486,7 +2477,8 @@
               "numeric_count": 361,
               "min": 96.76119995117188,
               "max": 106.22615051269531,
-              "mean": 101.4728514864174
+              "mean": 101.4728514864174,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -2495,7 +2487,8 @@
               "numeric_count": 361,
               "min": 44.86358642578125,
               "max": 46.49799346923828,
-              "mean": 45.72427302648486
+              "mean": 45.72427302648486,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 12:  DC I",
@@ -2504,7 +2497,8 @@
               "numeric_count": 361,
               "min": 53.035858154296875,
               "max": 54.65081024169922,
-              "mean": 53.88882213814437
+              "mean": 53.88882213814437,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -2595,6 +2589,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 361,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-06T16:20:00",
             "last": "2024-11-06T17:20:00",
             "duplicate_timestamp_count": 0,
@@ -2617,7 +2612,8 @@
               "numeric_count": 361,
               "min": 128.60311889648438,
               "max": 134.6019287109375,
-              "mean": 131.1382699897745
+              "mean": 131.1382699897745,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 7:  DC I",
@@ -2626,7 +2622,8 @@
               "numeric_count": 361,
               "min": 127.52369689941406,
               "max": 132.3177490234375,
-              "mean": 129.78880119852082
+              "mean": 129.78880119852082,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -2635,7 +2632,8 @@
               "numeric_count": 361,
               "min": 36.402015686035156,
               "max": 38.07392883300781,
-              "mean": 37.211631077478465
+              "mean": 37.211631077478465,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -2644,7 +2642,8 @@
               "numeric_count": 361,
               "min": 126.15863037109375,
               "max": 133.7596435546875,
-              "mean": 129.73340536947066
+              "mean": 129.73340536947066,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -2653,7 +2652,8 @@
               "numeric_count": 361,
               "min": 84.47721862792969,
               "max": 90.045166015625,
-              "mean": 87.09565143109688
+              "mean": 87.09565143109688,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -2662,7 +2662,8 @@
               "numeric_count": 361,
               "min": 43.774192810058594,
               "max": 45.25019073486328,
-              "mean": 44.60265147454851
+              "mean": 44.60265147454851,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 12:  DC I",
@@ -2671,7 +2672,8 @@
               "numeric_count": 361,
               "min": 55.058876037597656,
               "max": 56.80863952636719,
-              "mean": 55.96448548546788
+              "mean": 55.96448548546788,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -2762,6 +2764,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 277,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-07T10:00:00",
             "last": "2024-11-07T10:46:00",
             "duplicate_timestamp_count": 0,
@@ -2784,7 +2787,8 @@
               "numeric_count": 277,
               "min": 106.88569641113281,
               "max": 132.93365478515625,
-              "mean": 129.3719042285685
+              "mean": 129.3719042285685,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 7:  DC I",
@@ -2793,7 +2797,8 @@
               "numeric_count": 277,
               "min": 107.12266540527344,
               "max": 128.850830078125,
-              "mean": 125.74209308279981
+              "mean": 125.74209308279981,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -2802,7 +2807,8 @@
               "numeric_count": 277,
               "min": 42.04102325439453,
               "max": 43.21087646484375,
-              "mean": 42.736035811771984
+              "mean": 42.736035811771984,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -2811,7 +2817,8 @@
               "numeric_count": 277,
               "min": 101.56324768066406,
               "max": 131.34033203125,
-              "mean": 128.19086734482528
+              "mean": 128.19086734482528,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -2820,7 +2827,8 @@
               "numeric_count": 277,
               "min": 60.67333221435547,
               "max": 106.94650268554688,
-              "mean": 102.2748171534349
+              "mean": 102.2748171534349,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -2829,7 +2837,8 @@
               "numeric_count": 277,
               "min": 76.57235717773438,
               "max": 78.10954284667969,
-              "mean": 77.57160641226098
+              "mean": 77.57160641226098,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 12:  DC I",
@@ -2838,7 +2847,8 @@
               "numeric_count": 277,
               "min": 31.409656524658203,
               "max": 55.02949523925781,
-              "mean": 53.32487648919171
+              "mean": 53.32487648919171,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -2950,28 +2960,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
@@ -3071,6 +3061,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 3003,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-15T10:15:23",
             "last": "2024-11-15T11:05:25",
             "duplicate_timestamp_count": 0,
@@ -3098,7 +3089,8 @@
               "numeric_count": 3003,
               "min": 130.0,
               "max": 179.0,
-              "mean": 161.999333999334
+              "mean": 161.999333999334,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3154,6 +3146,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 3954,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-15T15:09:10",
             "last": "2024-11-15T16:15:03",
             "duplicate_timestamp_count": 0,
@@ -3181,7 +3174,8 @@
               "numeric_count": 3954,
               "min": 158.0,
               "max": 201.0,
-              "mean": 177.46611026808296
+              "mean": 177.46611026808296,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3237,6 +3231,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 4435,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-16T14:48:12",
             "last": "2024-11-16T16:02:06",
             "duplicate_timestamp_count": 0,
@@ -3264,7 +3259,8 @@
               "numeric_count": 4435,
               "min": 281.0,
               "max": 350.0,
-              "mean": 314.95625704622324
+              "mean": 314.95625704622324,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3320,6 +3316,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 3622,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-17T16:05:40",
             "last": "2024-11-17T17:06:01",
             "duplicate_timestamp_count": 0,
@@ -3347,7 +3344,8 @@
               "numeric_count": 3622,
               "min": 376.0,
               "max": 483.0,
-              "mean": 441.0118718939812
+              "mean": 441.0118718939812,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3403,6 +3401,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 3716,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-18T09:58:30",
             "last": "2024-11-18T11:00:25",
             "duplicate_timestamp_count": 0,
@@ -3430,7 +3429,8 @@
               "numeric_count": 3716,
               "min": 415.0,
               "max": 507.0,
-              "mean": 462.58934337997846
+              "mean": 462.58934337997846,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3486,6 +3486,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 3495,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-18T15:07:36",
             "last": "2024-11-18T16:05:50",
             "duplicate_timestamp_count": 0,
@@ -3513,7 +3514,8 @@
               "numeric_count": 3495,
               "min": 420.0,
               "max": 492.0,
-              "mean": 456.50157367668095
+              "mean": 456.50157367668095,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3569,6 +3571,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 2988,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-19T10:30:31",
             "last": "2024-11-19T11:20:18",
             "duplicate_timestamp_count": 0,
@@ -3596,7 +3599,8 @@
               "numeric_count": 2988,
               "min": 520.0,
               "max": 611.0,
-              "mean": 555.6141231593039
+              "mean": 555.6141231593039,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3683,28 +3687,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
@@ -3804,6 +3788,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 7127,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-13T14:02:35",
             "last": "2024-11-13T16:01:21",
             "duplicate_timestamp_count": 0,
@@ -3831,7 +3816,8 @@
               "numeric_count": 7127,
               "min": 19.0,
               "max": 83.0,
-              "mean": 65.64697628735793
+              "mean": 65.64697628735793,
+              "negative_pressure_reading_count": 0
             }
           ],
           "metadata_fields": [],
@@ -3918,28 +3904,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
@@ -4051,6 +4017,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 321,
+            "missing_timestamp_row_count": 1,
             "first": "2024-11-15T10:11:40",
             "last": "2024-11-15T11:05:00",
             "duplicate_timestamp_count": 0,
@@ -4073,7 +4040,8 @@
               "numeric_count": 321,
               "min": 79.63462829589844,
               "max": 87.86846923828125,
-              "mean": 84.22178977895005
+              "mean": 84.22178977895005,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -4082,7 +4050,8 @@
               "numeric_count": 321,
               "min": 77.87353515625,
               "max": 80.53556823730469,
-              "mean": 79.13531812626253
+              "mean": 79.13531812626253,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -4091,7 +4060,8 @@
               "numeric_count": 321,
               "min": 81.6910400390625,
               "max": 86.09498596191406,
-              "mean": 83.7811101515345
+              "mean": 83.7811101515345,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -4100,7 +4070,8 @@
               "numeric_count": 321,
               "min": 74.00025939941406,
               "max": 80.67875671386719,
-              "mean": 77.53094149675697
+              "mean": 77.53094149675697,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -4109,7 +4080,8 @@
               "numeric_count": 321,
               "min": 51.95942687988281,
               "max": 55.193809509277344,
-              "mean": 53.633803964775296
+              "mean": 53.633803964775296,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -4118,7 +4090,8 @@
               "numeric_count": 321,
               "min": 54.729339599609375,
               "max": 59.293235778808594,
-              "mean": 57.44479681472541
+              "mean": 57.44479681472541,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -4127,7 +4100,8 @@
               "numeric_count": 322,
               "min": 58.947181701660156,
               "max": 68.44937133789062,
-              "mean": 64.53015738540554
+              "mean": 64.53015738540554,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -4136,7 +4110,8 @@
               "numeric_count": 321,
               "min": 65.43736267089844,
               "max": 72.56028747558594,
-              "mean": 68.24954865357586
+              "mean": 68.24954865357586,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -4234,6 +4209,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 361,
+            "missing_timestamp_row_count": 1,
             "first": "2024-11-15T15:05:00",
             "last": "2024-11-15T16:05:00",
             "duplicate_timestamp_count": 0,
@@ -4256,7 +4232,8 @@
               "numeric_count": 361,
               "min": 81.18472290039062,
               "max": 89.22227478027344,
-              "mean": 84.52257362429125
+              "mean": 84.52257362429125,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -4265,7 +4242,8 @@
               "numeric_count": 361,
               "min": 81.72618103027344,
               "max": 87.73062133789062,
-              "mean": 85.46166725898384
+              "mean": 85.46166725898384,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -4274,7 +4252,8 @@
               "numeric_count": 361,
               "min": 87.29058837890625,
               "max": 92.59201049804688,
-              "mean": 89.25850603521036
+              "mean": 89.25850603521036,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -4283,7 +4262,8 @@
               "numeric_count": 361,
               "min": 77.66622924804688,
               "max": 87.56547546386719,
-              "mean": 81.52393026167006
+              "mean": 81.52393026167006,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -4292,7 +4272,8 @@
               "numeric_count": 362,
               "min": 51.436546325683594,
               "max": 55.95497131347656,
-              "mean": 52.85771967429483
+              "mean": 52.85771967429483,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -4301,7 +4282,8 @@
               "numeric_count": 361,
               "min": 53.62275695800781,
               "max": 58.79375457763672,
-              "mean": 56.903750517361715
+              "mean": 56.903750517361715,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -4310,7 +4292,8 @@
               "numeric_count": 361,
               "min": 60.95026397705078,
               "max": 66.18135070800781,
-              "mean": 64.61882492445842
+              "mean": 64.61882492445842,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -4319,7 +4302,8 @@
               "numeric_count": 361,
               "min": 64.28536987304688,
               "max": 68.82435607910156,
-              "mean": 66.37022877532029
+              "mean": 66.37022877532029,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -4417,6 +4401,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 341,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-16T14:58:20",
             "last": "2024-11-16T15:55:00",
             "duplicate_timestamp_count": 0,
@@ -4439,7 +4424,8 @@
               "numeric_count": 341,
               "min": 59.70172119140625,
               "max": 74.04641723632812,
-              "mean": 65.25833096322425
+              "mean": 65.25833096322425,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -4448,7 +4434,8 @@
               "numeric_count": 341,
               "min": 70.86833190917969,
               "max": 78.94729614257812,
-              "mean": 74.65677819573635
+              "mean": 74.65677819573635,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -4457,7 +4444,8 @@
               "numeric_count": 341,
               "min": 80.33363342285156,
               "max": 89.1156005859375,
-              "mean": 84.65406709822042
+              "mean": 84.65406709822042,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -4466,7 +4454,8 @@
               "numeric_count": 341,
               "min": 58.3878173828125,
               "max": 65.34034729003906,
-              "mean": 60.99828403506461
+              "mean": 60.99828403506461,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -4475,7 +4464,8 @@
               "numeric_count": 341,
               "min": 47.92973327636719,
               "max": 49.614418029785156,
-              "mean": 48.753885353066
+              "mean": 48.753885353066,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -4484,7 +4474,8 @@
               "numeric_count": 341,
               "min": 48.870758056640625,
               "max": 50.66936492919922,
-              "mean": 49.63958619416984
+              "mean": 49.63958619416984,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -4493,7 +4484,8 @@
               "numeric_count": 341,
               "min": 71.53767395019531,
               "max": 80.25144958496094,
-              "mean": 76.00807641887944
+              "mean": 76.00807641887944,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -4502,7 +4494,8 @@
               "numeric_count": 341,
               "min": 57.322776794433594,
               "max": 60.65563201904297,
-              "mean": 58.75519100871603
+              "mean": 58.75519100871603,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -4600,6 +4593,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 358,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-17T15:55:00",
             "last": "2024-11-17T16:54:30",
             "duplicate_timestamp_count": 0,
@@ -4622,7 +4616,8 @@
               "numeric_count": 358,
               "min": 69.93879699707031,
               "max": 76.62080383300781,
-              "mean": 73.39805044675006
+              "mean": 73.39805044675006,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -4631,7 +4626,8 @@
               "numeric_count": 358,
               "min": 77.48255920410156,
               "max": 81.07241821289062,
-              "mean": 79.05533540182273
+              "mean": 79.05533540182273,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -4640,7 +4636,8 @@
               "numeric_count": 358,
               "min": 87.09320068359375,
               "max": 92.34129333496094,
-              "mean": 89.46996750645131
+              "mean": 89.46996750645131,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -4649,7 +4646,8 @@
               "numeric_count": 358,
               "min": 69.732666015625,
               "max": 77.1561279296875,
-              "mean": 73.1079381591115
+              "mean": 73.1079381591115,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -4658,7 +4656,8 @@
               "numeric_count": 358,
               "min": 42.530120849609375,
               "max": 44.98278045654297,
-              "mean": 43.98342550267054
+              "mean": 43.98342550267054,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -4667,7 +4666,8 @@
               "numeric_count": 358,
               "min": 42.76063537597656,
               "max": 44.386863708496094,
-              "mean": 43.62773439204893
+              "mean": 43.62773439204893,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -4676,7 +4676,8 @@
               "numeric_count": 358,
               "min": 57.78358459472656,
               "max": 60.678138732910156,
-              "mean": 59.227026188173774
+              "mean": 59.227026188173774,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -4685,7 +4686,8 @@
               "numeric_count": 358,
               "min": 53.179351806640625,
               "max": 55.20171356201172,
-              "mean": 54.27429318561234
+              "mean": 54.27429318561234,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -4783,6 +4785,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 421,
+            "missing_timestamp_row_count": 1,
             "first": "2024-11-18T09:50:00",
             "last": "2024-11-18T11:00:00",
             "duplicate_timestamp_count": 0,
@@ -4805,7 +4808,8 @@
               "numeric_count": 421,
               "min": 70.61148071289062,
               "max": 79.59834289550781,
-              "mean": 75.24033477130808
+              "mean": 75.24033477130808,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -4814,7 +4818,8 @@
               "numeric_count": 421,
               "min": 73.92524719238281,
               "max": 85.11317443847656,
-              "mean": 79.66530948013704
+              "mean": 79.66530948013704,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -4823,7 +4828,8 @@
               "numeric_count": 421,
               "min": 82.54940795898438,
               "max": 90.72998046875,
-              "mean": 88.06982320391367
+              "mean": 88.06982320391367,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -4832,7 +4838,8 @@
               "numeric_count": 420,
               "min": 71.53544616699219,
               "max": 77.79437255859375,
-              "mean": 74.98507178170341
+              "mean": 74.98507178170341,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -4841,7 +4848,8 @@
               "numeric_count": 420,
               "min": 38.90776824951172,
               "max": 42.44499206542969,
-              "mean": 41.00796888442267
+              "mean": 41.00796888442267,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -4850,7 +4858,8 @@
               "numeric_count": 421,
               "min": 38.224822998046875,
               "max": 41.59984588623047,
-              "mean": 40.24557286713299
+              "mean": 40.24557286713299,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -4859,7 +4868,8 @@
               "numeric_count": 421,
               "min": 33.571434020996094,
               "max": 68.24748229980469,
-              "mean": 65.8317925278761
+              "mean": 65.8317925278761,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -4868,7 +4878,8 @@
               "numeric_count": 421,
               "min": 52.94202423095703,
               "max": 56.08477783203125,
-              "mean": 54.7564762686324
+              "mean": 54.7564762686324,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -4966,6 +4977,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 421,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-18T14:55:00",
             "last": "2024-11-18T16:05:00",
             "duplicate_timestamp_count": 0,
@@ -4988,7 +5000,8 @@
               "numeric_count": 421,
               "min": 73.57328796386719,
               "max": 83.59846496582031,
-              "mean": 79.82157988559605
+              "mean": 79.82157988559605,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -4997,7 +5010,8 @@
               "numeric_count": 421,
               "min": 74.51882934570312,
               "max": 85.29104614257812,
-              "mean": 80.57174635499787
+              "mean": 80.57174635499787,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -5006,7 +5020,8 @@
               "numeric_count": 421,
               "min": 83.56690979003906,
               "max": 88.92066955566406,
-              "mean": 86.38521990923304
+              "mean": 86.38521990923304,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -5015,7 +5030,8 @@
               "numeric_count": 421,
               "min": 73.22604370117188,
               "max": 79.59303283691406,
-              "mean": 76.16572056133786
+              "mean": 76.16572056133786,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -5024,7 +5040,8 @@
               "numeric_count": 421,
               "min": 39.63731384277344,
               "max": 42.935028076171875,
-              "mean": 41.74590591466908
+              "mean": 41.74590591466908,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -5033,7 +5050,8 @@
               "numeric_count": 421,
               "min": 39.281341552734375,
               "max": 41.62574768066406,
-              "mean": 40.710808343955286
+              "mean": 40.710808343955286,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -5042,7 +5060,8 @@
               "numeric_count": 421,
               "min": 66.32290649414062,
               "max": 70.90858459472656,
-              "mean": 69.08544976241232
+              "mean": 69.08544976241232,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -5051,7 +5070,8 @@
               "numeric_count": 421,
               "min": 56.225372314453125,
               "max": 60.08216094970703,
-              "mean": 58.25499393707783
+              "mean": 58.25499393707783,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -5149,6 +5169,7 @@
           "formula_cell_count": 0,
           "timestamp_stats": {
             "count": 361,
+            "missing_timestamp_row_count": 0,
             "first": "2024-11-19T10:20:00",
             "last": "2024-11-19T11:20:00",
             "duplicate_timestamp_count": 0,
@@ -5171,7 +5192,8 @@
               "numeric_count": 361,
               "min": 52.38225555419922,
               "max": 59.44104766845703,
-              "mean": 57.53742496987129
+              "mean": 57.53742496987129,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 2:  DC I",
@@ -5180,7 +5202,8 @@
               "numeric_count": 361,
               "min": 54.50677490234375,
               "max": 60.133262634277344,
-              "mean": 58.38341414433107
+              "mean": 58.38341414433107,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 3:  DC I",
@@ -5189,7 +5212,8 @@
               "numeric_count": 361,
               "min": 62.86444091796875,
               "max": 70.32911682128906,
-              "mean": 67.51231322988579
+              "mean": 67.51231322988579,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 6:  DC I",
@@ -5198,7 +5222,8 @@
               "numeric_count": 361,
               "min": 51.43754577636719,
               "max": 60.699493408203125,
-              "mean": 57.89453583609034
+              "mean": 57.89453583609034,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 8:  DC I",
@@ -5207,7 +5232,8 @@
               "numeric_count": 361,
               "min": 42.1602783203125,
               "max": 46.70801544189453,
-              "mean": 43.97179626295771
+              "mean": 43.97179626295771,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 9:  DC I",
@@ -5216,7 +5242,8 @@
               "numeric_count": 361,
               "min": 42.037147521972656,
               "max": 44.322845458984375,
-              "mean": 43.026141539174766
+              "mean": 43.026141539174766,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 10:  DC I",
@@ -5225,7 +5252,8 @@
               "numeric_count": 361,
               "min": 69.69602966308594,
               "max": 79.80148315429688,
-              "mean": 75.13120605806895
+              "mean": 75.13120605806895,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             },
             {
               "column": "Kanal 11:  DC I",
@@ -5234,7 +5262,8 @@
               "numeric_count": 361,
               "min": 64.13581848144531,
               "max": 69.14555358886719,
-              "mean": 66.99871145655244
+              "mean": 66.99871145655244,
+              "extreme_temperature_candidates_gt300_or_lt_minus50_C": []
             }
           ],
           "metadata_fields": [],
@@ -5386,28 +5415,8 @@
           ],
           "metadata_fields": [
             {
-              "field": "Name",
-              "value": "ORCID"
-            },
-            {
               "field": "Authors:",
               "value": "Ján Daxner"
-            },
-            {
-              "field": "Dominika Babička Fialová",
-              "value": "0000-0001-6916-5514"
-            },
-            {
-              "field": "Bohuslav Kilkovský",
-              "value": "0000-0003-4825-3771"
-            },
-            {
-              "field": "Xuexiu Jia",
-              "value": "0000-0002-8644-5136"
-            },
-            {
-              "field": "Zdeněk Jegla",
-              "value": "0000-0002-6067-4758"
             },
             {
               "field": "Affiliation:",
