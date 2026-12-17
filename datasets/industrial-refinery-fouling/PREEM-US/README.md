@@ -49,3 +49,17 @@ No email has been sent by this repository update.
 - US event E remains transcribed as 2008-10-28 through 2009-01-02. The Figure 6 axis is described as ending around 2008-11-06 and the text notes a shutdown at end-2008. This boundary discrepancy is unresolved; do not infer post-clean recovery from the figure.
 - The 2020 deposit-ageing visualization paper is a modelled generic 22-shell network, not an additional measured refinery data source.
 - See the [cross-publication lineage and ageing audit](../../../literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md).
+
+
+## Comprehensive primary-source audit closeout (2026-12-17)
+
+See literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md for the full audit.
+
+- The 2017 HEFC paper and 2019-online/2020-issue journal article are the same two case studies, not independent datasets.
+- Preem and unnamed US refinery are distinct sites. Preem monitoring inputs are temperatures, flow and gauge pressure/pressure-drop where available; the three groups are E45, E5AB and E50ABC.
+- Table 2 ranges remain distinct from period-specific E45 values: Table 2 E45 surface temperature 220–260 °C; period A analysis 220–240 °C and 7–15 Pa shear.
+- E45 period A: 2015-08-09 to 2015-09-03; period B: 2015-09-25 to 2015-10-07. They are selected observation windows, not a continuous full-train series.
+- Pressure-drop uncertainty ±10% is an assumed analysis uncertainty; roughness 43/200 μm are sensitivity bounds, not measurements.
+- Rf, deposit thickness, conductivity, deposit age and ageing constants are inferred/fitted. The authors state deposits were not analyzed in a laboratory.
+- US event E date remains 2008-10-28 to 2009-01-02, but Figure 6 boundary near 2008-11-06 and end-2008 shutdown prevent assuming full event/post-clean recovery. Some bypass actions were not recorded.
+- Available-source audit is closed. Raw Historian, complete cleaning/bypass logs, tags/cadence and permissions remain acquisition gaps.
