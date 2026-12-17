@@ -494,3 +494,20 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] FOU-15 بازتولید مستقل معادلات critical fouling velocity و ارزیابی انتقال‌پذیری به سرویس پالایشگاه.
 
 **Gate:** CLOSED FOR RAW STRUCTURE / TIMESTAMP / NORMALIZATION QA; OPEN FOR PHYSICAL MODEL REPRODUCTION AND REFINERY DOMAIN TRANSFER.
+
+
+## ممیزی منبع شانزدهم — Zenodo 14258572 variable-capacity heat pump — 2026-12-17
+
+- [x] HP-01 تأیید DOI و مقاله peer-reviewed Ortega et al. (2024), DOI 10.1080/23744731.2024.2312798.
+- [x] HP-02 ثبت license CC BY-NC 4.0 و non-commercial restriction.
+- [x] HP-03 profile workbook: دو sheet B0W35/B0W45؛ 96 و79 ردیف؛ total175.
+- [x] HP-04 reconcile workbook 175 rows with article 175 test conditions؛ ثبت mismatch با Zenodo description=75.
+- [x] HP-05 شناسایی 8 refrigerant-charge levels per sheet؛ حفظ raw blanks و تولید normalized matrix با within-sheet forward-fill.
+- [x] HP-06 ثبت تمام 175 مقدار missing برای T06 [°C]؛ هیچ ردیف تکراری کامل وجود ندارد.
+- [x] HP-07 export B0W35.csv، B0W45.csv و normalized-test-matrix.csv.
+- [x] HP-08 تهیه SOURCE-REVIEW و DATA-QUALITY-REPORT؛ CI 50016486954 SUCCESS.
+- [ ] HP-09 استخراج Figure1 sensor map و Table2 sensor accuracy به data dictionary.
+- [ ] HP-10 بازتولید مستقل heating capacity/COP/SCOP و propagation uncertainty.
+- [ ] HP-11 دریافت توضیح نویسنده برای Zenodo 75 vs article/workbook 175 و T06 channel.
+
+**Gate:** CLOSED FOR 175-ROW WORKBOOK STRUCTURE AND CHARGE NORMALIZATION; OPEN FOR SENSOR UNCERTAINTY AND PERFORMANCE-CALCULATION REPRODUCTION; NOT REFINERY/FOULING.
