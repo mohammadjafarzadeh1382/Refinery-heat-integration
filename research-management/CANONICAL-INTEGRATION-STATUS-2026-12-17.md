@@ -33,3 +33,6 @@ The separate 223-row stream arithmetic screen remains 207 pass, 10 review, 2 fai
 IndustryForge record 23158813 archive audit run 50074973482 completed successfully: 30 checksum checks, 23 Parquet files, 4,488 facility-master rows and 117 refinery-sector/route rows across 24 countries. The embedded documentation build mismatch and Concawe rights limitation are recorded in the dataset QA report. No plant identity/coordinates are exported in the country-level refinery aggregate summary.
 
 **Integration decision unchanged:** metadata/provenance integration only. No universal row-level merge or direct model-training approval is granted to the mixed staging table.
+
+
+The canonical workflow passed in run 50075442783 (completed/success). All steps passed: metadata contract and matrix validation, 17-shard SHA/gzip/CSV audit, 84-sheet/21-incomplete/201,579-omission sampling audit, and the 223-row energy-balance exception validator. The IndustryForge archive workflow passed in run 50075562206 (completed/success). QA reports now link to these runs and explicitly limit the interpretation to structural and arithmetic reproducibility.
