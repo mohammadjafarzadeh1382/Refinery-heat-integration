@@ -1,0 +1,21 @@
+{
+  "audit_version": "2026-12-17.1",
+  "example_folder_count": 10,
+  "stream_table_count": 10,
+  "utility_table_count": 10,
+  "source_and_variant_csv_file_count": 23,
+  "process_stream_count": 40,
+  "hot_stream_count": 20,
+  "cold_stream_count": 20,
+  "mCp_source_reported_nonblank_count": 0,
+  "mCp_inferred_or_derived_count": 0,
+  "examples_with_currency_source_units": 20,
+  "example8_variants": 2,
+  "example8_variant_utility_rows": 4,
+  "example8_shift_rows": 8,
+  "example3_exact_OpenHENS_overlap": true,
+  "example9_case20_thermodynamic_subset_overlap": true,
+  "review_flags": 0,
+  "critical_flags": 0,
+  "non_destructive": true
+}

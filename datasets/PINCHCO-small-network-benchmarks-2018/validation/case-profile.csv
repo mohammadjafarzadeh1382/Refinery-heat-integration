@@ -1,0 +1,11 @@
+﻿case,process_streams,hot_streams,cold_streams,mCp_blank_rows,all_mCp_unreported,temperature_source_unit
+Example-03-Adjiman,4,2,2,4,True,K
+Example-04-Trivedi,4,2,2,4,True,C
+Example-05-Linnhoff-Ahmad-Zhu,4,2,2,4,True,K
+Example-06-Yee-Grossmann,4,2,2,4,True,K
+Example-07-Gundersen,4,2,2,4,True,C
+Example-08-Colberg-Morari,4,2,2,4,True,K
+Example-09-Gundersen-Grossmann,4,2,2,4,True,C
+Example-10-Ponce-Ortega,4,2,2,4,True,K
+Example-11-Ahmad-Nielsen-Khorasany,4,2,2,4,True,C
+Example-12-Bjork-Westerlund,4,2,2,4,True,C
