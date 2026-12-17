@@ -167,3 +167,12 @@ Three vector SVG figure drafts have been committed:
 - `manuscript/figures/FIGURE-3-EVIDENCE-LINEAGE.svg`: three refinery publication lineages versus seven computational executions, including the explicit no-Historian/no-temporal-validation boundary.
 
 Captions and limitations were added to the Results draft. These are vector figure drafts, not final journal-formatted figures. Remaining review: typography and sizing against target journal requirements, grayscale legibility, figure-caption cross-references, and independent verification that plotted values match the final locked result table. The figures do not create new empirical evidence.
+
+
+## 11. Source-discrepancy figure extensions — 18 December 2026
+
+Two additional SVG figures were committed and described in Results §4.7:
+- `FIGURE-4-SHIRAZ-EXCHANGER-RESIDUALS.svg` plots all 12 exchanger-side calculated-minus-reported duty diagnostics. The largest absolute residual is −1,156.900 kW on E104 cold side. H4 hot-side residuals (+224.468 and −224.312 kW) largely offset across E104/E105. The plotted values are diagnostic calculations using published FCP and terminal temperatures, not measured errors.
+- `FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg` compares the published 2022 versus 2024/2026 utility targets. It labels the 2022 values as comparison-only because the 2022 cold-stream enthalpy column is inconsistent with its own published CP and temperature endpoints.
+
+The Results draft now states these quantitative discrepancies explicitly and preserves the non-reproduction boundary. Figure review is still required for axis annotation, scale interpretation, grayscale reproduction and final journal sizing.
