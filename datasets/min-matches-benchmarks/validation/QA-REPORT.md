@@ -50,3 +50,16 @@ This is static text inspection, not GAMS compilation or solver execution. Reprod
 ## Disposition
 
 This collection is suitable for algorithmic MUC/MNM benchmarking after provenance review. It is not refinery historian evidence. Original .dat/.gms files remain unchanged; all parsed profiles are derived convenience outputs only.
+
+
+## Upstream provenance verification — 17 December 2026
+
+- Pinned source repository: https://github.com/cog-imperial/min_matches_heuristics
+- Inspected revision: `669fd082c747f886c949aacc427f00e80d0c5291`, dated 18 February 2019; GitHub reports the commit signature as verified.
+- Primary citation requested by upstream: Letsios, Kouyialis and Misener (2018), *Computers & Chemical Engineering* 113, 57–85, DOI 10.1016/j.compchemeng.2018.03.002.
+- Upstream README and Apache License 2.0 are preserved. Primary-source references for manually digitized cases remain separately applicable and must be cited.
+- Clarification: 48 core literature/synthetic cases plus three separate large-scale raw MUC snapshots yield 51 MUC files. Six large-scale MNM outputs are present; indices 4–6 have known generator lineage but no MUC source snapshots. This is a known source-snapshot gap, not unknown generator lineage.
+- The upstream README describes Grossmann cases as fixed-seed generated, but four archived GAMS random-parameter scripts use a wall-clock-based `execseed`; exact regeneration from those scripts alone is not deterministic.
+- MUC numeric units are not specified in the published file-format description; no unit assumptions or conversions were made.
+- CI is file/parser/crosswalk/structure/recurrence QA. No original Python/Pyomo, GAMS compilation, CPLEX/Gurobi solver run, heuristic runtime or optimality result was reproduced.
+- [Scientific Suitability Review](../SCIENTIFIC-SUITABILITY-REVIEW.md) records the final evidence-class decision.
