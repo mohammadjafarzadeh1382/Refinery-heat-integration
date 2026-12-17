@@ -9,14 +9,14 @@
 ## 1. Current inventory and coverage
 
 - First-level directories: **47**
-- Tracked files under datasets/: **1,106** (after this audit's documentation additions)
+- Tracked files under datasets/: **1,106** total; **1,090** are inside the 47 first-level directories and **16** are files directly at the datasets/ root (the CSV matrix sums folder contents only).
 - Root README present: **47/47**
 - QA-named artifacts: **62** across **46** first-level folders.
 - Folders with at least one validation script: **23**
 - Folders with an explicit source/scientific review artifact: **15**
 - The remaining first-level folder without a separate QA artifact is industrial-case-studies, a container whose two child case folders have their own README and are qualitative/non-tabular examples.
 
-The full machine-readable inventory is in FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv. It records file count/bytes, README, QA, validator and review paths separately. Folder count is not dataset count: aliases, containers, staging layers, multi-source collections and related publication versions must not be double-counted.
+The full machine-readable inventory is in FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv. The master dataset register represents 42 of the 47 first-level directories; the five unrepresented paths are administrative/derived support containers: independent-historian-validation, normalized, open-industrial-historian, raw-public-binaries and recovered-public. They are intentionally tracked in the folder-coverage matrix rather than counted as separate source datasets. It records file count/bytes, README, QA, validator and review paths separately. Folder count is not dataset count: aliases, containers, staging layers, multi-source collections and related publication versions must not be double-counted.
 
 ## 2. First-level folder matrix
 
@@ -136,7 +136,9 @@ README navigation was also added for the industrial-case-studies, processed, rec
 
 **STRUCTURAL DIRECTORY COVERAGE: COMPLETE for all 47 first-level folders.**  
 **QA DOCUMENT REVIEW: COMPLETE for all 47 pre-existing QA-named artifacts; 15 standardized QA/alias reports were then added, bringing the current total to 62.**  
-**STANDARDIZED QA GAP CLOSURE: COMPLETED for scientific folders and explicit alias/support dispositions.**  
+**STANDARDIZED QA GAP CLOSURE: COMPLETED for scientific folders and explicit alias/support dispositions.**
+
+**MATRIX VALIDATOR SCHEMA: CORRECTED.** The CSV was rebuilt to match scripts/validate_dataset_directory_coverage.py. The independent re-check confirmed 47 unique directories, all README flags, all referenced review/QA paths, alias classification and non-negative counts. This was an independent assertion replay, not an Actions run.  
 **SCIENTIFIC DATA VALIDATION AND RAW-DATA ACQUISITION: NOT COMPLETE.**
 
 The audit does not claim independent industrial validation, raw historian acquisition, author confirmation or a fresh binary-level hash run.
