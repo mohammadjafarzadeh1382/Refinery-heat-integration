@@ -812,11 +812,12 @@ def validate_archive() -> bool:
     event_label_crosswalk = build_event_label_crosswalk(anomaly_event_rows, time_label_rows_all)
     anomaly_label_qa_flags, anomaly_label_qa_summary = build_anomaly_label_qa(event_label_crosswalk)
 
-    def write_csv_file(name: str, data: list[dict]) -> None:
+    def write_csv_file(name: str, data: list[dict], fieldnames: list[str] | None = None) -> None:
         if not data:
             data = [{"status": "no files of this type"}]
+        fields = fieldnames or list(data[0])
         with (VALIDATION / name).open("w", encoding="utf-8-sig", newline="") as handle:
-            writer = csv.DictWriter(handle, fieldnames=list(data[0]))
+            writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
             writer.writeheader()
             writer.writerows(data)
 
