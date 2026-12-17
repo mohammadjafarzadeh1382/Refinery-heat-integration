@@ -662,3 +662,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - هم‌پوشانی دقیق ردیف‌ها/تگ‌ها/بازه زمانی هنوز اثبات نشده است؛ بنابراین این دو مقاله فعلاً یک خانواده شواهد صنعتی بالقوه هم‌پوشان شمرده می‌شوند، نه دو دیتاست مستقل.
 - مقاله مرتبط دیگری از همین گروه در Heat Transfer Engineering 2022 شناسایی شد: DOI 10.1080/01457632.2021.2016149؛ برای بررسی بعدی در صف قرار گرفت.
 - ماتریس ادبیات و گزارش فنی عمیق به‌روزرسانی شدند.
+
+
+## Rijeka fouling literature lineage update — 2026-12-17
+
+- Added a dedicated review: `literature/DEEP-REVIEW-RIJEKA-2022-2025-LINEAGE-2026-12-17.md`.
+- Reviewed the publisher record/abstract for Ujević Andrijić et al. (2022), DOI 10.1080/01457632.2021.2016149. It confirms refinery historian temperatures and flows, NTU, neural-network and NFIR methods, and INA/MOL Rijeka acknowledgement.
+- Rechecked the 2025 Sensors full text: one TEMA AES exchanger, 61,170 observations at 5-minute cadence, slightly more than seven months, six process channels, four crude categories and six laboratory properties.
+- The 2025 paper cites the 2022 study as its NTU-method source. Shared refinery and authors strongly support one related evidence family; exact row-level reuse by the 2022 and 2024/2025 Petroleum Science papers remains unverified.
+- Literature matrix updated with FOU-11 and explicit non-independence caution. Do not count the Rijeka papers as three independent industrial datasets.
+- Raw Rijeka historian data remain unavailable in the repository; the 2025 paper says data are available on request. No synthetic replacement has been created.
+- Next: obtain 2022 and Petroleum Science full texts, compare asset tags/cycle dates, and request a tag dictionary and anonymized historian extract from the corresponding authors.
