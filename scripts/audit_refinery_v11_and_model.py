@@ -94,9 +94,9 @@ def csv_profile(path:Path):
     try:dialect=csv.Sniffer().sniff(text[:4096],delimiters=",;\t")
     except csv.Error:dialect=csv.excel
     with path.open(newline="",encoding="utf-8-sig",errors="replace") as f:rows=list(csv.reader(f,dialect))
-    nonempty=[r for r in rows if any(nonempty(v) for v in r)]
-    header=nonempty[0] if nonempty else []
-    data=nonempty[1:] if len(nonempty)>1 else []
+    nonempty_rows=[r for r in rows if any(nonempty(v) for v in r)]
+    header=nonempty_rows[0] if nonempty_rows else []
+    data=nonempty_rows[1:] if len(nonempty_rows)>1 else []
     cols=[]
     for j,h in enumerate(header):
         vals=[r[j] for r in data if j<len(r) and r[j]!=""]
@@ -105,7 +105,7 @@ def csv_profile(path:Path):
             try:nums.append(float(v))
             except ValueError:pass
         cols.append({"column":h,"nonempty_count":len(vals),"numeric_count":len(nums),"min":min(nums) if nums else None,"max":max(nums) if nums else None,"mean":statistics.fmean(nums) if nums else None})
-    return {"file":path.name,"bytes":path.stat().st_size,"delimiter":dialect.delimiter,"rows":len(data),"columns":len(header),"headers":header,"duplicate_full_rows":len(data)-len({tuple(r) for r in data}),"column_stats":cols,"preview":nonempty[:5]}
+    return {"file":path.name,"bytes":path.stat().st_size,"delimiter":dialect.delimiter,"rows":len(data),"columns":len(header),"headers":header,"duplicate_full_rows":len(data)-len({tuple(r) for r in data}),"column_stats":cols,"preview":nonempty_rows[:5]}
 
 def compare_v3_v11():
     records=[]
