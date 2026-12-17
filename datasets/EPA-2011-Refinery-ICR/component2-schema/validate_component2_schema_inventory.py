@@ -61,12 +61,25 @@ def main():
     with (out/"field-type-summary.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["access_data_type","field_count"]);w.writerows(sorted(type_counts.items()))
     matches=[]
+    table_topic_cache={}
     for x in fields:
-        text=(x["table_name"]+" "+x["column_name"]).lower()
-        tags=[k for k,terms in KEYWORDS.items() if any(t in text for t in terms)]
-        if tags:matches.append({"table_name":x["table_name"],"column_name":x["column_name"],"access_data_type":x["access_data_type"],"topic_tags":"|".join(tags),"semantic_status":"name_based_screening_only"})
+        table_text=x["table_name"].lower()
+        column_text=x["column_name"].lower()
+        if table_text not in table_topic_cache:
+            table_topic_cache[table_text]=[k for k,terms in KEYWORDS.items() if any(t in table_text for t in terms)]
+        table_tags=table_topic_cache[table_text]
+        field_tags=[k for k,terms in KEYWORDS.items() if any(t in column_text for t in terms)]
+        if table_tags or field_tags:
+            matches.append({
+                "table_name":x["table_name"],
+                "table_topic_tags":"|".join(table_tags),
+                "column_name":x["column_name"],
+                "field_topic_tags":"|".join(field_tags),
+                "access_data_type":x["access_data_type"],
+                "semantic_status":"name_based_screening_only",
+            })
     with (out/"schema-keyword-screening.csv").open("w",encoding="utf-8-sig",newline="") as f:
-        w=csv.DictWriter(f,fieldnames=["table_name","column_name","access_data_type","topic_tags","semantic_status"]);w.writeheader();w.writerows(matches)
+        w=csv.DictWriter(f,fieldnames=["table_name","table_topic_tags","column_name","field_topic_tags","access_data_type","semantic_status"]);w.writeheader();w.writerows(matches)
     with (out/"source-integrity.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["source_file","bytes","sha256","access_mode","record_values_exported"]);w.writerow([src.name,src.stat().st_size,src_hash,"read-only","no"])
     rows=["| Table | Rows | Fields | Indexes | Hidden |","|---|---:|---:|---:|---|"]
