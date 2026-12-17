@@ -54,7 +54,7 @@ Verified:
 - Funding acknowledgement names Brazil's ANP and Petrobras.
 - The publisher abstract does not disclose the refinery identity, exchanger count, sample count, cadence, period, input tag list, numerical validation metrics or public data link.
 
-**Critical interpretation:** Independent industrial method evidence for missing-sensor estimation and network-level fouling monitoring. Do not treat reconstructed hidden states as directly measured labels. This paper is especially relevant to Mahras' soft-sensor and uncertainty layer.
+**Critical interpretation:** Independent industrial method evidence for missing-sensor estimation and network-level fouling monitoring. Do not treat reconstructed hidden states as directly measured labels. This paper is especially relevant to the independent refinery-fouling project' soft-sensor and uncertainty layer.
 
 ### FOU-17 — Radhakrishnan et al. (2007), historical refinery data and maintenance scheduling
 
@@ -111,10 +111,10 @@ The 2023 Dologlu chapter should be treated as an industrial multi-exchanger heat
 3. Dologlu et al. (2023) add an eight-parallel-exchanger industrial case and a 15-day forecasting objective; the target is heat-transfer rate.
 4. Apio et al. (2023) add a real-refinery HEN state-estimation approach for missing measurements and fouling resistance, but the public abstract is insufficient for data-scale extraction.
 5. The 2025 JBTH Brazilian study reports 57,225 records across 25 exchangers but modest R² values around 0.29–0.30; this is a warning against selecting datasets/models based on row count or headline accuracy alone.
-6. No public raw historian file for the above refinery cases has been verified in the Mahras repository during this pass. A paper's mention of CSV or historical data does not prove that the file is publicly downloadable or redistributable.
+6. No public raw historian file for the above refinery cases has been verified in the the independent refinery-fouling project repository during this pass. A paper's mention of CSV or historical data does not prove that the file is publicly downloadable or redistributable.
 7. Industrial studies frequently calculate Rf from U and a clean reference or approximate it by 1/U. These targets are not interchangeable. Preserve target formula, reference period and units in the schema.
 
-## 5. Updated Mahras validation and data-acquisition protocol
+## 5. Updated the independent refinery-fouling project validation and data-acquisition protocol
 
 ### A. Minimum data contract per exchanger/cycle
 - Timestamp with timezone and source historian tag.
