@@ -31,11 +31,32 @@ There are **20 additional PINCHCO case folders** in this archive, containing **1
 
 **Counting caveats:** Case 6 has unresolved source unit labels (Table 6.1 says MW while design narrative and diagrams use kW-scale values); use only after resolving the primary-source unit inconsistency. Case 7 stream mCp values are derived from Q/|ΔT| because Table 7.1 does not report mCp. Case 8 is stored as three variants of the same four streams; it is counted once in the table above. The process-stream temperatures and duties in Case 8 and Case 21 describe the same 2H/2C stream system, but have different utility/optimization context, so those rows are repeated across source case folders. Case 13 mid-size and Case 19 small are scale variants of a related stream structure. Case 15 revisits the 9SP Aromatics benchmark; Case 16 revisits Björk–Pettersson; and Case 27 repeats Case 14 and is not included as another folder. None of these should be presented as separate operating refineries.
 
-## Validation summary
+## Independent audit and validation summary — 17 December 2026
 
-The file `validation/energy-balance-summary.csv` records sensible-heat checks. The independently reported `mCp` and heat-duty values permit 84 checks across the transcribed cases. Cases 6 and 7 are not independently balance-checked because their original input tables omit mCp; derived mCp values are labelled as such. The maximum relative difference is 0.0572% (Case 20 Problem 3), consistent with source rounding. Case 9's maximum difference is 0.0145%; Case 10 matches exactly for all 20 streams. Case 8 `mCp` values are printed in the later Table 8.5 and match the original stream duties.
+The original `validation/energy-balance-summary.csv` remains the compact primary-case summary with 84 directly reported mCp/Q checks. A second non-destructive audit now processes all 20 folders, 24 stream-table CSV files (including variants), 21 utility-table CSV files and 47 input CSVs, hashes the inputs, normalizes temperatures to °C while retaining source values, and checks only source-reported mCp against Q.
 
-Cases 13, 16, 17, 19, 21, 22 examples, and Case 26 Example 2 do not supply `mCp` values in their source stream tables; no balance check is possible without assumptions. Case 26 Example 1 contains isothermal/phase-change streams, so only its two sensible streams are checked.
+- CI run [49950673538](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49950673538) succeeded.
+- Across all stream-table CSV records, 101 directly reported mCp/Q checks were made; repeated source variants are included and are not independent-stream or independent-plant counts.
+- No failed independent mCp/Q checks; maximum absolute relative difference is 0.0572% (Case 20 Problem 3), consistent with source rounding.
+- 92 records have no directly reported mCp and therefore cannot be independently checked without assumptions.
+- Five isothermal/phase-change records are excluded from sensible-heat balance checks.
+- No structural or temperature-direction review/critical flags remain in the corrected audit.
+- There are 165 exact direction/temperature/duty signatures across the PINCHCO stream tables. This is a duplicate-screening signature, not a count of physical streams or plants.
+- Two Case 25 utility-cost values (566,167 and 53,349 source units) are flagged as unusually high and unexplained in the source; retain only for sensitivity analysis.
+
+Outputs: `validation/QA-REPORT.md`, `audit-summary.json`, `stream-balance-audit-detail.csv`, `normalized-streams-source-preserving.csv`, `case-stream-file-profile.csv`, `utility-source-profile.csv`, `source-file-integrity.csv`, `within-archive-overlap-review.csv`, `cross-archive-lineage-review.csv` and `data-quality-flags.csv`.
+
+## Important benchmark-lineage and process-boundary findings
+
+- Case 9 compact Table 9.1 is the same underlying Castillo 11-stream benchmark as the OpenHENS Castillo file. The enhanced Table 10.1 transcription is an alternate/updated version, not a second dataset. Its process boundary classifies H4/H5/C4/C5 as utility-related and CW as utility; corrected C4 BFW is 493.21 kW rather than 54.87 kW in the legacy compact table. Separate process-only and utility-related views are provided; neither raw source table is overwritten.
+- Case 16 shares its Björk–Pettersson 15-stream benchmark lineage with the OpenHENS 15-stream case.
+- Case 8 and Case 21 share the same four process streams; utility/shift settings are separate variants.
+- Case 13 and Case 19 are approximate 10:1 scale variants with the same temperature topology.
+- Case 20 Problem 1 and the Case 22 Example 1 2018 literature variant contain the same six stream values.
+- Case 15 obtains its directly reported mCp crosswalk from PINCHCO Case 4 Table 4.1; this is source-reported in the second table, not derived from Case 15.
+- These overlaps are catalogued in `cross-archive-lineage-review.csv` and `within-archive-overlap-review.csv`; do not count them as separate industrial plants or independent stream systems.
+
+The original 84-check table is not obsolete; it retains the earlier primary-case scope. The 101-check report is broader and explicitly includes source variants. Cases without mCp remain uncheckable for independent sensible-heat closure. Case 6 unit ambiguity and Case 9 boundary/C4 reconciliation remain source interpretation issues despite the zero automated structural flags.
 
 ## Provenance and source links
 
@@ -75,4 +96,4 @@ The PDFs are publicly accessible from PINCHCO's website, but the downloads catal
 
 ## Validation status
 
-These CSVs are source-table transcriptions. A full independent unit-harmonization and reproducibility pass remains necessary before numerical comparative results are used in a paper. Cases with latent heat, missing utility duties, multiple utility levels, different temperature units, or unusual costs require case-specific handling.
+The independent 17 December audit now supplies reproducible structural checks, temperature normalization, source-reported mCp/Q screening, utility profiles, input hashes and cross-case lineage review. Numerical comparative work still requires case-specific source-unit, process-boundary, multiple-utility, latent-heat and economic-assumption decisions. In particular, Case 6's MW/kW header ambiguity is unresolved, Case 9's old and enhanced BFW values must remain separate, Case 18/20.1/26.2 omit utility duties in the source, and Case 25 utility prices remain unexplained. No source value has been silently corrected or filled.
