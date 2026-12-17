@@ -187,3 +187,15 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Records include 18755474 particulate fouling measurements; 14258572 variable-capacity heat-pump experiments; 6405324 supercritical CO2 gas-cooler experiments; 14059681 refinery decarbonization context; 15862451 DLR CoBra; 23158813 IndustryForge plant-level energy/emissions.
 - IndustryForge README and data dictionary disagree on build directory and facility-row counts; review before using the refinery subset.
 - Collection-level QA report: datasets/open-data-2022-plus/COLLECTION-QA-REPORT.md. Individual source scientific reviews are pending.
+
+
+## 14. Zenodo 18755474 — particulate fouling experimental data
+
+- Source: Daxner et al., Zenodo version DOI 10.5281/zenodo.18755474; published 2 March 2026; CC BY 4.0. Associated article abstract posted on SSRN 4 March 2026; final journal publication not confirmed.
+- Workbook METADATA identifies the Mokrá cement production plant and mobile test equipment on abrasive-particle gas stream; this is not refinery data.
+- 8 raw files / 36 workbook sheets; 50,900 pressure-drop records; 86,454 temperature-channel records including 71 missing numeric cells; 554 sensitivity cells / 27 formulas.
+- 14 pressure sessions (1 s median) and 13 temperature sessions (1 s / 10 s); 0 duplicate and 0 non-monotonic timestamps; 11 temperature rows without complete timestamps.
+- 70 negative pressure readings, two extreme temperature candidates, two unmapped numeric cells; all retained and flagged.
+- Normalized pressure/temperature CSVs, session summary and sensitivity cell audit committed under datasets/open-data-2022-plus/validation/18755474/.
+- CI run 50014998921 SUCCESS; 18 fixed-version checks pass.
+- Remaining: sensor calibration, SS/TS definitions, gas flow, dust loading, particle size, cleaning history and independent model reproduction. Not a refinery historian.
