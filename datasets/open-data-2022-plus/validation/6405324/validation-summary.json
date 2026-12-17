@@ -1,0 +1,35 @@
+{
+  "status": "PASS_WITH_MODE_AND_METADATA_FLAGS",
+  "data_rows": 302,
+  "expected_data_rows": 302,
+  "group_counts": {
+    "HX no.": {
+      "HX1": 105,
+      "HX3": 105,
+      "HX2": 92
+    },
+    "Mode": {
+      "DHW": 106,
+      "SH": 35,
+      "DHW+SH": 161
+    },
+    "pass type": {
+      "twopass": 86,
+      "onepass": 216
+    }
+  },
+  "duplicate_full_rows": 0,
+  "footnotes": [
+    {
+      "source_row_1based": 31,
+      "column_index_1based": 22,
+      "text": "Figures and data link to: Alireza Zendehboudi, Zuliang Ye, Armin Hafner, Trond Andresen, Geir Skaugen. Heat transfer and pressure drop of supercritical CO2 in brazed plate heat exchangers of the tri-partite gas cooler. International Journal of Heat and Mass Transfer 178 (2021) 121641."
+    },
+    {
+      "source_row_1based": 32,
+      "column_index_1based": 22,
+      "text": "https://doi.org/10.1016/j.ijheatmasstransfer.2021.121641"
+    }
+  ],
+  "derived_delta_rows": 302
+}
