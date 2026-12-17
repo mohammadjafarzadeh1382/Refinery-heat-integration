@@ -6,7 +6,7 @@ from pathlib import Path, PurePosixPath
 ZIP_SHA = "92ce3c19872fef0c164e320e8e51f33cf3f0714eae9546601adc46002d7df86f"
 MEMBER = "PetRefActualEmissionsHAPCAPotherThru20140131.accdb"
 MEMBER_BYTES = 597458944
-MEMBER_SHA = "f500be38ce63c50a771ed1b52b6442980c755d5525b8cf1afaa65d25249c8c3f"
+MEMBER_SHA = "f500be380ce63c50a771ed1b52b6442980c755d5525b8cf1afaa65d25249c8c3"
 
 def digest(path):
     h = hashlib.sha256()
