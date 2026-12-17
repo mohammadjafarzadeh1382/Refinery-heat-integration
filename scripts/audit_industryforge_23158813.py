@@ -125,6 +125,10 @@ def main():
                 total, n = safe_sum(group, col)
                 rec[col+"_sum_nonnull"] = total
                 rec[col+"_nonnull_count"] = n
+        if "production_t_per_yr" in columns and "heat_demand_mwh_per_yr" in columns:
+            prod, _ = safe_sum(group,"production_t_per_yr")
+            heat, _ = safe_sum(group,"heat_demand_mwh_per_yr")
+            rec["derived_heat_intensity_mwh_per_t"] = heat/prod if isinstance(prod,(int,float)) and prod>0 and isinstance(heat,(int,float)) else ""
         aggregate.append(rec)
 
     rights_sensitive = 0
@@ -220,6 +224,7 @@ def main():
         "refinery_sector_or_route_rows":len(refinery_rows),
         "refinery_unique_facility_ids":len({r.get("facility_id") for r in refinery_rows if r.get("facility_id")}),
         "refinery_country_count":len(refinery_by_country),
+        "refinery_aggregate_totals":sanitize_json(aggregate_totals),
         "refinery_rows_with_any_concawe_lineage_tag":rights_sensitive,
         "concawe_field_counts":concawe_counts,
         "readme_claimed_installations":readme_rows.group(1) if readme_rows else "",
@@ -256,6 +261,9 @@ def main():
         f"- Facility-master rows classified as refinery by sector or route: {len(refinery_rows)}.",
         f"- Unique refinery facility IDs: {qa_summary['refinery_unique_facility_ids']}; countries represented: {qa_summary['refinery_country_count']}.",
         f"- Refinery rows with any Concawe lineage tag: {rights_sensitive}; direct Concawe id_feed/coord_feed/coord_source counts are {concawe_counts['id_feed']}/{concawe_counts['coord_feed']}/{concawe_counts['coord_source']}. No facility names, IDs or coordinates are exported. Provenance distributions, anchor coverage and aggregate totals are separately recorded.",
+        f"- Plant-master production total: {production_mt:.2f} Mt/y versus reported national refinery anchor {anchor_mt:.2f} Mt/y; difference {((production_mt-anchor_mt)/anchor_mt*100):.3f}% (scope/reconciliation check only).",
+        f"- Annual refinery heat demand: {heat_total/1e6:.2f} TWh/y; direct electricity: {aggregate_totals.get('electricity_direct_mwh',{}).get('sum_nonnull',0)/1e6:.2f} TWh/y; ETS-verified CO2: {aggregate_totals.get('verified_emissions_t_co2',{}).get('sum_nonnull',0)/1e6:.2f} Mt/y.",
+        f"- Derived aggregate heat intensity: {aggregate_totals.get('derived_heat_intensity_mwh_per_t',0):.3f} MWh/t; this is an annual screening ratio, not exchanger duty or measured process intensity.",
         "- The plant master is bottom-up pre-anchoring energy data. Carrier files are a separate anchored layer; do not sum them into the master.",
         "- Useful heat and hydrogen are not fuel carriers to add into totals; accounting_basis must be filtered before summing.",
         "- The aggregate production-to-anchor comparison is a scope/reconciliation check, not independent validation; annual heat intensity is a derived screening ratio, not a unit-operation parameter.",
