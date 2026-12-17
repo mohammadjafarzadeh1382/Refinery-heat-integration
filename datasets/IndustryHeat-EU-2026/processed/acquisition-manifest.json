@@ -1,0 +1,17 @@
+{
+  "record_id": "22728673",
+  "record_url": "https://zenodo.org/records/22728673",
+  "version": "1.2.0",
+  "version_doi": "10.5281/zenodo.22728673",
+  "concept_doi": "10.5281/zenodo.17414345",
+  "title": "IndustryHeat-EU: Harmonized Dataset of Industrial Final and Useful Energy Demand by Temperature Level for EU27 and Member States",
+  "publication_date": "2026-09-12",
+  "license": "cc-by-4.0",
+  "archive_filename": "industry_heat_eu_v1.2.0.zip",
+  "archive_size_bytes": 79524,
+  "publisher_checksum": "md5:cfbd67e25fb59fd0923f93e5f76b6c13",
+  "verified_md5": "cfbd67e25fb59fd0923f93e5f76b6c13",
+  "verified_sha256": "e7766bbedf7cd8c43141a2652bb02f6f8f96b454122dfee581d675a4ec907c30",
+  "extracted_file_count": 62,
+  "archive_member_count": 62
+}
