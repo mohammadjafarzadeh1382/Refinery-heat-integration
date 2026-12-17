@@ -33,7 +33,11 @@ def main():
             raise SystemExit("Unsafe member path or unexpected uncompressed size")
         with z.open(info) as src, a.output.open("wb") as dst:
             shutil.copyfileobj(src,dst,1024*1024)
-    if a.output.stat().st_size != MEMBER_BYTES or digest(a.output) != MEMBER_SHA:
+    actual_size = a.output.stat().st_size
+    actual_hash = digest(a.output)
+    print(f"Extracted member actual bytes={actual_size}; actual SHA-256={actual_hash}")
+    print(f"Expected member bytes={MEMBER_BYTES}; expected SHA-256={MEMBER_SHA}")
+    if actual_size != MEMBER_BYTES or actual_hash != MEMBER_SHA:
         a.output.unlink(missing_ok=True)
         raise SystemExit("Extracted ACCDB size/SHA-256 mismatch")
     print("Verified temporary public Component 2 ACCDB extraction; source ZIP untouched.")
