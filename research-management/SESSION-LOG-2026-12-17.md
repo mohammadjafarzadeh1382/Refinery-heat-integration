@@ -192,3 +192,8 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - TOTAL: retained Normandy and Grandpuits as separate sites and the 2019 conference / 2022 journal versions as one publication family. Added official Grandpuits March 2021 refining cessation and clarified that 2019–2022 is a publication identifier, not the historian time span.
 - Extended TOTAL source evidence from 22 to 24 rows and updated validator, QA and README.
 - Updated master register and current status. No raw Historian data, synthetic time series or graph-digitized values were added.
+
+### CI execution note — EORC / TOTAL audit
+
+- EORC workflow run `50120264238`, TOTAL workflow run `50120355276`, and master-register runs `50120264300`, `50120355368`, `50120467914` all ended with failure status before any steps were recorded. Direct job metadata show `runner_id=0`, empty `runner_name` and empty `steps`.
+- Classified as Runner assignment/infrastructure failure, not a validator result. No CI success claimed. CSV row counts and unique evidence IDs were independently checked from GitHub file contents (EORC 32; TOTAL 24; master register 46 unique records). Python validators still require execution on an available Runner.
