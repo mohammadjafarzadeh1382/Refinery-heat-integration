@@ -100,11 +100,11 @@ def parse_xlsx(data,label,file_name,inv,cols,obs,qa,sample_limit=None):
   inv.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,"max_row_reported":ws.max_row,
    "max_column_reported":ws.max_column,"header_row_detected":hi+1,"data_rows_nonempty":n,
    "columns_detected":len(headers),"numeric_cells":numeric,"nonempty_cells":nonempty,
-   "missing_cells_in_nonempty_rows":missing,"read_status":"read"})
+   "missing_cells_in_nonempty_rows":missing,"sampled_cells_retained":sampled,"sampling_limit":sample_limit if sample_limit is not None else "all","coverage_complete":(sample_limit is None or sampled==nonempty),"read_status":"read"})
   for h in headers:cols.append({"dataset_class":label,"source_file":file_name,"sheet":ws.title,
    "column_name":h,"variable_class":classify(h),"unit_from_header":unit_hint(h)})
   qa.append({"dataset_class":label,"file":file_name,"sheet":ws.title,"status":"profiled",
-   "details":f"{n} nonempty rows; {len(headers)} columns; numeric cells={numeric}"})
+   "details":f"{n} nonempty rows; {len(headers)} columns; numeric cells={numeric}; sampled cells retained={sampled}; sampling limit={sample_limit if sample_limit is not None else 'all'}"})
  wb.close()
 def parse_csv_bytes(data,label,name,inv,cols,obs,qa,sample_limit=None):
  text=data.decode("utf-8-sig",errors="replace")
@@ -163,7 +163,7 @@ def main():
    inv.append({"dataset_class":label,"source_file":path,"sheet":"CSV","max_row_reported":len(rows)+1,
     "max_column_reported":len(rows[0]) if rows else 0,"header_row_detected":1,"data_rows_nonempty":len(rows),
     "columns_detected":len(rows[0]) if rows else 0,"numeric_cells":"","nonempty_cells":"",
-    "missing_cells_in_nonempty_rows":"","read_status":"read"})
+    "missing_cells_in_nonempty_rows":"","sampled_cells_retained":sum(1 for row in rows for value in row.values() if value is not None and str(value).strip()),"sampling_limit":"all","coverage_complete":True,"read_status":"read"})
    qa.append({"dataset_class":label,"file":path,"sheet":"CSV","status":"profiled","details":f"{len(rows)} rows"})
  for label,zpath in ZIP_SOURCES:
   zp=ROOT/zpath
@@ -192,9 +192,11 @@ def main():
    "compressed_bytes":shard_path.stat().st_size,"sha256":digest})
  manifest={"format":"gzip-compressed UTF-8 CSV shards","encoding":"utf-8-sig",
   "shard_size_target":shard_size,"total_data_rows":len(obs),
+  "record_semantics":"one nonempty source-cell value per long-form row; not a process observation count",
+  "sampling_policy":{"xlsx_sources":"first 5,000 nonempty cells per sheet, row-major traversal","xlsx_members_inside_cobra_zip":"first 200 nonempty cells per sheet, row-major traversal","csv_sources":"all nonempty cells","selection_is_random":False,"sampling_is_lossless":False},
   "columns":fields,"shards":shard_manifest,
   "reconstruction":"Concatenate decompressed shard CSVs, keeping the header from the first shard only."}
- (OUT/"normalized-observations-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+ (OUT/"normalized-observations-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  write_csv(OUT/"source-qa-log.csv",qa)
  audit=[]; src=ROOT/"datasets/normalized/core-streams-canonical-v1.csv"
  if src.exists():
@@ -239,7 +241,9 @@ def main():
  report=["# Data profiling, normalization staging and QA report","",
  "Generated from the raw files present in this repository.","",
  "## Scope and limitations","",
- "- Source Excel/CSV values are preserved in a long-form staging table with file, sheet, row and column provenance.",
+ "- The long-form staging table stores one nonempty source-cell value per row with file, sheet, row and column provenance; its row count is not a count of process observations.",
+ "- XLSX extraction is bounded: at most 5,000 nonempty cells per sheet for listed workbook sources and 200 cells per sheet for XLSX members inside CoBra ZIP archives; CSV sources are exported in full. Selection is deterministic row-major sampling, not random sampling.",
+ "- The source-sheet inventory and sampling-coverage audit report which workbook sheets are incomplete; sampled staging rows must not be used as a complete source transcription.",
  "- Units are recorded only when explicitly stated in column headers; no unit conversion is guessed.",
  "- DLR ZIP tabular members are profiled; non-tabular members remain preserved in the original ZIP and are logged.",
  "- Non-refinery heat-pump, CO2 and DLR data remain separate from refinery operating data.",
@@ -253,7 +257,8 @@ def main():
  f"- Not testable: {st.get('not_testable',0)}","",
  "The source-reported duty is never overwritten. Discrepancies are recorded alongside independently recomputed Cp·ΔT values.","",
  "## Outputs","",
- "- source-sheet-inventory.csv: workbook/sheet/table dimensions and nonempty row counts.",
+ "- source-sheet-inventory.csv: workbook/sheet/table dimensions, total nonempty cells and retained-cell coverage metadata.",
+ "- sampling-coverage-audit.csv and STAGING-SAMPLING-COVERAGE-REPORT.md: explicit sheet-level sampling coverage and omitted-cell lower bounds.",
  "- column-dictionary.csv: original column names, conservative variable classes and header-based unit hints.",
  "- normalized-observations-long-part-*.csv.gz: gzip-compressed, one-million-row shards of source row/column/value records with provenance; concatenate after decompression if needed.",
  "- source-qa-log.csv: parsing errors, missing sources and file notes.",
