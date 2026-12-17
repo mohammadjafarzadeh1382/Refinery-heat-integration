@@ -144,14 +144,15 @@ def yaml_event_rows(path: str, document: dict) -> tuple[list[dict], list[dict]]:
     return event_rows, condition_rows
 
 
-def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float | None, str, bool]:
+def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float | None, str, bool, bool]:
     """Return seconds, detected format, and whether a calendar date was present."""
     value = value.strip()
     if not value:
-        return None, "", False
+        return None, "", False, False
     try:
         dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        return dt.timestamp(), "iso_datetime", True
+        has_seconds = bool(re.search(r"\d{2}:\d{2}:\d{2}", value))
+        return dt.timestamp(), "iso_datetime", True, has_seconds
     except ValueError:
         pass
     dmy = [
@@ -178,18 +179,18 @@ def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float |
     for fmt, name in date_formats:
         try:
             dt = datetime.strptime(value, fmt)
-            return dt.timestamp(), name, True
+            return dt.timestamp(), name, True, ("%S" in fmt)
         except ValueError:
             continue
     parts = value.split(":")
     try:
         if len(parts) == 3:
-            return float(parts[0]) * 3600 + float(parts[1]) * 60 + float(parts[2]), "hh_mm_ss", False
+            return float(parts[0]) * 3600 + float(parts[1]) * 60 + float(parts[2]), "hh_mm_ss", False, True
         if len(parts) == 2:
-            return float(parts[0]) * 60 + float(parts[1]), "mm_ss", False
-        return float(value), "numeric_seconds", False
+            return float(parts[0]) * 3600 + float(parts[1]) * 60, "hh_mm", False, False
+        return float(value), "numeric_seconds", False, False
     except ValueError:
-        return None, "unparsed", False
+        return None, "unparsed", False, False
 
 
 def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict], list[dict], list[dict]]:
@@ -258,10 +259,10 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
         if time_column:
             raw_time = (row.get(time_column) or "").strip()
             prefer_day_first = "ScenarioA_SingleComponent_Water" in info.filename
-            t, fmt, has_date = time_to_seconds(raw_time, prefer_day_first=prefer_day_first)
+            t, fmt, has_date, has_seconds = time_to_seconds(raw_time, prefer_day_first=prefer_day_first)
             if t is not None:
                 timestamp_formats[fmt] += 1
-                time_points.append((row_number, t, raw_time, has_date))
+                time_points.append((row_number, t, raw_time, has_date, has_seconds))
             elif raw_time:
                 timestamp_parse_failure_count += 1
                 if len(timestamp_parse_failures) < 100:
