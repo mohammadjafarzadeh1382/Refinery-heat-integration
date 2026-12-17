@@ -78,3 +78,13 @@ The archived public non-CBI ACCDB has now received a reproducible read-only sche
 - CI: schema run [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) and archive-validation run [49959101862](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862), both SUCCESS.
 
 **Disposition:** useful as facility, unit and energy-system context. The metadata inventory did not identify dedicated exchanger / hot-cold stream / HEN-connectivity or time-indexed historian tables. Component 1 is therefore not a stream-level HEN dataset and must not be used to infer missing thermal duties, Cp, enthalpy, exchanger performance or fouling history.
+
+
+## Component 2 ZIP internals — structural audit (17 December 2026)
+
+The three archived Component 2 ZIPs contain 248 file members (plus 9 directory entries) and 695,910,325 uncompressed bytes:
+- All-pollutant package: one ACCDB, 597,458,944 bytes uncompressed.
+- HEM package: 104 XLS files, 93,224,448 bytes.
+- Aerial-map package: 142 KMZ files plus one XLSX, 5,226,933 bytes.
+
+All member SHA-256 values are stored under datasets/EPA-2011-Refinery-ICR/validation/component2-zip-member-inventory.csv. ZIP CRC checks pass; no duplicate member names, unsafe paths, encrypted members or nested archives were found. The all-pollutant ACCDB is being schema-inspected in a separate read-only CI step from a temporary extraction; its uncompressed binary is not copied into the repository.
