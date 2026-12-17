@@ -1,0 +1,2 @@
+﻿path,row_number,label_column,invalid_value,timestamp_source,allowed_values
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_002/test_anormal_experiment_001.csv,400,Label (advanced/hard fault),0.5,19:46:30,0|1|2|3
