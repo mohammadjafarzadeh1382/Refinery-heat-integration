@@ -133,20 +133,17 @@ Source-internal label differences and 0.1 MW scope/rounding residuals are archiv
 The dedicated validation workflow completed successfully: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183. The tested commit is 1524373066f5e9de0e7d451c43875927dc08292f; QA log artifact ID 16944232382 is archived at https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49678331183/artifacts/16944232382. The workflow confirms deterministic source transcription and internal arithmetic checks, not historian validation. The next dataset in alphabetical directory order is continuous-distillation-miniplant-2025.
 
 
-## Added laboratory process dataset — continuous distillation mini-plant (2025/2026)
+## Continuous distillation mini-plant — archive and row-level QA (17 December 2026)
 
-- Source: Zenodo v1, DOI 10.5281/zenodo.17628963 (17 Nov 2025); related Scientific Data paper DOI 10.1038/s41597-026-08308-7 (1 Oct 2026).
-- Zenodo describes 28 experiments / 630 hours; paper summary says approx. 580 hours. The discrepancy is unresolved. Zenodo lists a 3.6 MB ZIP and MD5, while separate indexed record-statistics snapshots show 2.5 GB and 263.7 MB.
-- Metadata review completed for three scenarios, 30-second time series, sensor/actuator categories, anomaly-label families, direct/derived flow distinction and scientific exclusions.
-- Dataset is laboratory mini-plant data only. It is not a refinery/HEN source and explicitly excludes long-term fouling/coking/corrosion. Do not add rows to canonical refinery streams or count it as a new refinery.
-- ZIP download was attempted but DNS resolution for zenodo.org failed from the current runtime. No archive bytes, extracted CSV/YAML files, checksum verification or row-level QA exist in GitHub.
-- Metadata-only validator and workflow are stored in the dataset directory. Until the ZIP is acquired and audited, status remains METADATA_REVIEWED; BINARY_NOT_ACQUIRED; ROW_LEVEL_QA_BLOCKED.
-- Next alphabetical dataset folder: Crude-preheat-train-6H1C-literature-case.
-
-
-### CI metadata-only — continuous distillation mini-plant
-Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797 completed SUCCESS on commit 83862c027e7da722017f6eade10f53fd0009c38c. QA artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49680010797/artifacts/16945411359. The log passes source metadata, signal provenance, label schema and discrepancy checks, while explicitly marking the original ZIP as NOT_ACQUIRED and data-level QA as BLOCKED. Dataset status remains open.
-
+- The original Zenodo ZIP is committed once under `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip`; 3,563,071 bytes; MD5 and SHA-256 verified; ZIP CRC passed.
+- Inventory: 98 members, 45 CSVs, 28 YAMLs (all parse), 69,817 CSV rows; 28 time-series files / 69,528 timestamped records; 37 YAML anomaly events.
+- Time coverage: 69,528 rows at 30 seconds = 579.4 hours; summed first-to-last timestamps = 579.156 hours. This agrees with the 2026 paper's approximately 580 hours, while the Zenodo description/2025 preprint say 630 hours. Preserve the discrepancy.
+- Time-grid checks: 38,434 precise intervals exactly 30 seconds; 15 near 30 seconds; 3 longer non-nominal intervals; one repeated second-precision timestamp; zero out-of-order transitions. 31,047 intervals remain unresolved because of minute-only timestamp precision.
+- Six exact whole-row duplicates and one invalid advanced hard-fault label value 0.5 are preserved; no raw values changed.
+- All 37 YAML events map to paired CSV clock-window candidate rows. Calendar alignment: 23 clock-only, 8 single-day candidates, 5 multi-day ambiguities and one with no candidate day. Three complete perturbation windows contain candidate advanced codes 1→2→3. This is a label-window consistency test, not causal/physical validation.
+- CI [49959864487](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959864487) SUCCESS. Outputs are under the dataset's `validation/` directory.
+- Scientific boundary: measured laboratory mini-plant data only; not refinery HEN, refinery Historian or fouling/degradation evidence. No canonical refinery stream rows were added.
+- Remaining: sensor-range/calibration QA, process material-balance closure, source clarification for the 0.5 label and exact duplicate rows, and calendar-day crosswalk for ambiguous/clock-only events.
 
 ## Closed literature case — Crude preheat train 6H1C
 
