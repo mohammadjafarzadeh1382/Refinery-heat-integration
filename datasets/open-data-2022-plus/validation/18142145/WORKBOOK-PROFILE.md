@@ -111,6 +111,12 @@
 - Sheet Sheet1: 1062 candidate data rows; 9 effective columns; 0 duplicate full rows; header row 1; units row None.
   - Candidate columns: Refinery number, Region, Configuration Type, CO2 emissions from furnace and boilers (kg/bbl), CO2 emissions from SMR (kg/bbl), CO2 emissions from FCC (kg/bbl), H2 produced by SMR (kg/bbl), Coke produced by FCC (kg/bbl), CO2 emissions from refinery fuel gas (RFG) (kg/bbl)
 
+
+## Refinery ID and configuration crosswalk
+
+- Process-unit emissions rows: 1062; Figure 4a rows: 1062; matched unique refinery IDs: 1062.
+- See REFINERY-ID-CROSSWALK.csv and CONFIGURATION-CROSSWALK.csv for the ID-based join and detailed-to-aggregated configuration mapping.
+
 ## Uncertainty CSVs
 - Uncertainty of economic cost.csv: 500 rows × 6 columns; duplicate rows 0.
 - Uncertainty of emissions.csv: 1062 rows × 8 columns; duplicate rows 0.

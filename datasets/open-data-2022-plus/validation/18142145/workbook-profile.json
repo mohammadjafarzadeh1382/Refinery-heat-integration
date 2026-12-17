@@ -16727,6 +16727,75 @@
     ],
     "unresolved_read_reference_count": 5
   },
+  "refinery_id_crosswalk": {
+    "process_rows": 1062,
+    "figure4a_rows": 1062,
+    "matched_unique_refinery_ids": 1062,
+    "unmatched_ids": 0,
+    "configuration_mapping_rows": 10,
+    "configuration_mappings": [
+      {
+        "process_label": "Deep coking (FCC&GO-HC)",
+        "figure4a_label": "Deep (FCC&GO-HC)",
+        "refinery_count": 147,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      },
+      {
+        "process_label": "Deep coking (FCC)",
+        "figure4a_label": "Deep (FCC)",
+        "refinery_count": 70,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      },
+      {
+        "process_label": "Deep coking (GO-HC)",
+        "figure4a_label": "Deep (GO-HC)",
+        "refinery_count": 3,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      },
+      {
+        "process_label": "Deep cracking (FCC&GO-HC)",
+        "figure4a_label": "Deep (FCC&GO-HC)",
+        "refinery_count": 110,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      },
+      {
+        "process_label": "Deep cracking (FCC)",
+        "figure4a_label": "Deep (FCC)",
+        "refinery_count": 51,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      },
+      {
+        "process_label": "Deep cracking (GO-HC)",
+        "figure4a_label": "Deep (GO-HC)",
+        "refinery_count": 4,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      },
+      {
+        "process_label": "Hydroskimming",
+        "figure4a_label": "Hydroskimming",
+        "refinery_count": 503,
+        "status": "EXACT_LABEL_MATCH"
+      },
+      {
+        "process_label": "Medium (FCC)",
+        "figure4a_label": "Medium (FCC)",
+        "refinery_count": 96,
+        "status": "EXACT_LABEL_MATCH"
+      },
+      {
+        "process_label": "Medium (GO-HC)",
+        "figure4a_label": "Medium (GO-HC)",
+        "refinery_count": 12,
+        "status": "EXACT_LABEL_MATCH"
+      },
+      {
+        "process_label": "Mediumn (FCC&GO-HC)",
+        "figure4a_label": "Medium (FCC&GO-HC)",
+        "refinery_count": 66,
+        "status": "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+      }
+    ]
+  },
   "raw_files_modified": false,
   "scientific_boundary": "Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."
 }
