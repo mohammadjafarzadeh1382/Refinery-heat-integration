@@ -84,6 +84,6 @@ refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 
 refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3b,18,5000,18,0,True
 refinery_context,datasets/open-data-2022-plus/raw/14059681/Figure 2.xlsx,Figure 3c,24,5000,24,0,True
 refinery_real,datasets/normalized/core-streams-canonical-v1.csv,CSV,not_reported,all,4346,not_calculable,True
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,5056660,all,not_reported,5056660,False
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,6572472,all,not_reported,6572472,False
-process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,4904256,all,not_reported,4904256,False
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip::CoBra20241125/CoBra20241125.csv,CSV,5056660,all,5056660,0,True
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip::CoBra20250217/CoBra20250217.csv,CSV,6572472,all,6572472,0,True
+process_dynamic_experimental,datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip::CoBra20250218/CoBra20250218.csv,CSV,4904256,all,4904256,0,True
