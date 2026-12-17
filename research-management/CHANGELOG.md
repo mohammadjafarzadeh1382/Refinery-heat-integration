@@ -189,3 +189,16 @@
 - README، scientific suitability review، crude TBP CSV، Table3/Table4 CSVs، validator code و QA report ثبت شدند.
 - CI run 49961913581 SUCCESS؛ هر دو validator (stream/targets/assay/exchangers و retrofit-area/cost) اجرا شدند و artifact QA تولید شد.
 - disposition: CLOSED_FOR_PUBLISHED_CDU_HEN_RETROFIT_CASE_QA; DERIVED_CP_CORRECTED; NOT_RAW_HISTORIAN; NOT_INDEPENDENT_MEASURED_DUTY_VALIDATION.
+
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست دوازدهم: min-matches-benchmarks
+- upstream repo و commit ثابت‌شده 669fd082c747f886c949aacc427f00e80d0c5291 (2019-02-18; signature verified) تطبیق شد.
+- inventory: 51 MUC inputs، 54 derived MNM، 18 GAMS و 123 فایل hash؛ 1,537 رکورد MUC.
+- 51 crosswalk هم‌نام MUC/MNM معتبر؛ 6 مورد حذف utilityهای بلااستفاده در MNM؛ 1,750 residual-recurrence check و صفر failure؛ صفر ساختار معیوب و صفر critical flag.
+- provenance صحیح 48 core cases + سه MUC large-scale snapshot و شش large-scale MNM output ثبت شد؛ large_scale4–6 lineage شناخته‌شده دارند ولی MUC snapshot ندارند.
+- 10 review flag شامل HU1 direction در 6sp1، دو extra numeric field در 7sp4، سه MUC snapshot gap و چهار GAMS wall-clock seed script حفظ شدند.
+- تناقض README upstream درباره fixed seed در مقابل execseed مبتنی بر gmillisec(jnow) ثبت شد؛ واحدهای MUC نامشخص باقی ماندند.
+- عدم اجرای solver صریح شد: GAMS compile، legacy Python/Pyomo، CPLEX و Gurobi در این audit اجرا نشدند.
+- scientific suitability review، README/QA addendum، master register، checklist، current status و dataset index به‌روزرسانی شدند.
+- CI runs 49953005759 و 49953349492 هر دو SUCCESS.
+- disposition: CLOSED_FOR_ALGORITHMIC_MUC_MNM_BENCHMARK_AUDIT; EXCLUDE_FROM_REAL_REFINERY_STREAM_COUNTS; NOT_HISTORIAN; NO_SOLVER_REPRODUCTION_CLAIM.
