@@ -102,12 +102,24 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 ### Oil treatment and stabilization unit retrofit (2026)
 - Kaldybayeva et al. (2026), “Energy-Efficient Retrofit of Heat Exchange Networks for Oil Treatment and Stabilization Units at Oil Fields,” *Energies*, 19(3), 685. DOI: https://doi.org/10.3390/en19030685.
 - Article: https://www.mdpi.com/1996-1073/19/3/685
-- Paper reports a 4 Mt/y oil preparation and stabilization unit, hot/cold utilities and targets; Table 1 is embedded as an image, and the Data Availability Statement says data available upon request. Do not treat this as an oil refinery or claim its stream CSV has been archived.
+- Paper reports a 4 Mt/y oil preparation and stabilization unit, not a petroleum refinery. The publisher's indexed article text exposes Table 1 (six streams), Table 2 (seven exchangers/utilities), Table 3 (five evolved-network entries) and Table 4 (energy comparison); these published values are transcribed in streams/ and processed/. Supporting source data remain available from the corresponding author upon request; Table 5 is image-only in the accessible HTML and is not transcribed.
+- Independent QA recalculates CP from mass flow/Cp and exchanger areas from Q/(LMTD×K×0.9). Table 2/3 areas reproduce within 2%. Stream 4 source duty “15.373” is interpreted as 15,373 kW based on CP×ΔT but kept flagged for confirmation. Table 4 has a suspected ×10 utility-capacity scale issue and a USD 60 arithmetic discrepancy. See processed/QA-REPORT.md, AUTOMATED-QA.md and computed-audit.json. Do not present these published transcriptions as raw historian measurements.
 
 ### Saudi Aramco / Luberef Yanbu VDU B-1001 (2022)
 - Farooq and Almutairi (2022), “Pinch analysis spots design retrofits to support Aramco unit upgrades,” *Oil & Gas Journal*, 7 February 2022.
 - Article: https://www.ogj.com/refining-processing/article/14233848/pinch-analysis-spots-design-retrofits-to-support-aramco-unit-upgrades
 - The authors say the primary model used VDU historian data and Table 1 contains selected hot/cold stream data. The Table 1 image could not be reliably transcribed from the accessible page. Reported aggregate targets: at existing ΔTmin 34°C, hot and cold utilities 21.53 and 17.13 Gcal/h; at retrofit ΔTmin22°C, targets 19.5 and 15.1 Gcal/h. Potential heater reduction around2.0 Gcal/h and recovery/steam potential are reported. Do not claim stream-row CSVs are archived.
+
+### XpertSystems OIL-019 synthetic refinery sample (2026)
+- Source: https://huggingface.co/datasets/xpertsystems/oil019-sample, pinned revision a57667616d96ded1ea754097b08ae5c0871013b8. License: CC-BY-NC-4.0.
+- Repository: datasets/synthetic-refinery-data/OIL-019-XpertSystems/.
+- Eight CSVs, 210,820 rows, 30 refinery IDs and 360 process units. CI verifies file hashes, schemas, row counts, foreign keys, control/HX record counts and timestamp parsing.
+- The sample is synthetic and predominantly marginal Gaussian/uniform. Its labels are independently sampled; fouling is not runtime-conditioned; distillation temperature is not tray-conditioned; blending is not refinery-linked. QA identified one physically impossible FCC conversion value (102.17%). Use only as a software/pipeline test fixture; exclude from measured refinery evidence, supervised plant learning claims and industrial validation. License prohibits commercial use.
+
+### IndustryHeat-EU v1.2.0 (industrial energy statistics; not HEN stream data)
+- Repository: datasets/IndustryHeat-EU-2026/.
+- Archive inventory: 56 CSV tables, 28 geographic regions and 313 process-to-energy-group mappings. Integrity and archive checks passed. DOI/version metadata mismatch in the archive is documented.
+- Useful for macro industrial energy-context analysis only; it is not refinery-specific, does not contain exchanger-level streams, and must not enter the measured HEN stream benchmark.
 
 ### Carpet manufacturing retrofit (PINCHCO Case 11)
 - Industrial retrofit case note; only qualitative process/temperature diagrams, no complete machine-readable stream table.
