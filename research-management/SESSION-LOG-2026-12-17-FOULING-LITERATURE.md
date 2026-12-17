@@ -72,3 +72,12 @@ No novelty claim is approved at this stage. The matrix is a first-pass evidence 
 - Flagged: scalers applied before the 80/20 split in the documented flow; no chronology for split; Rf formula/units not disclosed despite U coefficients being predictor columns; model tensor sequence length 1; R² about 0.30; DNN/Hybrid narrative ranking inconsistency.
 - Updated FOU-37, literature README, acquisition register Section 22 and marked relationship with Apio et al. (2023) as unresolved rather than assuming same refinery.
 - No raw CSV or licence obtained; no author contacted.
+
+
+## TÜPRAŞ and Petrobras full-source lineage audits — 2026-12-17
+
+- Added `TUPRAS-IZMIR-2011-2013-INDUSTRIAL-FOULING-LINEAGE-AUDIT-2026-12-17.md`. Reconciled the 2011 DHP E-2 four-shell installation (1,710-day Rf trend; first-two-day baseline fit uses 45 feasible hourly observations) with the 2013 CDU E-1–E-18, two-train monitoring paper and the AIChE program abstract. Same İzmir site/software program, distinct physical units; AIChE abstract not a third dataset.
+- Added `PETROBRAS-FOULINGTR-MULTIREFINERY-DATA-LINEAGE-AUDIT-2005-2024-2026-12-17.md`. Reconciled the 2007 25-HX/360,000-bpd FoulingTR deployment, the 2011 HEATMODEL one-HX series (378+77=455 points, 604+245 days), the separate three-anonymized-refinery 2011 environmental case, and the 2024 18-year / >20-unit deployment review.
+- Important counting correction: the 2024 “>20 distillation units” refers to software implementation footprint, not >20 released raw datasets; publications from one FoulingTR software lineage must not be added as independent datasets without row/tag provenance.
+- Updated FOU-38/FOU-39, literature README, and acquisition register Sections 23–24.
+- No raw TÜPRAŞ or Petrobras records were obtained and no author/company contact was made. Both acquisition items remain OPEN.
