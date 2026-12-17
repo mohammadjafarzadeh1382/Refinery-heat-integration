@@ -89,3 +89,22 @@ The current evidence supports a reproducible computational assessment of selecte
 - Branch head after these additions: `90130f2df97f3ad606cfb8257a7cdba18549a1bf`.
 - PR #3 remains open, draft and unmerged.
 - No hosted GitHub Actions run is being reported as passing.
+
+
+## 7. Full-batch regeneration attempt — 2026-12-18
+
+### Workflow change
+- Updated `.github/workflows/pta-ci.yml` to grant `contents: write` and, on a successful push-triggered run under Python 3.12 only, commit the regenerated batch JSON, summary CSV and provenance manifest back to the working branch.
+- The commit step is guarded by `success()`, push-event filtering and the 3.12 matrix leg; the generated commit message uses `[skip ci]` to avoid a recursive run.
+- Workflow update commit: `54bde805c63182d3bb774dbe8f0a90c632ff2ff2`; workflow file was fetched back and verified.
+
+### Hosted execution outcome
+- Push-triggered PTA workflow run: [50182109955](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50182109955).
+- Both matrix jobs (Python 3.11 and 3.12) ended with `failure`.
+- GitHub exposed empty step arrays, null log URLs and no retrievable job logs. A direct attempt to fetch logs returned a missing-blob response.
+- Consequently, this run does not establish whether the runner started, whether the code executed, or whether the tests passed/failed. Do not classify it as a PTA implementation failure or a successful reproduction.
+- The branch head remains `54bde805c63182d3bb774dbe8f0a90c632ff2ff2`; no regenerated output commit was produced.
+- The exact batch JSON remains absent from the branch. Existing summary CSV and manifest are retained unchanged; their historic hashes are not represented as newly regenerated evidence.
+
+### Operational conclusion
+The automatic clean-runner regeneration and persistence path is now configured but remains unverified because the hosted jobs failed before exposing executable step/log evidence. The next valid route is to obtain a runner execution with visible steps/logs (or run the documented command in a controlled local checkout), then verify the generated JSON, schema, source hashes and manifest before committing. PR #3 remains draft and unmerged.
