@@ -11,6 +11,10 @@ This folder tracks papers and technical references relevant to refinery heat int
 5. HEN superstructure optimization study, Frontiers in Sustainability (2022). https://doi.org/10.3389/frsus.2022.976717
 6. HENS Unchained, Bandar Imam case study, Energies (2023). https://www.mdpi.com/1996-1073/16/12/4732
 
+## Fouling literature review
+
+- [Refinery preheat-train fouling literature review matrix — 2026-12-17](FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md): comparative extraction of 10 studies, evidence classification, dataset provenance, methods, validation limitations, research gaps and next-step protocol.
+
 ## Software and modeling references
 
 - DWSIM documentation and tutorials: https://dwsim.org/tutorials/en/index.html
