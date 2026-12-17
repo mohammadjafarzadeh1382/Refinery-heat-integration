@@ -1091,3 +1091,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Run: `50087568082` — SUCCESS.
 - کنترل تعداد ستون‌های Table 3 ابتدا یک خطای assertion در validator را آشکار کرد؛ validator از 10 به 11 ستون اصلاح شد، زیرا جدول شامل دو ستون مشخصه و نه ستون مبدل است.
 - داده خام همچنان موجود نیست؛ این موفقیت فقط ساختار schema/protocol و مرزبندی شواهد را تأیید می‌کند.
+
+
+## Automated verification
+- Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
+- Master dataset register integrity CI: run 50087894041 — SUCCESS.
