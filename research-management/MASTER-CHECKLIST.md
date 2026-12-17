@@ -18,7 +18,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 - [ ] P1-01 استخراج فهرست کامل فایل‌ها و پوشه‌ها در snapshot تاریخ‌دار.
 - [ ] P1-02 شمارش فایل‌ها بر اساس نوع، اندازه و پوشه؛ تفکیک باینری و متنی.
 - [ ] P1-03 شناسایی تکراری‌ها با hash و بررسی duplicate محتوا.
-- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 10 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
+- [ ] P1-04 ثبت تمام datasetها در master dataset register. (IN_PROGRESS؛ رجیستر اکنون شامل 11 منبع canonical بررسی‌شده است؛ پوشش کل مخزن هنوز ناقص است. alias مربوط به EU28 به‌صورت منبع مستقل شمارش نمی‌شود.)
 - [ ] P1-05 طبقه‌بندی هر مجموعه: measured / source-reported / transcribed / derived / estimated / simulated / synthetic / aggregate.
 - [ ] P1-06 ثبت site, unit, period, sampling interval, variables, rows, units و coverage.
 - [ ] P1-07 ثبت DOI/URL، صفحه/جدول، تاریخ دسترسی، licence و محدودیت انتشار.
@@ -376,3 +376,23 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] KAD-17 تکمیل CI stream arithmetic و PDM reconstruction؛ گزارش خروجی در مخزن ثبت شد.
 
 **Gate:** CLOSED FOR PUBLISHED PFD-DERIVED 8-STREAM VDU PINCH CASE QA / ALGORITHM REGRESSION; NOT RAW HISTORIAN; NOT INDEPENDENT MEASURED-DUTY VALIDATION; REUSE RIGHTS REVIEW REQUIRED.
+
+
+## رکورد ممیزی دیتاست یازدهم — Kuwait-refinery-CDU-preheat-train-2021 — 2026-12-17
+
+- [x] KWT-01 تأیید مقاله رسمی ScienceDirect، DOI 10.1016/j.csite.2021.101030 و مجوز CC BY 4.0.
+- [x] KWT-02 بررسی scope پالایشگاه/CDU؛ ثبت دو عبارت ظرفیت >400,000 و حدود170,000 bbl/day با محدوده نامشخص؛ عدم استفاده به‌عنوان throughput قطعی.
+- [x] KWT-03 تطبیق 12 ردیف Table A3: هشت hot stream و چهار مرحله متوالی یک crude feed path.
+- [x] KWT-04 محاسبه مجدد CP=|ΔH|/|ΔT|؛ اصلاح H8 از0.12810 به0.12795 و C1-HEN1 از0.57921 به0.58020 MW/K؛ حفظ مقادیر قبلی در audit.
+- [x] KWT-05 تطبیق 19 رکورد مبدل Table A2 شامل ID، مساحت، terminal temperatures، duty و train؛ 10 رکورد Train1 و 9 Train2.
+- [x] KWT-06 استخراج Appendix Table A1 شامل 16 نقطه liquid-volume/TBP؛ حفظ °F و افزودن ستون °C مشتق‌شده.
+- [x] KWT-07 تطبیق چهار نقطه Energy Targets در ΔTminهای12.5،20،25،30°C و pinch temperatures 135.8/123.3°C.
+- [x] KWT-08 تطبیق summary دو retrofit scenario و baseline furnace؛ limited 4MW و extensive 10.38MW reduction.
+- [x] KWT-09 استخراج کامل 9 رکورد Table3 و 15 رکورد Table4 برای area/capital cost؛ حفظ تکرارهای چاپی.
+- [x] KWT-10 بازحساب Table3 cost sum=443,763 USD؛ ثبت اختلاف‌های +1m² برای additional area دو ردیف E1/E4.
+- [x] KWT-11 بازحساب Table4 row cost sum=1,774,514 USD در برابر متن1,774,598 USD؛ ثبت اختلاف 84 USD بدون تغییر مقادیر.
+- [x] KWT-12 ایجاد validatorهای مستقل برای data stream/targets/assay/exchangerها و cost/area؛ CI run 49961913581 SUCCESS.
+- [x] KWT-13 تهیه scientific suitability review، QA report، cost reconciliation، README و acquisition log.
+- [x] KWT-14 ثبت منبع در master dataset register؛ رجیستر شامل 11 منبع canonical با 20 ستون.
+
+**Gate:** CLOSED FOR PUBLISHED CDU HEN / RETROFIT CASE QA; DERIVED CP CORRECTED; NOT RAW HISTORIAN; NOT INDEPENDENT MEASURED-DUTY VALIDATION; NO LONGITUDINAL FOULING DATA.
