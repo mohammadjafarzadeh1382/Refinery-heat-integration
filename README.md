@@ -69,6 +69,7 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - [Machine-readable raw-data priority register](datasets/RAW-REFINERY-DATA-PRIORITY-REGISTER.csv): source URLs, acquisition status, refinery specificity and suitability for heat-integration research.
 
 - [Executable study protocol v1.1](research-management/EXECUTABLE-STUDY-PROTOCOL-v1.1.md): predeclared case gates, estimands, analysis sequence, scenario rules, robustness criteria, conditional fouling gate and stop/go requirements. This is a protocol draft, not a report of completed model runs.
+- [G2 case eligibility worksheet](research-management/CASE-ELIGIBILITY-WORKSHEET-G2-2026-12-17.md): evidence-based provisional screening of PTA, fouling and temporal-validation eligibility; not final independent validation.
 ## Research design — 17 December 2026
 - [Provisional research design charter v1](research-management/RESEARCH-DESIGN-CHARTER-v1.md): scope, work packages, data boundaries, methods, validation hierarchy and stop/go gates.
 - [Research questions and testable hypotheses v1](research-management/RESEARCH-QUESTIONS-HYPOTHESES-v1.md): operational research questions, hypotheses, endpoints and analysis safeguards.
