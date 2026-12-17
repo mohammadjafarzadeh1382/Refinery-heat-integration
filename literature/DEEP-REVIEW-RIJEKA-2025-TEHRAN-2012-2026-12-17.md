@@ -186,7 +186,7 @@ Three training windows (1,000, 500 and 250 samples) and three prediction spans (
 | 250 | 50 | 5 | 7.35% | 9.55% |
 | 250 | 100 | 2.5 | 12.32% | 14.06% |
 
-The best table configuration is 250 samples (500 h of recent history) predicting the next 25 samples (50 h), with prediction MRE 8.07% (the abstract rounds this to about 8.06%). With a 50-sample / 100-h forecast, the best reported prediction MRE is 9.55%; at a 100-sample / 200-h forecast it is 14.06% in the table. The article's narrative also discusses approximately 11% MRE for a longer 200-h forecast in a distinct comparison; preserve the table/narrative distinction rather than silently harmonizing them.
+The best table configuration is 250 samples (500 h of recent history) predicting the next 25 samples (50 h), with prediction MRE 8.07% (the abstract rounds this to about 8.06%). With a 50-sample / 100-h forecast, the best reported prediction MRE is 9.55%; for a 100-sample / 200-h forecast, the table reports 14.06%. **The article is internally inconsistent at longer horizons:** its Results prose reports about 11% MRE for a 200-h prediction, and its Conclusions state about 11% for an extension to about 10 days. These are not equivalent to the Table 4 value of 14.06% for the 200-h span. Preserve both primary-source claims and flag the discrepancy; do not harmonize them without author clarification.
 
 The reported metric is MRE against the calculated Rf target. It is not temperature RMSE or error against deposit mass/thickness measured independently. The article describes multi-step-ahead prediction and updating as new measurements arrive.
 
