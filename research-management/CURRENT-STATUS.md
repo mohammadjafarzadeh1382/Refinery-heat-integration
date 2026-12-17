@@ -527,4 +527,19 @@ The next actual child directory after Nynas, `Oilfield-treatment-stabilization-2
 Request the author's full-precision stream/HEN workbook, Table 5 economic calculation workbook, and confirmation of Table 4 scale, USD 60 discrepancy and stream 4 notation. Public table QA is complete; source-workbook reconciliation is not.
 
 ### Next dataset folder
-The next actual child directory after Oilfield-treatment-stabilization-2026 in the current alphabetical datasets listing is open-data-2022-plus. Inspect its contents before deciding whether it is an independent dataset, collection index or administrative archive.
+The open-data-2022-plus collection has now passed acquisition-integrity QA; it contains six distinct Zenodo records and is not one homogeneous dataset. Individual content audits remain open.
+
+## ممیزی مجموعه open-data-2022-plus — 2026-12-17
+
+**Collection acquisition gate: CLOSED — 26/26 files verified against Zenodo source checksums and repository SHA-256. Individual scientific dataset gates remain OPEN.**
+
+- شش رکورد Zenodo و 26 فایل در مجموع 47,515,365 بایت ثبت شده‌اند؛ inventory پوشه raw دقیقاً با manifest منطبق است.
+- CI run 50011691100 SUCCESS؛ 26/26 فایل موجود، اندازه‌ها منطبق، SHA-256 و Zenodo source checksum همگی منطبق، صفر acquisition issue.
+- پنج رکورد CC BY 4.0 و یک رکورد 14258572 دارای CC BY-NC 4.0 است؛ مجوزها در سطح رکورد جدا نگه داشته می‌شوند.
+- رکوردهای collection: 18755474 (fouling experimental)، 14258572 (variable-capacity heat pump)، 6405324 (supercritical CO2 gas cooler)، 14059681 (refinery decarbonization context)، 15862451 (DLR CoBra demonstrator)، 23158813 (IndustryForge plant-level industrial energy/emissions).
+- 23158813 در README و data dictionary ناسازگاری version directory / plant row count دارد؛ قبل از استخراج داده refinery باید بررسی شود.
+- اصلاح downloader: Zenodo checksum واقعاً verify می‌شود؛ پیش از اصلاح، SHA-256 محاسبه و Zenodo checksum ذخیره می‌شد اما مقایسه نمی‌شد. validator مستقل نیز افزوده شد.
+- Collection به‌عنوان یک دیتاست واحد به داده‌های پالایشگاهی اضافه نمی‌شود؛ هر رکورد جداگانه ارزیابی می‌شود.
+
+### Next constituent dataset
+اولین منبع برای ممیزی محتوایی طبق اولویت کاربرد پژوهش، Zenodo 18755474 است: داده‌های آزمایشگاهی fouling، افت فشار و دما. Collection-level checksum verification به‌معنی scientific validation نیست.
