@@ -1065,3 +1065,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - گزارش تفصیلی: `research-management/FIRST-LEVEL-DATASET-COVERAGE-RECONCILIATION-2026-12-17.md`.
 - محدودیت: این کار فقط پوشش و یکپارچگی inventory را تأیید می‌کند؛ اعتبار علمی 47 پوشه یا دریافت raw Historian را تأیید نمی‌کند.
 - گام بعد ممیزی محتوایی: `datasets/independent-historian-validation/`، با بررسی پروتکل و status/schema و پیوند آن با REF-X؛ سپس ادامه پوشه‌های دارای شکاف مستندات به ترتیب الفبا.
+
+ 
+### نتیجه نهایی پوشش رجیستر و inventory CI
+- Master-register integrity run 50086364038: SUCCESS — 46 شناسه یکتا، 54 مسیر پوشه، صفر مسیر مفقود.
+- Repository inventory run 50086355871: SUCCESS — 1,062 فایل، 210 پوشه، 511,536,369 بایت، سه گروه duplicate دقیق؛ 47 پوشه سطح اول در coverage CSV دقیقاً یک‌بار ثبت شده‌اند.
+- اجرای تکراری master-register run 50086355788 نیز SUCCESS شد.
+- شکست قبلی inventory به‌علت چهار پوشه تازه‌افزوده‌شده در coverage CSV بود؛ چهار ردیف تکمیل شد و اجرای مجدد PASS شد.
+- گزارش پوشش با شماره CIها به‌روزرسانی شد.
