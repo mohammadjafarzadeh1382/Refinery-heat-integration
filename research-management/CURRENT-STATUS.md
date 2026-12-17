@@ -1427,3 +1427,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - این سند پیش‌ثبت روش است؛ اجرای PTA، تأیید نوآوری، نهایی‌شدن caseها یا عبور از آزمون‌ها را ادعا نمی‌کند.
 - وضعیت Phase 2 همچنان IN_PROGRESS است.
 - اقدام بعدی: تکمیل case eligibility worksheet و ممیزی کفایت ورودی‌ها، سپس پیاده‌سازی و آزمون واحد PTA با benchmarkهای مستقل از caseهای صنعتی.
+
+
+## غربالگری اولیه صلاحیت مطالعات — G2 — 2026-12-17
+
+- سند `research-management/CASE-ELIGIBILITY-WORKSHEET-G2-2026-12-17.md` بر اساس رجیستر انتخاب مطالعات و گزارش‌های QA موجود ایجاد شد.
+- نتیجه موقت: سه مورد Zawia naphtha reformer، Shiraz distillation و یک نسخه از lineage زاویا CDU برای پیاده‌سازی PTA حالت پایا نامزد هستند؛ Kaduna فقط benchmark ثانویه بازتولید الگوریتم است.
+- این سه مورد، سه مجموعه Historian مستقل نیستند و هیچ‌کدام اعتبارسنجی مستقل حسگر/داده خام را فراهم نمی‌کنند.
+- G2 فقط برای شروع پیاده‌سازی PTA به‌صورت PROVISIONAL GO است؛ بازبینی مستقل رونویسی‌ها، مرزبندی جریان‌ها، مجوزها و checklist سند هنوز لازم است.
+- Fouling و temporal validation همچنان از این تصمیم عبور نکرده‌اند.
