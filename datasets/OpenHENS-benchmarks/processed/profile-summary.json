@@ -1,0 +1,18 @@
+{
+  "upstream_repository": "https://github.com/waikato-ahuora-smart-energy-systems/OpenHENS",
+  "upstream_revision": "5081babe185e2b9c415970de7d269849ac02300b",
+  "case_csv_count": 18,
+  "process_stream_count": 213,
+  "hot_stream_count": 123,
+  "cold_stream_count": 90,
+  "raw_file_count": 19,
+  "raw_bytes": 31292,
+  "qa_flag_count": 3,
+  "critical_flag_count": 0,
+  "delimiter_counts": {
+    "semicolon": 16,
+    "comma": 2
+  },
+  "classification": "mixed-sector academic/industrial HEN benchmark archive; not refinery-only",
+  "data_use_boundary": "Original CSV/XLSX files are immutable inputs. MIT software licence does not automatically grant separate rights to underlying third-party literature datasets."
+}
