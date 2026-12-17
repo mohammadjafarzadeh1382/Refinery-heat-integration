@@ -1215,3 +1215,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - TOTAL: 2019 conference and 2022 journal papers are versions of the same two-site case family, not separate datasets. Normandy cleaning schedule is illustrative; Grandpuits hydraulic model preliminary/under validation.
 - TotalEnergies' official sources establish Grandpuits crude refining ceased in March 2021. The repository suffix `2019-2022` is publication lineage, not a proven process-data period. TOTAL source ledger increased from 22 to 24 records and validator updated.
 - Master register updated. No raw historian acquired, no synthetic observations created, and no model independently reproduced.
+
+### CI وضعیت EORC / TOTAL audit
+
+- Workflowهای EORC و TOTAL و master register اجرا شدند، اما jobها با `runner_id=0`، نام Runner خالی و `steps=[]` خاتمه یافتند. Runها: EORC `50120264238`, TOTAL `50120355276`, master register `50120264300`, `50120355368`, `50120467914`.
+- این وضعیت تخصیص‌نیافتن Runner است؛ هیچ مرحله validator اجرا نشده است. بنابراین CI نه موفق و نه از نظر محتوای validator ناموفق ارزیابی می‌شود. فایل‌ها و CSVها در GitHub بازخوانی و ساختار CSV/تعداد ردیف‌ها با بررسی مستقل محتوا کنترل شدند؛ اجرای واقعی Python validator همچنان نیازمند Runner فعال است.
