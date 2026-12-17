@@ -109,3 +109,10 @@ The ICR is therefore accepted as a **public multi-refinery context and feed-chem
 - CI: .github/workflows/validate-epa-icr.yml.
 
 The CI checks original manifest byte counts and SHA-256, PDF/ZIP/ACCDB signatures, ZIP CRC and member inventory, Component 1 schema output consistency, the docket crosswalk and Component 3 transcription arithmetic. These checks establish file integrity and internal transcription consistency only; they do not certify EPA laboratory measurements or establish missing stream-level thermal evidence.
+
+
+## EPA public-asset reconciliation — 17 December 2026
+
+The current EPA landing page was rechecked against the committed manifest and docket crosswalk. It explicitly lists the Component 3 non-CBI Excel workbook and eight separate Component 4 companion summary spreadsheets, in addition to the memo PDFs. The PDFs are archived, but the companion spreadsheets and Component 3 workbook are not. EPA also directs users to individual facility submissions in docket documents 0064–0069; these have not been screened and archived as a complete public/non-CBI set. Two standalone Component 2 ACCDB files remain unmirrored. See [EPA public asset and access-boundary audit](EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md) and the expanded [docket crosswalk](EPA-DOCKET-ITEM-CROSSWALK.csv).
+
+**Scientific disposition unchanged:** these materials provide facility/unit, emissions/source-test and feed-chemistry context. They do not provide a complete exchanger-level HEN or raw fouling/Historian time series. CBI material is excluded.
