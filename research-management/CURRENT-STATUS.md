@@ -1488,3 +1488,15 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Added case QA, source-version audit, and a source-hash-guarded run entry to `scripts/run_pta_reference_cases.py`.
 - The summary CSV and provenance manifest have not yet been regenerated after the runner update. GitHub Actions remains unresolved; latest run 50156132392 failed with both Python matrix jobs returning `steps=null` and no logs URL. Previous job-log requests returned 404. Do not claim CI pass.
 - Raw Historian/time-series/fouling data and independent refinery validation remain unavailable.
+
+
+## Zawiya CDU source-version crosswalk — 2026-12-18
+
+- Directly compared Rahouma et al. (2022) Table 1 p.6/Figure 5 p.11, Rashed et al. (2024) Table 1 pp.112–113 and Ali et al. (2026) Table 1 pp.157–158.
+- 2024 and 2026 stream tables match at displayed precision for all nine streams and are treated as one data lineage.
+- 2022 repeats the same Ts/Tt/CP values but its cold ΔH entries do not match CP×|ΔT|: C-1 residual +2,011.296 kW; C-2 residual −2,385.592 kW; C-3 residual +0.043 kW. Figure 5 also shows C-2 53,951.2 kW vs Table 1 53,915.2 kW.
+- 2022 Table 1 ΔH net deficit = 12,948.3 kW; CP×|ΔT| net deficit = 12,574.342 kW. 2022 reported QHmin−QCmin = 12,948.7 kW. The 2022 QHmin cannot be reproduced from the published CP/T inputs with standard PTA.
+- The 2024/2026 tables yield net duty 12,574.328 kW and target difference 12,574.342 kW. No source values were altered or combined.
+- Full calculation: `research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md`.
+- Status: 2024/2026 selected for reproducible PTA; 2022 retained as a conflicting source record pending original HINT input or author clarification. This is not independent plant validation.
+- PTA CI path filters now include the Zawiya CDU 2026 CSV for both push and pull_request events. Latest workflow run 50157358447 still failed with both jobs returning steps=null and logs_url=null; root cause remains undetermined.
