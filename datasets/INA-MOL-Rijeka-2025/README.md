@@ -26,3 +26,14 @@ The source PDF is preserved at `datasets/raw-public-binaries/Papers/Rijeka-fouli
 No raw historian records, timestamps, tag dictionary, laboratory sample timestamps, cleaning work orders or row-level QA outputs are currently stored here. Do not generate surrogate rows or digitize figures and label them raw. The inferred clean/dirty U and fouling resistance are derived/model-dependent quantities.
 
 Related INA/MOL Rijeka studies from 2022 and 2025 are cross-referenced in the canonical audit. Exact data reuse and exchanger identity across publications remain unresolved; do not count them as separate independent datasets without a crosswalk.
+
+
+## Technical review notes (2026-12-17)
+
+- The selected 61,170-row cycle is post-overhaul through the next shutdown; it is not the whole one-year history described in the article.
+- The 5,000-point clean/initiation baseline is based on operator discussions. The next 1,000 points are used to observe early divergence, not as a conventional independent accuracy test set.
+- (R_f) is inferred from dirty and model-predicted clean (U), not directly measured. Raw paired hot/cold data and Cp/property alignment are unavailable, so no independent row-level heat-balance reconciliation is possible.
+- The article assumes (C_min = m_H c_{p,H}) in its effectiveness derivation; verify against both side heat-capacity rates if source data are acquired.
+- Emissions/economic results are estimates based on assumed furnace efficiency and fuel-gas properties.
+
+See the expanded technical limitations in `QA-REPORT.md` and the cross-publication lineage audit in `../../literature/INA-MOL-RIJEKA-REFINERY-FOULING-DATASET-AUDIT-2021-2025-2026-12-17.md`.
