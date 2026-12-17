@@ -1,0 +1,75 @@
+{
+  "dataset_id": "ZENODO_18755474",
+  "source_record": "https://zenodo.org/records/18755474",
+  "version_doi": "10.5281/zenodo.18755474",
+  "license": "CC BY 4.0",
+  "physical_domain": "mobile particulate-fouling test equipment at Mokra cement production plant",
+  "not_a_refinery_dataset": true,
+  "join_policy": "same configuration and normalized session; nearest timestamp only; no interpolation; no cross-session join",
+  "tolerance_policy": "0.51 s for approximately 1 s temperature sampling; otherwise half the median temperature interval plus 0.1 s",
+  "matched_session_count": 11,
+  "pressure_only_session_count": 3,
+  "temperature_only_session_count": 2,
+  "candidate_long_rows": 275458,
+  "shard_size_target": 50000,
+  "shards": [
+    {
+      "file": "pressure-temperature-candidate-panel-part-001.csv.gz",
+      "first_row": 1,
+      "last_row": 50000,
+      "rows": 50000,
+      "compressed_bytes": 514365,
+      "sha256": "be729bf670a51211f51f29e97644e7a3cd26850e1ec0513f37e83fcfa06a9be7"
+    },
+    {
+      "file": "pressure-temperature-candidate-panel-part-002.csv.gz",
+      "first_row": 50001,
+      "last_row": 100000,
+      "rows": 50000,
+      "compressed_bytes": 372106,
+      "sha256": "6b9242c50595bf065b473eb5e5dc0b1a18acff83b23230be69ca38f633ee142b"
+    },
+    {
+      "file": "pressure-temperature-candidate-panel-part-003.csv.gz",
+      "first_row": 100001,
+      "last_row": 150000,
+      "rows": 50000,
+      "compressed_bytes": 366330,
+      "sha256": "761148b357604520793dac0162b08336dcd5e89e536928a261b8459f32b364a0"
+    },
+    {
+      "file": "pressure-temperature-candidate-panel-part-004.csv.gz",
+      "first_row": 150001,
+      "last_row": 200000,
+      "rows": 50000,
+      "compressed_bytes": 368669,
+      "sha256": "ea5ba4f2b6d280d300880520149874bb4e82ebf1390840a826bd56987ebff0f6"
+    },
+    {
+      "file": "pressure-temperature-candidate-panel-part-005.csv.gz",
+      "first_row": 200001,
+      "last_row": 250000,
+      "rows": 50000,
+      "compressed_bytes": 368552,
+      "sha256": "3a9d3a991ed848bc263d08665d8df2394b5bd4457d848ddcc66967fa3ca51acc"
+    },
+    {
+      "file": "pressure-temperature-candidate-panel-part-006.csv.gz",
+      "first_row": 250001,
+      "last_row": 275458,
+      "rows": 25458,
+      "compressed_bytes": 187484,
+      "sha256": "916b22b091751d2a80cdf8f2b0ec143e729fb76a404111aa77e89452ddd89ab7"
+    }
+  ],
+  "unmatched_pressure_channel_pairs": 20571,
+  "measurement_quality_eligible_rows": 275264,
+  "scientific_model_training_eligible_rows": 0,
+  "critical_limitations": [
+    "SS and TS physical meanings and sensor positions remain unconfirmed.",
+    "Sensor calibration and uncertainty are not available.",
+    "Gas flow, particle mass loading, particle size distribution and equipment geometry are not complete.",
+    "Cleaning, baseline reset and operating-event metadata are unavailable.",
+    "This cohort supports method development and pressure/temperature response analysis, not refinery field validation."
+  ]
+}

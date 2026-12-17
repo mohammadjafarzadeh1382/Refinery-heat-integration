@@ -1,0 +1,12 @@
+﻿configuration,session_date,session_period,pressure_source_file,temperature_source_file,pressure_records,temperature_channels,temperature_records_per_channel,temperature_median_sampling_step_seconds,nearest_match_tolerance_seconds,matched_pressure_channel_pairs,unmatched_pressure_channel_pairs,median_absolute_time_offset_seconds,maximum_absolute_time_offset_seconds
+SS,2024-11-04,AM,2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_Raw_data_SS_temperatures_long-term.xlsx,3390,7,3765,1.0,0.51,23716,14,0.0,0.001
+SS,2024-11-04,PM,2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_Raw_data_SS_temperatures_long-term.xlsx,3635,7,4200,1.0,0.51,25088,357,0.0,0.0
+SS,2024-11-05,PM,2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_Raw_data_SS_temperatures_long-term.xlsx,3321,7,422,10.0,5.1,23247,0,3.0,5.0
+SS,2024-11-06,AM,2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_Raw_data_SS_temperatures_long-term.xlsx,3129,7,361,10.0,5.1,20951,952,3.0,5.0
+TS,2024-11-15,AM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,3003,8,321,10.0,5.1,23864,160,3.0,5.0
+TS,2024-11-15,PM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,3954,8,361,10.0,5.1,26848,4784,2.5,5.0
+TS,2024-11-16,PM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,4435,8,341,10.0,5.1,27288,8192,3.0,5.0
+TS,2024-11-17,PM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,3622,8,358,10.0,5.1,23488,5488,2.5,5.0
+TS,2024-11-18,AM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,3716,8,421,10.0,5.1,29568,160,2.5,5.0
+TS,2024-11-18,PM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,3495,8,421,10.0,5.1,27600,360,2.5,5.0
+TS,2024-11-19,AM,2024_11_Raw_data_TS_pressure drop_long-term.xlsx,2024_11_Raw_data_TS_temperatures_long-term.xlsx,2988,8,361,10.0,5.1,23800,104,3.0,5.0

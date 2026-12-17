@@ -1,0 +1,6 @@
+﻿side,configuration,session_date,session_period,source_file,sheet_name,records,first_timestamp,last_timestamp,reason
+pressure_only,SS,2024-10-29,unspecified,2024_10_Raw_data_SS_pressure drop_short-term.xlsx,20241029_deltaP,2203,2024-10-29T14:56:22,2024-10-29T15:33:07,no unambiguous same-configuration temperature session
+pressure_only,SS,2024-11-05,AM,2024_11_Raw_data_SS_pressure drop_long-term.xlsx,2024_11_5_AM,2882,2024-11-05T10:33:38,2024-11-05T11:21:39,no unambiguous same-configuration temperature session
+pressure_only,TS,2024-11-13,unspecified,2024_11_Raw_data_TS_pressure drop_short-term.xlsx,20241113_deltaP,7127,2024-11-13T14:02:35,2024-11-13T16:01:21,no unambiguous same-configuration temperature session
+temperature_only,SS,2024-11-06,PM,2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_06_PM,2527,2024-11-06T16:20:00,2024-11-06T17:20:00,no unambiguous same-configuration pressure session
+temperature_only,SS,2024-11-07,unspecified,2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_07,1939,2024-11-07T10:00:00,2024-11-07T10:46:00,no unambiguous same-configuration pressure session
