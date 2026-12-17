@@ -61,3 +61,13 @@ Figures show historical and predicted profiles, but they are not raw measurement
 4. Request the validation report and measured-vs-model hydraulic residuals for Grandpuits.
 5. Request the full 2022 journal article and compare any additions against the 2019 proceedings before updating the evidence ledger.
 6. Obtain written permission for research use and redistribution.
+
+## 2026-12-17 site chronology and identifier-scope extension
+
+TotalEnergies' official announcement of 2020-09-24 stated that crude refining at Grandpuits would end in Q1 2021; the company's official Grandpuits site states that refining stopped in March 2021. This chronology does not establish the date range of the SmartPM monitoring data, which the paper does not disclose.
+
+The `2019-2022` suffix in the repository evidence-family ID denotes the conference/journal publication lineage, not a continuous operating dataset period. The 2019 conference paper and 2022 journal article remain related versions of the same two-site case family, not two independent datasets.
+
+The source-evidence ledger now contains 24 rows, including the official site-closure chronology and an explicit repository-scope record. The raw Historian export remains unavailable. Normandy's cleaning schedule remains illustrative; Grandpuits hydraulic simulation remains preliminary/under validation as stated by the paper.
+
+Comparative audit: `literature/EORC-TOTAL-THERMOHYDRAULIC-FOULING-AUDIT-2026-12-17.md`.
