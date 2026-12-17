@@ -42,7 +42,7 @@ PTBR-040,2013 proceedings results,Post-preflash section,excluded,status,source_r
 PTBR-041,2013 proceedings results,Network equipment and flowsheet source,Oliveira_Filho_2009,publication_lineage,source_reported,2013 paper refers to 2009 for full flowsheet and exchanger data
 PTBR-042,2013 proceedings results,Stream-data source,Assis_2012,publication_lineage,source_reported,2013 paper states stream data were based on Assis et al. 2012
 PTBR-043,2013 proceedings results,Fouling-rate model,linear_assumed,model_class,source_reported,Upstream rate 0.7e-11 and downstream 1.6e-11 m2K/J
-PTBR-044,2013 proceedings results,Optimization horizon,105,weeks,source_reported,Weekly discretization; modelled planning horizon, not observed historian period
+PTBR-044,2013 proceedings results,Optimization horizon,105,weeks,source_reported,"Weekly discretization; modelled planning horizon, not observed historian period"
 PTBR-045,2013 proceedings results,Reported cleaning actions,65,actions,source_reported,Optimization result; not actual plant maintenance events
 PTBR-046,2009 publisher abstract,Real refinery network,one,Brazilian_refinery_case,source_reported,Petrobras access acknowledged; exact site and tag identity not disclosed in accessible record
 PTBR-047,Availability,2011 row-level historian export,not_publicly_obtained,status,repository_assessment,Only published counts/figures available; no original 455-row file acquired
