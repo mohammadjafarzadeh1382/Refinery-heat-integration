@@ -521,7 +521,7 @@ The next actual child directory after Nynas, `Oilfield-treatment-stabilization-2
 - Machine report: processed/computed-audit.json; human report: processed/AUTOMATED-QA.md and processed/QA-REPORT.md.
 - Scientific review: datasets/Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md.
 - CI runs 50010848189 and 50010813597 — SUCCESS; calculation, artifact upload and output commit steps passed.
-- Master dataset register now contains 16 records and 20 columns; OPSU, cement-plant fouling and heat-pump benchmarks remain separate from refinery plant cases.
+- Master dataset register now contains 17 records and 20 columns; OPSU, cement-plant fouling, heat-pump and sCO2 benchmarks remain separate from refinery plant cases.
 
 ### Remaining acquisition
 Request the author's full-precision stream/HEN workbook, Table 5 economic calculation workbook, and confirmation of Table 4 scale, USD 60 discrepancy and stream 4 notation. Public table QA is complete; source-workbook reconciliation is not.
