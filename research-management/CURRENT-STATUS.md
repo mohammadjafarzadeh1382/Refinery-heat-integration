@@ -1141,3 +1141,22 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - یافته باز: محاسبه FCP×ΔT در سمت‌های جداگانه مبدل‌ها، با وجود تطبیق totals، تا 1,156.9 kW اختلاف نشان می‌دهد. علت (flow split، مبنای جریان، یا خطای جدول) از منبع قابل تعیین نیست؛ هیچ مقداری اصلاح نشده است.
 - خروجی‌ها: QA report، دو CSV تشخیصی، validator و workflow مستقل. CI run `50101113860` SUCCESS.
 - محدودیت: داده steady-state منتشرشده است، Q را نویسندگان از operating inputs محاسبه کرده‌اند؛ raw Historian و اندازه‌گیری مستقل duty نیست.
+
+
+## Aggregate refinery evidence QA update — 2026-12-17
+
+### Suez ADU 2023
+- Detailed source/provenance QA: `datasets/Suez-refinery-ADU-2023/QA-REPORT.md`; recalculation: `validation/scenario-recalculation.csv`.
+- Mode 1 Table 3 hot saving = 13.49%; cold saving from Table 3 = 11.69%, while narrative cooler sum/target gives 12.40%. Preserve the distinct source bases.
+- Mode 2 Table 4 graphical savings = 21.13% hot and 19.68% cold. The prose/conclusion target discrepancies remain open and source-literal.
+- Confidential Table S1 was not obtained. This remains aggregate scenario evidence, not stream-level HEN or Historian data.
+
+### Swedish refinery 2020
+- Detailed QA: `datasets/Swedish-refinery-2020/QA-REPORT.md`; arithmetic checks: `validation/aggregate-reconciliation.csv`.
+- Aggregate identities reconcile: 1,226−409=817 MW; 650+167=817 MW; 409+25=434 MW. The 146 MW hot/cold inventory difference is not a closed energy-balance residual.
+- 212 streams (122 hot, 90 cold) are reported, but individual rows are unavailable. Preem LYR citations establish source-family linkage only; 2008 vs 2010 screenshot dates mean row-level overlap remains unproven.
+
+### Project-level interpretation
+- These two source packages improve aggregate refinery evidence and literature lineage documentation; they do not supply raw timestamps, tag dictionaries, fouling resistance trends, cleaning events or pressure-drop histories.
+- Independent refinery Historian validation remains blocked. Keep all aggregate, published-table, calculated, digitized, simulated and synthetic evidence classes separate.
+- Next source audit: time-resolved industrial deposit-aging/fouling evidence under `industrial-refinery-fouling/PREEM-US`; treat as pending until full source and data boundaries are verified.
