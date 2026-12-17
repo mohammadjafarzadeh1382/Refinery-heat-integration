@@ -1,6 +1,6 @@
 # وضعیت جاری پژوهش — داشبورد اصلی
 
-**آخرین به‌روزرسانی:** 2026-12-17 — تکمیل مستندات staging، ثبت رجیستر، ممیزی IndustryForge و تثبیت گیت‌های canonical  
+**آخرین به‌روزرسانی:** 2026-12-17 — بازسازی پوشش 47 پوشه datasets، اصلاح alias و افزودن کنترل CI  
 **مخزن:** Japharzadeh/Refinery-heat-integration
 
 ## وضعیت کلان
@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | اسناد مرکزی و README موجود؛ تطبیق رجیستر شواهد، تعیین مسئول/بازبین و ثبت نهایی baseline مدیریتی هنوز باز است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | snapshot کامل 1,062 فایل و 210 پوشه ثبت شد؛ 43 پوشه سطح اول datasets وجود دارد؛ 885 فایل متن، 72 باینری شناخته‌شده و 105 فایل .dat مبهم شناسایی شدند؛ پوشش همه منابع و raw Historianها همچنان ناقص است |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | snapshot تاریخی 1,062 فایل و 210 پوشه در commit مبنا ثبت شده است؛ بازبینی مستقیم Git tree در main با commit `52827bdaef92c8988b9b388a969bcdf01b6bc762` تعداد 1,217 فایل، 223 directory entry و 47 پوشه سطح اول datasets را نشان داد؛ پوشش 47 پوشه بازسازی و کنترل CI افزوده شد؛ پوشش علمی منابع و raw Historianها همچنان ناقص است |
 | 2 | مرور نظام‌مند ادبیات | IN_PROGRESS | دو مرور نظام‌مند 2026 با خروجی‌های 43 و 51 مطالعه نقد شده‌اند؛ جست‌وجوی چندپایگاهی مستقل، deduplication و غربالگری PRISMA خود پروژه هنوز باقی است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -719,7 +719,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - درخواست داده و clarification برای E101 CBA آماده شد؛ وضعیت DRAFT / NOT SENT باقی است.
 - raw historian الجزایر دریافت نشده و اعتبارسنجی مستقل صنعتی انجام نشده است.
 
-- پوشش مستندات 43 پوشه سطح اول datasets در FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv ثبت شده است؛ این فقط ممیزی وجود فایل‌های مستندات است، نه تأیید علمی یا بستن همه بررسی‌ها.
+- پوشش مستندات 47 پوشه سطح اول datasets در FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv در snapshot فعلی main ثبت شده است؛ این فقط ممیزی وجود فایل‌های مستندات است، نه تأیید علمی یا بستن همه بررسی‌ها.
 
 ## جلسه کاری افزوده — 2026-12-17: PINCHCO Case 24 source re-extraction and benchmark QA
 
@@ -924,7 +924,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 ### کنترل رجیستر
 - دو ردیف کاملاً خالی از MASTER-DATASET-REGISTER.csv حذف شدند؛ 29 رکورد معتبر باقی است.
 - وضعیت بازبینی INA و تاریخ بررسی Polish در رجیستر به‌روزرسانی شد.
-- این 29 رکورد، تعداد خانواده‌ها/ورودی‌های ثبت‌شده است؛ با شمار پوشه‌های سطح اول datasets/ یکی نیست. شمارش قبلی 43 پوشه قدیمی است؛ snapshot فعلی API تعداد 46 پوشه سطح اول نشان می‌دهد و پوشش کامل این پوشه‌ها در رجیستر هنوز انجام نشده است.
+- این 29 رکورد، تعداد خانواده‌ها/ورودی‌های ثبت‌شده است؛ با شمار پوشه‌های سطح اول datasets/ یکی نیست. شمارش قبلی 43 پوشه قدیمی است؛ snapshot فعلی API تعداد 47 پوشه سطح اول نشان می‌دهد و پوشش کامل این پوشه‌ها در رجیستر هنوز انجام نشده است.
 - CI اختصاصی Polish و INA پس از تغییرات مستندسازی در فهرست runهای همین commitها ظاهر نشد؛ بنابراین PASS جدید CI اعلام نمی‌شود. تست‌های ساختاری قبلی در اسکریپت‌ها موجودند اما اجرای تازه‌شان در این مرحله تأیید نشده است.
 
 
@@ -1052,3 +1052,16 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 ### وضعیت پژوهش
 ممیزی اسناد منتشرشده، lineage، رجیستر و QA ساختاری پیشرفت قابل‌توجهی داشته است. گلوگاه اصلی همچنان دریافت حداقل یک مجموعه خام Historian پالایشگاهی با timestamps، tag dictionary، units، quality flags و cleaning-event log است. تا آن زمان، مقالات 1,240/1,174 روزه، 61,170 رکوردی و 57,225 رکوردی صرفاً شواهد/درخواست داده‌اند، نه داده خام موجود در مخزن.
+
+
+## اصلاح ممیزی پوشه‌های سطح اول — 2026-12-17
+
+- بازشماری recursive Git tree روی main در commit `52827bdaef92c8988b9b388a969bcdf01b6bc762`: 1,217 فایل، 223 directory entry و 47 پوشه مستقیم زیر `datasets/`.
+- فایل coverage قبلی 43 ردیف داشت و چهار پوشه موجود را جا انداخته بود: INA-MOL-Rijeka-2025، Japan-four-refineries-2022، Polish-CDU-26-exchanger-fouling-2018 و open-industrial-historian.
+- سه پوشه اول از قبل دارای README، source-evidence، validator و QA report بودند؛ مورد چهارم README و acquisition register دارد.
+- مسیر EU28 uppercase فقط alias است و با پوشه canonical سال 2020 یک منبع محسوب می‌شود.
+- CSV و گزارش coverage برای هر 47 پوشه از نو ساخته شد؛ دسته‌بندی نهایی: 27 دارای review/QA artifact، 16 README_ONLY، سه مورد بدون root README و artifact هم‌نام، و یک navigation alias.
+- اسکریپت `scripts/validate_dataset_directory_coverage.py` و مرحله CI متناظر اضافه شدند.
+- گزارش تفصیلی: `research-management/FIRST-LEVEL-DATASET-COVERAGE-RECONCILIATION-2026-12-17.md`.
+- محدودیت: این کار فقط پوشش و یکپارچگی inventory را تأیید می‌کند؛ اعتبار علمی 47 پوشه یا دریافت raw Historian را تأیید نمی‌کند.
+- گام بعد ممیزی محتوایی: `datasets/independent-historian-validation/`، با بررسی پروتکل و status/schema و پیوند آن با REF-X؛ سپس ادامه پوشه‌های دارای شکاف مستندات به ترتیب الفبا.
