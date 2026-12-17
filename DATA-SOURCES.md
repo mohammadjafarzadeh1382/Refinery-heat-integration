@@ -150,7 +150,7 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 
 ### PINCHCO small HEN benchmarks (2018 compilation)
 - Daniel Declercq, *Benchmark Examples for Small Heat Exchanger Networks* (2018), PDF: https://pinchco.com/images/site/benchmark_examples_for_small_heat_exchanger_networks_2018_09_14.pdf
-- Ten distinct 2H/2C cases archived in `datasets/PINCHCO-small-network-benchmarks-2018/`.
+- Ten 2H/2C cases / 40 streams archived with CI audit [49952195503](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49952195503). All 40 mCp cells are blank in the source; no independent mCp balance check is claimed. Temperature normalization, utility profile, SHA-256 inventory and cross-archive lineage checks are committed. Example 03 matches the OpenHENS Yee–Grossmann 4-stream fingerprint despite an Adjiman attribution in this compilation; Example 09 overlaps a thermodynamic subset of PINCHCO Case 20. Example 08 base/crisscross utility variants are kept separate over one process stream set. Academic data, not refinery historian records.
 - These are secondary-source academic benchmarks; some share ancestry or duplicate other sources.
 
 ### PINCHCO literature problems (2018 compilation)
