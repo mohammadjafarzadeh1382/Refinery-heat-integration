@@ -14,7 +14,7 @@
 
 ## 1. Scope
 
-The associated work concerns a framework for heat recovery from particle-contaminated waste-heat gas streams. The abstract describes three linked elements: environmental assessment for selecting a waste-heat use, a mobile testing device for measuring fouling parameters, and a mathematical model for determining a critical fouling rate for designing heat-transfer equipment for particle-laden streams. A cement-powder waste-heat stream is used as a case study.
+The associated work concerns a framework for heat recovery from particle-contaminated waste-heat gas streams. The workbook METADATA sheets add a more specific provenance statement: the experimental data were obtained using mobile testing equipment at the Mokrá cement production plant. A gas stream containing abrasive particles flowed through the test equipment; pressures before and after the equipment and temperature development at different equipment locations were monitored. The abstract describes three linked elements: environmental assessment for selecting a waste-heat use, a mobile testing device for measuring fouling parameters, and a mathematical model for determining a critical fouling rate for designing heat-transfer equipment for particle-laden streams.
 
 This is experimental heat-exchanger / waste-heat evidence. It is not a refinery historian export and must not be counted as a refinery plant dataset. It may be useful for fouling-model development and external experimental method checks, with domain-transfer limits made explicit.
 
@@ -33,7 +33,7 @@ All eight files are present under `raw/18755474/` and passed the Zenodo source-c
 | `2025_08_Raw_data_configuration for mathematical model.txt` | Model configuration text |
 | `2025_11_Raw_data_Sensitivity analysis.xlsx` | Model sensitivity-analysis workbook |
 
-The source filenames use SS and TS; their full expansions and physical measurement locations must be checked against the paper/workbook documentation rather than inferred from abbreviations.
+The workbook METADATA sheets independently state the license as CC BY 4.0, matching the acquisition manifest. They identify the Brno University of Technology Institute of Process Engineering as the affiliation. The source filenames use SS and TS; their full expansions and physical measurement locations must be checked against the paper/workbook documentation rather than inferred from abbreviations.
 
 ## 3. Model configuration text
 
