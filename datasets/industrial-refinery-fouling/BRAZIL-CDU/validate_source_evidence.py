@@ -23,6 +23,6 @@ assert by["BR25-032"]["value"] == "0.29720"
 assert by["BR25-036"]["value"] == "not_disclosed"
 assert by["BR25-041"]["value"] == "not_acquired"
 assert "conditional" in by["BR25-044"]["qualification"]
-assert "not proven" in by["BR25-043"]["qualification"]
+assert "Potential only" in by["BR25-043"]["qualification"]
 print("PASS: 45 source-evidence records; 25 exchangers; 7 branches; 57,225 reported records; dates and model metrics verified.")
 print("LIMITATION: published-source QA only; raw CSV not acquired; no independent temporal or exchanger holdout validation.")
