@@ -206,3 +206,11 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 - [PTA source and artifact provenance manifest](results/pta/PROVENANCE-MANIFEST-2026-12-18.json)
 
 The implementation is a constant-CP sensible-heat Problem Table Algorithm, with unit tests, a JSON output schema, a source-hash-guarded case runner and a GitHub Actions workflow. The verified initial runs cover the Shiraz distillation 2016 table at its reported ΔTmin and the Zawia reformer 2026 table across the declared 10–30 °C sensitivity grid. These are published-table reproductions, not raw Historian or independent sensor-level validation. GitHub Actions runs were observed for this branch, but both attempts failed before exposing job steps; the job log endpoint returned 404. Local checks are not CI success, and runner/permission failure remains unresolved.
+
+
+### Full data citations and source provenance
+
+- [PTA data pack and complete references](research-management/PTA-DATA-PACK-AND-FULL-REFERENCES-2026-12-18.md)
+- [Structured PTA source register (CSV)](research-management/PTA-SOURCE-REGISTER-2026-12-18.csv)
+
+The data pack records the exact source papers, DOI/landing/PDF links, source table and printed page for every input table, row-level stream transcriptions, duty provenance, reuse/licensing constraints, SHA-256 and Git blob identifiers, all six PTA target rows, and unresolved source/precision issues. The source CSVs remain at their original dataset paths; no article PDF is republished by this addition.
