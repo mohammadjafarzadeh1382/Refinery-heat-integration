@@ -106,3 +106,9 @@ For the refinery sector, the difference between all-temperature and 15–200°C 
 
 Dedicated GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171 — **SUCCESS**. Tested workflow commit: 59611dced12902ccf53e9dfce52864b7c93d114a. Generated extraction outputs are committed at 2e2330f5ad4a53ddda95a8cf2d486d314f2d6bf9. The final validator independently re-summed all-temperature and 15–200°C source fields, checked all five cached formula results, confirmed sector/group row counts and verified the original workbook hash and ZIP integrity.
 \n\nDedicated GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171 — **SUCCESS**. Tested workflow commit: 59611dced12902ccf53e9dfce52864b7c93d114a. Generated extraction outputs are committed at 2e2330f5ad4a53ddda95a8cf2d486d314f2d6bf9. The final validator independently re-summed all-temperature and 15–200°C source fields, checked all five cached formula results, confirmed sector/group row counts and verified the original workbook hash and ZIP integrity.\n
+
+## 8. Canonical-folder and anti-duplication decision
+
+The sibling directory `datasets/EU28-Industrial-Waste-Heat/` contains only a short README that points to this canonical folder. It is a navigation alias and does not represent a second source, second version or independent refinery. The workbook, row exports, summary calculations, QA outputs and licence record are counted once under `datasets/EU28-industrial-waste-heat-2020/`.
+
+The original source is Mendeley Data Version 1, DOI 10.17632/gyxjmvzbx8.1, published 25 November 2020, under CC BY 4.0. The source description states that refinery and chemical process/waste heat data concern distillation-column reboilers and condensers, and that EU28 scaling uses production quantities primarily from 2016. This is sector/process screening evidence, not plant-level HEN validation.
