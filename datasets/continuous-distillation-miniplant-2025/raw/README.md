@@ -1,17 +1,15 @@
-# Raw source archive — acquisition pending
+# Raw source archive — immutable shared repository location
 
-Expected source file: ContinuousDistillationData.zip  
-Official record: https://zenodo.org/records/17628963  
-Dataset DOI: https://doi.org/10.5281/zenodo.17628963  
-Expected displayed size: 3.6 MB  
-Expected MD5: 9d57e894374486e130ff9885cd741f7e
+The original source ZIP is already committed at:
 
-The original ZIP is not present in this repository because direct download from the official Zenodo binary endpoint failed in the execution environment due DNS resolution failure. Do not create a substitute archive or copy data from plots. After a successful authorized download:
-1. Preserve the ZIP byte-for-byte in this directory.
-2. Verify the source MD5 before extracting.
-3. Compute and record SHA-256.
-4. Run validate_miniplant.py and the archive inventory process.
-5. Extract unmodified source CSV/YAML files into a separate raw/extracted/ directory, retaining the original ZIP unchanged.
-6. Store normalized/derived data separately under processed/, with a lineage record.
+`datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip`
 
-Until then, archive QA and all data-dependent validation are BLOCKED.
+This folder intentionally does not hold a duplicate copy. The archive was verified:
+- Size: 3,563,071 bytes.
+- MD5: `9d57e894374486e130ff9885cd741f7e`.
+- SHA-256: `8076e5cec0c1137ab0902c305a2603a4c4ec672308db563ff9749a9b9a7a34ec`.
+- ZIP CRC: passed; 98 members.
+
+The original ZIP remains unchanged. The validator reads it from the shared archive path and writes only derived file inventories / QA profiles under `../validation/`.
+
+Do not create a second ZIP or overwrite source files. If extracted CSV/YAML members are needed for a future modelling task, store exact copies in a clearly named extraction directory, record each member's source path and hash, and keep all normalized/filtered data in a separate derived directory.
