@@ -1,0 +1,13 @@
+case,check_id,source_value,formula_or_check,recalculated_value,unit,relative_difference_percent,status,qualification
+Soares2025,DNN-RMSE,0.01835 MSE; 0.13549 RMSE,sqrt(MSE),0.1354621718,scaled_metric,0.02054,ROUNDING_CONSISTENT,"Published RMSE exceeds sqrt(MSE) by 0.00002783; expected with rounded MSE"
+Soares2025,LSTM-RMSE,0.01863 MSE; 0.13649 RMSE,sqrt(MSE),0.1364917580,scaled_metric,-0.00129,ROUNDING_CONSISTENT,"Published RMSE differs by -0.00000176"
+Soares2025,Hybrid-RMSE,0.01856 MSE; 0.13624 RMSE,sqrt(MSE),0.1362350909,scaled_metric,0.00360,ROUNDING_CONSISTENT,"Published RMSE differs by +0.00000491"
+Soares2025,Metric-ranking,DNN MSE/RMSE/R2 best; Hybrid MAE best,Compare published metrics by metric,DNN: lowest MSE/RMSE and highest R2; Hybrid: lowest MAE,text,,METRIC_DEPENDENT,"No single model is best on every displayed metric; paper prose inconsistency requires metric-specific wording"
+Soares2025,Date-span,2014-09-01 to 2021-07-25 inclusive,Date difference plus one day,2520,calendar_days,,RECALCULATED,"Calendar span only; not sampling cadence"
+Soares2025,Record-average,57225 records over 2520 calendar days,57225/2520,22.708333,records_per_calendar_day,,NOT_A_CADENCE,"Aggregate average cannot identify row grain or regular sampling"
+Petrobras2011-Hydraulic,Rf-low,delta=0.12 mm; Di=14.85 mm; kf=0.5 W/mK,Di/(2*kf)*ln(Di/(Di-2*delta)),0.0002419605,m2_K_per_W,-2.4353,APPROXIMATE_ENDPOINT_CHECK,"Published Rf low endpoint 0.000248; rounded thickness and branch-vs-HX mapping may explain residual"
+Petrobras2011-Hydraulic,Rf-high,delta=0.54 mm; Di=14.85 mm; kf=0.5 W/mK,Di/(2*kf)*ln(Di/(Di-2*delta)),0.0011212872,m2_K_per_W,0.2938,APPROXIMATE_ENDPOINT_CHECK,"Published Rf high endpoint 0.001118; rounded thickness and branch-vs-HX mapping may explain residual"
+Petrobras2011-Thermal,Observation-total,378 estimation + 77 prediction,378+77,455,reported_observations,,RECONCILED,"Two non-contiguous periods; not a public 455-row file"
+Petrobras2011-Thermal,Prediction-error,8.9 percent,Source-reported; no raw values available,8.9,percent,,SOURCE_REPORTED_NOT_REPRODUCED,"Do not label independently reproduced"
+Petrobras2011-Environmental,Energy-penalty-range,10.5%;16.2%;6.9%,max-min,9.3,percentage_points,,RECALCULATED,"Three anonymized refinery cases; source-reported average reductions"
+Petrobras2011-Environmental,Time-horizon-mean,2076;1250;1574 days,arithmetic_mean,1633.3333,days,,RECALCULATED,"Mean of three source-reported horizons; not a pooled observation count"
