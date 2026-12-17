@@ -34,7 +34,7 @@ Files: `datasets/Preem-LYR-HCU-2015-transcription/`.
 The official US EPA page lists public non-CBI Components 1–4 and docket materials. Component 1 non-CBI database, three Component 2 ZIPs and eleven docket memo PDFs are already mirrored under `datasets/raw-public-binaries/EPA/`. Component 3 selected/aggregate PDF transcriptions and the original EU28 workbook are also archived separately. The Component 3 companion XLSX and eight Component 4 summary spreadsheets remain uncollected because the regulations.gov attachment endpoints returned HTTP 403. The two large Component 2 ACCDB files (569.78 MB and 220.07 MB) remain uncollected/invalid at the attempted endpoints. The EPA files support refinery/facility context and selected feed-property/regulated-unit analyses; they are not verified as a complete stream-by-stream HEN dataset. Do not merge aggregate or CBI-suppressed fields into plant-specific stream records.
 
 ## Contact/request status
-Drafts exist for Preem LYR, Rijeka, the 1,240-day fouling series, EPA field crosswalk and Suez. Request 06 covers the Swedish 212-stream source. **No emails have been sent and no third-party data access has been granted.**
+Drafts exist for Preem LYR, Rijeka, the 1,240-day fouling series, EPA field crosswalk, Suez and OPSU 2026 source data (request 12). Request 06 covers the Swedish 212-stream source. **No emails have been sent and no third-party data access has been granted.**
 
 ## Research integrity rules
 - Keep original source values in transcription/raw files; add normalized and derived fields separately.
