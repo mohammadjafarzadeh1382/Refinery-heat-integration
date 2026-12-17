@@ -17,7 +17,7 @@
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | فایل‌های کنترل ایجاد شده و README پیوند داده شده؛ تطبیق رجیسترها باقی است |
 | 1 | ممیزی و تثبیت داده | IN_PROGRESS | ممیزی 10SP1، Aramco Yanbu، Azzawiya، Canadian FCC، 6H1C، EPA ICR، Kaduna VDU و Kuwait CDU ثبت شده؛ min-matches فقط algorithm benchmark است؛ Nynas به‌عنوان averaged distillation-section case ممیزی شده؛ TUM mini-plant فقط metadata-reviewed است؛ inventory کل مخزن و شکاف‌های Historian ادامه دارد |
-| 2 | مرور نظام‌مند ادبیات | NOT_STARTED | منابع پراکنده موجود؛ پروتکل نظام‌مند لازم است |
+| 2 | مرور نظام‌مند ادبیات | IN_PROGRESS | ماتریس مرور اولیه 10 مطالعه در literature/FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md ایجاد شده؛ پروتکل PRISMA، deduplication و غربالگری کامل هنوز باقی است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
 | 5 | Data Reconciliation و Uncertainty | NOT_STARTED | ممیزی موازنه انجام شده؛ معادل پیاده‌سازی reconciliation نیست |
@@ -629,3 +629,15 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - CI profile run 50028911318 SUCCESS؛ CoBra sensor audit workflow run 50030038555 SUCCESS. خروجی‌ها در validation/15862451 ذخیره شدند.
 - رجیستر مرکزی 19 رکورد دارد. گزارش‌ها: SOURCE-REVIEW.md، DATA-QA-REPORT.md، COBRA-TIMESERIES-QA.csv، COBRA-SENSOR-INVENTORY.csv، COBRA-BFB003-QA.csv، COBRA-DOCUMENT-EXTRACTS.md و COBRA-DOCUMENT-ISSUES.csv.
 - گام بعد: نگاشت نهایی BFB003 به P&ID، دریافت توضیح صحیح برای 20250218 و محاسبه موازنه انرژی/COP بر اساس فازهای تأییدشده؛ سپس ممیزی علمی IndustryForge، Zenodo 23158813.
+
+
+## به‌روزرسانی پژوهش — 2026-12-17: مرور ادبیات Fouling
+- ماتریس مقایسه‌ای 10 مطالعه درباره رسوب‌گذاری مبدل‌های قطار پیش‌گرم پالایشگاه ایجاد شد: `literature/FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md`.
+- رجیستر ادبیات به ماتریس پیوند داده شد: `literature/README.md`.
+- گزارش جلسه و اقدامات بعدی: `research-management/SESSION-LOG-2026-12-17-FOULING-LITERATURE.md`.
+- طبقه‌بندی شواهد: مطالعات مبتنی بر داده عملیاتی واقعی از مطالعات شبیه‌سازی/مدل‌محور تفکیک شدند.
+- نکته کلیدی: مقاله Sensors 2025، تعداد 61,170 مشاهده با فاصله 5 دقیقه را برای یک مبدل گزارش می‌کند؛ داده خام فقط با درخواست از نویسندگان قابل دریافت است.
+- مطالعه Petroleum Science and Technology با انتشار آنلاین 2024 و شماره 2025 احتمالاً در همان خانواده داده Rijeka قرار دارد؛ تا بررسی lineage به‌عنوان دیتاست مستقل شمرده نمی‌شود.
+- مقاله JBTH 2025 داده 57,225 رکورد از 25 مبدل را گزارش می‌کند، اما R²های حدود 0.29 تا 0.30 نیازمند بررسی جدی تعریف هدف و طراحی اعتبارسنجی هستند.
+- وضعیت مرور نظام‌مند: IN_PROGRESS؛ جست‌وجوی چندپایگاهی، PRISMA، deduplication و استخراج کامل همه متن‌ها هنوز انجام نشده‌اند.
+- وضعیت داده خام: سری زمانی خام 61,170 رکورد Rijeka و سری 1,240 روزه REF-X هنوز در مخزن موجود نیستند؛ هیچ داده مصنوعی به‌جای آن‌ها ساخته نشده است.
