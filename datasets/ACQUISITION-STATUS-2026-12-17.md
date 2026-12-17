@@ -250,7 +250,7 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - The 2021 Applied Thermal Engineering paper (DOI 10.1016/j.applthermaleng.2020.116103) reports three years of historical operating measurements from a real CDU HEN with 26 shell-and-tube exchangers processing 220 kg/s crude.
 - The 2023 Renewable and Sustainable Energy Reviews paper (DOI 10.1016/j.rser.2022.113072) explicitly reuses the same three-year 26-unit HEN measurement basis and the least-squares fouling-monitoring method from the 2021 study. These are one industrial dataset family, not two independent datasets.
 - Fouling thermal resistance is inferred from process measurements / calculated overall heat-transfer coefficients; it is not a direct sensor channel. Hypothetical or optimized cleaning schedules and simulated savings are counterfactual model outputs, not observed field outcomes.
-- A 2018 CET paper by the same research group reports five years of CDU/HEN operating records, but exact asset identity and date overlap with the later 26-exchanger dataset are not established. Treat it as related, lineage unresolved.
+- **Superseded by Section 18 and Section 19 erratum:** the 2018 CET five-year E05/E09/E25 records are linked with high confidence to the same Polish CDU physical-network family described in 2011; exact row/date overlap with the 2021/2023 three-year all-26 archive remains unresolved.
 - A 2025 five-case HEN cleaning-optimization paper is model-based and must not be counted as five new plant datasets.
 - Detailed source-level findings and author data-request fields: `literature/26-EXCHANGER-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md`.
 
