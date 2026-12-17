@@ -1009,3 +1009,9 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - US: سه سال پایش یک مبدل؛ پنج رویداد شست‌وشو A–E ثبت شده؛ مقاله تصریح می‌کند بخشی از bypassها ثبت نشده‌اند.
 - فایل خام Historian، cadence و tag dictionary در منبع عمومی نیست.
 - 25 ردیف شواهد، QA-REPORT، validator و CI اختصاصی ساخته شدند؛ رجیستر صنعتی fouling و master register به‌روزرسانی شد. رکورد PREEM-US در master register پیش‌تر غایب بود و اکنون اضافه شد.
+
+ 
+### نتیجه CI خانواده Preem/US
+- workflow run 50083509481 با conclusion=success پایان یافت.
+- 25 ردیف شواهد، سه خلاصه گروه مبدل Preem، پنج رویداد شست‌وشوی US و مرزهای دو case تأیید شد.
+- CI، raw historian یا صحت محاسبات deposit-aging را تأیید نمی‌کند.
