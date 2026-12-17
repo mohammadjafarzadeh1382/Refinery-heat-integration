@@ -1,0 +1,23 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+TN-001,2019 conference abstract,Refinery case count,2,sites,source_reported,TOTAL Normandy and TOTAL Grandpuits are distinct sites
+TN-002,2019 conference abstract,Monitoring software,HTRI SmartPM,text,source_reported,Historian-connected performance monitoring and predictive maintenance
+TN-003,2019 methodology,Data reconciliation,heat_and_mass_balance,text,source_reported,Generates missing process parameters from temperature flow and pressure measurements
+TN-004,2019 methodology,Confidential plant data,not_disclosed,status,source_reported,Geometry monitoring data physical properties and actual economics not disclosed
+TN-005,2019 Normandy case,Shells with tube inserts,12,shells,source_reported,Do not interpret as total exchanger count
+TN-006,2019 Normandy case,Network topology after desalter,2_parallel_branches_then_4_branches,categorical,source_reported,Crude branches mix and split before furnace
+TN-007,2019 Normandy case,Example crude-side exchanger,E5A,asset_tag,source_reported,Tube-side crude fouling example
+TN-008,2019 Normandy case,Example heavy-product exchanger,E1A,asset_tag,source_reported,Shell-side heavy-hydrocarbon fouling example
+TN-009,2019 Normandy cleaning,Final-section bypass,no,status,source_reported,Branch must be shut down and flow diverted for cleaning
+TN-010,2019 Normandy cleaning,Schedule status,illustrative_only,status,source_reported,Paper explicitly says generated schedule does not reflect actual Normandy operations
+TN-011,2019 economics,Cost assumptions,illustrative_only,status,source_reported,20k EUR cleaning; 7 days offline; energy and opportunity costs are assumptions
+TN-012,2019 Grandpuits case,Crude-side fouling,dominant,status,source_reported,Network impact described as dominated by crude side
+TN-013,2019 Grandpuits case,Plain tube comparison exchanger,E31AB,asset_tag,source_reported,Compared with insert-equipped E31CD
+TN-014,2019 Grandpuits case,Tube-insert comparison exchanger,E31CD,asset_tag,source_reported,Similar geometry and flow rate; hotter surface due to network location
+TN-015,2019 Grandpuits hydraulic model,Validation status,preliminary_and_under_validation,status,source_reported,Explicit source qualification at time of publication
+TN-016,2019 Grandpuits hydraulic model,Hydraulic limit,minimum_furnace_inlet_pressure_and_pump_capacity,text,source_reported,Throughput reduction if minimum FIP cannot be maintained
+TN-017,2019 Grandpuits cleaning,Coupled cleaning constraints,branch_shutdown_and_group_cleaning,text,source_reported,Some units must be cleaned together due to piping arrangements
+TN-018,2019 paper,Raw historian row count,not_disclosed,status,repository_assessment,No public row-level export identified
+TN-019,2019 paper,Sampling cadence and timestamps,not_disclosed,status,repository_assessment,Do not infer from plotted time axes
+TN-020,2022 journal version,Publication DOI,10.1080/01457632.2021.1963542,doi,source_reported,Same title and same two refinery case family as 2019 proceedings
+TN-021,Repository audit,Raw monitoring data,not_acquired,status,repository_assessment,Confidentiality blocks independent row-level reproduction
+TN-022,Repository audit,Publication independence,same_case_family,categorical,repository_assessment,2019 proceedings and 2022 journal version are not separate datasets
