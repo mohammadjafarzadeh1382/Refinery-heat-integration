@@ -360,3 +360,42 @@ Section 11's original statement that the 2018 five-year study's physical network
 - No raw refinery historian dataset from the identified literature families was newly acquired in this audit; no relevant data reuse/redistribution licence was confirmed. Raw acquisition remains OPEN.
 - Readiness tiers A–X and a 13-point acceptance gate were added, plus required normalized schema and prioritized author/data-owner requests.
 - Status: catalog and lineage crosswalk committed; systematic-review screening and raw data access remain open.
+
+
+## 26. Argentina — Repsol/YPF 18-exchanger CDU preheat-train lineage
+
+- Detailed audit: `literature/REPSOL-ARGENTINA-18-HX-PHT-DATASET-AUDIT-2009-2011-2026-12-17.md`; matrix row FOU-40; master family DF-21.
+- 2009 paper describes an Argentine 18-HX crude preheat train containing desalter and flash tower; nine months of refinery operating data were filtered and converted to exchanger fouling-resistance trends.
+- Heat-balance acceptance was 30–85% across exchanger records. This is the fraction accepted after filtering/reconciliation, not an overall raw-data availability metric for all signals.
+- 2011 SmartPM Case Study 2 explicitly describes an 18-HX REPSOL Argentina network and refers to earlier Ishiyama et al. (2010) for design/network basis. This is a high-confidence related network lineage, but the exact 2009-to-2011 raw-row relationship is not established.
+- No exact dates, sample cadence, row counts, raw historian export, complete tag map, cleaning work orders or reuse permission were acquired.
+- Status: source lineage and data-quality rules documented; raw acquisition remains OPEN.
+
+## 27. ExxonMobil — seven-train thermal/hydraulic fouling programme
+
+- Detailed audit: `literature/EXXONMOBIL-SEVEN-TRAIN-THERMAL-HYDRAULIC-FOULING-DATA-AUDIT-2016-2017-2026-12-17.md`; matrix row FOU-41; master family DF-22.
+- 2017 HEFC paper reports a newer daily thermal/hydraulic phase: 25 crude-side exchangers across two preheat trains over five years.
+- After quality filtering, parameter-estimation cohort: 14/25 exchangers, 61/108 potential exchanger-operating-years and 58 run-cycles (102–1,584 days). Separate prediction/validation cohort: 12 exchangers across six trains and 23 run-cycles.
+- Earlier thermal-only data came from six trains; the overall programme references seven trains. The 2016 AIChE abstract is a preliminary related presentation, not a second dataset by default.
+- Measured inputs include crude-side flow, inlet/outlet temperatures and pressures/pressure drop. Fouling resistances, heat duty, deposit thickness and Ebert–Panchal parameters are derived/modelled.
+- No raw historian files, exact row-level coverage, cadence manifest, exchanger IDs, crude assays, rejected-row manifest or permission were acquired.
+- Status: full source-level scope and filtering counts extracted; raw acquisition remains OPEN.
+
+## 28. TotalEnergies / HTRI SmartPM — CDU cleaning-schedule project proposal
+
+- Detailed audit: `literature/TOTALENERGIES-HTRI-SMARTPM-CDU-CLEANING-PROJECT-PROPOSAL-AUDIT-2023-2026-12-17.md`; matrix row FOU-42; master family DF-23.
+- One anonymous TotalEnergies refinery CDU with direct historian-to-SmartPM connection and advanced data reconciliation.
+- Source schematic identifies 12 upstream shell positions and 14 downstream exchanger elements; the cleaning proposal covers 18 shells. These are different counting categories and should not be summed.
+- Historian temperatures, flows and pressures are inputs; shell-side Rfo and tube-side Rfi are reconciled/derived outputs. One-, two- and three-campaign plus bypass alternatives are simulated.
+- Paper is expressly a project proposal. Do not describe projected cleaning/energy benefits as measured post-implementation savings.
+- Site, tags, geometry, raw timestamps, row count/cadence, costs, cleaning results and reuse permission are not public. No author or company contact was made.
+- Status: proposal and evidence boundary documented; raw acquisition remains OPEN.
+
+## 29. German refinery thermal-cracking E1–E9 monitoring case
+
+- Detailed audit: `literature/GERMAN-REFINERY-THERMAL-CRACKING-E1-E9-FOULING-DATASET-AUDIT-2015-2026-12-17.md`; matrix row FOU-43; master family DF-24.
+- One anonymized German refinery thermal-cracking/visbreaker process; nine numbered exchanger positions E1–E9; approximately one year of stream-temperature and volumetric-flow monitoring.
+- SmartPM reconciles/estimates heat-transfer coefficients, wall temperatures, wall shear stresses, heat duty/effectiveness and side-specific Rf; these are not direct sensor values.
+- The first 100 days of E1–E4 profiles are excluded due unstable visbreaker operating data. Cleaning markers appear in plots but the paper does not disclose a full work-order table.
+- Exact dates, cadence, row count, tag dictionary, geometry, cleaning scope and data-use permission are absent. Do not merge this thermal-cracking application with other SmartPM/PHT cases merely due to shared authors/software.
+- Status: one-year evidence, mechanisms and exclusion criteria documented; raw acquisition remains OPEN.
