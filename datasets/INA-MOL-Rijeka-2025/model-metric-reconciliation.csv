@@ -1,0 +1,5 @@
+table_id,model_side,displayed_count_sum,displayed_percentage_sum,expected_or_reference_count,central_interval,central_count,central_percentage_calculated,narrative_claim,diagnostic,status
+Table6,LSTM_cold,4989,100.00,4989,"-0.3_to_+0.3_K",4759,95.39,"more than 95% within ±0.3 K","Count and percentage bins reconcile; central interval supports narrative",PASS
+Table8,LSTM_hot,4875,97.72,4989,"-1_to_+1_K",4533,90.86,"90.9% within ±1 K","114 sequence residuals not represented in displayed bins; central percentage reproduces narrative",REVIEW_UNREPRESENTED_TAILS
+Table9,XGB_cold,5000,100.00,5000,"-0.3_to_+0.3_K",4924,98.48,"95.1% within ±0.3 K","Table bins imply 98.48%, 3.38 percentage points above narrative",SOURCE_NARRATIVE_TABLE_MISMATCH
+Table10,XGB_hot,4834,96.68,5000,"-1_to_+1_K",4495,89.90,"83.6% within ±1 K","166 residuals not represented in displayed bins; table bins imply 89.90%, 6.30 percentage points above narrative",SOURCE_NARRATIVE_TABLE_MISMATCH
