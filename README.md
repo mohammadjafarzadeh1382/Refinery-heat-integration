@@ -214,3 +214,12 @@ The implementation is a constant-CP sensible-heat Problem Table Algorithm, with 
 - [Structured PTA source register (CSV)](research-management/PTA-SOURCE-REGISTER-2026-12-18.csv)
 
 The data pack records the exact source papers, DOI/landing/PDF links, source table and printed page for every input table, row-level stream transcriptions, duty provenance, reuse/licensing constraints, SHA-256 and Git blob identifiers, all six PTA target rows, and unresolved source/precision issues. The source CSVs remain at their original dataset paths; no article PDF is republished by this addition.
+
+
+## Zawiya CDU 2026 PTA case
+
+- [Zawiya CDU 2026 stream table and source notes](datasets/Zawiya-refinery-CDU-2026/README.md)
+- [Zawiya CDU 2026 PTA transcription/reproduction QA](datasets/Zawiya-refinery-CDU-2026/validation/PTA-REPRODUCTION-QA-2026-12-18.md)
+- [Source-version audit and PTA reconciliation](research-management/ZAWIYA-CDU-2026-PTA-SOURCE-AND-VERSION-AUDIT-2026-12-18.md)
+
+The September 2026 nine-stream table is selected for the primary PTA run. The 2022 source version remains separate because its reported hot-utility target differs by approximately 374.4 kW; the 2024 and 2026 versions are treated as one data lineage. This is published-table reproduction, not raw Historian validation.
