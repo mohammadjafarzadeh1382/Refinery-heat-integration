@@ -1,35 +1,49 @@
 # Source version and discrepancy log
 
-Review date: 2026-12-16  
-Dataset: Zenodo DOI 10.5281/zenodo.17628963  
-Paper: Scientific Data DOI 10.1038/s41597-026-08308-7
+**Review date:** 17 December 2026  
+**Dataset:** Zenodo DOI 10.5281/zenodo.17628963  
+**Paper:** Scientific Data DOI 10.1038/s41597-026-08308-7
 
 ## Identity and chronology
-- Zenodo version v1 is listed as published on 17 November 2025; record metadata lists created 20 November 2025 and modified 5 August 2026.
-- The peer-reviewed Scientific Data article was published on 1 October 2026.
-- Dataset record title: Time series data from a continuous distillation plant with and without anomalies for developing machine learning anomaly detection methods.
-- Article title: Time series data with and without anomalies from a continuous distillation plant. These are related but not identical titles; cite both at their respective DOI/version.
+- Zenodo v1 published 17 November 2025.
+- Peer-reviewed Scientific Data article published 1 October 2026.
+- Dataset and article titles differ slightly; cite both at their respective DOI/version.
+- Dataset licence: CC BY 4.0. The MIT licence in the article's Code Availability section applies to two software repositories, not to the dataset ZIP.
 
-## Unresolved duration discrepancy
-- Zenodo record description states 28 experiments spanning 630 hours.
-- The 2026 article's indexed Background & Summary text says the resulting dataset comprises around 580 hours.
-- An earlier 2025 preprint version reports a Table 1 whose scenario durations sum to 630 hours (520 + 80 + 30). This supports the Zenodo metadata but does not erase the discrepancy with the 2026 journal article.
-- Do not silently select one total. Record the version and wording alongside any later calculated row-duration sum. The exact duration represented by the deposited ZIP must be established after acquiring and inspecting the binary.
+## Duration discrepancy — now measured from the deposited ZIP
+- Zenodo description states 28 experiments spanning 630 hours.
+- The 2026 journal article describes approximately 580 hours.
+- An earlier 2025 preprint duration table sums to 630 hours (520 + 80 + 30).
+- The committed ZIP contains 28 timestamped experiment CSVs with 69,528 rows. At the published 30-second cadence, this implies 579.4 hours.
+- Sum of actual first-to-last timestamp durations across the 28 files is approximately 579.156 hours.
+- The observed row-duration is consistent with the final article's “around 580 hours”; it does not explain the 630-hour Zenodo/preprint description. Source versions and wording remain distinct. Do not silently overwrite the Zenodo metadata with the calculated value.
 
-## Unresolved file-volume discrepancy
-- Zenodo file list identifies a single ZIP, ContinuousDistillationData.zip, displayed as 3.6 MB and gives MD5 9d57e894374486e130ff9885cd741f7e.
-- Separate Zenodo indexed snapshots display record-level data-volume statistics of 2.5 GB (newer snapshot) and 263.7 MB (older snapshot), while the file listing identifies the ZIP as 3.6 MB.
-- These are distinct metadata observations and their relationship is not explained by the accessible record. Do not interpret either record-level statistic as the ZIP size or claim the archive has been expanded until the original ZIP is downloaded and examined.
+## File-volume discrepancy
+- The ZIP is displayed as 3.6 MB; actual committed archive size is 3,563,071 bytes.
+- Expected MD5: 9d57e894374486e130ff9885cd741f7e; actual MD5 matches.
+- SHA-256: 8076e5cec0c1137ab0902c305a2603a4c4ec672308db563ff9749a9b9a7a34ec.
+- ZIP CRC passed; 98 members, including 45 CSV files and 28 YAML files.
+- Separate indexed Zenodo snapshots display record-level data-volume statistics of 2.5 GB and 263.7 MB. Their relationship to the 3.6 MB ZIP is not explained by the accessible metadata. Do not interpret them as ZIP sizes or extracted bytes.
 
-## Download and archive status
-- The official Zenodo record and file metadata were accessible and inspected.
-- Direct access to the ZIP endpoint failed in this execution environment; the runtime's network error was DNS name resolution for zenodo.org. The web retrieval path also could not open the binary endpoint.
-- No local archive bytes were obtained. Consequently no MD5/ZIP integrity check, no extraction, no CSV/YAML inventory, no row counts, no duplicate/timestamp checks, and no label-quality validation have been performed.
-- GitHub contains metadata and audit documentation only. The raw ZIP has not been committed.
-- Preserve the exact source ZIP unchanged after acquisition and record both MD5 and SHA-256. Extract only to a separate derived-data directory.
+## Timestamp and data-label discrepancies
+- Timestamp parse failures: 0 after DMY/MDY/ISO/time-only parser with Scenario A day-first preference based on unambiguous in-file examples.
+- 38,478 timestamps have second precision; 31,050 have minute precision.
+- 31,047 adjacent intervals are unresolved due minute-only timestamp precision; duplicate minute strings are not proof of duplicate measurements.
+- Of 38,452 evaluable second-precision intervals, 38,434 are exactly 30s, 15 are near 30s, 3 are non-nominal longer intervals, 1 exact timestamp is repeated, and none are out of order.
+- Six exact whole-row duplicates are found (five in Scenario A operating point 006 training series; one in Scenario B operating point 003 test series); all are preserved.
+- One advanced hard-fault label value 0.5 is outside the published allowed values 0|1|2|3. It occurs in Scenario B operating point 002 test file, row 400, at 19:46:30. It is preserved; no rounding or recoding.
 
-## Scientific-use boundary
-The 2026 article explicitly says the data represent constant-operating-condition mini-plant records after startup/shutdown removal. It states the anomalies develop over minutes to hours and does not cover long-term degradation faults such as coking, corrosion, fouling, packing damage, foaming, leaks or maldistribution. This is therefore a real measured laboratory process dataset for multivariate anomaly-detection pipeline tests, not evidence for refinery exchanger fouling or long-horizon HEN degradation.
+## Event/label alignment limitations
+- All 37 YAML event records have a matching CSV file and clock-window candidate rows.
+- 23 events are clock-only (no calendar date); 8 have one candidate day; 5 have multiple candidate days; one event has no candidate date in its paired CSV.
+- 16,016 time-row candidates are within the 37 outer event windows. 10,232 are minute precision and 5,784 second precision; the minute-only candidate rows cannot be attributed to an exact 30-second sample.
+- Only 3 events contain both perturbation start and end times. In those three, advanced candidate windows contain the expected code progression 1 (cause), 2 (visible effect), and 3 (recovery). This is a label-window consistency check, not an independent causal validation. The remaining 34 do not allow a complete three-phase check.
 
-## Rights
-Zenodo metadata specifies CC BY 4.0. Preserve author credit, dataset DOI, paper DOI and note modifications. The MIT licence mentioned in the article applies to the two cited software repositories, not to the dataset ZIP.
+## Acquisition and archive status
+- The original ZIP is present under `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/`.
+- The validator checks MD5/SHA-256, ZIP CRC, paths, CSV/YAML inventories and metadata profiles.
+- The original ZIP is not duplicated under this dataset's `raw/` folder; no CSV/YAML source members have been extracted into a second copy.
+- All profiles and event crosswalks are derived QA outputs under `validation/`.
+
+## Scientific boundary
+This is measured laboratory mini-plant data, not refinery HEN stream data or refinery historian data. The 2026 article explicitly excludes slow degradation such as fouling, coking and corrosion. It cannot provide direct evidence for refinery exchanger fouling or long-horizon HEN degradation.
