@@ -157,16 +157,51 @@ def main():
     write_csv(OUT/"REFINERY-AGGREGATE-SUMMARY.csv",aggregate)
     provenance_rows = []
     provenance_columns = ["data_basis","subprocess_basis","quantity_confidence","production_derivation",
-        "energy_calibration_basis","coord_source","coord_feed","id_feed","emissions_basis","co2_basis"]
+        "energy_calibration_basis","coord_source","coord_feed","id_feed","merge_sources","production_source","merge_events","emissions_basis","co2_basis"]
     for col in provenance_columns:
         if col in columns:
             counts = Counter(str(r.get(col) or "NA") for r in refinery_rows)
             for value, count in sorted(counts.items()):
                 provenance_rows.append({"field":col,"value":value,"rows":count})
     write_csv(OUT/"REFINERY-PROVENANCE-SUMMARY.csv",provenance_rows,["field","value","rows"])
-    anchor_coverage = manifest.get("anchor_coverage",{})
-    refinery_anchor = {k:v for k,v in anchor_coverage.items() if "refin" in str(k).lower()} if isinstance(anchor_coverage,dict) else {}
+    anchor_coverage = manifest.get("anchor_coverage",[])
+    if isinstance(anchor_coverage,list):
+        refinery_anchor = [x for x in anchor_coverage if str(x.get("sector","")).lower()=="refinery"]
+    elif isinstance(anchor_coverage,dict):
+        refinery_anchor = {k:v for k,v in anchor_coverage.items() if "refin" in str(k).lower()}
+    else:
+        refinery_anchor = []
     (OUT/"REFINERY-ANCHOR-COVERAGE.json").write_text(json.dumps(sanitize_json(refinery_anchor),ensure_ascii=False,indent=2,allow_nan=False)+"\n",encoding="utf-8")
+    concawe_counts = {
+        "any_lineage_field":sum(1 for r in refinery_rows if any("concawe" in str(r.get(k) or "").lower() for k in ("coord_source","coord_feed","id_feed","merge_sources","production_source","merge_events"))),
+        "id_feed":sum(1 for r in refinery_rows if "concawe" in str(r.get("id_feed") or "").lower()),
+        "coord_feed":sum(1 for r in refinery_rows if "concawe" in str(r.get("coord_feed") or "").lower()),
+        "coord_source":sum(1 for r in refinery_rows if "concawe" in str(r.get("coord_source") or "").lower()),
+        "merge_sources":sum(1 for r in refinery_rows if "concawe" in str(r.get("merge_sources") or "").lower()),
+        "production_source":sum(1 for r in refinery_rows if "concawe" in str(r.get("production_source") or "").lower()),
+        "merge_events":sum(1 for r in refinery_rows if "concawe" in str(r.get("merge_events") or "").lower())
+    }
+    aggregate_totals = {}
+    for col in numeric_candidates:
+        if col in columns:
+            total, n = safe_sum(refinery_rows,col)
+            aggregate_totals[col] = {"sum_nonnull":total,"nonnull_count":n}
+    production_total = aggregate_totals.get("production_t_per_yr",{}).get("sum_nonnull",0)
+    heat_total = aggregate_totals.get("heat_demand_mwh_per_yr",{}).get("sum_nonnull",0)
+    anchor_row = refinery_anchor[0] if isinstance(refinery_anchor,list) and refinery_anchor else {}
+    anchor_mt = anchor_row.get("reported_mt")
+    production_mt = production_total/1_000_000 if isinstance(production_total,(int,float)) else None
+    if isinstance(anchor_mt,(int,float)) and production_mt is not None and anchor_mt:
+        aggregate_totals["production_anchor_reconciliation"] = {
+            "plant_master_production_mt":production_mt,
+            "reported_national_anchor_mt":anchor_mt,
+            "difference_mt":production_mt-anchor_mt,
+            "difference_percent":(production_mt-anchor_mt)/anchor_mt*100,
+            "interpretation":"scope/reconciliation check only; not independent validation"
+        }
+    if isinstance(production_total,(int,float)) and production_total>0 and isinstance(heat_total,(int,float)):
+        aggregate_totals["derived_heat_intensity_mwh_per_t"] = heat_total/production_total
+    (OUT/"REFINERY-AGGREGATE-TOTALS.json").write_text(json.dumps(sanitize_json(aggregate_totals),ensure_ascii=False,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     qa_summary = {
         "archive_version_directory":base.rstrip("/"),
         "manifest_keys":sorted(manifest.keys()),
@@ -185,7 +220,8 @@ def main():
         "refinery_sector_or_route_rows":len(refinery_rows),
         "refinery_unique_facility_ids":len({r.get("facility_id") for r in refinery_rows if r.get("facility_id")}),
         "refinery_country_count":len(refinery_by_country),
-        "refinery_rows_with_concawe_source_tags":rights_sensitive,
+        "refinery_rows_with_any_concawe_lineage_tag":rights_sensitive,
+        "concawe_field_counts":concawe_counts,
         "readme_claimed_installations":readme_rows.group(1) if readme_rows else "",
         "dictionary_claimed_rows":dict_rows.group(1).strip() if dict_rows else "",
         "dictionary_claimed_columns":dict_columns.group(1) if dict_columns else "",
@@ -219,9 +255,10 @@ def main():
         "## Refinery relevance",
         f"- Facility-master rows classified as refinery by sector or route: {len(refinery_rows)}.",
         f"- Unique refinery facility IDs: {qa_summary['refinery_unique_facility_ids']}; countries represented: {qa_summary['refinery_country_count']}.",
-        f"- Refinery rows with Concawe source tags: {rights_sensitive}; no facility names, IDs or coordinates are exported in the aggregate summary. Provenance distributions are in REFINERY-PROVENANCE-SUMMARY.csv; refinery-specific anchor coverage is in REFINERY-ANCHOR-COVERAGE.json.",
+        f"- Refinery rows with any Concawe lineage tag: {rights_sensitive}; direct Concawe id_feed/coord_feed/coord_source counts are {concawe_counts['id_feed']}/{concawe_counts['coord_feed']}/{concawe_counts['coord_source']}. No facility names, IDs or coordinates are exported. Provenance distributions, anchor coverage and aggregate totals are separately recorded.",
         "- The plant master is bottom-up pre-anchoring energy data. Carrier files are a separate anchored layer; do not sum them into the master.",
         "- Useful heat and hydrogen are not fuel carriers to add into totals; accounting_basis must be filtered before summing.",
+        "- The aggregate production-to-anchor comparison is a scope/reconciliation check, not independent validation; annual heat intensity is a derived screening ratio, not a unit-operation parameter.",
         "",
         "## Scientific-use boundary",
         "- Suitable for annual refinery energy-demand, production and emissions context, country-level comparison and heat-integration screening.",
