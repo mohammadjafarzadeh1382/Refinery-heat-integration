@@ -1130,3 +1130,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - نتیجه: دو انتشار یک مجموعه 19‌ردیفی ICR/HCU را با دقت عددی بالا بازتاب می‌دهند؛ مستقل نیستند. 32 قرائت دمایی Table 9.2 در پایان‌نامه، مقادیر کمکی با bounds هستند، نه time series.
 - فایل crosswalk: `datasets/Preem-LYR-2013/part-ii-2014/ICR-810-2014-vs-HCU-2015-LINEAGE-CROSSWALK.csv`.
 - گزارش QA جدید: `datasets/Preem-LYR-HCU-2015-transcription/QA-REPORT.md`.
+
+
+## ممیزی مهندسی Shiraz refinery distillation HEN (2016) — 2026-12-17
+
+- هفت جریان منتشرشده (5 hot، 2 cold) و شش ردیف schedule مبدل‌ها بررسی شدند.
+- FCP×|ΔT| برای هر هفت stream، duty منتشرشده را با حداکثر اختلاف نسبی 0.01683% بازتولید می‌کند. مجموع duty جریان‌های hot/cold برابر 25,813.2/25,813.4 kW و مجموع شش duty مبدل 25,813.2 kW است؛ اختلاف کل 0.2 kW.
+- LMTD و area از Q/(U×LMTD) برای هر شش ردیف بازتولید شد؛ حداکثر اختلاف area برابر 0.038 m².
+- فرمول هزینه Table II برای E101–E105 بازتولید شد. هزینه E129 فقط وقتی با مقدار چاپی منطبق می‌شود که ردیف 690 m² به سه واحد 230 m² (E129 A/B/C) تقسیم شود؛ این برداشت با Figure 2 و فرمول هزینه پشتیبانی می‌شود، اما همچنان به‌عنوان grouping استنباطی ثبت شده است.
+- یافته باز: محاسبه FCP×ΔT در سمت‌های جداگانه مبدل‌ها، با وجود تطبیق totals، تا 1,156.9 kW اختلاف نشان می‌دهد. علت (flow split، مبنای جریان، یا خطای جدول) از منبع قابل تعیین نیست؛ هیچ مقداری اصلاح نشده است.
+- خروجی‌ها: QA report، دو CSV تشخیصی، validator و workflow مستقل. CI run `50101113860` SUCCESS.
+- محدودیت: داده steady-state منتشرشده است، Q را نویسندگان از operating inputs محاسبه کرده‌اند؛ raw Historian و اندازه‌گیری مستقل duty نیست.
