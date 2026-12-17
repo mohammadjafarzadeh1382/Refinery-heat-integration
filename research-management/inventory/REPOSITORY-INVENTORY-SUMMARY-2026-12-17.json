@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-17",
+  "repository": "Japharzadeh/Refinery-heat-integration",
+  "branch": "main",
+  "source_commit": "1e02fc5eb1a95487da5a1ea6168130c62412bb06",
+  "source_tree_sha": "1e02fc5eb1a95487da5a1ea6168130c62412bb06",
+  "tree_truncated": false,
+  "tracked_file_count": 1062,
+  "tracked_directory_count": 210,
+  "tracked_bytes": 511536369,
+  "tracked_mib": 487.84,
+  "first_level_dataset_directory_count": 43,
+  "content_kind_counts": {
+    "text": 885,
+    "binary": 72,
+    "ambiguous": 105
+  },
+  "extension_summary": [
+    {
+      "extension": ".gz",
+      "files": 18,
+      "bytes": 205095260,
+      "mib": 195.59
+    },
+    {
+      "extension": ".zip",
+      "files": 10,
+      "bytes": 141527891,
+      "mib": 134.97
+    },
+    {
+      "extension": ".accdb",
+      "files": 1,
+      "bytes": 59506688,
+      "mib": 56.75
+    },
+    {
+      "extension": ".csv",
+      "files": 462,
+      "bytes": 55744038,
+      "mib": 53.16
+    },
+    {
+      "extension": ".pdf",
+      "files": 18,
+      "bytes": 39536548,
+      "mib": 37.7
+    },
+    {
+      "extension": ".xlsx",
+      "files": 25,
+      "bytes": 4354267,
+      "mib": 4.15
+    },
+    {
+      "extension": ".md",
+      "files": 243,
+      "bytes": 1720936,
+      "mib": 1.64
+    },
+    {
+      "extension": ".r",
+      "files": 13,
+      "bytes": 1534754,
+      "mib": 1.46
+    },
+    {
+      "extension": ".json",
+      "files": 36,
+      "bytes": 885733,
+      "mib": 0.84
+    },
+    {
+      "extension": ".dat",
+      "files": 105,
+      "bytes": 573701,
+      "mib": 0.55
+    },
+    {
+      "extension": ".py",
+      "files": 44,
+      "bytes": 566503,
+      "mib": 0.54
+    },
+    {
+      "extension": ".gms",
+      "files": 18,
+      "bytes": 352284,
+      "mib": 0.34
+    },
+    {
+      "extension": ".yml",
+      "files": 31,
+      "bytes": 67861,
+      "mib": 0.06
+    },
+    {
+      "extension": ".txt",
+      "files": 32,
+      "bytes": 55569,
+      "mib": 0.05
+    },
+    {
+      "extension": ".java",
+      "files": 1,
+      "bytes": 5012,
+      "mib": 0
+    },
+    {
+      "extension": ".sha256",
+      "files": 1,
+      "bytes": 3784,
+      "mib": 0
+    },
+    {
+      "extension": ".m",
+      "files": 1,
+      "bytes": 2044,
+      "mib": 0
+    },
+    {
+      "extension": ".bib",
+      "files": 2,
+      "bytes": 1836,
+      "mib": 0
+    },
+    {
+      "extension": ".xml",
+      "files": 1,
+      "bytes": 1660,
+      "mib": 0
+    }
+  ],
+  "top_level_summary": [
+    {
+      "root": "datasets",
+      "files": 963,
+      "bytes": 510684785,
+      "mib": 487.03
+    },
+    {
+      "root": "research-management",
+      "files": 19,
+      "bytes": 279271,
+      "mib": 0.27
+    },
+    {
+      "root": "literature",
+      "files": 16,
+      "bytes": 224955,
+      "mib": 0.21
+    },
+    {
+      "root": "scripts",
+      "files": 11,
+      "bytes": 137353,
+      "mib": 0.13
+    },
+    {
+      "root": "[root]",
+      "files": 6,
+      "bytes": 95815,
+      "mib": 0.09
+    },
+    {
+      "root": ".github",
+      "files": 31,
+      "bytes": 67861,
+      "mib": 0.06
+    },
+    {
+      "root": "requests",
+      "files": 13,
+      "bytes": 38524,
+      "mib": 0.04
+    },
+    {
+      "root": "data-processing",
+      "files": 1,
+      "bytes": 3504,
+      "mib": 0
+    },
+    {
+      "root": "documentation",
+      "files": 1,
+      "bytes": 3307,
+      "mib": 0
+    },
+    {
+      "root": "simulation",
+      "files": 1,
+      "bytes": 994,
+      "mib": 0
+    }
+  ],
+  "duplicate_group_count": 3,
+  "duplicate_groups": [
+    {
+      "id": "DUP-001",
+      "blob_sha": "0d67dbf6805203ba2d3939ecbbbe9134bced19e9",
+      "paths": [
+        "datasets/open-data-2022-plus/raw/14059681/Real-world examples.xlsx",
+        "datasets/open-data-2022-plus/raw/18142145/Real-world examples.xlsx"
+      ]
+    },
+    {
+      "id": "DUP-002",
+      "blob_sha": "f04e1a6fe6add34ef976d93b1039539d1a9fec15",
+      "paths": [
+        "datasets/open-data-2022-plus/validation/18142145/Figure_3_Figure_3q.csv",
+        "datasets/open-data-2022-plus/validation/18142145/Figure_3_Figure_3s.csv"
+      ]
+    },
+    {
+      "id": "DUP-003",
+      "blob_sha": "cec9466110904e8b29c7be0271f3527d39a0b55e",
+      "paths": [
+        "datasets/recovered-public/manifest.csv",
+        "datasets/recovered-public/RECOVERY-MANIFEST.csv"
+      ]
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb",
+      "bytes": 59506688,
+      "mib": 56.75,
+      "blob_sha": "069bf974d425df52fe53e7c5d0b3da0dedc373d6"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long.csv.gz",
+      "bytes": 42243489,
+      "mib": 40.29,
+      "blob_sha": "3221d24cb99e0cedb6a479670e8def82e3e61134"
+    },
+    {
+      "path": "datasets/open-data-2022-plus/raw/18142127/refinery cost.zip",
+      "bytes": 33619878,
+      "mib": 32.06,
+      "blob_sha": "eeb2c2bcd632bef06e86d3a3c958aafa25ce2747"
+    },
+    {
+      "path": "datasets/raw-public-binaries/EPA/Component-2/non-cbi-all-pollutants.zip",
+      "bytes": 33427290,
+      "mib": 31.88,
+      "blob_sha": "678de2dd42609c308ea4875da7dfd89ce7c4cb2e"
+    },
+    {
+      "path": "datasets/raw-public-binaries/EPA/Component-2/hem-input-files.zip",
+      "bytes": 22115284,
+      "mib": 21.09,
+      "blob_sha": "0b6e27a4040e958ed487f591e52f7616bda914c5"
+    },
+    {
+      "path": "datasets/open-data-2022-plus/raw/15862451/CoBra20250217.zip",
+      "bytes": 17151845,
+      "mib": 16.36,
+      "blob_sha": "05ac776c609924cffc15d517d93abd525f4a5fbc"
+    },
+    {
+      "path": "datasets/open-data-2022-plus/validation/18755474/temperature-observations.csv",
+      "bytes": 14639277,
+      "mib": 13.96,
+      "blob_sha": "1b5827a7b56a5400f8b83d5e4d08e072625d21b0"
+    },
+    {
+      "path": "datasets/continuous-distillation-miniplant-2025/validation/time-interval-audit.csv",
+      "bytes": 13427037,
+      "mib": 12.81,
+      "blob_sha": "4a8bf38c7569fa02d28503f2a061a326a8a1c227"
+    },
+    {
+      "path": "datasets/open-data-2022-plus/raw/15862451/CoBra20241125.zip",
+      "bytes": 11886930,
+      "mib": 11.34,
+      "blob_sha": "52573e8931244f0f2cc9d69a605a1336480c3c2c"
+    },
+    {
+      "path": "datasets/open-data-2022-plus/raw/15862451/CoBra20250218.zip",
+      "bytes": 11778782,
+      "mib": 11.23,
+      "blob_sha": "1320407256e25d28f6083e9e11fb11f061088db5"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-008.csv.gz",
+      "bytes": 9984742,
+      "mib": 9.52,
+      "blob_sha": "c7c48744047df4ec5c7a8349ce94add82dc10efc"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-011.csv.gz",
+      "bytes": 9977319,
+      "mib": 9.52,
+      "blob_sha": "f5bc0e807813408ece5d2d30b705d55de8164706"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-010.csv.gz",
+      "bytes": 9975145,
+      "mib": 9.51,
+      "blob_sha": "462e778e8c9e03029b089981e6aba3512cc40a6f"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-009.csv.gz",
+      "bytes": 9962663,
+      "mib": 9.5,
+      "blob_sha": "e3c156e237a4d97e5a5d53bdec2713f38d751b77"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-002.csv.gz",
+      "bytes": 9952790,
+      "mib": 9.49,
+      "blob_sha": "5eecdb1f007d46aaf1efd60352f85211e2ae4420"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-003.csv.gz",
+      "bytes": 9941117,
+      "mib": 9.48,
+      "blob_sha": "7a966d2fab837239906a1870a29296c5d5247da2"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-005.csv.gz",
+      "bytes": 9925651,
+      "mib": 9.47,
+      "blob_sha": "79ac0107ecdeb6c25eefaa6e7044b03845ba5e7b"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-016.csv.gz",
+      "bytes": 9921147,
+      "mib": 9.46,
+      "blob_sha": "5e1462a04a41f56017c2802c8fbb597ea7b43431"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-004.csv.gz",
+      "bytes": 9920995,
+      "mib": 9.46,
+      "blob_sha": "3b940c1e2b41acfa586237286d76bf2313b77269"
+    },
+    {
+      "path": "datasets/processed/quality-and-normalization/normalized-observations-long-part-015.csv.gz",
+      "bytes": 9895711,
+      "mib": 9.44,
+      "blob_sha": "69a55eb82011dd898410cd2ea3089684a34a8a65"
+    }
+  ]
+}

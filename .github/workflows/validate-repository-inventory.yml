@@ -1,0 +1,29 @@
+name: Validate repository inventory snapshot
+
+on:
+  push:
+    paths:
+      - 'research-management/inventory/REPOSITORY-*-2026-12-17.csv'
+      - 'research-management/inventory/REPOSITORY-INVENTORY-SUMMARY-2026-12-17.json'
+      - 'scripts/validate_repository_inventory.py'
+      - '.github/workflows/validate-repository-inventory.yml'
+  pull_request:
+    paths:
+      - 'research-management/inventory/REPOSITORY-*-2026-12-17.csv'
+      - 'research-management/inventory/REPOSITORY-INVENTORY-SUMMARY-2026-12-17.json'
+      - 'scripts/validate_repository_inventory.py'
+      - '.github/workflows/validate-repository-inventory.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  inventory-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate historical inventory manifest
+        run: python scripts/validate_repository_inventory.py
