@@ -1,0 +1,10 @@
+stream_id,stream_name,stream_type,supply_temperature_C,target_temperature_C,heat_capacity_flow_kW_per_K,source_enthalpy_change_kW,source_table,source_printed_page,source_pdf_page_index
+H1,Hot stream H-1,hot,319,80,68.711,16421.929,Table 1,157,3
+H2,Hot stream H-2,hot,298,47,27.347,6864.097,Table 1,157,3
+H3,Bottom pump-around (BPA),hot,261,192,95.130,6563.970,Table 1,157,3
+H4,Hot stream H-4,hot,231,47,34.421,6333.464,Table 1,158,4
+H5,Hot stream H-5,hot,173,34,41.290,5739.310,Table 1,158,4
+H6,Hot stream H-6,hot,126,53,229.595,16760.435,Table 1,158,4
+C1,Cold stream C-1,cold,20,116,201.126,19308.090,Table 1,158,4
+C2,Cold stream C-2,cold,116,332,238.563,51529.600,Table 1,158,4
+C3,Cold stream C-3,cold,80,99,22.097,419.843,Table 1,158,4
