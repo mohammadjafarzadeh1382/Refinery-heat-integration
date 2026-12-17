@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | اسناد مرکزی و README موجود؛ تطبیق رجیستر شواهد، تعیین مسئول/بازبین و ثبت نهایی baseline مدیریتی هنوز باز است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | snapshot تاریخی 1,062 فایل و 210 پوشه در commit مبنا ثبت شده است؛ بازبینی مستقیم Git tree در main با commit `52827bdaef92c8988b9b388a969bcdf01b6bc762` تعداد 1,219 فایل، 223 directory entry و 47 پوشه سطح اول datasets را نشان داد؛ پوشش 47 پوشه بازسازی و کنترل CI افزوده شد؛ پوشش علمی منابع و raw Historianها همچنان ناقص است |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | snapshot تاریخی 1,062 فایل و 210 پوشه در commit مبنا ثبت شده است؛ بازبینی مستقیم Git tree در main با commit `3b80a0435b958b58b185da837f00cbf72a0bece5` تعداد 1,228 فایل، 224 directory entry و 47 پوشه سطح اول datasets را نشان داد؛ پوشش 47 پوشه بازسازی و کنترل CI افزوده شد؛ پوشش علمی منابع و raw Historianها همچنان ناقص است |
 | 2 | مرور نظام‌مند ادبیات | IN_PROGRESS | دو مرور نظام‌مند 2026 با خروجی‌های 43 و 51 مطالعه نقد شده‌اند؛ جست‌وجوی چندپایگاهی مستقل، deduplication و غربالگری PRISMA خود پروژه هنوز باقی است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -1073,3 +1073,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - اجرای تکراری master-register run 50086355788 نیز SUCCESS شد.
 - شکست قبلی inventory به‌علت چهار پوشه تازه‌افزوده‌شده در coverage CSV بود؛ چهار ردیف تکمیل شد و اجرای مجدد PASS شد.
 - گزارش پوشش با شماره CIها به‌روزرسانی شد.
+
+
+## ممیزی بسته اعتبارسنجی مستقل Historian — 2026-12-17
+
+- پوشه independent-historian-validation از نظر پروتکل، شِمای داده و منشأ فایل ممیزی شد.
+- شِمای long-form مشاهده‌ها حفظ شد و پنج شِمای مکمل برای tag dictionary، event log، laboratory assays، thermophysical property basis و file manifest اضافه شد.
+- تعداد کانال REF-X روشن شد: 5 flow + 17 temperature = 22 کانال منبع‌گزارش‌شده؛ Figure 15 فقط 10 سری ورودی را رسم می‌کند.
+- QA report و validator اختصاصی اضافه شد؛ این کنترل فقط ساختار اسناد و مرزهای شواهد را بررسی می‌کند.
+- وضعیت داده خام تغییری نکرد: Rijeka 61,170-row و REF-X 1,240-day panels دریافت نشده‌اند؛ هیچ درخواست ایمیلی ارسال نشده و اعتبارسنجی مستقل اجرا نشده است.
+- coverage inventory مجدداً از Git tree بازسازی شد: 1,228 فایل، 224 directory entry، 47 پوشه datasets؛ 28 دارای QA/review، 16 README_ONLY، دو بدون README و QA artifact، و یک alias.
+- CI اجرای مستقل package پس از پایان اجرا ثبت خواهد شد.
