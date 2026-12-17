@@ -1,7 +1,7 @@
 # Kaduna VDU stream-table validation
 
 - Status: **PASS**
-- Generated (UTC): 2026-12-17T02:35:15+00:00
+- Generated (UTC): 2026-12-17T02:36:39+00:00
 - Source: Bello and Zangeri (2021), Table 1, IOSR Journal of Engineering 11(8), pp. 20–26.
 - Scope: arithmetic / transcription / unit-conversion validation only; not independent measurement validation.
 
