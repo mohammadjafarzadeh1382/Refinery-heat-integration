@@ -157,3 +157,13 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - The dedicated Rijeka source-evidence workflow and master-register workflow were triggered by the commits, but their jobs completed with `runner_id=0`, blank runner name and no execution steps.
 - Workflow runs: [50114526010](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114526010), [50114536074](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114536074), [50114526069](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114526069), [50114536161](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114536161), [50114581009](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50114581009).
 - These are runner-assignment/infrastructure failures, not executed validator failures. No CI success is claimed. Files were independently fetched back from GitHub after commit; the metric reconciliation arithmetic was manually rechecked.
+
+## Rijeka / Preem deposit-aging cross-publication audit
+
+- Reviewed the full public 2017 HEFC PDF for Ishiyama et al. (journal version DOI 10.1080/01457632.2018.1522072), the open-access 2020 Springer deposit-ageing visualization paper (DOI 10.1007/s41660-019-00104-8), the 2022 Rijeka fouling paper (DOI 10.1080/01457632.2021.2016149), the 2024-online/2025-issue Rijeka neural-network paper (DOI 10.1080/10916466.2024.2399738), and the 2025 Sensors paper.
+- Created `literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md`.
+- Confirmed that the three Rijeka papers acknowledge the same refinery and use operating-data methods, but exact exchanger identity and row/time overlap are unresolved. They are one linked publication family, not three proven independent datasets.
+- Classified the 2020 22-shell network study as modelled/simulated: its network is based on Panchal & Huang-Fu (2000), with modified inputs and assumed fouling/ageing scenarios. It is not a measured plant time series.
+- Confirmed 2017 HEFC and journal versions are the same Preem/US case-study source family. Preem and US remain distinct sites.
+- Identified unresolved US event-E boundary: table date 2008-10-28 to 2009-01-02 versus Figure 6 axis ending around 2008-11-06 and stated end-2008 shutdown. Retained source date; flagged the uncertainty.
+- Updated Preem/US QA and README, Rijeka canonical lineage audit, dataset index, master register and current status. No raw Historian records were acquired; no digitized series or synthetic records were created.
