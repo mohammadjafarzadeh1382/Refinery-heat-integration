@@ -211,3 +211,8 @@ The manuscript must not claim:
 ## 13. Status
 
 This charter defines the starting design. It does not report completed modeling, new numerical results, independent review, final novelty, or journal readiness. The next design tasks are the literature-gap matrix, formal case eligibility register, equation/unit specification, and executable verification plan.
+
+
+## Addendum — REF-X input sufficiency decision (2026-12-17)
+
+The detailed input gate is recorded in [REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md](REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md). The 2022 paper publishes Table 4 flow rates, inlet temperatures and temperature-dependent fluid-property correlations alongside exchanger geometry and fouling parameters. This may support a bounded nominal/scenario model after equation, topology, units and initial-state checks. It does **not** make the 1,240-day row-level measurement panel available and does not permit replication of the original calibration/prediction split or independent temporal validation. REF-X remains conditional; no dynamic model is claimed as completed.
