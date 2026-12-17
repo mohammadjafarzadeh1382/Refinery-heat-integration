@@ -1,42 +1,98 @@
-# QA report — continuous distillation mini-plant (metadata-only audit)
+# QA report — continuous distillation mini-plant
 
-**Review date:** 2026-12-16  
+**Review date:** 17 December 2026  
 **Dataset ID:** CONTINUOUS-DISTILLATION-MINIPLANT-2025  
-**Status:** METADATA REVIEWED; BINARY NOT ACQUIRED; DATA-LEVEL QA BLOCKED.
+**Disposition:** ARCHIVE VERIFIED; STRUCTURAL / TIMESTAMP / LABEL / YAML QA COMPLETED; LIMITED ANOMALY-WINDOW RECONCILIATION; PHYSICAL PROCESS VALIDATION STILL OPEN.
 
-## Completed source-level checks
-| Check | Result | Boundary |
-|---|---|---|
-| Zenodo record identity and DOI | PASS | Public metadata verified |
-| Zenodo version and publication date | PASS | v1, 17 November 2025 |
-| Related journal article and DOI | PASS | Scientific Data 13, 1369 (2026), published 1 October 2026 |
-| Zenodo licence | PASS | CC BY 4.0 |
-| ZIP name, displayed size and MD5 | PASS as metadata | Actual bytes not downloaded; checksum not tested |
-| Process-scenario description | PASS | Water, n-butanol/water, reactive OME |
-| Sensor and actuator categories | PASS at article-description level | Exact channel inventory awaits archive files |
-| Measurement-versus-derived flow distinction | PASS at article-description level | Exact column mapping awaits file inspection |
-| Anomaly label semantics | PASS at article-description level | Exact CSV headers/row labels await file inspection |
-| Time axis and preprocessing | PASS at article-description level | Actual timestamp behavior not tested |
-| Material-balance loss statements | PASS as source-reported statements | Not recomputed from raw runs |
-| Archive integrity and extracted file inventory | BLOCKED | No ZIP bytes available |
-| Exact row counts, duplicates, gaps, missingness and ranges | BLOCKED | Payload not acquired |
-| Per-experiment anomaly-window reconciliation | BLOCKED | CSV/YAML files not acquired |
+## 1. Immutable source archive
 
-## Source-version and metadata discrepancies
-1. Zenodo describes 28 experiments and 630 hours; the 2026 article's indexed Background & Summary describes approximately 580 hours. Earlier preprint summary tables give 630 hours. Keep this unresolved until the exact v1 ZIP is inspected and each experiment duration is computed.
-2. Zenodo lists the ZIP at 3.6 MB, while separate indexed snapshots show record-level data volume of 2.5 GB and 263.7 MB. These are different metadata observations and their relationship is not established.
-3. The dataset record title and final journal article title differ slightly; both DOI citations are preserved.
+The original ZIP is committed once under `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip`. It is not duplicated in this dataset folder.
 
-## Scientific-use disposition
-This dataset is suitable only as a supplementary laboratory time-series/anomaly-detection pipeline resource. It is not a refinery stream table, industrial Historian, HEN benchmark or fouling dataset. The article explicitly excludes slow degradation faults including coking, corrosion and fouling.
+| Check | Result |
+|---|---:|
+| File size | 3,563,071 bytes |
+| Expected MD5 | `9d57e894374486e130ff9885cd741f7e` |
+| Actual MD5 | exact match |
+| SHA-256 | `8076e5cec0c1137ab0902c305a2603a4c4ec672308db563ff9749a9b9a7a34ec` |
+| ZIP CRC | PASS |
+| Member count | 98 |
+| CSV files | 45 |
+| YAML files | 28 |
+| YAML parse failures | 0 |
 
-## Acquisition blocker
-The official binary URL was attempted from the current runtime and could not resolve zenodo.org. This is an environment DNS/network limitation, not evidence that the file is unavailable on Zenodo. The raw ZIP has not been committed to GitHub. All data-dependent QA remains blocked.
+## 2. CSV inventory and coverage
 
+- 45 CSV files; 69,817 rows; 1,812 columns summed across files.
+- 28 timestamped time-series CSVs: 69,528 records.
+- 17 non-time-series CSVs: 289 records (feature-overview / offline concentration-style files).
+- No malformed CSV rows with extra columns were detected.
+- Scenario breakdown:
 
-## Verified metadata CI
-- Run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49679854656
-- Result: SUCCESS — Mini-plant metadata and optional archive gate.
-- Tested commit: 3d59cd1fa76bc6a1cad7187a1ffe94be257751bf
-- QA log artifact: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49679854656/artifacts/16945281538 (ID 16945281538).
-- The log explicitly records BLOCKED because the ZIP is absent; the workflow verifies metadata and provenance manifests only. No checksum, extraction or row-level data checks are claimed.
+| Scenario | Timed files | Rows | 30-second row-implied coverage |
+|---|---:|---:|---:|
+| A — water | 12 | 61,286 | 510.717 h |
+| B — n-butanol/water | 9 | 4,916 | 40.967 h |
+| C — reactive OME | 7 | 3,326 | 27.717 h |
+| **Total** | **28** | **69,528** | **579.400 h** |
+
+Summed first-to-last elapsed time across the experiment files is approximately 579.156 hours. The row-implied estimate agrees with the 2026 article's “around 580 hours” statement. The Zenodo record describes 630 hours; the discrepancy with the 2026 article and 2025 preprint duration summary remains documented and is not silently resolved.
+
+## 3. Timestamp precision and intervals
+
+- 28/28 timestamp columns parsed; timestamp parse failures: 0.
+- Second-precision timestamps: 38,478.
+- Minute-precision timestamps: 31,050.
+- Adjacent intervals: 69,500 total; 38,452 can be evaluated at second precision and 31,047 remain ambiguous because at least one endpoint has minute-only precision.
+- Of evaluable intervals: 38,434 exactly 30 seconds; 15 are within the 29–31 second near-nominal tolerance but not exact; 3 are longer non-nominal intervals; one exact second-precision timestamp repeat; zero out-of-order transitions.
+- 15,525 repeated minute-precision timestamp rows are reported separately. These are not treated as exact duplicate measurements because the text timestamp has only minute precision.
+
+No timestamps were sorted, interpolated, rounded or modified.
+
+## 4. Duplicate and label-domain findings
+
+**Six exact whole-row duplicate records** were found and retained:
+- Five in Scenario A operating point 006 training series (adjacent duplicate rows with minute-only timestamp strings).
+- One in Scenario B operating point 003 anomalous test series (rows 542–543 at 16:30:00 with second precision).
+
+**One invalid anomaly-label value** was found and retained:
+- Scenario B, operating point 002, `test_anormal_experiment_001.csv`, CSV row 400, timestamp 19:46:30.
+- `Label (advanced/hard fault)` = 0.5.
+- The documented advanced domain is 0, 1, 2 or 3. The value 0.5 is not rounded or mapped to another code pending source clarification.
+
+No invalid label value was silently corrected.
+
+## 5. YAML event extraction and time-window crosswalk
+
+- 28 YAML documents parsed; 0 parse failures.
+- 17 YAML documents contain anomaly event records; 37 events extracted.
+- 140 experiment-condition/metadata fields extracted.
+- All 37 event YAML records map to a same-path CSV file and have candidate within-file clock-window rows.
+- Calendar-day alignment: 23 clock-only series; 8 single-day candidates; 5 ambiguous multi-day candidates; 1 event window with no candidate day in its paired dated CSV.
+- The crosswalk has 16,016 candidate rows in the event windows, of which 5,784 have second-precision timestamps and 10,232 have minute-precision timestamps. These are candidate rows only; they are not all uniquely attributable to an event when calendar day or minute precision is ambiguous.
+- 36/37 clock-window event candidates contain at least one `Label (common/all)=1`; one has no candidate calendar-day row and cannot be checked this way.
+- Only three event records include both perturbation start and end timestamps. For these three, the candidate phase windows contain advanced-label codes 1 (cause), 2 (visible effect) and 3 (recovery). This supports an internal label-window consistency check, not independent proof of physical causation. The remaining 34 events lack a complete perturbation interval and cannot be evaluated against the full three-phase sequence.
+- Five events have multiple candidate calendar days and one has no calendar-day candidate. All candidate matches retain the status `clock_window_candidate_match_not_calendar_proof`.
+
+See:
+- `validation/anomaly-event-metadata.csv`
+- `validation/experiment-condition-metadata.csv`
+- `validation/anomaly-label-window-crosswalk.csv`
+- `validation/anomaly-label-phase-profile.csv`
+- `validation/anomaly-label-qa-flags.csv`
+- `validation/anomaly-label-reconciliation-summary.json`
+
+## 6. Source and interpretation limitations
+
+- Coriolis flow-meter columns identified by the paper are direct measurements; M103/M203 bottoms-flow values are derived from buffer-vessel mass balances.
+- PDIC101/201 are differential-pressure proxies for reboiler level; PDIC102/202 measure packing differential pressure.
+- Scenario B includes offline concentration analyses which are not continuous time-series sensors.
+- Scenario B uses two acquisition systems aligned to a common 30-second grid; early 20-second readings are averaged by the authors. Scenario A timestamps may be minute-only; no 30-second timestamps are inferred from duplicate minute strings.
+- The data represent laboratory mini-plant operation at nominal operating points after startup/shutdown removal. The article explicitly excludes slow degradation including fouling of internals, coking, corrosion, packing damage, foaming, leaks and maldistribution.
+
+## 7. Validation boundary / remaining open work
+
+**Completed:** archive integrity, CSV/YAML inventory, timestamp parsing, interval precision profiling, exact duplicate detection, label-domain scan, source-field provenance map, extraction of YAML event/condition metadata, and candidate event-label window crosswalk.
+
+**Not completed:** independent process material-balance closure; calibration/uncertainty review of every sensor; independent physical plausibility checks for every channel; author confirmation for the 0.5 label and duplicate rows; calendar-day crosswalk for clock-only series; full source-verified alignment of every natural/induced event to sensor dynamics.
+
+This dataset is not a refinery Historian or HEN stream database and cannot validate refinery exchanger fouling, HEN retrofit or long-term heat-transfer degradation.
