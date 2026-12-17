@@ -211,8 +211,12 @@ def main():
       status="not_testable"
       interpretation="Excluded from constant-Cp sensible-heat check by source-specific phase/enthalpy provenance; source values retained."
      else:
-      status="pass" if err<=1 else ("review" if err<=5 else "fail")
-      interpretation=("Material source-table discrepancy; preserve source values and consult dataset-specific source review." if err>5 else
+      if cp_basis=="source_simulation_segment_Cp" and err>1:
+       status="review"
+       interpretation="Simulation-derived condensing-stream segment; retain as a source-specific review flag, not a measured-data failure."
+      else:
+       status="pass" if err<=1 else ("review" if err<=5 else "fail")
+       interpretation=("Material source-table discrepancy; preserve source values and consult dataset-specific source review." if err>5 else
        "Source-table discrepancy; preserve source values and review precision/basis." if err>1 else
        "Within 1% arithmetic screening tolerance; not independent measurement validation.")
      audit.append({"dataset_id":r["dataset_id"],"site":r["site"],"stream_id":r["stream_id"],
