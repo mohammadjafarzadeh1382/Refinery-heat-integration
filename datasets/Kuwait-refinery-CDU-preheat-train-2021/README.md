@@ -13,6 +13,8 @@ Ibrahim H. Alhajri, Mamdouh A. Gadalla, Omar Y. Abdelaziz and Fatma H. Ashour (2
 
 - processed/streams.csv — eight hot process streams plus one crude-feed path represented by four sequential stages (HEN1, HEN2, HEN3 and fired furnace). The four crude rows are stages of one feed path, not four independent cold streams.
 - processed/exchanger-matches.csv — all 19 existing exchanger records from Table A2, including both parallel-train records.
+- processed/pinch-crossing-bottlenecks.csv — six equipment records identified in Table 2 as crossing/partly crossing the pinch (E1/E2/E3, C1/C2 and E0).
+- processed/cooling-utility-inventory.csv — individual C1/C2 cooler duties and a separate unallocated C3-C6 aggregate residual; no individual values are invented for C3-C6.
 - processed/crude-assay-tbp.csv — all 16 liquid-volume / true-boiling-point pairs from Table A1; original °F retained and °C derived.
 - processed/energy-targets.csv — Table 1 hot/cold utility targets and potential savings at ΔTmin 12.5–30°C.
 - processed/retrofit-results.csv — current operation and two retrofit alternatives.
@@ -31,7 +33,7 @@ The Table A3 temperature and enthalpy values were not changed. Prior derived val
 
 The crude feed is heated in HEN1, passes through a desalter, is heated further in HEN2, then the flash drum separates vapours before the liquid enters HEN3, followed by the fired furnace. The article reports a flash vapour fraction of 7.5 wt%. The crude feed is split into two parallel trains.
 
-The sum of Table A3 hot-stream enthalpies and the sum of the four crude-feed stages are not expected to match directly: they span unlike process boundaries and do not enumerate all cooler/utility streams as one closed balance. The Table A2 exchanger-load sum is also only an inventory sum, not a closed plant heat balance.
+The correct heat-recovery boundary is HEN1-HEN3 crude preheat (160.61 MW), excluding the fired furnace, plus total current cooling duty (75.50 MW). The eight hot process streams sum to 236.23 MW; this aggregate reconciliation leaves 0.12 MW residual (0.0508% of the hot sum), subject to source rounding. Separately, the Table A2 19 exchanger-load inventory sums to 158.61 MW, 2.00 MW below the Table A3 HEN1-HEN3 demand; this cross-table difference remains unresolved and is not forced to zero. See validation/aggregate-energy-reconciliation.csv and validation/SOURCE-DISCREPANCY-REGISTER.md.
 
 ## Source-reported targets and retrofit
 
@@ -54,6 +56,10 @@ GitHub Actions workflow: .github/workflows/validate-kuwait-cdu.yml.
 The dataset is highly relevant for published CDU HEN retrofit benchmarking, exchanger-match reconstruction, Pinch / graphical retrofit algorithm regression, utility targeting and retrofit economics. It is not a raw historian export, does not contain longitudinal fouling/cleaning data, and does not provide complete exchanger hydraulic/performance parameters or uncertainty bounds. CP values are derived interval averages, not independent measurements.
 
 The publisher page lists a separate 44 KB supplementary Word document, but its external endpoint was not retrievable in this acquisition pass. The Appendix A1 assay is directly visible in the article and has been transcribed.
+
+Table 2 also identifies six pinch-crossing bottlenecks: E1 (5.45 MW), E2 (6.34 MW), E3 (1.81 MW), coolers C1 (3.24 MW) and C2 (21.27 MW), and E0 (19.27 MW). These are separate from the complete Table A2 inventory; E0c is a parallel A2 record but is not explicitly named in Table 2.
+
+The article has two additional text discrepancies: >400,000 bbl/day vs about 170,000 bbl/day for the studied CDU; and one sentence says 356°C after the furnace while Table A3/repeated text state 365°C. Canonical Table A3 remains 365°C; see validation/SOURCE-DISCREPANCY-REGISTER.md.
 
 See SCIENTIFIC-SUITABILITY-REVIEW.md and validation/ for detailed source/derived distinctions and discrepancy registers.
 
