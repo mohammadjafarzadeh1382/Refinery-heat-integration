@@ -27,7 +27,7 @@ Gate 0: اسناد کنترل قابل دسترسی باشند و مسیر شر�
 ### Source verification and extraction
 - [ ] P1-10 ساخت فهرست منابع اصلی نیازمند بازبینی PDF/Excel.
 - [ ] P1-11 بازاستخراج مستقل PINCHCO Case 23 و ثبت مغایرت‌ها.
-- [ ] P1-12 بازاستخراج مستقل PINCHCO Case 24.
+- [x] P1-12 بازاستخراج مستقل PINCHCO Case 24 از PDF اصلی: Tables 24.1–24.4 و Figure 24.5 استخراج/ثبت شد؛ 13 stream، utilityها، 18 ردیف Table 24.3، 15 ردیف reduced-grid و محاسبات duty/energy/cost با گزارش و CI مستقل اعتبارسنجی شدند. مدرک: `datasets/PINCHCO-Case-24-Crude-Fractionation/validation/PREPROCESSING-AND-BENCHMARK-QA-REPORT.md`؛ CI 50046880287.
 - [ ] P1-13 بازاستخراج منابع audit که در گزارش 16 Dec خط‌به‌خط بررسی نشده‌اند.
 - [ ] P1-14 تأیید crosswalkهای Case 15/Case 4 و Case 22/Case 20.
 - [ ] P1-15 تعیین تکلیف C10 در Case 23؛ تا آن زمان quarantine.
@@ -125,7 +125,7 @@ Gate 6: جواب‌ها feasible، اقتصادی با فرضیات شفاف و 
 
 ## PHASE 7 — طراحی آزمایش و اعتبارسنجی
 - [ ] P7-01 تعریف benchmark development و held-out test sets.
-- [ ] P7-02 بازتولید Case 24.
+- [ ] P7-02 بازتولید مستقل Case 24 در سطح HEN synthesis و exchanger matches. (Source re-extraction, stream/aggregate balance and cost accounting تکمیل شده‌اند؛ اما superstructure، match topology، split fractions، terminal constraints و global optimality به‌طور مستقل بازتولید نشده‌اند. این مورد باز می‌ماند.)
 - [ ] P7-03 تعیین تکلیف Case 23 و سپس بازتولید.
 - [ ] P7-04 انتخاب و cross-check بنچمارک‌های OpenHENS/MUC/MNM/GAMS.
 - [ ] P7-05 طراحی سناریوهای fouling با برچسب simulated/published.
@@ -544,3 +544,8 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] INV-04 ثبت تمام 43 پوشه سطح اول datasets در FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv و گزارش متناظر.
 - [ ] INV-05 بازبینی علمی موردبه‌مورد 18 پوشه README-only و 4 پوشه فاقد سند QA/مرور؛ طبقه‌بندی filename-based به‌تنهایی معیار DONE نیست.
 - [ ] INV-06 تفکیک container directories، canonical datasets، version aliases و supporting stores پیش از تکمیل master dataset register.
+
+## Case 24 — تفکیک استخراج منبع از بازتولید الگوریتمی
+
+- [x] P1-12: بازاستخراج و QA داده‌های منتشرشده Case 24 تکمیل شد. این تیک فقط source re-extraction و عددی/حسابداری را پوشش می‌دهد.
+- [ ] P7-02: بازتولید کامل شبکه HEN و match-level synthesis هنوز باز است؛ CI ترنسکریپشن جایگزین بازتولید شبکه نیست.

@@ -139,3 +139,11 @@
 | شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
 |---|---|---|---|
 | EV-067 | ممیزی پوشش مستندات 43 پوشه سطح اول datasets | datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md؛ datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv | 21 پوشه دارای دست‌کم یک فایل با نام QA/Review، 18 پوشه فقط README، 4 پوشه فاقد هر دو؛ presence-only و نه ارزیابی کیفیت علمی |
+
+## 14. شواهد استخراج مستقل و QA بنچمارک PINCHCO Case 24 — 2026-12-17
+
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-068 | بازاستخراج Case 24 و QA مستقل جریان/utility | datasets/PINCHCO-Case-24-Crude-Fractionation/validation/PREPROCESSING-AND-BENCHMARK-QA-REPORT.md؛ processed/streams.csv؛ processed/utilities.csv | 13 stream، 11 hot و 2 cold؛ max duty residual 0.05 kW؛ aggregate balance −0.02 kW؛ Table 24.2 cost checks pass |
+| EV-069 | نتایج شبکه و reduced-grid | processed/network-results.csv؛ processed/reduced-grid-bands.csv | 23 result records؛ 18 Table 24.3 scenarios؛ 15 rows of Table 24.4; source-reported topology limits documented |
+| EV-070 | CI اعتبارسنجی Case 24 | scripts/validate_pinchco_case24.py؛ .github/workflows/validate-pinchco-case24.yml؛ run 50046880287 | SUCCESS؛ validation checks source transcription/accounting; does not re-synthesize HEN |
