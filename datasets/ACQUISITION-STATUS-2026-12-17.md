@@ -458,3 +458,13 @@ Section 11's original statement that the 2018 five-year study's physical network
 - Brazil 2025 published-evidence CI: PASS, run 50066649220. The earlier failed run 50066594207 used a validator assertion corrected in the successful commit; raw CSV remains unacquired.
 - Esfahan/EORC lineage: bibliographic DOI correction committed. 2013 DOI 10.1016/j.applthermaleng.2012.08.025; 2015 DOI 10.1016/j.applthermaleng.2015.06.045. Underlying time-series export and exact asset/cycle crosswalk remain open.
 - TOTAL Normandy/Grandpuits: conference 2019 and journal 2022 publication lineage cross-referenced; two refinery sites, one related case-study family. Raw historian exports remain unavailable.
+
+
+## IndustryForge 2023 — Zenodo 23158813
+
+- وضعیت دریافت: آرشیو نسخه 2023_20261003-1738 در مخزن موجود؛ 30/30 checksum و 23 Parquet file تأیید شد.
+- محتوای مرتبط با پالایشگاه: 117 facility rows در 24 کشور؛ داده‌ها annual plant-level energy/production/emissions context هستند، نه historian یا stream-level process measurements.
+- محدودیت مستندات: data_dictionary.md به build قدیمی 2023_20260815-0517 اشاره می‌کند (4,645 rows/82 columns)، در حالی که آرشیو واقعی 2023_20261003-1738 شامل 4,488 rows/83 columns است.
+- محدودیت حقوقی: CC BY 4.0 با third-party notices؛ Concawe-derived refinery identity fields هنوز نیازمند تأیید مجوز هستند؛ خروجی مخزن فقط aggregates را منتشر می‌کند.
+- وضعیت: ACQUIRED_AND_CHECKSUM_VERIFIED; ANNUAL_CONTEXT_ONLY; PLANT_IDENTITY_RIGHTS_REVIEW_OPEN; RAW_HISTORIAN_NOT_APPLICABLE.
+- گزارش: `datasets/open-data-2022-plus/validation/23158813/QA-REPORT.md`; CI run 50075562206 SUCCESS.
