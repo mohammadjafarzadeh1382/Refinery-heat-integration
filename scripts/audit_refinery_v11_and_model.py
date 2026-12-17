@@ -264,6 +264,75 @@ def static_code_audit():
     (OUT_CODE/"STATIC-CODE-AUDIT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     return {k:v for k,v in summary.items() if k not in {"scripts","unresolved_read_references"}} | {"unresolved_read_reference_count":len(unresolved)}
 
+
+def build_refinery_crosswalk():
+    """Join process-unit emissions and Figure 4a by the explicit refinery ID."""
+    process_path=OUT_DATA/"The_plant-level__process_unit-based_carbon_emission_data_for_global_refineries_Sheet1.csv"
+    figure_path=OUT_DATA/"Figure_4_Figure_4a.csv"
+    with process_path.open(newline="",encoding="utf-8-sig") as f:
+        process=list(csv.DictReader(f))
+    with figure_path.open(newline="",encoding="utf-8-sig") as f:
+        figure=list(csv.DictReader(f))
+    process=[r for r in process if r.get("Refinery number","").strip().isdigit()]
+    figure=[r for r in figure if r.get("Refinery number","").strip().isdigit()]
+    process_by_id={r["Refinery number"].strip():r for r in process}
+    figure_by_id={r["Refinery number"].strip():r for r in figure}
+    if len(process)!=1062 or len(figure)!=1062 or len(process_by_id)!=1062 or len(figure_by_id)!=1062:
+        raise SystemExit(f"Expected 1,062 unique refinery IDs in both tables; got process={len(process_by_id)} rows={len(process)}, Figure4a={len(figure_by_id)} rows={len(figure)}")
+    if set(process_by_id)!=set(figure_by_id):
+        missing_figure=sorted(set(process_by_id)-set(figure_by_id))
+        missing_process=sorted(set(figure_by_id)-set(process_by_id))
+        raise SystemExit(f"Refinery ID crosswalk mismatch; missing Figure4a={missing_figure[:10]}, missing process={missing_process[:10]}")
+    config_map={
+        "Deep coking (FCC)":"Deep (FCC)",
+        "Deep cracking (FCC)":"Deep (FCC)",
+        "Deep coking (FCC&GO-HC)":"Deep (FCC&GO-HC)",
+        "Deep cracking (FCC&GO-HC)":"Deep (FCC&GO-HC)",
+        "Hydroskimming":"Hydroskimming",
+        "Mediumn (FCC&GO-HC)":"Medium (FCC&GO-HC)",
+        "Medium (FCC)":"Medium (FCC)",
+        "Deep coking (GO-HC)":"Deep (GO-HC)",
+        "Deep cracking (GO-HC)":"Deep (GO-HC)",
+        "Medium (GO-HC)":"Medium (GO-HC)"
+    }
+    fields=[
+        "refinery_number","process_source_row","figure4a_source_row","country_figure4a","region_process_emissions",
+        "process_unit_configuration_raw","figure4a_configuration","configuration_crosswalk_status",
+        "cumulative_co2_emissions_mt_figure4a","furnace_boiler_co2_kg_per_bbl","smr_co2_kg_per_bbl",
+        "fcc_co2_kg_per_bbl","h2_produced_kg_per_bbl","coke_produced_kg_per_bbl","rfg_co2_kg_per_bbl"
+    ]
+    rows=[];counts=Counter()
+    for rid in sorted(process_by_id,key=lambda x:int(x)):
+        p=process_by_id[rid];g=figure_by_id[rid]
+        raw=p["Configuration Type"].strip();fig=g["Configuration"].strip()
+        if config_map.get(raw)!=fig:
+            raise SystemExit(f"Configuration crosswalk mismatch for refinery {rid}: {raw} -> {config_map.get(raw)}, Figure4a={fig}")
+        status="EXACT_LABEL_MATCH" if raw==fig else "MATCHED_AFTER_CONFIGURATION_AGGREGATION"
+        counts[(raw,fig,status)]+=1
+        rows.append({
+            "refinery_number":rid,"process_source_row":p["source_row_1based"],
+            "figure4a_source_row":g["source_row_1based"],"country_figure4a":g["Country"],
+            "region_process_emissions":p["Region"],"process_unit_configuration_raw":raw,
+            "figure4a_configuration":fig,"configuration_crosswalk_status":status,
+            "cumulative_co2_emissions_mt_figure4a":g["Cumulative CO2 emissions (Mt)"],
+            "furnace_boiler_co2_kg_per_bbl":p["CO2 emissions from furnace and boilers (kg/bbl)"],
+            "smr_co2_kg_per_bbl":p["CO2 emissions from SMR (kg/bbl)"],
+            "fcc_co2_kg_per_bbl":p["CO2 emissions from FCC (kg/bbl)"],
+            "h2_produced_kg_per_bbl":p["H2 produced by SMR (kg/bbl)"],
+            "coke_produced_kg_per_bbl":p["Coke produced by FCC (kg/bbl)"],
+            "rfg_co2_kg_per_bbl":p["CO2 emissions from refinery fuel gas (RFG) (kg/bbl)"]
+        })
+    with (OUT_DATA/"REFINERY-ID-CROSSWALK.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        writer=csv.DictWriter(f,fieldnames=fields);writer.writeheader();writer.writerows(rows)
+    with (OUT_DATA/"CONFIGURATION-CROSSWALK.csv").open("w",newline="",encoding="utf-8-sig") as f:
+        writer=csv.writer(f);writer.writerow(["process_unit_configuration_raw","figure4a_configuration","refinery_count","mapping_status"])
+        for (raw,fig,status),count in sorted(counts.items()):
+            writer.writerow([raw,fig,count,status])
+    return {"process_rows":len(process),"figure4a_rows":len(figure),"matched_unique_refinery_ids":len(rows),
+            "unmatched_ids":0,"configuration_mapping_rows":len(counts),
+            "configuration_mappings":[{"process_label":raw,"figure4a_label":fig,"refinery_count":count,"status":status}
+                                      for (raw,fig,status),count in sorted(counts.items())]}
+
 def main():
     OUT_DATA.mkdir(parents=True,exist_ok=True);OUT_CODE.mkdir(parents=True,exist_ok=True)
     xlsx_files=sorted(V11.glob("*.xlsx"));csv_files=sorted(V11.glob("*.csv"))
@@ -275,7 +344,8 @@ def main():
     comparisons=compare_v3_v11()
     code_summary=inventory_code()
     static_code_summary=static_code_audit()
-    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200961","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200961","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200961","landing_page_related_identifier":"10.5281/zenodo.11200978","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"model_code_static_audit":static_code_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
+    crosswalk_summary=build_refinery_crosswalk()
+    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200961","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200961","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200961","landing_page_related_identifier":"10.5281/zenodo.11200978","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"model_code_static_audit":static_code_summary,"refinery_id_crosswalk":crosswalk_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
     (OUT_DATA/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# Refinery decarbonization v11 — data workbook profile","",
            "- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200961.",
@@ -293,6 +363,7 @@ def main():
             if p.get("headers"):lines.append("  - Candidate columns: "+", ".join(p["headers"]))
             if p.get("footnotes"):lines.append(f"  - Non-table footnote cells: {len(p['footnotes'])}")
         lines.append("")
+    lines += ["","## Refinery ID and configuration crosswalk","",f"- Process-unit emissions rows: {crosswalk_summary['process_rows']}; Figure 4a rows: {crosswalk_summary['figure4a_rows']}; matched unique refinery IDs: {crosswalk_summary['matched_unique_refinery_ids']}.","- See REFINERY-ID-CROSSWALK.csv and CONFIGURATION-CROSSWALK.csv for the ID-based join and detailed-to-aggregated configuration mapping.",""]
     lines.append("## Uncertainty CSVs")
     for p in csv_results:lines.append(f"- {p['file']}: {p['rows']} rows × {p['columns']} columns; duplicate rows {p['duplicate_full_rows']}.")
     lines += ["","## Related deposit comparison","","The v3 (record 14059681) and v11 (record 18142145) records share concept DOI 10.5281/zenodo.11200961. The file-level comparison is a version-lineage comparison within one Zenodo concept record.","",
