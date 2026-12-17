@@ -24,3 +24,11 @@
 DRAFT / READY_TO_SEND / SENT / ACKNOWLEDGED / PENDING / PARTIALLY_RECEIVED / RECEIVED / DENIED / CLOSED.
 
 | REQ-13 | Daniel Declercq / PINCHCO — Case 23 source author | Clarification for C4/C8/C10 stream-duty inconsistencies, Figure 23.3 vs Table 23.3 result conflict, per-exchanger area/capital-cost calculation, HEN match/LP model files, data provenance and reuse terms | DRAFT / NOT SENT; no author contact; no data received | Send only with explicit user authorization; store written response, original files, SHA-256 and licence/terms before revising source records |
+
+
+## ممیزی اداری رجیستر درخواست‌ها — 2026-12-17
+
+- 13 درخواست ثبت‌شده بازبینی شدند؛ هیچ‌یک بدون مدرک ارسال در وضعیت SENT یا ACKNOWLEDGED قرار نگرفت.
+- وضعیت همه پیش‌نویس‌های فاقد رسید ارسال، DRAFT / NOT SENT باقی می‌ماند. این وضعیت برای کار اداری رجیستر تعیین تکلیف شده است، اما خود دریافت داده/مجوز همچنان OPEN است.
+- ارسال هر درخواست بیرونی نیازمند تأیید صریح کاربر است؛ این گفتگو هیچ ایمیل یا درخواست بیرونی ارسال نکرده است.
+- درخواست‌های مربوط به EPA باید به attachmentهای مشخص و non-CBI محدود شوند؛ هیچ CBI نباید درخواست، بازسازی یا منتشر شود.
