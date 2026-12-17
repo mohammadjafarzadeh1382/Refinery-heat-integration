@@ -1,0 +1,24 @@
+{
+  "status": "PASS_WITH_SOURCE_DESCRIPTION_DISCREPANCY",
+  "expected_sheet_rows": {
+    "B0W35": 96,
+    "B0W45": 79
+  },
+  "observed_sheet_rows": {
+    "B0W35": 96,
+    "B0W45": 79
+  },
+  "observed_charge_levels_by_sheet": {
+    "B0W35": 8,
+    "B0W45": 8
+  },
+  "total_rows": 175,
+  "duplicate_full_rows": 0,
+  "missing_markers": {
+    "T06 [°C]": {
+      "-": 175
+    }
+  },
+  "zenodo_description_count": 75,
+  "article_test_condition_count": 175
+}

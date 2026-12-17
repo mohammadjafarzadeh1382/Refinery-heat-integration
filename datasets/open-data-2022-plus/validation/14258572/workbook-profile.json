@@ -8,6 +8,11 @@
   "sheet_count": 2,
   "data_rows_across_sheets": 175,
   "article_reported_test_conditions": 175,
+  "observed_charge_levels_by_sheet": {
+    "B0W35": 8,
+    "B0W45": 8
+  },
+  "duplicate_full_rows": 0,
   "zenodo_description_experiment_count": 75,
   "observed_sheet_rows": {
     "B0W35": 96,
@@ -15,7 +20,7 @@
   },
   "nonnumeric_markers_by_column": {
     "T06 [°C]": {
-      "-": 79
+      "-": 175
     }
   },
   "normalized_matrix_rows": 175,
