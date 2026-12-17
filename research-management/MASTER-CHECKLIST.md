@@ -474,3 +474,23 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] ODC-10 ممیزی علمی و محتوایی هر رکورد به‌صورت مستقل؛ collection-level integrity به‌جای آن پذیرفته نیست.
 
 **Gate:** CLOSED FOR COLLECTION ACQUISITION INTEGRITY; OPEN FOR SIX INDIVIDUAL SCIENTIFIC DATASET REVIEWS.
+
+## ممیزی منبع پانزدهم — Zenodo 18755474 particulate fouling test data — 2026-12-17
+
+- [x] FOU-01 ثبت Zenodo version DOI 10.5281/zenodo.18755474، creators، CC BY 4.0 و collection period.
+- [x] FOU-02 تأیید METADATA: mobile testing equipment در Mokrá cement production plant، گاز حاوی ذرات ساینده و پایش فشار/دما.
+- [x] FOU-03 inventory هشت فایل خام و 36 sheet؛ raw inputs بدون تغییر باقی ماندند.
+- [x] FOU-04 استخراج 50,900 pressure-drop records و 86,454 temperature channel records با حفظ missing values.
+- [x] FOU-05 parse تاریخ/زمان Excel serial؛ کنترل 14 pressure و 13 temperature sessions؛ zero duplicate و zero non-monotonic timestamp.
+- [x] FOU-06 ثبت 71 missing temperature values و 11 rows بدون timestamp کامل.
+- [x] FOU-07 ثبت 70 negative pressure readings؛ حفظ و flag بدون حذف.
+- [x] FOU-08 ثبت دو extreme temperature candidate: 32,281.5859°C و 510.3583°C؛ حفظ و flag.
+- [x] FOU-09 ثبت دو numeric cell خارج از channelهای نام‌گذاری‌شده؛ جداسازی در unmapped-temperature-cells.csv.
+- [x] FOU-10 استخراج 554 sensitivity cells و 27 formula cells؛ ثبت 13 particle radii و 2 model cases.
+- [x] FOU-11 تولید pressure-drop-observations.csv، temperature-observations.csv، session-summary.csv و sensitivity-cell-audit.csv.
+- [x] FOU-12 اجرای 18 assertion ثابت نسخه: CI 50014998921 SUCCESS.
+- [x] FOU-13 ثبت data-quality report و source review؛ اضافه کردن منبع به master register (15 data records, 20 columns).
+- [ ] FOU-14 تطبیق دقیق SS/TS، sensor calibration، gas flow، particle loading/size distribution و cleaning history با مقاله/نویسنده.
+- [ ] FOU-15 بازتولید مستقل معادلات critical fouling velocity و ارزیابی انتقال‌پذیری به سرویس پالایشگاه.
+
+**Gate:** CLOSED FOR RAW STRUCTURE / TIMESTAMP / NORMALIZATION QA; OPEN FOR PHYSICAL MODEL REPRODUCTION AND REFINERY DOMAIN TRANSFER.
