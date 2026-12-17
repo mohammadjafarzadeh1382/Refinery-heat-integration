@@ -1,0 +1,52 @@
+name: Validate PINCHCO literature problems 2018
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/PINCHCO-literature-problems-2018/Case-*/**'
+      - 'datasets/PINCHCO-literature-problems-2018/validation/audit_pinchco_literature_2018.py'
+      - '.github/workflows/validate-pinchco-literature-2018.yml'
+  pull_request:
+    paths:
+      - 'datasets/PINCHCO-literature-problems-2018/Case-*/**'
+      - 'datasets/PINCHCO-literature-problems-2018/validation/audit_pinchco_literature_2018.py'
+      - '.github/workflows/validate-pinchco-literature-2018.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit literature benchmark stream and utility tables
+        run: python datasets/PINCHCO-literature-problems-2018/validation/audit_pinchco_literature_2018.py
+      - name: Upload audit outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: pinchco-literature-2018-audit
+          path: datasets/PINCHCO-literature-problems-2018/validation/
+      - name: Commit reproducible QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/PINCHCO-literature-problems-2018/validation/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add independent PINCHCO literature 2018 audit'
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push race on attempt $attempt; retrying"
+              sleep 2
+            done
+            exit 1
+          fi
