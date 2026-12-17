@@ -41,6 +41,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `PINCHCO-literature-problems-2018` | Seven literature cases / 46 process streams; 7 stream and utility tables, 4 results tables and 1 heat-pump scenario; canonical normalized stream view, SHA-256 inventory and independent QA | Secondary compilation, not plant historian data. Five direct mCp checks pass; two stored derived mCp values in Case 2 are flagged and separately recomputed; 12 near-isothermal streams excluded from sensible-mCp inference |
 | `OpenHENS-benchmarks` | 18 CSVs (213 process-stream records: 123 hot/90 cold), one XLSX workbook, immutable raw files, canonical derived stream CSV, case profiles, SHA-256 manifest and independent QA | Mixed sectors; not refinery-only. Three false duplicate-number flags were resolved using composite stream identity; original stream numbering is retained |
 | `min-matches-benchmarks` | 51 MUC inputs / 1,537 records, 54 derived MNM instances, 18 GAMS models; interval-residual QA, MUC↔MNM crosswalk, and SHA-256 inventory | Algorithmic benchmark archive, not refinery historian data. 1,750 MNM cascade checks pass; 6 networks omit unused utilities; 3 large-scale MNM have generator provenance but no archived MUC snapshots; 4 GAMS random scripts use clock-based seeds |
+- [Scientific suitability and provenance review](min-matches-benchmarks/SCIENTIFIC-SUITABILITY-REVIEW.md): explicitly excludes the suite from counts of real refinery streams, historian observations and industrial validation.
 
 ## Sector and synthetic datasets
 
