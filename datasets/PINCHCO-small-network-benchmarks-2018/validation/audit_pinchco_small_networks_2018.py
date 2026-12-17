@@ -150,8 +150,20 @@ def main():
     base_cool=next(r for r in variants if r["variant_id"]=="Base_Table_8_1" and r["utility_id"]=="Cooling")
     cc_heat=next(r for r in variants if r["variant_id"]=="Crisscross_Table_8_2" and r["utility_id"]=="Heating")
     cc_cool=next(r for r in variants if r["variant_id"]=="Crisscross_Table_8_2" and r["utility_id"]=="Cooling")
+    original_ex8_utils=rows(ex8/"utilities.csv")
+    original_base={
+        r["utility_id"]:(float(r["heat_duty_kW"]),float(r["supply_temperature_K"]),float(r["target_temperature_K"]),
+                        float(r["U_f_kW_m2_K"]),float(r["annual_cost_per_kW_year"]))
+        for r in original_ex8_utils
+    }
     if (float(base_heat["heat_duty_kW"]),float(base_cool["heat_duty_kW"]))!=(620.0,230.0):
         raise AssertionError("Example 8 base utility values inconsistent with utilities.csv")
+    for vr in (base_heat,base_cool):
+        src=original_base[vr["utility_id"]]
+        variant=(float(vr["heat_duty_kW"]),float(vr["supply_temperature_source"]),float(vr["target_temperature_source"]),
+                 float(vr["U_f_kW_m2_K"]),float(vr["annual_cost_per_kW_year"]))
+        if variant!=src:
+            raise AssertionError(f"Example 8 base {vr['utility_id']} variant diverges from original utilities.csv")
     if (float(cc_heat["heat_duty_kW"]),float(cc_cool["heat_duty_kW"]))!=(733.0,343.0):
         raise AssertionError("Example 8 crisscross utility values inconsistent with README")
     cc_shifts={r["stream_id"]:float(r["deltaT_shift_K"]) for r in shifts if r["variant_id"]=="Crisscross_Table_8_2"}
@@ -161,27 +173,29 @@ def main():
     # Exact cross-archive fingerprint: Example 3 is identical in process stream data to
     # OpenHENS' Four-stream Yee/Grossmann case, though the PINCHCO table attributes it to Adjiman.
     ex3=rows(BASE/"Example-03-Adjiman"/"streams.csv")
-    oh_path=BASE.parents[1]/"OpenHENS-benchmarks"/"processed"/"canonical-process-streams.csv"
+    oh_path=BASE.parent/"OpenHENS-benchmarks"/"processed"/"canonical-process-streams.csv"
     oh=rows(oh_path)
     oh4=[r for r in oh if r["case_file"]=="Four-stream-Yee-and-Grossmann-1990-1.csv"]
-    def s_sig(r):
+    def thermo_sig(r):
         unit="K" if "supply_temperature_K" in r else "C"
         ti=num(r.get(f"supply_temperature_{unit}")); tt=num(r.get(f"target_temperature_{unit}"))
         return (direction(r["stream_type"]),round(to_c(ti,unit),6),round(to_c(tt,unit),6),round(num(r["heat_duty_kW"]),6))
+    def full_sig(r):
+        return thermo_sig(r)+(round(num(r["U_f_kW_m2_K"]),6),)
     def oh_sig(r):
-        # OpenHENS raw temperatures are in K; Q_derived is computed from its supplied FCP.
+        # OpenHENS canonical source view carries original FCP and HTC in K and kW/(m² K).
         return ("hot" if r["designation"].lower()=="hot" else "cold",
                 round(to_c(float(r["T_in_K"]),"K"),6),round(to_c(float(r["T_out_K"]),"K"),6),
-                round(float(r["Q_derived_kW"]),6))
-    ex3_sigs={s_sig(r) for r in ex3}; oh_sigs={oh_sig(r) for r in oh4}
+                round(float(r["Q_derived_kW"]),6),round(float(r["HTC_kW_m2_K"]),6))
+    ex3_sigs={full_sig(r) for r in ex3}; oh_sigs={oh_sig(r) for r in oh4}
     ex3_oh_exact=ex3_sigs==oh_sigs and len(ex3_sigs)==4 and len(oh_sigs)==4
     if not ex3_oh_exact:
         flags.append({"case":"Example-03-Adjiman","file":"cross-archive","row":"","stream_id":"","severity":"review","issue":"Expected exact four-stream overlap with OpenHENS Yee/Grossmann; signature mismatch"})
     # Example 9's four thermodynamic records are an exact subset of PINCHCO Case 20 Problem 1;
     # HTC and reported mCp provenance differ and must remain distinct.
     ex9=rows(BASE/"Example-09-Gundersen-Grossmann"/"streams.csv")
-    c20=rows(BASE.parents[1]/"PINCHCO-Benchmarks"/"Case-20-Problem-1"/"streams.csv")
-    ex9_sigs={s_sig(r) for r in ex9}; c20_sigs={s_sig(r) for r in c20}
+    c20=rows(BASE.parent/"PINCHCO-Benchmarks"/"Case-20-Problem-1"/"streams.csv")
+    ex9_sigs={thermo_sig(r) for r in ex9}; c20_sigs={thermo_sig(r) for r in c20}
     ex9_case20_shared=ex9_sigs.issubset(c20_sigs) and len(ex9_sigs)==4
     if not ex9_case20_shared:
         flags.append({"case":"Example-09-Gundersen-Grossmann","file":"cross-archive","row":"","stream_id":"","severity":"review","issue":"Expected four-stream thermodynamic overlap with PINCHCO Case20 Problem1; signature mismatch"})
