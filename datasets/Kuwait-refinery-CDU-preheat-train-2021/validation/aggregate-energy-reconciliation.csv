@@ -1,12 +1,10 @@
-reconciliation_id,quantity,heat_duty_MW,value_basis,calculation_or_definition,status
-HOT_PROCESS_STREAM_SUM,Total eight hot process streams,236.23,derived_from_Table_A3,"40.77+94.46+38.54+3.88+13.19+8.68+15.47+21.24",calculated
-CRUDE_HEN1_3_SUM,Crude-feed heating in HEN1-HEN3,160.61,derived_from_Table_A3,"58.60+75.07+26.94; excludes fired furnace",calculated
-COOLING_DUTY_TOTAL,Current total cooling duty,75.50,source_published,Section 3.1 says two water coolers plus four air coolers; total 75.5 MW,source
-C1_C2_COOLER_SUM,Known C1 and C2 cooler duties,24.51,derived_from_Table_2,"3.24+21.27",calculated
-C3_C6_COOLER_RESIDUAL,Combined unallocated C3-C6 cooler duty,50.99,derived_residual,"75.50-24.51; no individual duties assigned",derived_unallocated
-HOT_MINUS_HEN_AND_COOLING,Aggregate hot-side reconciliation residual,0.12,derived_aggregate_balance,"236.23-160.61-75.50; 0.0508 percent of hot process stream sum",near_balance_with_rounding_or_source_precision
-TABLE_A2_EXCHANGER_LOAD_SUM,Sum of 19 listed existing exchanger loads,158.61,derived_inventory_sum,"Sum of all 19 Table A2 equipment records, including Train 1 and Train 2 parallel units",calculated
-HEN_DEMAND_MINUS_TABLE_A2,Crude HEN1-HEN3 demand minus Table A2 exchanger load sum,2.00,derived_cross_table_difference,"160.61-158.61; 1.245 percent of crude HEN1-HEN3 demand",unresolved_review
-CRUDE_HEN_AND_FURNACE_SUM,Total crude feed HEN1-HEN3 plus furnace enthalpy,253.67,derived_from_Table_A3,"160.61+93.06; furnace duty is external utility and is not included in hot-stream recovery closure",separate_boundary
-FURNACE_DUTY_TABLE_A3,Crude furnace enthalpy increase,93.06,source_published,Table A3,source
-FURNACE_DUTY_TEXT,Current fired-heater duty,93.00,source_published,Section 3.1 rounded text value,source_rounded
+﻿reconciliation_id,quantity,heat_duty_MW,value_basis,calculation,status
+HOT_PROCESS_STREAM_SUM,Eight hot process stream enthalpy changes,236.23,derived_from_Table_A3,sum of eight hot Table A3 rows,calculated
+CRUDE_HEN1_3_SUM,Crude-feed heating in HEN1-HEN3,160.61,derived_from_Table_A3,58.60+75.07+26.94; excludes fired furnace,calculated
+COOLING_DUTY_TOTAL,Current total cooling duty,75.5,source_published,Section 3.1; two water and four air coolers,source
+C1_C2_COOLER_SUM,Known C1 and C2 air cooler duties,24.51,derived_from_Table_2,3.24+21.27,calculated
+C3_C6_COOLER_RESIDUAL,Combined unallocated C3-C6 cooler duty,50.99,derived_unallocated,75.50-3.24-21.27; no individual cooler assignments,derived_unallocated
+HOT_MINUS_HEN_AND_COOLING,Aggregate hot-side reconciliation residual,0.12,derived_aggregate_balance,236.23-160.61-75.50,near_balance_with_rounding_or_source_precision
+TABLE_A2_EXCHANGER_LOAD_SUM,Sum of 19 Table A2 exchanger records,158.61,derived_inventory_sum,sum of all 19 A2 heat loads,calculated
+HEN_DEMAND_MINUS_TABLE_A2,Crude HEN1-HEN3 demand minus Table A2 exchanger sum,2.0,derived_cross_table_difference,160.61-158.61,unresolved_review
+FURNACE_DUTY_TABLE_A3,Crude furnace-stage enthalpy increase,93.06,source_published,Table A3 265 to 365 C,separate_external_utility

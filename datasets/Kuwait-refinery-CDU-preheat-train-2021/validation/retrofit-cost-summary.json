@@ -1,0 +1,42 @@
+{
+  "status": "PASS_WITH_SOURCE_ARITHMETIC_DISCREPANCIES_RETAINED",
+  "generated_at_utc": "2026-12-17T02:58:25+00:00",
+  "limited_retrofit_Table3": {
+    "row_count": 9,
+    "row_cost_sum_USD": 443763.0,
+    "reported_total_USD": 443763,
+    "row_sum_minus_reported_total_USD": 0.0,
+    "sum_of_reported_additional_area_m2": 860.0,
+    "area_subtraction_mismatches": [
+      {
+        "record_id": "T3-01",
+        "exchanger": "E1",
+        "new_minus_existing_m2": 74,
+        "reported_additional_m2": 75,
+        "difference_m2": 1
+      },
+      {
+        "record_id": "T3-02",
+        "exchanger": "E4",
+        "new_minus_existing_m2": 742,
+        "reported_additional_m2": 743,
+        "difference_m2": 1
+      }
+    ]
+  },
+  "extensive_retrofit_Table4": {
+    "row_count": 15,
+    "row_cost_sum_USD": 1774514.0,
+    "reported_total_USD": 1774598,
+    "row_sum_minus_reported_total_USD": -84.0,
+    "sum_of_reported_additional_area_m2": 5867.0,
+    "area_subtraction_mismatches": []
+  },
+  "interpretation": [
+    "All area and cost entries were checked against the source tables and preserved exactly.",
+    "Table 3 row costs sum exactly to the paper-reported 443,763 USD.",
+    "Table 3 E1 and E4 additional areas exceed the simple new-minus-existing calculations by 1 m2 each; rounded source entries remain unchanged.",
+    "Table 4 row costs sum to 1,774,514 USD, which is 84 USD below the 1,774,598 USD total stated in the paper text. The discrepancy is retained, not silently corrected.",
+    "Repeated Table 4 rows for E5, E7, E8 and E9 are preserved in source order; they are not deduplicated."
+  ]
+}
