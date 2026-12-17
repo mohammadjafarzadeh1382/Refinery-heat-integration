@@ -40,7 +40,9 @@ def main():
     if actual_size != MEMBER_BYTES or actual_hash != MEMBER_SHA:
         a.output.unlink(missing_ok=True)
         raise SystemExit("Extracted ACCDB size/SHA-256 mismatch")
-    print("Verified temporary public Component 2 ACCDB extraction; source ZIP untouched.")
+    a.output.chmod(0o444)
+    print("Verified temporary public Component 2 ACCDB extraction; file permissions set read-only.")
+    print("Source ZIP untouched; no row values read or exported.")
     print(f"Member bytes={MEMBER_BYTES}; SHA-256={MEMBER_SHA}; no row values read.")
 
 if __name__=="__main__":
