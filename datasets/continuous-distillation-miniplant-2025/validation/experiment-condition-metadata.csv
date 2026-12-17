@@ -1,0 +1,141 @@
+﻿metadata_file,condition_key,condition_value,value_type
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_001.yaml,Head Pressure C1,960 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_001.yaml,Head Pressure C2,960 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_001.yaml,Feed Flow Rate to C1,4.2 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_001.yaml,Feed Composition to C1,"0.932 water, 0.068 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_001.yaml,Feed Composition to C2,"0.094 water, 0.906 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_002.yaml,Head Pressure C1,960 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_002.yaml,Head Pressure C2,960 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_002.yaml,Feed Flow Rate to C1,4.2 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_002.yaml,Feed Composition to C1,"0.932 water, 0.068 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/test_anormal_experiment_002.yaml,Feed Composition to C2,"0.094 water, 0.906 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/train_normal_experiment_001.yaml,Head Pressure C1,960 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/train_normal_experiment_001.yaml,Head Pressure C2,960 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/train_normal_experiment_001.yaml,Feed Flow Rate to C1,4.2 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/train_normal_experiment_001.yaml,Feed Composition to C1,"0.932 water, 0.068 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/train_normal_experiment_001.yaml,Feed Composition to C2,"0.094 water, 0.906 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_001/train_normal_experiment_001.yaml,AnomalyReasons,No anomaly,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_002/test_anormal_experiment_001.yaml,Head Pressure C1,969 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_002/test_anormal_experiment_001.yaml,Head Pressure,967 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_002/test_anormal_experiment_001.yaml,Feed Flow Rate to C1,4 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_002/test_anormal_experiment_001.yaml,Feed Composition to C1,"0.925 water, 0.075 n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_002/test_anormal_experiment_001.yaml,Feed Composition to C2,"0.801 n-butanol, 0.199 water",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_003/test_anormal_experiment_001.yaml,Head Pressure C1,969 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_003/test_anormal_experiment_001.yaml,Head Pressure,967 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_003/test_anormal_experiment_001.yaml,Feed Flow Rate to C1,4 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_003/test_anormal_experiment_001.yaml,Feed Composition to C1,"0.925 water, 0.075 n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_003/test_anormal_experiment_001.yaml,Feed Composition to C2,"0.801 n-butanol, 0.199 water",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_004/test_anormal_experiment_001.yaml,Head Pressure C1,982 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_004/test_anormal_experiment_001.yaml,Head Pressure C2,982 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_004/test_anormal_experiment_001.yaml,Feed Flow Rate to C1,4.5 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_004/test_anormal_experiment_001.yaml,Feed Composition to C1,"0.91 water, 0.09 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_004/test_anormal_experiment_001.yaml,Feed Composition to C2,"0.148 water, 0.852 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_005/test_anormal_experiment_001.yaml,Head Pressure C1,984 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_005/test_anormal_experiment_001.yaml,Head Pressure,983 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_005/test_anormal_experiment_001.yaml,Feed Flow Rate to C1,4.5 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_005/test_anormal_experiment_001.yaml,Feed Composition to C1,"0.9125 water, 0.0875 n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_005/test_anormal_experiment_001.yaml,Feed Composition to C2,"0.21 water, 0.79 n-butanol",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_006/train_normal_experiment_001.yaml,Head Pressure C1,978 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_006/train_normal_experiment_001.yaml,Head Pressure C2,978 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_006/train_normal_experiment_001.yaml,Feed Flow Rate to C1,4.4 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_006/train_normal_experiment_001.yaml,Feed Composition to C1,"water, n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_006/train_normal_experiment_001.yaml,Feed Composition to C2,"water,  n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_006/train_normal_experiment_001.yaml,AnomalyReasons,"No anomaly, training data",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_007/train_normal_experiment_001.yaml,Head Pressure C1,982 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_007/train_normal_experiment_001.yaml,Head Pressure C2,982 mbar,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_007/train_normal_experiment_001.yaml,Feed Flow Rate to C1,4.3 kg/hr,str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_007/train_normal_experiment_001.yaml,Feed Composition to C1,"water, n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_007/train_normal_experiment_001.yaml,Feed Composition to C2,"water,  n-butanol by mass",str
+ContinuousDistillationData/ScenarioB_BinaryComponent_n-butanolwater/operating_point_007/train_normal_experiment_001.yaml,AnomalyReasons,"No anomaly, training data",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,Feed in kg/h,7,int
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,Pressure,1400.93,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,Feed Temperature in °C,82.65,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,Mass Fraction OME,OME1-0.3576 OME2-0.1895 OME3-0.0285 OME4-0.0034 OME5-0.0101 OME6-0.0005,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,"Mass Fraction Methyl formate, Methanol, Formaldehyde, and water",MeFo-0.0007 MeOh-0.1821 FA-0.2167 WA-0.0386,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_001/train_normal_experiment_001.yaml,Bottom Flow Rate,0.59,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Feed in kg/h,6.17,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Pressure,1391.86,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Feed Temperature in °C,85.71,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Feed Composition in Mass Fraction OME,"OME1-0.3755, OME2-0.1977, OME3-0.0264, OME4-0.0033, OME5-0.0013 OME6-0.0005",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Feed Composition in Mass Fraction Methyl Formate and Methanol,MeFo-0.0007 and MeOh-0.1907,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,Bottom Flow Rate,0.47,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_002/train_normal_experiment_001.yaml,AnomalyReasons,No anomaly,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,Feed in kg/h,7,int
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,Pressure,1394.92,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,Feed Temperature in °C,84.24,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,Feed composition in mass fraction OME,"OME1-0.2313, OME2-0.1263, OME3-0.0525, OME4-0.0004, OME5-0.0001, OME6-0.0000",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,"Feed composition in mass fraction Methyl formate, Trioxan, Methanol, Formaldehyde and water","MeFo-0.0004, Trioxan-0.0000, MeOh-0.1688, FA-0.2405, WA-0.0298",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,Bottom Flow Rate,0.13,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_003/train_normal_experiment_001.yaml,AnomalyReasons,No Anomaly,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,Feed in kg/h,7,int
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,Pressure,1396.36,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,Feed Temperature in °C,91.83,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,Feed composition in mass fraction OME,"OME1-0.1376, OME2-0.0728, OME3-0.0061, OME4-0 OME5-0, OME6-0",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,"Feed composition in mass fraction Methyl formate, Methanol, Formaldehyde, Water","MeFo-0.0003 MeOH- 0.0765, FA-0.2458, WA-0.0305",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_004/test_anormal_experiment_001.yaml,Bottom Flow Rate,0.25,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,Feed in kg/h,7,int
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,Pressure,1396.36,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,Feed Temperature in °C,91.83 ,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,Feed composition in mass fraction OME,"OME1-0.1376, OME2-0.0728, OME3-0.0061, OME4-0, OME5-0, OME6-0",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,"Feed composition in mass fraction Methyl formate, Methanol, Formaldehyde, Water","MeFo-0.0003, MeOH- 0.0765, FA-0.2458, WA-0.0305",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_005/test_anormal_experiment_001.yaml,Bottom Flow Rate,0.25,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,Feed in kg/h,7.5,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,Pressure,1407.41,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,Feed Temperature in °C,86.10,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,Feed Composition Mass Fraction OME,OME1-0.4088 OME2-0.1788 OME3-0.0515 OME4-0.0139 OME4-0.0036 OME5-0.0000 OME6-0.0000,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,"Feed Composition Mass Fraction Methyl formate, trioxan, Methanol, formaldehyde and water", Mefo-0.0000 Trioxan-0 MeOh-0.0984 FA-0.1857 WA-0.0588,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,Reflux Ratio,0.5,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,Bottom Flow Rate,0.62,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_006/train_normal_experiment_001.yaml,AnomalyReasons,No anomaly,str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_007/test_anormal_experiment_001.yaml,Feed in kg/h,7.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_007/test_anormal_experiment_001.yaml,Pressure,1398.62,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_007/test_anormal_experiment_001.yaml,Feed Temperature in °C,88.97,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_007/test_anormal_experiment_001.yaml,Feed Mass Fraction,"OME1-0.3744 OME2-0.2301 OME3-0.0457 OME4-0.0107 OME5-0.0061 OME6-0.0009, MeFo-0.0000 Trioxan-0.0000 MeOH-0.1264 FA-0.1544 WA-0.0523",str
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_007/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioC_ReactiveOME/operating_point_007/test_anormal_experiment_001.yaml,Bottom Flow Rate,0.6,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_001/test_anormal_experiment_001.yaml,Head Pressure,1200 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_001/test_anormal_experiment_001.yaml,Feed Flow Rate,5.5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_001/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_002/test_anormal_experiment_001.yaml,Head Pressure,1250 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_002/test_anormal_experiment_001.yaml,Feed Flow Rate,5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_002/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_002/test_anormal_experiment_001.yaml,Days of Experiment,2 days,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_003/test_anormal_experiment_001.yaml,Head Pressure,1250 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_003/test_anormal_experiment_001.yaml,Feed Flow Rate,5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_003/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/test_anormal_experiment_001.yaml,Head Pressure,1350 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/test_anormal_experiment_001.yaml,Feed Flow Rate,5.5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_001.yaml,Head Pressure,1350 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_001.yaml,Feed Flow Rate,5.5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_001.yaml,Reflux Ratio,0.5,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_001.yaml,AnomalyReasons,No Anomaly,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_002.yaml,Head Pressure,1350 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_002.yaml,Feed Flow Rate,5.5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_002.yaml,Reflux Ratio,0.5,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_004/train_normal_experiment_002.yaml,AnomalyReasons,No Anomaly,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_005/test_anormal_experiment_001.yaml,Head Pressure,1400 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_005/test_anormal_experiment_001.yaml,Feed Flow Rate,5.6 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_005/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/test_anormal_experiment_001.yaml,Head Pressure,1400 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/test_anormal_experiment_001.yaml,Feed Flow Rate,6 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/test_anormal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/train_normal_experiment_001.yaml,Head Pressure,1400 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/train_normal_experiment_001.yaml,Feed Flow Rate,6 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/train_normal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_006/train_normal_experiment_001.yaml,AnomalyReasons,No anomaly,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/test_anormal_experiment_001.yaml,Head Pressure,1400 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/test_anormal_experiment_001.yaml,Feed Flow Rate,5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/test_anormal_experiment_001.yaml,Reflux Ratio,"0.5, 0.8",str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/test_anormal_experiment_002.yaml,Head Pressure,1400 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/test_anormal_experiment_002.yaml,Feed Flow Rate,5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/test_anormal_experiment_002.yaml,Reflux Ratio,"0.5, 0.8",str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/train_normal_experiment_001.yaml,Head Pressure,1400 mbar,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/train_normal_experiment_001.yaml,Feed Flow Rate,5 kg/hr,str
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/train_normal_experiment_001.yaml,Reflux Ratio,0.5,float
+ContinuousDistillationData/ScenarioA_SingleComponent_Water/operating_point_007/train_normal_experiment_001.yaml,AnomalyReasons,No anomaly,str
