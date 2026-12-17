@@ -89,6 +89,61 @@ def yaml_structure(data):
     return keys, leaves, nodes
 
 
+def yaml_value(value) -> str:
+    """Serialize YAML scalars and nested values without losing source structure."""
+    if value is None:
+        return ""
+    if isinstance(value, (str, int, float, bool)):
+        return str(value)
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, default=str)
+
+
+def yaml_event_rows(path: str, document: dict) -> tuple[list[dict], list[dict]]:
+    events = document.get("anomalies", document.get("Anomalies", []))
+    if isinstance(events, dict):
+        events = [events]
+    if not isinstance(events, list):
+        events = []
+    event_rows = []
+    condition_rows = []
+    for key, value in document.items():
+        key_text = str(key)
+        if key_text.lower() in ("anomalies", "anomalyreasons", "anomaly reasons"):
+            continue
+        condition_rows.append({
+            "metadata_file": path,
+            "condition_key": key_text,
+            "condition_value": yaml_value(value),
+            "value_type": type(value).__name__,
+        })
+    reasons = document.get("AnomalyReasons", document.get("Anomaly Reasons"))
+    if reasons is not None:
+        condition_rows.append({
+            "metadata_file": path,
+            "condition_key": "AnomalyReasons",
+            "condition_value": yaml_value(reasons),
+            "value_type": type(reasons).__name__,
+        })
+    for index, event in enumerate(events):
+        if not isinstance(event, dict):
+            event = {"event_value": event}
+        event_rows.append({
+            "metadata_file": path,
+            "event_index": index,
+            "event_class": yaml_value(event.get("class")),
+            "event_id": yaml_value(event.get("id")),
+            "event_beginning": yaml_value(event.get("hasBeginning")),
+            "event_end": yaml_value(event.get("hasEnd")),
+            "event_category": yaml_value(event.get("hasCategory")),
+            "recovery_action": yaml_value(event.get("hasRecoveryAction")),
+            "perturbation": yaml_value(event.get("Perturbation")),
+            "perturbation_mode": yaml_value(event.get("PerturbationMode")),
+            "originating_observations": yaml_value(event.get("wasOriginatedBy")),
+            "event_json": json.dumps(event, ensure_ascii=False, sort_keys=True, default=str),
+        })
+    return event_rows, condition_rows
+
+
 def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float | None, str, bool]:
     """Return seconds, detected format, and whether a calendar date was present."""
     value = value.strip()
@@ -385,6 +440,8 @@ def validate_archive() -> bool:
     yaml_inventory = []
     yaml_structure_profiles = []
     interval_details_all = []
+    anomaly_event_rows = []
+    experiment_condition_rows = []
     with zipfile.ZipFile(archive_path) as archive:
         bad_member = archive.testzip()
         require(bad_member is None, f"ZIP CRC failure in member: {bad_member}")
@@ -429,6 +486,10 @@ def validate_archive() -> bool:
                     yaml_record["top_level_document_types_json"] = json.dumps([type(x).__name__ for x in parsed_docs])
                     for doc_index, doc in enumerate(parsed_docs):
                         keys, leaves, nodes = yaml_structure(doc)
+                        if isinstance(doc, dict):
+                            events, conditions = yaml_event_rows(info.filename, doc)
+                            anomaly_event_rows.extend(events)
+                            experiment_condition_rows.extend(conditions)
                         yaml_structure_profiles.append({
                             "path": info.filename,
                             "document_index": doc_index,
@@ -460,6 +521,8 @@ def validate_archive() -> bool:
     write_csv_file("time-interval-audit.csv", interval_details_all)
     write_csv_file("yaml-file-inventory.csv", yaml_inventory)
     write_csv_file("yaml-structure-profile.csv", yaml_structure_profiles)
+    write_csv_file("anomaly-event-metadata.csv", anomaly_event_rows)
+    write_csv_file("experiment-condition-metadata.csv", experiment_condition_rows)
 
     summary = {
         "archive_path_in_repository": str(archive_path.relative_to(REPO_ROOT)),
@@ -474,6 +537,9 @@ def validate_archive() -> bool:
         "yaml_file_count": len(yaml_inventory),
         "yaml_parse_failures": sum(1 for x in yaml_inventory if x.get("yaml_parse_status") != "PASS"),
         "yaml_document_count": sum(x.get("document_count", 0) for x in yaml_inventory),
+        "yaml_experiment_documents_with_anomaly_events": len({x["metadata_file"] for x in anomaly_event_rows}),
+        "yaml_anomaly_event_count": len(anomaly_event_rows),
+        "yaml_experiment_condition_rows": len(experiment_condition_rows),
         "total_csv_rows": sum(x["row_count"] for x in csv_profiles),
         "total_csv_columns": sum(x["column_count"] for x in csv_profiles),
         "duplicate_rows_screened": sum(x["duplicate_row_count_exact"] for x in csv_profiles),
@@ -505,7 +571,8 @@ def validate_archive() -> bool:
     print(f"PASS: CSV rows: {summary['total_csv_rows']}; exact duplicate rows: {summary['duplicate_rows_screened']}; malformed rows: {summary['malformed_csv_rows_screened']}")
     print(f"TIME_GRID: timed CSVs={summary['timestamped_csv_count']}; intervals={summary['time_interval_count']}; 30s={summary['intervals_exact_30_seconds']}; 20s={summary['intervals_exact_20_seconds']}; other={summary['intervals_other_or_irregular']}; duplicate timestamps={summary['duplicate_timestamps']}; out-of-order={summary['out_of_order_time_transitions']}")
     print(f"LABELS: columns={summary['label_columns_screened']}; invalid values={summary['invalid_label_values']}; invalid rows={summary['invalid_label_value_rows']}")
-    print(f"YAML: files={summary['yaml_file_count']}; documents={summary['yaml_document_count']}; parse failures={summary['yaml_parse_failures']}")
+    print(f"YAML: files={summary['yaml_file_count']}; documents={summary['yaml_document_count']}; parse failures={summary['yaml_parse_failures']}; anomaly events={summary['yaml_anomaly_event_count']}")
+    print(f"YAML_CONDITIONS: {summary['yaml_experiment_condition_rows']} condition fields")
     print(f"TIME_PARSE: timestamp parse failures={summary['timestamp_parse_failures']}")
     for info in member_inventory:
         print(f"ARCHIVE_MEMBER: {info['uncompressed_bytes']}\t{info['path']}")
