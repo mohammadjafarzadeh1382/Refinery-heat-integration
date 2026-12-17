@@ -1,42 +1,75 @@
-# OPSU 2026 — published stream and exchanger table transcription QA
+# OPSU 2026 — published stream, exchanger and economic table transcription QA
 
 ## Source and classification
 
-Kaldybayeva et al. (2026), “Energy-Efficient Retrofit of Heat Exchange Networks for Oil Treatment and Stabilization Units at Oil Fields,” Energies 19(3), 685. DOI: https://doi.org/10.3390/en19030685. The article describes an oil-field preparation and stabilization unit (OPSU), not a petroleum refinery. The article's Data Availability Statement says supporting data are available upon request.
+Kaldybayeva et al. (2026), “Energy-Efficient Retrofit of Heat Exchange Networks for Oil Treatment and Stabilization Units at Oil Fields,” *Energies* 19(3), 685. DOI: https://doi.org/10.3390/en19030685. Publisher article: https://www.mdpi.com/1996-1073/19/3/685. The article's Data Availability Statement says supporting data are available upon request.
 
-The stream and exchanger tables below are published engineering table transcriptions, not raw historian exports and not independently measured operating time series. The stream table is reproduced in the article text and the exchanger tables were transcribed from the publisher's indexed table content. Original source strings are preserved where notation is ambiguous.
+This is an oil-field preparation and stabilization unit (OPSU), not a petroleum refinery. The archived tables are published engineering values, not raw historian exports or independently measured operating time series.
 
 ## Archived transcriptions
 
-- streams/published-stream-table.csv — six hot/cold process streams from Table 1.
-- processed/published-exchanger-table-2.csv — seven exchanger/utility entries from Table 2.
-- processed/published-exchanger-table-3.csv — five entries for the evolved network from Table 3.
-- processed/published-energy-comparison-table-4.csv — Table 4 source values preserved verbatim.
-- processed/stream-energy-balance-audit.csv — derived CP and duty reconciliation, kept separate from source values.
+- `streams/published-stream-table.csv`: six process streams from Table 1.
+- `processed/published-exchanger-table-2.csv`: seven exchanger/utility entries from Table 2.
+- `processed/published-exchanger-table-3.csv`: five entries for the evolved network from Table 3.
+- `processed/published-energy-comparison-table-4.csv`: Table 4 source values preserved verbatim.
+- `processed/published-economic-comparison-table-5.csv`: two economic scenarios transcribed from the publisher's HTML text extraction.
+- `processed/stream-energy-balance-audit.csv`: derived CP and duty reconciliation, separate from source values.
 
-## Independent stream calculations
+## Stream energy-balance reconciliation
 
-The mass-flow heat-capacity-flow conversion is CP [kW/K] = mass flow [t/h] × Cp [kJ/(kg K)] / 3.6. Duty is Q = CP × absolute temperature change.
+The conversion is (CP\,[kW/K] = m\,[t/h] \times Cp\,[kJ/(kg\,K)] / 3.6\). Duty is (Q = CP \times |T_t-T_s|).
 
-- Streams 1–4 agree with source CP/duty within rounding, except for small rounding differences in stream 2.
-- Streams 5 and 6 report CP to only one decimal place (0.3 and 0.7 kW/K). Their published duties reproduce those rounded CP values, while mass-flow-derived CP gives lower duties. Do not overwrite source values.
-- Table 1 prints the stream 4 duty as “15.373”. Interpreting this as 15,373 kW is supported by CP × ΔT (423.5 × 36.3 = 15,373.05 kW) and by the stream's mass-flow/Cp calculation. The printed source string remains preserved and the interpretation is explicitly flagged for author/workbook confirmation.
+- Streams 1–4 agree with source CP/duty within rounding, except small rounding differences in stream 2.
+- Streams 5 and 6 report CP to only one decimal place (0.3 and 0.7 kW/K). Their published duties reproduce those rounded CP values, while mass-flow-derived CP gives lower duties. Preserve source values.
+- Table 1 prints stream 4 duty as “15.373”. Interpreting this as 15,373 kW is supported by (423.5 \times |46.3-10| = 15,373.05\,kW), and by mass-flow/Cp calculation. Keep source string and interpretation flag; author workbook confirmation remains necessary.
 
-## Exchanger area calculation
+## Exchanger area recalculation
 
-The article gives A = Q / (LMTD × K × F), with F = 0.9. Recalculation of Table 2 and Table 3 areas reproduces the printed areas within rounding (largest discrepancy in Table 2 is about 1.68% for T5; the remaining entries are near or below 0.2%). The Table 3 areas are reproduced to substantially better than 0.01%.
+The article gives (A = Q/(LMTD \times K \times F)), with (F=0.9).
 
-## Material source inconsistencies
+- Table 2 recalculated areas are within 2% of published values; largest difference is about 1.68% for T5. Sum of printed rounded areas is 8,024.5 m², consistent with the paper's approximate 8,025 m².
+- Table 3 recalculated areas are within 0.01% of published values. Sum of printed rounded areas is 7,980.8 m², consistent with the paper's approximate 7,981 m².
+- The 6,917 m² recuperative area is not the same as total Table 2 area; the article separately reports 1,108 m² of utility exchangers.
 
-1. **Table 4 hot-utility scale:** the printed capacities 177,780 / 40,811 / 136,969 kW are ten times the likely values 17,778 / 4,081.1 / 13,696.9 kW implied by the annual cost rows and the article's stated hot-utility cost of USD 200 per kW-year. Source values are retained unchanged; the possible scale interpretation is not substituted.
-2. **Table 4 annual cost arithmetic:** USD 3,555,660 minus USD 816,220 equals USD 2,739,440, not the printed saving USD 2,739,380 (difference USD 60).
-3. **Project hot-utility target:** the article reports approximately 4,076–4,076.1 kW in the discussion/conclusion, while the possible scale-normalized Table 4 project value is 4,081.1 kW. This 5 kW difference remains unresolved.
-4. **Heat-transfer area wording:** Table 2 reports total area about 8,025 m², including 1,108 m² of utility exchangers; the 6,917 m² value refers to recuperative exchangers. The conclusion's wording can be read as if 6,917 m² were the total.
-5. **Economic NPV:** the discussion and conclusion report slightly different NPV figures for the evolved network at both 15% and 21% discount rates. Do not use a single value without checking the publisher PDF/author calculation workbook.
-6. Table 5 is image-only in the accessible HTML extraction and has not been transcribed.
+## Table 4 energy and annual-cost inconsistencies
 
-## Scientific use
+The Table 4 source values are preserved verbatim:
+- Hot utility capacity: 177,780 kW current, 40,811 kW project, 136,969 kW saving.
+- Annual energy cost: USD 3,555,660 current, USD 816,220 project, USD 2,739,380 reported saving.
 
-Accept as a published industrial HEN case for method comparison and algorithmic benchmarking, but classify it as oil-field treatment/stabilization rather than refinery. It can support stream-level pinch/HEN calculations from the published six-stream table, with explicit caveats. It is not raw plant historian data, does not support fouling progression or time-series model validation, and is not an independent external validation of any new model.
+The article states a hot-utility cost of USD 200 per kW-year. Dividing the annual costs by this rate implies approximately 17,778.3 kW current and 4,081.1 kW project. This is consistent with a possible factor-of-ten scale issue in Table 4 capacities, but it is only a hypothesis; source numbers are not overwritten.
 
-The publisher states that the supporting data are available upon request. The next acquisition step is to request the original stream-data workbook, full-precision values, Table 5 source and calculation files from the corresponding author. No missing data have been invented.
+The cost subtraction is independently inconsistent: 3,555,660 − 816,220 = 2,739,440 USD, which is USD 60 above the printed saving of 2,739,380 USD.
+
+The hot-utility target is not internally consistent: the problem statement gives 4,074 kW; the results section gives 4,076 kW; the conclusion gives 4,076.1 kW; the possible Table 4 divide-by-ten interpretation gives 4,081.1 kW. Preserve all source statements separately.
+
+## Table 5 economic results and NPV conflicts
+
+The publisher's article HTML text extraction gives:
+
+| Interest rate | Table 5 NPV (USD) | IRR | DPP |
+|---:|---:|---:|---:|
+| 15% | 9,458,333 | 63% | 3.0 years |
+| 21% | 6,814,714 | 63% | 3.5 years |
+
+The Results narrative separately gives USD 9,453,314 at 15% and USD 6,810,660 at 21%. Differences (Table 5 minus narrative) are USD 5,019 and USD 4,054, respectively. The Conclusion repeats USD 9,458,333 at 15%, but the 21% conclusion value is not identical to the Results narrative. Table 5 is transcribed from the publisher's HTML text extraction; verify the values against the source PDF/table image or author calculation workbook before selecting a canonical NPV.
+
+## Source-data and scientific boundaries
+
+- The article's supporting data are available upon request; the public tables are not a substitute for the underlying workbook or raw measurements.
+- No timestamps or chronological operating series are archived.
+- No longitudinal fouling/cleaning history or exchanger performance degradation series is supplied.
+- This case is suitable as a published HEN literature case for stream-level pinch calculations, exchanger area checks, retrofit-method comparison and economic-method sensitivity, with explicit source caveats.
+- It is not a refinery case, raw historian dataset or independent external validation of a new model.
+
+## Reproducibility
+
+Run: `python datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py`
+
+The validator writes:
+- `processed/computed-audit.json`
+- `processed/AUTOMATED-QA.md`
+
+CI: `.github/workflows/validate-opsu-2026.yml`.
+
+**Disposition:** ACCEPTED AS A PUBLISHED OIL-FIELD OPSU HEN LITERATURE CASE WITH STREAM, AREA AND ECONOMIC TRANSCRIPTIONS; TABLE 4/5 SOURCE CONFLICTS OPEN; NOT RAW HISTORIAN OR FOULING-TIME-SERIES VALIDATION.
