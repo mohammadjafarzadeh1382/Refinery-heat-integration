@@ -1,9 +1,36 @@
 {
   "audit_version": "2026-12-17.2",
   "case_folder_count": 20,
-  "stream_table_file_count": 25,
+  "stream_table_file_count": 24,
   "utility_table_file_count": 21,
-  "raw_csv_file_count": 50,
+  "raw_csv_file_count": 47,
+  "derived_case_view_csv_count": 3,
+  "all_case_csv_files_hashed": 50,
+  "case9_boundary_view_audit": {
+    "process_stream_count": 7,
+    "process_stream_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "H1",
+      "H2",
+      "H3",
+      "H6"
+    ],
+    "utility_related_and_cooling_rows": 5,
+    "utility_related_ids": [
+      "C4",
+      "C5",
+      "CW",
+      "H4",
+      "H5"
+    ],
+    "enhanced_mCp_Q_checks": 12,
+    "max_absolute_relative_difference_percent": 0.01445087,
+    "legacy_compact_C4_duty_kW": 54.87,
+    "enhanced_corrected_C4_duty_kW": 493.21,
+    "status": "PASS; source versions retained separately"
+  },
   "stream_rows_across_all_variants": 198,
   "unique_direction_temperature_duty_signatures_within_PINCHCO": 165,
   "source_row_balance_checks_include_repeated_variants": true,

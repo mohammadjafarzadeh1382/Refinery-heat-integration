@@ -21,6 +21,5 @@ Case-7-Ciric-Floudas-6-stream/streams.csv,6,3,3,0,0,0,0,,6,0
 Case-8-Shenoy-2H2C/streams-table8-1-base.csv,4,2,2,0,0,0,0,,4,0
 Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,4,2,2,0,0,0,0,,4,0
 Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,2,2,0,0,4,0,0.0,0,0
-Case-9-Castillo-11-stream/streams-process-boundary-view.csv,0,0,0,0,0,0,0,,0,0
 Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,11,6,5,4,0,11,0,0.01445087,0,0
 Case-9-Castillo-11-stream/streams.csv,11,6,5,0,11,11,0,0.01445087,0,0

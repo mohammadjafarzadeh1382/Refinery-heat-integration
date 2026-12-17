@@ -3,9 +3,11 @@
 ## Coverage
 
 - Case folders: 20
-- Stream-table CSV files (including variants): 25
+- Stream-table CSV files (including variants): 24
 - Utility-table CSV files (including variants): 21
-- All case CSV inputs hashed: 50
+- Source/existing case CSV files: 47
+- Derived Case 9 boundary/reconciliation CSV views: 3
+- All case CSVs hashed: 50
 - Stream rows across all stream-table variants: 198 (do not sum as independent streams)
 - Unique direction/temperature/duty signatures within PINCHCO: 165 (exact source-value signature; not necessarily unique plant observations)
 
@@ -18,6 +20,13 @@
 - Isothermal/phase-change rows excluded from sensible-heat checks: 5
 
 Only source-reported mCp is used for independent energy-balance checking. Fields explicitly named as derived are not treated as independent measurements. Derived mCp=Q/|ΔT| is provided separately for screening and is not counted as validation.
+
+## Case 9 process-boundary view verification
+
+- Process-only rows: 7 (C1, C2, C3, H1, H2, H3, H6)
+- Utility-related / cooling rows: 5 (C4, C5, CW, H4, H5)
+- Enhanced mCp/Q checks: 12; maximum relative difference 0.01445087%.
+- Legacy compact C4: 54.87 kW; enhanced corrected C4: 493.21 kW. Both source versions remain preserved separately.
 
 ## Important source and boundary warnings
 
