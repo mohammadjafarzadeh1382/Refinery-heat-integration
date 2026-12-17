@@ -19,6 +19,8 @@
 | FOU-09 | *Fouling modeling and prediction approach for heat exchangers using deep learning* (2020), International Journal of Heat and Mass Transfer 159, 120112. DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2020.120112 | Generalized analytical/modelled heat-exchanger data in the accessible abstract; not established as refinery historian data. | Commonly measured exchanger parameters; target fouling resistance. | Deep neural network and ensemble prediction; LIME interpretability; sensor-noise robustness analysis. | Reports R² > 99% against analytically modelled cross-flow exchanger; ensemble R² around 86% under 10% 3σ sensor noise. | High metrics on analytical/modelled data do not establish industrial refinery generalization. Use as algorithmic method reference, not field evidence. |
 | FOU-10 | *Detection of changes in fouling behavior by simultaneous monitoring of thermal and hydraulic performance of refinery heat exchangers* (2015), Computer Aided Chemical Engineering 37, 1649–1654. DOI: https://doi.org/10.1016/B978-0-444-63577-8.50120-0 | Dynamic simulation data for shell-and-tube exchanger fouling, according to the accessible abstract. | Thermal and hydraulic performance indicators; TH-λ plot for joint interpretation. | Time-varying thermo-hydraulic graphical monitoring. | Demonstrates combined interpretation of heat-transfer and hydraulic degradation patterns. | Simulation demonstration; useful for feature engineering and diagnostics, not raw plant validation. |
 
+| FOU-11 | Ujević Andrijić, Bolf, Rimac & Brzović (2022), *Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models*, Heat Transfer Engineering 43(21), 1852–1866. DOI: https://doi.org/10.1080/01457632.2021.2016149 | Continuous temperature and flow measurements from a refinery historian; acknowledgements identify INA/MOL Rijeka. Exact exchanger tag, row count, cadence and date range are not available in the accessible publisher abstract. | Temperature and flow historian signals; fouling factor calculation. Exact feature/target definitions require full-text review. | Semi-empirical NTU, neural-network models and dynamic nonlinear finite impulse response (NFIR) model; residual monitoring. | Abstract reports that NTU, NN and NFIR approaches effectively detect fouling formation. | Strongly linked to FOU-01 by refinery, overlapping authors and method lineage. Do not count as an independent refinery dataset until exact asset/cycle/row overlap is resolved. Publisher full text inaccessible during current review. |
+
 ## 2. Evidence classification
 
 | Evidence class | Studies | Permitted interpretation |
@@ -87,3 +89,12 @@ Recommended experimental sequence after the source audit:
 ## 8. Rijeka publication-lineage caution
 
 The Petroleum Science and Technology paper (online 2024 / issue 2025) and the Sensors 2025 paper share authors, INA/MOL Rijeka acknowledgement, clean-outlet-temperature prediction strategy and an approximately 20% effectiveness decline. This strongly suggests a shared or overlapping refinery campaign. The exact exchanger identity, timestamps and row-level reuse have not yet been proven from accessible abstracts. Treat them as one potentially overlapping evidence family until full-text comparison resolves the lineage. A related 2022 Heat Transfer Engineering paper by the same group was also identified for follow-up: DOI https://doi.org/10.1080/01457632.2021.2016149.
+
+
+## 8. Rijeka evidence-family update — 2026-12-17
+
+- Added FOU-11: Ujević Andrijić et al. (2022), Heat Transfer Engineering, DOI 10.1080/01457632.2021.2016149.
+- Publisher abstract confirms continuous refinery historian temperatures/flows, shell-and-tube exchanger fouling detection, semi-empirical NTU, neural networks and dynamic NFIR; acknowledgements identify INA/MOL Rijeka.
+- The 2025 Sensors full text independently documents the detailed 61,170-row, 5-minute, >7-month cycle and cites the 2022 paper as the NTU-method source.
+- 2022 full-text details and exact row-level overlap are not established. Therefore, FOU-01, FOU-02 and FOU-11 are treated as one potentially overlapping Rijeka evidence family, not three independent datasets.
+- Detailed extraction and limitations: `DEEP-REVIEW-RIJEKA-2022-2025-LINEAGE-2026-12-17.md`.
