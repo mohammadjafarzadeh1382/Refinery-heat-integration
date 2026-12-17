@@ -90,3 +90,8 @@ A row can be marked CLOSED only when its stated scope is met by a reproducible a
 ## 6. Final result
 
 The administrative reconciliation pass is complete for the listed files and known register discrepancies. The project is **not** fully closed: P0-06, raw-data acquisition, permissions, source discrepancies, independent industrial validation, and runner-dependent CI remain open. No new raw data, author response, permission grant, independent review or successful CI run is claimed in this closeout.
+
+
+## Post-commit CI check — 2026-12-17
+
+After the register commits, GitHub Actions created runs `50132554247` (master register) and `50132544242` (industrial fouling register). Both concluded `failure`; the returned job objects had `steps=null`, and the job-log download returned `BlobNotFound`. Therefore the validators' execution/result cannot be established. These runs are recorded as **CI EXECUTION UNVERIFIED / INFRASTRUCTURE OR LOG-AVAILABILITY FAILURE**, not as CSV assertion failures and not as PASS. The local structural inspection performed through the GitHub-returned text confirmed 20 columns across 47 master records and 10 columns across 9 fouling-register records; this is a structural check only, not a substitute for CI.
