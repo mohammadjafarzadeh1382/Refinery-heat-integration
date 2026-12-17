@@ -3591,6 +3591,252 @@
   "refinery_sector_or_route_rows": 117,
   "refinery_unique_facility_ids": 117,
   "refinery_country_count": 24,
+  "heat_intensity_audit": [
+    {
+      "country": "AT",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "BE",
+      "refinery_rows_with_production_and_heat": 2,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 2,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "BG",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "CH",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "CZ",
+      "refinery_rows_with_production_and_heat": 2,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 2,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "DE",
+      "refinery_rows_with_production_and_heat": 15,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 15,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "DK",
+      "refinery_rows_with_production_and_heat": 2,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 2,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "ES",
+      "refinery_rows_with_production_and_heat": 9,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 9,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "FI",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "FR",
+      "refinery_rows_with_production_and_heat": 8,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 8,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "GR",
+      "refinery_rows_with_production_and_heat": 4,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 4,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "HR",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "HU",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "IE",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "IT",
+      "refinery_rows_with_production_and_heat": 13,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 13,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "LT",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "NL",
+      "refinery_rows_with_production_and_heat": 6,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 6,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "NO",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "PL",
+      "refinery_rows_with_production_and_heat": 3,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 3,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "PT",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "RO",
+      "refinery_rows_with_production_and_heat": 3,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 3,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "SE",
+      "refinery_rows_with_production_and_heat": 7,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 7,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "SK",
+      "refinery_rows_with_production_and_heat": 1,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 1,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    },
+    {
+      "country": "UK",
+      "refinery_rows_with_production_and_heat": 8,
+      "heat_intensity_min_mwh_per_t": 0.6,
+      "heat_intensity_median_mwh_per_t": 0.6,
+      "heat_intensity_max_mwh_per_t": 0.6,
+      "rows_matching_0_6_within_1e-9": 8,
+      "distinct_values_rounded_9dp": 1,
+      "interpretation": "MODELLED_FIXED_INTENSITY; NOT_INDEPENDENT_MEASUREMENT"
+    }
+  ],
+  "heat_intensity_rows_with_production_and_heat": 93,
+  "heat_intensity_rows_matching_0_6": 93,
+  "heat_intensity_unique_values_rounded_9dp": 1,
+  "heat_intensity_interpretation": "fixed 0.6 MWh/t recipe/model assumption; not independent plant heat measurement",
   "refinery_aggregate_totals": {
     "production_t_per_yr": {
       "sum_nonnull": 548137988.78176,
