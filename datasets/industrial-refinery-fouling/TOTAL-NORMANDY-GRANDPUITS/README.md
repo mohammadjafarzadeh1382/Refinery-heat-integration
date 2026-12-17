@@ -53,3 +53,9 @@ python datasets/industrial-refinery-fouling/TOTAL-NORMANDY-GRANDPUITS/validate_s
 ```
 
 **Acceptance:** industrial case-study evidence only; not raw Historian, not an independently reproducible HEN dataset, and not proof that the proposed cleaning schedules were implemented.
+
+## 2026-12-17 chronology clarification
+
+TotalEnergies announced on 2020-09-24 that crude refining at Grandpuits would stop in Q1 2021; its official site states that refining ceased in March 2021. The underlying SmartPM monitoring date range is not disclosed. The `2019-2022` dataset identifier refers to the 2019 proceedings / 2022 journal publication family, not a 2019–2022 continuous Historian series.
+
+The 2019 and 2022 papers are related publication versions describing the same two distinct refinery sites (Normandy and Grandpuits). Do not count them as separate datasets or merge the two sites. The Normandy cleaning schedule is illustrative; the Grandpuits hydraulic simulation was preliminary and under refinery validation in the paper. See `QA-REPORT.md` and `literature/EORC-TOTAL-THERMOHYDRAULIC-FOULING-AUDIT-2026-12-17.md`.
