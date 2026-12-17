@@ -1,10 +1,3 @@
-Mendeley Data DOI: 10.17632/gyxjmvzbx8.1
-Dataset: https://data.mendeley.com/datasets/gyxjmvzbx8/1
-Version: 1
-License: CC BY 4.0
-Original file: datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx
-Bytes: 83341
-SHA-256: c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e
-Recovery: successful public-file transfer; original XLSX signature/package and publisher-reported SHA-256 verified.
-Processing: two worksheet raw-grid exports, 213 structured source rows, 62 process/product groups, sector summary reconciliation, and independent validation committed under processed/.
-Important: refinery data are distillation reboiler/condenser aggregates, not complete hot/cold stream tables or raw historian records.
+Initial Mendeley API transfer attempt returned HTTP 401. A subsequent public-file endpoint retry succeeded (HTTP 200); the original XLSX is archived at ../recovered-public/eu28-industrial-process-waste-heat.xlsx (83,341 bytes), SHA-256 c56926845ace97657d116f5aea2dd0a1c6b36fbd5e6a0a14a8f947c20b3eea8e. Signature validated as XLSX and hash matches the publisher-reported hash.\nDataset URL: https://data.mendeley.com/datasets/gyxjmvzbx8/1\nDOI: 10.17632/gyxjmvzbx8.1\nLicense: CC BY 4.0\nImportant: refinery data are distillation reboiler/condenser aggregates, not complete hot/cold stream tables.\n
+
+Update 17 December 2026: the original XLSX is now fully inspected and exported. Both worksheets, all 213 source data rows and 62 process/product groups are represented in processed/. The independently calculated all-temperature and 15–200°C sector totals match the workbook's cached formula values; all five summary rows pass the validator. Dedicated GitHub Actions run: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171 (SUCCESS). See QA-REPORT.md for the complete data scope and limitations.
