@@ -1261,3 +1261,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - گزارش تفصیلی: `datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md`.
 - نتیجه علمی: EPA ICR منبع زمینه پالایشگاهی و شیمی خوراک است؛ نه stream-level HEN، نه raw Historian و نه مجموعه اعتبارسنجی مستقل Fouling.
 - این ممیزی asset inventory را کامل‌تر می‌کند، اما دریافت فایل‌های باقی‌مانده و بررسی attachmentها همچنان باز است. هیچ فایل جدیدی در این مرحله دانلود یا به مخزن اضافه نشده است.
+
+
+## EPA + Swedish primary-source audit closeout — 2026-12-17
+
+- New consolidated closeout: literature/EPA-SWEDISH-PRIMARY-SOURCE-AUDIT-CLOSEOUT-2026-12-17.md.
+- EPA: review of available archived primary-source evidence is closed. The archive still lacks the Component 3 Excel workbook, eight Component 4 companion spreadsheets, two standalone Component 2 ACCDBs and attachment-level screened facility submissions 0064–0069. Existing 15 binaries remain a verified subset, not a complete EPA asset mirror.
+- EPA scientific disposition: Component 1 and 2 schema inventories are contextual facility/unit/emissions data, not stream-level HEN data. Component 3 includes nine selected public facility-average transcriptions and aggregate tables, not the complete five-tab workbook/130 submissions; preserve BDL/DLL/ADL and EPA's non-final QA warning. Component 4 memo PDFs are archived; paired spreadsheets remain missing.
+- Swedish: full 2020 article/PDF and repository transcriptions re-reviewed. 90 cold + 122 hot = 212 streams; most exchanger temperatures/loads collected in 2008. Aggregate arithmetic and 28 Table 1 scenario rows are reconciled. The 146 MW hot/cold inventory difference is diagnostic-only, not a closed-network residual.
+- Swedish source lineage to Preem Part I/II is cited, but 2008 versus 2010 source basis and lack of row IDs mean overlap is unproven. Keep records separate.
+- Closeout boundary: available-source review closed for both; EPA attachment acquisition and Swedish 212-row stream-table acquisition remain open. No raw Historian, complete 212-row table, new data rows or independent cross-refinery validation is claimed.
+- No new CI run is claimed for this documentation-only closeout.
