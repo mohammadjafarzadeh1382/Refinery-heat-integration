@@ -1,0 +1,52 @@
+name: Validate PINCHCO small network benchmarks 2018
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/PINCHCO-small-network-benchmarks-2018/Example-*/**'
+      - 'datasets/PINCHCO-small-network-benchmarks-2018/validation/audit_pinchco_small_networks_2018.py'
+      - '.github/workflows/validate-pinchco-small-networks.yml'
+  pull_request:
+    paths:
+      - 'datasets/PINCHCO-small-network-benchmarks-2018/Example-*/**'
+      - 'datasets/PINCHCO-small-network-benchmarks-2018/validation/audit_pinchco_small_networks_2018.py'
+      - '.github/workflows/validate-pinchco-small-networks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit small HEN tables, utility scenarios and lineage
+        run: python datasets/PINCHCO-small-network-benchmarks-2018/validation/audit_pinchco_small_networks_2018.py
+      - name: Upload QA outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: pinchco-small-network-benchmarks-2018-audit
+          path: datasets/PINCHCO-small-network-benchmarks-2018/validation/
+      - name: Commit reproducible QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/PINCHCO-small-network-benchmarks-2018/validation/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add independent PINCHCO small-network audit'
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push race on attempt $attempt; retrying"
+              sleep 2
+            done
+            exit 1
+          fi
