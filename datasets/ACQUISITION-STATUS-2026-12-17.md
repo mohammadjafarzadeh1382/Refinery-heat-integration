@@ -91,3 +91,15 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - Citation correction: use v1.2.0 version DOI 10.5281/zenodo.22728673 and concept DOI 10.5281/zenodo.17414345; original embedded 10.5281/zenodo.17414346 is the stale v1.0.0 DOI and remains preserved unchanged.
 - CI [49938852294](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294) — SUCCESS.
 - Classification: EU27 macro-sector energy context only; no separate refinery subsector, no stream-level HEN, and no raw historian/fouling information. The 100–400°C band cannot be split at 200°C using this dataset.
+
+
+## 7. Continuous distillation mini-plant — archive and row-level QA
+
+- Original Zenodo ZIP committed once under `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip`; size 3,563,071 bytes; MD5 and SHA-256 verified; ZIP CRC passed.
+- 98 members: 45 CSVs and 28 YAMLs (all YAML parse); 69,817 CSV rows. The 28 time-series CSVs contain 69,528 timestamped records.
+- Row count at 30 seconds = 579.4 hours; summed file first-to-last duration = 579.156 hours. This agrees with the 2026 article's approximate 580 hours; Zenodo and a 2025 preprint still describe 630 hours. Discrepancy remains recorded.
+- Time QA: 38,434 precise intervals exactly 30 seconds; 15 near 30 seconds; 3 non-nominal longer intervals; one repeated second-precision timestamp; zero out-of-order transitions. 31,047 intervals remain unresolved due minute-only precision.
+- Six exact whole-row duplicates and one out-of-domain advanced label (0.5) are preserved, not repaired.
+- 37 YAML anomaly events map to paired CSV clock-window candidate rows; calendar-day alignment is ambiguous for five and absent for one. Three complete perturbation windows contain candidate advanced codes 1→2→3.
+- CI [49959864487](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959864487) — SUCCESS. The dataset remains laboratory process data only, not refinery HEN/Historian/fouling evidence.
+- Open: independent sensor calibration/range validation, material-balance closure, source clarification for the 0.5 label and exact duplicate rows, and calendar-day crosswalk for events with clock-only/ambiguous dates.
