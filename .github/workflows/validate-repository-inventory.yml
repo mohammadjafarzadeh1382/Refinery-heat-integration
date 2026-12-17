@@ -6,6 +6,8 @@ on:
       - 'research-management/inventory/REPOSITORY-*-2026-12-17.csv'
       - 'research-management/inventory/REPOSITORY-INVENTORY-SUMMARY-2026-12-17.json'
       - 'scripts/validate_repository_inventory.py'
+      - 'scripts/validate_dataset_directory_coverage.py'
+      - 'datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv'
       - '.github/workflows/validate-repository-inventory.yml'
   pull_request:
     paths:
@@ -27,3 +29,5 @@ jobs:
           python-version: '3.12'
       - name: Validate historical inventory manifest
         run: python scripts/validate_repository_inventory.py
+      - name: Validate first-level dataset directory coverage
+        run: python scripts/validate_dataset_directory_coverage.py
