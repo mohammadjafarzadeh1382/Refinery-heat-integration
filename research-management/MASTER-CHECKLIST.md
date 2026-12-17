@@ -437,3 +437,25 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [x] NYN-14 ثبت canonical source در master dataset register؛ رجیستر اکنون 13 ردیف data و 20 ستون دارد.
 
 **Gate:** CLOSED FOR PUBLISHED AVERAGED DISTILLATION-SECTION STREAM CASE QA; NOT RAW HISTORIAN; NOT TIME-SERIES OR FOULING VALIDATION; STREAM 9 CLASSIFICATION REQUIRES SOURCE CLARIFICATION.
+
+## رکورد ممیزی دیتاست چهاردهم — Oilfield-treatment-stabilization-2026 — 2026-12-17
+
+- [x] OPSU-01 تأیید منبع: Kaldybayeva et al. (2026), Energies 19(3), 685؛ DOI 10.3390/en19030685؛ انتشار 28 January 2026.
+- [x] OPSU-02 طبقه‌بندی صحیح به‌عنوان upstream oil-field preparation/stabilization؛ خارج از شمارش پالایشگاه‌های نفت.
+- [x] OPSU-03 کنترل CC BY در صفحه ناشر و Data Availability: supporting data available upon request.
+- [x] OPSU-04 نگهداری 6 جریان Table 1 با source notation و interpretation status مستقل.
+- [x] OPSU-05 نگهداری 7 رکورد Table 2 و 5 رکورد Table 3.
+- [x] OPSU-06 استخراج Table 5 از متن HTML ناشر و ذخیره دو سناریوی 15% و 21%؛ نیاز به تطبیق PDF/workbook برای NPV قطعی.
+- [x] OPSU-07 بازحساب CP و Duty برای 6 جریان؛ حفظ CP گرد شده برای جریان‌های 5 و 6.
+- [x] OPSU-08 ثبت ambiguity جریان 4: source duty “15.373”؛ تفسیر 15,373 kW با CP×|ΔT| پشتیبانی می‌شود ولی تأیید workbook باز است.
+- [x] OPSU-09 بازحساب 7 area در Table 2؛ حداکثر اختلاف 1.6766% برای T5.
+- [x] OPSU-10 بازحساب 5 area در Table 3؛ همه اختلاف‌ها کمتر از 0.01%.
+- [x] OPSU-11 ثبت Table 4 factor-of-ten capacity hypothesis بدون تغییر مقادیر اصلی.
+- [x] OPSU-12 ثبت اختلاف USD 60 در annual cost arithmetic و اختلاف target hot utility در چهار بخش/برداشت منبع.
+- [x] OPSU-13 ثبت اختلاف NPV جدول 5 و متن نتایج: USD 5,019 در 15% و USD 4,054 در 21%.
+- [x] OPSU-14 ساخت validator، computed audit، automated QA، scientific suitability review و workflow.
+- [x] OPSU-15 اجرای CI واقعی: run 50010848189 و 50010813597 هر دو SUCCESS؛ validator، artifact upload و QA-output commit موفق.
+- [x] OPSU-16 افزودن رکورد به master dataset register؛ رجیستر اکنون 14 ردیف داده و 20 ستون دارد.
+- [x] OPSU-17 اصلاح dataset index و ثبت محدودیت‌ها و مرز علمی.
+
+**Gate:** CLOSED FOR PUBLISHED-TABLE TRANSCRIPTION AND REPRODUCIBLE ARITHMETIC QA; OPEN FOR AUTHOR WORKBOOK RECONCILIATION OF TABLE 4/5 AND STREAM 4; NOT RAW HISTORIAN; NOT REFINERY; NOT FOULING-TIME-SERIES VALIDATION.
