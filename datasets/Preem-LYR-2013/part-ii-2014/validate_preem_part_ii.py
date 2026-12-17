@@ -12,8 +12,17 @@ summary = {}
 for unit, spec in FILES.items():
     filename, expected_rows, expected_hot, expected_cold, expected_hot_sum, expected_cold_sum = spec
     with (ROOT / filename).open(encoding="utf-8-sig", newline="") as f:
-        rows = list(csv.DictReader(f))
+        reader = csv.DictReader(f)
+        expected_columns = [
+            "dataset_family", "source_report", "source_doi_or_url", "source_table",
+            "printed_page", "process_unit", "stream_description_source_literal",
+            "stream_type_source_literal", "inlet_temperature_C", "target_temperature_C",
+            "heat_duty_MW", "data_origin", "source_note"
+        ]
+        assert reader.fieldnames == expected_columns, (unit, reader.fieldnames)
+        rows = list(reader)
     assert len(rows) == expected_rows, (unit, len(rows), expected_rows)
+    assert all(None not in r and all(v is not None for v in r.values()) for r in rows), f"Malformed short CSV row in {unit}"
     assert all(r["process_unit"] == unit for r in rows)
     assert all(r["source_table"] == ("Table 5" if unit == "ICR 810" else "Table 6") for r in rows)
     for r in rows:
