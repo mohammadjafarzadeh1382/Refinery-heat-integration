@@ -34,6 +34,9 @@ jobs:
       - name: Run stream, conversion and source arithmetic QA
         run: python datasets/Kaduna-refinery-VDU-pinch-2021/validate_kaduna_vdu.py
 
+      - name: Reconstruct PDM utility targets from shifted stream data
+        run: python datasets/Kaduna-refinery-VDU-pinch-2021/reconstruct_pdm_targets.py
+
       - name: Upload QA outputs
         uses: actions/upload-artifact@v4
         with:
@@ -41,6 +44,8 @@ jobs:
           path: |
             datasets/Kaduna-refinery-VDU-pinch-2021/validation/validation-summary.json
             datasets/Kaduna-refinery-VDU-pinch-2021/validation/VALIDATION-REPORT.md
+            datasets/Kaduna-refinery-VDU-pinch-2021/validation/pdm-target-reconstruction.csv
+            datasets/Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md
           if-no-files-found: error
           retention-days: 90
 
@@ -51,6 +56,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/validation-summary.json
           git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/VALIDATION-REPORT.md
+          git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/pdm-target-reconstruction.csv
+          git add datasets/Kaduna-refinery-VDU-pinch-2021/validation/PDM-TARGET-RECONCILIATION.md
           if git diff --cached --quiet; then
             echo "Kaduna VDU QA outputs are unchanged."
             exit 0
