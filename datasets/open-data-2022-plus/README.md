@@ -46,8 +46,8 @@ Open access is not automatically equivalent to an unrestricted redistribution li
 
 ## Collection integrity audit — 17 December 2026
 
-The current manifest contains 26 files across six Zenodo records. The raw directory inventory also contains 26 files across the same six record IDs. All 26 manifest rows contain a 64-character SHA-256 field and the recorded status is `downloaded_and_sha256_verified`; however, the original downloader only computed SHA-256 and stored the Zenodo checksum without comparing the two. That status was therefore stronger than the implemented check.
+Collection-level audit is now complete. The manifest contains 26 files across six Zenodo records, matching the 26 files in the raw directory tree. GitHub Actions run 50011691100 succeeded: 26/26 files exist, total 47,515,365 bytes, all file sizes match, SHA-256 and Zenodo-provided source checksums match, and there are zero acquisition issues. The revised manifest status is `downloaded_source_checksum_and_sha256_verified`.
 
-The downloader has now been corrected to verify the Zenodo-provided source checksum (MD5 where supplied) before marking the file verified. A separate manifest validator rechecks local paths, file sizes, SHA-256 and source checksums. The updated acquisition workflow runs both checks. The manifest will be considered source-checksum-verified only after the updated workflow succeeds.
+Five records carry CC BY 4.0; record 14258572 carries CC BY-NC 4.0 and must remain non-commercial. Record 23158813 (IndustryForge) is included in the manifest and source summary; its README and data dictionary refer to different build directory names and facility counts, so its version-specific contents require review before extracting refinery-sector figures.
 
-Record 23158813 (IndustryForge) is included in the manifest but was absent from the source summary table above; it is now listed. Its README and data dictionary refer to different build directory names and facility counts; treat its version-specific contents as requiring further review before extracting refinery-sector figures.
+See [COLLECTION-QA-REPORT.md](COLLECTION-QA-REPORT.md). Individual scientific audits remain open.
