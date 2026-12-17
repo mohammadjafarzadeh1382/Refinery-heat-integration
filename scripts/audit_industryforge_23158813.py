@@ -138,8 +138,8 @@ def main():
     for r in refinery_rows:
         prod = r.get("production_t_per_yr")
         heat = r.get("heat_demand_mwh_per_yr")
-        if isinstance(prod, (int, float)) and math.isfinite(float(prod)) and prod > 0 and \\
-           isinstance(heat, (int, float)) and math.isfinite(float(heat)):
+        if (isinstance(prod, (int, float)) and math.isfinite(float(prod)) and prod > 0
+                and isinstance(heat, (int, float)) and math.isfinite(float(heat))):
             ratios_by_country[str(r.get("country") or "NA")].append(float(heat) / float(prod))
     all_heat_ratios = [v for vals in ratios_by_country.values() for v in vals]
     for country, vals in sorted(ratios_by_country.items()):
