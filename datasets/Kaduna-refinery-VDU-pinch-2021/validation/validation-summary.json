@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "generated_at_utc": "2026-12-17T02:35:15+00:00",
+  "source": "Bello and Zangeri (2021), Table 1, IOSR Journal of Engineering 11(8), pp. 20-26",
+  "source_pdf": "https://www.iosrjen.org/Papers/vol11_issue8/Series-2/D1108022026.pdf",
+  "stream_count": 8,
+  "hot_stream_count": 4,
+  "cold_stream_count": 4,
+  "initial_deltaTmin_C": 10,
+  "temperature_shift_C": {
+    "hot": -5,
+    "cold": 5
+  },
+  "source_Q_sum_million_kJ_per_h": {
+    "hot": 77.62,
+    "cold": 100.82
+  },
+  "source_TDE_Table3_million_kJ_per_h": {
+    "hot": 77.62,
+    "cold": 100.82
+  },
+  "maximum_CP_deltaT_relative_difference_percent": 0.334129,
+  "all_Q_values_independent_measurements": false,
+  "all_rows_classified_as": "NOT_INDEPENDENT_DERIVED_Q",
+  "checks": [
+    "exact stream count, IDs and roles",
+    "source and reconciliation row alignment",
+    "10 C initial DeltaTmin shifting (hot -5 C / cold +5 C)",
+    "original unshifted temperature intervals",
+    "source CP times absolute DeltaT arithmetic",
+    "source-Q, absolute and relative residual consistency",
+    "million-kJ/h and million-kJ/(h K) to kW and kW/K conversions",
+    "signed duty convention (cold positive / hot negative)",
+    "hot and cold stream sums against TDE values in source Table 3",
+    "explicit non-independent Q provenance labels"
+  ],
+  "limitations": [
+    "The paper states that stream thermodynamic data were extracted from the PFD and estimates duty as CP*(Tt-Ts); the published Q values are formula-dependent, not independent duty measurements.",
+    "No raw historian tags, timestamps, uncertainty bounds, compositions, exchanger-level records or fouling/cleaning series are published in this extract.",
+    "The source does not identify an explicit open-data licence; redistribution rights require separate review.",
+    "Reported PDM utility targets and TAC are literature-reported values, not independently reproduced by this stream-table validator.",
+    "The article reports optimum TAC as 1.662e6 USD/y in the trade-off prose but 1.663e6 USD/y in the abstract, evaluation text and Figure 6; preserve the discrepancy.",
+    "The article metadata says received 10 August 2021 and accepted 05 August 2021, an internally inconsistent chronology."
+  ],
+  "rows": [
+    {
+      "stream_id": "Cold 1",
+      "source_role": "cold",
+      "deltaT_K": 1.4,
+      "source_CP_million_kJ_per_h_K": 32.84,
+      "source_Q_million_kJ_per_h": 45.97,
+      "recalculated_CP_deltaT_million_kJ_per_h": 45.976,
+      "absolute_difference_million_kJ_per_h": 0.006,
+      "relative_difference_percent": 0.013052,
+      "normalized_CP_kW_per_K": 9122.222222,
+      "normalized_abs_duty_kW": 12769.444444,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Cold 2",
+      "source_role": "cold",
+      "deltaT_K": 142.0,
+      "source_CP_million_kJ_per_h_K": 0.323,
+      "source_Q_million_kJ_per_h": 45.97,
+      "recalculated_CP_deltaT_million_kJ_per_h": 45.866,
+      "absolute_difference_million_kJ_per_h": 0.104,
+      "relative_difference_percent": 0.226235,
+      "normalized_CP_kW_per_K": 89.722222,
+      "normalized_abs_duty_kW": 12769.444444,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Cold 3",
+      "source_role": "cold",
+      "deltaT_K": 17.0,
+      "source_CP_million_kJ_per_h_K": 0.261,
+      "source_Q_million_kJ_per_h": 4.44,
+      "recalculated_CP_deltaT_million_kJ_per_h": 4.437,
+      "absolute_difference_million_kJ_per_h": 0.003,
+      "relative_difference_percent": 0.067568,
+      "normalized_CP_kW_per_K": 72.5,
+      "normalized_abs_duty_kW": 1233.333333,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Cold 4",
+      "source_role": "cold",
+      "deltaT_K": 16.0,
+      "source_CP_million_kJ_per_h_K": 0.278,
+      "source_Q_million_kJ_per_h": 4.44,
+      "recalculated_CP_deltaT_million_kJ_per_h": 4.448,
+      "absolute_difference_million_kJ_per_h": 0.008,
+      "relative_difference_percent": 0.18018,
+      "normalized_CP_kW_per_K": 77.222222,
+      "normalized_abs_duty_kW": 1233.333333,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Hot 1",
+      "source_role": "hot",
+      "deltaT_K": 134.0,
+      "source_CP_million_kJ_per_h_K": 0.258,
+      "source_Q_million_kJ_per_h": 34.62,
+      "recalculated_CP_deltaT_million_kJ_per_h": 34.572,
+      "absolute_difference_million_kJ_per_h": 0.048,
+      "relative_difference_percent": 0.138648,
+      "normalized_CP_kW_per_K": 71.666667,
+      "normalized_abs_duty_kW": 9616.666667,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Hot 2",
+      "source_role": "hot",
+      "deltaT_K": 99.0,
+      "source_CP_million_kJ_per_h_K": 0.35,
+      "source_Q_million_kJ_per_h": 34.62,
+      "recalculated_CP_deltaT_million_kJ_per_h": 34.65,
+      "absolute_difference_million_kJ_per_h": 0.03,
+      "relative_difference_percent": 0.086655,
+      "normalized_CP_kW_per_K": 97.222222,
+      "normalized_abs_duty_kW": 9616.666667,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Hot 3",
+      "source_role": "hot",
+      "deltaT_K": 48.0,
+      "source_CP_million_kJ_per_h_K": 0.087,
+      "source_Q_million_kJ_per_h": 4.19,
+      "recalculated_CP_deltaT_million_kJ_per_h": 4.176,
+      "absolute_difference_million_kJ_per_h": 0.014,
+      "relative_difference_percent": 0.334129,
+      "normalized_CP_kW_per_K": 24.166667,
+      "normalized_abs_duty_kW": 1163.888889,
+      "Q_is_independent_measurement": false
+    },
+    {
+      "stream_id": "Hot 4",
+      "source_role": "hot",
+      "deltaT_K": 45.0,
+      "source_CP_million_kJ_per_h_K": 0.093,
+      "source_Q_million_kJ_per_h": 4.19,
+      "recalculated_CP_deltaT_million_kJ_per_h": 4.185,
+      "absolute_difference_million_kJ_per_h": 0.005,
+      "relative_difference_percent": 0.119332,
+      "normalized_CP_kW_per_K": 25.833333,
+      "normalized_abs_duty_kW": 1163.888889,
+      "Q_is_independent_measurement": false
+    }
+  ]
+}
