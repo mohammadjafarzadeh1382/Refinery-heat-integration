@@ -5,13 +5,14 @@
   "gms_files": 18,
   "hashed_files": 123,
   "muc_records": 1535,
-  "same_name_muc_mip_crosswalks": 44,
+  "valid_same_name_muc_mip_crosswalks": 50,
+  "crosswalks_with_unused_utility_omissions": 6,
   "mip_missing_raw_source": 3,
   "mip_cascade_checks": 1750,
   "mip_cascade_failures": 0,
   "mip_structural_errors": 0,
   "gms_clock_seed_scripts": 4,
-  "critical_flags": 10,
+  "critical_flags": 4,
   "review_flags": 7,
   "non_destructive": true
 }

@@ -8,7 +8,8 @@
 
 ## MUC/MNM provenance crosswalk
 
-- Same-name raw MUC ↔ MNM crosswalks: 44
+- Valid same-name raw MUC ↔ MNM crosswalks (including omitted unused utilities): 50
+- Crosswalks where one or more utilities are omitted from MNM as unused: 6
 - MNM files without same-name raw MUC sources: 3
 - Temperature-interval residual checks: 1750
 - Residual recurrence failures: 0
@@ -32,18 +33,12 @@ This is static text inspection, not GAMS compilation or solver execution. Reprod
 - Units in source MUC .dat files are not explicitly stated in the file format; the audit does not guess units or convert values.
 
 ## Quality flags
-- Critical flags: 10
+- Critical flags: 4
 - Review flags: 7
 - CRITICAL: raw/furman_sahinidis/6sp1.dat row 11 HU1: hot inlet below outlet
 - CRITICAL: raw/furman_sahinidis/7sp4.dat row 12 HU1: unknown record or wrong number of columns
 - CRITICAL: raw/furman_sahinidis/7sp4.dat row 13 CU1: unknown record or wrong number of columns
-- CRITICAL: mip_instances/furman_sahinidis/12sp1.dat row  : MNM n,m=10,3 differ from MUC hot/cold plus utilities 10,4
-- CRITICAL: mip_instances/furman_sahinidis/37sp-yfyv.dat row  : MNM n,m=21,17 differ from MUC hot/cold plus utilities 22,17
-- CRITICAL: mip_instances/furman_sahinidis/6sp-cf1.dat row  : MNM n,m=3,4 differ from MUC hot/cold plus utilities 4,4
-- CRITICAL: mip_instances/furman_sahinidis/6sp-gg1.dat row  : MNM n,m=3,3 differ from MUC hot/cold plus utilities 4,4
-- CRITICAL: mip_instances/furman_sahinidis/6sp1.dat row  : MNM n,m=3,4 differ from MUC hot/cold plus utilities 4,4
-- CRITICAL: mip_instances/furman_sahinidis/7sp2.dat row  : MNM n,m=4,4 differ from MUC hot/cold plus utilities 4,5
-- CRITICAL: mip_instances/furman_sahinidis/7sp4.dat row  : MNM n,m=7,2 differ from MUC hot/cold plus utilities 6,1
+- CRITICAL: mip_instances/furman_sahinidis/7sp4.dat row  : MNM n,m=7,2 outside MUC process/utility range n=6..6, m=1..1
 - REVIEW: mip_instances/large_scale/large_scale4.dat row  : no same-name raw MUC source in archive; provenance crosswalk missing
 - REVIEW: mip_instances/large_scale/large_scale5.dat row  : no same-name raw MUC source in archive; provenance crosswalk missing
 - REVIEW: mip_instances/large_scale/large_scale6.dat row  : no same-name raw MUC source in archive; provenance crosswalk missing
