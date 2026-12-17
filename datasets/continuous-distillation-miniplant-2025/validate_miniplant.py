@@ -89,7 +89,7 @@ def yaml_structure(data):
     return keys, leaves, nodes
 
 
-def time_to_seconds(value: str) -> tuple[float | None, str, bool]:
+def time_to_seconds(value: str, prefer_day_first: bool = False) -> tuple[float | None, str, bool]:
     """Return seconds, detected format, and whether a calendar date was present."""
     value = value.strip()
     if not value:
@@ -99,11 +99,22 @@ def time_to_seconds(value: str) -> tuple[float | None, str, bool]:
         return dt.timestamp(), "iso_datetime", True
     except ValueError:
         pass
-    date_formats = [
-        ("%m/%d/%Y %H:%M:%S", "month_day_year_hms"),
-        ("%m/%d/%Y %H:%M", "month_day_year_hm"),
+    dmy = [
+        ("%d/%m/%y %H:%M:%S", "day_month_two_digit_year_hms"),
+        ("%d/%m/%y %H:%M", "day_month_two_digit_year_hm"),
         ("%d/%m/%Y %H:%M:%S", "day_month_year_hms"),
         ("%d/%m/%Y %H:%M", "day_month_year_hm"),
+    ]
+    mdy = [
+        ("%m/%d/%y %H:%M:%S", "month_day_two_digit_year_hms"),
+        ("%m/%d/%y %H:%M", "month_day_two_digit_year_hm"),
+        ("%m/%d/%Y %H:%M:%S", "month_day_year_hms"),
+        ("%m/%d/%Y %H:%M", "month_day_year_hm"),
+    ]
+    # Scenario A contains unambiguous D/M/Y examples (e.g. 27/04/23),
+    # which establish day-first order for its otherwise ambiguous dates.
+    date_formats = (dmy + mdy) if prefer_day_first else (mdy + dmy)
+    date_formats += [
         ("%Y-%m-%d %H:%M:%S", "year_month_day_hms"),
         ("%Y-%m-%d %H:%M", "year_month_day_hm"),
         ("%d.%m.%Y %H:%M:%S", "dot_day_month_year_hms"),
@@ -145,7 +156,9 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     time_column = "Time" if "Time" in headers else (timestamp_candidates[0] if timestamp_candidates else None)
     time_points = []
     timestamp_parse_failures = []
+    timestamp_parse_failure_count = 0
     timestamp_formats = Counter()
+    interval_details = []
     label_counts = {}
     label_allowed = {}
     label_invalid_details = []
@@ -189,16 +202,19 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             values.append(value)
         if time_column:
             raw_time = (row.get(time_column) or "").strip()
-            t, fmt, has_date = time_to_seconds(raw_time)
+            prefer_day_first = "ScenarioA_SingleComponent_Water" in info.filename
+            t, fmt, has_date = time_to_seconds(raw_time, prefer_day_first=prefer_day_first)
             if t is not None:
                 timestamp_formats[fmt] += 1
                 time_points.append((row_number, t, raw_time, has_date))
-            elif raw_time and len(timestamp_parse_failures) < 100:
-                timestamp_parse_failures.append({
-                    "path": info.filename,
-                    "row_number": row_number,
-                    "time_source": raw_time,
-                })
+            elif raw_time:
+                timestamp_parse_failure_count += 1
+                if len(timestamp_parse_failures) < 100:
+                    timestamp_parse_failures.append({
+                        "path": info.filename,
+                        "row_number": row_number,
+                        "time_source": raw_time,
+                    })
         row_digest = hashlib.sha256("\x1f".join(values).encode("utf-8")).hexdigest()
         if row_digest in duplicate_hashes:
             duplicate_rows += 1
@@ -215,20 +231,40 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     time_deltas = []
     out_of_order = 0
     if time_points:
-        for (_, prev, _, prev_has_date), (_, current, _, current_has_date) in zip(time_points, time_points[1:]):
+        for (prev_row, prev, prev_source, prev_has_date), (current_row, current, current_source, current_has_date) in zip(time_points, time_points[1:]):
             delta = current - prev
             if not (prev_has_date or current_has_date) and delta < -12 * 3600:
                 delta += 24 * 3600
-            elif delta < 0:
+            if delta < 0:
                 out_of_order += 1
+                status = "out_of_order"
+            elif abs(delta) <= 0.05:
+                status = "duplicate_timestamp"
+            elif abs(delta - 30) <= 0.05:
+                status = "nominal_30s"
+            elif 29.0 <= delta <= 31.0:
+                status = "near_nominal_30s_rounding"
+            elif delta > 31.0:
+                status = "gap_or_non_nominal_interval"
+            else:
+                status = "irregular_interval"
             time_deltas.append(delta)
+            interval_details.append({
+                "path": info.filename,
+                "previous_row_number": prev_row,
+                "current_row_number": current_row,
+                "previous_timestamp_source": prev_source,
+                "current_timestamp_source": current_source,
+                "delta_seconds": round(delta, 6),
+                "interval_status": status,
+            })
     timestamp_keys = [x[1] if x[3] else (x[1] % 86400) for x in time_points]
     timestamp_duplicates = len(time_points) - len(set(timestamp_keys)) if time_points else 0
     time_profile = {
         "path": info.filename,
         "time_column": time_column or "",
         "timestamp_formats_json": json.dumps(dict(timestamp_formats), ensure_ascii=False),
-        "timestamp_parse_failure_count": len(timestamp_parse_failures),
+        "timestamp_parse_failure_count": timestamp_parse_failure_count,
         "timestamp_parse_failure_samples_json": json.dumps(timestamp_parse_failures[:10], ensure_ascii=False),
         "parsed_timestamp_count": len(time_points),
         "first_time_source": time_points[0][2] if time_points else "",
@@ -289,7 +325,7 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             "numeric_min": min(nums) if nums else "",
             "numeric_max": max(nums) if nums else "",
         })
-    return profile, col_profiles, time_profile, label_profiles, duplicate_details, label_invalid_details
+    return profile, col_profiles, time_profile, label_profiles, duplicate_details, label_invalid_details, interval_details
 
 
 def validate_metadata() -> dict:
@@ -348,6 +384,7 @@ def validate_archive() -> bool:
     duplicate_details = []
     yaml_inventory = []
     yaml_structure_profiles = []
+    interval_details_all = []
     with zipfile.ZipFile(archive_path) as archive:
         bad_member = archive.testzip()
         require(bad_member is None, f"ZIP CRC failure in member: {bad_member}")
@@ -368,13 +405,14 @@ def validate_archive() -> bool:
             if info.is_dir():
                 continue
             if info.filename.lower().endswith(".csv"):
-                profile, columns, time_profile, label_rows, duplicate_rows_detail, label_invalid = inspect_csv_member(archive, info)
+                profile, columns, time_profile, label_rows, duplicate_rows_detail, label_invalid, interval_rows = inspect_csv_member(archive, info)
                 csv_profiles.append(profile)
                 column_profiles.extend(columns)
                 time_profiles.append(time_profile)
                 label_profiles.extend(label_rows)
                 duplicate_details.extend(duplicate_rows_detail)
                 label_invalid_details.extend(label_invalid)
+                interval_details_all.extend(interval_rows)
             elif info.filename.lower().endswith((".yaml", ".yml")):
                 raw = archive.read(info.filename)
                 yaml_record = {
@@ -419,6 +457,7 @@ def validate_archive() -> bool:
     write_csv_file("label-domain-profile.csv", label_profiles)
     write_csv_file("label-invalid-values.csv", label_invalid_details)
     write_csv_file("duplicate-row-audit.csv", duplicate_details)
+    write_csv_file("time-interval-audit.csv", interval_details_all)
     write_csv_file("yaml-file-inventory.csv", yaml_inventory)
     write_csv_file("yaml-structure-profile.csv", yaml_structure_profiles)
 
@@ -442,6 +481,11 @@ def validate_archive() -> bool:
         "timestamped_csv_count": sum(1 for x in time_profiles if x["time_column"]),
         "timestamp_parse_failures": sum(x["timestamp_parse_failure_count"] for x in time_profiles),
         "time_interval_count": sum(x["interval_count"] for x in time_profiles),
+        "nominal_30s_interval_count": sum(x["interval_exact_30s_count"] for x in time_profiles),
+        "near_nominal_30s_interval_count": sum(1 for x in interval_details_all if x["interval_status"] == "near_nominal_30s_rounding"),
+        "duplicate_timestamp_intervals": sum(1 for x in interval_details_all if x["interval_status"] == "duplicate_timestamp"),
+        "gap_or_non_nominal_intervals": sum(1 for x in interval_details_all if x["interval_status"] == "gap_or_non_nominal_interval"),
+        "irregular_intervals": sum(1 for x in interval_details_all if x["interval_status"] == "irregular_interval"),
         "intervals_exact_30_seconds": sum(x["interval_exact_30s_count"] for x in time_profiles),
         "intervals_exact_20_seconds": sum(x["interval_exact_20s_count"] for x in time_profiles),
         "intervals_other_or_irregular": sum(x["interval_other_count"] for x in time_profiles),
