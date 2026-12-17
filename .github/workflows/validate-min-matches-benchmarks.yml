@@ -36,21 +36,22 @@ jobs:
         with:
           name: min-matches-benchmark-audit
           path: datasets/min-matches-benchmarks/validation/
-      - name: Commit reproducible QA outputs
+      - name: Commit reproducible QA outputs without generated-file rebase conflicts
         if: github.event_name == 'push'
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add datasets/min-matches-benchmarks/validation/
-          if ! git diff --cached --quiet; then
-            git commit -m 'Add independent min-matches MUC and MNM audit'
-            for attempt in 1 2 3; do
-              git fetch origin main
-              git rebase origin/main
-              if git push origin HEAD:main; then exit 0; fi
-              echo "Push race on attempt $attempt; retrying"
-              sleep 2
-            done
-            exit 1
-          fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python datasets/min-matches-benchmarks/validation/audit_min_matches_archive.py
+            git add datasets/min-matches-benchmarks/validation/
+            if ! git diff --cached --quiet; then
+              git commit -m 'Add independent min-matches MUC and MNM audit'
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push race on attempt $attempt; refreshing main and rerunning audit"
+            sleep 2
+          done
+          exit 1
