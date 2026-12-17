@@ -159,7 +159,7 @@ def yaml_event_rows(path: str, document: dict) -> tuple[list[dict], list[dict]]:
 
 
 def parse_clock_seconds(value: str) -> int | None:
-    match = re.search(r"(\\d{1,2}):(\\d{2})(?::(\\d{2}))?$", str(value).strip())
+    match = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?$", str(value).strip())
     if not match:
         return None
     return int(match.group(1)) * 3600 + int(match.group(2)) * 60 + int(match.group(3) or 0)
@@ -407,7 +407,7 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             if t is not None:
                 timestamp_formats[fmt] += 1
                 time_points.append((row_number, t, raw_time, has_date, has_seconds))
-                clock_match = re.search(r"(\\d{1,2}):(\\d{2})(?::(\\d{2}))?$", raw_time)
+                clock_match = re.search(r"(\d{1,2}):(\d{2})(?::(\d{2}))?$", raw_time)
                 if clock_match:
                     clock_seconds = int(clock_match.group(1)) * 3600 + int(clock_match.group(2)) * 60 + int(clock_match.group(3) or 0)
                     date_component = raw_time[:clock_match.start()].strip(" T") if has_date else ""
