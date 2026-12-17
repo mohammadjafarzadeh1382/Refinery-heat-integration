@@ -1,0 +1,36 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+JPN22-001,Title page,Publication year,2022,year,source_reported,Article publication year
+JPN22-002,Author acknowledgements,Contributing company,Cosmo Oil Co Ltd,company,source_reported,No mapping to anonymized refinery A-D
+JPN22-003,Author acknowledgements,Contributing company,ENEOS Corporation,company,source_reported,No mapping to anonymized refinery A-D
+JPN22-004,Author acknowledgements,Contributing company,Idemitsu Kosan Co Ltd,company,source_reported,No mapping to anonymized refinery A-D
+JPN22-005,Author acknowledgements,Contributing company,Taiyo Oil Company Limited,company,source_reported,No mapping to anonymized refinery A-D
+JPN22-006,Table 1,Refinery A data-set count,14,cases,source_reported,Not raw row count
+JPN22-007,Table 1,Refinery B data-set count,12,cases,source_reported,Not raw row count
+JPN22-008,Table 1,Refinery C data-set count,3,cases,source_reported,Not raw row count
+JPN22-009,Table 1,Refinery D data-set count,2,cases,source_reported,Not raw row count
+JPN22-010,Table 1,Total reported data-set count,31,cases,calculated_from_source,14+12+3+2; not 31 plants or raw files
+JPN22-011,Table 1,Refinery A negative U-cumulative-flow correlation magnitude,0.776-0.953,absolute_r,source_reported,Relationship is negative; table prints positive magnitudes
+JPN22-012,Table 1,Refinery B negative U-cumulative-flow correlation magnitude,0.692-0.950,absolute_r,source_reported,Relationship is negative; table prints positive magnitudes
+JPN22-013,Table 1,Refinery C negative U-cumulative-flow correlation magnitude,0.723-0.848,absolute_r,source_reported,Relationship is negative; table prints positive magnitudes
+JPN22-014,Table 1,Refinery D negative U-cumulative-flow correlation magnitude,0.856-0.903,absolute_r,source_reported,Relationship is negative; table prints positive magnitudes
+JPN22-015,Table 1,Maximum crude-oil temperature at refinery A,565,K,source_reported,As printed in source
+JPN22-016,Table 1,Maximum crude-oil temperature at refinery B,562,K,source_reported,As printed in source
+JPN22-017,Table 1,Maximum crude-oil temperature at refinery C,533,K,source_reported,As printed in source
+JPN22-018,Table 1,Maximum crude-oil temperature at refinery D,515,K,source_reported,As printed in source
+JPN22-019,Methods,Target exchanger position,Last exchanger before furnace,description,source_reported,Selected high-temperature exchanger subset
+JPN22-020,Methods,Target exchanger construction,Shell-and-tube,description,source_reported,Per source description
+JPN22-021,Methods,Cumulative processed crude since cleaning variable,Psum,m3,source_reported,Exact timestamps and cadence not published
+JPN22-022,Methods,Overall heat-transfer coefficient equation,Q/(A*LMTD),equation,source_reported,U is derived not a direct sensor tag
+JPN22-023,Methods,Conventional fouling-resistance definition,1/U-1/U0,equation,source_reported,Requires clean reference U0
+JPN22-024,Methods,Modified fouling-resistance approximation,1/U,equation,source_reported,Do not conflate with conventional Rf
+JPN22-025,Methods,Linear fouling model,Rf=a*Psum+b,equation,source_reported,Site-specific empirical model
+JPN22-026,Methods,Cleaning threshold,0.01,m2*h*K/kcal,source_reported,Approximately 8.6e-3 m2*K/W
+JPN22-027,Results,Refinery A threshold-crossing validation count,7,cases,source_reported,Only eligible seven cases used for timing-error distribution
+JPN22-028,Table 2,Option 1 predictions within plus/minus 10 percent,3,cases,calculated_from_source,Sum of within-5 and 5-to-10 percent bins
+JPN22-029,Table 2,Option 2 predictions within plus/minus 10 percent,6,cases,calculated_from_source,Sum of within-5 and 5-to-10 percent bins
+JPN22-030,Results,Non-monotonic fouling-resistance drop failure,observed,qualitative,source_reported,Cause not identified by source
+JPN22-031,Availability,Raw row-level historian data,not_published,status,source_reported,No raw data acquired for repository
+JPN22-032,Availability,Sampling cadence,not_disclosed,status,source_reported,Do not infer interval
+JPN22-033,Availability,Per-series row counts,not_disclosed,status,source_reported,31 refers to data sets/cases
+JPN22-034,Availability,Company-to-refinery A-D mapping,not_disclosed,status,source_reported,Do not infer mapping
+JPN22-035,Availability,Data redistribution permission,not_established,status,repository_assessment,No explicit underlying-data redistribution licence identified
