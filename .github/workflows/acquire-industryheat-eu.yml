@@ -4,13 +4,19 @@ on:
   push:
     branches: [main]
     paths:
-      - 'datasets/IndustryHeat-EU-2026/**'
+      - 'datasets/IndustryHeat-EU-2026/acquire_industryheat_eu.py'
+      - 'datasets/IndustryHeat-EU-2026/analyze_industryheat_eu.py'
+      - 'datasets/IndustryHeat-EU-2026/validate_industryheat_eu.py'
+
       - 'datasets/IndustryHeat-EU-2026/analyze_industryheat_eu.py'
       - 'datasets/IndustryHeat-EU-2026/validate_industryheat_eu.py'
       - '.github/workflows/acquire-industryheat-eu.yml'
   pull_request:
     paths:
-      - 'datasets/IndustryHeat-EU-2026/**'
+      - 'datasets/IndustryHeat-EU-2026/acquire_industryheat_eu.py'
+      - 'datasets/IndustryHeat-EU-2026/analyze_industryheat_eu.py'
+      - 'datasets/IndustryHeat-EU-2026/validate_industryheat_eu.py'
+
       - '.github/workflows/acquire-industryheat-eu.yml'
   workflow_dispatch:
 
