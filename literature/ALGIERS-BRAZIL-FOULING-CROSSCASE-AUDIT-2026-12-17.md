@@ -70,6 +70,18 @@ Reported R²: DNN 0.3049, LSTM 0.29458, Hybrid 0.29720. The published workflow p
 ### 3.3 Brazil lineage rule
 Do not merge Apio 2023 and Soares 2025. No public evidence reviewed here proves same refinery, same equipment, common tags or overlapping rows. Keep independent publication records and separate acquisition requests.
 
+### 3.4 Petrobras legacy FoulingTR publications (2007–2013) and 2024 programme
+
+A separate lineage audit is stored at literature/PETROBRAS-LEGACY-FOULING-LINEAGE-AUDIT-2007-2013-2024-2026-12-17.md.
+
+- 2007 describes a 25-exchanger monitored train at a 360,000 bpd refinery.
+- 2011 discloses a one-exchanger case in the 200,000 bpd CDU of a 360,000 bpd refinery: 378 estimation points (604 days) and 77 post-shutdown prediction points (245 days), with source-reported 8.9% average relative prediction error. The Rf target is FoulingTR-derived, not a direct sensor channel.
+- 2013 describes a 35-exchanger, five-branch network (IDs 28–62), but the 105-week cleaning schedule and 65 cleaning actions are model outputs. The paper references 2009 for full flowsheet/equipment data and Assis et al. (2012) for stream data.
+- The 25-versus-35 exchanger boundary and exact 2009/2011/2013 tag/row overlap are unresolved. Do not merge these into one continuous raw dataset.
+- The 2024 18-year / 20+ unit programme is a programme-level description, not a public continuous CSV.
+
+**Classification:** valuable same-exchanger post-shutdown temporal case and network-model lineage; raw rows unavailable; not cross-refinery external validation.
+
 ## 4. Cross-case suitability and acquisition priority
 
 Priority here means practical value as a potential data-acquisition target, not a claim that data are available.
