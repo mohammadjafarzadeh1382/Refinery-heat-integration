@@ -46,6 +46,7 @@ This register covers newly identified real industrial time-series sources releva
 - **Evidence:** multi-file Parquet dataset with timestamp-indexed observations. Current project documentation reports 27 variables and real plus simulated/drawn instances; the README reports 42 real wells covered.
 - **Important separation:** only instances explicitly marked real qualify as measured data. Simulated/drawn instances must remain separately labelled and excluded from measured-data validation.
 - **Scale/licence:** current v2 release is approximately 1.74 GB; official project states dataset data files are CC BY 4.0.
+- **2026 Data Descriptor cross-check:** the *Scientific Data* paper for 3W Dataset 2.0.0 (DOI: https://doi.org/10.1038/s41597-026-07225-z) confirms the CC BY 4.0 release and describes a `dataset.ini` metadata file plus event-specific Apache Parquet files. Preserve the separation between real instances and simulated/drawn instances; the release is still upstream oil-well data, not refinery exchanger data.
 - **Classification:** real offshore well-production time series exist, but this is not refinery HEN or exchanger Historian data.
 - **Local status:** `OFFICIAL_UPSTREAM_REPOSITORY_AVAILABLE_NOT_MIRRORED`. The full large archive is deliberately not duplicated into this already large repository; pin an upstream release/commit and maintain a real-only manifest.
 
