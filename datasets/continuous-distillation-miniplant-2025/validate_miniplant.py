@@ -332,9 +332,24 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
     minute_timestamp_keys = [x[1] if x[3] else (x[1] % 86400) for x in minute_precision_points]
     timestamp_duplicates = len(second_precision_points) - len(set(precise_timestamp_keys)) if second_precision_points else 0
     coarse_precision_repeated_rows = len(minute_precision_points) - len(set(minute_timestamp_keys)) if minute_precision_points else 0
+    scenario_match = re.search(r"Scenario([ABC])_", info.filename)
+    operating_match = re.search(r"operating_point_(\\d+)", info.filename)
+    scenario_id = scenario_match.group(1) if scenario_match else ""
+    operating_point = operating_match.group(1) if operating_match else ""
+    file_elapsed_seconds = ""
+    if len(time_points) >= 2:
+        file_elapsed_seconds = time_points[-1][1] - time_points[0][1]
+        if not time_points[0][3] and file_elapsed_seconds < 0:
+            file_elapsed_seconds += 24 * 3600
     time_profile = {
         "path": info.filename,
+        "scenario_id": scenario_id,
+        "operating_point": operating_point,
+        "experiment_file": PurePosixPath(info.filename).name,
         "time_column": time_column or "",
+        "file_elapsed_seconds": "" if file_elapsed_seconds == "" else round(file_elapsed_seconds, 6),
+        "file_elapsed_hours": "" if file_elapsed_seconds == "" else round(file_elapsed_seconds / 3600, 8),
+        "row_implied_hours_at_30s": round(row_count * 30 / 3600, 8),
         "timestamp_formats_json": json.dumps(dict(timestamp_formats), ensure_ascii=False),
         "timestamp_parse_failure_count": timestamp_parse_failure_count,
         "timestamp_parse_failure_samples_json": json.dumps(timestamp_parse_failures[:10], ensure_ascii=False),
@@ -543,6 +558,25 @@ def validate_archive() -> bool:
     write_csv_file("csv-file-profile.csv", csv_profiles)
     write_csv_file("csv-column-profile.csv", column_profiles)
     write_csv_file("time-grid-profile.csv", time_profiles)
+    experiment_series = [x for x in time_profiles if x["time_column"]]
+    scenario_summaries = []
+    for scenario_id in ("A", "B", "C"):
+        group = [x for x in experiment_series if x["scenario_id"] == scenario_id]
+        scenario_summaries.append({
+            "scenario_id": scenario_id,
+            "experiment_file_count": len(group),
+            "timestamped_row_count": sum(x["parsed_timestamp_count"] for x in group),
+            "row_implied_30s_coverage_hours": round(sum(x["row_implied_hours_at_30s"] for x in group), 8),
+            "sum_first_to_last_elapsed_hours": round(sum(float(x["file_elapsed_hours"] or 0) for x in group), 8),
+            "second_precision_timestamp_count": sum(x["second_precision_timestamp_count"] for x in group),
+            "minute_precision_timestamp_count": sum(x["minute_precision_timestamp_count"] for x in group),
+            "coarse_precision_ambiguous_intervals": sum(x["coarse_precision_ambiguous_intervals"] for x in group),
+            "nominal_30s_intervals": sum(x["interval_exact_30s_count"] for x in group),
+            "near_nominal_30s_intervals": sum(1 for x in interval_details_all if x["path"].split("/")[1].startswith("Scenario"+scenario_id) and x["interval_status"] == "near_nominal_30s_rounding"),
+            "exact_duplicate_timestamp_intervals": sum(1 for x in interval_details_all if x["path"].split("/")[1].startswith("Scenario"+scenario_id) and x["interval_status"] == "duplicate_timestamp"),
+        })
+    write_csv_file("experiment-series-inventory.csv", experiment_series)
+    write_csv_file("scenario-series-summary.csv", scenario_summaries)
     write_csv_file("label-domain-profile.csv", label_profiles)
     write_csv_file("label-invalid-values.csv", label_invalid_details)
     write_csv_file("duplicate-row-audit.csv", duplicate_details)
@@ -573,6 +607,11 @@ def validate_archive() -> bool:
         "duplicate_rows_screened": sum(x["duplicate_row_count_exact"] for x in csv_profiles),
         "malformed_csv_rows_screened": sum(x["malformed_rows_extra_columns"] for x in csv_profiles),
         "timestamped_csv_count": sum(1 for x in time_profiles if x["time_column"]),
+        "experiment_count": len(experiment_series),
+        "timestamped_experiment_rows": sum(x["parsed_timestamp_count"] for x in experiment_series),
+        "row_implied_30s_coverage_hours": round(sum(x["row_implied_hours_at_30s"] for x in experiment_series), 8),
+        "sum_first_to_last_elapsed_hours": round(sum(float(x["file_elapsed_hours"] or 0) for x in experiment_series), 8),
+        "scenario_experiment_counts": {x["scenario_id"]: x["experiment_file_count"] for x in scenario_summaries},
         "timestamp_parse_failures": sum(x["timestamp_parse_failure_count"] for x in time_profiles),
         "time_interval_count": sum(x["interval_count"] for x in time_profiles),
         "time_precise_interval_count": sum(x["precise_interval_count"] for x in time_profiles),
@@ -603,6 +642,7 @@ def validate_archive() -> bool:
     print(f"PASS: SHA-256: {actual_sha256}")
     print(f"PASS: CSV rows: {summary['total_csv_rows']}; exact duplicate rows: {summary['duplicate_rows_screened']}; malformed rows: {summary['malformed_csv_rows_screened']}")
     print(f"TIME_GRID: timed CSVs={summary['timestamped_csv_count']}; intervals={summary['time_interval_count']}; precise intervals={summary['time_precise_interval_count']}; minute-resolution ambiguous intervals={summary['coarse_precision_ambiguous_intervals']}; 30s precise intervals={summary['intervals_exact_30_seconds']}; exact duplicate timestamps={summary['duplicate_timestamps']}; coarse repeated timestamp rows={summary['coarse_precision_repeated_timestamp_rows']}; out-of-order={summary['out_of_order_time_transitions']}")
+    print(f"EXPERIMENT_COVERAGE: experiments={summary['experiment_count']}; rows={summary['timestamped_experiment_rows']}; 30s implied hours={summary['row_implied_30s_coverage_hours']}; summed first-last hours={summary['sum_first_to_last_elapsed_hours']}; scenarios={summary['scenario_experiment_counts']}")
     print(f"LABELS: columns={summary['label_columns_screened']}; invalid values={summary['invalid_label_values']}; invalid rows={summary['invalid_label_value_rows']}")
     print(f"YAML: files={summary['yaml_file_count']}; documents={summary['yaml_document_count']}; parse failures={summary['yaml_parse_failures']}; anomaly events={summary['yaml_anomaly_event_count']}")
     print(f"YAML_CONDITIONS: {summary['yaml_experiment_condition_rows']} condition fields")
