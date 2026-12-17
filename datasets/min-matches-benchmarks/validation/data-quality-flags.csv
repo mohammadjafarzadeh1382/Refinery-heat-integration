@@ -1,0 +1,18 @@
+﻿file,row,record,severity,issue
+raw/furman_sahinidis/6sp1.dat,11,HU1,critical,hot inlet below outlet
+raw/furman_sahinidis/7sp4.dat,12,HU1,critical,unknown record or wrong number of columns
+raw/furman_sahinidis/7sp4.dat,13,CU1,critical,unknown record or wrong number of columns
+mip_instances/furman_sahinidis/12sp1.dat,,,critical,"MNM n,m=10,3 differ from MUC hot/cold plus utilities 10,4"
+mip_instances/furman_sahinidis/37sp-yfyv.dat,,,critical,"MNM n,m=21,17 differ from MUC hot/cold plus utilities 22,17"
+mip_instances/furman_sahinidis/6sp-cf1.dat,,,critical,"MNM n,m=3,4 differ from MUC hot/cold plus utilities 4,4"
+mip_instances/furman_sahinidis/6sp-gg1.dat,,,critical,"MNM n,m=3,3 differ from MUC hot/cold plus utilities 4,4"
+mip_instances/furman_sahinidis/6sp1.dat,,,critical,"MNM n,m=3,4 differ from MUC hot/cold plus utilities 4,4"
+mip_instances/furman_sahinidis/7sp2.dat,,,critical,"MNM n,m=4,4 differ from MUC hot/cold plus utilities 4,5"
+mip_instances/furman_sahinidis/7sp4.dat,,,critical,"MNM n,m=7,2 differ from MUC hot/cold plus utilities 6,1"
+mip_instances/large_scale/large_scale4.dat,,,review,no same-name raw MUC source in archive; provenance crosswalk missing
+mip_instances/large_scale/large_scale5.dat,,,review,no same-name raw MUC source in archive; provenance crosswalk missing
+mip_instances/large_scale/large_scale6.dat,,,review,no same-name raw MUC source in archive; provenance crosswalk missing
+gms-source/grossmann_random/Random_Parameters_Balanced_12H_12C.gms,,execseed,review,random parameter script uses wall-clock seed: 1 + gmillisec(jnow); exact regeneration is not deterministic from script alone
+gms-source/grossmann_random/Random_Parameters_Balanced_15H_15C.gms,,execseed,review,random parameter script uses wall-clock seed: 1 + gmillisec(jnow); exact regeneration is not deterministic from script alone
+gms-source/grossmann_random/Random_Parameters_Unbalanced_17H_17C.gms,,execseed,review,random parameter script uses wall-clock seed: 1 + gmillisec(jnow); exact regeneration is not deterministic from script alone
+gms-source/grossmann_random/Random_Parameters_Unbalanced_20H_20C.gms,,execseed,review,random parameter script uses wall-clock seed: 1 + gmillisec(jnow); exact regeneration is not deterministic from script alone

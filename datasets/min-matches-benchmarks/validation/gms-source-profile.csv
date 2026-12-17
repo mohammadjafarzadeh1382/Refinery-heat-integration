@@ -1,0 +1,19 @@
+﻿file,bytes,H,C,S,W,K,uses_random_function,execseed,clock_seed
+gms-source/chen_grossmann_miller/Transshipment_v1_10.gms,24717,10,10,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_10_X.gms,24700,10,10,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_12.gms,24896,12,12,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_15.gms,25163,15,15,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_15_X.gms,25138,15,15,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_17_X.gms,25313,17,17,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_20_X.gms,25576,20,20,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_5.gms,24290,5,5,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_5_X.gms,24281,5,5,2,1,100,False,,False
+gms-source/chen_grossmann_miller/Transshipment_v1_8.gms,24542,8,8,2,1,100,False,,False
+gms-source/grossmann_random/Random_Parameters_Balanced_12H_12C.gms,1461,12,12,,,,True,1 + gmillisec(jnow),True
+gms-source/grossmann_random/Random_Parameters_Balanced_15H_15C.gms,1547,15,15,,,,True,1 + gmillisec(jnow),True
+gms-source/grossmann_random/Random_Parameters_Unbalanced_17H_17C.gms,2176,17,17,,,,True,1 + gmillisec(jnow),True
+gms-source/grossmann_random/Random_Parameters_Unbalanced_20H_20C.gms,2258,20,20,,,,True,1 + gmillisec(jnow),True
+gms-source/grossmann_random/Transshipment_v1_Balanced_12H_12C.gms,23835,,,2,1,100,False,,False
+gms-source/grossmann_random/Transshipment_v1_Balanced_15H_15C.gms,23990,,,2,1,100,False,,False
+gms-source/grossmann_random/Transshipment_v1_Unbalanced_17H_17C.gms,24111,,,2,1,100,False,,False
+gms-source/grossmann_random/Transshipment_v1_Unbalanced_20H_20C.gms,24290,,,2,1,100,False,,False

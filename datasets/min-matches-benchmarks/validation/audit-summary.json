@@ -1,0 +1,17 @@
+{
+  "audit_version": "2026-12-17.1",
+  "muc_files": 51,
+  "mip_files": 54,
+  "gms_files": 18,
+  "hashed_files": 123,
+  "muc_records": 1535,
+  "same_name_muc_mip_crosswalks": 44,
+  "mip_missing_raw_source": 3,
+  "mip_cascade_checks": 1750,
+  "mip_cascade_failures": 0,
+  "mip_structural_errors": 0,
+  "gms_clock_seed_scripts": 4,
+  "critical_flags": 10,
+  "review_flags": 7,
+  "non_destructive": true
+}
