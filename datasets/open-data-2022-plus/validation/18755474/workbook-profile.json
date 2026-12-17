@@ -1,0 +1,5347 @@
+{
+  "status": "PROFILED",
+  "zenodo_record": "18755474",
+  "source": "Daxner et al. dataset deposit, published 2 March 2026",
+  "expected_files": 8,
+  "profiled_files": 8,
+  "total_bytes": 2357710,
+  "raw_files_modified": false,
+  "workbooks": [
+    {
+      "file": "2024_10_Raw_data_SS_pressure drop_short-term.xlsx",
+      "bytes": 77596,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "20241029_deltaP",
+          "max_row": 2204,
+          "max_column": 5,
+          "nonempty_row_count": 2204,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]",
+            "column_4",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 2203,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 2203,
+              "min": 173.0,
+              "max": 227.0,
+              "mean": 196.5615070358602
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]",
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:22",
+              197,
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:23",
+              197,
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:24",
+              191,
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:25",
+              195,
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:26",
+              204,
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:27",
+              196,
+              null,
+              null
+            ],
+            [
+              "2024-10-29T00:00:00",
+              "14:56:28",
+              190,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "2024_11_Raw_data_SS_pressure drop_long-term.xlsx",
+      "bytes": 381527,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_04_AM",
+          "max_row": 3391,
+          "max_column": 3,
+          "nonempty_row_count": 3391,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3390,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Datum": {
+              "count": 975,
+              "min": 45600.0,
+              "max": 45600.0,
+              "mean": 45600.0
+            },
+            "Čas": {
+              "count": 975,
+              "min": 0.4696412037037037,
+              "max": 0.48091435185185183,
+              "mean": 0.47527777777777774
+            },
+            "Pa [219]": {
+              "count": 3390,
+              "min": 2.0,
+              "max": 196.0,
+              "mean": 151.78672566371682
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:02",
+              124
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:03",
+              124
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:04",
+              126
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:05",
+              123
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:06",
+              120
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:07",
+              129
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "10:36:08",
+              125
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_4_PM",
+          "max_row": 3636,
+          "max_column": 3,
+          "nonempty_row_count": 3636,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3635,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Datum": {
+              "count": 1220,
+              "min": 45600.0,
+              "max": 45600.0,
+              "mean": 45600.0
+            },
+            "Čas": {
+              "count": 1220,
+              "min": 0.6461921296296296,
+              "max": 0.6603009259259259,
+              "mean": 0.6532465277777778
+            },
+            "Pa [219]": {
+              "count": 3635,
+              "min": -2.0,
+              "max": 308.0,
+              "mean": 266.5215955983494
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:16",
+              257
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:17",
+              266
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:18",
+              271
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:19",
+              261
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:20",
+              254
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:21",
+              259
+            ],
+            [
+              "2024-11-04T00:00:00",
+              "14:50:22",
+              264
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_5_AM",
+          "max_row": 2883,
+          "max_column": 3,
+          "nonempty_row_count": 2883,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 2882,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Datum": {
+              "count": 467,
+              "min": 45601.0,
+              "max": 45601.0,
+              "mean": 45601.0
+            },
+            "Čas": {
+              "count": 467,
+              "min": 0.46797453703703706,
+              "max": 0.47336805555555556,
+              "mean": 0.4706712962962963
+            },
+            "Pa [219]": {
+              "count": 2882,
+              "min": 376.0,
+              "max": 506.0,
+              "mean": 428.617973629424
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:38",
+              423
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:39",
+              423
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:40",
+              444
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:41",
+              438
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:42",
+              414
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:43",
+              430
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "10:33:44",
+              433
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_5_PM",
+          "max_row": 3322,
+          "max_column": 3,
+          "nonempty_row_count": 3322,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3321,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Datum": {
+              "count": 906,
+              "min": 45601.0,
+              "max": 45601.0,
+              "mean": 45601.0
+            },
+            "Čas": {
+              "count": 906,
+              "min": 0.6923842592592593,
+              "max": 0.7028587962962963,
+              "mean": 0.6976215277777778
+            },
+            "Pa [219]": {
+              "count": 3321,
+              "min": -14.0,
+              "max": 500.0,
+              "mean": 452.4853959650708
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:47",
+              474
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:48",
+              474
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:49",
+              474
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:50",
+              464
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:51",
+              450
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:52",
+              445
+            ],
+            [
+              "2024-11-05T00:00:00",
+              "15:56:53",
+              465
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_6_AM",
+          "max_row": 3132,
+          "max_column": 3,
+          "nonempty_row_count": 3130,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3129,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Datum": {
+              "count": 714,
+              "min": 45602.0,
+              "max": 45602.0,
+              "mean": 45602.0
+            },
+            "Pa [219]": {
+              "count": 3129,
+              "min": 477.0,
+              "max": 653.0,
+              "mean": 584.010866091403
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:13",
+              552
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:14",
+              577
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:15",
+              565
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:16",
+              538
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:17",
+              570
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:18",
+              577
+            ],
+            [
+              "2024-11-06T00:00:00",
+              "10:30:19",
+              577
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "2024_11_Raw_data_SS_temperatures_long-term.xlsx",
+      "bytes": 770195,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_04_AM",
+          "max_row": 31238,
+          "max_column": 8,
+          "nonempty_row_count": 3771,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 6:  DC I",
+            "Kanal 7:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I",
+            "Kanal 12:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 3770,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 6:  DC I": {
+              "count": 3766,
+              "min": 6.376717567443848,
+              "max": 134.61083984375,
+              "mean": 129.94071872552152
+            },
+            "Kanal 7:  DC I": {
+              "count": 3766,
+              "min": 6.376717567443848,
+              "max": 131.12164306640625,
+              "mean": 125.75365369901085
+            },
+            "Kanal 8:  DC I": {
+              "count": 3768,
+              "min": 6.499178886413574,
+              "max": 134.87530517578125,
+              "mean": 128.55279159710412
+            },
+            "Kanal 9:  DC I": {
+              "count": 3766,
+              "min": 6.254254341125488,
+              "max": 32281.5859375,
+              "mean": 134.02628045884853
+            },
+            "Kanal 10:  DC I": {
+              "count": 3765,
+              "min": 6.744085311889648,
+              "max": 114.29310607910156,
+              "mean": 106.61563145965548
+            },
+            "Kanal 11:  DC I": {
+              "count": 3768,
+              "min": 6.131786346435547,
+              "max": 123.00773620605469,
+              "mean": 115.26006554472141
+            },
+            "Kanal 12:  DC I": {
+              "count": 3766,
+              "min": 6.131786346435547,
+              "max": 60.83222198486328,
+              "mean": 57.07958411106836
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 6:  DC I",
+              "Kanal 7:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I",
+              "Kanal 12:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-04T10:32:13",
+              6.376717567443848,
+              6.376717567443848,
+              6.499178886413574,
+              6.3767175674729515,
+              6.744085311889648,
+              6.131786346435547,
+              6.131786346435547
+            ],
+            [
+              "2024-11-04T10:32:14",
+              8.089982986450195,
+              6.376717567443848,
+              6.499178886413574,
+              6.254254341125488,
+              6.744085311889648,
+              6.254254341125488,
+              6.254254341125488
+            ],
+            [
+              "2024-11-04T10:32:15",
+              8.089982986450195,
+              7.6003570556640625,
+              7.6003570556640625,
+              8.089982986450195,
+              7.233848571777344,
+              7.111413955688477,
+              6.376717567443848
+            ],
+            [
+              "2024-11-04T10:32:16",
+              16.879337310791016,
+              14.198553085327148,
+              13.345062255859375,
+              13.222990036010742,
+              11.024892807006836,
+              10.41362190246582,
+              6.988975524902344
+            ],
+            [
+              "2024-11-04T10:32:17",
+              28.631675720214844,
+              24.16464614868164,
+              21.50049591064453,
+              21.37918472290039,
+              16.517986297607422,
+              15.78697395324707,
+              8.46116828918457
+            ],
+            [
+              "2024-11-04T10:32:18",
+              40.49309539794922,
+              33.79979705810547,
+              31.03854751586914,
+              29.11363983154297,
+              21.864368438720703,
+              15.78697395324707,
+              8.46116828918457
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_04_PM",
+          "max_row": 32543,
+          "max_column": 132,
+          "nonempty_row_count": 4205,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 6:  DC I",
+            "Kanal 7:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I",
+            "Kanal 12:  DC I",
+            "column_9",
+            "column_10",
+            "column_11",
+            "column_12",
+            "column_13",
+            "column_14",
+            "column_15",
+            "column_16",
+            "column_17",
+            "column_18",
+            "column_19",
+            "column_20",
+            "column_21",
+            "column_22",
+            "column_23",
+            "column_24",
+            "column_25",
+            "column_26",
+            "column_27",
+            "column_28",
+            "column_29",
+            "column_30",
+            "column_31",
+            "column_32",
+            "column_33",
+            "column_34",
+            "column_35",
+            "column_36",
+            "column_37",
+            "column_38",
+            "column_39",
+            "column_40",
+            "column_41",
+            "column_42",
+            "column_43",
+            "column_44",
+            "column_45",
+            "column_46",
+            "column_47",
+            "column_48",
+            "column_49",
+            "column_50",
+            "column_51",
+            "column_52",
+            "column_53",
+            "column_54",
+            "column_55",
+            "column_56",
+            "column_57",
+            "column_58",
+            "column_59",
+            "column_60",
+            "column_61",
+            "column_62",
+            "column_63",
+            "column_64",
+            "column_65",
+            "column_66",
+            "column_67",
+            "column_68",
+            "column_69",
+            "column_70",
+            "column_71",
+            "column_72",
+            "column_73",
+            "column_74",
+            "column_75",
+            "column_76",
+            "column_77",
+            "column_78",
+            "column_79",
+            "column_80",
+            "column_81",
+            "column_82",
+            "column_83",
+            "column_84",
+            "column_85",
+            "column_86",
+            "column_87",
+            "column_88",
+            "column_89",
+            "column_90",
+            "column_91",
+            "column_92",
+            "column_93",
+            "column_94",
+            "column_95",
+            "column_96",
+            "column_97",
+            "column_98",
+            "column_99",
+            "column_100",
+            "column_101",
+            "column_102",
+            "column_103",
+            "column_104",
+            "column_105",
+            "column_106",
+            "column_107",
+            "column_108",
+            "column_109",
+            "column_110",
+            "column_111",
+            "column_112",
+            "column_113",
+            "column_114",
+            "column_115",
+            "column_116",
+            "column_117",
+            "column_118",
+            "column_119",
+            "column_120",
+            "column_121",
+            "column_122",
+            "column_123",
+            "column_124",
+            "column_125",
+            "column_126",
+            "column_127",
+            "column_128",
+            "column_129",
+            "column_130",
+            "column_131",
+            "column_132"
+          ],
+          "nonempty_data_rows_after_header": 4204,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 6:  DC I": {
+              "count": 4199,
+              "min": 125.15696716308594,
+              "max": 135.263916015625,
+              "mean": 131.89732321957004
+            },
+            "Kanal 7:  DC I": {
+              "count": 4199,
+              "min": 124.07406616210938,
+              "max": 133.43194580078125,
+              "mean": 129.6497892528297
+            },
+            "Kanal 8:  DC I": {
+              "count": 4201,
+              "min": 125.51225280761719,
+              "max": 510.35833740240196,
+              "mean": 132.36419295266512
+            },
+            "Kanal 9:  DC I": {
+              "count": 4199,
+              "min": 124.43545532226562,
+              "max": 132.74166870117188,
+              "mean": 129.9358540276284
+            },
+            "Kanal 10:  DC I": {
+              "count": 4200,
+              "min": 106.27388000488281,
+              "max": 123.40048217773438,
+              "mean": 115.97652755737313
+            },
+            "Kanal 11:  DC I": {
+              "count": 4201,
+              "min": 117.89878845214844,
+              "max": 128.74795532226562,
+              "mean": 124.08406901932761
+            },
+            "Kanal 12:  DC I": {
+              "count": 4200,
+              "min": 57.315582275390625,
+              "max": 63.78467559814453,
+              "mean": 62.34399934859503
+            },
+            "column_128": {
+              "count": 1,
+              "min": 128.8343505859375,
+              "max": 128.8343505859375,
+              "mean": 128.8343505859375
+            },
+            "column_132": {
+              "count": 1,
+              "min": 46.24407958984375,
+              "max": 46.24407958984375,
+              "mean": 46.24407958984375
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 6:  DC I",
+              "Kanal 7:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I",
+              "Kanal 12:  DC I",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-04T14:40:00",
+              133.7928466796875,
+              132.71029663085938,
+              134.87530517578125,
+              131.86944580078125,
+              107.29084777842,
+              128.50799560546875,
+              63.19248962402344,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-04T14:40:01",
+              133.79083251953125,
+              132.70831298828125,
+              134.75289916992188,
+              131.86749267578125,
+              107.29084777832031,
+              128.38607788085938,
+              63.19055938720703,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-04T14:40:02",
+              133.67056274414062,
+              132.58807373046875,
+              134.63250732421875,
+              131.86749267578125,
+              107.17233276367188,
+              128.38607788085938,
+              63.19055938720703,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-04T14:40:03",
+              134.029541015625,
+              132.70626831054688,
+              134.63250732421875,
+              131.86749267578125,
+              107.17233276367188,
+              128.38607788085938,
+              63.19055938720703,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-04T14:40:04",
+              134.029541015625,
+              132.70626831054688,
+              134.7508544921875,
+              131.98565673828125,
+              107.17036437988281,
+              128.5040283203125,
+              63.30613708496094,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-04T14:40:05",
+              133.91116333007812,
+              132.70831298828125,
+              134.873291015625,
+              131.9876708984375,
+              107.17233276367188,
+              128.50604248046875,
+              63.308074951171875,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_05_PM",
+          "max_row": 15465,
+          "max_column": 8,
+          "nonempty_row_count": 425,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 6:  DC I",
+            "Kanal 7:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I",
+            "Kanal 12:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 424,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 6:  DC I": {
+              "count": 422,
+              "min": 126.21044921875,
+              "max": 136.23605346679688,
+              "mean": 132.2132846778038
+            },
+            "Kanal 7:  DC I": {
+              "count": 422,
+              "min": 127.28904724121094,
+              "max": 135.1568603515625,
+              "mean": 131.39713453681549
+            },
+            "Kanal 8:  DC I": {
+              "count": 422,
+              "min": 34.289459228515625,
+              "max": 35.10565185546875,
+              "mean": 34.66106548580513
+            },
+            "Kanal 9:  DC I": {
+              "count": 422,
+              "min": 126.92948913574219,
+              "max": 135.99514770507812,
+              "mean": 132.4983557027663
+            },
+            "Kanal 10:  DC I": {
+              "count": 422,
+              "min": 103.13058471679688,
+              "max": 119.08015441894531,
+              "mean": 109.24570714579939
+            },
+            "Kanal 11:  DC I": {
+              "count": 422,
+              "min": 81.22756958007812,
+              "max": 86.17970275878906,
+              "mean": 84.21223522023567
+            },
+            "Kanal 12:  DC I": {
+              "count": 422,
+              "min": 57.407318115234375,
+              "max": 61.174217224121094,
+              "mean": 59.823323977502035
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 6:  DC I",
+              "Kanal 7:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I",
+              "Kanal 12:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-05T15:45:00",
+              131.25811767578125,
+              130.657470703125,
+              34.752708435058594,
+              132.09857177734375,
+              107.04539489746094,
+              86.17970275878906,
+              59.3021240234375
+            ],
+            [
+              "2024-11-05T15:45:10",
+              130.89767456054688,
+              130.17706298828125,
+              34.752708435058594,
+              131.25811767578125,
+              106.57147216796875,
+              86.17970275878906,
+              59.066688537597656
+            ],
+            [
+              "2024-11-05T15:45:20",
+              130.8936767578125,
+              130.173095703125,
+              34.74873352050781,
+              131.374267578125,
+              106.68601989746094,
+              86.05830383300781,
+              59.18049621582031
+            ],
+            [
+              "2024-11-05T15:45:30",
+              130.4156494140625,
+              130.29556274414062,
+              34.751121520996094,
+              131.25650024414062,
+              106.56988525390625,
+              86.06063842773438,
+              59.06511688232422
+            ],
+            [
+              "2024-11-05T15:45:40",
+              130.65582275390625,
+              130.05535888671875,
+              34.751121520996094,
+              131.37664794921875,
+              106.451416015625,
+              85.94320678710938,
+              59.182838439941406
+            ],
+            [
+              "2024-11-05T15:45:50",
+              130.41326904296875,
+              130.052978515625,
+              34.62889099121094,
+              131.13397216796875,
+              106.451416015625,
+              85.94320678710938,
+              59.06511688232422
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_06_AM",
+          "max_row": 363,
+          "max_column": 8,
+          "nonempty_row_count": 363,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 6:  DC I",
+            "Kanal 7:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I",
+            "Kanal 12:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 362,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 6:  DC I": {
+              "count": 361,
+              "min": 126.10787963867188,
+              "max": 130.61056518554688,
+              "mean": 128.65161766834206
+            },
+            "Kanal 7:  DC I": {
+              "count": 361,
+              "min": 126.06480407714844,
+              "max": 130.01089477539062,
+              "mean": 128.10543814788565
+            },
+            "Kanal 8:  DC I": {
+              "count": 361,
+              "min": 38.99183654785156,
+              "max": 40.008445739746094,
+              "mean": 39.589615227443026
+            },
+            "Kanal 9:  DC I": {
+              "count": 361,
+              "min": 126.23164367675781,
+              "max": 130.97296142578125,
+              "mean": 128.5430739553351
+            },
+            "Kanal 10:  DC I": {
+              "count": 361,
+              "min": 96.76119995117188,
+              "max": 106.22615051269531,
+              "mean": 101.4728514864174
+            },
+            "Kanal 11:  DC I": {
+              "count": 361,
+              "min": 44.86358642578125,
+              "max": 46.49799346923828,
+              "mean": 45.72427302648486
+            },
+            "Kanal 12:  DC I": {
+              "count": 361,
+              "min": 53.035858154296875,
+              "max": 54.65081024169922,
+              "mean": 53.88882213814437
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 6:  DC I",
+              "Kanal 7:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I",
+              "Kanal 12:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-06T10:20:00",
+              128.92874145507812,
+              127.96908569335938,
+              39.00798797607422,
+              127.96908569335938,
+              103.21072387695312,
+              46.26438903808594,
+              53.95258331298828
+            ],
+            [
+              "2024-11-06T10:20:10",
+              128.68643188476562,
+              127.60769653320312,
+              39.124977111816406,
+              127.48785400390625,
+              103.68074035644531,
+              46.26203155517578,
+              53.71415710449219
+            ],
+            [
+              "2024-11-06T10:20:20",
+              128.68438720703125,
+              127.60572814941406,
+              39.123008728027344,
+              127.60572814941406,
+              102.96992492675781,
+              46.26007080078125,
+              53.83026123046875
+            ],
+            [
+              "2024-11-06T10:20:30",
+              129.0419921875,
+              127.72325134277344,
+              39.120643615722656,
+              127.48350524902344,
+              102.73106384277344,
+              46.37635803222656,
+              54.06398010253906
+            ],
+            [
+              "2024-11-06T10:20:40",
+              129.64053344726562,
+              128.20065307617188,
+              39.11907196044922,
+              127.96080017089844,
+              102.4930419921875,
+              46.25615692138672,
+              53.94440460205078
+            ],
+            [
+              "2024-11-06T10:20:50",
+              129.39651489257812,
+              128.19668579101562,
+              39.11512756347656,
+              127.71769714355469,
+              102.13453674316406,
+              46.252227783203125,
+              54.05853271484375
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_06_PM",
+          "max_row": 363,
+          "max_column": 8,
+          "nonempty_row_count": 363,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 6:  DC I",
+            "Kanal 7:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I",
+            "Kanal 12:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 362,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 6:  DC I": {
+              "count": 361,
+              "min": 128.60311889648438,
+              "max": 134.6019287109375,
+              "mean": 131.1382699897745
+            },
+            "Kanal 7:  DC I": {
+              "count": 361,
+              "min": 127.52369689941406,
+              "max": 132.3177490234375,
+              "mean": 129.78880119852082
+            },
+            "Kanal 8:  DC I": {
+              "count": 361,
+              "min": 36.402015686035156,
+              "max": 38.07392883300781,
+              "mean": 37.211631077478465
+            },
+            "Kanal 9:  DC I": {
+              "count": 361,
+              "min": 126.15863037109375,
+              "max": 133.7596435546875,
+              "mean": 129.73340536947066
+            },
+            "Kanal 10:  DC I": {
+              "count": 361,
+              "min": 84.47721862792969,
+              "max": 90.045166015625,
+              "mean": 87.09565143109688
+            },
+            "Kanal 11:  DC I": {
+              "count": 361,
+              "min": 43.774192810058594,
+              "max": 45.25019073486328,
+              "mean": 44.60265147454851
+            },
+            "Kanal 12:  DC I": {
+              "count": 361,
+              "min": 55.058876037597656,
+              "max": 56.80863952636719,
+              "mean": 55.96448548546788
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 6:  DC I",
+              "Kanal 7:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I",
+              "Kanal 12:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-06T16:20:00",
+              129.42807006835938,
+              127.86915588378906,
+              36.519264221191406,
+              129.78823852539062,
+              87.09083557128906,
+              44.02793884277344,
+              55.387351989746094
+            ],
+            [
+              "2024-11-06T16:20:10",
+              129.43048095703125,
+              127.991455078125,
+              36.402015686035156,
+              129.91064453125,
+              86.97567749023438,
+              44.14915466308594,
+              55.74273681640625
+            ],
+            [
+              "2024-11-06T16:20:20",
+              129.31243896484375,
+              127.99346923828125,
+              36.52363586425781,
+              129.552490234375,
+              86.97760009765625,
+              44.151123046875,
+              55.391639709472656
+            ],
+            [
+              "2024-11-06T16:20:30",
+              129.43243408203125,
+              127.87348937988281,
+              36.52363586425781,
+              129.67254638671875,
+              86.86009216308594,
+              44.26995849609375,
+              55.50956726074219
+            ],
+            [
+              "2024-11-06T16:20:40",
+              128.83401489257812,
+              127.63528442382812,
+              36.52520751953125,
+              129.43408203125,
+              87.21414184570312,
+              44.033843994140625,
+              55.27526092529297
+            ],
+            [
+              "2024-11-06T16:20:50",
+              128.95596313476562,
+              127.63728332519531,
+              36.407554626464844,
+              129.43603515625,
+              86.98109436035156,
+              44.035804748535156,
+              55.27721405029297
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_07",
+          "max_row": 279,
+          "max_column": 8,
+          "nonempty_row_count": 279,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 6:  DC I",
+            "Kanal 7:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I",
+            "Kanal 12:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 278,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 6:  DC I": {
+              "count": 277,
+              "min": 106.88569641113281,
+              "max": 132.93365478515625,
+              "mean": 129.3719042285685
+            },
+            "Kanal 7:  DC I": {
+              "count": 277,
+              "min": 107.12266540527344,
+              "max": 128.850830078125,
+              "mean": 125.74209308279981
+            },
+            "Kanal 8:  DC I": {
+              "count": 277,
+              "min": 42.04102325439453,
+              "max": 43.21087646484375,
+              "mean": 42.736035811771984
+            },
+            "Kanal 9:  DC I": {
+              "count": 277,
+              "min": 101.56324768066406,
+              "max": 131.34033203125,
+              "mean": 128.19086734482528
+            },
+            "Kanal 10:  DC I": {
+              "count": 277,
+              "min": 60.67333221435547,
+              "max": 106.94650268554688,
+              "mean": 102.2748171534349
+            },
+            "Kanal 11:  DC I": {
+              "count": 277,
+              "min": 76.57235717773438,
+              "max": 78.10954284667969,
+              "mean": 77.57160641226098
+            },
+            "Kanal 12:  DC I": {
+              "count": 277,
+              "min": 31.409656524658203,
+              "max": 55.02949523925781,
+              "mean": 53.32487648919171
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 6:  DC I",
+              "Kanal 7:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I",
+              "Kanal 12:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-07T10:00:00",
+              128.70361328125,
+              124.98974609375,
+              43.072357177734375,
+              127.50502014160156,
+              103.69772338867188,
+              76.76040649414062,
+              53.25883483886719
+            ],
+            [
+              "2024-11-07T10:00:10",
+              128.8299560546875,
+              125.11578369140625,
+              43.07865905761719,
+              127.87033081054688,
+              103.82225036621094,
+              76.76661682128906,
+              53.147003173828125
+            ],
+            [
+              "2024-11-07T10:00:20",
+              129.07354736328125,
+              125.23908996582031,
+              43.08219909667969,
+              127.87388610839844,
+              104.06239318847656,
+              76.77011108398438,
+              53.50474548339844
+            ],
+            [
+              "2024-11-07T10:00:30",
+              129.19949340820312,
+              125.24505615234375,
+              43.08808135986328,
+              128.23965454101562,
+              104.42324829101562,
+              76.65863037109375,
+              53.274444580078125
+            ],
+            [
+              "2024-11-07T10:00:40",
+              129.5675048828125,
+              125.49246215820312,
+              43.09596252441406,
+              128.36749267578125,
+              104.54942321777344,
+              76.66636657714844,
+              53.282264709472656
+            ],
+            [
+              "2024-11-07T10:00:50",
+              129.69155883789062,
+              125.49644470214844,
+              42.98094940185547,
+              128.61141967773438,
+              104.55331420898438,
+              76.67027282714844,
+              53.522315979003906
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "2024_11_Raw_data_TS_pressure drop_long-term.xlsx",
+      "bytes": 577816,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_15_AM",
+          "max_row": 3004,
+          "max_column": 3,
+          "nonempty_row_count": 3004,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3003,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 3003,
+              "min": 130.0,
+              "max": 179.0,
+              "mean": 161.999333999334
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:23",
+              149
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:24",
+              152
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:25",
+              156
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:26",
+              154
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:27",
+              152
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:28",
+              155
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "10:15:29",
+              155
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_15_PM",
+          "max_row": 3955,
+          "max_column": 3,
+          "nonempty_row_count": 3955,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3954,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 3954,
+              "min": 158.0,
+              "max": 201.0,
+              "mean": 177.46611026808296
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:10",
+              179
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:11",
+              179
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:12",
+              179
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:13",
+              187
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:14",
+              184
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:15",
+              180
+            ],
+            [
+              "2024-11-15T00:00:00",
+              "15:09:16",
+              182
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_16_PM",
+          "max_row": 4436,
+          "max_column": 3,
+          "nonempty_row_count": 4436,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 4435,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 4435,
+              "min": 281.0,
+              "max": 350.0,
+              "mean": 314.95625704622324
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:12",
+              309
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:13",
+              309
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:14",
+              304
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:15",
+              312
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:16",
+              313
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:17",
+              318
+            ],
+            [
+              "2024-11-16T00:00:00",
+              "14:48:18",
+              315
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_17_PM",
+          "max_row": 3623,
+          "max_column": 3,
+          "nonempty_row_count": 3623,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3622,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 3622,
+              "min": 376.0,
+              "max": 483.0,
+              "mean": 441.0118718939812
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:40",
+              448
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:41",
+              411
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:42",
+              428
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:43",
+              434
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:44",
+              451
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:45",
+              431
+            ],
+            [
+              "2024-11-17T00:00:00",
+              "16:05:46",
+              427
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_18_AM",
+          "max_row": 3717,
+          "max_column": 3,
+          "nonempty_row_count": 3717,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3716,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 3716,
+              "min": 415.0,
+              "max": 507.0,
+              "mean": 462.58934337997846
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:30",
+              468
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:31",
+              459
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:32",
+              460
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:33",
+              442
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:34",
+              458
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:35",
+              460
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "09:58:36",
+              455
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_18_PM",
+          "max_row": 3496,
+          "max_column": 3,
+          "nonempty_row_count": 3496,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 3495,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 3495,
+              "min": 420.0,
+              "max": 492.0,
+              "mean": 456.50157367668095
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:36",
+              468
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:37",
+              468
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:38",
+              455
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:39",
+              470
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:40",
+              460
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:41",
+              464
+            ],
+            [
+              "2024-11-18T00:00:00",
+              "15:07:42",
+              450
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_19_AM",
+          "max_row": 2989,
+          "max_column": 3,
+          "nonempty_row_count": 2989,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]"
+          ],
+          "nonempty_data_rows_after_header": 2988,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 2988,
+              "min": 520.0,
+              "max": 611.0,
+              "mean": 555.6141231593039
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]"
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:31",
+              569
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:32",
+              569
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:33",
+              567
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:34",
+              561
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:35",
+              561
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:36",
+              572
+            ],
+            [
+              "2024-11-19T00:00:00",
+              "10:30:37",
+              567
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "2024_11_Raw_data_TS_pressure drop_short-term.xlsx",
+      "bytes": 217412,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "20241113_deltaP",
+          "max_row": 7130,
+          "max_column": 5,
+          "nonempty_row_count": 7128,
+          "header_row_1based": 1,
+          "headers": [
+            "Datum",
+            "Čas",
+            "Pa [219]",
+            "column_4",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 7127,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Pa [219]": {
+              "count": 7127,
+              "min": 19.0,
+              "max": 83.0,
+              "mean": 65.64697628735793
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "Datum",
+              "Čas",
+              "Pa [219]",
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:35",
+              57,
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:36",
+              58,
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:37",
+              58,
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:38",
+              54,
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:39",
+              54,
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:40",
+              59,
+              null,
+              null
+            ],
+            [
+              "2024-11-13T00:00:00",
+              "14:02:41",
+              55,
+              null,
+              null
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "2024_11_Raw_data_TS_temperatures_long-term.xlsx",
+      "bytes": 300156,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_15_AM",
+          "max_row": 1339,
+          "max_column": 9,
+          "nonempty_row_count": 324,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 323,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 321,
+              "min": 79.63462829589844,
+              "max": 87.86846923828125,
+              "mean": 84.22178977895005
+            },
+            "Kanal 2:  DC I": {
+              "count": 321,
+              "min": 77.87353515625,
+              "max": 80.53556823730469,
+              "mean": 79.13531812626253
+            },
+            "Kanal 3:  DC I": {
+              "count": 321,
+              "min": 81.6910400390625,
+              "max": 86.09498596191406,
+              "mean": 83.7811101515345
+            },
+            "Kanal 6:  DC I": {
+              "count": 321,
+              "min": 74.00025939941406,
+              "max": 80.67875671386719,
+              "mean": 77.53094149675697
+            },
+            "Kanal 8:  DC I": {
+              "count": 321,
+              "min": 51.95942687988281,
+              "max": 55.193809509277344,
+              "mean": 53.633803964775296
+            },
+            "Kanal 9:  DC I": {
+              "count": 321,
+              "min": 54.729339599609375,
+              "max": 59.293235778808594,
+              "mean": 57.44479681472541
+            },
+            "Kanal 10:  DC I": {
+              "count": 322,
+              "min": 58.947181701660156,
+              "max": 68.44937133789062,
+              "mean": 64.53015738540554
+            },
+            "Kanal 11:  DC I": {
+              "count": 321,
+              "min": 65.43736267089844,
+              "max": 72.56028747558594,
+              "mean": 68.24954865357586
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2024-11-15T10:11:40",
+              81.12362670898438,
+              78.66096496582031,
+              82.53208923339844,
+              75.02494812011719,
+              52.69268798828125,
+              59.175514221191406,
+              67.28326416015625,
+              66.46206665039062
+            ],
+            [
+              "2024-11-15T10:11:50",
+              81.00820922851562,
+              78.54557800292969,
+              82.53401184082031,
+              74.67376708984375,
+              52.69268798828125,
+              59.293235778808594,
+              67.40066528320312,
+              66.46206665039062
+            ],
+            [
+              "2024-11-15T10:12:00",
+              80.8939208984375,
+              78.66522216796875,
+              82.65374755859375,
+              74.67803955078125,
+              52.69463348388672,
+              59.05973815917969,
+              67.28520202636719,
+              66.34654235839844
+            ],
+            [
+              "2024-11-15T10:12:10",
+              80.77229309082031,
+              78.54362487792969,
+              82.41470336914062,
+              74.32183837890625,
+              52.575279235839844,
+              59.05973815917969,
+              67.28520202636719,
+              66.34654235839844
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_15_PM",
+          "max_row": 14877,
+          "max_column": 9,
+          "nonempty_row_count": 364,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 363,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 361,
+              "min": 81.18472290039062,
+              "max": 89.22227478027344,
+              "mean": 84.52257362429125
+            },
+            "Kanal 2:  DC I": {
+              "count": 361,
+              "min": 81.72618103027344,
+              "max": 87.73062133789062,
+              "mean": 85.46166725898384
+            },
+            "Kanal 3:  DC I": {
+              "count": 361,
+              "min": 87.29058837890625,
+              "max": 92.59201049804688,
+              "mean": 89.25850603521036
+            },
+            "Kanal 6:  DC I": {
+              "count": 361,
+              "min": 77.66622924804688,
+              "max": 87.56547546386719,
+              "mean": 81.52393026167006
+            },
+            "Kanal 8:  DC I": {
+              "count": 362,
+              "min": 51.436546325683594,
+              "max": 55.95497131347656,
+              "mean": 52.85771967429483
+            },
+            "Kanal 9:  DC I": {
+              "count": 361,
+              "min": 53.62275695800781,
+              "max": 58.79375457763672,
+              "mean": 56.903750517361715
+            },
+            "Kanal 10:  DC I": {
+              "count": 361,
+              "min": 60.95026397705078,
+              "max": 66.18135070800781,
+              "mean": 64.61882492445842
+            },
+            "Kanal 11:  DC I": {
+              "count": 361,
+              "min": 64.28536987304688,
+              "max": 68.82435607910156,
+              "mean": 66.37022877532029
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-15T15:05:00",
+              82.07829284667969,
+              81.72618103027344,
+              87.36076354980469,
+              85.48178100585938,
+              55.304473876953125,
+              53.653228759765625,
+              62.24861145019531,
+              68.82435607910156
+            ],
+            [
+              "2024-11-15T15:05:10",
+              82.30720520019531,
+              81.95510864257812,
+              87.70747375488281,
+              85.59185791015625,
+              55.06114196777344,
+              54.47125244140625,
+              62.358802795410156,
+              68.6995849609375
+            ],
+            [
+              "2024-11-15T15:05:20",
+              82.41806030273438,
+              82.53543090820312,
+              87.70164489746094,
+              85.822509765625,
+              55.058799743652344,
+              54.35089874267578,
+              62.00446319580078,
+              68.81463623046875
+            ],
+            [
+              "2024-11-15T15:05:30",
+              82.76629638671875,
+              82.64892578125,
+              88.05033874511719,
+              85.58369445800781,
+              55.1708984375,
+              54.69902801513672,
+              62.235382080078125,
+              68.81114196777344
+            ],
+            [
+              "2024-11-15T15:05:40",
+              82.99722290039062,
+              82.87980651855469,
+              88.04644775390625,
+              85.93218994140625,
+              55.16698455810547,
+              54.34113311767578,
+              61.759544372558594,
+              68.68753051757812
+            ],
+            [
+              "2024-11-15T15:05:50",
+              82.99331665039062,
+              82.87594604492188,
+              88.16009521484375,
+              86.3974609375,
+              55.04512023925781,
+              54.455238342285156,
+              61.990821838378906,
+              68.68363952636719
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_16_PM",
+          "max_row": 343,
+          "max_column": 9,
+          "nonempty_row_count": 343,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 342,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 341,
+              "min": 59.70172119140625,
+              "max": 74.04641723632812,
+              "mean": 65.25833096322425
+            },
+            "Kanal 2:  DC I": {
+              "count": 341,
+              "min": 70.86833190917969,
+              "max": 78.94729614257812,
+              "mean": 74.65677819573635
+            },
+            "Kanal 3:  DC I": {
+              "count": 341,
+              "min": 80.33363342285156,
+              "max": 89.1156005859375,
+              "mean": 84.65406709822042
+            },
+            "Kanal 6:  DC I": {
+              "count": 341,
+              "min": 58.3878173828125,
+              "max": 65.34034729003906,
+              "mean": 60.99828403506461
+            },
+            "Kanal 8:  DC I": {
+              "count": 341,
+              "min": 47.92973327636719,
+              "max": 49.614418029785156,
+              "mean": 48.753885353066
+            },
+            "Kanal 9:  DC I": {
+              "count": 341,
+              "min": 48.870758056640625,
+              "max": 50.66936492919922,
+              "mean": 49.63958619416984
+            },
+            "Kanal 10:  DC I": {
+              "count": 341,
+              "min": 71.53767395019531,
+              "max": 80.25144958496094,
+              "mean": 76.00807641887944
+            },
+            "Kanal 11:  DC I": {
+              "count": 341,
+              "min": 57.322776794433594,
+              "max": 60.65563201904297,
+              "mean": 58.75519100871603
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-16T14:58:20",
+              65.60012817382812,
+              76.04096984863281,
+              88.01026916503906,
+              65.13099670410156,
+              48.39646911621094,
+              49.81654357910156,
+              79.44245910644531,
+              60.077186584472656
+            ],
+            [
+              "2024-11-16T14:58:30",
+              65.46908569335938,
+              76.14466857910156,
+              88.46876525878906,
+              65.23683166503906,
+              48.74004364013672,
+              50.04145050048828,
+              80.25144958496094,
+              60.30083465576172
+            ],
+            [
+              "2024-11-16T14:58:40",
+              65.57525634765625,
+              76.36802673339844,
+              88.33799743652344,
+              65.34034729003906,
+              48.72673034667969,
+              49.909820556640625,
+              79.76890563964844,
+              60.16992950439453
+            ],
+            [
+              "2024-11-16T14:58:50",
+              65.32829284667969,
+              75.88674926757812,
+              87.62074279785156,
+              64.85914611816406,
+              48.59614562988281,
+              50.016014099121094,
+              79.75686645507812,
+              60.15785217285156
+            ],
+            [
+              "2024-11-16T14:59:00",
+              64.6090087890625,
+              75.28582763671875,
+              86.31385803222656,
+              63.78650665283203,
+              48.219207763671875,
+              49.75779724121094,
+              77.27316284179688,
+              59.548004150390625
+            ],
+            [
+              "2024-11-16T14:59:10",
+              64.7086181640625,
+              75.61917114257812,
+              87.00091552734375,
+              63.53358459472656,
+              48.562828063964844,
+              49.98664855957031,
+              78.32051086425781,
+              60.01099395751953
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_17_PM",
+          "max_row": 360,
+          "max_column": 9,
+          "nonempty_row_count": 360,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 359,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 358,
+              "min": 69.93879699707031,
+              "max": 76.62080383300781,
+              "mean": 73.39805044675006
+            },
+            "Kanal 2:  DC I": {
+              "count": 358,
+              "min": 77.48255920410156,
+              "max": 81.07241821289062,
+              "mean": 79.05533540182273
+            },
+            "Kanal 3:  DC I": {
+              "count": 358,
+              "min": 87.09320068359375,
+              "max": 92.34129333496094,
+              "mean": 89.46996750645131
+            },
+            "Kanal 6:  DC I": {
+              "count": 358,
+              "min": 69.732666015625,
+              "max": 77.1561279296875,
+              "mean": 73.1079381591115
+            },
+            "Kanal 8:  DC I": {
+              "count": 358,
+              "min": 42.530120849609375,
+              "max": 44.98278045654297,
+              "mean": 43.98342550267054
+            },
+            "Kanal 9:  DC I": {
+              "count": 358,
+              "min": 42.76063537597656,
+              "max": 44.386863708496094,
+              "mean": 43.62773439204893
+            },
+            "Kanal 10:  DC I": {
+              "count": 358,
+              "min": 57.78358459472656,
+              "max": 60.678138732910156,
+              "mean": 59.227026188173774
+            },
+            "Kanal 11:  DC I": {
+              "count": 358,
+              "min": 53.179351806640625,
+              "max": 55.20171356201172,
+              "mean": 54.27429318561234
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-17T15:55:00",
+              76.26571655273438,
+              80.95661926269531,
+              89.17520141601562,
+              73.92025756835938,
+              44.472381591796875,
+              44.23474884033203,
+              60.53565979003906,
+              54.17607879638672
+            ],
+            [
+              "2024-11-17T15:55:10",
+              76.38496398925781,
+              80.95854187011719,
+              89.52989196777344,
+              73.45295715332031,
+              44.35554504394531,
+              44.35554504394531,
+              60.304588317871094,
+              54.06156921386719
+            ],
+            [
+              "2024-11-17T15:55:20",
+              76.49879455566406,
+              81.07241821289062,
+              89.99676513671875,
+              73.80140686035156,
+              44.115089416503906,
+              44.233177185058594,
+              60.18341827392578,
+              53.940040588378906
+            ],
+            [
+              "2024-11-17T15:55:30",
+              76.62080383300781,
+              80.96049499511719,
+              90.23744201660156,
+              73.68951416015625,
+              44.120574951171875,
+              44.23866271972656,
+              60.071189880371094,
+              53.94548034667969
+            ],
+            [
+              "2024-11-17T15:55:40",
+              76.38688659667969,
+              80.8431396484375,
+              89.41423034667969,
+              73.68951416015625,
+              44.35749053955078,
+              44.23866271972656,
+              60.18885040283203,
+              54.18153381347656
+            ],
+            [
+              "2024-11-17T15:55:50",
+              76.03692626953125,
+              80.61036682128906,
+              89.53373718261719,
+              73.57412719726562,
+              44.478271484375,
+              44.122528076171875,
+              60.1907958984375,
+              54.301483154296875
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_18_AM",
+          "max_row": 14603,
+          "max_column": 9,
+          "nonempty_row_count": 424,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 423,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 421,
+              "min": 70.61148071289062,
+              "max": 79.59834289550781,
+              "mean": 75.24033477130808
+            },
+            "Kanal 2:  DC I": {
+              "count": 421,
+              "min": 73.92524719238281,
+              "max": 85.11317443847656,
+              "mean": 79.66530948013704
+            },
+            "Kanal 3:  DC I": {
+              "count": 421,
+              "min": 82.54940795898438,
+              "max": 90.72998046875,
+              "mean": 88.06982320391367
+            },
+            "Kanal 6:  DC I": {
+              "count": 420,
+              "min": 71.53544616699219,
+              "max": 77.79437255859375,
+              "mean": 74.98507178170341
+            },
+            "Kanal 8:  DC I": {
+              "count": 420,
+              "min": 38.90776824951172,
+              "max": 42.44499206542969,
+              "mean": 41.00796888442267
+            },
+            "Kanal 9:  DC I": {
+              "count": 421,
+              "min": 38.224822998046875,
+              "max": 41.59984588623047,
+              "mean": 40.24557286713299
+            },
+            "Kanal 10:  DC I": {
+              "count": 421,
+              "min": 33.571434020996094,
+              "max": 68.24748229980469,
+              "mean": 65.8317925278761
+            },
+            "Kanal 11:  DC I": {
+              "count": 421,
+              "min": 52.94202423095703,
+              "max": 56.08477783203125,
+              "mean": 54.7564762686324
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-18T09:50:00",
+              78.48512268066406,
+              81.2998046875,
+              89.75422668457031,
+              75.08375549316406,
+              40.65693664550781,
+              40.537750244140625,
+              66.63835144042969,
+              54.168701171875
+            ],
+            [
+              "2024-11-18T09:50:10",
+              78.36778259277344,
+              81.41719055175781,
+              89.40145874023438,
+              75.08375549316406,
+              40.77613830566406,
+              40.77613830566406,
+              66.63835144042969,
+              54.286712646484375
+            ],
+            [
+              "2024-11-18T09:50:20",
+              78.25204467773438,
+              81.18400573730469,
+              89.63818359375,
+              75.906494140625,
+              40.896881103515625,
+              40.65852355957031,
+              66.405029296875,
+              54.406288146972656
+            ],
+            [
+              "2024-11-18T09:50:30",
+              78.48512268066406,
+              81.41719055175781,
+              89.871826171875,
+              76.25685119628906,
+              40.77613830566406,
+              40.419288635253906,
+              66.28605651855469,
+              54.168701171875
+            ],
+            [
+              "2024-11-18T09:50:40",
+              78.25045776367188,
+              81.2998046875,
+              89.63664245605469,
+              76.72608947753906,
+              40.895301818847656,
+              40.65693664550781,
+              66.40350341796875,
+              54.40473937988281
+            ],
+            [
+              "2024-11-18T09:50:50",
+              78.13314819335938,
+              81.18246459960938,
+              89.51905822753906,
+              75.67030334472656,
+              40.895301818847656,
+              40.65693664550781,
+              66.75578308105469,
+              54.40473937988281
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_18_PM",
+          "max_row": 423,
+          "max_column": 9,
+          "nonempty_row_count": 423,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 422,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 421,
+              "min": 73.57328796386719,
+              "max": 83.59846496582031,
+              "mean": 79.82157988559605
+            },
+            "Kanal 2:  DC I": {
+              "count": 421,
+              "min": 74.51882934570312,
+              "max": 85.29104614257812,
+              "mean": 80.57174635499787
+            },
+            "Kanal 3:  DC I": {
+              "count": 421,
+              "min": 83.56690979003906,
+              "max": 88.92066955566406,
+              "mean": 86.38521990923304
+            },
+            "Kanal 6:  DC I": {
+              "count": 421,
+              "min": 73.22604370117188,
+              "max": 79.59303283691406,
+              "mean": 76.16572056133786
+            },
+            "Kanal 8:  DC I": {
+              "count": 421,
+              "min": 39.63731384277344,
+              "max": 42.935028076171875,
+              "mean": 41.74590591466908
+            },
+            "Kanal 9:  DC I": {
+              "count": 421,
+              "min": 39.281341552734375,
+              "max": 41.62574768066406,
+              "mean": 40.710808343955286
+            },
+            "Kanal 10:  DC I": {
+              "count": 421,
+              "min": 66.32290649414062,
+              "max": 70.90858459472656,
+              "mean": 69.08544976241232
+            },
+            "Kanal 11:  DC I": {
+              "count": 421,
+              "min": 56.225372314453125,
+              "max": 60.08216094970703,
+              "mean": 58.25499393707783
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-18T14:55:00",
+              73.69221496582031,
+              74.98260498046875,
+              85.42364501953125,
+              73.68989562988281,
+              42.81370544433594,
+              41.50428771972656,
+              70.40618896484375,
+              59.483856201171875
+            ],
+            [
+              "2024-11-18T14:55:10",
+              73.57328796386719,
+              74.74569702148438,
+              85.42135620117188,
+              73.92451477050781,
+              42.694725036621094,
+              41.26605987548828,
+              70.28887939453125,
+              58.895240783691406
+            ],
+            [
+              "2024-11-18T14:55:20",
+              73.69221496582031,
+              74.63072204589844,
+              85.42364501953125,
+              73.34100341796875,
+              42.45673370361328,
+              41.147674560546875,
+              70.52357482910156,
+              58.895240783691406
+            ],
+            [
+              "2024-11-18T14:55:30",
+              73.92451477050781,
+              74.98030090332031,
+              85.42135620117188,
+              73.92451477050781,
+              42.81370544433594,
+              41.26605987548828,
+              69.70210266113281,
+              59.012977600097656
+            ],
+            [
+              "2024-11-18T14:55:40",
+              73.80950927734375,
+              74.74803161621094,
+              85.18875122070312,
+              73.69221496582031,
+              42.81605529785156,
+              41.62574768066406,
+              69.70442199707031,
+              59.250762939453125
+            ],
+            [
+              "2024-11-18T14:55:50",
+              74.39840698242188,
+              74.98495483398438,
+              85.54344177246094,
+              73.22604370117188,
+              42.69944763183594,
+              41.50902557373047,
+              69.82414245605469,
+              59.01765441894531
+            ]
+          ]
+        },
+        {
+          "sheet_name": "2024_11_19",
+          "max_row": 363,
+          "max_column": 9,
+          "nonempty_row_count": 363,
+          "header_row_1based": 1,
+          "headers": [
+            "DATUM",
+            "Kanal 1:  DC I",
+            "Kanal 2:  DC I",
+            "Kanal 3:  DC I",
+            "Kanal 6:  DC I",
+            "Kanal 8:  DC I",
+            "Kanal 9:  DC I",
+            "Kanal 10:  DC I",
+            "Kanal 11:  DC I"
+          ],
+          "nonempty_data_rows_after_header": 362,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "Kanal 1:  DC I": {
+              "count": 361,
+              "min": 52.38225555419922,
+              "max": 59.44104766845703,
+              "mean": 57.53742496987129
+            },
+            "Kanal 2:  DC I": {
+              "count": 361,
+              "min": 54.50677490234375,
+              "max": 60.133262634277344,
+              "mean": 58.38341414433107
+            },
+            "Kanal 3:  DC I": {
+              "count": 361,
+              "min": 62.86444091796875,
+              "max": 70.32911682128906,
+              "mean": 67.51231322988579
+            },
+            "Kanal 6:  DC I": {
+              "count": 361,
+              "min": 51.43754577636719,
+              "max": 60.699493408203125,
+              "mean": 57.89453583609034
+            },
+            "Kanal 8:  DC I": {
+              "count": 361,
+              "min": 42.1602783203125,
+              "max": 46.70801544189453,
+              "mean": 43.97179626295771
+            },
+            "Kanal 9:  DC I": {
+              "count": 361,
+              "min": 42.037147521972656,
+              "max": 44.322845458984375,
+              "mean": 43.026141539174766
+            },
+            "Kanal 10:  DC I": {
+              "count": 361,
+              "min": 69.69602966308594,
+              "max": 79.80148315429688,
+              "mean": 75.13120605806895
+            },
+            "Kanal 11:  DC I": {
+              "count": 361,
+              "min": 64.13581848144531,
+              "max": 69.14555358886719,
+              "mean": 66.99871145655244
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              "DATUM",
+              "Kanal 1:  DC I",
+              "Kanal 2:  DC I",
+              "Kanal 3:  DC I",
+              "Kanal 6:  DC I",
+              "Kanal 8:  DC I",
+              "Kanal 9:  DC I",
+              "Kanal 10:  DC I",
+              "Kanal 11:  DC I"
+            ],
+            [
+              null,
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C",
+              "°C"
+            ],
+            [
+              "2024-11-19T10:20:00",
+              52.38225555419922,
+              54.50677490234375,
+              62.86444091796875,
+              51.43754577636719,
+              46.70281219482422,
+              42.54634094238281,
+              70.84658813476562,
+              66.85733032226562
+            ],
+            [
+              "2024-11-19T10:20:10",
+              52.504295349121094,
+              54.62865447998047,
+              63.10340118408203,
+              51.55967712402344,
+              46.46949768066406,
+              42.788238525390625,
+              71.78915405273438,
+              66.86119079589844
+            ],
+            [
+              "2024-11-19T10:20:20",
+              52.62242889404297,
+              54.62865447998047,
+              63.10340118408203,
+              52.03167724609375,
+              46.58811950683594,
+              42.193214416503906,
+              71.08514404296875,
+              66.86119079589844
+            ],
+            [
+              "2024-11-19T10:20:30",
+              52.62242889404297,
+              54.62865447998047,
+              63.33848571777344,
+              51.91349792480469,
+              46.46949768066406,
+              42.66925048828125,
+              72.14036560058594,
+              66.7437744140625
+            ],
+            [
+              "2024-11-19T10:20:40",
+              52.86451721191406,
+              54.75248718261719,
+              63.57933807373047,
+              52.03753662109375,
+              46.356727600097656,
+              42.675148010253906,
+              72.26348876953125,
+              66.86700439453125
+            ],
+            [
+              "2024-11-19T10:20:50",
+              52.98262023925781,
+              54.870460510253906,
+              63.93310546875,
+              52.275794982910156,
+              46.24005126953125,
+              42.67710876464844,
+              72.26542663574219,
+              66.86894226074219
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "2025_08_Raw_data_configuration for mathematical model.txt",
+      "bytes": 405,
+      "format": "json_text",
+      "r_list_count": 13,
+      "r_list": [
+        0.001,
+        0.00075,
+        0.0005,
+        0.00025,
+        0.0001,
+        7.5e-05,
+        5e-05,
+        2.5e-05,
+        1e-05,
+        7.5e-06,
+        5e-06,
+        2.5e-06,
+        1e-06
+      ],
+      "cases": [
+        {
+          "name": "25 °C",
+          "rho_g": 1.16825,
+          "eta_g": 1.83647e-05,
+          "SURF_TENSION": 0.0720859
+        },
+        {
+          "name": "130 °C",
+          "rho_g": 0.86342,
+          "eta_g": 2.30811e-05,
+          "SURF_TENSION": 0
+        }
+      ]
+    },
+    {
+      "file": "2025_11_Raw_data_Sensitivity analysis.xlsx",
+      "bytes": 32603,
+      "sheets": [
+        {
+          "sheet_name": "METADATA",
+          "max_row": 23,
+          "max_column": 5,
+          "nonempty_row_count": 18,
+          "header_row_1based": 1,
+          "headers": [
+            "column_1",
+            "Name",
+            "ORCID",
+            "email",
+            "column_5"
+          ],
+          "nonempty_data_rows_after_header": 17,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {},
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              "Name",
+              "ORCID",
+              "email",
+              null
+            ],
+            [
+              "Authors:",
+              "Ján Daxner",
+              "0009-0006-4759-5736",
+              "Jan.Daxner@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Dominika Babička Fialová",
+              "0000-0001-6916-5514",
+              "Dominika.Fialova@vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Bohuslav Kilkovský",
+              "0000-0003-4825-3771",
+              "kilkovsky@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Xuexiu Jia",
+              "0000-0002-8644-5136",
+              "jia@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              "Zdeněk Jegla",
+              "0000-0002-6067-4758",
+              "jegla@fme.vutbr.cz",
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Affiliation:",
+              "Institute of Process Engineering, Brno University of Technology, Technická 2896/2, 616 69 Brno, Czech Republic",
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "List1",
+          "max_row": 65,
+          "max_column": 30,
+          "nonempty_row_count": 43,
+          "header_row_1based": 4,
+          "headers": [
+            "column_1",
+            "radius",
+            "radius_2",
+            "ash 25",
+            "cement 25",
+            "cement 130",
+            "column_7",
+            "column_8",
+            "column_9",
+            "column_10",
+            "column_11",
+            "column_12",
+            "column_13",
+            "column_14",
+            "column_15",
+            "column_16",
+            "column_17",
+            "column_18",
+            "column_19",
+            "column_20",
+            "column_21",
+            "column_22",
+            "column_23",
+            "column_24",
+            "column_25",
+            "column_26",
+            "column_27",
+            "column_28",
+            "column_29",
+            "column_30"
+          ],
+          "nonempty_data_rows_after_header": 42,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 27,
+          "numeric_columns": {
+            "radius": {
+              "count": 13,
+              "min": 0.001,
+              "max": 1.0,
+              "mean": 0.2135384615384615
+            },
+            "radius_2": {
+              "count": 13,
+              "min": 1e-06,
+              "max": 0.001,
+              "mean": 0.00021353846153846157
+            },
+            "ash 25": {
+              "count": 26,
+              "min": 0.001,
+              "max": 137.434,
+              "mean": 19.70926923076923
+            },
+            "cement 25": {
+              "count": 26,
+              "min": 1e-06,
+              "max": 137.434,
+              "mean": 19.603222153846154
+            },
+            "cement 130": {
+              "count": 26,
+              "min": 2.545,
+              "max": 525.647,
+              "mean": 72.70507692307693
+            },
+            "column_7": {
+              "count": 13,
+              "min": 2.551,
+              "max": 525.647,
+              "mean": 112.97392307692309
+            },
+            "column_8": {
+              "count": 13,
+              "min": 2.245,
+              "max": 442.695,
+              "mean": 97.69746153846154
+            },
+            "column_14": {
+              "count": 4,
+              "min": 1.0,
+              "max": 2.551,
+              "mean": 2.0852500000000003
+            },
+            "column_15": {
+              "count": 4,
+              "min": 0.75,
+              "max": 3.284,
+              "mean": 2.5469999999999997
+            },
+            "column_16": {
+              "count": 4,
+              "min": 0.5,
+              "max": 4.68,
+              "mean": 3.49075
+            },
+            "column_17": {
+              "count": 4,
+              "min": 0.25,
+              "max": 8.509,
+              "mean": 6.2035
+            },
+            "column_18": {
+              "count": 4,
+              "min": 0.1,
+              "max": 18.519,
+              "mean": 13.4195
+            },
+            "column_19": {
+              "count": 4,
+              "min": 0.075,
+              "max": 23.589,
+              "mean": 17.08
+            },
+            "column_20": {
+              "count": 4,
+              "min": 0.05,
+              "max": 33.136,
+              "mean": 23.966250000000002
+            },
+            "column_21": {
+              "count": 4,
+              "min": 0.025,
+              "max": 59.073,
+              "mean": 42.6325
+            },
+            "column_22": {
+              "count": 4,
+              "min": 0.01,
+              "max": 126.254,
+              "mean": 90.7955
+            },
+            "column_23": {
+              "count": 4,
+              "min": 0.0075,
+              "max": 160.062,
+              "mean": 114.964875
+            },
+            "column_24": {
+              "count": 4,
+              "min": 0.005,
+              "max": 223.372,
+              "mean": 160.1355
+            },
+            "column_25": {
+              "count": 4,
+              "min": 0.0025,
+              "max": 279.985,
+              "mean": 201.719375
+            },
+            "column_26": {
+              "count": 4,
+              "min": 0.001,
+              "max": 525.647,
+              "mean": 373.4975
+            },
+            "column_30": {
+              "count": 1,
+              "min": 0.00075,
+              "max": 0.00075,
+              "mean": 0.00075
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "radius",
+              "radius",
+              "ash 25",
+              "cement 25",
+              "cement 130",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "mm",
+              "m",
+              "m/s",
+              "m/s",
+              "m/s",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              1,
+              0.001,
+              6.185,
+              6.193,
+              4.384,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              0.75,
+              0.00075,
+              7.039,
+              7.043,
+              4.673,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              0.5,
+              0.0005,
+              8.44,
+              8.443,
+              5.189,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "sheet_name": "List2",
+          "max_row": 56,
+          "max_column": 7,
+          "nonempty_row_count": 55,
+          "header_row_1based": 2,
+          "headers": [
+            "column_1",
+            "density",
+            "cap force",
+            "temperature",
+            "z0",
+            "Hamaker",
+            "speed"
+          ],
+          "nonempty_data_rows_after_header": 54,
+          "duplicate_full_row_count": 0,
+          "formula_cell_count": 0,
+          "numeric_columns": {
+            "density": {
+              "count": 54,
+              "min": 551.4,
+              "max": 711.2,
+              "mean": 631.3
+            },
+            "cap force": {
+              "count": 54,
+              "min": 0.0,
+              "max": 1.0,
+              "mean": 0.3333333333333333
+            },
+            "temperature": {
+              "count": 54,
+              "min": 25.0,
+              "max": 250.0,
+              "mean": 135.0
+            },
+            "z0": {
+              "count": 54,
+              "min": 0.165,
+              "max": 0.6,
+              "mean": 0.3883333333333333
+            },
+            "Hamaker": {
+              "count": 54,
+              "min": 0.4,
+              "max": 40.0,
+              "mean": 17.53333333333333
+            },
+            "speed": {
+              "count": 54,
+              "min": 3.226,
+              "max": 57.999,
+              "mean": 20.535944444444446
+            }
+          },
+          "date_columns": {},
+          "preview_rows": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              "density",
+              "cap force",
+              "temperature",
+              "z0",
+              "Hamaker",
+              "speed"
+            ],
+            [
+              null,
+              711.2,
+              1,
+              25,
+              0.165,
+              0.4,
+              15.615
+            ],
+            [
+              null,
+              711.2,
+              1,
+              25,
+              0.165,
+              12.2,
+              24.871
+            ],
+            [
+              null,
+              711.2,
+              1,
+              25,
+              0.165,
+              40,
+              33.647
+            ],
+            [
+              null,
+              711.2,
+              1,
+              25,
+              0.4,
+              0.4,
+              13.401
+            ],
+            [
+              null,
+              711.2,
+              1,
+              25,
+              0.4,
+              12.2,
+              18.519
+            ],
+            [
+              null,
+              711.2,
+              1,
+              25,
+              0.4,
+              40,
+              22.126
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scientific_boundary": "Metadata and structural profiling only; not yet a physical plausibility, sensor-calibration, fouling-model or industrial-refinery validation."
+}
