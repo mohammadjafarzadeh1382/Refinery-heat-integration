@@ -1,0 +1,16 @@
+record_id,exchanger_label,existing_area_m2,new_area_m2,additional_area_m2,capital_cost_USD,source_table
+T4-01,E1,216,338,122,27780,Table 4
+T4-02,E5,515,1256,741,182565,Table 4
+T4-03,E7,515,647,132,29860,Table 4
+T4-04,E8,407,458,51,13660,Table 4
+T4-05,E9,519,709,190,41460,Table 4
+T4-06,New 1,,1236,,261383,Table 4
+T4-07,E0c,502,3768,3266,539445,Table 4
+T4-08,E2,216,467,251,53660,Table 4
+T4-09,New 2,,204,,83065,Table 4
+T4-10,E5,515,1256,741,182565,Table 4
+T4-11,E7,515,647,132,29860,Table 4
+T4-12,E8,407,458,51,13660,Table 4
+T4-13,E9,519,709,190,41460,Table 4
+T4-14,E1+,,493,,139414,Table 4
+T4-15,E1++,,467,,134677,Table 4
