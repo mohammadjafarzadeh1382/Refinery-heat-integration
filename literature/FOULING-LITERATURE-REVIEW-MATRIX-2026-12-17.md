@@ -1,4 +1,4 @@
-# Refinery Preheat-Train Fouling — Literature Review Matrix
+| FOU-37 | **Audit alias of FOU-03 — same Soares et al. (2025) DOI 10.34178/jbth.v8i4.523.** Detailed audit of scaler order, target provenance, split design, sequence length and performance limitations is in the dedicated Brazil audit file. No separate publication or dataset family is added. Canonical family: DF-14. |
 
 **Prepared:** 2026-12-17  
 **Scope:** Industrial crude-oil heat-exchanger fouling, refinery preheat-train monitoring, data-driven detection, dynamic modeling, reconciliation and cleaning optimization.  
@@ -225,3 +225,17 @@ The 2011 DHP paper and 2013 CDU paper are linked to the same named TÜPRAŞ İzm
 ### Petrobras FoulingTR (FOU-39)
 
 The 2007, 2011 and 2024 sources share the Petrobras FoulingTR development/application lineage. The 2011 HEATMODEL paper gives one quantified one-exchanger case: 378 points over 604 days for parameter estimation and 77 points over 245 days for prediction (455 points total). The matching 360,000-bpd site and FoulingTR lineage strongly suggest overlap with the 2007 system deployment (25-HX train), but no asset-tag or exact row crosswalk is published. A different 2011 paper reports three anonymized Brazilian refinery train cases at 190k/105k/308k bpd, with 2,076/1,250/1,574-day series but no row counts/cadence. The 2024 review's >20 distillation units is a software deployment footprint, not 20 independently published raw datasets. See `PETROBRAS-FOULINGTR-MULTIREFINERY-DATA-LINEAGE-AUDIT-2005-2024-2026-12-17.md`.
+
+
+## 18. Canonical dataset family and duplicate-ID control
+
+The canonical site/process/time-series register is now `datasets/INDUSTRIAL-DATASET-CATALOG-AND-LINEAGE-2026-12-17.md`. Use the DF identifiers in that register for dataset/evidence-family counts; use FOU identifiers only to trace source publications and review notes.
+
+Duplicate-ID treatment in this matrix:
+- FOU-12 is an alias of FOU-02 (same Petroleum Science and Technology DOI).
+- FOU-35 is a detailed-audit alias of FOU-06 (same Malaysia 2007 DOI).
+- FOU-37 is a detailed-audit alias of FOU-03 (same Brazil 2025 DOI).
+- Additional report aliases FOU-14/FOU-17 are superseded by canonical FOU-04/FOU-06 and are not extra datasets.
+- FOU-38 and FOU-39 are grouped lineage summaries. For a final manuscript bibliography, split their component publications into individual references while retaining DF-15/DF-16 and DF-17/DF-18 at the evidence-family level.
+
+**Counting rule:** do not sum FOU rows to estimate datasets, plants, exchangers or independent observations. Count only the canonical DF families and preserve unresolved lineage qualifications. The number of DF records is a catalog count, not a count of Tier-A, independently acquired raw datasets.
