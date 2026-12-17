@@ -1,36 +1,48 @@
-# Nynas refinery distillation-section stream table (2011)
+# Nynas refinery distillation-area stream data (2011 thesis)
 
-## Primary source and study scope
+## Source
 
-Anna Gunnarsson and Carin Magnusson, *Pinch analysis of Nynas refinery — an energy efficiency study*, Master's thesis, Chalmers University of Technology, 2011.
+Anna Gunnarsson and Carin Magnusson (2011), *Pinch analysis of Nynas refinery – an energy efficiency study*, Master's thesis, Chalmers University of Technology, Göteborg, Sweden.
 
-- Official source PDF: https://publications.lib.chalmers.se/records/fulltext/142245.pdf
-- Source: Table 5, printed page 22 (PDF page 32 / zero-index page 31).
-- The study concerns Nynas AB in Gothenburg and focuses on the distillation area, not the complete refinery.
-- Table 5 reports 22 stream segments: 15 labelled Hot and 7 labelled Cold.
-- The thesis says average process data for May–August 2010 were used; the dominant 160/220 product mode was selected (reported as about 65% of operating time).
-- The data gathering section names PI ProcessBook, process energy/mass balances, simulations and site measurements. The thesis also explicitly states that assumed stream data were used where measurements were unavailable or the measured span was too wide. The table does not provide row-by-row measured/estimated flags.
+- Source PDF: https://publications.lib.chalmers.se/records/fulltext/142245.pdf
+- Source stream table: Table 5, printed page 22.
+- Site / process: Nynas AB, Gothenburg refinery, distillation section.
+- The thesis record does not state an explicit CC/open-data licence; retain attribution and verify reuse permission before external redistribution.
 
-## Archived files
+## Archived stream transcription
 
-- `streams/published-stream-table.csv`: transcription of all 22 published Table 5 rows. Decimal commas are converted to decimal points for machine readability; source stream IDs, content, Hot/Cold labels, temperatures, mass flows, specific heat values and signed duties are retained.
-- `streams/duty-reconciliation.csv`: derived source-table screening using `Q_calc = F × Cp × (T_target − T_start)`. It includes condensation exclusions, source-role discrepancies and screening flags. It is not a correction table.
-- `../normalized/core-streams-canonical-v1.csv`: the same 22 records are included in the repository's 190-row harmonized stream table. Heat-capacity flow is calculated as published mass flow × published specific heat and is labelled as derived.
+Table 5 is transcribed to `streams/published-stream-table.csv` with 22 segment rows:
+- 15 rows labelled Hot and 7 labelled Cold in the original table.
+- 16 hot and 6 cold process roles after the explicitly flagged provisional normalization of stream 9.
+- The original source label is never overwritten. Segment 9 (VD gas) is labelled Cold in Table 5, has 110°C → 45°C and signed Q = −83 kW, but Figure 14 depicts it as a red/hot line. It remains a source conflict pending clarification.
 
-## Source-specific interpretation and QA
+The duty reconciliation is stored in `streams/duty-reconciliation.csv`. The current canonical cross-dataset stream file `datasets/normalized/core-streams-canonical-v1.csv` has 223 data rows in total, including exactly 22 Nynas records (the previous 190-row note was incorrect).
 
-1. **Streams 5, 10 and 11 involve condensation.** The thesis describes Aspen HYSYS condensing-curve simulations and divides the streams into pre-condensation, condensation and post-condensation segments. Rows 5B, 10B and 11B are the condensation intervals; they are excluded from simple sensible-heat `mCpΔT` checks. The adjacent A/C segments are simulation-based representations, not direct historian CP measurements.
-2. **Stream 8 is multi-component condensing.** The thesis says its specific heating value was solved through an energy balance over the stream. Its CP therefore is not independent and this row is excluded from independent CP·ΔT validation.
-3. **Stream 9 has a source classification conflict.** Table 5 labels it Cold, while Figure 14 depicts stream 9 as red/hot. Its temperature falls from 110 °C to 45 °C and its published duty is negative. The canonical table provisionally classifies it as hot based on the process direction and Figure 14, while the original Table 5 label remains unchanged in the transcription. This needs source clarification.
-4. **Duty reconciliation is screening only.** Among rows not excluded for phase change or source-derived CP, nine show a >1% difference between the simple `mCpΔT` calculation and the published duty (1B, 2, 4, 9, 10A, 10C, 11A, 11C and 12). Three exceed 5% (10C, 11A and 11C). Since row-level measured/estimated provenance is absent and some streams are simulation-derived, these flags do not prove an independent measurement error.
-5. Original published numbers are not changed to force a balance. The raw transcription, derived CP and QA screen remain separate.
+## Source-data provenance
 
-## Research suitability and limitations
+The thesis describes average process data collected from 5 May until August 2010 and reports that the 160/220 operating mode was active for about 65% of operating time. Its later uncertainty discussion describes using an average value for one summer month and one operating mode. These descriptions are not fully reconciled in the source; the archive therefore treats the data as published averages for a selected operating condition, not a time series or an unequivocal four-month mean.
 
-Suitable as an additional real-refinery published stream case for parser checks, stream classification, composite-curve construction, pinch targeting and source-data QA. It is **not** a raw historian export, not a full-site refinery inventory and not a substitute for the unavailable Preem/CIT workbook, chronological Rijeka series or REF-X historian data.
+The data sources are mixed:
+- PI ProcessBook / process data for several plant stream segments.
+- Aspen HYSYS condensing-curve simulation for segments 5A/5B/5C, 10A/10B/10C and 11A/11B/11C.
+- Segment 8's specific heating value is derived from a process energy balance for a multicomponent condensing stream.
 
-Table 5 does not provide a complete row-level record of pressure, stream composition, exchanger instrument tags, uncertainty bounds or source measurement status. Do not infer missing properties or silently reclassify source rows.
+Segments 5B, 10B and 11B are phase-change intervals and are excluded from the simple sensible-duty m·Cp·ΔT screening. Segment 8 is excluded from independent CP-duty screening because its specific heating value is source-derived. These records remain in the source table and canonical store; exclusion applies only to the stated validation screen.
 
-## Licence and redistribution
+## Validation
 
-The thesis record does not state a specific open-data licence for Table 5. The thesis remains subject to its original copyright. Cite the source and verify reuse permission before redistributing this transcription outside the research repository or using it commercially.
+Run:
+`python datasets/Nynas-refinery-2011/validate_nynas_streams.py`
+
+The dedicated GitHub Actions workflow is `.github/workflows/validate-nynas-refinery.yml`. It validates source row structure, provenance flags, the canonical 22-row mapping and arithmetic screening. Outputs are uploaded as a workflow artifact:
+- `validation/validation-summary.json`
+- `validation/QA-REPORT.md`
+- `validation/stream-screen-recalculation.csv`
+
+The m·Cp·ΔT comparison is a consistency check, not independent measurement validation. Among 18 eligible rows, nine differ from the printed duty by more than 1%, and three by more than 5%. The affected rows and exclusions are explicitly listed in the report.
+
+## Scientific-use boundary
+
+This is a useful published distillation-section case for Pinch analysis, stream-classification tests, canonical-data integration and provenance-aware quality screening. It is not raw PI historian data, does not include timestamps or longitudinal variation, and is not suitable as a fouling/cleaning time series. Some rows are simulated and one specific-heat value is derived.
+
+See `SCIENTIFIC-SUITABILITY-REVIEW.md` for the detailed interpretation, period ambiguity, stream 9 conflict, provenance classes and limitations.
