@@ -279,7 +279,7 @@ def main():
     (OUT_DATA/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# Refinery decarbonization v11 — data workbook profile","",
            "- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200978.",
-           "- Separate related 2024 deposit: record 14059681, concept DOI 10.5281/zenodo.11200978 (not the same DOI version chain).",
+           "- Historical version: record 14059681 (v3), sharing concept DOI 10.5281/zenodo.11200978 with v11; compare as versions in the same Zenodo concept record.",
            "- Associated model-code record: 18142127, concept DOI 10.5281/zenodo.11200978.",
            f"- Files: {len(xlsx_files)} XLSX and {len(csv_files)} CSV; raw files unchanged.",
            "- The workbook sheets are exported with source row numbers. Candidate headers and units are profiled; verify semantic column definitions against the article before using them.",
