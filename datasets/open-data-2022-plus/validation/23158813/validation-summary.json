@@ -1,0 +1,3603 @@
+{
+  "archive_version_directory": "industryforge_2023_20261003-1738",
+  "manifest_keys": [
+    "anchor_coverage",
+    "artifacts",
+    "built_at",
+    "carriers",
+    "countries",
+    "data_origin",
+    "git_commit",
+    "grade",
+    "industryforge_version",
+    "licence_notes",
+    "out_of_scope",
+    "reconciliation",
+    "resolution_config",
+    "source_vintages",
+    "sources_read",
+    "sources_used",
+    "version",
+    "year"
+  ],
+  "manifest": {
+    "version": "2023_20261003-1738",
+    "built_at": "2026-10-03T17:40:39+00:00",
+    "industryforge_version": "0.5.0",
+    "git_commit": {
+      "sha": "92caf16956f2095e806e12cd091e62d3e30b1c32",
+      "dirty": false,
+      "untracked_files": 1
+    },
+    "year": 2023,
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "HR",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "FI",
+      "FR",
+      "DE",
+      "GR",
+      "HU",
+      "IE",
+      "IT",
+      "LV",
+      "LT",
+      "LU",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SK",
+      "SI",
+      "ES",
+      "SE",
+      "UK",
+      "NO",
+      "CH"
+    ],
+    "carriers": [
+      "electricity",
+      "methane",
+      "heat",
+      "hydrogen",
+      "coal",
+      "oil",
+      "biomass"
+    ],
+    "grade": "warn",
+    "resolution_config": {
+      "sha256": "88de79fb417081a82b3b69fc6897a1eeae1e0b3d1ff1cf9d6e559256da9af720",
+      "content": "# Method resolution for the industrial demand evaluation.\n#\n# Industrial sectors are owned by the plant-level bottom-up path (Tier B);\n# the un-sited industry branches (food, machinery, ...) are GVA-diffused\n# (Tier C).  There is no measured-regional (Tier A) cascade here — that layer\n# belongs to demandforge's diffuse sectors.\n#\n# `industry.levels` picks where the industrial production LEVEL comes from,\n# in cascade order (first available wins, always terminating on ct_activity):\n#   reported_production - committed national production statistics\n#                         (PRODCOM / USGS / national datasets)   <- best\n#   ets_verified        - production derived from EU ETS verified emissions\n#                         via the emission-intensity bridge (audited;\n#                         Climate TRACE keeps only coordinates/method/shares)\n#   ct_activity         - Climate TRACE Activity as-is (model estimate)\n\nindustry:\n  levels: [reported_production, ets_verified, ct_activity]\n"
+    },
+    "source_vintages": {
+      "climate_trace": "last fetch 2026-10-03T11:17:46+00:00",
+      "eurostat_nrg_bal_c": "last fetch 2026-09-29T13:18:08+00:00",
+      "eurostat_refinery_intake": "last fetch 2026-08-26T12:26:44+00:00",
+      "jrc_idees": "last fetch 2026-08-06T22:43:53+00:00; vintage JRC-IDEES-2023_v1",
+      "jrc_idees_industry_energy": "last fetch 2026-08-26T09:16:00+00:00; vintage JRC-IDEES-2023_v1",
+      "prodcom_air_separation": "last fetch 2026-08-26T12:26:09+00:00",
+      "prodcom_aromatics": "last fetch 2026-08-07T06:40:59+00:00",
+      "prodcom_lime": "last fetch 2026-10-03T11:26:35+00:00",
+      "prodcom_methanol": "last fetch 2026-08-07T06:35:58+00:00",
+      "prodcom_olefins": "last fetch 2026-08-07T06:40:44+00:00",
+      "uk_ets": "last fetch 2026-09-25T12:53:28+00:00; vintage UK_ETS_Compliance_Report_Emissions_&_Surrenders_2026.xlsx",
+      "eutl": "eutl_2024.zip",
+      "eutl_register_slim": "eutl_register_eutl_2024_2023_2699568c, eutl_register_eutl_2024_2023_7d6bb2c2, eutl_register_eutl_2024_2023_f91e5961, eutl_register_eutl_2024_2024"
+    },
+    "data_origin": {
+      "live": 0,
+      "staged": 666,
+      "fallback": 0,
+      "fallback_keys": []
+    },
+    "sources_read": [
+      {
+        "source": "climate_trace",
+        "key": "aluminum,cement,chemicals,glass,iron-and-steel,lime,oil-and-gas-refining,other-chemicals,petrochemical-steam-cracking,pulp-and-paper|AUT,BEL,BGR,CHE,CYP,CZE,DEU,DNK,ESP,EST,FIN,FRA,GBR,GRC,HRV,HUN,IRL,ITA,LTU,LUX,LVA,MLT,NLD,NOR,POL,PRT,ROU,SVK,SVN,SWE",
+        "origin": "staged",
+        "rows": 1084,
+        "stored_at": "2026-10-02T12:54:10+00:00",
+        "at": "2026-10-03T17:38:31+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_CON_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:21+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_CPC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:19+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_FBT_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:19+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_IS_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:18+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_MAC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:20+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_MQ_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:20+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_NFM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:18+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_NMM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:18+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_NSP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:22+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_PPP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:19+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_TE_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:20+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_TL_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:21+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_IND_WP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:21+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_OTH_AF_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:23+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_OTH_CP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:22+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_OTH_HH_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:22+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "C0000X0350-0370_FC_TRA_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:23+00:00",
+        "at": "2026-10-03T17:40:22+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_CON_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:00+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_CPC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:56+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_FBT_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:57+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_IS_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:56+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_MAC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:57+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_MQ_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:59+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_NFM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:56+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_NMM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:56+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_NSP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:00+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_PPP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:57+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_TE_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:59+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_TL_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:00+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_IND_WP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:28:59+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_OTH_AF_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:01+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_OTH_CP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:01+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_OTH_HH_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:01+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "E7000_FC_TRA_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:02+00:00",
+        "at": "2026-10-03T17:40:16+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_CON_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:15+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_CPC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:13+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_FBT_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:14+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_IS_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:12+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_MAC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:14+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_MQ_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:15+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_NE_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:31+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_NFM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:13+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_NMM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:13+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_NSP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:16+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_PPP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:14+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_TE_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:14+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_TL_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:15+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_IND_WP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:15+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_OTH_AF_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:17+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_OTH_CP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:17+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_OTH_HH_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:16+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "G3000_FC_TRA_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:17+00:00",
+        "at": "2026-10-03T17:40:19+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_CON_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:27+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_CPC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:24+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_FBT_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:25+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_IS_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:23+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_MAC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:25+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_MQ_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:26+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_NE_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:33+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_NFM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:24+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_NMM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:24+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_NSP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:27+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_PPP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:24+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_TE_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:26+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_TL_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:27+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_IND_WP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:26+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_OTH_AF_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:28+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_OTH_CP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:28+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_OTH_HH_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:28+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "O4000XBIO_FC_TRA_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:29+00:00",
+        "at": "2026-10-03T17:40:24+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_CON_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:38+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_CPC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:35+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_FBT_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:36+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_IS_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:34+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_MAC_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:36+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_MQ_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:37+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_NFM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:34+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_NMM_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:35+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_NSP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:38+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_PPP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:36+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_TE_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:37+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_TL_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:38+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_IND_WP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:37+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_OTH_AF_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:39+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_OTH_CP_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:39+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_OTH_HH_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:39+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_nrg_bal_c",
+        "key": "R5110-5150_W6000RI_FC_TRA_E_2023_GWH",
+        "origin": "staged",
+        "rows": 38,
+        "stored_at": "2026-09-15T08:29:40+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "eurostat_refinery_intake",
+        "key": "y2023",
+        "origin": "staged",
+        "rows": 26,
+        "stored_at": "2026-07-13T10:53:28+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "AT_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:56:33+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "BE_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:56:42+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "BG_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:56:49+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "CY_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:57:04+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "CZ_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T14:00:30+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "DE_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:01+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "DK_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:57:33+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "EE_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:57:40+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "EL_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:06+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "ES_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:59:59+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "FI_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:57:46+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "FR_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-13T10:53:44+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "HR_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:56:56+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "HU_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:12+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "IE_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:18+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "IT_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:25+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "LT_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:39+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "LU_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:44+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "LV_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:32+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "MT_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:49+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "NL_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:58:58+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "PL_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:59:04+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "PT_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:59:13+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "RO_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:59:28+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "SE_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T14:00:16+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "SI_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:59:47+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "jrc_idees",
+        "key": "SK_2023_2023",
+        "origin": "staged",
+        "rows": 30,
+        "stored_at": "2026-07-20T13:59:41+00:00",
+        "at": "2026-10-03T17:40:26+00:00"
+      },
+      {
+        "source": "prodcom_air_separation",
+        "key": "y2019",
+        "origin": "staged",
+        "rows": 21,
+        "stored_at": "2026-08-03T12:52:38+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_air_separation",
+        "key": "y2020",
+        "origin": "staged",
+        "rows": 19,
+        "stored_at": "2026-08-03T12:52:37+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_air_separation",
+        "key": "y2021",
+        "origin": "staged",
+        "rows": 20,
+        "stored_at": "2026-08-03T12:52:37+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_air_separation",
+        "key": "y2022",
+        "origin": "staged",
+        "rows": 20,
+        "stored_at": "2026-08-03T12:52:37+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_air_separation",
+        "key": "y2023",
+        "origin": "staged",
+        "rows": 20,
+        "stored_at": "2026-07-13T10:53:32+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_aromatics",
+        "key": "y2019",
+        "origin": "staged",
+        "rows": 11,
+        "stored_at": "2026-08-03T12:52:36+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_aromatics",
+        "key": "y2020",
+        "origin": "staged",
+        "rows": 10,
+        "stored_at": "2026-08-03T12:52:35+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_aromatics",
+        "key": "y2021",
+        "origin": "staged",
+        "rows": 12,
+        "stored_at": "2026-08-03T12:52:35+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_aromatics",
+        "key": "y2022",
+        "origin": "staged",
+        "rows": 13,
+        "stored_at": "2026-08-03T12:52:34+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_aromatics",
+        "key": "y2023",
+        "origin": "staged",
+        "rows": 9,
+        "stored_at": "2026-07-13T10:53:31+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_methanol",
+        "key": "y2019",
+        "origin": "staged",
+        "rows": 5,
+        "stored_at": "2026-07-20T12:59:55+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_methanol",
+        "key": "y2020",
+        "origin": "staged",
+        "rows": 4,
+        "stored_at": "2026-08-03T12:52:33+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_methanol",
+        "key": "y2021",
+        "origin": "staged",
+        "rows": 6,
+        "stored_at": "2026-08-03T12:52:33+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_methanol",
+        "key": "y2022",
+        "origin": "staged",
+        "rows": 5,
+        "stored_at": "2026-08-03T12:52:33+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_methanol",
+        "key": "y2023",
+        "origin": "staged",
+        "rows": 5,
+        "stored_at": "2026-07-13T10:53:30+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_olefins",
+        "key": "y2019",
+        "origin": "staged",
+        "rows": 12,
+        "stored_at": "2026-07-20T12:59:55+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_olefins",
+        "key": "y2020",
+        "origin": "staged",
+        "rows": 13,
+        "stored_at": "2026-08-03T12:52:33+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_olefins",
+        "key": "y2021",
+        "origin": "staged",
+        "rows": 14,
+        "stored_at": "2026-08-03T12:52:32+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_olefins",
+        "key": "y2022",
+        "origin": "staged",
+        "rows": 13,
+        "stored_at": "2026-08-03T12:52:32+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "prodcom_olefins",
+        "key": "y2023",
+        "origin": "staged",
+        "rows": 10,
+        "stored_at": "2026-07-13T10:53:30+00:00",
+        "at": "2026-10-03T17:40:35+00:00"
+      },
+      {
+        "source": "uk_ets",
+        "key": "UK_ETS_Compliance_Report_Emissions_&_Surrenders_2026",
+        "origin": "staged",
+        "rows": 779,
+        "stored_at": "2026-09-25T12:53:28+00:00",
+        "at": "2026-10-03T17:38:32+00:00"
+      }
+    ],
+    "sources_used": {
+      "electricity": {
+        "plants (CT placement + ETS-verified levels)": 368.6,
+        "other": 236.1,
+        "eurostat_level_x_shape": 427.1
+      },
+      "methane": {
+        "plants (CT placement + ETS-verified levels)": 590.0,
+        "other": 182.1,
+        "eurostat_level_x_shape": 224.6
+      },
+      "heat": {
+        "plants (CT placement + ETS-verified levels)": 769.3
+      },
+      "hydrogen": {
+        "plants (CT placement + ETS-verified levels)": 207.2
+      },
+      "coal": {
+        "plants (CT placement + ETS-verified levels)": 412.1,
+        "other": 20.5,
+        "eurostat_level_x_shape": 12.4
+      },
+      "oil": {
+        "plants (CT placement + ETS-verified levels)": 929.3,
+        "other": 30.3,
+        "eurostat_level_x_shape": 128.1
+      },
+      "biomass": {
+        "plants (CT placement + ETS-verified levels)": 180.2,
+        "other": 10.8,
+        "eurostat_level_x_shape": 88.4
+      }
+    },
+    "artifacts": {
+      "carriers/electricity_nuts2.parquet": {
+        "rows": 3668,
+        "sha256": "832f1033fe5b17b2ed7639c50e382c0d547fb640a95ee7240780ccd8b0d72dc6"
+      },
+      "carriers/electricity_facility.parquet": {
+        "rows": 7000,
+        "sha256": "a06d68c2f65da54820ebe683ca5aeb194dfbafb1ca6af80d4f600a6840ae8337"
+      },
+      "carriers/methane_nuts2.parquet": {
+        "rows": 3517,
+        "sha256": "56a509742b5fa1de7e6cf8f746a7014bb596129514070486b6fbf15766552cae"
+      },
+      "carriers/methane_facility.parquet": {
+        "rows": 7014,
+        "sha256": "2e785dd9b2f9bb37a7a52876d665e5f063e27a607fa3e944757c43a610ae8b3f"
+      },
+      "carriers/heat_nuts2.parquet": {
+        "rows": 281,
+        "sha256": "af9e257e55cdb3bca674d9220b3c254991248b62c9326d3bad0d70cd36b1ed5b"
+      },
+      "carriers/heat_facility.parquet": {
+        "rows": 547,
+        "sha256": "6e3be0c0ff10a475a2195f3086caf2e9dab08ab934cfad3e58d2b53e261960e1"
+      },
+      "carriers/hydrogen_nuts2.parquet": {
+        "rows": 147,
+        "sha256": "e134703bb8c03981c3d183f96b6223c60b7e13dd3180171fe9e7f11eff48654d"
+      },
+      "carriers/hydrogen_facility.parquet": {
+        "rows": 186,
+        "sha256": "5d5ed1aed2e1bd064c7503c02ff1be93ba5361407e48523a0670f61615e6e066"
+      },
+      "carriers/coal_nuts2.parquet": {
+        "rows": 1773,
+        "sha256": "d1810da90bedd02f68ea45ba0f565e67c0bbd77caf37043635d588d914d4de84"
+      },
+      "carriers/coal_facility.parquet": {
+        "rows": 4613,
+        "sha256": "7f09615a5188f2773c33d1b41fa4e88d7f5bf967d1c83253b480ce9d45335bdc"
+      },
+      "carriers/oil_nuts2.parquet": {
+        "rows": 3531,
+        "sha256": "8a48757dc6be188d36cd2c9b0ca3908f110cd01ed2b0d0e512ea922a18e7543c"
+      },
+      "carriers/oil_facility.parquet": {
+        "rows": 7033,
+        "sha256": "63f101b154a79813cbd785aa0a68c8bc3f17805be27b782dfa00a298486d05af"
+      },
+      "carriers/biomass_nuts2.parquet": {
+        "rows": 2827,
+        "sha256": "99b14a57847395cbb065d1492ac7e549fb24eba76afcfa8f92101203210de81d"
+      },
+      "carriers/biomass_facility.parquet": {
+        "rows": 4996,
+        "sha256": "3b2c13939ad8a87cacbb472f0f0ca3dcdd15d9086b42d5aceb859d244b2d56ab"
+      },
+      "carriers/waste_nuts2.parquet": {
+        "rows": 186,
+        "sha256": "c0af8df6eaaecca06057e1cb8087e6746183e384660dc2bd419ffb4bce6c99ec"
+      },
+      "carriers/waste_facility.parquet": {
+        "rows": 843,
+        "sha256": "33fb6edb20009c4c7799e64e83b2f143e1c13737b351a77c59e55de95c498b91"
+      },
+      "carriers/recovered_gas_nuts2.parquet": {
+        "rows": 67,
+        "sha256": "a439af54b68a85121e221356b79719fb542914513581c47bf26b854afe3137f3"
+      },
+      "carriers/recovered_gas_facility.parquet": {
+        "rows": 169,
+        "sha256": "d5f630750a2a33f20dd6c5520a7978377e603582d3ecb28e0d70ee744367e43e"
+      },
+      "industry/facilities.parquet": {
+        "rows": 4488,
+        "sha256": "beef3e6ef6de3dde304809510b4944ecae7ae773bddcb4401cce408d4b6b1645"
+      },
+      "industry/sectors_national.parquet": {
+        "rows": 432,
+        "sha256": "89b05a8c8a298363f23361c0a4c6af5aed017677bdd092a5f244f889b47f0f86"
+      },
+      "industry/sectors_national_by_route.parquet": {
+        "rows": 625,
+        "sha256": "f69b88873bc909d9b65f3160beb22cd6d91df01a9b773c229f48a96bc3f5fcca"
+      },
+      "industry/out_of_scope.parquet": {
+        "rows": 129,
+        "sha256": "17aafeae3589a36dbb4a274cfd06d6a0be34ec50915ef31204f23ef3d8f7173b"
+      },
+      "industry/sectors_nuts2.parquet": {
+        "rows": 5814,
+        "sha256": "c7e794d38768d1509692ee3a6e3292cace958e2d2e4573c1f574f25fb9a05b9d"
+      }
+    },
+    "reconciliation": {
+      "electricity": [
+        {
+          "country": "AT",
+          "carrier": "electricity",
+          "bottom_up_mwh": 24517383.28,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 23540212.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BE",
+          "carrier": "electricity",
+          "bottom_up_mwh": 37239718.839999996,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 33564100.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BG",
+          "carrier": "electricity",
+          "bottom_up_mwh": 9802624.999999998,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 9111425.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -2.0442961987076192e-14
+        },
+        {
+          "country": "CH",
+          "carrier": "electricity",
+          "bottom_up_mwh": 13354071.9738112,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 13036942.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CY",
+          "carrier": "electricity",
+          "bottom_up_mwh": 630350.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 630350.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CZ",
+          "carrier": "electricity",
+          "bottom_up_mwh": 23697188.24,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 22784699.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.6349964941217412e-14
+        },
+        {
+          "country": "DE",
+          "carrier": "electricity",
+          "bottom_up_mwh": 200130598.08000004,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 190458000.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 3.129542722037962e-14
+        },
+        {
+          "country": "DK",
+          "carrier": "electricity",
+          "bottom_up_mwh": 9347776.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 8429719.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "EE",
+          "carrier": "electricity",
+          "bottom_up_mwh": 1783319.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1783319.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "ES",
+          "carrier": "electricity",
+          "bottom_up_mwh": 74665123.91999999,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 67162200.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "FI",
+          "carrier": "electricity",
+          "bottom_up_mwh": 34302337.76,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 33125000.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.1246159391583136e-14
+        },
+        {
+          "country": "FR",
+          "carrier": "electricity",
+          "bottom_up_mwh": 107335494.96000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 101767221.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "GR",
+          "carrier": "electricity",
+          "bottom_up_mwh": 14191242.68,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 11407772.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HR",
+          "carrier": "electricity",
+          "bottom_up_mwh": 3828363.92,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3626900.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HU",
+          "carrier": "electricity",
+          "bottom_up_mwh": 18388051.32,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 17559000.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IE",
+          "carrier": "electricity",
+          "bottom_up_mwh": 7144271.88,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6803436.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IT",
+          "carrier": "electricity",
+          "bottom_up_mwh": 114524042.08000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 106732849.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LT",
+          "carrier": "electricity",
+          "bottom_up_mwh": 4493112.8,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3380000.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.3776961162950865e-14
+        },
+        {
+          "country": "LU",
+          "carrier": "electricity",
+          "bottom_up_mwh": 2986091.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2986091.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LV",
+          "carrier": "electricity",
+          "bottom_up_mwh": 1750813.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1750813.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "MT",
+          "carrier": "electricity",
+          "bottom_up_mwh": 482040.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 482040.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NL",
+          "carrier": "electricity",
+          "bottom_up_mwh": 38640517.52,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 32128859.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NO",
+          "carrier": "electricity",
+          "bottom_up_mwh": 46616256.160000004,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 45646615.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.6322306915690962e-14
+        },
+        {
+          "country": "PL",
+          "carrier": "electricity",
+          "bottom_up_mwh": 55098145.56000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 52055082.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.4312878417757228e-14
+        },
+        {
+          "country": "PT",
+          "carrier": "electricity",
+          "bottom_up_mwh": 17823876.240000002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 16660806.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.1179802161017642e-14
+        },
+        {
+          "country": "RO",
+          "carrier": "electricity",
+          "bottom_up_mwh": 17939548.36,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 16715812.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SE",
+          "carrier": "electricity",
+          "bottom_up_mwh": 46744956.6,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 44625000.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.669597892868085e-14
+        },
+        {
+          "country": "SI",
+          "carrier": "electricity",
+          "bottom_up_mwh": 4700084.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 4700084.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SK",
+          "carrier": "electricity",
+          "bottom_up_mwh": 9482232.48,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 8853000.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "UK",
+          "carrier": "electricity",
+          "bottom_up_mwh": 90210019.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 84565747.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        }
+      ],
+      "methane": [
+        {
+          "country": "AT",
+          "carrier": "methane",
+          "bottom_up_mwh": 30402089.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 26843511.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BE",
+          "carrier": "methane",
+          "bottom_up_mwh": 49642365.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 41909501.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BG",
+          "carrier": "methane",
+          "bottom_up_mwh": 9509136.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 8129908.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.1455511853461054e-14
+        },
+        {
+          "country": "CH",
+          "carrier": "methane",
+          "bottom_up_mwh": 7104168.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6993056.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CZ",
+          "carrier": "methane",
+          "bottom_up_mwh": 21267100.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 20655228.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "DE",
+          "carrier": "methane",
+          "bottom_up_mwh": 218790189.00000003,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 197889406.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.5060089870447794e-14
+        },
+        {
+          "country": "DK",
+          "carrier": "methane",
+          "bottom_up_mwh": 6720768.000000002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6720768.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 2.7714766366447363e-14
+        },
+        {
+          "country": "EE",
+          "carrier": "methane",
+          "bottom_up_mwh": 546421.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 546421.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "ES",
+          "carrier": "methane",
+          "bottom_up_mwh": 93884750.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 88609250.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "FI",
+          "carrier": "methane",
+          "bottom_up_mwh": 6311574.999999998,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 5827823.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -3.1961251212175745e-14
+        },
+        {
+          "country": "FR",
+          "carrier": "methane",
+          "bottom_up_mwh": 106366921.99999999,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 97055090.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "GR",
+          "carrier": "methane",
+          "bottom_up_mwh": 7856642.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6488094.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HR",
+          "carrier": "methane",
+          "bottom_up_mwh": 5243724.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3952835.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.1780438275509584e-14
+        },
+        {
+          "country": "HU",
+          "carrier": "methane",
+          "bottom_up_mwh": 18859250.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 13543250.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.3753309945773408e-14
+        },
+        {
+          "country": "IE",
+          "carrier": "methane",
+          "bottom_up_mwh": 9971534.000000002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 9971534.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.8679624912585736e-14
+        },
+        {
+          "country": "IT",
+          "carrier": "methane",
+          "bottom_up_mwh": 117880950.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 112559718.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LT",
+          "carrier": "methane",
+          "bottom_up_mwh": 8400087.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2902280.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LU",
+          "carrier": "methane",
+          "bottom_up_mwh": 2016730.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2016730.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LV",
+          "carrier": "methane",
+          "bottom_up_mwh": 943578.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 943578.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NL",
+          "carrier": "methane",
+          "bottom_up_mwh": 67564749.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 48959529.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NO",
+          "carrier": "methane",
+          "bottom_up_mwh": 6572886.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2872706.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PL",
+          "carrier": "methane",
+          "bottom_up_mwh": 58405155.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 42599288.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PT",
+          "carrier": "methane",
+          "bottom_up_mwh": 13794142.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 13153527.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "RO",
+          "carrier": "methane",
+          "bottom_up_mwh": 17139337.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 16871226.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SE",
+          "carrier": "methane",
+          "bottom_up_mwh": 4328894.999999999,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2303682.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 2.0213783295947063e-14
+        },
+        {
+          "country": "SI",
+          "carrier": "methane",
+          "bottom_up_mwh": 4483889.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 4432826.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SK",
+          "carrier": "methane",
+          "bottom_up_mwh": 11935000.000000002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 8448250.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 2.2047703953256083e-14
+        },
+        {
+          "country": "UK",
+          "carrier": "methane",
+          "bottom_up_mwh": 90814575.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 82893075.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        }
+      ],
+      "heat": [
+        {
+          "country": "AT",
+          "carrier": "heat",
+          "bottom_up_mwh": 42411933.620588236,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "BE",
+          "carrier": "heat",
+          "bottom_up_mwh": 43558388.97141543,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "BG",
+          "carrier": "heat",
+          "bottom_up_mwh": 4488768.250000002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "CH",
+          "carrier": "heat",
+          "bottom_up_mwh": 1682320.306556002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "CZ",
+          "carrier": "heat",
+          "bottom_up_mwh": 23440439.358700003,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "DE",
+          "carrier": "heat",
+          "bottom_up_mwh": 182770680.56376392,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "DK",
+          "carrier": "heat",
+          "bottom_up_mwh": 4590284.999999999,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "ES",
+          "carrier": "heat",
+          "bottom_up_mwh": 59368826.216412306,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "FI",
+          "carrier": "heat",
+          "bottom_up_mwh": 18050950.09545011,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "FR",
+          "carrier": "heat",
+          "bottom_up_mwh": 70809542.0692923,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "GR",
+          "carrier": "heat",
+          "bottom_up_mwh": 14088753.6240759,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "HR",
+          "carrier": "heat",
+          "bottom_up_mwh": 1149338.0705882353,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "HU",
+          "carrier": "heat",
+          "bottom_up_mwh": 9908987.717647059,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "IE",
+          "carrier": "heat",
+          "bottom_up_mwh": 1704179.4,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "IT",
+          "carrier": "heat",
+          "bottom_up_mwh": 56788248.06021254,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "LT",
+          "carrier": "heat",
+          "bottom_up_mwh": 6126963.176470588,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "LU",
+          "carrier": "heat",
+          "bottom_up_mwh": 0.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "LV",
+          "carrier": "heat",
+          "bottom_up_mwh": 0.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "NL",
+          "carrier": "heat",
+          "bottom_up_mwh": 71483170.79999998,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "NO",
+          "carrier": "heat",
+          "bottom_up_mwh": 6892306.650267379,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "PL",
+          "carrier": "heat",
+          "bottom_up_mwh": 34900063.4782977,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "PT",
+          "carrier": "heat",
+          "bottom_up_mwh": 7660351.2,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "RO",
+          "carrier": "heat",
+          "bottom_up_mwh": 7981730.908047449,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "SE",
+          "carrier": "heat",
+          "bottom_up_mwh": 21038164.321612723,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "SI",
+          "carrier": "heat",
+          "bottom_up_mwh": 431649.02255954227,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "SK",
+          "carrier": "heat",
+          "bottom_up_mwh": 26463278.988235295,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "UK",
+          "carrier": "heat",
+          "bottom_up_mwh": 51518436.34948472,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        }
+      ],
+      "hydrogen": [
+        {
+          "country": "AT",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 4771554.989917941,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "BE",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 11601989.607241109,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "BG",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 3181774.0407749997,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "CH",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 720453.3507036756,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "CZ",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 2833090.032856314,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "DE",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 33784500.22386353,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "DK",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 1784932.3222499997,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "ES",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 17822772.88368176,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "FI",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 2316620.18148,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "FR",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 16510731.65778882,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "GR",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 5955795.519707646,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "HR",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 1608875.672812941,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "HU",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 4195319.953498235,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "IE",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 662670.15969,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "IT",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 17686737.42947027,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "LT",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 6975681.303282352,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "NL",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 27535227.735179998,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "NO",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 5325622.013235882,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "PL",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 17372904.56913,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "PT",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 2302295.2141199997,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "RO",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 2932439.9756947057,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "SE",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 4130912.8407359994,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "SK",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 4048959.1341811763,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        },
+        {
+          "country": "UK",
+          "carrier": "hydrogen",
+          "bottom_up_mwh": 11111184.7132845,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": NaN,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": NaN
+        }
+      ],
+      "coal": [
+        {
+          "country": "AT",
+          "carrier": "coal",
+          "bottom_up_mwh": 33112202.426880002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2565612.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 3.630021120167346e-14
+        },
+        {
+          "country": "BE",
+          "carrier": "coal",
+          "bottom_up_mwh": 21335739.370224077,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2928105.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BG",
+          "carrier": "coal",
+          "bottom_up_mwh": 2517775.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2517775.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CH",
+          "carrier": "coal",
+          "bottom_up_mwh": 837389.0000000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 837389.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.3902179492080122e-14
+        },
+        {
+          "country": "CY",
+          "carrier": "coal",
+          "bottom_up_mwh": 318577.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 318577.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CZ",
+          "carrier": "coal",
+          "bottom_up_mwh": 22706279.548516925,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 7645384.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.2181501604307625e-14
+        },
+        {
+          "country": "DE",
+          "carrier": "coal",
+          "bottom_up_mwh": 142629078.68168673,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 27140534.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "DK",
+          "carrier": "coal",
+          "bottom_up_mwh": 1355685.24,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 976187.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.1925514458493589e-14
+        },
+        {
+          "country": "EE",
+          "carrier": "coal",
+          "bottom_up_mwh": 29097.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 29097.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "ES",
+          "carrier": "coal",
+          "bottom_up_mwh": 16993920.812232263,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3468113.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.3426935261559795e-14
+        },
+        {
+          "country": "FI",
+          "carrier": "coal",
+          "bottom_up_mwh": 11100707.931331312,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 685426.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "FR",
+          "carrier": "coal",
+          "bottom_up_mwh": 32774584.027077295,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6170200.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.509387985179538e-14
+        },
+        {
+          "country": "GR",
+          "carrier": "coal",
+          "bottom_up_mwh": 556313.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 556313.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HR",
+          "carrier": "coal",
+          "bottom_up_mwh": 769727.0000000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 769727.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.5124235193378277e-14
+        },
+        {
+          "country": "HU",
+          "carrier": "coal",
+          "bottom_up_mwh": 2680364.5370459952,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 572765.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IE",
+          "carrier": "coal",
+          "bottom_up_mwh": 526318.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 526318.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IT",
+          "carrier": "coal",
+          "bottom_up_mwh": 14154064.466165751,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3453796.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LT",
+          "carrier": "coal",
+          "bottom_up_mwh": 832541.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 832541.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LU",
+          "carrier": "coal",
+          "bottom_up_mwh": 262105.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 262105.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LV",
+          "carrier": "coal",
+          "bottom_up_mwh": 98719.00000000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 98719.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.474074416107016e-14
+        },
+        {
+          "country": "NL",
+          "carrier": "coal",
+          "bottom_up_mwh": 21782036.999999996,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1102037.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NO",
+          "carrier": "coal",
+          "bottom_up_mwh": 5246450.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 5246450.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PL",
+          "carrier": "coal",
+          "bottom_up_mwh": 36565307.20816043,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 22840036.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PT",
+          "carrier": "coal",
+          "bottom_up_mwh": 57754.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 57754.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "RO",
+          "carrier": "coal",
+          "bottom_up_mwh": 6701589.0426729685,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3144723.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SE",
+          "carrier": "coal",
+          "bottom_up_mwh": 16326544.002319535,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3528394.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SI",
+          "carrier": "coal",
+          "bottom_up_mwh": 223854.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 223854.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SK",
+          "carrier": "coal",
+          "bottom_up_mwh": 21136141.808686145,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1800798.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "UK",
+          "carrier": "coal",
+          "bottom_up_mwh": 31333764.790720988,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 11240631.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.657064580476805e-14
+        }
+      ],
+      "oil": [
+        {
+          "country": "AT",
+          "carrier": "oil",
+          "bottom_up_mwh": 20531237.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 4714084.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BE",
+          "carrier": "oil",
+          "bottom_up_mwh": 81697575.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 17760933.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BG",
+          "carrier": "oil",
+          "bottom_up_mwh": 6818791.999999999,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 4327216.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CH",
+          "carrier": "oil",
+          "bottom_up_mwh": 2260959.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1872067.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CY",
+          "carrier": "oil",
+          "bottom_up_mwh": 1453469.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 978327.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CZ",
+          "carrier": "oil",
+          "bottom_up_mwh": 24144129.000000004,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2428624.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.9173873242944946e-14
+        },
+        {
+          "country": "DE",
+          "carrier": "oil",
+          "bottom_up_mwh": 210177121.00000003,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 43986782.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.6938226117390965e-14
+        },
+        {
+          "country": "DK",
+          "carrier": "oil",
+          "bottom_up_mwh": 6949668.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 5224372.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "EE",
+          "carrier": "oil",
+          "bottom_up_mwh": 1337170.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 581003.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "ES",
+          "carrier": "oil",
+          "bottom_up_mwh": 73257164.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 23845378.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "FI",
+          "carrier": "oil",
+          "bottom_up_mwh": 21685579.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 10546639.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -3.5322061354919934e-14
+        },
+        {
+          "country": "FR",
+          "carrier": "oil",
+          "bottom_up_mwh": 141209339.99999997,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 32579695.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "GR",
+          "carrier": "oil",
+          "bottom_up_mwh": 13307066.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 8604276.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HR",
+          "carrier": "oil",
+          "bottom_up_mwh": 5371518.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3617451.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HU",
+          "carrier": "oil",
+          "bottom_up_mwh": 25146087.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6629608.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IE",
+          "carrier": "oil",
+          "bottom_up_mwh": 6783158.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 4429451.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IT",
+          "carrier": "oil",
+          "bottom_up_mwh": 77998125.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 24610591.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LT",
+          "carrier": "oil",
+          "bottom_up_mwh": 2676424.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 594761.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LU",
+          "carrier": "oil",
+          "bottom_up_mwh": 466495.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 236486.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LV",
+          "carrier": "oil",
+          "bottom_up_mwh": 1819457.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 806383.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "MT",
+          "carrier": "oil",
+          "bottom_up_mwh": 368541.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 151836.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NL",
+          "carrier": "oil",
+          "bottom_up_mwh": 138940054.99999997,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 34801563.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NO",
+          "carrier": "oil",
+          "bottom_up_mwh": 32629333.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 9454160.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.970185769260259e-14
+        },
+        {
+          "country": "PL",
+          "carrier": "oil",
+          "bottom_up_mwh": 39329836.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 9682480.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PT",
+          "carrier": "oil",
+          "bottom_up_mwh": 11120765.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 6296993.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.4789957279855298e-14
+        },
+        {
+          "country": "RO",
+          "carrier": "oil",
+          "bottom_up_mwh": 19836999.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 13074164.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SE",
+          "carrier": "oil",
+          "bottom_up_mwh": 30101823.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 10892945.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SI",
+          "carrier": "oil",
+          "bottom_up_mwh": 2182467.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1219400.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SK",
+          "carrier": "oil",
+          "bottom_up_mwh": 11770335.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3759595.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "UK",
+          "carrier": "oil",
+          "bottom_up_mwh": 76250909.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 8132909.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        }
+      ],
+      "biomass": [
+        {
+          "country": "AT",
+          "carrier": "biomass",
+          "bottom_up_mwh": 13985794.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 13985794.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BE",
+          "carrier": "biomass",
+          "bottom_up_mwh": 7507473.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 7507473.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "BG",
+          "carrier": "biomass",
+          "bottom_up_mwh": 2712159.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2712159.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CH",
+          "carrier": "biomass",
+          "bottom_up_mwh": 4618565.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 4618565.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CY",
+          "carrier": "biomass",
+          "bottom_up_mwh": 110852.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 110852.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "CZ",
+          "carrier": "biomass",
+          "bottom_up_mwh": 5341250.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 5341250.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "DE",
+          "carrier": "biomass",
+          "bottom_up_mwh": 25321668.000000004,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 25321668.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.4711867711328944e-14
+        },
+        {
+          "country": "DK",
+          "carrier": "biomass",
+          "bottom_up_mwh": 1332356.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1332356.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "EE",
+          "carrier": "biomass",
+          "bottom_up_mwh": 524215.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 524215.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "ES",
+          "carrier": "biomass",
+          "bottom_up_mwh": 27410835.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 27410835.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "FI",
+          "carrier": "biomass",
+          "bottom_up_mwh": 40095556.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 40095556.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "FR",
+          "carrier": "biomass",
+          "bottom_up_mwh": 20095561.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 20095561.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "GR",
+          "carrier": "biomass",
+          "bottom_up_mwh": 1348056.9999999995,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1348057.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -3.454314523107994e-14
+        },
+        {
+          "country": "HR",
+          "carrier": "biomass",
+          "bottom_up_mwh": 313668.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 313668.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "HU",
+          "carrier": "biomass",
+          "bottom_up_mwh": 2962501.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 2962501.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "IE",
+          "carrier": "biomass",
+          "bottom_up_mwh": 1239838.0000000002,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1239838.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.8779118211723597e-14
+        },
+        {
+          "country": "IT",
+          "carrier": "biomass",
+          "bottom_up_mwh": 5904383.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 5904383.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LT",
+          "carrier": "biomass",
+          "bottom_up_mwh": 1461945.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1461945.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LU",
+          "carrier": "biomass",
+          "bottom_up_mwh": 63405.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 63405.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "LV",
+          "carrier": "biomass",
+          "bottom_up_mwh": 5349866.000000001,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 5349866.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 1.7408334612782423e-14
+        },
+        {
+          "country": "NL",
+          "carrier": "biomass",
+          "bottom_up_mwh": 844999.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 844999.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "NO",
+          "carrier": "biomass",
+          "bottom_up_mwh": 3577215.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3577215.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PL",
+          "carrier": "biomass",
+          "bottom_up_mwh": 18419436.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 18419436.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "PT",
+          "carrier": "biomass",
+          "bottom_up_mwh": 11631614.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 11631614.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "RO",
+          "carrier": "biomass",
+          "bottom_up_mwh": 1640638.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 1640638.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        },
+        {
+          "country": "SE",
+          "carrier": "biomass",
+          "bottom_up_mwh": 57133333.000000015,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 57133333.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 2.608137913789776e-14
+        },
+        {
+          "country": "SI",
+          "carrier": "biomass",
+          "bottom_up_mwh": 916722.9999999999,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 916723.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.2699072874459877e-14
+        },
+        {
+          "country": "SK",
+          "carrier": "biomass",
+          "bottom_up_mwh": 3558888.9999999995,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 3558889.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": -1.3084456618560996e-14
+        },
+        {
+          "country": "UK",
+          "carrier": "biomass",
+          "bottom_up_mwh": 13970743.0,
+          "industryforge_current_mwh": NaN,
+          "eurostat_mwh": 13970743.0,
+          "pct_vs_industryforge": NaN,
+          "pct_vs_eurostat": 0.0
+        }
+      ]
+    },
+    "anchor_coverage": [
+      {
+        "sector": "cement",
+        "year": 2023,
+        "reported_countries": 29,
+        "reported_mt": 180.59,
+        "sources": "USGS Minerals Yearbook Cement 2023 table",
+        "fallback": ""
+      },
+      {
+        "sector": "paper",
+        "year": 2023,
+        "reported_countries": 27,
+        "reported_mt": 77.19,
+        "sources": "FAOSTAT Forestry Production — Paper and ",
+        "fallback": ""
+      },
+      {
+        "sector": "refinery",
+        "year": 2023,
+        "reported_countries": 23,
+        "reported_mt": 546.11,
+        "sources": "Eurostat nrg_bal_c TI_RPI_RI_E x O4100_T; UK DUKES 3.1 'Primary oil: commodity bal",
+        "fallback": ""
+      },
+      {
+        "sector": "steel",
+        "year": 2023,
+        "reported_countries": 21,
+        "reported_mt": 131.9,
+        "sources": "worldsteel World Steel in Figures 2024",
+        "fallback": ""
+      },
+      {
+        "sector": "air_separation",
+        "year": 2023,
+        "reported_countries": 20,
+        "reported_mt": 17.15,
+        "sources": "Eurostat PRODCOM 2019 carried forward (2; Eurostat PRODCOM 2020 carried forward (2; Eurostat PRODCOM 2022 carried forward (2; Eurostat PRODCOM DS-059358 PRODQNT (live",
+        "fallback": ""
+      },
+      {
+        "sector": "ammonia",
+        "year": 2023,
+        "reported_countries": 20,
+        "reported_mt": 11.54,
+        "sources": "USGS Minerals Yearbook Nitrogen 2023 tab",
+        "fallback": ""
+      },
+      {
+        "sector": "lime",
+        "year": 2023,
+        "reported_countries": 18,
+        "reported_mt": 23.89,
+        "sources": "USGS Minerals Yearbook, Lime, Table 8 (w",
+        "fallback": ""
+      },
+      {
+        "sector": "aromatics",
+        "year": 2023,
+        "reported_countries": 15,
+        "reported_mt": 4.57,
+        "sources": "Eurostat PRODCOM 2019 carried forward (2; Eurostat PRODCOM 2020 carried forward (2; Eurostat PRODCOM 2022 carried forward (2; Eurostat PRODCOM 2022 x sts_inpr_a C2014; Eurostat PRODCOM DS-059359 APRODQNT (liv",
+        "fallback": ""
+      },
+      {
+        "sector": "olefins",
+        "year": 2023,
+        "reported_countries": 15,
+        "reported_mt": 19.54,
+        "sources": "Eurostat PRODCOM 2020 carried forward (2; Eurostat PRODCOM 2021 carried forward (2; Eurostat PRODCOM 2022 carried forward (2; Eurostat PRODCOM 2022 x sts_inpr_a C2014; Eurostat PRODCOM DS-059359 APRODQNT (liv",
+        "fallback": ""
+      },
+      {
+        "sector": "zinc",
+        "year": 2023,
+        "reported_countries": 9,
+        "reported_mt": 1.85,
+        "sources": "USGS Minerals Yearbook, Zinc, Table 10 (",
+        "fallback": ""
+      },
+      {
+        "sector": "methanol",
+        "year": 2023,
+        "reported_countries": 8,
+        "reported_mt": 0.96,
+        "sources": "Eurostat PRODCOM 2019 carried forward (2; Eurostat PRODCOM 2020 carried forward (2; Eurostat PRODCOM 2021 carried forward (2; Eurostat PRODCOM 2022 x sts_inpr_a C2014; Eurostat PRODCOM DS-059359 APRODQNT (liv",
+        "fallback": ""
+      },
+      {
+        "sector": "nickel",
+        "year": 2023,
+        "reported_countries": 6,
+        "reported_mt": 0.19,
+        "sources": "USGS Minerals Yearbook, Nickel, Table 12",
+        "fallback": ""
+      },
+      {
+        "sector": "silicon",
+        "year": 2023,
+        "reported_countries": 6,
+        "reported_mt": 0.61,
+        "sources": "USGS Minerals Yearbook, Silicon, Table 7",
+        "fallback": ""
+      },
+      {
+        "sector": "aluminum",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "aniline_mdi",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "caprolactam",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "ceramics",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "copper",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "eo_eg",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "ferroalloy",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "glass",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "lead",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "po",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "polyolefins",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "pta_pet",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "styrene",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "tio2",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      },
+      {
+        "sector": "vinyls",
+        "year": 2023,
+        "reported_countries": 0,
+        "reported_mt": 0.0,
+        "sources": "",
+        "fallback": "ets_verified -> ct_activity"
+      }
+    ],
+    "licence_notes": {
+      "climate_trace": "CC BY 4.0",
+      "eutl_euets_info": "CC BY 4.0",
+      "eurostat": "EU open data",
+      "dukes_uk": "OGL v3",
+      "lma_aluminium": "Light Metal Age plant directories; redistribution of the derived subset permitted in writing 2026-09-12, cite Light Metal Age",
+      "bfe_ofen_enstat_ch": "Swiss Federal Office of Energy SFOE, Energy consumption in industry and the services sector, 2023, https://pubdb.bfe.admin.ch/de/publication/download/11817"
+    },
+    "out_of_scope": {
+      "rows": 129,
+      "emissions_t_co2": 5087985.0,
+      "rows_by_source": {
+        "hotmaps": 81,
+        "eutl_register": 29,
+        "climate_trace": 17,
+        "methanol_europe": 1,
+        "uk_ets": 1
+      },
+      "by_reason": {
+        "closed_from_2000": {
+          "rows": 1,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2012": {
+          "rows": 1,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2015": {
+          "rows": 4,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2016": {
+          "rows": 3,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2017": {
+          "rows": 3,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2018": {
+          "rows": 7,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2019": {
+          "rows": 17,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2020": {
+          "rows": 5,
+          "emissions_t_co2": 0.0
+        },
+        "closed_from_2021": {
+          "rows": 8,
+          "emissions_t_co2": 315.0
+        },
+        "closed_from_2022": {
+          "rows": 17,
+          "emissions_t_co2": 10420.0
+        },
+        "closed_from_2023": {
+          "rows": 11,
+          "emissions_t_co2": 23895.0
+        },
+        "coke_oven": {
+          "rows": 25,
+          "emissions_t_co2": 2119197.0
+        },
+        "lignite_briquetting": {
+          "rows": 1,
+          "emissions_t_co2": 0.0
+        },
+        "no_model_sector": {
+          "rows": 8,
+          "emissions_t_co2": 348117.0
+        },
+        "oil_terminal": {
+          "rows": 5,
+          "emissions_t_co2": 24540.0
+        },
+        "ore_pelletising": {
+          "rows": 6,
+          "emissions_t_co2": 600772.0
+        },
+        "shale_oil": {
+          "rows": 7,
+          "emissions_t_co2": 1960729.0
+        }
+      }
+    }
+  },
+  "qa_report_top_level_keys": [
+    "checks",
+    "grade"
+  ],
+  "qa_status_counts": {
+    "pass": 75,
+    "warn": 16,
+    "n/a": 5
+  },
+  "checksum_file_entries": 30,
+  "checksum_checks": 30,
+  "checksum_failures": 0,
+  "parquet_files": 23,
+  "facilities_rows_actual": 4488,
+  "facilities_columns": [
+    "facility_id",
+    "name",
+    "country",
+    "nuts2_id",
+    "lat",
+    "lon",
+    "address",
+    "coord_source",
+    "coord_confidence",
+    "sector",
+    "nace_code",
+    "product",
+    "process",
+    "route",
+    "primary_secondary",
+    "production_t_per_yr",
+    "production_source",
+    "merge_sources",
+    "id_feed",
+    "capacity_feed",
+    "emissions_feed",
+    "coord_feed",
+    "production_derivation",
+    "subprocess_method",
+    "subprocess_method_source",
+    "merge_events",
+    "member_ids",
+    "capacity_t_per_yr",
+    "ct_emissions_t_co2",
+    "verified_emissions_t_co2",
+    "reported_emissions_t_co2",
+    "eprtrID",
+    "eprtr_co2_t",
+    "co2_verified_t",
+    "co2_process_t",
+    "co2_combustion_t",
+    "co2_biogenic_t",
+    "co2_basis",
+    "energy_calibration_basis",
+    "data_completeness",
+    "co2_vector_implied_t",
+    "co2_feedstock_implied_t",
+    "co2_gas_export_credit_t",
+    "co2_other_t",
+    "emissions_t_co2",
+    "emissions_calc_t_co2",
+    "emissions_reported_t_co2",
+    "emissions_basis",
+    "emissions_reconcile_ratio",
+    "co2_calc_residual_t",
+    "co2_residual_class",
+    "pool_nace_class",
+    "pool_products",
+    "pool_product_family",
+    "production_ethylene_t_per_yr",
+    "production_propylene_t_per_yr",
+    "production_butadiene_t_per_yr",
+    "quantity_confidence",
+    "data_basis",
+    "subprocess_basis",
+    "electricity_demand_mwh_per_yr",
+    "methane_demand_mwh_per_yr",
+    "coal_demand_mwh_per_yr",
+    "oil_demand_mwh_per_yr",
+    "biomass_demand_mwh_per_yr",
+    "heat_demand_mwh_per_yr",
+    "h2_demand_t_per_yr",
+    "feedstock_demand_mwh_per_yr",
+    "waste_fuel_fossil_mwh",
+    "waste_fuel_bio_residual_mwh",
+    "recovered_gas_mwh",
+    "heat_excess_100_200c_gwh",
+    "heat_excess_200_500c_gwh",
+    "heat_excess_above_500c_gwh",
+    "heat_excess_total_gwh",
+    "heat_excess_source",
+    "fuel_demand_gwh",
+    "process_heat_lt100c_mwh",
+    "process_heat_100_500c_mwh",
+    "process_heat_500_1000c_mwh",
+    "process_heat_gt1000c_mwh",
+    "electricity_direct_mwh",
+    "year"
+  ],
+  "unique_facility_ids": 4488,
+  "sector_counts": {
+    "aluminum": 624,
+    "ammonia": 31,
+    "cement": 450,
+    "chemicals": 397,
+    "chlor_alkali": 71,
+    "copper": 21,
+    "food_beverages": 544,
+    "glass": 417,
+    "lime": 287,
+    "olefins": 39,
+    "paper": 912,
+    "polyolefins": 23,
+    "refinery": 116,
+    "steel": 361,
+    "aniline_mdi": 7,
+    "caprolactam": 9,
+    "carbon_black": 15,
+    "eo_eg": 12,
+    "lead": 17,
+    "po": 9,
+    "pta_pet": 10,
+    "styrene": 11,
+    "tio2": 13,
+    "vinyls": 17,
+    "zinc": 17,
+    "soda_ash": 10,
+    "air_separation": 7,
+    "methanol": 6,
+    "silicon": 15,
+    "ferroalloy": 15,
+    "nickel": 5
+  },
+  "route_counts": {
+    "secondary": 593,
+    "smr": 31,
+    "hightsr": 144,
+    "lowtsr": 215,
+    "grinding": 87,
+    "NA": 2663,
+    "lime": 148,
+    "rotary": 16,
+    "naphtha": 36,
+    "kraft": 111,
+    "recycled": 116,
+    "bf_bof": 53,
+    "float": 18,
+    "shaft": 51,
+    "ethane": 3,
+    "scrap_eaf": 115,
+    "refinery": 9,
+    "primary": 23,
+    "anode": 4,
+    "alumina": 8,
+    "dri_eaf": 2,
+    "eaf": 8,
+    "mechanical": 19,
+    "integrated": 11,
+    "wet": 1,
+    "semidry": 3
+  },
+  "refinery_sector_or_route_rows": 117,
+  "refinery_unique_facility_ids": 117,
+  "refinery_country_count": 24,
+  "refinery_rows_with_concawe_source_tags": 93,
+  "readme_claimed_installations": "4 488",
+  "dictionary_claimed_plant_rows": "30, 4 645",
+  "readme_build_id": "2023_20261003-1738",
+  "dictionary_build_id": "2023_20260815-0517",
+  "documentation_build_id_mismatch": true,
+  "out_of_scope_rows": 129,
+  "carrier_layer_files": 18,
+  "status": "PASS_WITH_DOCUMENTATION_AND_RIGHTS_REVIEW"
+}
