@@ -16,6 +16,7 @@ import re
 import sys
 import statistics
 import zipfile
+from datetime import datetime
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
@@ -63,19 +64,41 @@ def delimiter_for(sample: str) -> str:
         return ","
 
 
-def time_to_seconds(value: str) -> float | None:
+def time_to_seconds(value: str) -> tuple[float | None, str, bool]:
+    """Return seconds, detected format, and whether a calendar date was present."""
     value = value.strip()
     if not value:
-        return None
+        return None, "", False
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return dt.timestamp(), "iso_datetime", True
+    except ValueError:
+        pass
+    date_formats = [
+        ("%m/%d/%Y %H:%M:%S", "month_day_year_hms"),
+        ("%m/%d/%Y %H:%M", "month_day_year_hm"),
+        ("%d/%m/%Y %H:%M:%S", "day_month_year_hms"),
+        ("%d/%m/%Y %H:%M", "day_month_year_hm"),
+        ("%Y-%m-%d %H:%M:%S", "year_month_day_hms"),
+        ("%Y-%m-%d %H:%M", "year_month_day_hm"),
+        ("%d.%m.%Y %H:%M:%S", "dot_day_month_year_hms"),
+        ("%d.%m.%Y %H:%M", "dot_day_month_year_hm"),
+    ]
+    for fmt, name in date_formats:
+        try:
+            dt = datetime.strptime(value, fmt)
+            return dt.timestamp(), name, True
+        except ValueError:
+            continue
     parts = value.split(":")
     try:
         if len(parts) == 3:
-            return float(parts[0]) * 3600 + float(parts[1]) * 60 + float(parts[2])
+            return float(parts[0]) * 3600 + float(parts[1]) * 60 + float(parts[2]), "hh_mm_ss", False
         if len(parts) == 2:
-            return float(parts[0]) * 60 + float(parts[1])
-        return float(value)
+            return float(parts[0]) * 60 + float(parts[1]), "mm_ss", False
+        return float(value), "numeric_seconds", False
     except ValueError:
-        return None
+        return None, "unparsed", False
 
 
 def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple[dict, list[dict], dict, list[dict], list[dict]]:
