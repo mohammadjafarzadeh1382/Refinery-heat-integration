@@ -103,3 +103,15 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - 37 YAML anomaly events map to paired CSV clock-window candidate rows; calendar-day alignment is ambiguous for five and absent for one. Three complete perturbation windows contain candidate advanced codes 1→2→3.
 - CI [49959864487](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959864487) — SUCCESS. The dataset remains laboratory process data only, not refinery HEN/Historian/fouling evidence.
 - Open: independent sensor calibration/range validation, material-balance closure, source clarification for the 0.5 label and exact duplicate rows, and calendar-day crosswalk for events with clock-only/ambiguous dates.
+
+
+## 8. Kaduna Refinery VDU Pinch Case (2021) — published-stream QA completed
+
+- Publisher article: Bello and Zangeri (2021), IOSR Journal of Engineering 11(8), Series II, pp. 20–26; Table 1 reports four hot and four cold PFD-derived streams.
+- All eight source rows were retained. Source duties are defined by the paper as CP × (Tt − Ts), so the eight duties are derived/non-independent and are not independent measured observations.
+- Row-level CP×|ΔT| residual: max 0.334129%; normalized CP and kW conversions, signed duties and hot/cold TDE stream sums passed.
+- Independent shifted-temperature heat-cascade reconstruction at ΔTmin 10°C and 25°C is archived. Its 0.10–0.49% deviations from source-reported targets are retained as source-rounding/model-reproduction review flags; a duty-normalized CP sensitivity is explicitly not independent.
+- Source TAC discrepancy at optimum (1.662 vs 1.663 million USD/year), article received/accepted chronology inconsistency, and lack of an explicit open licence are documented.
+- CI stream validation [49960478279](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49960478279) SUCCESS; heat-cascade reconstruction + QA [49960792411](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49960792411) SUCCESS.
+- Classification: a named-refinery published PFD-derived pinch case for algorithm / literature-target regression only; not raw historian, not independent measured-duty validation, and no fouling/cleaning data.
+- Detailed review: `datasets/Kaduna-refinery-VDU-pinch-2021/SCIENTIFIC-SUITABILITY-REVIEW.md`.
