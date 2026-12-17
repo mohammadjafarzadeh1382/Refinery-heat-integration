@@ -488,4 +488,4 @@ The `normalized/` directory is a central reporting/output area, not an independe
 - Master dataset register contains 13 canonical source records, with the benchmark suite classified separately from real refinery case studies.
 
 ### Next step
-The next dataset is the first actual `datasets/` child directory alphabetically after Nynas; verify the exact directory list before selecting it. Administrative folders such as `normalized/` are not new datasets.
+The next actual child directory after Nynas in the repository's alphabetical datasets listing is `Oilfield-treatment-stabilization-2026`. Administrative folders such as normalized/recovered-public are not independent datasets.
