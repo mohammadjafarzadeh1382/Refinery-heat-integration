@@ -142,3 +142,12 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Manually re-read both new CSV outputs from GitHub after commit. Suez recalculation CSV: 5 data rows, 9 columns on every row; the principal Mode 1 and Mode 2 percentages match the documented calculations. Swedish reconciliation CSV: 5 data rows; three aggregate identities and stream count pass; the 146 MW inventory difference remains DIAGNOSTIC_ONLY.
 - Added dedicated workflow `.github/workflows/validate-aggregate-refinery-qa.yml` and validator `scripts/validate_aggregate_refinery_qa.py`.
 - Workflow run [50113312117](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50113312117) was triggered, but both attempts failed before any job step: GitHub reported runner_id=0, empty runner_name and no steps. This is recorded as a runner-assignment/infrastructure failure; it is **not** represented as a data-test failure or a successful CI run. Retry remains subject to runner availability.
+
+## INA/MOL Rijeka 2025 — expanded method and metric reconciliation
+
+- Re-read the full MDPI article sections on model development, validation, results, equations, tables and assumptions.
+- Added `datasets/INA-MOL-Rijeka-2025/METHODOLOGY-REVIEW-2026-12-17.md` and `model-metric-reconciliation.csv`.
+- Arithmetic findings: XGB-cold Table 9 central bins imply 98.48% within ±0.3 K vs 95.1% in narrative; XGB-hot Table 10 bins imply 89.90% within ±1 K vs 83.6% in narrative. Table 10 has 166 unrepresented residuals; Table 8 has 114 unrepresented residuals. LSTM-hot Table 8's represented bins still reproduce the 90.9% within ±1 K narrative.
+- Table 4's LSTM history range is 2–25, whereas the method text says 2–24; selected history length is 12.
+- Documented unresolved methodological limits: operator-assumed clean baseline, non-conventional 1,000-row onset window, incomplete time-aware CV description, no pressure-drop channel, inferred/model-dependent Rf, no row-aligned crude assays, unverified Cmin assumption and scenario-based CO2/economic estimates.
+- Updated the dataset QA/README and master register. No raw historian data was acquired, no model was rerun, no values were corrected, and no external validation is claimed.
