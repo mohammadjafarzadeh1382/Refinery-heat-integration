@@ -1232,3 +1232,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - اختلاف 25 مبدل در منبع 2007 و 35 مبدل در منبع 2013 حل نشده؛ همچنین هم‌پوشانی دقیق tag/row بین مقالات 2009–2013 اثبات نشده است.
 - ledger شواهد Petrobras از 15 به 52 ردیف گسترش یافت؛ README، QA و validator به‌روزرسانی شدند. Master Register و dataset-register نیز اصلاح شدند.
 - هیچ raw historian، سری زمانی digitized یا داده مصنوعی تولید/ذخیره نشد؛ CI هنوز باید با Runner واقعی اجرا شود.
+
+
+### کنترل نهایی ساختار و CI — Petrobras audit
+
+- بازخوانی از GitHub: ledger برابر 52 ردیف با 52 شناسه یکتا و 7 ستون؛ Master Register برابر 47 رکورد یکتا و 20 ستون؛ dataset-register برابر 7 رکورد و 10 ستون. همه ردیف‌ها از نظر تعداد ستون با header تطبیق داده شدند.
+- در حین کنترل ساختار، یک comma بدون quote در رکورد PTBR-044 و دو ردیف قدیمی Preem در Master Register اصلاح شد؛ داده‌های علمی/مقادیر اصلی تغییر نکردند.
+- Workflowهای مرتبط اجرا شدند اما jobها بدون ثبت هیچ step خاتمه یافتند؛ بنابراین هیچ validator اجرا نشده و CI موفق اعلام نمی‌شود. Runها: Petrobras 50121716459، 50121725491، 50121734895، 50122122792؛ Master Register 50121839715، 50122122420، 50122137667.
+- وضعیت CI: نیازمند اجرای واقعی روی Runner فعال؛ شکست فعلی به‌عنوان نتیجه validator تفسیر نمی‌شود.
