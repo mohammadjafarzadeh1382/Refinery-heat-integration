@@ -7,7 +7,7 @@ from pathlib import Path
 
 BASE=Path(__file__).resolve().parents[1]
 OUT=BASE/"validation"
-VERSION="2026-12-17.1"
+VERSION="2026-12-17.2"
 
 def rows(path):
     with path.open(encoding="utf-8-sig",newline="") as f:
@@ -59,7 +59,7 @@ def main():
     all_case_csv=sorted(p for d in case_dirs for p in d.glob("*.csv"))
     for path in stream_files:
         case=path.parent.name
-        source=rows(path); direct=0; derived=0; near_iso=0; duty_converted=0
+        source=rows(path); direct=0; derived_count=0; near_iso=0; duty_converted=0
         hot=0; cold=0; checked_direct=[]; derived_errors=[]
         for row_no,r in enumerate(source,start=2):
             st=direction(r)
@@ -74,7 +74,7 @@ def main():
             unit="K" if sf.endswith("_K") else "C"
             try:
                 ts=num(r[sf]); tt=num(r[tf])
-                q_field=pick(r,["heat_duty_kW","heat_duty_kW_calculated","heat_duty_MJ_per_h"])
+                q_field=pick(r,["heat_duty_MJ_per_h","heat_duty_kW"])\n                if q_field is None and "heat_duty_kW_calculated" in r:\n                    q_field="heat_duty_kW_calculated"
                 q_source=num(r.get(q_field)) if q_field else None
                 if q_field=="heat_duty_MJ_per_h":
                     q_kw=q_source/3.6 if q_source is not None else None
@@ -99,7 +99,7 @@ def main():
             reported_field=pick(r,["mCp_kW_K_reported","mCp_kW_K"])
             derived_field=pick(r,["mCp_kW_K_derived_from_Q_dT"])
             reported=num(r.get(reported_field)) if reported_field else None
-            derived=num(r.get(derived_field)) if derived_field else None
+            derived_mcp_value=num(r.get(derived_field)) if derived_field else None\n            if derived_mcp_value is not None: derived_count+=1
             calculated_q=None; rel=None; status="not_checkable_no_source_mCp"
             source_basis="none"
             if reported is not None:
@@ -117,15 +117,14 @@ def main():
                         status="fail_energy_balance"
                         flags.append({"case":case,"file":path.name,"row":row_no,"stream_id":sid,"severity":"critical","issue":f"reported mCp×|ΔT| differs from Q by {rel:.4f}%"})
                     direct+=1
-            elif derived is not None:
+            elif derived_mcp_value is not None:
                 source_basis="derived_not_independent"
                 if dt<=0.2:
                     status="near_isothermal_no_sensible_mCp_check"
                 else:
-                    derived_q=derived*dt
+                    derived_q=derived_mcp_value*dt
                     derived_rel=100*(derived_q-q_kw)/max(abs(q_kw),1e-12)
                     status="derived_value_reproduces_Q" if abs(derived_rel)<=0.1 else "derived_value_inconsistent_with_Q"
-                    derived+=1
                     if status=="derived_value_inconsistent_with_Q":
                         derived_errors.append(abs(derived_rel))
                         flags.append({"case":case,"file":path.name,"row":row_no,"stream_id":sid,"severity":"review","issue":f"stored derived mCp differs from Q/|ΔT| by {derived_rel:.4f}%"})
@@ -155,7 +154,7 @@ def main():
                 "target_temperature_C":round(to_c(tt,unit),8),"deltaT_source_unit":dt,
                 "heat_duty_source_value":q_source,"heat_duty_source_unit":q_source_unit,
                 "heat_duty_kW_standardized":q_standard,"mCp_source_field":reported_field or derived_field or "",
-                "mCp_source_value":reported if reported is not None else derived if derived is not None else "",
+                "mCp_source_value":reported if reported is not None else derived_mcp_value if derived_mcp_value is not None else "",
                 "mCp_basis":source_basis,"energy_balance_status":status,
                 "calculated_Q_from_reported_mCp_kW":"" if calculated_q is None else round(calculated_q,8),
                 "relative_difference_percent":"" if rel is None else round(rel,8),
@@ -177,7 +176,7 @@ def main():
         profiles.append({
             "case":case,"stream_rows":hot+cold,"hot_streams":hot,"cold_streams":cold,
             "direct_reported_mCp_Q_checks":direct,"near_isothermal_rows":near_iso,
-            "stored_derived_mCp_rows":derived,"MJ_per_h_to_kW_conversions":duty_converted,
+            "stored_derived_mCp_rows":derived_count,"MJ_per_h_to_kW_conversions":duty_converted,
             "derived_mCp_inconsistencies":len(derived_errors),
             "max_derived_mCp_discrepancy_percent":round(max(derived_errors),8) if derived_errors else ""
         })
