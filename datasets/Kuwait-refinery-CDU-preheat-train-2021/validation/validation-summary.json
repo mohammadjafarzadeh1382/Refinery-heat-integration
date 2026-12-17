@@ -1,6 +1,6 @@
 {
   "status": "PASS_WITH_TWO_DERIVED_CP_CORRECTIONS",
-  "generated_at_utc": "2026-12-17T02:59:41+00:00",
+  "generated_at_utc": "2026-12-17T03:01:25+00:00",
   "source": "Alhajri et al. (2021), Case Studies in Thermal Engineering 26, 101030",
   "doi": "10.1016/j.csite.2021.101030",
   "licence": "CC BY 4.0",
@@ -9,7 +9,7 @@
   "crude_feed_stage_rows": 4,
   "hot_enthalpy_sum_MW": 236.23,
   "crude_feed_stage_enthalpy_sum_MW": 253.67,
-  "difference_between_unlike_boundaries_MW": 17.44,
+  "crude_feed_all_stages_minus_hot_streams_unlike_boundaries_MW": 17.44,
   "crude_HEN1_3_demand_MW": 160.61,
   "current_cooling_duty_MW": 75.5,
   "aggregate_hot_minus_HEN_and_cooling_residual_MW": 0.12,
@@ -178,7 +178,8 @@
     "The four crude-feed entries are stages of one feed path, not four independent cold streams.",
     "The aggregate HEN1-HEN3 plus total-cooling reconciliation leaves 0.12 MW residual against 236.23 MW hot streams; this is an arithmetic check on published aggregates, not independent validation.",
     "The 19 Table A2 exchanger loads sum to 158.61 MW, 2.00 MW below the Table A3 HEN1-HEN3 crude demand; this cross-table difference remains unresolved.",
-    "Throughput text differs (>400,000 bbl/day vs about 170,000 bbl/day) and one furnace outlet temperature sentence gives 356 C versus 365 C in Table A3 and repeated text.The 19 exchanger heat loads are listed Table A2 records, not raw historian-measured duties or a closed refinery energy balance.",
+    "Throughput text differs (>400,000 bbl/day vs about 170,000 bbl/day) and one furnace outlet temperature sentence gives 356 C versus 365 C in Table A3 and repeated text.",
+    "The 19 exchanger heat loads are listed Table A2 records, not raw historian-measured duties or a closed refinery energy balance.",
     "The source has no raw time-stamped historian or longitudinal fouling/cleaning data in the archived package.",
     "The crude assay TBP curve is not a full crude composition/property package.",
     "The linked publisher supplementary DOCX endpoint was not retrievable in this acquisition pass; Appendix A1 is directly available in the article."
