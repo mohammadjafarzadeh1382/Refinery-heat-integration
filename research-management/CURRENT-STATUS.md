@@ -1001,3 +1001,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - مرزبندی داده: U، efficiency و Rf خروجی‌های FoulingTR/digital twin هستند و نباید با تگ‌های اندازه‌گیری مستقیم یکی گرفته شوند.
 - هیچ CSV خام، cadence، timestamp، tag dictionary واحدها یا جدول cleaning events در keynote ارائه نشده است؛ «18 سال برنامه» به معنی فایل پیوسته 18 ساله نیست.
 - 15 ردیف source-evidence، QA-REPORT، validator و workflow CI ساخته شدند؛ README و دو رجیستر به‌روزرسانی شدند.
+
+
+## ممیزی Preem Göteborg و پالایشگاه ناشناس آمریکا — 2026-12-17
+- مقاله کنفرانس 2017 و نسخه ژورنالی 2019/2020 یک publication family و دو case study مجزا هستند؛ Preem و US نباید ادغام شوند.
+- Preem: سه گروه E45/E5AB/E50ABC؛ دو بازه E45 در 2015؛ داده‌های دما/دبی/فشار گیج؛ عدم قطعیت فرضی ±10% در ΔP و حساسیت زبری 43 و 200 میکرومتر. ضخامت رسوب و λf از عملکرد حرارتی/هیدرولیکی استنتاج می‌شوند.
+- US: سه سال پایش یک مبدل؛ پنج رویداد شست‌وشو A–E ثبت شده؛ مقاله تصریح می‌کند بخشی از bypassها ثبت نشده‌اند.
+- فایل خام Historian، cadence و tag dictionary در منبع عمومی نیست.
+- 25 ردیف شواهد، QA-REPORT، validator و CI اختصاصی ساخته شدند؛ رجیستر صنعتی fouling و master register به‌روزرسانی شد. رکورد PREEM-US در master register پیش‌تر غایب بود و اکنون اضافه شد.
