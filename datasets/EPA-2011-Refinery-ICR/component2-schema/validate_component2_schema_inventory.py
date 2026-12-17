@@ -58,6 +58,8 @@ def main():
         if k in seen: raise AssertionError(f"Duplicate field {k}")
         seen.add(k); int(x["ordinal"])
     type_counts=Counter(x["access_data_type"] for x in fields)
+    field_keyword_match_count=sum(1 for x in matches if x["field_topic_tags"])
+    table_context_only_count=sum(1 for x in matches if not x["field_topic_tags"])
     with (out/"field-type-summary.csv").open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f);w.writerow(["access_data_type","field_count"]);w.writerows(sorted(type_counts.items()))
     matches=[]
