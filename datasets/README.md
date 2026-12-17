@@ -17,7 +17,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 | `Swedish-refinery-2020` | Site energy totals, 28 aggregation/ΔTmin scenarios, and a structured 212-stream aggregate evidence CSV | Study reports 212 streams, but no detailed row-level file is published; its citation of Preem LYR 2013 indicates a possible shared source that needs a crosswalk |
 | `Nynas-refinery-2011` | 22 published stream rows transcribed from Table 5 for the Nynas distillation section, with a duty-reconciliation QA file | Published table transcription, not a raw historian export; source reuse licence not explicit |
 | `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed; possible source overlap with 2020 Swedish 212-stream paper must be checked |
-| `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
+| `EPA-2011-Refinery-ICR` | 15 public EPA binaries; Component 1 read-only schema inventory (209 tables / 1,010 fields); partial Component 3 feed-chemistry transcriptions | Facility/unit/energy context and selected feed chemistry only; no complete hot/cold stream table, exchanger-level HEN or raw historian series |
 | `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
 | `refinery-preheat-train-2020` / `independent-historian-validation/REF-X` | Nine exchanger sections; verified 1,240-day measured-data evidence; Figure 15 channel inventory; source dossier and author-request draft | Exact raw/processed 1,240-day historian file remains unavailable; no synthetic reconstruction is substituted |
 | `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
@@ -52,7 +52,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 ## Raw refinery data acquisition register
 
 - `RAW-REFINERY-DATA-PRIORITY-REGISTER.csv`: machine-readable list of public, downloaded, partially downloaded and access-gated refinery data sources, with explicit suitability for heat-integration analysis.
-- `RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md`: details the newly verified EPA Component 3 raw distillation-feed route (130 facility submissions) and the remaining data-access barriers.
+- `RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md`: documents the EPA Component 3 published-source route. EPA describes 130 submissions, but the current repository transcription contains only 9 selected public facility-average rows plus aggregate tables; it is not the full submission dataset.
 
 ## Newly structured published-source evidence (17 December 2026)
 
@@ -177,3 +177,11 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - Citation DOI discrepancy documented; use version DOI 10.5281/zenodo.22728673, not the stale embedded v1.0.0 DOI.
 - Dedicated workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294.
 - See IndustryHeat-EU-2026/QA-REPORT.md. This dataset is supporting EU27 energy context, not a refinery stream-level/HEN/fouling dataset.
+
+
+### EPA 2011 Refinery ICR — schema review update (17 December 2026)
+
+- The public Component 1 ACCDB has a read-only schema inventory: 209 user tables, 1,010 field definitions, zero inventory errors; no database row values were exported.
+- It contains useful process-unit, throughput, heater, boiler/steam, cooling-water and fuel-consumption context fields. The schema did not identify a complete stream-level HEN, exchanger-level network or timestamped historian structure.
+- Dedicated schema CI [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) and EPA archive CI [49959101862](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862) passed.
+- Detailed interpretation: [EPA Component 1 schema suitability review](EPA-2011-Refinery-ICR/component1-schema/SCIENTIFIC-SUITABILITY-REVIEW.md).
