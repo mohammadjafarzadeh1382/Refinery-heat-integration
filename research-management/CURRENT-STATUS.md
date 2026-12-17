@@ -978,3 +978,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - workflow run 50082269176 با conclusion=success پایان یافت.
 - تأیید شد: 25 ردیف شواهد؛ هفت نمونه رسوب؛ موازنه سه جزء حلالی برای هفت نمونه؛ مجموع 13 عنصر برای هفت نمونه در محدوده خطای گردکردن؛ DOIهای E155X و E155AB درست.
 - این PASS به معنای اعتبارسنجی Historian یا مدل fouling نیست.
+
+
+## ممیزی TOTAL Normandy و Grandpuits — 2026-12-17
+- نقص مسیر رجیستر شناسایی شد: master register به پوشه TOTAL-NORMANDY-GRANDPUITS اشاره می‌کرد که وجود نداشت. پوشه و dossier مستقل ایجاد شد.
+- مقاله کنفرانس 2019 و نسخه ژورنالی 2022 با عنوان یکسان به‌عنوان یک publication family ثبت شدند؛ Normandy و Grandpuits دو سایت مستقل باقی ماندند.
+- Normandy: 12 shell با tube insert گزارش شده؛ schedule شست‌وشو و ارقام اقتصادی مقاله صریحاً illustrative هستند و برنامه واقعی پالایشگاه نیستند.
+- Grandpuits: E31AB و E31CD مقایسه شده‌اند؛ مدل هیدرولیکی در متن منبع preliminary و در حال اعتبارسنجی با پالایشگاه اعلام شده است.
+- 22 ردیف شواهد، README، QA-REPORT، validator و workflow CI ساخته شدند. رجیستر اصلی و رجیستر صنعتی fouling هر دو به‌روزرسانی شدند.
+- داده خام Historian، timestamps، cadence و tag dictionary در منبع عمومی نیستند؛ نمودارها به‌عنوان raw data استفاده نشدند.
