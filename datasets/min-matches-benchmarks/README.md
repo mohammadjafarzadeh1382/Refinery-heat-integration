@@ -28,7 +28,7 @@ Path: `gms-source/`
 ## Provenance and data limitations
 1. The 26 Furman–Sahinidis input files are manually digitized from published literature by the upstream authors. The included `references.txt` maps individual cases to primary literature citations.
 2. The Chen et al. cases are identified in the upstream README as published cases from Chen, Grossmann and Miller (2015).
-3. Grossmann-random cases are generated using fixed seeds by the upstream project; they are synthetic benchmark instances, not real plant data.
+3. Grossmann-random MUC cases and parameter sets are synthetic benchmark instances, not real plant data. Four archived GAMS parameter scripts use a wall-clock-based `execseed` expression, so rerunning those scripts does not reproduce an identical random set from the source code alone. The three large-scale MIP instances 4–6 are created by the upstream large-scale generator from 80 hot and 80 cold random process streams; their generated MUC snapshots are not archived. See `UPSTREAM-LARGE-SCALE-GENERATOR-PROVENANCE.md`.
 4. The upstream README reports Python 2.7.6, Pyomo 4.4.1 and CPLEX for its original workflows. These archived data files can still be parsed independently, but reproducing the full original workflow may require adapting software and solver versions.
 5. The dataset is suitable for testing pinch targets, utility-cost formulations, stream matching, topology heuristics and scaling. It is not a substitute for detailed refinery historian data, exchanger geometry or dynamic operating histories.
 
