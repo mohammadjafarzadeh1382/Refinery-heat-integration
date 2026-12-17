@@ -108,3 +108,23 @@ The current evidence supports a reproducible computational assessment of selecte
 
 ### Operational conclusion
 The automatic clean-runner regeneration and persistence path is now configured but remains unverified because the hosted jobs failed before exposing executable step/log evidence. The next valid route is to obtain a runner execution with visible steps/logs (or run the documented command in a controlled local checkout), then verify the generated JSON, schema, source hashes and manifest before committing. PR #3 remains draft and unmerged.
+
+
+## 8. Runner diagnosis and Python-matrix simplification — 2026-12-18
+
+### Findings
+- The previous PTA run had two jobs (Python 3.11 and 3.12), both failed with `steps: null` and `logs_url: null`.
+- To isolate Python and dependency installation from runner allocation, added `.github/workflows/runner-diagnostic.yml`. It has one `ubuntu-latest` job and one shell-only step; it does not install Python, check out code or use third-party actions.
+- Diagnostic run: [50182840203](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50182840203). It also failed within seconds, with an empty step list and null logs URL. The step endpoint returned an empty array.
+- This is strong evidence that the observed failure is before user-defined workflow steps and is not caused by Python 3.11/3.12 compatibility, PTA code, pip dependencies or JSON Schema validation.
+- The exact account/repository-level cause is not exposed by the available repository read permissions. Possible causes include hosted-runner/billing availability or a GitHub Actions service/policy issue; neither is confirmed. Do not state that the monthly minutes are exhausted without checking the account's Actions billing/usage page.
+
+### Changes committed
+- Simplified `.github/workflows/pta-ci.yml` from a 3.11/3.12 matrix to `python-version: '3.x'`, so it uses the latest stable Python supported by setup-python and does not impose a fixed minor-version matrix. Removed the matrix-specific commit condition.
+- PTA workflow update commit: `e5865e7d02d911868b1a3968ff9dee5b7e69793c`.
+- Added minimal runner diagnostic workflow: `.github/workflows/runner-diagnostic.yml`.
+- Diagnostic workflow commit: `f7fd25c7f000c9a11ac59a1005b47492d715045f`.
+- The PTA run triggered by the latest push was queued at the time of this checkpoint; it must be inspected after runner availability is restored.
+
+### Operational conclusion
+The Python matrix has been removed, but this is not a demonstrated fix for the root cause. The root cause is currently localized to hosted-job startup/runner allocation or account/repository Actions policy, before the first step. Check GitHub account billing and Actions usage, repository Actions settings and any policy restrictions. Once a minimal diagnostic run exposes its shell step and logs, rerun PTA CI and only then validate the full batch artifact. PR #3 remains draft and unmerged.
