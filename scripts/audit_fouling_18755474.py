@@ -168,7 +168,7 @@ def profile_workbook(path: Path) -> dict:
                 if len(vals) < 2:
                     continue
                 key, value = vals[0], vals[1]
-                if key.lower() in {"orcid","email","e-mail","name"} or "@" in value or re.fullmatch(r"\\d{4}-\\d{4}-\\d{4}-\\d{4}", value):
+                if key.lower() in {"orcid","email","e-mail","name"} or "@" in value or re.fullmatch(r"\d{4}-\d{4}-\d{4}-\d{4}", value):
                     continue
                 metadata_kv.append({"field":key,"value":value})
 
