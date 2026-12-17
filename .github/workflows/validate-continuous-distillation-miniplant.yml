@@ -5,11 +5,12 @@ on:
     branches: [main]
     paths:
       - "datasets/continuous-distillation-miniplant-2025/**"
+      - "datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/**"
       - ".github/workflows/validate-continuous-distillation-miniplant.yml"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: continuous-distillation-miniplant-validation-${{ github.ref }}
@@ -37,10 +38,31 @@ jobs:
           if [ -f "${RUNNER_TEMP}/miniplant-validation.log" ]; then
             cat "${RUNNER_TEMP}/miniplant-validation.log" >> "${GITHUB_STEP_SUMMARY}"
           fi
-      - name: Archive validation log
+      - name: Archive validation reports
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: continuous-distillation-miniplant-validation-log
-          path: ${{ runner.temp }}/miniplant-validation.log
+          name: continuous-distillation-miniplant-validation
+          path: |
+            ${{ runner.temp }}/miniplant-validation.log
+            datasets/continuous-distillation-miniplant-2025/validation/
           if-no-files-found: warn
+      - name: Commit reproducible archive profile outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python datasets/continuous-distillation-miniplant-2025/validate_miniplant.py | tee "${RUNNER_TEMP}/miniplant-validation.log"
+            git add datasets/continuous-distillation-miniplant-2025/validation/
+            if ! git diff --cached --quiet; then
+              git commit -m 'Add continuous distillation mini-plant archive integrity and file profile'
+            fi
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push race on attempt $attempt; refreshing main and rerunning audit"
+            sleep 2
+          done
+          exit 1
