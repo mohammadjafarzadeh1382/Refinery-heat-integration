@@ -34,3 +34,17 @@
 - Archive checksum and Parquet structure audit is reproducible.
 - Use only the exact 2023_20261003-1738 manifest and its Parquet schemas for this version.
 - Resolve the stale data-dictionary build reference and confirm Concawe permissions before any plant-level refinery identity use.
+
+
+## Critical heat-intensity lineage audit — 17 December 2026
+
+The refinery master contains 117 refinery facility rows, of which 116 have both production and process-heat demand. The country-level aggregate ratios in `REFINERY-AGGREGATE-SUMMARY.csv` are all 0.600 MWh/t. This is not evidence that 24 national refinery fleets independently exhibit identical measured heat intensity.
+
+The source project's own method documentation states that refinery process heat is generated bottom-up as production multiplied by a route intensity; process heat has no Eurostat final-energy anchor and is summed over curated plant sources. Therefore this field is a model-derived recipe/output, not an independently measured plant heat-demand value. It must not be used to:
+- calibrate or validate a refinery heat-demand model as if it were measured;
+- infer exchanger duty, stream-level temperatures, heat-capacity flow or fouling;
+- claim observed cross-plant or cross-country heat-intensity variation.
+
+Use it only as a model scenario/context variable, clearly labeled as assumed/derived. The new `REFINERY-HEAT-INTENSITY-AUDIT.csv` reports the row counts and ratio range by country. The audit script now computes this explicitly on each run.
+
+Source method reference: IndustryForge documentation, “How it is wired” and “Assumptions register” (process heat is a bottom-up sum of production × intensity): https://git.persee.minesparis.psl.eu/energy-alternatives/industryforge/-/tree/main
