@@ -274,3 +274,14 @@ The archive is suitable for paper development, literature-data synthesis, algori
 - Citation audit found original embedded JSON and BibTeX point to 10.5281/zenodo.17414346 (v1.0.0). The v1.2.0 version DOI is 10.5281/zenodo.22728673; concept DOI is 10.5281/zenodo.17414345. Original source metadata remains unchanged; corrected citation is supplied.
 - Scientific boundary: EU27 sector-level context only. No separate petroleum-refining subsector; 100–400°C cannot be split at 200°C; no plant-level streams, HEN, exchanger or fouling/historian data.
 - Detailed report: datasets/IndustryHeat-EU-2026/QA-REPORT.md. Dedicated CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294 SUCCESS; tested commit 5a161b9bc0e42efe9453d2d37976281b293d21d6; generated archive/analysis outputs commit f7c5db581158ab0665408fe858207f120a729f3c.
+
+
+## 2026-12-17 — EPA Component 1 read-only schema inventory and suitability review
+
+- Original public Component 1 ACCDB was checked against its acquisition manifest: 59,506,688 bytes; SHA-256 `3a0a542b630cab09691b6514e696439e38d476410848d552bbd0cb2542faa171`.
+- Jackcess 5.0.4 / Java 17 inventory opened the database read-only and identified 209 user tables, 1,010 field definitions, eight Access types and zero inventory errors.
+- Useful context fields include process-unit throughput and steam demand; fired-heater heat input, operating hours and air preheat; boiler heat input / steam generation / pressure; cooling-water flow and make-up; and facility fuel-consumption categories.
+- No database row values were exported. Schema review did not identify dedicated stream-level hot/cold HEN, exchanger-network or historian time-series tables.
+- Added reproducible Java inspector, Python metadata validator, generated table/field inventories, schema summary and scientific-suitability review.
+- Schema CI [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) and archive CI rerun [49959101862](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862) both SUCCESS.
+- EPA ICR remains a public facility/unit/energy-context and selected feed-chemistry source, not a stream-level HEN benchmark or raw historian dataset. Component 3 full workbook and Component 4 companion spreadsheets remain unavailable; only nine selected public Component 3 facility records are transcribed.
