@@ -29,7 +29,7 @@ The 2025 Sensors paper, in contrast, provides a detailed profile for one TEMA AE
 4. **Modern model comparison:** The 2024 thesis metadata and 2025 Sensors paper show a later NN/XGBoost/LSTM development direction. The thesis should be obtained before claiming it is the direct source of the 2025 paper.
 5. **Evidence independence:** Multiple papers and abstracts from the same group do not equal multiple independent industrial datasets. Asset identity, historian tags, date ranges and cleaning events must be compared before counting independent cases.
 
-## 4. Implications for Mahras
+## 4. Implications for the independent refinery-fouling project
 
 Keep separate model tasks:
 - **Soft sensor:** estimate unavailable or failed process measurements, with uncertainty and physical consistency checks.
