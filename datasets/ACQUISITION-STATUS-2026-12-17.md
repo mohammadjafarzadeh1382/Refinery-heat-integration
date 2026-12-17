@@ -210,3 +210,14 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - T06 [°C] is missing (“-”) in all 175 rows; zero duplicate full rows. Data are steady-state, not a time series.
 - CI 50016486954 SUCCESS; source review, workbook profile, per-sheet exports, normalized matrix and QA report committed.
 - Remaining: Figure 1 sensor map, Table 2 accuracy, COP/SCOP reproduction and author clarification. Not refinery/fouling data.
+
+
+## 16. Zenodo 6405324 — supercritical CO2 tripartite gas-cooler benchmark
+
+- Source: Zendehboudi, Ye, Hafner, Andresen and Skaugen (2021), International Journal of Heat and Mass Transfer 178, 121641; DOI 10.1016/j.ijheatmasstransfer.2021.121641.
+- Zenodo version DOI 10.5281/zenodo.6405324; CC BY 4.0 in acquisition manifest.
+- One XLSX; 302 steady-state records and 14 named variables; zero duplicate full rows.
+- HX1=105, HX2=92, HX3=105; DHW=106, SH=35, DHW+SH=161; onepass=216, twopass=86.
+- Derived CO2/water pressure drops and temperature differences generated from paired inlet/outlet values for all 302 records; all derived deltas non-negative.
+- CI 50018044750 SUCCESS; source review and data-quality report committed. Not refinery/fouling data.
+- Remaining: sensor uncertainty mapping and independent reproduction of heat-transfer / pressure-drop correlations.
