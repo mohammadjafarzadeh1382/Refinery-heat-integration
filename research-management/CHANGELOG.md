@@ -140,3 +140,15 @@
 - CI schema run 49959125872 SUCCESS؛ خروجی inventory با commit 3b2e0c6318211740244cf587f2924b12340de0d8 ثبت شد.
 - به‌روزرسانی QA-REPORT، COMPONENT-REGISTER، README، MASTER-DATASET-REGISTER، MASTER-CHECKLIST و CURRENT-STATUS.
 - موارد باز: Component 3 full workbook / full non-CBI transcription، Component 4 spreadsheets، دو Component 2 Access database بزرگ، screening اسناد facility submissions؛ no CBI; no raw historian.
+
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست هشتم: EU28 Industrial Process and Waste Heat
+- alias پوشه `EU28-Industrial-Waste-Heat/` با canonical folder `EU28-industrial-waste-heat-2020/` crosswalk شد؛ فقط یک منبع در رجیستر ثبت شد.
+- منبع Mendeley Data Version 1 (2020)، DOI 10.17632/gyxjmvzbx8.1 و licence CC BY 4.0 بررسی شد.
+- workbook اصلی 83,341 بایتی با SHA-256 ثابت حفظ شد؛ دو worksheet به raw cell-grid export شدند.
+- 213 ردیف و 62 گروه process/product؛ refinery subset = 34 ردیف / 9 گروه.
+- تمام-temperature و 15–200°C totals مستقل بازحساب شدند؛ پنج summary/cached-formula checks PASS؛ missingها و temperature ranges به‌صورت source text حفظ شدند.
+- refinery/chemical subset به‌درستی به distillation reboiler/condenser aggregates طبقه‌بندی شد؛ داده generic/anonymized و EU28-scaled با تولید عمدتاً 2016 است، نه plant-specific stream data.
+- CI run 49937681171 SUCCESS؛ source CSVs, workbook inspection, validation summary و QA report از قبل در canonical folder commit شده‌اند.
+- alias README اصلاح و master dataset register به‌روزرسانی شد؛ هیچ دیتاست دومی برای alias ساخته نشد.
+- disposition: CLOSED_FOR_SECTOR_LEVEL_WASTE_HEAT_AND_HEAT_PUMP_SCREENING; NOT_PLANT_LEVEL_HEN; NOT_RAW_HISTORIAN.
