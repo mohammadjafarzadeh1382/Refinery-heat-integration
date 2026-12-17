@@ -855,3 +855,34 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - مستندات metadata/provenance تکمیل‌تر شده‌اند؛ ادغام ردیفی جهانی انجام نشده و نباید انجام شود تا زمانی که گیت‌های فیزیکی، زمانی، واحدی، asset، target و licence پاس شوند.
 - گام بعد: ساخت adapterهای مجزا برای هر منبع قابل دسترس و واجد صلاحیت؛ شروع با sourceهای دارای فایل خام واقعی و تعریف متغیر/واحد روشن. آزمایشگاه، cement-rig، dynamic process، refinery context و refinery streams در cohortهای جدا باقی می‌مانند.
 - CI نهایی قرارداد canonical در run `50075442783` با conclusion=success تکمیل شد؛ هر چهار گام قرارداد، shard، پوشش نمونه‌برداری و موازنه انرژی موفق شدند. پس از ثبت پیوندهای این نتیجه در اسناد QA، یک اجرای تأییدی دیگر نیز در صف/در حال اجراست و باید وضعیت آن جداگانه بررسی شود.
+
+
+## یکپارچه‌سازی canonical، ممیزی پوشش staging و کنترل انرژی — 2026-12-17
+
+- قرارداد canonical نسخه 1.0، ماتریس شش خانواده Fouling، validator و CI اختصاصی ثبت شدند.
+- staging long-form موجود 16,705,742 ردیف در 17 shard دارد؛ معنای هر ردیف یک مقدار سلول منبع است، نه یک مشاهده فرایندی. SHA-256، اندازه فایل، gzip، schema، عرض ردیف، row count و پیوستگی index در CI بررسی شدند.
+- ممیزی پوشش استخراج workbook: 84 sheet از نوع XLSX/XLSM؛ 21 sheet از سقف نمونه‌گیری عبور کرده‌اند؛ حداقل 201,579 سلول غیرخالی در لایه staging باقی نمانده‌اند. استخراج workbook به‌صورت row-major محدود به 5,000 سلول در هر sheet (و 200 سلول برای XLSX داخل CoBra ZIP) است؛ CSVها کامل استخراج می‌شوند. این staging را نباید transcription کامل workbook تلقی کرد.
+- فایل ترکیبی 42 MB که در manifest 17 shard ثبت نشده، legacy/unmanifested است و مرجع authoritative نیست.
+- manifest اصلاح شد تا JSON استاندارد و قابل parse باشد و سیاست نمونه‌گیری را صریحاً ثبت کند.
+- ممیزی انرژی 223 جریان: 207 pass، 10 review، 2 fail، 4 not_testable. چهار جریان Nynas با تغییر فاز/مبنای آنتالپی از آزمون ثابت Cp·ΔT خارج شدند؛ سه قطعه شبیه‌سازی‌شده Nynas review باقی ماندند. دو اختلاف منبعی عمده: PINCHCO Case 23 C10 و Zawiya 2022 C-1. CI canonical نهایی: run `50075128236` SUCCESS.
+- CI بازسازی staging و پروفایل‌سازی: run `50073660478` SUCCESS.
+
+## Cohort آزمایشی مستقل Fouling — Zenodo 18755474
+
+- پنل کاندید فشار/دما با nearest-timestamp و تطبیق فقط در همان configuration/session ساخته شد؛ بدون interpolation و بدون اتصال بین sessionها.
+- خروجی: 275,458 جفت long-form در 6 shard فشرده، 11 session تطبیق‌یافته، 3 session فقط فشار، 2 session فقط دما و 20,571 جفت بدون تطبیق.
+- همه ردیف‌ها از نظر آموزش علمی مدل فعلاً false هستند؛ calibration، معنی SS/TS، هندسه، دبی، بار ذرات و تاریخچه رویدادها کامل نیستند.
+- این داده مربوط به test rig رسوب ذرات در کارخانه سیمان Mokrá است، نه پالایشگاه؛ فقط برای توسعه روش و تحلیل پاسخ فشار/دما به‌صورت cross-domain نگهداری می‌شود.
+- CI پنل: run `50073344529` SUCCESS.
+
+## IndustryForge 2023 — زمینه سالانه پالایشگاه‌ها
+
+- آرشیو Zenodo 23158813، نسخه `2023_20261003-1738`، نسخه نرم‌افزار 0.5.0؛ 30/30 checksum و 23 فایل Parquet تأیید شدند.
+- facility master واقعی: 4,488 ردیف و 4,488 شناسه یکتا؛ 117 ردیف refinery در 24 کشور.
+- anchor ملی refinery: 546.11 Mt/y در 23 کشور؛ مجموع تولید plant-master برابر 548.14 Mt/y است؛ اختلاف 0.371% صرفاً reconciliation/scope check است، نه validation مستقل.
+- مجموع سالانه plant-master: heat demand برابر 328.88 TWh/y، direct electricity برابر 59.20 TWh/y و ETS-verified CO2 برابر 121.93 Mt/y؛ شدت گرمای تجمیعی 0.600 MWh/t یک نسبت screening مشتق‌شده است، نه duty مبدل یا شدت اندازه‌گیری‌شده.
+- منشأ داده: 93 ردیف bottom_up:ets_consistent، 9 ردیف top_down:modelled_activity و 18 ردیف با quantity confidence نامنطبق؛ 101 ردیف energy calibration مبتنی بر verified CO2 و 16 ردیف مبتنی بر production intensity.
+- Data dictionary همراه آرشیو stale است: build `2023_20260815-0517` با 4,645 ردیف و 82 ستون، در برابر آرشیو واقعی `2023_20261003-1738` با 4,488 ردیف و 83 ستون. Parquet schema نسخه آرشیو مرجع است.
+- 93 ردیف refinery دارای حداقل یک Concawe lineage tag هستند؛ شمار مستقیم در id_feed/coord_feed/coord_source برابر 4/4/4 است. هیچ نام، شناسه یا مختصات plant در خروجی aggregate منتشر نشده؛ مجوز هویت‌های مشتق‌شده از Concawe همچنان نیازمند بررسی است.
+- این منبع فقط برای انرژی/تولید/انتشار سالانه و غربالگری سطح بالا مناسب است؛ دما، دبی، duty، Rf، cleaning و historian ندارد. Carrier layer با plant master جمع زده نمی‌شود؛ useful heat و hydrogen نباید به‌عنوان سوخت اضافه شوند.
+- CI IndustryForge: run `50075562206` SUCCESS.
