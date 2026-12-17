@@ -157,3 +157,21 @@ Recommended acquisition priority is high because the stated 61,170 records at 5-
 
 **CLOSED for public-source review and lineage classification.**  
 **OPEN for raw data acquisition, asset crosswalk, laboratory/process timestamp alignment, maintenance-event validation and permission.**
+
+
+## 9. Independent technical-method audit (2026-12-17)
+
+The full 2025 publisher article was re-checked against the repository's evidence register. Confirmed details and reproduction constraints:
+
+- The selected 61,170-row / 5-minute cycle begins immediately after overhaul/cleaning and ends at the next shutdown. The article describes a wider one-year history with two production periods separated by overhaul; the selected cycle is not a continuous full-year record.
+- The 5,000-point initiation/clean baseline (about 2.5 weeks) is an operator-informed assumption. The next 1,000 observations are used to watch early divergence; the paper explicitly distinguishes this from conventional independent test-set accuracy assessment.
+- The rest of the selected series is used for deployment/trend monitoring. No independent refinery, exchanger or external validation series is reported.
+- Short local missing segments were mean-imputed, but the raw missingness mask, exact imputation windows and un-imputed series are not publicly supplied.
+- Laboratory properties include density, BSW, asphaltenes, nitrogen, salt and water. A public machine-readable timestamp/sample-ID alignment to the five-minute historian is not supplied.
+- Fouling resistance is inferred from dirty and model-predicted clean overall heat-transfer coefficients; it is not a direct sensor measurement.
+- The article presents both hot- and cold-side heat-balance equations, but the raw paired values needed to independently reconcile Q_H and Q_C across all rows are unavailable. The public record does not support a validated exchanger energy balance.
+- The effectiveness derivation sets C_min = m_H c_p,H. This case-specific choice must be checked against both heat-capacity rates if data are obtained; it is not a general identity.
+- Reproducing row-level U and R_f requires Cp, geometry, correction factor and LMTD inputs. Although exchanger geometry and mean F≈0.985 are reported, a complete row-level property/historian file is not public.
+- The approximate 175 t CO2 and EUR 12,000 impact uses assumed 95% furnace efficiency and assumed fuel-gas composition, calorific value and emission factor; it is a scenario estimate, not direct stack measurement or audited financial loss.
+
+**Disposition remains:** high-value industrial single-exchanger source evidence and acquisition target; not a local raw dataset, not independent temporal/external validation, and not a validated heat-balance dataset. The 16 evidence rows pass structural/provenance checks only.
