@@ -249,3 +249,27 @@ No author or company has been contacted by this audit. No raw plant data have be
 **Completed:** full six-page article review; four-company/four-refinery provenance; 31-case inventory; Table 1 correlation ranges and temperatures; U and Rf equations; two intercept options; cleaning threshold; all seven-case Table 2 error counts; non-monotonic failure case; and limitations.
 
 **Open:** raw record acquisition, exact observation counts and cadence, date ranges, tag dictionary, company/site mapping, cleaning work orders, IQR row exclusions, coefficient-level reproduction and reuse permission.
+
+
+## 12. Cross-publication lineage update (2026-12-17)
+
+A related paper by the same author group was identified:
+- Mei, X.; Kiyomoto, H.; Kato, S.; Kansha, Y. (2023), “Data-Driven Soft Sensor for Crude Oil Fouling Monitoring in Heat Exchanger Networks,” *IEEE Sensors Journal*, 23(21), 26336–26346, DOI 10.1109/JSEN.2023.3317936.
+- The University of Tokyo Kansha Laboratory publication list confirms the 2023 paper and its author group: https://park.itc.u-tokyo.ac.jp/ykansha/index4.htm.
+- An earlier 2022 SSRN manuscript by the same group, “Data-Driven Model of Crude Oil Fouling in Heat Exchanger Networks and its Application to Cleaning Schedule Optimization,” is also publicly indexed: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4278671.
+
+**Lineage decision:** these works belong to the same research-group / Japanese crude-oil HEN fouling research family and may share underlying industrial data or model development. Public metadata/abstracts do not establish that the 2023 paper reuses all 31 cases in the 2022 CET paper, nor do they identify matching site labels, asset tags, dates or row-level records. Keep them cross-referenced as related publications; do not count them as a second independent Japanese multi-refinery dataset or merge records until a direct dataset crosswalk is available.
+
+## 13. Equation, units and model-use controls
+
+The primary article explicitly distinguishes:
+- conventional fouling resistance: (R_f=1/U-1/U_0);
+- its modified approximation: (R_fcong1/U);
+- the linear processed-volume model: (R_f=aP_{sum}+b);
+- predicted threshold volume: (P_{sum,max}=(R_{f,max}-b)/a).
+
+The article's printed threshold (0.01 mathrm{m^2,h,K,kcal^{-1}}) corresponds to approximately (8.60	imes10^{-3} mathrm{m^2,K,W^{-1}}). Keep the original value/unit and normalized SI value/unit in separate fields. A fitted intercept from Option 2 (minimum observed (R_f)) is an adaptive empirical baseline, not a directly observed clean-state (U_0).
+
+The 2022 article says IQR screening was applied before correlation analysis, but the IQR multiplier, excluded observations and retained sample counts are not reported in a reproducible row-level form. This prevents independent reproduction of the correlation ranges from the public article alone.
+
+**Updated acceptance:** source-evidence review remains closed; row-level acquisition, independent coefficient reproduction, IQR sensitivity, time-forward validation, cross-site generalization and reuse permission remain open.
