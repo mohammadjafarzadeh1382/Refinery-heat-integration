@@ -1,0 +1,4 @@
+﻿package_class,archive_path,archive_bytes,zip_member_count,file_member_count,directory_member_count,uncompressed_file_bytes,compressed_member_bytes,extension_counts_json,nested_archive_count,encrypted_member_count,duplicate_member_name_count,unsafe_member_path_count,zip_crc_status
+all_pollutants_emissions_inventory,EPA/Component-2/non-cbi-all-pollutants.zip,33427290,1,1,0,597458944,33427056,"{"".accdb"": 1}",0,0,0,0,PASS
+HEM_risk_model_inputs,EPA/Component-2/hem-input-files.zip,22115284,113,104,9,93224448,22080956,"{"".xls"": 104}",0,0,0,0,PASS
+refinery_aerial_maps,EPA/Component-2/refinery-aerial-maps.zip,5064971,143,143,0,5226933,5038839,"{"".kmz"": 142, "".xlsx"": 1}",0,0,0,0,PASS
