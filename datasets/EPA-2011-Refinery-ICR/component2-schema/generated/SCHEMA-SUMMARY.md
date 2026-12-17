@@ -1,6 +1,6 @@
 # EPA Component 2 all-pollutants ACCDB — schema inventory
 
-- Generated UTC: 2026-12-17T02:52:49+00:00
+- Generated UTC: 2026-12-17T02:53:42+00:00
 - Source: public Component 2 all-pollutants ACCDB extracted temporarily from the archived non-CBI ZIP.
 - Source bytes: 597,458,944
 - Source SHA-256: f500be380ce63c50a771ed1b52b6442980c755d5525b8cf1afaa65d25249c8c3
@@ -10,9 +10,9 @@
 - Field definitions: 66
 - Access field types: 4
 - Table metadata errors: 0
-- Name-based topic matches: 66
-
-## Interpretation boundary
+- Rows carrying the table-level emissions tag: **66**
+- Field names with their own keyword matches: **17**
+- Rows tagged only because of table context: **49**
 
 schema-keyword-screening.csv is a name-based discovery aid only. It does not prove that a matching field is a measured process variable, energy balance, heat duty, exchanger record or HEN stream.
 This is the public emissions inventory, not a stream-level HEN or refinery Historian database. No source row values were exported. The original ACCDB remains embedded in the immutable ZIP and is not committed as a duplicate binary.
