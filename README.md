@@ -196,3 +196,13 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 
 - [Computational method specification v1](research-management/COMPUTATIONAL-METHOD-SPECIFICATION-v1.md): canonical units, Pinch targeting, evidence classification, uncertainty scenarios, conditional fouling equations and verification tests.
 - [REF-X model input sufficiency audit](research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md): separates a possible nominal/scenario model from unavailable 1,240-day reproduction and independent validation.
+
+
+## Reproducible PTA implementation — 18 December 2026
+
+- [PTA engine usage and method notes](PTA-ENGINE-README.md)
+- [PTA implementation and initial refinery case-run report](research-management/PTA-IMPLEMENTATION-AND-CASE-RUN-REPORT-2026-12-18.md)
+- [Machine-readable PTA case summary](results/pta/CASE-SUMMARY-2026-12-18.csv)
+- [PTA source and artifact provenance manifest](results/pta/PROVENANCE-MANIFEST-2026-12-18.json)
+
+The implementation is a constant-CP sensible-heat Problem Table Algorithm, with unit tests, a JSON output schema, a source-hash-guarded case runner and a GitHub Actions workflow. The verified initial runs cover the Shiraz distillation 2016 table at its reported ΔTmin and the Zawia reformer 2026 table across the declared 10–30 °C sensitivity grid. These are published-table reproductions, not raw Historian or independent sensor-level validation. GitHub Actions status is pending until a workflow run is observed.
