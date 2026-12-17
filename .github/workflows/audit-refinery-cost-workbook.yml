@@ -1,0 +1,45 @@
+name: Audit refinery technology-cost workbook metadata
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/audit_refinery_cost_workbook_metadata.py"
+      - ".github/workflows/audit-refinery-cost-workbook.yml"
+      - "datasets/open-data-2022-plus/raw/14059681/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx"
+      - "datasets/open-data-2022-plus/raw/18142145/The future economic costs and learning rates of technologies from 2021 to 2070.xlsx"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refinery-cost-workbook-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install workbook reader and inspect metadata
+        run: |
+          python -m pip install --disable-pip-version-check openpyxl
+          python scripts/audit_refinery_cost_workbook_metadata.py
+      - name: Commit cost workbook audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/open-data-2022-plus/validation/18142145/cost-workbook-audit
+          if git diff --cached --quiet; then
+            echo "No cost workbook audit changes."
+          else
+            git commit -m "Audit refinery technology cost workbook metadata"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
