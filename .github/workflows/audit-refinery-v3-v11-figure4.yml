@@ -1,0 +1,45 @@
+name: Compare refinery Figure 4 workbook versions v3 and v11
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/audit_refinery_v3_v11_figure4_diff.py"
+      - ".github/workflows/audit-refinery-v3-v11-figure4.yml"
+      - "datasets/open-data-2022-plus/raw/14059681/Figure 4.xlsx"
+      - "datasets/open-data-2022-plus/raw/18142145/Figure 4.xlsx"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refinery-figure4-version-diff
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare Figure 4 workbooks
+        run: |
+          python -m pip install --disable-pip-version-check openpyxl
+          python scripts/audit_refinery_v3_v11_figure4_diff.py
+      - name: Commit version-difference audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/open-data-2022-plus/validation/18142145/version-diff-figure4
+          if git diff --cached --quiet; then
+            echo "No version-diff changes."
+          else
+            git commit -m "Audit Figure 4 v3 v11 version differences"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
