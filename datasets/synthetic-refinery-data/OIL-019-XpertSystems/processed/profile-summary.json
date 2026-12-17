@@ -156,6 +156,18 @@
       "max": "2026-05-22 14:00:11.660081"
     }
   },
+  "quality_flag_count": 1,
+  "quality_flags": [
+    {
+      "table": "cracking_operations.csv",
+      "row_number": 4953,
+      "record_key": "REF_0011_UNIT_003",
+      "field": "conversion_pct",
+      "value": "102.17",
+      "severity": "critical",
+      "rule": "conversion_pct must be within 0..100 percent"
+    }
+  ],
   "structural_checks": {
     "all_schemas_and_rows_match_manifest": true,
     "30_refineries_12_units_each": true,

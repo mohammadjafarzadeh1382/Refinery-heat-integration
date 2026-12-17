@@ -35,6 +35,18 @@
 - Labels cover each unit once; blending has no refinery/unit foreign key.
 - All supplied timestamps parse; ranges are recorded in profile-summary.json.
 
+## Data-quality flags
+
+- Critical physical-domain flags: 1.
+- conversion_pct above 100% is physically impossible and is retained in the source file but excluded from valid-range modelling unless corrected by the publisher.
+- Row-level details are in data-quality-flags.csv.
+
+## Data-quality flags
+
+- Critical physical-domain flags: 1.
+- conversion_pct above 100% is physically impossible; the original row is retained and flagged, not silently corrected.
+- Row-level details are in data-quality-flags.csv.
+
 ## Diagnostic results (not physical validation)
 
 - Tray number vs. distillation temperature Pearson r: 0.005449.
