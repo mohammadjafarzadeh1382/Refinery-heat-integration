@@ -103,7 +103,7 @@ def main():
             reported=num(r.get(reported_field)) if reported_field else None
             derived_mcp_value=num(r.get(derived_field)) if derived_field else None
             if derived_mcp_value is not None: derived_count+=1
-            calculated_q=None; rel=None; status="not_checkable_no_source_mCp"
+            calculated_q=None; rel=None; derived_rel=None; status="not_checkable_no_source_mCp"
             source_basis="none"
             if reported is not None:
                 source_basis="directly_reported"
@@ -134,6 +134,8 @@ def main():
             elif dt<=0.2:
                 status="excluded_near_isothermal"
 
+            # Keep source/stored mCp distinct from a fresh Q/|ΔT| calculation.
+            recomputed_mcp=q_kw/dt if dt>0.2 else None
             # Case 4 preserves source MJ/h and U source units alongside explicitly converted columns.
             q_standard=q_kw
             q_source_unit="MJ_per_h" if q_field=="heat_duty_MJ_per_h" else "kW"
@@ -170,6 +172,8 @@ def main():
                 "heat_duty_source_value":q_source,"heat_duty_source_unit":q_source_unit,
                 "heat_duty_kW_standardized":q_standard,"mCp_source_field":reported_field or derived_field or "",
                 "mCp_source_value":reported if reported is not None else derived_mcp_value if derived_mcp_value is not None else "",
+                "mCp_recomputed_from_Q_deltaT_kW_K":"" if recomputed_mcp is None else round(recomputed_mcp,8),
+                "stored_derived_mCp_difference_percent":"" if source_basis!="derived_not_independent" or derived_rel is None else round(derived_rel,8),
                 "mCp_basis":source_basis,"energy_balance_status":status,
                 "calculated_Q_from_reported_mCp_kW":"" if calculated_q is None else round(calculated_q,8),
                 "relative_difference_percent":"" if rel is None else round(rel,8),
@@ -181,6 +185,8 @@ def main():
                 "source_deltaT":dt,"source_Q":q_source,"source_Q_unit":q_source_unit,
                 "standardized_Q_kW":q_standard,"mCp_field":reported_field or derived_field or "",
                 "mCp_value":reported if reported is not None else derived_mcp_value if derived_mcp_value is not None else "",
+                "mCp_recomputed_Q_over_deltaT":"" if recomputed_mcp is None else round(recomputed_mcp,8),
+                "stored_derived_mCp_difference_percent":"" if source_basis!="derived_not_independent" or derived_rel is None else round(derived_rel,8),
                 "mCp_basis":source_basis,"Q_from_direct_reported_mCp_kW":"" if calculated_q is None else round(calculated_q,8),
                 "relative_difference_percent":"" if rel is None else round(rel,8),"status":status
             })
@@ -200,13 +206,21 @@ def main():
         for row_no,r in enumerate(rows(path),start=2):
             cost_field=pick(r,["annual_cost_per_kW_year"])
             cost=num(r.get(cost_field)) if cost_field else None
-            q_field=pick(r,["heat_duty_kW","heat_duty_MJ_per_h","heat_duty_source_value"])
+            q_field=pick(r,["heat_duty_MJ_per_h","heat_duty_kW","heat_duty_source_value"])
             q=num(r.get(q_field)) if q_field else None
+            q_kw=q/3.6 if q is not None and q_field=="heat_duty_MJ_per_h" else q
+            u_field=pick(r,["U_f_MJ_per_h_m2_K","U_f_source_unit","U_f_kW_m2_K"])
+            u=num(r.get(u_field)) if u_field else None
+            u_unit=str(r.get("U_f_source_unit_text",""))
+            u_kw=u/3.6 if u is not None and "MJ/" in u_unit else u
             utility_rows.append({
                 "case":path.parent.name,"source_file":str(path.relative_to(BASE)),"source_row":row_no,
                 "utility_id":r.get("utility_id",""),"supply_temperature":r.get("supply_temperature_C") or r.get("supply_temperature_K") or "",
                 "target_temperature":r.get("target_temperature_C") or r.get("target_temperature_K") or "",
                 "heat_duty_source_value":"" if q is None else q,"heat_duty_source_field":q_field or "",
+                "heat_duty_kW_standardized":"" if q_kw is None else q_kw,
+                "U_source_field":u_field or "","U_source_value":"" if u is None else u,
+                "U_kW_m2_K_standardized":"" if u_kw is None else u_kw,"U_source_unit_text":u_unit,
                 "annual_cost_source_value":"" if cost is None else cost,
                 "currency":r.get("currency",""),"notes":r.get("notes","")
             })
@@ -274,7 +288,8 @@ def main():
       "## Case-specific findings","",
       "- Case 2 large 3H2C: mCp is derived, not source-reported. Two stored values (H2 and C2) do not reproduce the displayed Q/|ΔT| to 0.1%; they are retained and flagged, not corrected. The 376°C hot utility is above the maximum process-stream supply temperature (343°C); its utility type remains unclear.",
       "- Case 3 Björk-Westerlund: all five directly reported mCp values are independently balance-consistent. Utility duties are not reported in Table 3.1; do not fill blanks from network results.",
-      "- Case 4 Barbaro-Bagajewicz: source duty and U*f are MJ/h-based. The explicit conversion factor is 3.6 to kW; source and converted columns remain separate. The cooling utility duty is zero as transcribed.",
+      "- Case 4 Barbaro-Bagajewicz: source duty and U*f are MJ/h-based. The explicit conversion factor is 3.6 to kW; stream and utility source values remain separate from standardized kW values. The cooling utility duty is zero as transcribed.",
+      "- Case 2 stored derived mCp values remain unchanged; a separate Q/|ΔT| recomputation column is provided for audit and correction review."
       "- Case 5.2 and 5.3 Ziyatdinov: several ΔT=0.1 K services are near-isothermal/latent; no sensible mCp should be inferred. Heat-pump case is stored separately and not recomputed without full source assumptions.",
       "- Case 5.4 Ziyatdinov: stored derived mCp reproduces Q/|ΔT|; it is a derived field, not independent source validation. Table 5.5 and 5.6 target scenarios are distinct; do not mix the 10 K and 4 K EMAT data.",
       "- Case 7 Ciric-Floudas 4H3C: mCp is blank in the source; no mCp inference is used. It is not the 3H3C six-stream Case 7 in PINCHCO-Benchmarks.",
