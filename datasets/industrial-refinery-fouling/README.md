@@ -75,3 +75,11 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - Grandpuits hydraulic simulation is explicitly preliminary and was still under validation with the refinery at publication.
 - No row-level Historian export, timestamps, cadence or full tag dictionary is publicly supplied.
 - Dossier: `TOTAL-NORMANDY-GRANDPUITS/README.md`; evidence ledger and CI validator are stored in that folder.
+
+
+## Petrobras FoulingTR (2024 keynote, evidence dossier completed 2026-12-17)
+
+- The PSE-BR 2024 proceedings keynote reports an 18-year programme, real-time flow/temperature inputs, a rigorous PHT/HX digital twin and implementation across more than 20 distillation units.
+- FoulingTR outputs include PHT efficiency, exchanger efficiency, operational/clean U and Rf; these are model-derived KPIs, not direct raw sensor tags.
+- No raw time series, sampling cadence, unit-level tag dictionary or cleaning event table is published in the keynote.
+- Dossier: `PETROBRAS-FOULINGTR/QA-REPORT.md`; 15-row evidence ledger and CI validator committed.
