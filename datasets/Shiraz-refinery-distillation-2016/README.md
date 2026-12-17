@@ -34,3 +34,15 @@ This is a refinery-specific published operating-data case suitable for reproduci
 ## Source citation
 
 Khorshidi, J., Zare, E., and Khademi, A.R. (2016). “Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery.” *International Journal of Energy and Power Engineering*, 10(9), 1269–1274.
+
+
+## Detailed QA update — 17 December 2026
+
+A reproducible engineering audit is now available in `QA-REPORT.md` and `validate_shiraz_hen.py`. It confirms:
+- Seven stream rows (five hot, two cold); FCP × endpoint temperature span reproduces source Q within 0.01683%.
+- Hot/cold stream duty totals are 25,813.2/25,813.4 kW; the 0.2 kW residual is consistent with printed precision. Six exchanger schedule duties sum to 25,813.2 kW.
+- LMTD-based area reproduction agrees with all six reported areas within 0.038 m².
+- The Table II capital-cost formula reproduces E101–E105. E129's reported cost matches three 230 m² units (E129 A/B/C) rather than one 690 m² unit; this grouped interpretation is supported by Figure 2 and cost arithmetic, while the article's "six heat exchangers" wording is retained as a schedule-entry count.
+- An unresolved segment-level issue remains: applying global stream FCP to each Table III exchanger-side temperature interval produces discrepancies as large as 1,156.9 kW, even though stream/network total duties reconcile closely. These are documented in `validation/exchanger-side-duty-consistency.csv`; no source values are corrected.
+
+The case remains a published steady-state benchmark, not raw Historian or independent measured-duty validation.
