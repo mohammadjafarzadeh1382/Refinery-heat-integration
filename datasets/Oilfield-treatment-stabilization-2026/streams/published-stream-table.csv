@@ -1,0 +1,7 @@
+stream_id,stream_name,stream_type,source_Ts_C,source_Tt_C,mass_flow_t_h,specific_heat_kJ_kg_K,source_CP_kW_K,heat_transfer_coefficient_alpha_kW_m2_K,source_deltaH_text,interpreted_deltaH_kW,interpretation_status,source_locator
+1,Commercial oil,hot,46.3,10,244.7,2.052,139.5,0.3,5063.1,5063.1,source_value_as_printed,Table 1
+2,Bottom water,hot,44.4,11,228.8,4.317,274.0,0.8,9151.6,9151.6,source_value_as_printed,Table 1
+3,Exhaust gases,hot,326.7,150,3.3,1.101,1.01,0.02,178.3,178.3,source_value_as_printed,Table 1
+4,Crude oil,cold,10,46.3,508.2,3.00,423.5,0.8,15.373,15373,interpreted_as_thousands_separator_from_CP_times_deltaT,Table 1
+5,Fuel gas,cold,5,900,0.295,3.5,0.3,0.02,268.5,268.5,source_value_as_printed; CP_rounded_to_0.1,Table 1
+6,Combustion air,cold,5,900,2.427,0.999,0.7,0.02,626.5,626.5,source_value_as_printed; CP_rounded_to_0.1,Table 1
