@@ -987,3 +987,9 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Grandpuits: E31AB و E31CD مقایسه شده‌اند؛ مدل هیدرولیکی در متن منبع preliminary و در حال اعتبارسنجی با پالایشگاه اعلام شده است.
 - 22 ردیف شواهد، README، QA-REPORT، validator و workflow CI ساخته شدند. رجیستر اصلی و رجیستر صنعتی fouling هر دو به‌روزرسانی شدند.
 - داده خام Historian، timestamps، cadence و tag dictionary در منبع عمومی نیستند؛ نمودارها به‌عنوان raw data استفاده نشدند.
+
+ 
+### نتیجه CI خانواده TOTAL
+- workflow run 50082772112 با conclusion=success پایان یافت.
+- 22 ردیف شواهد، تفکیک دو سایت، وضعیت illustrative برنامه Normandy و preliminary بودن مدل هیدرولیکی Grandpuits تأیید شد.
+- این PASS فقط validator منبع است و اعتبارسنجی Historian یا مدل نیست.
