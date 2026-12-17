@@ -2,6 +2,7 @@
 
 **Review date:** 17 December 2026  
 **Version DOI used for the archived files:** https://doi.org/10.5281/zenodo.18755474  
+**Related DOI indexed by OpenAIRE:** https://doi.org/10.5281/zenodo.18755473 (likely the concept-level DOI; exact mapping should be confirmed from Zenodo record metadata before citation).  
 **Zenodo record:** https://zenodo.org/records/18755474  
 **Dataset title:** Dataset for publication “Heat Exchanger Design Framework for Particle-Contaminated Waste Heat through Environmental Assessment and Fouling Parameter Characterization”  
 **Creators:** Ján Daxner; Zdenek Jegla; Dominika Fialová; Bohuslav Kilkovský; Xuexiu Jia  
@@ -19,7 +20,7 @@ This is experimental heat-exchanger / waste-heat evidence. It is not a refinery 
 
 ## 2. Archived files
 
-All eight files are present under `raw/18755474/` and passed the Zenodo source-checksum and SHA-256 checks in CI.
+All eight files are present under `raw/18755474/` and passed the Zenodo source-checksum and SHA-256 checks in CI. OpenAIRE indexes both 18755473 and 18755474 for the same title; Zenodo normally distinguishes a concept DOI from a version-specific DOI, so cite the exact version DOI for reproducibility and verify the concept/version mapping in record metadata.
 
 | File | Source-described content |
 |---|---|
