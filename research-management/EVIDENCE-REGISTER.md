@@ -147,3 +147,13 @@
 | EV-068 | بازاستخراج Case 24 و QA مستقل جریان/utility | datasets/PINCHCO-Case-24-Crude-Fractionation/validation/PREPROCESSING-AND-BENCHMARK-QA-REPORT.md؛ processed/streams.csv؛ processed/utilities.csv | 13 stream، 11 hot و 2 cold؛ max duty residual 0.05 kW؛ aggregate balance −0.02 kW؛ Table 24.2 cost checks pass |
 | EV-069 | نتایج شبکه و reduced-grid | processed/network-results.csv؛ processed/reduced-grid-bands.csv | 23 result records؛ 18 Table 24.3 scenarios؛ 15 rows of Table 24.4; source-reported topology limits documented |
 | EV-070 | CI اعتبارسنجی Case 24 | scripts/validate_pinchco_case24.py؛ .github/workflows/validate-pinchco-case24.yml؛ run 50046880287 | SUCCESS؛ validation checks source transcription/accounting; does not re-synthesize HEN |
+
+
+## 14. ممیزی نهایی رجیستر و بستن موارد مستنداتی — 2026-12-17
+
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-068 | ممیزی عمومی EPA و Swedish و تعیین مرز acquisition | literature/EPA-SWEDISH-PRIMARY-SOURCE-AUDIT-CLOSEOUT-2026-12-17.md؛ datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md | ممیزی شواهد عمومی موجود بسته شد؛ workbookها، ACCDBها، attachment screening و جدول 212 جریان همچنان دریافت/تکمیل نشده‌اند |
+| EV-069 | ممیزی منبع اولیه Preem و REF-X | literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md | ممیزی شواهد منتشرشده بسته شد؛ raw historian و crosswalk دقیق ردیف‌ها دریافت نشده‌اند |
+| EV-070 | ممیزی Brazil و Petrobras و بازتولید محاسبات | literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md؛ literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv؛ datasets/industrial-refinery-fouling/PETROBRAS-FOULINGTR/source-evidence.csv | ledger پتروبراس 70 ردیف؛ کنترل‌های عددی منتشرشده بازحساب شده؛ raw data و مرز 25/35 HX همچنان باز |
+| EV-071 | بستن اداری رجیسترها و اسناد | research-management/REGISTER-AND-DOCUMENTATION-CLOSEOUT-2026-12-17.md | شمارش‌ها و وضعیت P0-05/P0-06/P0-07 تفکیک شد؛ P0-06 و موانع خارجی صریحاً باز باقی ماندند |
