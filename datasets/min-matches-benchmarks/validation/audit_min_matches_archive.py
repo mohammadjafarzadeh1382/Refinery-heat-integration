@@ -26,7 +26,7 @@ def num(x):
     return v
 
 def parse_muc(path):
-    dtmin=None; rec=[]; bad=[]; seen=set(); comments=0
+    dtmin=None; rec=[]; bad=[]; review=[]; seen=set(); comments=0
     for ln,line in enumerate(path.read_text(encoding="utf-8-sig").splitlines(),1):
         t=line.strip()
         if not t: continue
@@ -38,20 +38,24 @@ def parse_muc(path):
             else: dtmin=num(p[1])
             continue
         m=re.fullmatch(r"(HS|CS|HU|CU)\d+",p[0],re.I)
-        if not m or len(p)!=4:
+        if not m or len(p)<4:
             bad.append((ln,p[0],"unknown record or wrong number of columns")); continue
         ident=p[0]; role=m.group(1).upper()
         if ident in seen: bad.append((ln,ident,"duplicate record ID"))
         seen.add(ident)
         try: tin,tout,val=map(num,p[1:4])
         except Exception as e: bad.append((ln,ident,str(e))); continue
-        if role in ("HS","HU") and tin<tout: bad.append((ln,ident,"hot inlet below outlet"))
-        if role in ("CS","CU") and tin>tout: bad.append((ln,ident,"cold inlet above outlet"))
+        if role=="HS" and tin<tout: bad.append((ln,ident,"hot process inlet below outlet"))
+        if role=="CS" and tin>tout: bad.append((ln,ident,"cold process inlet above outlet"))
+        if role=="HU" and tin<tout: review.append((ln,ident,f"hot utility inlet below outlet ({tin} -> {tout}); retain source order pending primary-source check"))
+        if role=="CU" and tin>tout: review.append((ln,ident,f"cold utility inlet above outlet ({tin} -> {tout}); retain source order pending primary-source check"))
+        extra=" ".join(p[4:])
+        if extra: review.append((ln,ident,"extra source columns preserved without interpretation: "+extra))
         if val<=0: bad.append((ln,ident,"FCp or utility cost non-positive"))
-        rec.append({"id":ident,"role":role,"Tin":tin,"Tout":tout,"value":val,"source_line":ln})
+        rec.append({"id":ident,"role":role,"Tin":tin,"Tout":tout,"value":val,"extra_source_fields":extra,"source_line":ln})
     if dtmin is None or dtmin<=0: bad.append((0,"DTmin","missing or non-positive"))
     counts=Counter(r["role"] for r in rec)
-    return {"dtmin":dtmin,"records":rec,"counts":counts,"bad":bad,"comments":comments}
+    return {"dtmin":dtmin,"records":rec,"counts":counts,"bad":bad,"review":review,"comments":comments}
 
 def parse_mip(path):
     cost=n=m=k=None; qh={}; qc={}; R={}; bad=[]
@@ -140,6 +144,8 @@ def main():
         rel=str(p.relative_to(BASE/"raw")); a=parse_muc(p); rawmap[rel]=a
         for ln,rec,issue in a["bad"]:
             flags.append({"file":str(p.relative_to(BASE)),"row":ln,"record":rec,"severity":"critical","issue":issue})
+        for ln,rec,issue in a["review"]:
+            flags.append({"file":str(p.relative_to(BASE)),"row":ln,"record":rec,"severity":"review","issue":issue})
         c=a["counts"]; counts={x:c.get(x,0) for x in ("HS","CS","HU","CU")}
         muc_profiles.append({"file":rel,"DTmin":a["dtmin"],"HS":counts["HS"],"CS":counts["CS"],
                         "HU":counts["HU"],"CU":counts["CU"],"MNM_n_expected":counts["HS"]+counts["HU"],
@@ -148,6 +154,7 @@ def main():
             muc_records.append({"source_file":rel,"record_id":r["id"],"role":r["role"],
                                 "Tin_source":r["Tin"],"Tout_source":r["Tout"],
                                 "FCp_or_utility_cost_source":r["value"],
+                                "extra_source_fields":r["extra_source_fields"],
                                 "units":"not explicitly stated in source .dat; not converted"})
     for p in mip:
         rel=str(p.relative_to(BASE/"mip_instances")); a=parse_mip(p)
