@@ -93,3 +93,17 @@ No newly screened source qualifies as an openly available raw crude-refinery hea
 - https://www.nature.com/articles/s41597-026-07665-7
 - https://www.sciencedirect.com/science/article/pii/S0957582025011516
 - https://labs.sciety.org/articles/by?article_doi=10.31224/8107
+
+
+## 9. No-response policy — 2026-12-17
+
+A user-reported author request with no reply has been recorded in the data-request register as `USER-REPORTED SENT — UNVERIFIED / NO RESPONSE REPORTED` because its exact REQ identifier, recipient, date and receipt were not provided in the report. It is not silently mapped to a particular author or request.
+
+Operational rule:
+1. If the original send date is known, allow one concise follow-up after 7–14 days.
+2. If there is still no response after that follow-up and a further reasonable waiting period, mark the acquisition path `NO RESPONSE / ACQUISITION BLOCKED` for this research cycle.
+3. Do not repeatedly contact authors or imply that silence grants permission.
+4. Continue with legally reusable public data and bounded claims; record the missing cohort as a limitation.
+5. Reopen only if the author/data owner responds or a verifiable public release appears.
+
+No follow-up has been sent by the project in this update.
