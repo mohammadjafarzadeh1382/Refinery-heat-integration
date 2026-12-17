@@ -1,0 +1,16 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+PTBR-001,Proceedings metadata,Event,III Brazilian Congress on Process Systems Engineering,text,source_reported,PSE-BR 2024 proceedings
+PTBR-002,Proceedings metadata,Presentation title,FoulingTR – An 18y review of Petrobras real time preheat train efficiency monitoring and cleaning,text,source_reported,Keynote listed on page 11
+PTBR-003,Author affiliation,Organization,Petrobras R&D Center CENPES,text,source_reported,Authors listed with CENPES/PDIPL/REF/GOE affiliation
+PTBR-004,Abstract,Monitoring programme duration,18,years,source_reported,Programme duration not proof of continuous complete CSV
+PTBR-005,Abstract,Implemented units,more_than_20,distillation_units,source_reported,Multi-unit implementation
+PTBR-006,Abstract,Operational inputs,real_time_flow_and_temperature,variable_classes,source_reported,Measured operational inputs as described
+PTBR-007,Abstract,Digital twin,rigorous_PHT_and_HX_simulation,text,source_reported,In-house FoulingTR tool
+PTBR-008,Abstract,Network KPI,global_PHT_efficiency,time_varying_KPI,source_reported,Model/tool output
+PTBR-009,Abstract,Exchanger KPIs,efficiency_and_operational_clean_U_and_Rf,time_varying_KPI,source_reported,Model/tool outputs; not necessarily direct sensor tags
+PTBR-010,Abstract,Cleaning decision support,simulate_energy_recovery_after_HX_cleaning,text,source_reported,Counterfactual model calculations
+PTBR-011,Abstract,Dynamic fouling equations,incorporated,status,source_reported,Programme evolution described
+PTBR-012,Availability,Raw Historian rows,not_disclosed,status,repository_assessment,No public row-level export or data endpoint identified
+PTBR-013,Availability,Sampling cadence and timestamps,not_disclosed,status,repository_assessment,Do not infer from term real-time
+PTBR-014,Availability,Per-unit asset tags and data dictionary,not_disclosed,status,repository_assessment,No full unit-by-unit tag map in keynote abstract
+PTBR-015,Availability,Cleaning event records,not_disclosed,status,repository_assessment,No actual event table included in proceedings abstract
