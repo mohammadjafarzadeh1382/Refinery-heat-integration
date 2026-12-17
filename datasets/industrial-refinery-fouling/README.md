@@ -59,3 +59,10 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - data-request-templates.md
 
 **Current status: no full raw refinery Historian dataset was downloaded in this audit.** Rijeka is the most concrete acquisition opportunity because its paper explicitly offers the data on request.
+
+## Algiers refinery (new evidence family, 2026-12-17)
+
+- Algiers E101 CBA/FED and E102 publications are cross-referenced in ALGIERS-REFINERY/.
+- Two 2025 papers report the same E101 CBA 290-day campaign; do not count them as independent data sources before raw-row crosswalk.
+- Published flow ranges differ and the SAGE reciprocal-U RFC unit basis requires clarification. No raw historian has been acquired.
+- Full audit: ALGIERS-REFINERY/SOURCE-LINEAGE-REVIEW-2026-12-17.md.

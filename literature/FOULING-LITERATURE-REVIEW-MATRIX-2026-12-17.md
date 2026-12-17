@@ -173,3 +173,18 @@ The full Radhakrishnan et al. article has now been extracted into `MALAYSIA-2007
 The full six-page Kansha et al. (2022) article has been reviewed and archived in `JAPAN-FOUR-REFINERIES-2022-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md`. It reports actual plant data supplied by four Japanese oil companies for four anonymized refinery sites A–D, with 31 data sets in aggregate (14, 12, 3 and 2). The target exchangers are the final/high-temperature shell-and-tube units before the furnace. The analysis uses U versus cumulative processed volume and two options for a linear Rf model and cleaning threshold forecast.
 
 The 31 are source-reported operational data sets, not observation row counts. Individual timestamp coverage, sampling cadence and row-level tag dictionaries are absent. The quantitative cleaning-time error distribution is validated only on seven qualifying series from refinery A, not on all four refineries. The paper explicitly cautions that one common fouling model cannot be applied unchanged across different refinery processes and crude feeds.
+
+## 15. Algiers refinery evidence-family update — 2026-12-17
+
+### FOU-36 — Algiers refinery linked evidence family (not five independent datasets)
+
+Harche et al. (2014), Harche et al. (2016), Harche & Mouheb (2022), and Kouidri et al. (2025, Eng and Advances in Mechanical Engineering) are cross-linked as one Algiers refinery evidence family spanning early E101 CBA/FED, separate E102 evidence, and a 2019 E101 CBA campaign described by two 2025 papers. The two 2025 papers share the same reported asset and 290-day date range; exact row-level identity is not proven. The raw series is not present in the repository.
+
+### Discrepancies requiring author clarification
+
+- The 2025 Eng paper reports crude-oil flow 111.6–439.2 kg/s and head-reflux flow 127.73–499 kg/s; the SAGE paper reports 23.50–92.72 kg/s and 23.22–91.42 kg/s. Do not assume one common unit conversion reconciles both streams.
+- The SAGE paper writes RFC = 1/Us − 1/Up, lists U in kW/(m²·°C), but labels RFC values in m²·°C/W. The apparent reciprocal-unit factor of 10³ remains unresolved; preserve printed values and units.
+- The 2025 CFN/RN performance values are paper-reported, not independently reproduced. The published 70/15/15 split does not establish a chronological future holdout.
+- E102 pressure-drop gauge/theoretical discrepancies are source evidence, not errors to be silently resolved.
+
+Detailed audit: literature/ALGIERS-REFINERY-FOULING-LINEAGE-AUDIT-2026-12-17.md. Request specification is DRAFT / NOT SENT; no author contact was made.
