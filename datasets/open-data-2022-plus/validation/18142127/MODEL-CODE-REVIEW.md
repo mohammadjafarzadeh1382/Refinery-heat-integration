@@ -2,30 +2,79 @@
 
 **Review date:** 17 December 2026  
 **Zenodo record:** https://zenodo.org/records/18142127  
-**Related dataset concept DOI:** https://doi.org/10.5281/zenodo.11200978  
-**Associated article:** Ma et al. (2026), “The decarbonization pathways and mitigation cost of global oil refineries,” *Nature Chemical Engineering*, 3, 298–310. DOI https://doi.org/10.1038/s44286-026-00394-z.
+**Version DOI:** https://doi.org/10.5281/zenodo.18142127  
+**Concept DOI:** https://doi.org/10.5281/zenodo.11200978  
+**Paired data record:** https://zenodo.org/records/18142145 (v11)  
+**Historical data version:** https://zenodo.org/records/14059681 (v3)  
+**Associated article:** Ma et al. (2026), “Plant-level decarbonization pathways and mitigation costs of global oil refineries,” *Nature Chemical Engineering*, 3, 298–310. https://doi.org/10.1038/s44286-026-00394-z.
 
-## Scope
+## 1. Scope and provenance
 
-This record contains the model-code archive paired with data record 18142145 under concept DOI 10.5281/zenodo.11200978, associated with the global refinery decarbonization pathways and mitigation-cost study. It is a reproducibility artifact, not an independent process-stream dataset.
+Zenodo records 14059681 (v3), 18142145 (v11) and 18142127 (model archive) identify concept DOI 10.5281/zenodo.11200978. Preserve the two data versions separately and retain the model-code ZIP as a separate reproducibility artifact. The model archive is not an independent process-stream dataset.
 
-## Safety and audit boundary
+## 2. Archive inventory
 
-- Preserve the original ZIP and verify its checksum.
-- Inventory archive paths, file types, sizes, nested archives and README/instructions.
-- Extract source code only into a separate validation workspace if required; do not execute scripts, notebooks, macros, binaries or install dependencies during inventory.
-- Identify input datasets, technology-cost assumptions, emission factors, scenario parameters and output files.
-- Compare referenced input filenames with the v11 data record 18142145.
-- Record the archive's explicit license and dependency licenses before reuse.
+- Original archive: `raw/18142127/refinery cost.zip`.
+- Compressed size: 33,619,878 bytes.
+- SHA-256: `e40084c7e905a5417cfad38186d9fc66ac15e2f7660738f5e13612a4cc6252b1`.
+- ZIP entries: 54 files; total uncompressed size 236,471,790 bytes.
+- Static extraction: 13 R scripts and one MATLAB source file; the archive also contains an `.RData` workspace and `.Rhistory`.
+- The archive README specifies R 4.3.1, RStudio 2023.06.1 and MATLAB 2019.
+- Static package scan found `dplyr`, `tidyverse`, `parallel` and `triangle`; package versions are not pinned and no common dependency lockfile was found.
+- The Zenodo acquisition manifest records CC BY 4.0. No separate LICENSE file was found inside the ZIP; retain the Zenodo record metadata as the license provenance.
 
-## Required reproducibility checks
+Inventory outputs:
+- `archive-inventory.csv` — member paths, compressed/uncompressed sizes, extensions and CRC32.
+- `archive-summary.json` — archive hash, file counts, extension counts and extracted source inventory.
+- `README-AND-CONFIG-EXCERPTS.md` — extracted archive README text.
+- `source/` — source files extracted for static inspection only.
 
-1. Determine language/runtime and package versions.
-2. Locate entry points and configuration files.
-3. Map each model input to a versioned v11 dataset file.
-4. Identify hard-coded assumptions, default values and missing data handling.
-5. Check scenario definitions for the four efficiency measures and nine decarbonization technologies.
-6. Reproduce a small documented example only after static review and in a controlled environment.
-7. Compare reproduced outputs with the 2026 article and its uncertainty analysis.
+## 3. Static reproducibility findings
 
-**Interim disposition:** MODEL REPRODUCIBILITY ARTIFACT; DO NOT EXECUTE UNTIL STATIC INVENTORY, INPUT MAPPING AND LICENSE REVIEW ARE COMPLETE.
+**No R or MATLAB code was executed.** Findings below come from text inspection and comparison of referenced paths with the ZIP inventory and extracted script outputs.
+
+### 3.1 Non-portable file paths
+
+All 13 extracted R scripts and the MATLAB script contain absolute Windows drive paths, principally `D:/refinery cost/...`. The scripts will not run unchanged in the GitHub Actions Linux environment or on another workstation. A configurable project root and relative paths are required.
+
+### 3.2 Unresolved and inconsistent input filenames
+
+The following path issues were found:
+
+| Source file | Line | Referenced path / issue | Audit result |
+|---|---:|---|---|
+| `decarbonization_pathway_model_for_stated_policy_scenario.R` | 3055 | `accelerated deployment with bio-refinery scenario for Stated Policy Scenariocsv` | Missing dot before `csv`; no matching archive member or producer output |
+| `mitigation_cost_and_mitigation_potential_of_oil_refineries.R` | 156 | `Accerlated deployment scenario.csv` | Misspelling; producer/archive name is `Accelerated deployment scenario.csv` |
+| Same file | 308 | `accelerated deployment with bio-refinery.csv` | Does not match producer/archive name `accelerated deployment with bio-refinery scenario.csv` |
+| `data_processing_for_oil_refining_costs.R` | 263 | `ealynewresultCCShydrogen.csv` | Not present in ZIP and not generated by any extracted `write.csv` call |
+| Same file | 349 | `newresultearlybiorefinery.csv` | Not present in ZIP and not generated by any extracted `write.csv` call |
+
+The latter two files may have been produced in an earlier, unarchived workflow, but the available archive does not establish that. They remain unresolved inputs, not verified outputs. Other intermediate files referenced by the cost-processing script also need a complete producer/consumer crosswalk.
+
+### 3.3 Monte Carlo reproducibility
+
+The four uncertainty/sensitivity R scripts use triangular random sampling (`rtriangle`) and sampling calls, and create parallel clusters. No `set.seed()` call was found in the extracted R scripts. Consequently, stochastic outputs cannot be assumed to reproduce exactly between runs. A documented, fixed seed policy and recorded RNG/parallel settings are required before numerical reproduction.
+
+### 3.4 Dependency and runtime gaps
+
+The README gives broad runtime versions but not package versions. The archive has no `renv.lock`, package lockfile or complete dependency manifest. The exact version of the `triangle` package and the parallel execution environment therefore remain unpinned.
+
+## 4. Data/model linkage
+
+The v11 data record contains the input workbooks and two uncertainty CSVs. The model ZIP contains scenario scripts and precomputed CSV outputs. The source review must map each model input to an exact v11 file or a reproducibly generated intermediate file. Filename similarity alone is not sufficient evidence of a valid mapping.
+
+## 5. Safe next steps before execution
+
+1. Preserve and checksum the original ZIP; do not modify extracted originals.
+2. Build a filename-level producer/consumer dependency graph for every `read.csv` and `write.csv` call.
+3. Resolve the filename mismatches and identify the two unarchived intermediate inputs.
+4. Replace hard-coded Windows paths in a separate, controlled reproduction copy—not in the archived source.
+5. Pin R/MATLAB and package versions; record the operating system and parallel backend.
+6. Add a deterministic random-seed policy for every uncertainty run.
+7. Run a small documented example in an isolated environment only after static review, then compare outputs with the article and its uncertainty analysis.
+
+## 6. Scientific-use boundary
+
+The paired dataset/model supports plant-level and process-unit-level refinery decarbonization pathways, emissions and mitigation-cost analysis. It does **not** provide the complete hot/cold stream table, stream temperatures, mass flows, heat-capacity flow rates or exchanger mapping required for Pinch/HEN design. Do not convert annual plant/process-unit emissions or kg/bbl intensities into exchanger duties without independent throughput and stream data.
+
+**Disposition:** ARCHIVED AND CHECKSUMMED; STATIC INVENTORY COMPLETED; MODEL EXECUTION AND NUMERICAL REPRODUCTION NOT APPROVED YET. The path, dependency and stochastic-seed issues above must be resolved first.
