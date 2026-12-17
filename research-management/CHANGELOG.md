@@ -202,3 +202,14 @@
 - scientific suitability review، README/QA addendum، master register، checklist، current status و dataset index به‌روزرسانی شدند.
 - CI runs 49953005759 و 49953349492 هر دو SUCCESS.
 - disposition: CLOSED_FOR_ALGORITHMIC_MUC_MNM_BENCHMARK_AUDIT; EXCLUDE_FROM_REAL_REFINERY_STREAM_COUNTS; NOT_HISTORIAN; NO_SOLVER_REPRODUCTION_CLAIM.
+
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست سیزدهم: Nynas refinery distillation case
+- پایان‌نامه Chalmers (Gunnarsson & Magnusson, 2011) و Table5 / Figure14 بررسی شدند.
+- 22 segment حفظ شد؛ Table5: 15 Hot/7 Cold؛ normalized: 16 hot/6 cold؛ تعارض segment9 با label=Cold اما 110→45°C، Q=−83kW و Figure14 red/hot ثبت شد.
+- 9 قطعه HYSYS (5A/B/C,10A/B/C,11A/B/C) ثبت؛ 3 phase-change segment (5B/10B/11B) از sensible mCpΔT screen خارج شدند؛ stream8 source-derived CP از مستقل‌سنجی خارج شد.
+- 22/22 ردیف به canonical file متصل شدند؛ count واقعی core-streams-canonical-v1.csv برابر223 رکورد است و README اشتباه190 اصلاح شد.
+- 18 eligible rows؛ 9 اختلاف بیش از1% و 3 بیش از5% باقی ماندند؛ به‌عنوان consistency flags، نه measurement errors.
+- data-period ambiguity بین روش (5 May–August2010) و uncertainty section (یک summer month / one mode) ثبت شد؛ هیچ time series فرض نشد.
+- validator پایتون، read-only CI workflow، scientific suitability review، README، master register، checklist، status و dataset index به‌روزرسانی شدند.
+- disposition: CLOSED_FOR_PUBLISHED_AVERAGED_DISTILLATION_CASE_QA; MIXED_MEASURED_SIMULATED_DERIVED_PROVENANCE; NOT_RAW_HISTORIAN; NOT_FOULING_TIMESERIES.
