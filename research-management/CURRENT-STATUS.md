@@ -1500,3 +1500,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Full calculation: `research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md`.
 - Status: 2024/2026 selected for reproducible PTA; 2022 retained as a conflicting source record pending original HINT input or author clarification. This is not independent plant validation.
 - PTA CI path filters now include the Zawiya CDU 2026 CSV for both push and pull_request events. Latest workflow run 50157358447 still failed with both jobs returning steps=null and logs_url=null; root cause remains undetermined.
+
+
+## PTA v0.1 next-step checkpoint — 2026-12-18
+
+- The source-hash-guarded runner contains seven declared executions: Shiraz (1), Zawia reformer sensitivity (5), and Zawiya CDU (1). All three CSV source files were fetched from the branch and their current Git blob SHA-1 values match the runner guards.
+- `PTA-ENGINE-README.md` was corrected from six to seven cases and verified after commit `8b94351508f02eb0a8880c2b66dee84611b23e36`.
+- GitHub Actions run `50157847677` was retried (attempt 2) and failed again. Both matrix jobs expose empty step lists; job-log retrieval returns 404/BlobNotFound. The failure stage and cause remain unknown; do not classify it as a code/test failure or a pass.
+- The current summary CSV is still the six-row version; the provenance manifest is still the old two-source version. The seven-run JSON batch and regenerated summary/manifest have not been verified or committed. No seven-run result is asserted here.
+- PR #3 remains open, draft and unmerged. Merge is blocked pending verified seven-run regeneration, diagnosable/passing CI, and independent review.
+- Next action: execute the exact repository runner in a working Python environment, validate all seven JSON outputs against Draft 2020-12 schema, rerun pytest and compileall, then update and verify the batch JSON, summary CSV and manifest. If execution remains unavailable, preserve the blocker explicitly rather than inserting expected values as if generated output.
