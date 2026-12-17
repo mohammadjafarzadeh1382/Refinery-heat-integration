@@ -32,7 +32,7 @@ The 2020/2022 fouling studies add published engineering and model information. T
 ## Algorithmic benchmark archives
 
 - `datasets/PINCHCO-Benchmarks/`: 20 additional case folders (173 process-stream rows before de-duplication) plus the original Case 23 and 24 folders (29 rows). Related variants and repeated stream systems are flagged in the case index.
-- `datasets/PINCHCO-small-network-benchmarks-2018/`: 10 distinct 2H/2C literature systems (40 stream rows); several overlap with existing PINCHCO cases or have shared literature ancestry.
+- `datasets/PINCHCO-small-network-benchmarks-2018/`: 10 academic 2H/2C examples (40 streams), independently audited by CI 49952195503. All source mCp cells are blank; no mCp inferred. Example 03 matches OpenHENS Yee–Grossmann and Example 09 overlaps a subset of Case20; Example08 base/crisscross utility variants share one process stream set.
 - `datasets/PINCHCO-literature-problems-2018/`: seven academic literature cases / 46 process streams with independent CI QA, normalized source-preserving view and SHA-256 manifest. Five source mCp checks pass; two stored derived mCp values in Case 2 are flagged without altering raw data; near-isothermal phase-change rows are kept out of sensible-heat inference. Not refinery historian data.
 - `datasets/OpenHENS-benchmarks/`: 18 immutable CSV cases (213 process streams: 123 hot/90 cold) and one XLSX practice workbook; canonical derived stream view, case profiles, SHA-256 manifest and CI QA; mixed sectors, not refinery-only.
 - `datasets/min-matches-benchmarks/`: 51 minimum-utility-cost input cases, 54 derived minimum-number-of-matches instances and 18 GAMS source files. Random cases are synthetic; MNM inputs are derived representations.
