@@ -111,3 +111,27 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Open discrepancy: applying global stream FCP to each individual exchanger terminal-temperature segment yields residuals up to 1,156.9 kW despite good stream/network total reconciliation. No source values adjusted; possible flow split/basis/temperature-table issue unresolved.
 - Added side-duty and design/cost reproduction CSVs, QA report, deterministic validator and dedicated workflow. CI 50101113860 SUCCESS.
 - Classification remains published steady-state benchmark; author-calculated Q from operating inputs, not raw Historian or independent duty measurement.
+
+
+## Suez ADU 2023 — detailed aggregate scenario QA
+
+- Re-read the existing source metadata and aggregate CSVs; no new raw or supplementary stream data were acquired.
+- Added `datasets/Suez-refinery-ADU-2023/QA-REPORT.md` and `validation/scenario-recalculation.csv`.
+- Mode 1 Table 3 hot utility reduction recalculates to 13.49%, consistent with 13.5%; Table 3 cold reduction recalculates to 11.69%, not 12.3%. Narrative cooler components sum to 26.0941 MW and narrative target 22.86 MW gives 12.40%, indicating a different baseline/target basis. The 25.816 MW Table 3 base and 26.0941 MW narrative sum remain distinct.
+- Mode 2 Table 4 graphical values recalculate to 21.13% hot and 19.68% cold, consistent with published rounded percentages. Section 3.2.3.2 hot target 22.937 MW, conclusion 22.2/24.35 MW, and Table 4 22.2743/24.412 MW remain separately preserved; no value was silently corrected.
+- Confidential supplementary Table S1 remains NOT OBTAINED. The article's actual-industrial-data claim does not make the underlying stream table or Historian publicly available. No raw timestamps, tags or fouling histories were acquired.
+- Dataset classification remains aggregate ADU scenario evidence; not stream-level HEN, not raw Historian, not fouling validation. CC BY-NC-ND 4.0 reuse restrictions remain applicable.
+
+## Swedish refinery 2020 — aggregate energy and lineage QA
+
+- Added `datasets/Swedish-refinery-2020/QA-REPORT.md` and `validation/aggregate-reconciliation.csv`.
+- Reconciled published aggregate identities: 1,226−409=817 MW; 650+167=817 MW; 409+25=434 MW. The 1,372−1,226=146 MW difference is retained as a diagnostic between separate hot/cold inventories, not called a closed network balance residual.
+- Confirmed the published 212-stream count (122 hot, 90 cold), but no machine-readable 212-row stream table or raw timestamped Historian is available.
+- Reviewed citation lineage to Preem LYR 2013/2014. The Swedish paper says most data were collected in 2008; Part II describes Part I process-system screenshots from 2010-04-23. This establishes a cited source-family relationship, not row-level identity. No merge or independent-campaign claim was made.
+- Added links in both dataset READMEs and the top-level datasets README; updated both existing master-register rows.
+
+## Research boundary and next action
+
+- The Suez and Swedish source packages are now documented at aggregate level. Neither closes the central raw-Historian acquisition gap.
+- Next technical priority remains auditing sources that may expose time-resolved fouling/deposit-aging behaviour (including the Preem/US deposit-aging publication already catalogued under `industrial-refinery-fouling/PREEM-US`). Before adding records, verify the exact source, measurement cadence, data availability, reuse rights and whether reported time windows are raw observations or derived summaries.
+- Do not claim that the 2018 deposit-aging paper has been newly audited in this session; it is a next-step candidate only.
