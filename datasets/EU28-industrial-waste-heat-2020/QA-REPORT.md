@@ -85,3 +85,18 @@ For that reason:
 **Not accepted as:** a complete refinery stream-level HEN benchmark, plant-specific operating dataset, exchanger performance dataset, or raw fouling/historian validation source.
 
 The independent validator checks the original file's size/hash and ZIP integrity, exact worksheet names, 10 formula cells, 213 unique source records, sector row counts, inherited group labels, 62 groups, raw-grid exports, and the five sector/total summaries against both cached workbook formula values and the rounded public preview. The dedicated workflow is .github/workflows/inspect-eu28-workbook.yml.
+
+
+## 4.1 All-temperature totals versus the 15–200°C band
+
+The workbook contains both all-temperature heat quantities and separate 15–200°C filtered columns. These must not be conflated. The following values are independently summed from the source records and converted from TJ/a to PJ/a:
+
+| Sector | Process heat, all temperatures | Waste heat, all temperatures | Process heat, 15–200°C | Waste heat, 15–200°C |
+|---|---:|---:|---:|---:|
+| Paper | 356.470344 | 230.853240 | 356.470344 | 230.853240 |
+| Chemical | 386.359128 | 400.495464 | 354.612744 | 337.145112 |
+| Refinery | 668.426400 | 639.036072 | 219.069864 | 464.890905 |
+| Food and Beverage | 208.934099 | 100.844780 | 193.099073 | 97.195426 |
+| **Total** | **1,620.189971** | **1,371.229556** | **1,123.252025** | **1,130.084683** |
+
+For the refinery sector, the difference between all-temperature and 15–200°C heat is substantial, particularly for process heat. Any article result must state which column/band is used. The validator now independently re-sums both all-temperature and filtered values from the structured source records and compares them with the reconciliation table and cached workbook formulas.
