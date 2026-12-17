@@ -1,0 +1,3 @@
+﻿source_file,sheet_name,source_row_1based,column_index_1based,value,reason
+2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,2474,128,128.8343505859375,numeric value outside named temperature channels
+2024_11_Raw_data_SS_temperatures_long-term.xlsx,2024_11_04_PM,4126,132,46.24407958984375,numeric value outside named temperature channels

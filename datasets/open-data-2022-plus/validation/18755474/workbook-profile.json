@@ -1,13 +1,28 @@
 {
-  "status": "PROFILED",
+  "status": "PROFILED_AND_EXPORTED",
   "zenodo_record": "18755474",
-  "source": "Daxner et al. dataset deposit, published 2 March 2026",
   "expected_files": 8,
   "profiled_files": 8,
-  "total_bytes": 2357710,
   "workbook_sheet_count": 36,
-  "nonempty_data_rows_across_sheets_including_metadata": 63095,
+  "nonempty_sheet_rows_including_metadata_and_sensitivity": 63095,
+  "pressure_drop_observations": 50900,
+  "temperature_channel_observations": 86383,
+  "missing_numeric_pressure_values": 0,
+  "missing_numeric_temperature_values": 71,
+  "missing_timestamps_across_time_series_sheets": 11,
+  "duplicate_timestamps_across_sheets": 0,
+  "nonmonotonic_timestamp_steps": 0,
+  "negative_pressure_readings": 70,
+  "extreme_temperature_candidates_gt300_or_lt_minus50_C": 2,
+  "unmapped_numeric_temperature_cells": 2,
+  "sensitivity_nonempty_cells": 554,
   "raw_files_modified": false,
+  "normalized_exports": {
+    "pressure": "pressure-drop-observations.csv",
+    "temperature": "temperature-observations.csv",
+    "sensitivity": "sensitivity-cell-audit.csv",
+    "unmapped_temperature_cells": "unmapped-temperature-cells.csv"
+  },
   "workbooks": [
     {
       "file": "2024_10_Raw_data_SS_pressure drop_short-term.xlsx",
@@ -6023,5 +6038,5 @@
       ]
     }
   ],
-  "scientific_boundary": "Structural and timestamp profiling only; not sensor calibration, physical plausibility, fouling-model reproduction or refinery validation."
+  "scientific_boundary": "Timestamped experimental measurements from the Mokrá cement plant test device; not refinery historian data. Normalized exports preserve source file/sheet/row provenance and do not impute or delete flagged values."
 }
