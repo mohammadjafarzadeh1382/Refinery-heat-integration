@@ -66,6 +66,14 @@
     "results/pta/CASE-SUMMARY-2026-12-18.csv": {
       "sha256": "5bd6e1b1ee3fdc04212d43fdd45b7f0125c873edab4b9aecca3417e27163cf7a",
       "git_blob_sha1": "25805765bca5a3954d3bc0a4bf39cbab10a5d7c7"
+    },
+    "results/pta/FIGURE-DATA-ZAWIA-REFORMER-DTMIN-SENSITIVITY-2026-12-18.csv": {
+      "sha256": "e55c60ca8e7aff48672864a27c1d6367a2d28ed237c223b47c3f73bb315ed0ff",
+      "git_blob_sha1": "18baacabe7db5351d114bd63662f2d63467b4667"
+    },
+    "results/pta/FIGURE-DATA-ZAWIYA-CDU-SOURCE-VERSION-COMPARISON-2026-12-18.csv": {
+      "sha256": "7840b82548d984f3d00b96b82917e76b96768687ece7b23a2d03483537178924",
+      "git_blob_sha1": "32b71736ebb2147116a9a2c340e7c3b2e0816572"
     }
   },
   "reproducible_command": "python scripts/run_pta_reference_cases.py",
