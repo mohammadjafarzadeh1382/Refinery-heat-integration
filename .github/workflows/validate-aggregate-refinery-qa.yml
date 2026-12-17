@@ -1,0 +1,30 @@
+name: Validate Suez and Swedish aggregate refinery QA
+
+on:
+  push:
+    paths:
+      - "datasets/Suez-refinery-ADU-2023/**"
+      - "datasets/Swedish-refinery-2020/**"
+      - "scripts/validate_aggregate_refinery_qa.py"
+      - ".github/workflows/validate-aggregate-refinery-qa.yml"
+  pull_request:
+    paths:
+      - "datasets/Suez-refinery-ADU-2023/**"
+      - "datasets/Swedish-refinery-2020/**"
+      - "scripts/validate_aggregate_refinery_qa.py"
+      - ".github/workflows/validate-aggregate-refinery-qa.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  aggregate-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate aggregate evidence
+        run: python scripts/validate_aggregate_refinery_qa.py
