@@ -54,3 +54,13 @@ The 2020 paper's references list both:
 The 2014 report explicitly says it is Part II and uses the Part I stream inventory. It publishes 19 ICR 810 rows and 12 MHC 240 rows in Tables 5 and 6. These 31 rows have now been transcribed under `datasets/Preem-LYR-2013/part-ii-2014/`.
 
 The 2020 paper states that its 212 streams (122 hot, 90 cold) were collected mainly in 2008, while the 2014 Part II report describes Part I screenshots from 23 April 2010. The dates and counts are not identical; the public sources do not prove that the 212 rows are identical to the Part I workbook or the 31 Part II rows. Record the relation as **same refinery / cited source family; row-level identity unproven**. Do not merge or count these as independent refinery datasets until stream IDs, dates, units and process-unit coverage are crosswalked.
+
+
+## Engineering QA update — 17 December 2026
+
+- Detailed aggregate and source-lineage review: [QA-REPORT.md](QA-REPORT.md).
+- Arithmetic checks: [validation/aggregate-reconciliation.csv](validation/aggregate-reconciliation.csv).
+- Aggregate identities verified: 1,226−409=817 MW; 650+167=817 MW; 409+25=434 MW.
+- The 146 MW difference between total hot- and cold-stream duties is a diagnostic difference between separate inventories, not a closed network imbalance.
+- The article cites Preem LYR Parts I and II, but its 2008 collection period and the 2010-04-23 screenshots described in Part II do not establish row-level identity. No dataset merge or independent-campaign claim is allowed.
+- The 212 individual stream rows and raw Historian time series remain unavailable.
