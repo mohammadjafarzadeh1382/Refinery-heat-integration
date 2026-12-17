@@ -1,10 +1,160 @@
+# Dataset index
+
+This index separates plant-level evidence from academic benchmarks, derived optimization files and synthetic data.
+
+## Industrial refinery / petrochemical studies
+
+| Folder | What is archived | Important limitation |
+|---|---|---|
+| `PINCHCO-Case-23-Bandar-Imam` | 6 hot + 10 cold streams; utility data and balance checks | Source describes a simplified grass-roots study; C10 has ~13.044% balance discrepancy |
+| `PINCHCO-Case-24-Crude-Fractionation` | 11 hot + 2 cold streams; utility data and balance checks | Source PDF binary not mirrored |
+| `Zawia-refinery-2026` | 3 hot + 4 cold streams, reported mCp, energy-balance validation, retrofit targets/economics | CC BY-NC 4.0; table/prose count inconsistency flagged in README |
+| `Kuwait-refinery-CDU-preheat-train-2021` | 8 hot process streams, crude feed in sequential heating stages, 19 exchanger records, energy targets and retrofit outcomes | Crude CP values are segment averages derived from reported enthalpy and temperature |
+| `Canadian-FCC-refinery-2012` | 15 exchanger service rows, operating/economic inputs, utility targets | Simplified plant-based case; mCp not published; non-commercial reproduction with attribution |
+| `Azzawiya-refinery-CDU-exergy-2026` | 6 crude preheat exchanger matches, crude CP, rematching scenarios and component-level exergy destruction | Individual hot-side CP values are derived; no exchanger area/U/fouling data |
+| `Suez-refinery-ADU-2023` | Aggregate utility, energy-saving, capex and payback results for two CDU operating modes | Supplementary stream table S1 is confidential/not obtained; tables have source inconsistencies |
+| `Aramco-Yanbu-VDU-B1001-2022` | Aggregate VDU targets, retrofit scenarios and economics | Table 1 stream data is image-only and not reliably readable |
+| `Swedish-refinery-2020` | Site energy totals, 28 aggregation/ΔTmin scenarios, and a structured 212-stream aggregate evidence CSV | Study reports 212 streams, but no detailed row-level file is published; its citation of Preem LYR 2013 indicates a possible shared source that needs a crosswalk |
+| `Nynas-refinery-2011` | 22 published stream rows transcribed from Table 5 for the Nynas distillation section, with a duty-reconciliation QA file | Published table transcription, not a raw historian export; source reuse licence not explicit |
+| `Preem-LYR-2013` | Reported whole-refinery stream extraction with per-unit worksheets, aggregate energy-context CSV and partial HCU appendix transcription | Stream database and supporting PFDs held by CIT; permission/request needed; possible source overlap with 2020 Swedish 212-stream paper must be checked |
+| `EPA-2011-Refinery-ICR` | Official non-CBI database/spreadsheet and docket references | Multi-refinery data but not guaranteed complete HEN or fouling time series |
+| `Crude-preheat-train-6H1C-literature-case` | 6 hot + 1 cold, CP, exchanger duties/areas and utility prices | Literature case adopted from prior work; not an independent new plant |
+| `refinery-preheat-train-2020` / `independent-historian-validation/REF-X` | Nine exchanger sections; verified 1,240-day measured-data evidence; Figure 15 channel inventory; source dossier and author-request draft | Exact raw/processed 1,240-day historian file remains unavailable; no synthetic reconstruction is substituted |
+| `refinery-preheat-train-dynamic-model-2022` | Source and licence information; publisher download links for two original CSV tables | CC BY-NC-ND 4.0: no adapted table transcriptions copied; dynamic time series not public |
+| `refinery-fouling-2025` | Published descriptive statistics (6 variables, 61,170 observations each), crude properties, exchanger geometry and a structured source metadata CSV | Raw time series available on request, not stored |
+| `industrial-refinery-fouling` | Cross-paper lineage register for Rijeka, REF-X/E04, EORC/Esfahan, Preem/US, Brazil and Petrobras; exact published Rijeka summary tables; per-case acquisition dossiers and author-request templates | Raw Historian time series not publicly obtained; duplicate paper lineages are explicitly flagged |
+
+## Other industrial process case (not a refinery)
+
+| Folder | Archived status | Limitation |
+|---|---|---|
+| `Oilfield-treatment-stabilization-2026` | Published aggregate energy-saving and payback results | Oil-field facility, not refinery; stream data available from authors on request |
+
+## Academic HEN / Pinch benchmark archives
+
+| Folder | Current archive | Interpretation |
+|---|---|---|
+| `PINCHCO-Benchmarks` | 20 additional case folders, 173 process-stream rows before de-duplication; plus Cases 23/24 elsewhere | Multiple versions, variants and source cases; not 20 industrial plants |
+| `PINCHCO-small-network-benchmarks-2018` | Ten 2H/2C benchmark systems, 40 process-stream rows | Secondary compilation; examples share literature ancestry and some duplicate existing cases |
+| `PINCHCO-literature-problems-2018` | Seven problem folders with 46 process-stream rows | Secondary compilation; units vary and some fields are derived |
+| `OpenHENS-benchmarks` | 18 CSVs (213 process-stream records) and one XLSX practice workbook | Mixed sectors, including food/dairy/spray-drying; not refinery-only |
+| `min-matches-benchmarks` | 51 MUC inputs, 54 derived MNM instances, 18 GAMS models | MUC files include synthetic cases; MNM are derived network representations |
+
+## Sector and synthetic datasets
+
+| Folder | Archived status | Limitation |
+|---|---|---|
+| `EU28-industrial-waste-heat-2020` | Original CC BY 4.0 XLSX recovered (83,341 bytes; SHA-256 verified) plus preview aggregates | Refinery subset is distillation reboiler/condenser aggregate data, not full stream table |
+| `IndustryHeat-EU-2026` | Metadata and source register | CC BY 4.0 ZIP binary not transferred |
+| `synthetic-refinery-data/OIL-019-XpertSystems` | Metadata and technical assessment | Synthetic, not actual plant measurements; sample files not transferred |
+| `continuous-distillation-miniplant-2025` | Public 30-second lab time-series dataset registered | Experimental mini-plant, not refinery/fouling; 3.6 MB ZIP not mirrored yet |
+
+## Raw refinery data acquisition register
+
+- `RAW-REFINERY-DATA-PRIORITY-REGISTER.csv`: machine-readable list of public, downloaded, partially downloaded and access-gated refinery data sources, with explicit suitability for heat-integration analysis.
+- `RAW-REFINERY-DATA-ACQUISITION-REPORT-2026-12-15.md`: details the newly verified EPA Component 3 raw distillation-feed route (130 facility submissions) and the remaining data-access barriers.
+
+## Newly structured published-source evidence (15 December 2026)
+
+- `Swedish-refinery-2020/processed/published-site-energy-evidence.csv`: machine-readable aggregate evidence for the 212-stream refinery case; explicitly not individual stream rows.
+- `refinery-fouling-2025/processed/published-source-metadata.csv`: six-channel/61,170-point scope and exchanger geometry metadata; not the chronological raw data.
+- `Preem-LYR-2013/processed/published-refinery-energy-context.csv`: published whole-refinery aggregate context; not the underlying workbook.
+- `ACQUISITION-STATUS-UPDATE-2026-12-15.md`: new primary-source verification and remaining access-gated items.
+
+## Normalized research layer
+
+The selected core stream datasets have a canonical unit table and provenance-aware audit under `normalized/`. Temperatures are °C, heat duty kW, heat-capacity flow kW/K, U kW/(m²·K), and mass flow kg/s. Only independently reported Q, CP and temperature values are counted as direct energy-balance checks. See `normalized/README.md` and `normalized/stream-energy-balance-audit-summary-v2.csv`.
+
+## Important interpretation
+The number of CSV rows, benchmark instances, streams, exchanger matches and plants are different measures. Never add them together and report the sum as the number of independent industrial datasets. Use the README and source register in each directory to establish the correct data boundary, units, source and reuse rights.
 
 
-## EU28 industrial process and waste heat dataset — 17 December 2026
+## Additional refinery data source transcription
+- [Preem HCU 2015 appendix transcription](Preem-LYR-HCU-2015-transcription/README.md): 19 Table 9.1 stream rows and 32 Table 9.2 temperature measurements. Limited historical HCU appendix data only; source caveats and unit ambiguity are documented.
 
-- Canonical folder: `EU28-industrial-waste-heat-2020/`; the similarly named `EU28-Industrial-Waste-Heat/` folder is a navigation alias, not a second dataset.
-- Original Mendeley XLSX is archived unchanged and SHA-256 verified.
-- Workbook inspection and transcription: 2 sheets, 213 source rows, 62 process/product groups, 10 formula cells.
-- Independent sector sums match cached workbook formulas and rounded preview values. See `EU28-industrial-waste-heat-2020/QA-REPORT.md`.
-- Refinery portion: 34 rows, 9 process groups; 15–200°C process heat 219.069864 PJ/a and waste heat 464.890905 PJ/a.
-- Use only for sector-level process/waste heat screening. It is not a full refinery stream-level HEN or fouling/historian dataset.
+
+## Additional public refinery stream transcription
+
+- `Nynas-refinery-2011/`: 22 published stream records from the Nynas refinery distillation section (Chalmers thesis, Table 5, page 22), with original values preserved and duty-reconciliation flags. This is separate from the still-unavailable full Preem and Swedish stream inventories.
+
+
+## Additional real-refinery source table transcription
+
+- `Nynas-refinery-2011/`: 22 Table 5 rows from the Nynas distillation section (15 hot, 7 cold), plus non-destructive `mCpΔT` reconciliation flags. Source values are unchanged. This is a published-table transcription and not a historian export.
+
+## Recovered original public workbook
+
+- `recovered-public/eu28-industrial-process-waste-heat.xlsx`: original 83,341-byte Mendeley XLSX recovered and SHA-256 verified. Its refinery entries are reboiler/condenser aggregates, not full stream rows.
+
+
+## Additional Zawiya CDU source version (2026)
+
+- `Zawiya-refinery-CDU-2026/`: nine published streams (six hot, three cold) for atmospheric-distillation Unit 10; includes the Table 1 transcription and non-destructive CP·ΔT audit. The article identifies the same CDU as Rahouma et al. (2022), so it is a second published data version, not an independent refinery. Do not merge versions before stream-level reconciliation.
+
+
+## Additional Zawiya CDU source version (2026)
+
+- `Zawiya-refinery-CDU-2026/`: nine published Table 1 streams (six hot, three cold) for atmospheric-distillation Unit 10; includes the source transcription and non-destructive CP·ΔT audit. The article identifies the same CDU as Rahouma et al. (2022), so this is a second published data version, not an independent refinery. Do not merge the versions before reconciling stream definitions and targets.
+
+
+## Additional Shiraz refinery source (2016)
+
+- `Shiraz-refinery-distillation-2016/`: seven published process streams (five hot, two cold) from the distillation-unit preheat section plus six existing exchanger records from Table III. The authors say stream Q was calculated from plant operating temperature/flow data, so Q is not treated as an independent duty measurement. The raw table, exchanger schedule and QA/provenance notes are separate.
+
+
+## Zawiya CDU original 2022 source version
+
+- `Zawiya-refinery-CDU-2022-Rahouma/`: original 2022 Table 1 transcription and non-destructive CP·ΔT / cross-publication reconciliation. C-1 and C-2 have material source-table inconsistencies against CP·ΔT and the matching 2024/2026 versions. Same CDU, not a separate refinery; preserve all versions separately.
+
+
+## Additional named refinery data source — Kaduna VDU (2021)
+
+- `Kaduna-refinery-VDU-pinch-2021/`: 8 PFD-derived Table 1 streams (4 hot, 4 cold), with original million-kJ/h values, normalized kW/kW-K values and a separate source-formula QA file. The paper defines Q from CP and endpoint temperatures, so Q is not an independent duty measurement.
+
+
+## Energy-balance audit update (16 December 2026)
+
+- [Consolidated energy-balance control and data-quality audit](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md) documents the formulas, evidence classes, row-level status counts, source inconsistencies and corrected Kaduna audit.
+- The current detail contains 180 rows: 137 direct arithmetic checks, 42 derived/non-independent rows and 1 missing/other prerequisite. These are not independent plant-historian validations.
+- Kaduna VDU's earlier reconciliation had a column-mapping error involving shifted temperatures. Both the normalized row audit and source-specific QA CSV were corrected using original CP and unshifted endpoints. All eight Q values remain derived by the source formula.
+- PINCHCO Case 23 C10 (13.0444%) and Zawiya CDU 2022 C-1/C-2 (approximately 11.63% and 4.42%) remain flagged; no source values were silently changed.
+
+
+## Master provenance and QA record
+
+- [Master data acquisition, provenance and QA log (16 December 2026)](DATA-ACQUISITION-AND-QA-MASTER-LOG-2026-12-16.md): consolidated source inventory, archived files, normalized and benchmark counts, acquisition history, energy-balance findings, known corrections and outstanding access requests.
+- [Energy-balance control and data-quality audit](normalized/ENERGY-BALANCE-CONTROL-AND-DATA-AUDIT-2026-12-16.md): equations, row-level status breakdown, flagged discrepancies and Kaduna correction details.
+
+- [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows and documents the Case 15 provenance correction; fresh PDF re-transcription of every source group remains incomplete.
+
+- [180-row energy-balance audit rerun](normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md): recalculated all 180 archived rows, with Case 15 and Case 22 CP cross-source provenance explicitly documented.
+
+- [Recalculated 180-row audit CSV](normalized/stream-energy-balance-audit-rerun-2026-12-16.csv) and [19-dataset summary](normalized/stream-energy-balance-audit-rerun-summary-2026-12-16.csv) provide the machine-readable rerun outputs.
+
+
+## Independent refinery historian validation
+
+- [Historian validation acquisition status](independent-historian-validation/HISTORIAN-INDEPENDENT-VALIDATION-STATUS-2026-12-16.md): current result is blocked because no authorized raw timestamped historian panel has been received; no independent validation metrics are claimed.
+- [Execution protocol](independent-historian-validation/VALIDATION-PROTOCOL.md): intake, timestamp/tag QA, physical reconciliation, chronological testing and reporting requirements.
+- [Empty raw-data intake schema](independent-historian-validation/HISTORIAN-RAW-DATA-SCHEMA.csv): schema only; contains no fabricated records.
+
+
+## REF-X refinery preheat-train source (16 December 2026)
+
+- [REF-X acquisition record](independent-historian-validation/REF-X/README.md): official Imperial thesis record, DOI, related 2022 publication, reported 1,240-day / 22-channel measurement scope, source links, data-boundary cautions and acquisition checklist.
+- The thesis PDF was identified but could not be downloaded/mirrored in this work session. The raw timestamped historian panel is not yet in the repository; no independent validation metrics are claimed.
+
+
+## EPA ICR archive QA update — 17 December 2026
+
+- Verified 15 original public EPA binaries in the manifest: one Component 1 ACCDB, three Component 2 ZIP packages and eleven docket memorandum PDFs.
+- Dedicated validator and GitHub Actions workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49936180557.
+- See EPA-2011-Refinery-ICR/QA-REPORT.md for exact availability boundaries; Component 3 workbook and several companion files remain unavailable.
+
+
+## EU28 workbook extraction QA update — 17 December 2026
+
+- Original Mendeley XLSX preserved unchanged; two worksheet exports, 213 source rows and 62 product/process groups generated.
+- Independent all-temperature and 15–200°C sums reconcile with the workbook's five cached formula summaries and the rounded public preview.
+- Dedicated workflow passed: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49937681171.
+- Detailed scope, values and limitations: EU28-industrial-waste-heat-2020/QA-REPORT.md.
