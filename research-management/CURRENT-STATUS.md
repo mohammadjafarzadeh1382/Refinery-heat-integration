@@ -673,3 +673,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Literature matrix updated with FOU-11 and explicit non-independence caution. Do not count the Rijeka papers as three independent industrial datasets.
 - Raw Rijeka historian data remain unavailable in the repository; the 2025 paper says data are available on request. No synthetic replacement has been created.
 - Next: obtain 2022 and Petroleum Science full texts, compare asset tags/cycle dates, and request a tag dictionary and anonymized historian extract from the corresponding authors.
+
+
+## Supplementary Rijeka research chronology — 2026-12-17
+
+- Created `literature/RIJEKA-FOULING-RESEARCH-CHRONOLOGY-2020-2025-2026-12-17.md`.
+- Added FOU-12 for the Petroleum Science and Technology article: moving-window NN, continuous process/laboratory data, INA/MOL Rijeka acknowledgement, abstract-level performance metrics. Exact dataset identity remains unresolved.
+- Located a 2022 conference abstract on neural soft-sensing of unmeasured inlet temperatures for two serial exchangers E005A/E005B; this multi-exchanger scope must not be conflated with the one-exchanger 2025 Sensors case.
+- Located a 2023 conference abstract comparing NTU and NN across CDU preheat-train monitoring, with fouling trend from overhaul to process stop.
+- Located metadata for a 69-page 2024 master's thesis on industrial exchanger fouling prediction using machine learning; full text acquisition/review remains open.
+- Matrix now includes FOU-12 and explicit scope cautions. Research chronology and links verified in repository after commit.
