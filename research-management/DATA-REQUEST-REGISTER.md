@@ -22,3 +22,5 @@
 
 ## وضعیت‌ها
 DRAFT / READY_TO_SEND / SENT / ACKNOWLEDGED / PENDING / PARTIALLY_RECEIVED / RECEIVED / DENIED / CLOSED.
+
+| REQ-13 | Daniel Declercq / PINCHCO — Case 23 source author | Clarification for C4/C8/C10 stream-duty inconsistencies, Figure 23.3 vs Table 23.3 result conflict, per-exchanger area/capital-cost calculation, HEN match/LP model files, data provenance and reuse terms | DRAFT / NOT SENT; no author contact; no data received | Send only with explicit user authorization; store written response, original files, SHA-256 and licence/terms before revising source records |
