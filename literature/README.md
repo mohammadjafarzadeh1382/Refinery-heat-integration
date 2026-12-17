@@ -13,7 +13,9 @@ This folder tracks papers and technical references relevant to refinery heat int
 
 ## Fouling literature review
 
-- [Refinery preheat-train fouling literature review matrix — 2026-12-17](FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md): comparative extraction of 10 studies, evidence classification, dataset provenance, methods, validation limitations, research gaps and next-step protocol.\n- [Deep technical review: Rijeka 2025 and Tehran 2012](DEEP-REVIEW-RIJEKA-2025-TEHRAN-2012-2026-12-17.md): equipment, tag inventory, sampling, model setup, target construction, validation audit and proposed Mahras experiments.
+- [Refinery preheat-train fouling literature review matrix — 2026-12-17](FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md): comparative extraction of the initial studies, evidence classification, dataset provenance, methods, validation limitations, research gaps and next-step protocol.
+- [Additional refinery fouling evidence audit — 2026-12-17](ADDITIONAL-FOULING-EVIDENCE-AUDIT-2026-12-17.md): Japanese four-company plant-data family, Dologlu eight-exchanger case, Brazilian Kalman-filter case, 2007 historical refinery-data precedent, lineage cautions and updated acquisition/validation plan.
+- [Deep technical review: Rijeka 2025 and Tehran 2012](DEEP-REVIEW-RIJEKA-2025-TEHRAN-2012-2026-12-17.md): equipment, tag inventory, sampling, model setup, target construction, validation audit and proposed Mahras experiments.
 - [Deep review: Rijeka 2022–2025 study lineage](DEEP-REVIEW-RIJEKA-2022-2025-LINEAGE-2026-12-17.md): industrial provenance, the 2025 historian dataset, model methods, overlap confidence and open verification tasks.
 - [Rijeka research chronology 2020–2025](RIJEKA-FOULING-RESEARCH-CHRONOLOGY-2020-2025-2026-12-17.md): conference abstracts, thesis metadata, journal methods and asset/data-scope distinctions.
 
