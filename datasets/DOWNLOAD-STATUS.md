@@ -1,6 +1,6 @@
 # Dataset acquisition status
 
-Updated 15 December 2026.
+Updated 17 December 2026.
 
 ## Successfully committed to GitHub
 
@@ -27,7 +27,7 @@ Updated 15 December 2026.
 - **2025 refinery fouling study:** published summary statistics for six process variables based on 61,170 observations each, crude properties and exchanger geometry. Raw time series not included.
 
 ### B. Other industrial process data (not refinery)
-- **Oil treatment/stabilization 2026:** aggregate process-integration results archived. Paper reports 96.4% reduction in heat-energy flow through pinch, 26.4°C higher furnace inlet, 15.1% lower specific hot utility, 19.6% lower specific cold utility and payback up to 9 months. Detailed support data are available on request; do not classify as a refinery.
+- **Oil treatment/stabilization OPSU 2026:** published Table 1 six-stream transcription and Tables 2–4 exchanger/energy transcriptions archived; automated CP/duty and area recalculation CI passed. It is an oil-field preparation/stabilization unit, not a refinery. Table 4 scale/arithmetic conflicts and Table 1 stream-4 notation remain flagged; Table 5 is not transcribed; raw supporting data remain available on request.
 
 ### C. Academic benchmark data
 - PINCHCO Cases 6–10, 13–22, 25 and 26: 20 additional case folders and 173 process-stream rows (counting Case 8 once despite three stream-table variants). The original Case 23/24 directories add 29 rows.
@@ -43,8 +43,8 @@ Updated 15 December 2026.
 
 ### D. Industrial engineering summaries and wider energy context
 - EU28 Mendeley: sector aggregate data from public preview only; original XLSX not transferred.
-- IndustryHeat-EU 2026: metadata only; ZIP binary not transferred.
-- OIL-019 synthetic refinery sample: metadata only; files not transferred; publisher identifies it as synthetic and discloses major limitations.
+- IndustryHeat-EU 2026: pinned v1.2.0 archive extracted; 56 CSVs, 28 geographic regions and 313 process mappings verified by successful CI. Macro sector-level context only, no refinery-specific HEN streams.
+- OIL-019 synthetic refinery sample: all 8 CSVs / 210,820 rows archived from pinned HF revision; independent structural QA passed. One physically impossible conversion_pct value (102.17%) is flagged. Synthetic CC-BY-NC-4.0 only; exclude from measured industrial data and model validation.
 - Swedish refinery detailed 212-stream source table: not obtained.
 - Suez CDU supplementary Table S1: mentioned by the paper as containing flow, temperature, duty and CP data, but the data availability statement says confidential; not obtained.
 - Zawia/Azzawiya source PDF binaries are not in the 22-file archive; structured data/metadata are stored from accessible article text and tables.
@@ -151,3 +151,11 @@ This corrects the older transfer-status paragraphs above: the 22 verified binari
 This section supersedes earlier provisional transfer notes in this file. GitHub Actions run [49498241712](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49498241712) completed successfully and pushed archive refresh commit `950439c`. The current Git tree was queried after the push and confirms **22 original binary files totalling 163,089,034 bytes** under `datasets/raw-public-binaries/`. The latest manifest contains **25 attempts: 22 downloaded and 3 failed**. The failures are the 2022 Taylor & Francis PDF (HTTP 403), the 2020 Imperial REF-X thesis PDF (HTTP 522), and the Mendeley EU28 workbook (HTTP 401; its public API download endpoint requires OAuth authorization). The EU28 workbook is not mirrored. Its public metadata page confirms the workbook is 81.4 kB and CC BY 4.0, but its refinery subset is reboiler/condenser heat aggregates, not full stream records.
 
 The full Preem LYR workbook, Rijeka 61,170-row time series, Swedish 212-stream table, REF-X 1,240-day historian export and confidential Suez Table S1 remain unavailable without author/refinery-owner delivery and reuse approval. EPA Component 3 and Component 4 summary spreadsheets and the 569.78 MB / 220.07 MB Component 2 Access databases also remain unmirrored. Request drafts exist, but **no emails have been sent**. See `datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md` for the detailed verified boundary and next steps.
+
+
+## Verified update — 17 December 2026
+
+- IndustryHeat-EU v1.2.0 acquisition/inventory CI: [49939128053](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49939128053) — SUCCESS.
+- OIL-019 acquisition, integrity, structural QA and row-level physical-domain flag CI: [49948623540](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49948623540) — SUCCESS. The source remains explicitly synthetic.
+- OPSU 2026 published stream/exchanger transcription recalculation CI: [49948574169](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49948574169) — SUCCESS. Table 2/3 exchanger area calculations reproduce within 2%; source discrepancies remain open.
+- No raw Historian or author workbook was acquired in these three additions. Preem, Rijeka, 1,240-day fouling, Swedish 212-stream and Suez detailed stream-data blockers remain open. No external requests have been sent.
