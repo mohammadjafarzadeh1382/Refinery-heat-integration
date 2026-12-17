@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Static profile of refinery decarbonization data v11 and its model archive."""
 from __future__ import annotations
-import csv, json, hashlib, statistics, re, zipfile
+import csv, json, hashlib, statistics, re, zipfile, difflib
 from io import BytesIO
 from pypdf import PdfReader
 from collections import Counter
@@ -187,6 +187,83 @@ def inventory_code():
     (OUT_CODE/"README-AND-CONFIG-EXCERPTS.md").write_text("\n\n".join(readmes) if readmes else "No README or common dependency manifest was found in the archive inventory.\n",encoding="utf-8")
     return summary
 
+
+def static_code_audit():
+    """Inspect extracted R/MATLAB source text without executing it."""
+    source_dir=OUT_CODE/"source"
+    inventory_path=OUT_CODE/"archive-inventory.csv"
+    with inventory_path.open(newline="",encoding="utf-8-sig") as f:
+        inventory=list(csv.DictReader(f))
+    archive_names={Path(x["path"].replace("\\","/")).name.casefold() for x in inventory}
+    source_paths=sorted(p for p in source_dir.iterdir() if p.is_file() and p.suffix.lower() in {".r",".m"})
+    records=[]
+    produced=set()
+    for path in source_paths:
+        text=path.read_text(encoding="utf-8",errors="replace")
+        reads=[]
+        for m in re.finditer(r"read\.csv\s*\(\s*['\"]([^'\"]+)['\"]",text,re.I):
+            raw=m.group(1)
+            reads.append({"path":raw,"basename":raw.replace("\\","/").rsplit("/",1)[-1],
+                          "line":text.count("\n",0,m.start())+1})
+        writes=[]
+        for m in re.finditer(r"write\.csv\s*\([^,]+,\s*['\"]([^'\"]+)['\"]",text,re.I):
+            raw=m.group(1)
+            base=raw.replace("\\","/").rsplit("/",1)[-1]
+            writes.append({"path":raw,"basename":base,"line":text.count("\n",0,m.start())+1})
+            produced.add(base.casefold())
+        packages=sorted(set(x.strip() for x in re.findall(r"(?:library|require)\s*\(\s*['\"]?([A-Za-z0-9._]+)",text,re.I)))
+        random_names=["rtriangle","sample","runif","rnorm","rbinom","rgamma","makeCluster","parLapply"]
+        random_counts={name:len(re.findall(r"\b"+name+r"\s*\(",text,re.I)) for name in random_names}
+        records.append({
+            "file":path.name,"extension":path.suffix.lower(),"lines":len(text.splitlines()),
+            "absolute_drive_path_occurrences":len(re.findall(r"\b[A-Za-z]:[\\/]",text)),
+            "packages":packages,"set_seed_calls":len(re.findall(r"\bset\.seed\s*\(",text,re.I)),
+            "random_and_parallel_calls":random_counts,"read_csv":reads,"write_csv":writes
+        })
+    unresolved=[]
+    for rec in records:
+        for ref in rec["read_csv"]:
+            name=ref["basename"]
+            if name.casefold() not in archive_names and name.casefold() not in produced:
+                suggestions=difflib.get_close_matches(name,[Path(x["path"]).name for x in inventory],n=3,cutoff=0.45)
+                unresolved.append({"source_file":rec["file"],"line":ref["line"],"referenced_path":ref["path"],
+                                   "basename":name,"archive_or_script_output_match":False,"similar_archive_names":suggestions})
+    packages=sorted({p for rec in records for p in rec["packages"]})
+    stochastic=[rec for rec in records if any(rec["random_and_parallel_calls"].get(k,0)>0 for k in ["rtriangle","sample","runif","rnorm","rbinom","rgamma"])]
+    summary={
+        "execution_performed":False,"source_file_count":len(records),
+        "r_script_count":sum(1 for x in records if x["extension"]==".r"),
+        "matlab_script_count":sum(1 for x in records if x["extension"]==".m"),
+        "absolute_drive_path_occurrences":sum(x["absolute_drive_path_occurrences"] for x in records),
+        "packages":packages,"scripts_with_stochastic_calls":len(stochastic),
+        "stochastic_scripts_without_set_seed":[x["file"] for x in stochastic if x["set_seed_calls"]==0],
+        "unresolved_read_references":unresolved,"scripts":records
+    }
+    (OUT_CODE/"static-code-audit.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    lines=[
+        "# Static code audit — refinery decarbonization model archive","",
+        "**Scope:** text-only inspection of extracted R/MATLAB source. No source code, macros, binaries or archived workspace was executed.","",
+        f"- Source files reviewed: {summary['source_file_count']} ({summary['r_script_count']} R, {summary['matlab_script_count']} MATLAB).",
+        f"- Absolute Windows drive-path occurrences: {summary['absolute_drive_path_occurrences']}.",
+        "- Packages referenced by library()/require(): "+(", ".join(packages) if packages else "none detected")+".",
+        f"- Stochastic scripts detected: {len(stochastic)}; scripts without set.seed(): {len(summary['stochastic_scripts_without_set_seed'])}.",
+        f"- Read-path references not found by exact basename in the ZIP inventory or any extracted write.csv() output: {len(unresolved)}.","",
+        "## Unresolved read paths","",
+        "| Source file | Line | Referenced file | Similar archived filename(s) |",
+        "|---|---:|---|---|"
+    ]
+    for item in unresolved:
+        lines.append(f"| {item['source_file']} | {item['line']} | {item['basename']} | {', '.join(item['similar_archive_names']) or 'None'} |")
+    lines += ["","Absence from the archive and extracted producer calls does not prove that a file was never generated; it means the supplied archive does not provide a reproducible provenance chain for that input.","",
+              "## Per-script static metrics","","| Source file | Lines | Absolute paths | set.seed() | Random/parallel calls |",
+              "|---|---:|---:|---:|---|"]
+    for rec in records:
+        calls=", ".join(f"{k}={v}" for k,v in rec["random_and_parallel_calls"].items() if v)
+        lines.append(f"| {rec['file']} | {rec['lines']} | {rec['absolute_drive_path_occurrences']} | {rec['set_seed_calls']} | {calls or '—'} |")
+    lines += ["","## Reproducibility disposition","","Resolve the file-path mismatches, identify missing intermediate inputs, replace absolute workstation paths in a separate reproduction copy, pin package versions and add a documented RNG seed policy before attempting execution. See MODEL-CODE-REVIEW.md for the scientific interpretation and safe next steps."]
+    (OUT_CODE/"STATIC-CODE-AUDIT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    return {k:v for k,v in summary.items() if k not in {"scripts","unresolved_read_references"}} | {"unresolved_read_reference_count":len(unresolved)}
+
 def main():
     OUT_DATA.mkdir(parents=True,exist_ok=True);OUT_CODE.mkdir(parents=True,exist_ok=True)
     xlsx_files=sorted(V11.glob("*.xlsx"));csv_files=sorted(V11.glob("*.csv"))
@@ -197,7 +274,8 @@ def main():
     csv_results=[csv_profile(p) for p in csv_files]
     comparisons=compare_v3_v11()
     code_summary=inventory_code()
-    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200978","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200978","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200978","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
+    static_code_summary=static_code_audit()
+    summary={"status":"PROFILED_WITH_VERSION_LINEAGE_FLAGS","data_record":"18142145","data_version_label":"v11","data_concept_doi":"10.5281/zenodo.11200978","related_2024_deposit":"14059681","related_2024_concept_doi":"10.5281/zenodo.11200978","model_code_record":"18142127","model_code_concept_doi":"10.5281/zenodo.11200978","xlsx_file_count":len(xlsx_files),"csv_file_count":len(csv_files),"workbooks":xlsx_results,"csv_profiles":csv_results,"sheet_exports":exports,"related_deposit_comparison":comparisons,"model_code_inventory":code_summary,"model_code_static_audit":static_code_summary,"raw_files_modified":False,"scientific_boundary":"Plant-level and process-unit-level refinery decarbonization data and mitigation-cost model; not exchanger-level stream or historian data."}
     (OUT_DATA/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=["# Refinery decarbonization v11 — data workbook profile","",
            "- Data record: Zenodo 18142145, version label v11, concept DOI 10.5281/zenodo.11200978.",
