@@ -1,0 +1,95 @@
+name: Inspect EPA Component 1 Access schema
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/EPA-2011-Refinery-ICR/component1-schema/**'
+      - 'datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb'
+      - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
+      - '.github/workflows/inspect-epa-component1-schema.yml'
+  pull_request:
+    paths:
+      - 'datasets/EPA-2011-Refinery-ICR/component1-schema/**'
+      - 'datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb'
+      - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
+      - '.github/workflows/inspect-epa-component1-schema.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epa-component1-schema-inventory
+  cancel-in-progress: false
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify the original EPA public archive
+        run: python datasets/EPA-2011-Refinery-ICR/validate_epa_icr_archive.py
+
+      - name: Build read-only Access metadata inspector
+        run: mvn --batch-mode --no-transfer-progress -f datasets/EPA-2011-Refinery-ICR/component1-schema/pom.xml package
+
+      - name: Inventory Component 1 tables and fields
+        run: |
+          mkdir -p datasets/EPA-2011-Refinery-ICR/component1-schema/generated
+          java -Xmx2g -cp "datasets/EPA-2011-Refinery-ICR/component1-schema/target/classes:datasets/EPA-2011-Refinery-ICR/component1-schema/target/dependency/*" \
+            org.mahras.research.EpaAccessInventory \
+            datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb \
+            datasets/EPA-2011-Refinery-ICR/component1-schema/generated
+
+      - name: Validate metadata inventory and create summary
+        run: |
+          python datasets/EPA-2011-Refinery-ICR/component1-schema/validate_component1_schema_inventory.py \
+            --source datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb \
+            --output datasets/EPA-2011-Refinery-ICR/component1-schema/generated
+
+      - name: Upload schema inventory artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: epa-component1-schema-inventory
+          path: datasets/EPA-2011-Refinery-ICR/component1-schema/generated/
+          if-no-files-found: warn
+          retention-days: 90
+
+      - name: Commit generated metadata-only outputs
+        if: success() && github.event_name == 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datasets/EPA-2011-Refinery-ICR/component1-schema/generated/
+          if git diff --cached --quiet; then
+            echo "Generated schema inventory is unchanged."
+            exit 0
+          fi
+          git commit -m "Archive EPA Component 1 schema inventory"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              echo "Generated inventory committed."
+              exit 0
+            fi
+            git rebase --abort || true
+            git fetch origin main
+            git rebase origin/main
+          done
+          echo "Could not push schema inventory after five attempts." >&2
+          exit 1
