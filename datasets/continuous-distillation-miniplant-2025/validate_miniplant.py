@@ -18,6 +18,7 @@ import statistics
 import zipfile
 from datetime import datetime
 import yaml
+import yaml
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
@@ -63,6 +64,30 @@ def delimiter_for(sample: str) -> str:
         return csv.Sniffer().sniff(sample, delimiters=",;\t|").delimiter
     except csv.Error:
         return ","
+
+
+def yaml_structure(data):
+    keys = []
+    leaves = 0
+    nodes = 0
+
+    def walk(obj, path=""):
+        nonlocal leaves, nodes
+        nodes += 1
+        if isinstance(obj, dict):
+            for key, value in obj.items():
+                key_text = str(key)
+                child = f"{path}.{key_text}" if path else key_text
+                keys.append(child)
+                walk(value, child)
+        elif isinstance(obj, list):
+            for index, value in enumerate(obj):
+                walk(value, f"{path}[{index}]")
+        else:
+            leaves += 1
+
+    walk(data)
+    return keys, leaves, nodes
 
 
 def time_to_seconds(value: str) -> tuple[float | None, str, bool]:
