@@ -70,3 +70,14 @@ The present results do not yet demonstrate that provenance screening changes a f
 6. Do not freeze or submit the manuscript until figure production, independent review and the remaining source-conflict interpretation are complete.
 
 **Claim boundary:** These are preliminary computational reproductions of published steady-state case tables plus academic numerical regression benchmarks. They are not independent refinery measurements, experimental validation, or temporal fouling-model validation.
+
+
+### 4.7 Reproducible figure set
+
+Three editable vector figures have been added under `manuscript/figures/` and are derived from the committed PTA results and the declared case-lineage audit:
+
+- **Figure 1 — Utility targets:** [`FIGURE-1-ZAWIA-UTILITY-TARGETS.svg`](figures/FIGURE-1-ZAWIA-UTILITY-TARGETS.svg). QHmin and QCmin are plotted against the five ΔTmin sensitivity values for the same Zawia seven-stream input.
+- **Figure 2 — Heat recovery:** [`FIGURE-2-ZAWIA-HEAT-RECOVERY.svg`](figures/FIGURE-2-ZAWIA-HEAT-RECOVERY.svg). Maximum process heat recovery is plotted against ΔTmin for the same sensitivity runs.
+- **Figure 3 — Evidence lineage:** [`FIGURE-3-EVIDENCE-LINEAGE.svg`](figures/FIGURE-3-EVIDENCE-LINEAGE.svg). The diagram distinguishes the three published refinery case lineages from the seven computational executions and states the raw-Historian/temporal-validation boundary.
+
+The figures are vector SVG drafts. Before submission, review typography, journal column sizing, grayscale legibility, exact caption terminology and consistency with the final manuscript template. They do not add new empirical observations or independent validation.
