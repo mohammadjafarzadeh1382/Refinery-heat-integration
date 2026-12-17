@@ -34,3 +34,26 @@ No raw process rows, timestamp sequence, tag dictionary, quality flags, calibrat
 5. Use chronological evaluation, with a later untouched fouling interval and event-aware metrics.
 6. Calculate uncertainty in (U) and (R_f) from flow, Cp, temperatures, area, LMTD and F.
 7. Do not treat inferred (R_f), model-predicted clean outlet temperatures or emissions/economic estimates as directly measured values.
+
+
+## Independent technical re-check of the published method (2026-12-17)
+
+The full publisher article was re-read, including the process-data, model-development, results and data-availability sections.
+
+### Confirmed source details
+- The selected cycle contains 61,170 observations at five-minute intervals, from immediately after overhaul/cleaning to the next shutdown. The article describes a wider one-year history containing two regular-production periods separated by overhaul; do not call the selected 61,170-row cycle a complete one-year continuous series.
+- The 5,000-point initiation period is an operator-informed assumption (about 2.5 weeks), not a directly measured clean-state label. The next 1,000 observations are used to observe the initial divergence; the paper explicitly says this interval is not a conventional independent test set for model-accuracy scoring.
+- The remaining time series is deployed for trend monitoring. The article does not report a separate external refinery, exchanger, or independently collected validation series.
+- Local-window mean imputation is described for short missing segments, but the raw missingness mask, exact windows, and original un-imputed series are not publicly supplied.
+- The six laboratory property categories are density, BSW, asphaltenes, nitrogen, salt and water content. Their sample timestamps and alignment to the five-minute historian rows are not supplied as a public machine-readable table.
+- The article calculates (R_f) from dirty and model-predicted clean overall heat-transfer coefficients; (R_f) is therefore inferred/model-dependent, not a directly measured channel.
+
+### Engineering checks required before reproducing the results
+1. The article writes both hot- and cold-side heat balances but the public paper does not provide the raw paired values needed to independently reconcile (Q_H) and (Q_C) over all observations. Do not mark the exchanger energy balance as validated.
+2. The paper's effectiveness derivation sets (C_min = m_H c_{p,H}). This is a case-specific assumption that must be checked against both side heat-capacity rates using acquired data; it must not be generalized without verification.
+3. The equations for (U) require specific heat capacity, area, correction factor and LMTD. The article reports the geometry and mean (F ≈ 0.985), but no row-level raw file or complete timestamp-aligned thermophysical-property table is public. Reproduction of the full row-level (U) and (R_f) series is therefore blocked.
+4. Model metrics on the initial clean phase establish fit to that assumed initiation segment, not external validity under a different crude, exchanger, refinery or operating regime. The article itself notes that XGB extrapolation is weak outside its training range.
+5. The reported approximately 175 t CO2 and EUR 12,000 impact are estimates based on assumed 95% furnace efficiency and assumed fuel-gas composition/calorific value/emission factor, not direct emissions monitoring or audited financial records.
+
+### Final disposition
+The repository's 16-row evidence register passes structural/provenance checks, but this is **source-evidence QA only**. No row-level historian QA, independent energy-balance reconciliation, model rerun, temporal validation or emissions recalculation has been performed because the underlying data and full preprocessing package are unavailable.
