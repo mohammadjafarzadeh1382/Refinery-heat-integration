@@ -9,7 +9,7 @@
 ## 1. Current inventory and coverage
 
 - First-level directories: **47**
-- Tracked files under datasets/: **1106** (pre-audit baseline)
+- Tracked files under datasets/: **1,106** (after this audit's documentation additions)
 - Root README present: **47/47**
 - QA-named artifacts: **62** across **46** first-level folders.
 - Folders with at least one validation script: **23**
@@ -135,7 +135,7 @@ README navigation was also added for the industrial-case-studies, processed, rec
 ## 8. Audit disposition
 
 **STRUCTURAL DIRECTORY COVERAGE: COMPLETE for all 47 first-level folders.**  
-**QA DOCUMENT REVIEW: COMPLETE for all 62 QA-named artifacts found before the standardized additions.**  
+**QA DOCUMENT REVIEW: COMPLETE for all 47 pre-existing QA-named artifacts; 15 standardized QA/alias reports were then added, bringing the current total to 62.**  
 **STANDARDIZED QA GAP CLOSURE: COMPLETED for scientific folders and explicit alias/support dispositions.**  
 **SCIENTIFIC DATA VALIDATION AND RAW-DATA ACQUISITION: NOT COMPLETE.**
 
