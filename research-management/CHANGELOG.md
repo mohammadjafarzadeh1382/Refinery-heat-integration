@@ -233,3 +233,13 @@
 - License separation: five CC BY 4.0, record 14258572 CC BY-NC 4.0. No collection-wide license assumed.
 - Added record 23158813 (IndustryForge) to README; flagged README/data-dictionary version directory and facility-count mismatch.
 - Added collection QA report, updated index, current status, checklist and README. Individual scientific audits remain separate; first constituent source 18755474 is the direct fouling dataset.
+
+
+## 2026-12-17 — Zenodo 18755474 particulate-fouling dataset: first-pass data audit
+- Workbook metadata confirms mobile test equipment at Mokrá cement production plant, gas containing abrasive particles, pressure before/after equipment and temperatures at multiple locations; CC BY 4.0.
+- Eight raw files / 36 sheets profiled. 50,900 pressure-drop records; 86,454 temperature channel records including missing values (86,383 numeric); 554 sensitivity cells with 27 formulas.
+- 14 pressure sessions at 1-second median sampling; 13 temperature sessions at 1-second or 10-second sampling; 0 duplicate and 0 non-monotonic timestamps; 11 temperature rows missing complete timestamp.
+- 70 negative pressure readings, two extreme temperature candidates (32,281.5859°C; 510.3583°C), 71 missing numeric temperature cells and two unmapped cells preserved with QA flags.
+- Normalized pressure/temperature CSVs, per-session summary, sensitivity cell audit and unmapped-cell file generated; raw workbooks unchanged.
+- 18 fixed-version assertions pass in CI run 50014998921. Master dataset register now 15 records / 20 columns.
+- Disposition: cement-plant industrial test-rig fouling dataset; useful for experimental fouling-model development; not refinery historian; physical model and domain-transfer validation remain open.
