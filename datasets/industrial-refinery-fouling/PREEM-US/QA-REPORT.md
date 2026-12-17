@@ -42,3 +42,21 @@ The Preem estimates depend on pressure-drop measurement and assumed surface roug
 3. Obtain the exact pressure-drop measurement locations and instrument uncertainty records.
 4. Obtain US bypass logs and reconcile all bypass/cleaning events.
 5. Separate measured variables from SmartPM-derived Rf, deposit thickness and thermal conductivity.
+
+## Additional source-boundary and publication-version audit (2026-12-17)
+
+A cross-publication review is stored in [RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md](../../../literature/RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING-AUDIT-2026-12-17.md).
+
+### New US-case date-boundary diagnostic
+- Table 3 gives event E as 2008-10-28 to 2009-01-02 (hydro blasting).
+- Figure 6's displayed x-axis is described as ending around 2008-11-06, while the text also states a plant shutdown at end-2008.
+- This is not sufficient evidence to correct the event date. The date remains unchanged in the event CSV. It does mean the published performance plot cannot be assumed to include the full cleaning interval or post-cleaning recovery.
+- Some bypass actions were not recorded, further limiting event-aware reconstruction.
+
+### Publication-version and site boundaries
+- The 2017 HEFC conference paper and the later journal article are versions of the same two case studies, not independent datasets.
+- Preem Göteborg and the unnamed US refinery remain separate sites.
+- The 2020 Springer deposit-ageing visualization article is a generic modelled 22-shell network based on Panchal and Huang-Fu (2000), not another measured refinery time series.
+- Derived Rf, deposit thickness and conductivity in the Preem/US paper are calculated/inferred from monitoring data, not direct sensors or deposit laboratory measurements. The authors state that deposit samples were not analyzed.
+
+No source values were altered and no raw Historian records were acquired.
