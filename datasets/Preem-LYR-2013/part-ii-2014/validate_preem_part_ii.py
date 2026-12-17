@@ -66,7 +66,7 @@ assert len({r["stream_id"] for r in hcu_streams}) == 19
 assert len({r["temperature_variable"] for r in hcu_temps}) == 32
 assert sum("/" in r["measured_temperature_source_literal_C"] for r in hcu_temps) == 4
 assert all(r["estimate_highlight_flag"] == "NOT_ASSESSED_FROM_TEXT_EXTRACTION" for r in hcu_temps)
-assert {r["stream_id"] for r in hcu_streams if "truncated" in r["source_extraction_note"].lower()} == {"810-5B", "810-16"}
+assert {r["stream_id"] for r in hcu_streams if "truncation" in r["source_extraction_note"].lower()} == {"810-5B", "810-16"}
 assert sum(r["tin_2015_rounds_to_2014_integer"].lower() == "true" for r in crosswalk) == 19
 assert sum(r["target_2015_rounds_to_2014_integer"].lower() == "true" for r in crosswalk) == 19
 assert sum(r["duty_2015_rounds_to_2014_0p1MW"].lower() == "true" for r in crosswalk) == 18
