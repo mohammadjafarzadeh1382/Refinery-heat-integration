@@ -138,7 +138,7 @@ Outstanding source information needed:
 
 - Structural/normalization script: `scripts/audit_fouling_18755474.py`
 - Audit-only CI workflow: `.github/workflows/audit-fouling-18755474.yml`
-- CI run: 50014483967 — SUCCESS.
+- CI run: 50014998921 — SUCCESS (18 fixed-version count and integrity assertions passed).
 - Collection source-checksum verification: run 50011691100 — SUCCESS.
 - All outputs are versioned under `datasets/open-data-2022-plus/validation/18755474/`.
 
