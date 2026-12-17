@@ -299,3 +299,10 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - شمارش نهایی QA: 62 سند در 46 پوشه؛ industrial-case-studies تنها container بدون QA مستقل است و دو پرونده فرزند آن مستند شده‌اند.
 - یافته‌های کلیدی و محدودیت‌ها در گزارش کامل ثبت شدند؛ 223 ردیف normalized با 207 pass/10 review/2 fail/4 not-testable، اختلاف C10 در Case 23، اختلاف C1/C2 در Zawiya 2022، نبود raw Rijeka/REF-X و مرز archive binary بدون re-hash تازه.
 - هیچ raw historian، پاسخ نویسنده، مجوز جدید یا اعتبارسنجی مستقل بین پالایشگاه‌ها در این مرحله دریافت نشد.
+
+
+### بررسی CI پس از ممیزی سراسری — 2026-12-17
+
+- برای commit ممیزی نهایی، run مربوط به master register با شناسه `50134520351` ایجاد شد و با conclusion=failure خاتمه یافت.
+- تنها job با `steps=[]` و `steps=null` برگشت؛ validator اجرا نشد. این رخداد شکست assertion رجیستر نیست و PASS هم محسوب نمی‌شود.
+- وضعیت CI در این دور: EXECUTION UNVERIFIED / RUNNER OR WORKFLOW INFRASTRUCTURE ISSUE.
