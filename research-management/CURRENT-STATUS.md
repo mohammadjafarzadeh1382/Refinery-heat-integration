@@ -614,17 +614,18 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - منبع بعدی طبق ترتیب manifest: Zenodo 15862451 (DLR CoBra high-temperature heat-pump demonstrator)؛ سپس 23158813 (IndustryForge).
 
 
-## شروع ممیزی DLR CoBra — Zenodo 15862451 — 2026-12-17
 
-**Source review: COMPLETE. Sensor-level QA and physical balance checks: IN PROGRESS.**
+
+## ممیزی DLR CoBra — Zenodo 15862451 — 2026-12-17
+
+**Source review and structural/time QA: PASS. Documentation mismatch, sensor mapping and physical balance: OPEN.**
 
 - منبع رسمی: DLR CoBra High Temperature Heat Pump Demonstrator – Experimental Dataset 2024–2025، DOI 10.82481/cobra.2025؛ 23 روز آزمایش با نمونه‌برداری 1 Hz.
-- فقط سه روز آزمایش در مخزن mirror شده‌اند: 20241125، 20250217 و 20250218؛ مجموع 61,994 ردیف و 16,533,388 سلول داده. 20 روز دیگر در mirror فعلی نیستند.
-- سه ZIP خام حفظ شده‌اند؛ اندازه مجموع 40,817,557 بایت. پروتکل‌ها، P&IDها، توضیحات آزمایش و نمودارهای هر روز داخل ZIPها باقی مانده‌اند.
-- CoBra یک heat pump با چرخه Brayton بسته و سیال کاری هوای خشک است؛ دارای یک مدار اصلی و دو مدار ثانویه منبع/چاهک است. داده آن برای اعتبارسنجی روش‌های دینامیکی و موازنه حرارتی مفید است، نه به‌عنوان داده پالایشگاه.
-- مقاله ASME 2025 در شرایط آزمایش خود تا 55 kW گرمایش، 170°C و COP=1.39 گزارش می‌کند؛ این اعداد را نباید به همه روزهای آزمایش یا ظرفیت طراحی تعمیم داد.
-- ادعای وجود correction appendix در نوامبر 2026 برای BFB003 در منبع اولیه قابل تأیید نشد؛ هیچ correction یا scale factor اعمال نشده و مقادیر خام دست‌نخورده می‌مانند.
-- گزارش‌های جدید: validation/15862451/SOURCE-REVIEW.md و DATA-QA-REPORT.md. رجیستر مرکزی اکنون 19 رکورد دارد.
-- CI run 71 موفق شد، اما در QA log برای سه CSV خطای parser (متغیر numeric تعریف نشده) ثبت شد. کد parser اصلاح شده و run 72 در حال اجرای مجدد است؛ تا پایان run 72، sensor dictionary و missingness audit را نهایی اعلام نمی‌کنیم.
-- پس از تکمیل QA این منبع، دیتاست بعدی برای ممیزی علمی IndustryForge، Zenodo 23158813 خواهد بود.
-
+- سه ZIP محلی: 20241125، 20250217 و 20250218؛ مجموع 61,994 ردیف و 16,533,388 سلول؛ صفر خانه خالی. 20 روز دیگر از مجموعه 23 روزه در mirror فعلی نیستند.
+- timestamp هر 61,994 ردیف parse شد؛ همه سری‌ها strictly increasing هستند؛ median interval برابر 1 ثانیه؛ هیچ duplicate یا interval غیرصعودی وجود ندارد. یک gap دوثانیه‌ای در 20250217 و سه gap دوثانیه‌ای در 20250218 ثبت شد.
+- BFB003-[Kg/s] در هر سه CSV وجود دارد. میانگین‌ها: 0.27234، 0.21625 و 0.00113 kg/s؛ هیچ اصلاحی اعمال نشده است.
+- فایل Experiment_description_CoBra20250218.pdf داخل ZIP با CSV تطبیق ندارد: شناسه داخلی CoBra20241218 و تاریخ 18.12.2024 دارد، درحالی‌که timestamp CSV مربوط به 2025-02-18 و Zenodo آن را آزمایش Carnot-battery معرفی می‌کند. این PDF برای segment کردن CSV استفاده نمی‌شود؛ تأیید DLR لازم است.
+- P&ID نسخه 2024-10-15 در هر سه ZIP مشترک است؛ متن استخراج‌شده BFB003 را نزدیک flow-control/process-heat extraction نشان می‌دهد، اما نگاشت دقیق مدار باید با تصویر P&ID تأیید شود.
+- CI profile run 50028911318 SUCCESS؛ CoBra sensor audit workflow run 50030038555 SUCCESS. خروجی‌ها در validation/15862451 ذخیره شدند.
+- رجیستر مرکزی 19 رکورد دارد. گزارش‌ها: SOURCE-REVIEW.md، DATA-QA-REPORT.md، COBRA-TIMESERIES-QA.csv، COBRA-SENSOR-INVENTORY.csv، COBRA-BFB003-QA.csv، COBRA-DOCUMENT-EXTRACTS.md و COBRA-DOCUMENT-ISSUES.csv.
+- گام بعد: نگاشت نهایی BFB003 به P&ID، دریافت توضیح صحیح برای 20250218 و محاسبه موازنه انرژی/COP بر اساس فازهای تأییدشده؛ سپس ممیزی علمی IndustryForge، Zenodo 23158813.

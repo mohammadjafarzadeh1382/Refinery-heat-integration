@@ -37,9 +37,9 @@ A separate validator checks:
 - truthful verification status labels.
 
 **Verified result:** GitHub Actions run 50011691100 — SUCCESS. The manifest validator reports:
-- 26/26 files present;
-- 6 unique Zenodo records;
-- 47,515,365 bytes;
+- 36/36 files present;
+- 8 unique Zenodo records;
+- 81,688,728 bytes;
 - 0 acquisition issues;
 - 0 SHA-256 or Zenodo source-checksum failures.
 
@@ -59,7 +59,7 @@ These sources are heterogeneous and must not be merged into one artificial refin
 - 18755474: direct experimental fouling / pressure-drop / temperature evidence from a particle-contaminated waste-heat test device; not refinery historian data.
 - 14258572: heat-pump experiments; useful for thermodynamic and measurement-pipeline testing, not refinery HEN validation.
 - 6405324: supercritical CO2 gas-cooler experiments; heat-exchanger thermal/hydraulic benchmark, not refinery service.
-- 14059681 (v3) and 18142145 (v11): refinery plant/process-unit emissions and decarbonization context under shared concept DOI 10.5281/zenodo.11200978; associated model archive 18142127. Not process-stream or exchanger-level data.
+- 14059681 (v3) and 18142145 (v11): refinery plant/process-unit emissions and decarbonization context under shared concept DOI 10.5281/zenodo.11200961; associated model archive 18142127. Landing pages separately display 10.5281/zenodo.11200978 as a related-work identifier, not the concept DOI. Not process-stream or exchanger-level data.
 - 15862451: high-frequency heat-pump demonstrator measurements; useful for dynamic thermal methods, not refinery validation.
 - 23158813: European industrial plant-level energy and emissions context; not stream-level HEN data. Its deposited README and data dictionary refer to different version directories and plant-row counts, requiring a version-specific audit before using refinery subsets.
 
@@ -74,4 +74,4 @@ These sources are heterogeneous and must not be merged into one artificial refin
 
 ## 6. Next per-dataset review
 
-The collection-level acquisition gate is closed. Individual scientific reviews are complete for 18755474, 14258572, 6405324 and the refinery decarbonization v3/v11 family. Continue with 15862451 (DLR CoBra high-temperature heat-pump demonstrator), then 23158813 (IndustryForge). Do not treat collection-level checksum validation as scientific validation.
+The collection-level acquisition gate is closed. Source reviews and structural/time QA are complete for 18755474, 14258572, 6405324, refinery decarbonization v3/v11 and DLR CoBra 15862451. CoBra's 20250218 document mismatch, BFB003 circuit mapping and energy-balance validation remain open. Continue with 23158813 (IndustryForge). Do not treat collection-level checksum validation as scientific validation.
