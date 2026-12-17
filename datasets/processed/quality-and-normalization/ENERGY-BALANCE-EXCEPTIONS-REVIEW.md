@@ -41,3 +41,7 @@ Zawiya C-2 is a further version conflict: the 2022 source reports 53,915.2 kW wh
 python scripts/profile_normalize_and_validate_datasets.py
 python scripts/validate_refinery_stream_energy_balance_audit.py
 ```
+
+## Automated verification
+
+The 223-row audit and source-specific applicability assertions passed in canonical CI run [50075442783](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/50075442783). The result validates reproducibility of the arithmetic screen and exception classifications, not independent plant-data validation.
