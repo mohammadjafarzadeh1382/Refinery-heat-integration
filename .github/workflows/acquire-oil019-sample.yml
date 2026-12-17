@@ -1,0 +1,74 @@
+name: Acquire OIL-019 synthetic refinery sample
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/synthetic-refinery-data/OIL-019-XpertSystems/acquire_oil019_sample.py'
+      - '.github/workflows/acquire-oil019-sample.yml'
+  pull_request:
+    paths:
+      - 'datasets/synthetic-refinery-data/OIL-019-XpertSystems/acquire_oil019_sample.py'
+      - '.github/workflows/acquire-oil019-sample.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oil019-sample
+  cancel-in-progress: true
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install acquisition dependency
+        run: python -m pip install --disable-pip-version-check requests
+      - name: Download pinned sample and verify row counts
+        id: acquire
+        continue-on-error: true
+        run: |
+          set +e
+          python datasets/synthetic-refinery-data/OIL-019-XpertSystems/acquire_oil019_sample.py > /tmp/oil019-acquisition.log 2>&1
+          rc=$?
+          cat /tmp/oil019-acquisition.log
+          exit $rc
+      - name: Preserve acquisition diagnostic on failure
+        if: steps.acquire.outcome == 'failure' && github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          mkdir -p datasets/synthetic-refinery-data/OIL-019-XpertSystems/processed
+          cp /tmp/oil019-acquisition.log datasets/synthetic-refinery-data/OIL-019-XpertSystems/processed/ACQUISITION-ERROR.log
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/synthetic-refinery-data/OIL-019-XpertSystems/processed/ACQUISITION-ERROR.log
+          git commit -m 'Record OIL-019 sample acquisition diagnostic'
+          git pull --rebase origin main
+          git push
+      - name: Upload acquired sample
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: oil019-synthetic-sample
+          path: datasets/synthetic-refinery-data/OIL-019-XpertSystems/
+          if-no-files-found: warn
+      - name: Commit verified non-commercial sample and inventory
+        if: steps.acquire.outcome == 'success' && github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/synthetic-refinery-data/OIL-019-XpertSystems/raw datasets/synthetic-refinery-data/OIL-019-XpertSystems/processed
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive OIL-019 synthetic sample and source inventory'
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Fail job if acquisition failed
+        if: steps.acquire.outcome == 'failure'
+        run: exit 1
