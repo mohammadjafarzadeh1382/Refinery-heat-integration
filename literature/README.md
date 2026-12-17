@@ -28,6 +28,9 @@ This folder tracks papers and technical references relevant to refinery heat int
 - [Polish CDU 26-exchanger lineage reconciliation (2011–2025)](POLISH-CDU-26-EXCHANGER-LINEAGE-RECONCILIATION-2011-2025-2026-12-17.md): matches the 2011 network's E-05/E-09/E-25 tags to the 2018 five-year monitoring records, links this evidence to the 2021/2023 26-unit family, and separates 2022/2025 model studies from raw historian data.
 - [26-exchanger refinery dataset lineage audit — 2026-12-17](26-EXCHANGER-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md): resolves 2021/2023 reuse and links the 2018 E05/E09/E25 record to the same Polish CDU network family while retaining the unresolved row/date crosswalk.
 
+- [Algiers refinery fouling lineage audit — 2026-12-17](ALGIERS-REFINERY-FOULING-LINEAGE-AUDIT-2026-12-17.md): five linked publications across E101 CBA/FED, E102 and the 2019 E101 CBA campaign; includes flow-range and reciprocal-U unit discrepancy audit.
+- [Recent systematic reviews crosswalk — 2026-12-17](FRESH-SYSTEMATIC-REVIEW-CROSSWALK-2026-12-17.md): comparative appraisal of the 43-study and 51-study reviews; the project's own PRISMA workflow remains open.
+
 ## Software and modeling references
 
 - DWSIM documentation and tutorials: https://dwsim.org/tutorials/en/index.html

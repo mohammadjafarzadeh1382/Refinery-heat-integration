@@ -63,3 +63,11 @@ This system supplements:
 - ../datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md
 
 Conflicts between records must be logged and reconciled, never silently overwritten.
+
+## Repository inventory snapshot — 2026-12-17
+
+- Tree snapshot and interpretation: inventory/REPOSITORY-TREE-SNAPSHOT-2026-12-17.md
+- File inventory with Git blob SHA and duplicate IDs: inventory/REPOSITORY-FILE-INVENTORY-2026-12-17.csv
+- Directory inventory: inventory/REPOSITORY-DIRECTORY-INVENTORY-2026-12-17.csv
+- Machine-readable summary: inventory/REPOSITORY-INVENTORY-SUMMARY-2026-12-17.json
+- Validator: ../scripts/validate_repository_inventory.py

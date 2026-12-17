@@ -222,3 +222,9 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [Zenodo 14258572 heat-pump data quality report](open-data-2022-plus/validation/14258572/DATA-QUALITY-REPORT.md).
 
 - [Zenodo 6405324 sCO2 gas-cooler data quality report](open-data-2022-plus/validation/6405324/DATA-QUALITY-REPORT.md).
+
+## Algiers refinery fouling evidence family — 2026-12-17
+
+- [Algiers refinery evidence-family record](industrial-refinery-fouling/ALGIERS-REFINERY/README.md): E101 CBA/FED, E102 and 2019 E101 CBA lineage; literature-derived metadata only, no raw historian.
+- [Source lineage review](industrial-refinery-fouling/ALGIERS-REFINERY/SOURCE-LINEAGE-REVIEW-2026-12-17.md): five-publication audit, exact 2019 cross-paper period, flow-range mismatch and 10^3 reciprocal-U unit-basis issue.
+- [Data availability and request status](industrial-refinery-fouling/ALGIERS-REFINERY/DATA-AVAILABILITY-AND-REQUEST-STATUS.md): no raw rows acquired; request remains DRAFT / NOT SENT.
