@@ -43,3 +43,5 @@ This folder tracks papers and technical references relevant to refinery heat int
 ## Bibliographic quality
 
 Before citing a source in a manuscript, verify authors, exact title, journal, volume, issue, pages/article number, publication date, DOI, and the exact claim supported. The register is a discovery-stage bibliography, not a finalized reference list.
+
+- [Master industrial dataset catalog and cross-publication lineage register](../datasets/INDUSTRIAL-DATASET-CATALOG-AND-LINEAGE-2026-12-17.md): canonical DF-01…DF-20 evidence-family IDs, measured/derived/simulated separation, dataset/publication deduplication, access tiers, acquisition priorities and reproducibility gates.
