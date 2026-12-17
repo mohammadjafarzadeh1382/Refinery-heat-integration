@@ -47,3 +47,18 @@ This protocol is executed only after receipt of an authorized timestamped raw hi
 - Frozen-model predictions and per-channel metrics.
 - Fouling/event validation report.
 - Reproducible scripts, environment and CI run links.
+
+
+## Normalized companion intake schemas — 2026-12-17
+
+The per-tag/per-timestamp observation table remains the authoritative sample table. Do not overload it as the only representation of events, laboratory samples, physical-property calculations or file provenance. Use the companion templates under schemas/:
+
+- TAG-DICTIONARY-SCHEMA.csv: original tag to canonical variable, equipment/stream, location, process side, units, cadence and calibration.
+- EVENT-LOG-SCHEMA.csv: event intervals for cleaning, maintenance, shutdown/startup, bypass, trip, feed changes, throughput changes, calibration and sensor replacement.
+- LAB-ASSAY-SCHEMA.csv: lab sample time, crude/feed identity, measured property, method, uncertainty and explicit Historian linkage interval/rule.
+- PROPERTY-BASIS-SCHEMA.csv: Cp, enthalpy, density, viscosity and other properties with validity interval, pressure/temperature/composition basis and calculation method.
+- FILE-MANIFEST-SCHEMA.csv: immutable source file, version, byte count, SHA-256, provider, licence, permission and redistribution status.
+
+Event flags in the sample table may be derived convenience columns only; the separate event log is authoritative. Do not join lab assays to every Historian row without a documented sample/blend/time linkage. Do not use a property value outside its stated validity interval or without its composition and pressure/temperature basis.
+
+The package validator is datasets/independent-historian-validation/validate_validation_package.py. It validates schema structure and source-evidence boundaries; it does not validate any raw process values.
