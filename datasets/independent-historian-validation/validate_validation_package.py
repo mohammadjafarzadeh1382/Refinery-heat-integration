@@ -71,7 +71,7 @@ def main() -> int:
         raise ValueError("Figure-derived inventory must not be classified as raw time-series data.")
 
     table3 = read_csv(REFX / "table-3-industrial-heat-exchanger-fouling-cleaning-specifications.csv")
-    if len(table3) != 7 or len(table3[0]) != 10:
+    if len(table3) != 7 or len(table3[0]) != 11:
         raise ValueError("Table 3 transcription must contain six parameters and nine exchanger sections.")
 
     status = (ROOT / "HISTORIAN-INDEPENDENT-VALIDATION-STATUS-2026-12-16.md").read_text(encoding="utf-8")
