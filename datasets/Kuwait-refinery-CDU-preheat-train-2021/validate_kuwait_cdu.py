@@ -215,7 +215,7 @@ def main():
         "licence":"CC BY 4.0",
         "stream_rows":12,"hot_process_streams":8,"crude_feed_stage_rows":4,
         "hot_enthalpy_sum_MW":round(hot_sum,2),"crude_feed_stage_enthalpy_sum_MW":round(cold_sum,2),
-        "difference_between_unlike_boundaries_MW":round(cold_sum-hot_sum,2),
+        "crude_feed_all_stages_minus_hot_streams_unlike_boundaries_MW":round(cold_sum-hot_sum,2),
         "crude_HEN1_3_demand_MW":round(crude_hen_demand,2),
         "current_cooling_duty_MW":round(cooler_total,2),
         "aggregate_hot_minus_HEN_and_cooling_residual_MW":round(aggregate_residual,2),
@@ -238,7 +238,7 @@ def main():
             "The four crude-feed entries are stages of one feed path, not four independent cold streams.",
             "The aggregate HEN1-HEN3 plus total-cooling reconciliation leaves 0.12 MW residual against 236.23 MW hot streams; this is an arithmetic check on published aggregates, not independent validation.",
             "The 19 Table A2 exchanger loads sum to 158.61 MW, 2.00 MW below the Table A3 HEN1-HEN3 crude demand; this cross-table difference remains unresolved.",
-            "Throughput text differs (>400,000 bbl/day vs about 170,000 bbl/day) and one furnace outlet temperature sentence gives 356 C versus 365 C in Table A3 and repeated text."
+            "Throughput text differs (>400,000 bbl/day vs about 170,000 bbl/day) and one furnace outlet temperature sentence gives 356 C versus 365 C in Table A3 and repeated text.",
             "The 19 exchanger heat loads are listed Table A2 records, not raw historian-measured duties or a closed refinery energy balance.",
             "The source has no raw time-stamped historian or longitudinal fouling/cleaning data in the archived package.",
             "The crude assay TBP curve is not a full crude composition/property package.",
