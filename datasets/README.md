@@ -26,6 +26,8 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 
 ## Other industrial process and sector-level energy datasets (not plant-level refinery HEN)
 
+| `open-data-2022-plus` | 26 raw files across 6 Zenodo records; 26/26 file sizes, SHA-256 and Zenodo source checksums verified; includes experimental fouling, heat-pump/gas-cooler tests and refinery/industry context | Heterogeneous sources must stay separate; one record is CC BY-NC 4.0; individual scientific audits pending; IndustryForge README/data-dictionary version mismatch flagged |
+
 | Folder | Archived status | Limitation |
 |---|---|---|
 | `Nynas-refinery-2011` | 22 published Table 5 segments, PI ProcessBook averages / HYSYS simulated condensing segments / derived stream-8 CP; 22 rows mapped into 223-row canonical table | Not raw historian; 5B/10B/11B phase-change and segment 8 source-derived CP excluded from sensible check; stream 9 Table5 label conflicts with Figure14; period wording not reconciled |
@@ -209,3 +211,5 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 
 - [Nynas scientific suitability and provenance review](Nynas-refinery-2011/SCIENTIFIC-SUITABILITY-REVIEW.md).
 - [OPSU 2026 scientific suitability review](Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md).
+
+- [Open thermal/process collection acquisition QA](open-data-2022-plus/COLLECTION-QA-REPORT.md).
