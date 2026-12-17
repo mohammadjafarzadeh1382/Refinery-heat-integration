@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "datasets/Preem-LYR-2013/part-ii-2014/**"
+      - "datasets/Preem-LYR-HCU-2015-transcription/**"
       - ".github/workflows/validate-preem-lyr-part-ii-2014.yml"
   workflow_dispatch:
 
