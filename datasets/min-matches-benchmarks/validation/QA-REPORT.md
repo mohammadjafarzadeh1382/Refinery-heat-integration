@@ -3,12 +3,12 @@
 - MUC original instances: 51
 - MNM derived instances: 54
 - GAMS source files: 18
-- MUC records parsed: 1535
+- MUC records parsed: 1537
 - Files hashed: 123
 
 ## MUC/MNM provenance crosswalk
 
-- Valid same-name raw MUC ↔ MNM crosswalks (including omitted unused utilities): 50
+- Valid same-name raw MUC ↔ MNM crosswalks (including omitted unused utilities): 51
 - Crosswalks where one or more utilities are omitted from MNM as unused: 6
 - MNM files without same-name raw MUC sources: 3
 - Temperature-interval residual checks: 1750
@@ -33,12 +33,11 @@ This is static text inspection, not GAMS compilation or solver execution. Reprod
 - Units in source MUC .dat files are not explicitly stated in the file format; the audit does not guess units or convert values.
 
 ## Quality flags
-- Critical flags: 4
-- Review flags: 7
-- CRITICAL: raw/furman_sahinidis/6sp1.dat row 11 HU1: hot inlet below outlet
-- CRITICAL: raw/furman_sahinidis/7sp4.dat row 12 HU1: unknown record or wrong number of columns
-- CRITICAL: raw/furman_sahinidis/7sp4.dat row 13 CU1: unknown record or wrong number of columns
-- CRITICAL: mip_instances/furman_sahinidis/7sp4.dat row  : MNM n,m=7,2 outside MUC process/utility range n=6..6, m=1..1
+- Critical flags: 0
+- Review flags: 10
+- REVIEW: raw/furman_sahinidis/6sp1.dat row 11 HU1: hot utility inlet below outlet (450.0 -> 499.0); retain source order pending primary-source check
+- REVIEW: raw/furman_sahinidis/7sp4.dat row 12 HU1: extra source columns preserved without interpretation: 174.022
+- REVIEW: raw/furman_sahinidis/7sp4.dat row 13 CU1: extra source columns preserved without interpretation: 4.634
 - REVIEW: mip_instances/large_scale/large_scale4.dat row  : no same-name raw MUC source in archive; provenance crosswalk missing
 - REVIEW: mip_instances/large_scale/large_scale5.dat row  : no same-name raw MUC source in archive; provenance crosswalk missing
 - REVIEW: mip_instances/large_scale/large_scale6.dat row  : no same-name raw MUC source in archive; provenance crosswalk missing

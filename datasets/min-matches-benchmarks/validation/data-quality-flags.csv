@@ -1,8 +1,7 @@
 ﻿file,row,record,severity,issue
-raw/furman_sahinidis/6sp1.dat,11,HU1,critical,hot inlet below outlet
-raw/furman_sahinidis/7sp4.dat,12,HU1,critical,unknown record or wrong number of columns
-raw/furman_sahinidis/7sp4.dat,13,CU1,critical,unknown record or wrong number of columns
-mip_instances/furman_sahinidis/7sp4.dat,,,critical,"MNM n,m=7,2 outside MUC process/utility range n=6..6, m=1..1"
+raw/furman_sahinidis/6sp1.dat,11,HU1,review,hot utility inlet below outlet (450.0 -> 499.0); retain source order pending primary-source check
+raw/furman_sahinidis/7sp4.dat,12,HU1,review,extra source columns preserved without interpretation: 174.022
+raw/furman_sahinidis/7sp4.dat,13,CU1,review,extra source columns preserved without interpretation: 4.634
 mip_instances/large_scale/large_scale4.dat,,,review,no same-name raw MUC source in archive; provenance crosswalk missing
 mip_instances/large_scale/large_scale5.dat,,,review,no same-name raw MUC source in archive; provenance crosswalk missing
 mip_instances/large_scale/large_scale6.dat,,,review,no same-name raw MUC source in archive; provenance crosswalk missing
