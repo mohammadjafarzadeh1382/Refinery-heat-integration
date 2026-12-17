@@ -103,11 +103,18 @@ def main():
         writer=csv.writer(f)
         writer.writerow(["source_sheet","source_row_1based","charge_raw_kg","charge_filled_kg","charge_fill_method"]+(matrix_headers or []))
         writer.writerows(matrix_rows)
-    missing_markers={c["column"]:c["nonnumeric_markers"] for p in profiles for c in p.get("columns",[]) if c.get("nonnumeric_markers")}
+    marker_counts={}
+    for p in profiles:
+        for c in p.get("columns",[]):
+            if c.get("nonnumeric_markers"):
+                marker_counts.setdefault(c["column"],Counter()).update(c["nonnumeric_markers"])
+    missing_markers={k:dict(v) for k,v in marker_counts.items()}
     expected_rows={"B0W35":96,"B0W45":79}
     observed_rows={p["sheet"]:p.get("data_rows",0) for p in profiles}
-    if total_rows!=175 or observed_rows!=expected_rows:
-        raise AssertionError(f"Workbook row count differs from article's 175 test conditions: {observed_rows}")
+    observed_charges={x["sheet"]:x.get("unique_charge_levels",0) for x in exported}
+    duplicate_rows=sum(p.get("duplicate_full_rows",0) for p in profiles)
+    if total_rows!=175 or observed_rows!=expected_rows or observed_charges!={"B0W35":8,"B0W45":8} or duplicate_rows!=0 or missing_markers.get("T06 [°C]",{}).get("-")!=175:
+        raise AssertionError(f"Heat-pump workbook QA mismatch: rows={observed_rows}, charge_levels={observed_charges}, duplicates={duplicate_rows}, missing_markers={missing_markers}")
     summary={
         "status":"PASS_WITH_SOURCE_COUNT_REVIEW_FLAG",
         "zenodo_record":"14258572",
@@ -118,6 +125,8 @@ def main():
         "sheet_count":len(profiles),
         "data_rows_across_sheets":total_rows,
         "article_reported_test_conditions":175,
+        "observed_charge_levels_by_sheet":observed_charges,
+        "duplicate_full_rows":duplicate_rows,
         "zenodo_description_experiment_count":75,
         "observed_sheet_rows":observed_rows,
         "nonnumeric_markers_by_column":missing_markers,
@@ -128,6 +137,7 @@ def main():
         "boundary":"Experimental brine-to-water heat-pump data, not refinery process or fouling data."
     }
     (OUT/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    (OUT/"validation-summary.json").write_text(json.dumps({"status":"PASS_WITH_SOURCE_DESCRIPTION_DISCREPANCY","expected_sheet_rows":expected_rows,"observed_sheet_rows":observed_rows,"observed_charge_levels_by_sheet":observed_charges,"total_rows":total_rows,"duplicate_full_rows":duplicate_rows,"missing_markers":missing_markers,"zenodo_description_count":75,"article_test_condition_count":175},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=[
         "# Zenodo 14258572 — variable-capacity heat-pump workbook profile","",
         "- Zenodo: https://zenodo.org/records/14258572",
