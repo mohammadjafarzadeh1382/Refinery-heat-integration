@@ -76,3 +76,8 @@ Until the actual records are received:
 ## Search result
 
 No openly downloadable full 1,240-day REF-X dataset was found in the primary articles, thesis repository record, related publications, or GitHub searches checked for this acquisition pass. The evidence supports existence and repeated use of the plant dataset, not public release of its underlying file.
+
+
+## Channel-count clarification (2026-12-17)
+
+The thesis reports the complete REF-X measurement scope as five flow indicators plus seventeen temperature indicators (22 channels over 1,240 daily-average time points, if the panel is complete). The Figure 15 CSV in this folder intentionally lists only the ten plotted inlet series: five flow rates and five inlet temperatures for Crude, BPA, SS4, SS5 and RS. It is not the full 22-channel dictionary or a time-series export. The remaining temperature indicators must be obtained from the source tag dictionary; they must not be inferred from Figure 15.
