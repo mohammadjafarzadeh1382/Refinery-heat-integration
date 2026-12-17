@@ -9,21 +9,28 @@
   "source_filename": "ContinuousDistillationData.zip",
   "source_display_size": "3.6 MB",
   "source_md5_expected": "9d57e894374486e130ff9885cd741f7e",
-  "source_sha256_verified": null,
+  "source_sha256_verified": "8076e5cec0c1137ab0902c305a2603a4c4ec672308db563ff9749a9b9a7a34ec",
   "license": "CC BY 4.0",
-  "archive_acquired": false,
-  "archive_committed_to_github": false,
-  "md5_verified": false,
-  "zip_integrity_verified": false,
-  "file_inventory_completed": false,
-  "row_level_qa_completed": false,
+  "archive_acquired": true,
+  "archive_committed_to_github": true,
+  "md5_verified": true,
+  "zip_integrity_verified": true,
+  "file_inventory_completed": true,
+  "row_level_qa_completed": true,
   "source_metadata_discrepancies": {
     "zenodo_experiments": 28,
     "zenodo_hours": 630,
     "paper_summary_hours_approx": 580,
-    "zenodo_statistics_data_volume": ["2.5 GB (newer indexed snapshot)", "263.7 MB (older indexed snapshot)"],
+    "zenodo_statistics_data_volume": [
+      "2.5 GB (newer indexed snapshot)",
+      "263.7 MB (older indexed snapshot)"
+    ],
     "zenodo_archive_display_size": "3.6 MB",
     "resolution": "PENDING_ARCHIVE_ACQUISITION_AND_VERSION_RECONCILIATION"
   },
-  "acquisition_blocker": "Current execution environment could not resolve zenodo.org when requesting the binary ZIP. No archive bytes are present in this repository."
+  "acquisition_blocker": null,
+  "archive_path": "datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip",
+  "archive_size_bytes": 3563071,
+  "source_md5_actual": "9d57e894374486e130ff9885cd741f7e",
+  "correction_note": "Corrected 2026-12-17 after verifying the committed ZIP path and QA-REPORT.md. The original archive is already stored once; no download or duplicate copy was made."
 }

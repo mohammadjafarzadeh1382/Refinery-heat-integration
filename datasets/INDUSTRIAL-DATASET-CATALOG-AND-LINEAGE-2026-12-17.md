@@ -223,3 +223,18 @@ Do not combine all datasets by merely renaming their targets Rf. Sources use dif
 - [ ] Do not claim cross-refinery generalization until independent site data are available.
 
 **Overall status:** Public-source literature lineage is substantially mapped. This catalog records what is published and what remains uncertain; it is not an acquisition completion certificate. PRISMA screening, restricted full-text checks, author clarifications and raw industrial data acquisition remain open.
+
+
+## Supplemental public industrial time-series sources — 17 December 2026
+
+| Source | Evidence | Classification | Local raw-file status |
+|---|---|---|---|
+| Motor Oil Greece compressor (2022) | 25 DCS sensors, ~35,036 readings/sensor, one-year XLSX | Real refinery DCS, rotating equipment | Not mirrored; licence verification pending |
+| Arab Potash Sulzer centrifuge (2022–23) | ABB 800xA export, 525,600 one-minute rows, XLSX/CSV | Real industrial Historian, non-petroleum process | Not mirrored; licence verification pending |
+| Aker BP Valhall | Live compressor time series, maintenance, P&IDs | Real oil-and-gas source; Cognite access | Access-gated; no static export |
+| Petrobras 3W v2 | Parquet; real and simulated/drawn well instances | Offshore well data; real-only subset required | Upstream only; ~1.74 GB not mirrored |
+| Equinor Volve | ~40,000 field files | Real offshore production/subsurface archive | Official access route only |
+| Zhejiang chemical-plant boiler | 86,400 five-second samples, 30 variables, DCS; raw and imputed variants | Real chemical-plant DCS | Not mirrored; licence verification pending |
+| Gelfilter | Differential-pressure run-to-failure ZIP/CSV | Industrial RUL series; Historian origin unconfirmed | Not mirrored; licence review pending |
+
+The TUM continuous-distillation mini-plant 2025 ZIP is already present in the shared raw archive and was not downloaded again. See `datasets/open-industrial-historian/` for full source and acquisition notes.

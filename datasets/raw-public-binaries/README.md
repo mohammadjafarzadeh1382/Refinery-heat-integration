@@ -26,3 +26,8 @@ The full 569.78 MB Component 2 all-pollutants ACCDB and 220.07 MB HAP-only ACCDB
 
 
 Latest workflow verification: run [49498241712](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49498241712) completed successfully and pushed commit `950439c`. The current Git tree was checked after the push: 22 original binaries, 163,089,034 bytes. The EU28 XLSX is not included; its public metadata page confirms CC BY 4.0, but its API transfer returned HTTP 401. See `datasets/FINAL-ACQUISITION-RESULT-2026-12-15.md` for the overall completion boundary.
+
+
+## Additional source dossiers — 17 December 2026
+
+Seven additional industrial time-series sources are catalogued under `datasets/open-industrial-historian/`. No new binaries were downloaded in that update. Upstream availability, redistribution permission and local acquisition are separate states. The TUM continuous-distillation ZIP remains stored once in `Ancillary-lab-data/TUM-continuous-distillation-2025/` and was not downloaded again. The verified binary inventory above is unchanged.

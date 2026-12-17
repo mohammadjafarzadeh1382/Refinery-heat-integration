@@ -216,3 +216,19 @@ The three additions above do not close the outstanding raw-data requests. Preem 
 - This case is a steady-state published HEN benchmark; it is not a historian time series and contains no fouling/cleaning observation series.
 - Source-transcription arithmetic and aggregate energy/cost checks pass. The independent HEN synthesis and match-level reproduction remain open under P7-02.
 - Explicit reuse licence for the source PDF/transcribed numerical tables was not established in this audit. Preserve citation; do not infer open redistribution rights from public URL availability.
+
+
+## Additional industrial Historian sources — audit 17 December 2026
+
+| Source | Upstream evidence | Repository state | Next action |
+|---|---|---|---|
+| Motor Oil Greece compressor 2022 | DCS; 25 sensors; ~35,036 readings/sensor; 11.1 MB XLSX; Zenodo 14866092 | Dossier only; not mirrored; licence verification pending | Verify licence/checksum; acquire only if absent |
+| Arab Potash centrifuge 2022–23 | ABB 800xA DCS/Historian; 525,600 one-minute rows; XLSX/CSV; Zenodo 17885723 | Dossier only; not mirrored | Verify record licence and checksums; preserve both source formats |
+| Aker BP Valhall | Live time series, maintenance, P&IDs via Cognite | Access-gated; no static raw export | Register and export permitted tag/time subsets |
+| Petrobras 3W v2 | Parquet; real and simulated/drawn well instances; CC BY 4.0; ~1.74 GB | Upstream only; not mirrored | Pin release and real-only manifest; do not mirror entire large archive |
+| Equinor Volve | ~40,000 field files | Official source only; not mirrored | Select operational series and create file manifest |
+| Zhejiang boiler | DCS; 86,400 samples, 30 variables, 5 s; raw/incomplete and imputed variants | Dossier only; not mirrored; licence verification pending | Verify Figshare licence; acquire raw/incomplete variant first |
+| Gelfilter | Chemical-plant differential-pressure run-to-failure ZIP/CSV | Dossier only; Historian origin/redistribution terms unverified | Review terms; classify as ancillary RUL data |
+| TUM mini-plant | Original Zenodo ZIP already committed once; hash/ZIP/CSV/YAML QA completed | **Already archived; intentionally not downloaded again** | No acquisition action |
+
+This update records source dossiers and next actions; it does not mark the seven new source binaries as locally acquired. See `datasets/open-industrial-historian/ACQUISITION-REGISTER.csv`.
