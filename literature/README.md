@@ -13,7 +13,7 @@ This folder tracks papers and technical references relevant to refinery heat int
 
 ## Fouling literature review
 
-- [Refinery preheat-train fouling literature review matrix — 2026-12-17](FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md): comparative extraction of 10 studies, evidence classification, dataset provenance, methods, validation limitations, research gaps and next-step protocol.
+- [Refinery preheat-train fouling literature review matrix — 2026-12-17](FOULING-LITERATURE-REVIEW-MATRIX-2026-12-17.md): comparative extraction of 10 studies, evidence classification, dataset provenance, methods, validation limitations, research gaps and next-step protocol.\n- [Deep technical review: Rijeka 2025 and Tehran 2012](DEEP-REVIEW-RIJEKA-2025-TEHRAN-2012-2026-12-17.md): equipment, tag inventory, sampling, model setup, target construction, validation audit and proposed Mahras experiments.
 
 ## Software and modeling references
 
