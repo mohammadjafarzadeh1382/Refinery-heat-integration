@@ -52,3 +52,14 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Added `scripts/validate_dataset_directory_coverage.py` and integrated it into the repository-inventory GitHub Actions workflow.
 - Scientific limitation: folder coverage is not dataset independence, scientific validation, or proof of raw Historian acquisition.
 - Next content audit: `datasets/independent-historian-validation/` (protocol, schema, status and REF-X linkage).
+
+
+## Independent Historian validation-package audit
+
+- Audited the independent validation status, protocol, raw observation schema, REF-X dossier, Figure 15 channel inventory and the 2020/2022 same-network documentation.
+- Clarified the source count: the thesis reports 5 flow + 17 temperature indicators (22 total); Figure 15 shows only 10 plotted inlet series (5 + 5), not the full panel.
+- Added five normalized, header-only companion schemas for tag dictionary, event log, laboratory assays, property basis and file manifest.
+- Added QA report, deterministic structural validator and a dedicated GitHub Actions workflow.
+- No raw Historian files were received; no author email was sent; no permission or independent validation is claimed.
+- Rebuilt the first-level directory inventory after these additions: 1228 tracked files, 224 directory entries and 47 first-level dataset directories at `3b80a0435b958b58b185da837f00cbf72a0bece5`.
+- Updated coverage classes: HAS_REVIEW_OR_QA_ARTIFACT=28, NAVIGATION_ALIAS=1, NO_REVIEW_ARTIFACT=2, README_ONLY=16.
