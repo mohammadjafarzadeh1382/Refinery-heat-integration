@@ -1,0 +1,71 @@
+# Manuscript progress checkpoint — 2026-12-18
+
+**Repository:** `Japharzadeh/Refinery-heat-integration`  
+**Working branch:** `feature/pta-engine-v0.1`  
+**Pull request:** [#3 — Implement reproducible PTA engine and initial refinery case runs](https://github.com/Japharzadeh/Refinery-heat-integration/pull/3)  
+**Checkpoint status:** Two internal manuscript drafts added and verified on the PR branch. PR remains open, draft and unmerged.
+
+## 1. Newly committed manuscript artifacts
+
+1. `manuscript/METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md`
+   - Describes study design, evidence taxonomy, lineage control, case eligibility, arithmetic QA, constant-CP PTA, computational reproducibility, sensitivity/uncertainty separation and the conditional fouling-evidence boundary.
+   - Explicitly excludes claims of raw Historian access, experimental validation and temporal fouling-model validation.
+   - Git blob SHA: `61ca6ed9aa2f50dc025dbd7ab802c5f0eb033d78`.
+
+2. `manuscript/RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md`
+   - Drafts the current seven-run PTA results: Shiraz (one run), Zawia reformer (five ΔTmin runs) and Zawiya CDU (one run).
+   - Reports source-specific limitations, the Zawiya publication-lineage distinction, two educational numerical benchmarks and the current local/hosted CI distinction.
+   - Records the missing full interval-level batch JSON as an unresolved reproducibility blocker.
+   - Git blob SHA: `8b1d29ceb1cd9005a0c485674a924ce02afb382e`.
+
+Both files were fetched again from the branch after commit; their content and blob identifiers were verified. The PR head after these additions is `97afc43e6ac716ac202cad25e129db202c38834c`.
+
+## 2. Numerical findings currently safe to report
+
+- **Shiraz distillation 2016:** seven streams; ΔTmin = 22.3 °C; QHmin = 0.000 kW; QCmin ≈ 0.273 kW; heat recovery = 25,812.816 kW. The near-zero utility result is precision/source-duty-basis sensitive and must not be interpreted as a robust physical zero-heating requirement.
+- **Zawia naphtha reformer 2026:** seven streams; ΔTmin sensitivity at 10, 15, 20, 25 and 30 °C. From 10 to 30 °C, QHmin increases by approximately 389.242 kW (9.36%), QCmin increases by approximately 389.242 kW (10.69%), and heat recovery decreases by approximately 389.242 kW (8.71%).
+- **Zawiya CDU 2026:** nine streams; source-reported ΔTmin = 20 °C; QHmin = 23,457.156 kW; QCmin = 10,882.814 kW; heat recovery = 47,800.391 kW. 2024 and 2026 source tables are one matching lineage; 2022 remains a comparison-only conflicting version.
+- Across the seven PTA outputs, the maximum recorded absolute energy-identity residual is approximately (3.64\times10^{-12}) kW. This is numerical closure, not independent validation of source measurements.
+- Two educational benchmarks (NPTEL and Cornell/Towler–Sinnott) reproduce their published utility and pinch targets. They are numerical implementation checks, not refinery validation.
+
+## 3. Reproducibility and validation blockers
+
+1. The manifest records a SHA-256 and Git blob identifier for `results/pta/CASE-RUNS-2026-12-18.json`, but the file is absent from the current branch tree. Restore the exact bytes or regenerate the batch from a clean checkout and update/verify the manifest.
+2. Run the full PTA runner from a clean checkout; verify the seven cases, interval cascades, source hash guards, summary CSV and manifest.
+3. GitHub Actions retries continue to fail without usable step lists/logs. Do not infer a code-level failure, but do not report hosted CI as passing.
+4. Independent human review of source transcriptions, equations and case boundaries remains outstanding.
+5. The REF-X public evidence does not provide the raw 1,240-day row-level historian series. It cannot support exact temporal replay or independent temporal validation. Rijeka's 61,170 observations are likewise not available as raw rows in the repository.
+
+## 4. Next manuscript work packages
+
+### P1 — Freeze computational evidence
+- Restore/regenerate the full PTA batch JSON and verify all hashes.
+- Generate a clean, reproducible figure/table dataset directly from verified outputs.
+- Reconcile the Shiraz exchanger-side residuals as far as the publication permits; otherwise retain them as a limitation.
+
+### P2 — Complete the source-conflict experiment
+- Define a source-version scenario for the Zawiya CDU 2022 versus 2026 values.
+- Keep the 2026 base case unchanged.
+- Quantify only effects that can be recalculated from source-supported inputs; do not infer missing stream data.
+
+### P3 — Lock the case set and novelty boundary
+- Complete the row-level eligibility review and human review.
+- Complete a multi-database systematic literature search and screening log before describing the review as systematic/PRISMA-complete.
+- Decide whether the fouling component remains a bounded REF-X scenario or is reduced to an evidence-readiness discussion.
+
+### P4 — Complete manuscript sections
+- Finalize Introduction and research-gap statement after the systematic review.
+- Freeze Methods after case eligibility and input definitions are locked.
+- Freeze Results only after full batch JSON, figures and tables are reproducible.
+- Write Discussion around the demonstrated effects of provenance, arithmetic dependency and source-version conflicts—not generic claims of novelty in pinch analysis, uncertainty analysis or fouling prediction.
+
+## 5. Publication claim restrictions
+
+The current evidence supports a reproducible computational assessment of selected published steady-state refinery stream tables, with explicit provenance and source-conflict controls. It does not currently support claims of:
+- independent industrial or experimental validation;
+- raw-Historian-based temporal fouling prediction;
+- independent multi-refinery replication across the Zawiya 2022/2024/2026 lineage;
+- universal fouling-model generalization; or
+- guaranteed Q1 journal acceptance.
+
+**Release rule:** keep PR #3 draft and unmerged until the full batch artifact is restored and verified, CI is diagnosable/passing or its limitation is explicitly resolved, and independent technical review is complete.
