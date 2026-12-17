@@ -43,3 +43,14 @@ Two additional CSVs were extracted from the article's Figure 2 legend and Sectio
 - `processed/utility-system-conditions.csv`: four existing steam-header pressure levels (HP 40, IP 22.4, MP 11.6, LP 4.6 bar(a)); HP/IP turbine admission superheat temperatures (390/300 °C); and the saturated steam condition for process generation/heating. Blank/not-reported superheat values for MP and LP are not inferred.
 
 These utility conditions are useful for total-site integration context, but they are not the missing 212 process-stream records. The article states that 122 hot and 90 cold streams were identified and that most exchanger temperatures/loads were collected in 2008; it does not provide the full row-level stream table as a machine-readable supplement.
+
+
+## Preem LYR source-lineage cross-check (17 December 2026)
+
+The 2020 paper's references list both:
+- Andersson et al. (2013), *Pinch Analysis at Preem LYR* (reference 44).
+- Åsblad et al. (2014), *Pinch Analysis at Preem LYR II — Modifications* (reference 45).
+
+The 2014 report explicitly says it is Part II and uses the Part I stream inventory. It publishes 19 ICR 810 rows and 12 MHC 240 rows in Tables 5 and 6. These 31 rows have now been transcribed under `datasets/Preem-LYR-2013/part-ii-2014/`.
+
+The 2020 paper states that its 212 streams (122 hot, 90 cold) were collected mainly in 2008, while the 2014 Part II report describes Part I screenshots from 23 April 2010. The dates and counts are not identical; the public sources do not prove that the 212 rows are identical to the Part I workbook or the 31 Part II rows. Record the relation as **same refinery / cited source family; row-level identity unproven**. Do not merge or count these as independent refinery datasets until stream IDs, dates, units and process-unit coverage are crosswalked.
