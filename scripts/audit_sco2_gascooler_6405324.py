@@ -34,10 +34,10 @@ def main():
         header=rows[header_idx]
         unit_idx=None
         if header_idx+1<len(rows):
-            tokens={str(v).strip() for v in rows[header_idx+1] if nonempty(v)}
+            unit_values=[str(v).strip() for v in rows[header_idx+1] if nonempty(v)]
             known={"℃","°C","K","bar","kPa","MPa","Pa","%","W","kW","kg/s","kg/h","kg·h-1","kg·m-3","m3/h","L/min","rpm","s","min","m/s","m","mm"}
-            hits=sum(1 for v in tokens if v in known)
-            if len(tokens)>=8 and hits>=5 and hits/len(tokens)>=0.6:unit_idx=header_idx+1
+            hits=sum(1 for v in unit_values if v in known)
+            if len(unit_values)>=8 and hits>=5 and hits/len(unit_values)>=0.6:unit_idx=header_idx+1
         data_start=unit_idx+1 if unit_idx is not None else header_idx+1
         last=max((j for j,v in enumerate(header) if nonempty(v)),default=-1)
         active=[j for j in range(last+1) if any(j<len(r) and nonempty(r[j]) for r in rows)]
