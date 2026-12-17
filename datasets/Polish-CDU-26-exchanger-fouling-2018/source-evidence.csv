@@ -1,0 +1,12 @@
+exchanger_id,period_id,start_date,end_date,variable,value,unit,evidence_class,source_location,notes
+E25,P1,2006-08-15,2009-05-07,Rf_max,0.00100,m2_K_per_W,source_reported_exact,Section 3 p.1926,"Paper explicitly reports maximum for first period."
+E25,P2,2009-06-10,2011-10-04,Rf_max,0.00075,m2_K_per_W,source_reported_exact,Section 3 p.1926,"Paper explicitly reports maximum for second period."
+E25,P1,2006-08-15,2009-05-07,tube_wall_temperature_trend,"~83-90",degC,figure_approximation,Figure 2 p.1923,"Approximate visual reading only; not raw observations."
+E25,P2,2009-06-10,2011-10-04,tube_wall_temperature_change,"~100 to ~80",degC,source_reported_approximate,Section 3 p.1926,"Text attributes slower Rf growth in second period partly to this decrease."
+E09,P1,2006-08-15,2009-05-07,Rf_level,"~0.0005",m2_K_per_W,source_reported_approximate,Section 3 p.1926,"Paper describes first-period curve as flat and close to this value."
+E09,P2,2009-06-10,2011-10-04,Rf_growth_onset,"middle of period",text,source_reported_qualitative,Section 3 p.1926,"No exact maximum or row-level values stated in text."
+E09,P2,2009-06-10,2011-10-04,shell_side_shear_stress_threshold,"~50",kg_m_s2,source_reported_approximate,Section 3 p.1926,"Authors suggest a drop below this level was decisive; interpret as a reported association, not causal proof."
+E05,P1,2006-08-15,2009-05-07,Rf_max,"~0.009",m2_K_per_W,figure_approximation,Figure 4 p.1925 and Section 3 p.1926,"Text says Rf increased up to 0.009; plotted trace provides approximate context."
+E05,P2,2009-06-10,2011-10-04,Rf_pattern,"multiple growth and reduction intervals",text,source_reported_qualitative,Section 3 p.1926,"No single maximum reported in text."
+E05,P1,2006-08-15,2009-05-07,tube_wall_temperature_range,"~157-167",degC,figure_approximation,Figure 4 p.1925,"Approximate visual reading only."
+E05,P2,2009-06-10,2011-10-04,tube_wall_temperature_end,"~140-145",degC,figure_approximation,Figure 4 p.1925,"Approximate visual reading only."
