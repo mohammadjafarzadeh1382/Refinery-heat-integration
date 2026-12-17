@@ -29,7 +29,9 @@ def main():
     for ws in wbv.worksheets:
         rows=list(ws.iter_rows(values_only=True))
         nonempty_rows=[i for i,r in enumerate(rows) if any(nonempty(v) for v in r)]
-        header_idx=next((i for i in nonempty_rows if sum(isinstance(v,str) and nonempty(v) for v in rows[i])>=2),None)
+        header_idx=next((i for i in nonempty_rows[:20] if sum(isinstance(v,str) and nonempty(v) for v in rows[i])>=8),None)
+        if header_idx is None:
+            header_idx=next((i for i in nonempty_rows if sum(isinstance(v,str) and nonempty(v) for v in rows[i])>=2),None)
         if header_idx is None:
             profiles.append({"sheet":ws.title,"nonempty_rows":len(nonempty_rows),"max_row":ws.max_row,"max_column":ws.max_column,"headers":[]})
             continue
@@ -51,7 +53,8 @@ def main():
         for j,h in enumerate(headers):
             vals=[r[j] for r in data if j<len(r) and r[j] is not None]
             nums=[float(v) for v in vals if isinstance(v,(int,float)) and not isinstance(v,bool)]
-            col_stats.append({"column":h,"unit":units[j],"nonempty_count":len(vals),"numeric_count":len(nums),"min":min(nums) if nums else None,"max":max(nums) if nums else None,"mean":statistics.fmean(nums) if nums else None})
+            markers=dict(Counter(str(v) for v in vals if isinstance(v,str) and not re.fullmatch(r"[-+]?\\d*\\.?\\d+",v.strip())))
+            col_stats.append({"column":h,"unit":units[j],"nonempty_count":len(vals),"numeric_count":len(nums),"nonnumeric_markers":markers,"min":min(nums) if nums else None,"max":max(nums) if nums else None,"mean":statistics.fmean(nums) if nums else None})
         wsf=wbf[ws.title]
         formulas=sum(1 for row in wsf.iter_rows() for c in row if isinstance(c.value,str) and c.value.startswith("="))
         keys=[tuple(clean(v) for v in r[:last+1]) for r in data]
