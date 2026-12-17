@@ -24,7 +24,7 @@ This folder tracks papers and technical references relevant to refinery heat int
 - [Cleaning scheduling and industrial operations review — 2026-12-17](CLEANING-SCHEDULING-AND-INDUSTRIAL-OPERATIONS-REVIEW-2026-12-17.md): refinery cleaning optimization, real-plant case evidence, uncertainty, data provenance and validation requirements.
 - [1,240-day refinery measurement lineage audit — 2026-12-17](1240-DAY-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md): confirms published daily-average industrial measurements while distinguishing them from a raw downloadable historian export.
 - [Polish CDU 26-exchanger lineage reconciliation (2011–2025)](POLISH-CDU-26-EXCHANGER-LINEAGE-RECONCILIATION-2011-2025-2026-12-17.md): matches the 2011 network's E-05/E-09/E-25 tags to the 2018 five-year monitoring records, links this evidence to the 2021/2023 26-unit family, and separates 2022/2025 model studies from raw historian data.
-- [26-exchanger refinery dataset lineage audit — 2026-12-17](26-EXCHANGER-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md): resolves 2021/2023 paper overlap, separates measured inputs from inferred fouling and simulated cleaning outcomes, and flags unresolved 2018 lineage.
+- [26-exchanger refinery dataset lineage audit — 2026-12-17](26-EXCHANGER-REFINERY-DATA-LINEAGE-AUDIT-2026-12-17.md): resolves 2021/2023 reuse and links the 2018 E05/E09/E25 record to the same Polish CDU network family while retaining the unresolved row/date crosswalk.
 
 ## Software and modeling references
 
