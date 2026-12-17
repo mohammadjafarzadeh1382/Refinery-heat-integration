@@ -68,9 +68,9 @@ def main():
                 except Exception as e:
                     flags.append({"file":name,"row":row_no,"stream":row[0],"severity":"critical","issue":str(e)})
                     continue
-                key=(designation,row[0].strip())
+                key=(designation,row[0].strip(),row[1].strip(),row[2].strip())
                 if key in seen:
-                    flags.append({"file":name,"row":row_no,"stream":row[0],"severity":"review","issue":"duplicate stream number within designation"})
+                    flags.append({"file":name,"row":row_no,"stream":row[0],"severity":"review","issue":"duplicate composite stream key (designation, number, subsystem, description)"})
                 seen.add(key)
                 if tin<=0 or tout<=0:
                     flags.append({"file":name,"row":row_no,"stream":row[0],"severity":"critical","issue":"non-positive absolute temperature in K"})
