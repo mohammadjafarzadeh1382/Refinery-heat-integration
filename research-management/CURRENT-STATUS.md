@@ -1510,3 +1510,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - The current summary CSV is still the six-row version; the provenance manifest is still the old two-source version. The seven-run JSON batch and regenerated summary/manifest have not been verified or committed. No seven-run result is asserted here.
 - PR #3 remains open, draft and unmerged. Merge is blocked pending verified seven-run regeneration, diagnosable/passing CI, and independent review.
 - Next action: execute the exact repository runner in a working Python environment, validate all seven JSON outputs against Draft 2020-12 schema, rerun pytest and compileall, then update and verify the batch JSON, summary CSV and manifest. If execution remains unavailable, preserve the blocker explicitly rather than inserting expected values as if generated output.
+
+
+## External PTA numerical benchmark checkpoint — 2026-12-18
+
+- Added two literature-derived regression cases in `tests/test_pta_literature_benchmarks.py`: NPTEL Tutorial-02 Problem 1 (7 streams, ΔTmin=10 °C) and Cornell Process Design's Towler–Sinnott example (4 streams, ΔTmin=20 °C).
+- Independent interval-cascade calculations reproduce NPTEL QHmin=3,025 kW, QCmin=3,575 kW, shifted pinch 35 °C (actual hot/cold 40/30 °C), and Cornell QHmin=2,900 kW, QCmin=600 kW, shifted pinch 90 °C (actual hot/cold 100/80 °C).
+- Full input tables, sources, calculations and claim limits are recorded in `research-management/PTA-INDEPENDENT-NUMERICAL-BENCHMARK-2026-12-18.md`.
+- These are academic teaching benchmarks, not refinery/experimental validation. The regression tests are committed but GitHub Actions execution remains unverified: run 50163022471 failed with empty step payloads and no logs URL.
+- The seven-row summary CSV and three-source manifest have been updated. The full batch JSON remains uncommitted pending a diagnosable exact runner execution and artifact verification.
+- CI workflow now attempts to upload the three PTA result files as a run artifact, allowing the generated batch and provenance files to be retained when the runner reaches those steps.
