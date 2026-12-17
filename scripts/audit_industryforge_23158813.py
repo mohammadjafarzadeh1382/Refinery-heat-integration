@@ -124,8 +124,8 @@ def main():
         if "concawe" in tags.lower():
             rights_sensitive += 1
 
-    assert len(parquet_rows) == 22, f"expected 22 Parquet files, got {len(parquet_rows)}"
-    assert len(checks) == 26, f"expected 26 checksum checks, got {len(checks)}"
+    assert len(parquet_rows) == 23, f"expected 23 Parquet files, got {len(parquet_rows)}"
+    assert len(checks) == 30, f"expected 30 checksum checks, got {len(checks)}"
     assert all(x["status"] == "PASS" for x in checks), "one or more package/archive checksums failed"
     qa_checks = qa.get("checks", []) if isinstance(qa, dict) else []
     if isinstance(qa_checks, dict):
