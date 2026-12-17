@@ -109,3 +109,12 @@ The command regenerates \`CASE-RUNS-2026-12-18.json\` (six complete runs with in
 - A direct 2022/2024/2026 source-table crosswalk is complete. The 2024 and 2026 tables match at displayed precision. The 2022 C-1/C-2 source enthalpy entries conflict with its own CP×|ΔT| calculations; its reported QHmin is not reproducible from the published CP/T table. See `research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md`.
 - The CI workflow path filters now include the CDU CSV. Latest run after that change: `50157358447`, failure; both matrix jobs had `steps=null` and `logs_url=null`. No code assertion failure is established. CI is still not passing/verified.
 - PR #3 remains open, draft and unmerged. The 12 local tests/compile/schema results previously reported apply to the prior six-run state and are not a substitute for executing the updated seven-run script.
+
+
+## CI retry and documentation correction — 2026-12-18
+
+- Retried the failed GitHub Actions run `50157847677` (attempt 2). It again concluded `failure` for both Python matrix jobs: `tests (3.11)` job `154680403453` and `tests (3.12)` job `154680402585`.
+- GitHub returned empty job-step lists (`steps=[]`) and the job-log download endpoint returned HTTP 404 (`BlobNotFound`). The run metadata confirms event `pull_request`, but does not expose a workflow step, test output, or runner-level diagnostic. Therefore this is still an infrastructure/Actions observability blocker; it is not evidence that the PTA tests passed or that a PTA assertion failed.
+- The branch README was corrected to describe seven cases: one Shiraz baseline, five Zawia reformer sensitivity points, and one Zawiya CDU case. Verified documentation commit: `8b94351508f02eb0a8880c2b66dee84611b23e36`.
+- The repository's summary CSV still contains six rows and the provenance manifest still describes the pre-CDU two-source run. No seven-run batch JSON or regenerated seven-run manifest has been verified or committed. This remains the next computational gate.
+- PR #3 remains open, draft and unmerged. Do not merge until the seven-run artifacts are regenerated and validated, CI is diagnosable/passing, and independent review is completed.
