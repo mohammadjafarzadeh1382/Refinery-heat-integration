@@ -100,3 +100,16 @@ Thermal fouling resistance is generally calculated from clean/fouled overall hea
 - https://doi.org/10.2298/APT2253272H
 - https://doi.org/10.3390/eng6050085
 - https://doi.org/10.1177/16878132251344071
+
+## 2026-12-17 primary-source re-check — new internal discrepancies
+
+A comparative review is stored in `literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
+
+New findings in the SAGE 2025 paper (DOI 10.1177/16878132251344071):
+- Its Table 2 MFC range is 23.50–46.09 kg/s, while the Table 3 narrative gives 23.50–92.72 kg/s.
+- Its Table 2 MFH range is 38.98–80.10 kg/s, while the Table 3 narrative gives 23.22–91.42 kg/s.
+- The process narrative mentions E102 CBA as an additional downstream exchanger, while the experimental procedure and named study cell are E101 CBA. This is a measurement-boundary clarification request, not proof that E102 observations were included.
+- The previously recorded cross-paper flow-range discrepancy between Eng 2025 and SAGE 2025 remains open.
+- No ranges, units or equipment labels have been silently corrected. No conversion or data merge is authorized.
+
+Acceptance remains source-review complete; raw historian not acquired; no independent temporal validation.
