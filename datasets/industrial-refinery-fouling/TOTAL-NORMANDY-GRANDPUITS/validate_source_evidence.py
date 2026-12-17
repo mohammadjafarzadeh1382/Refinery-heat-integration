@@ -7,7 +7,7 @@ p = Path(__file__).with_name("source-evidence.csv")
 with p.open(newline="", encoding="utf-8") as f:
     rows = list(csv.DictReader(f))
 required = {"evidence_id", "source_section", "claim", "value", "unit", "provenance", "qualification"}
-assert len(rows) == 24, f"expected 22 evidence rows, got {len(rows)}"
+assert len(rows) == 24, f"expected 24 evidence rows, got {len(rows)}"
 assert set(rows[0]) == required
 assert len({r["evidence_id"] for r in rows}) == 24
 assert all(all(r[k].strip() for k in required) for r in rows)
