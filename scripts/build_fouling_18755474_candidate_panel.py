@@ -265,7 +265,8 @@ def main():
         "- unmatched-session-inventory.csv: pressure-only and temperature-only sessions excluded from joining.",
         "- unmatched-pressure-temperature-pairs.csv: pressure/channel pairs not matched within tolerance.",
         "- candidate-panel-manifest.json: machine-readable provenance, join policy and limitations."
-    ].join("\n")+"\n";
+    ]
+    readme = "\n".join(readme) + "\n"
     (OUT/"README.md").write_text(readme,encoding="utf-8")
     print(json.dumps(manifest,ensure_ascii=False,indent=2))
 
