@@ -204,10 +204,13 @@ def main():
             })
         calc_process, calc_waste = sums["process_in_range"] / 1000, sums["waste_in_range"] / 1000
         cached_process, cached_waste = ws_values.cell(summary_row, 3).value, ws_values.cell(summary_row, 4).value
+        cached_ok = cached_process is not None and cached_waste is not None and abs(float(cached_process) - calc_process) < 1e-8 and abs(float(cached_waste) - calc_waste) < 1e-8
         sector_reconciliation.append({
             "sector": sector, "source_excel_row_start": start, "source_excel_row_end": end,
             "source_data_rows": sum(1 for r in source_rows if r["sector"] == sector),
             "distinct_process_product_groups": len(group_counts),
+            "calculated_process_heat_all_temperature_PJ_per_year": f"{sums['process_total'] / 1000.0:.9f}",
+            "calculated_waste_heat_all_temperature_PJ_per_year": f"{sums['waste_total'] / 1000.0:.9f}",
             "calculated_process_heat_15_200_PJ_per_year": f"{calc_process:.9f}",
             "preview_process_heat_PJ_per_year": preview_process,
             "process_heat_difference_vs_preview_PJ_per_year": f"{calc_process - preview_process:.9f}",
@@ -218,8 +221,32 @@ def main():
             "cached_formula_waste_heat_PJ_per_year": clean(cached_waste),
             "process_formula": clean(ws.cell(summary_row, 3).value),
             "waste_formula": clean(ws.cell(summary_row, 4).value),
-            "status": "REVIEW" if cached_process is None or cached_waste is None else "CHECK_CACHED_FORMULA",
+            "status": "PASS" if cached_ok else "REVIEW",
         })
+
+    total_process = sum(float(r["calculated_process_heat_15_200_PJ_per_year"]) for r in sector_reconciliation)
+    total_waste = sum(float(r["calculated_waste_heat_15_200_PJ_per_year"]) for r in sector_reconciliation)
+    total_process_all = sum(float(r["calculated_process_heat_all_temperature_PJ_per_year"]) for r in sector_reconciliation)
+    total_waste_all = sum(float(r["calculated_waste_heat_all_temperature_PJ_per_year"]) for r in sector_reconciliation)
+    cached_process_total, cached_waste_total = ws_values.cell(42, 3).value, ws_values.cell(42, 4).value
+    total_cached_ok = cached_process_total is not None and cached_waste_total is not None and abs(float(cached_process_total) - total_process) < 1e-8 and abs(float(cached_waste_total) - total_waste) < 1e-8
+    sector_reconciliation.append({
+        "sector": "Total", "source_excel_row_start": 49, "source_excel_row_end": 264,
+        "source_data_rows": len(source_rows), "distinct_process_product_groups": len(group_rows),
+        "calculated_process_heat_all_temperature_PJ_per_year": f"{total_process_all:.9f}",
+        "calculated_waste_heat_all_temperature_PJ_per_year": f"{total_waste_all:.9f}",
+        "calculated_process_heat_15_200_PJ_per_year": f"{total_process:.9f}",
+        "preview_process_heat_PJ_per_year": 1123,
+        "process_heat_difference_vs_preview_PJ_per_year": f"{total_process - 1123:.9f}",
+        "calculated_waste_heat_15_200_PJ_per_year": f"{total_waste:.9f}",
+        "preview_waste_heat_PJ_per_year": 1130,
+        "waste_heat_difference_vs_preview_PJ_per_year": f"{total_waste - 1130:.9f}",
+        "cached_formula_process_heat_PJ_per_year": clean(cached_process_total),
+        "cached_formula_waste_heat_PJ_per_year": clean(cached_waste_total),
+        "process_formula": clean(ws.cell(42, 3).value),
+        "waste_formula": clean(ws.cell(42, 4).value),
+        "status": "PASS" if total_cached_ok else "REVIEW",
+    })
 
     write_csv(OUT / "source-table-records.csv", [
         "record_id", "source_excel_row", "sector", "process_or_product_group",
@@ -235,7 +262,8 @@ def main():
     ], group_rows)
     write_csv(OUT / "sector-summary-reconciliation.csv", [
         "sector", "source_excel_row_start", "source_excel_row_end", "source_data_rows",
-        "distinct_process_product_groups", "calculated_process_heat_15_200_PJ_per_year",
+        "distinct_process_product_groups", "calculated_process_heat_all_temperature_PJ_per_year",
+        "calculated_waste_heat_all_temperature_PJ_per_year", "calculated_process_heat_15_200_PJ_per_year",
         "preview_process_heat_PJ_per_year", "process_heat_difference_vs_preview_PJ_per_year",
         "calculated_waste_heat_15_200_PJ_per_year", "preview_waste_heat_PJ_per_year",
         "waste_heat_difference_vs_preview_PJ_per_year", "cached_formula_process_heat_PJ_per_year",
