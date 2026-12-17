@@ -1,0 +1,6 @@
+exchanger_id,T_HS_in_C,T_HS_out_C,T_CS_in_C,T_CS_out_C,LMTD_C,duty_kW,K_kW_m2_K,area_m2,cost_million_USD,source_locator
+T1,46.3,16,10,38.3,6.952,4226.9,0.22,3071,1.61,Table 3
+T2,44.4,16,10,38.4,6,7781.6,0.4,3603,1.85,Table 3
+T3,326.7,150,5,260,100.83,178.5,0.01,196.7,0.13,Table 3
+C1,16,10,4,9,6.49,837,0.231,620.3,0.368,Table 3
+C2,16,11,4,9,7,1370,0.444,489.8,0.297,Table 3
