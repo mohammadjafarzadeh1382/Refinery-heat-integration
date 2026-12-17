@@ -219,3 +219,13 @@ Continue the alphabetical dataset audit from the repository's master directory i
 - Fixed one unquoted comma in PTBR-044 and two pre-existing malformed CSV rows in the master register (PREEM-LYR-FULLSITE-2013 and PREEM-LYR-HCU-THESIS-2015). No source values were altered.
 - Workflow runs for Petrobras source evidence: 50121716459, 50121725491, 50121734895, 50122122792. Master register runs: 50121839715, 50122122420, 50122137667.
 - Jobs returned no recorded execution steps; no validator actually ran. CI is not marked successful, and the workflow failure is not treated as a data-validation failure.
+
+
+## Industrial fouling dataset selection and validation matrix
+
+- Rechecked the existing Algiers and Brazil source-family dossiers and their public primary-source records.
+- Confirmed the two 2025 Algiers publications describe the same named E101 CBA asset and 290-day 2019 campaign; no independent dataset count is added. Existing unresolved flow-range and reciprocal-U unit conflicts remain acceptance blockers.
+- Confirmed Soares et al. (2025) report 25 exchangers, seven branches, 57,225 records and 2014-09-01 to 2021-07-25, but the raw CSV remains unavailable; Apio et al. (2023) remains a separate Brazil case with undisclosed plant and raw-data scope.
+- Created literature/INDUSTRIAL-FOULING-DATASET-SELECTION-AND-VALIDATION-MATRIX-2026-12-17.md, distinguishing acquisition priority from actual availability and specifying separate roles for training, temporal holdout, leave-one-exchanger/branch-out, hydraulic QA, cleaning-event analysis and cross-refinery external validation.
+- Added Algiers E101 CBA 2019 and Brazil Soares 2025 as separate rows in datasets/industrial-refinery-fouling/dataset-register.csv; linked the matrix from the industrial fouling index and updated the status.
+- No raw Historian rows, digitized series or synthetic observations were created. No raw-data acquisition or independent validation is claimed.
