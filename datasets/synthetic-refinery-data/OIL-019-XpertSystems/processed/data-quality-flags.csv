@@ -1,0 +1,2 @@
+﻿table,row_number,record_key,field,value,severity,rule
+cracking_operations.csv,4953,REF_0011_UNIT_003,conversion_pct,102.17,critical,conversion_pct must be within 0..100 percent
