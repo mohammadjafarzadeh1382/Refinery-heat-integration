@@ -116,6 +116,8 @@ The 302 steady-state points are grouped by HX1/HX2/HX3 and DHW/SH/DHW+SH mode. T
 - [Workbook profile and v3/v11 cell-level comparison](validation/18142145/WORKBOOK-PROFILE.md)
 - [Machine-readable workbook profile](validation/18142145/workbook-profile.json)
 - [v3/v11 file comparison](validation/18142145/RELATED-DEPOSIT-COMPARISON.csv)
+- [1,062-row refinery ID crosswalk](validation/18142145/REFINERY-ID-CROSSWALK.csv)
+- [Configuration-label crosswalk](validation/18142145/CONFIGURATION-CROSSWALK.csv)
 - [Model-code static review](validation/18142127/MODEL-CODE-REVIEW.md)
 - [Model archive inventory](validation/18142127/archive-inventory.csv)
 - [Static code audit](validation/18142127/STATIC-CODE-AUDIT.md)
