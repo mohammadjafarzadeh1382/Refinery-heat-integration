@@ -1107,3 +1107,16 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - CI اجرای ممیزی تکمیلی: run `50097381766` SUCCESS؛ commit تولید خروجی `db54414de2`.
 - نتیجه کاربرد: IndustryForge برای زمینه سالانه تولید/انتشار و سناریوهای کلان مناسب است؛ برای استخراج duty مبدل، stream table، fouling یا اعتبارسنجی تجربی heat intensity مناسب نیست.
 - موارد باز: اصلاح build ID و schema قدیمی data dictionary؛ اخذ مجوز کتبی برای lineageهای Concawe؛ بررسی کیفیت و مبنای تخمین تولید/حرارت پیش از هر تحلیل حساسیت.
+
+
+## ممیزی تکمیلی Preem LYR Part II و پیوند Swedish 212 — 2026-12-17
+
+- منبع عمومی جدید بررسی شد: Åsblad et al. (2014), *Pinch analysis at Preem LYR II — Modifications*، گزارش Chalmers.
+- دو جدول جریان از PDF استخراج و در `datasets/Preem-LYR-2013/part-ii-2014/` ثبت شدند: ICR 810 Table 5 تعداد 19 ردیف (12 hot، 7 cold) و MHC 240 Table 6 تعداد 12 ردیف (8 hot، 4 cold)؛ مجموع 31 ردیف.
+- QA arithmetic: ICR مجموع hot=239.5 MW و cold=178.6 MW، اختلاف +60.9 MW؛ MHC با flue-gas row مجموع hot=138.3 MW و cold=111.6 MW، اختلاف +26.7 MW. این‌ها فقط diagnostics جمع جدول‌اند؛ مرز موازنه کامل معلوم نیست، بنابراین هیچ مقداری اصلاح یا حذف نشده است.
+- ردیف flue gas در MHC با 6.1 MW، طبق متن گزارش یک fictional/assumed cooler برای screening است، نه اندازه‌گیری مستقیم. نام `R-1802` در ICR Table 5 نیز عیناً حفظ شده، با اینکه متن گزارش `R-8102` می‌گوید.
+- Part II صریحاً بر داده‌های Part I متکی است؛ پس 31 ردیف جدید، subset منتشرشده از همان Preem LYR inventory هستند، نه کمپین مستقل. 2015 HCU thesis transcription نیز جداگانه حفظ می‌شود.
+- مقاله Swedish 2020 هر دو گزارش 2013 و 2014 را ارجاع می‌دهد، اما می‌گوید اکثر 212 stream در 2008 گردآوری شده‌اند؛ Part II از screenshotهای Part I در 2010-04-23 صحبت می‌کند. ارتباط منبع/سایت قوی است ولی row-level identity اثبات نشده؛ ادغام و double-counting ممنوع.
+- فایل‌های جدید: دو CSV رونویسی، README، QA report و validator. CI اختصاصی `50098457045` SUCCESS.
+- محدودیت حقوقی: گزارش 2014 copyright دارد و مجوز بازتوزیع آزاد احراز نشده؛ transcriptions برای traceability پژوهشی داخلی نگهداری می‌شوند، نه انتشار عمومی.
+- وضعیت full-site workbook 2013 همچنان NOT RECEIVED؛ درخواست CIT باز است.
