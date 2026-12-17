@@ -35,3 +35,15 @@ python datasets/Japan-four-refineries-2022/validate_source_evidence.py
 ```
 
 This checks the evidence ledger's schema, count totals, site-level counts, reported correlation magnitudes, threshold, and explicit raw-data limitations. It is source-evidence QA, not time-series/model reproduction or industrial validation.
+
+
+## Cross-publication lineage note (2026-12-17)
+
+A 2023 IEEE Sensors Journal paper by the same research group is related: Mei et al., “Data-Driven Soft Sensor for Crude Oil Fouling Monitoring in Heat Exchanger Networks,” DOI 10.1109/JSEN.2023.3317936. The relationship is recorded in the canonical literature audit. Shared authors and topic do not prove that the 2023 study uses the same four sites or all 31 source-reported cases. Keep it as a linked publication, not a second independent dataset, until site/tag/date/row overlap is established.
+
+## Additional model limitations
+
+- The source says IQR screening was used, but the IQR multiplier and excluded row IDs are not supplied.
+- The seven-case cleaning-time assessment is from refinery A only; it is not external validation across four sites.
+- The conventional Rf=1/U−1/U0 and modified Rf≈1/U definitions must remain separate.
+- The 2023 related publication is not proof of new raw data acquisition.
