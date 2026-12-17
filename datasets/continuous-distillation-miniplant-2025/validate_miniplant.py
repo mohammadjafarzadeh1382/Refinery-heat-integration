@@ -286,36 +286,52 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
             duplicate_hashes[row_digest] = row_number
     time_deltas = []
     out_of_order = 0
+    coarse_precision_repeats = 0
     if time_points:
-        for (prev_row, prev, prev_source, prev_has_date), (current_row, current, current_source, current_has_date) in zip(time_points, time_points[1:]):
+        for (prev_row, prev, prev_source, prev_has_date, prev_has_seconds), (current_row, current, current_source, current_has_date, current_has_seconds) in zip(time_points, time_points[1:]):
             delta = current - prev
             if not (prev_has_date or current_has_date) and delta < -12 * 3600:
                 delta += 24 * 3600
-            if delta < 0:
-                out_of_order += 1
-                status = "out_of_order"
-            elif abs(delta) <= 0.05:
-                status = "duplicate_timestamp"
-            elif abs(delta - 30) <= 0.05:
-                status = "nominal_30s"
-            elif 29.0 <= delta <= 31.0:
-                status = "near_nominal_30s_rounding"
-            elif delta > 31.0:
-                status = "gap_or_non_nominal_interval"
+            both_second_precision = prev_has_seconds and current_has_seconds
+            if both_second_precision:
+                if delta < 0:
+                    out_of_order += 1
+                    status = "out_of_order"
+                elif abs(delta) <= 0.05:
+                    status = "duplicate_timestamp"
+                elif abs(delta - 30) <= 0.05:
+                    status = "nominal_30s"
+                    time_deltas.append(delta)
+                elif 29.0 <= delta <= 31.0:
+                    status = "near_nominal_30s_rounding"
+                    time_deltas.append(delta)
+                elif delta > 31.0:
+                    status = "gap_or_non_nominal_interval"
+                    time_deltas.append(delta)
+                else:
+                    status = "irregular_interval"
+                    time_deltas.append(delta)
             else:
-                status = "irregular_interval"
-            time_deltas.append(delta)
+                status = "coarse_precision_interval_unresolved"
+                if abs(delta) <= 0.05:
+                    coarse_precision_repeats += 1
             interval_details.append({
                 "path": info.filename,
                 "previous_row_number": prev_row,
                 "current_row_number": current_row,
                 "previous_timestamp_source": prev_source,
                 "current_timestamp_source": current_source,
-                "delta_seconds": round(delta, 6),
+                "previous_has_seconds": prev_has_seconds,
+                "current_has_seconds": current_has_seconds,
+                "delta_seconds_as_parsed": round(delta, 6),
                 "interval_status": status,
             })
-    timestamp_keys = [x[1] if x[3] else (x[1] % 86400) for x in time_points]
-    timestamp_duplicates = len(time_points) - len(set(timestamp_keys)) if time_points else 0
+    second_precision_points = [x for x in time_points if x[4]]
+    minute_precision_points = [x for x in time_points if not x[4]]
+    precise_timestamp_keys = [x[1] if x[3] else (x[1] % 86400) for x in second_precision_points]
+    minute_timestamp_keys = [x[1] if x[3] else (x[1] % 86400) for x in minute_precision_points]
+    timestamp_duplicates = len(second_precision_points) - len(set(precise_timestamp_keys)) if second_precision_points else 0
+    coarse_precision_repeated_rows = len(minute_precision_points) - len(set(minute_timestamp_keys)) if minute_precision_points else 0
     time_profile = {
         "path": info.filename,
         "time_column": time_column or "",
@@ -323,11 +339,17 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
         "timestamp_parse_failure_count": timestamp_parse_failure_count,
         "timestamp_parse_failure_samples_json": json.dumps(timestamp_parse_failures[:10], ensure_ascii=False),
         "parsed_timestamp_count": len(time_points),
+        "second_precision_timestamp_count": len(second_precision_points),
+        "minute_precision_timestamp_count": len(minute_precision_points),
+        "coarse_precision_repeated_timestamp_rows": coarse_precision_repeated_rows,
+        "coarse_precision_ambiguous_intervals": sum(1 for x in interval_details if x["interval_status"] == "coarse_precision_interval_unresolved"),
         "first_time_source": time_points[0][2] if time_points else "",
         "last_time_source": time_points[-1][2] if time_points else "",
-        "unique_time_count": len(set(timestamp_keys)) if time_points else 0,
+        "unique_time_count": len(set(precise_timestamp_keys) | set(minute_timestamp_keys)) if time_points else 0,
         "duplicate_timestamp_count": timestamp_duplicates,
-        "interval_count": len(time_deltas),
+        "coarse_precision_repeated_timestamp_count": coarse_precision_repeated_rows,
+        "interval_count": len(interval_details),
+        "precise_interval_count": len(time_deltas),
         "interval_min_seconds": min(time_deltas) if time_deltas else "",
         "interval_median_seconds": statistics.median(time_deltas) if time_deltas else "",
         "interval_max_seconds": max(time_deltas) if time_deltas else "",
