@@ -43,19 +43,19 @@ M. Trafczynski, M. Markowski & K. Urbaniec, *Monitoring of Important Variables A
 
 The publisher abstract reports process-data records acquired during five years of operation of a heat-exchanger network coupled to a CDU. The study considers flow velocities on shell and tube sides, tube-wall temperatures and shear rates, and estimates their influence on fouling growth.
 
-**Lineage status:** Same research group and same broad CDU/HEN research theme as the later 26-exchanger studies. However, the accessible 2018 abstract does not establish that its five-year records are the exact same network, asset tags or time window as the three-year 26-exchanger series. Treat as a related industrial evidence record with possible overlap, not as confirmed identical data and not as confirmed independent data, until authors or full paper establish asset identity and date ranges.
+**Lineage status (updated 2026-12-17):** Cross-check against Markowski & Trafczynski (2011) identifies the same distinctive 220 kg/s CDU, 26-unit floating-head shell-and-tube network and the exact equipment tags E05, E09 and E25. The 2018 five-year data are therefore high-confidence evidence from the same physical network family as the 2011 anchor. The exact calendar intersection and raw-row overlap with the later three-year 2021/2023 archive remain unresolved because the latter papers do not expose exact dates or a full tag crosswalk. See Section 10 and `POLISH-CDU-26-EXCHANGER-LINEAGE-RECONCILIATION-2011-2025-2026-12-17.md`.
 
 ## 2. Dataset family and independence determination
 
 | Record | Reported scope | Relation to other records | Dataset count treatment |
 |---|---|---|---|
-| 2018 CET | Five years of HEN/CDU operating records; monitored fouling-related variables | Same research group; exact asset/time overlap with later studies unconfirmed | Related record; do not count as independent until asset/date lineage is resolved |
+| 2018 CET | Five years, two operating windows, E05/E09/E25 | High-confidence same physical Polish CDU network family as 2011; exact row/date overlap with 2021/2023 remains unresolved | Additional measurement period from the same network family; not a separate refinery family |
 | 2021 Applied Thermal Engineering | Three years; real CDU HEN; 26 exchangers; 220 kg/s | Primary detailed measurement-aided fouling-resistance estimation study | One industrial dataset family |
 | 2023 Renewable & Sustainable Energy Reviews | Three years; same 26-unit HEN; explicitly reuses 2021 study's least-squares monitoring method/data basis | Direct continuation / optimization extension of the 2021 evidence | Same dataset family; not a new independent dataset |
 
 **Confirmed minimum:** one three-year, 26-exchanger industrial measurement dataset family used in both 2021 and 2023 publications.
 
-**Potential additional evidence:** the 2018 five-year CDU/HEN records, pending verification of asset identity and overlap.
+**Additional measurement evidence:** the 2018 five-year E05/E09/E25 records from the same high-confidence network family; whether the periods overlap the later three-year archive remains unresolved.
 
 ## 3. What is measured, inferred and simulated?
 
@@ -79,7 +79,7 @@ The 2023 article's objective is the avoided operating cost associated with a pro
 | Full raw historian CSV / row-level records | Not located in the inspected public publisher records |
 | Complete tag dictionary, units, sampling frequency and quality flags | Not confirmed |
 | Exact timestamps and operating/maintenance event log | Not confirmed |
-| Exact correspondence of 2018 five-year data to 2021/2023 26-exchanger data | Unresolved |
+| 2018 network identity relative to 2011 anchor | High-confidence match based on throughput, exchanger construction and exact E05/E09/E25 tags |\n| Exact calendar / row-level overlap of the 2018 records with the 2021/2023 three-year archive | Unresolved; later archive dates and row-level crosswalk not published |
 | Raw-data reuse/redistribution licence | Not established |
 | Independent reproduction of 26 exchanger Rf trajectories | Not possible from publisher abstract/metadata alone |
 
@@ -109,7 +109,7 @@ The study reports a 26-exchanger CDU network processing 800 t/h and compares a n
 
 1. Dataset counts must be based on independent plant assets and measurement periods, not publication counts.
 2. The 2021 and 2023 papers count as one dataset family with two analytical contributions.
-3. The 2018 five-year record and 2022 Markowski 26-unit case need asset/date provenance checks before independence can be claimed.
+3. The 2018 record is now linked with high confidence to the same Polish CDU physical network family; only its exact period/row overlap with the 2021/2023 archive remains unresolved. The 2022 Markowski case remains model-based, with exact asset identity unconfirmed.
 4. Fouling resistance labels should be tagged as inferred from process measurements, not directly measured.
 5. Cleaning dates in optimization studies must be separated into historical observed maintenance events, assumed hypothetical actions and algorithmically optimized recommendations.
 6. Energy/emissions savings must be reported as simulated counterfactual estimates unless actual post-implementation measurements are supplied.
@@ -126,7 +126,7 @@ Request from the corresponding authors of the 2021/2023 papers:
 - exact algorithm and interval aggregation settings used to estimate U and Rf;
 - the three measurement-aided Rf estimation methods and any scripts/workbooks;
 - observed maintenance and cleaning dates, scope and method, if available;
-- confirmation whether the 2018 five-year data cover the same refinery/network and whether any periods overlap;
+- confirmation of the exact calendar intersection and raw-row overlap between the 2018 E05/E09/E25 two-window records and the 2021/2023 three-year all-26 archive;
 - written data-use, citation and redistribution conditions.
 
 No author contact has been sent by this audit. No raw plant data are claimed to have been downloaded.
@@ -142,7 +142,7 @@ No author contact has been sent by this audit. No raw plant data are claimed to 
 
 ## 9. Audit conclusion
 
-**2021 and 2023 are one confirmed three-year, 26-exchanger industrial dataset family, not two independent datasets.** The 2018 five-year CDU/HEN evidence is related but cannot yet be confidently merged or counted independently. The 2025 five-case study is model-based and should not be counted as five real plant datasets. The raw 26-exchanger historian files and reuse permission remain unacquired/unconfirmed.
+**2011, 2018, 2021 and 2023 belong to one high-confidence Polish CDU physical-network family.** The 2021 and 2023 papers use one confirmed shared three-year, 26-exchanger dataset family; the 2018 paper adds five years of E05/E09/E25 operating records from the same network family, but its exact row/date overlap with the later archive is unresolved. The 2022 and 2025 cases are model-based and are not new raw historian datasets. The raw 26-exchanger and 2018 historian files and reuse permission remain unacquired/unconfirmed.
 
 
 ## 10. Addendum — 2011 network anchor and five-year 2018 asset cross-check (2026-12-17)
