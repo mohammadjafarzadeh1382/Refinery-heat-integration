@@ -8,6 +8,10 @@ on:
       - 'research-management/FOULING-DATASET-INTEGRATION-MATRIX-v1.csv'
       - 'scripts/validate_canonical_integration_contract.py'
       - 'scripts/audit_normalized_observation_shards.py'
+      - 'scripts/profile_normalize_and_validate_datasets.py'
+      - 'scripts/validate_refinery_stream_energy_balance_audit.py'
+      - 'datasets/processed/quality-and-normalization/**'
+      - 'datasets/normalized/core-streams-canonical-v1.csv'
       - '.github/workflows/validate-canonical-integration-contract.yml'
   pull_request:
     paths:
@@ -15,6 +19,11 @@ on:
       - 'research-management/CANONICAL-DATASET-SCHEMA-AND-INTEGRATION-v1.md'
       - 'research-management/FOULING-DATASET-INTEGRATION-MATRIX-v1.csv'
       - 'scripts/validate_canonical_integration_contract.py'
+      - 'scripts/audit_normalized_observation_shards.py'
+      - 'scripts/profile_normalize_and_validate_datasets.py'
+      - 'scripts/validate_refinery_stream_energy_balance_audit.py'
+      - 'datasets/processed/quality-and-normalization/**'
+      - 'datasets/normalized/core-streams-canonical-v1.csv'
       - '.github/workflows/validate-canonical-integration-contract.yml'
   workflow_dispatch:
 
@@ -33,3 +42,5 @@ jobs:
         run: python scripts/validate_canonical_integration_contract.py
       - name: Audit normalized observation shards
         run: python scripts/audit_normalized_observation_shards.py
+      - name: Validate refinery stream energy-balance audit
+        run: python scripts/validate_refinery_stream_energy_balance_audit.py
