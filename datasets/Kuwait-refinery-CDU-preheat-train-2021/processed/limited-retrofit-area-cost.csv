@@ -1,0 +1,10 @@
+record_id,exchanger_label,existing_area_m2,new_area_m2,additional_area_m2,capital_cost_USD,source_table
+T3-01,E1,216,290,75,18460,Table 3
+T3-02,E4,515,1257,743,152060,Table 3
+T3-03,E5,515,317,,,Table 3
+T3-04,E6,407,179,,,Table 3
+T3-05,E7,515,488,,,Table 3
+T3-06,E8,407,408,,,Table 3
+T3-07,E9,519,561,42,11860,Table 3
+T3-08,E10,519,470,,,Table 3
+T3-09,New Exchanger,,1236,,261383,Table 3
