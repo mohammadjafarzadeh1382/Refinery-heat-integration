@@ -231,13 +231,13 @@ def extract_time_series(path: Path, kind: str) -> tuple[list[dict], int, list[di
             stamp=datetime.combine(d.date(),t) if d is not None and time_idx is not None and t is not None else (d if d is not None and time_idx is None else None)
             for j,channel,unit in measurement_cols:
                 value=row[j] if j<len(row) else None
-                if not isinstance(value,(int,float)) or isinstance(value,bool):
+                is_numeric = isinstance(value,(int,float)) and not isinstance(value,bool)
+                if not is_numeric:
                     missing_values+=1
-                    continue
-                flag="none"
-                if kind=="pressure" and float(value)<0:
+                flag="none" if is_numeric else "missing_numeric_value"
+                if is_numeric and kind=="pressure" and float(value)<0:
                     flag="negative_pressure_reading_preserve_and_review"
-                if kind=="temperature" and (float(value)>300 or float(value)<-50):
+                if is_numeric and kind=="temperature" and (float(value)>300 or float(value)<-50):
                     flag="extreme_temperature_candidate_preserve_and_review"
                 if stamp is None:
                     flag = flag + ";missing_timestamp" if flag!="none" else "missing_timestamp"
@@ -246,7 +246,8 @@ def extract_time_series(path: Path, kind: str) -> tuple[list[dict], int, list[di
                     "timestamp":stamp.isoformat() if stamp else "",
                     "raw_date":clean(row[date_idx]) if date_idx<len(row) else "",
                     "raw_time":clean(row[time_idx]) if time_idx is not None and time_idx<len(row) else "",
-                    "channel":channel,"value":float(value),"unit":unit or "unit_not_stated",
+                    "channel":channel,"value":float(value) if is_numeric else "",
+                    "value_raw":clean(value),"unit":unit or "unit_not_stated",
                     "quality_flag":flag
                 })
             # Values beyond the declared channel range are recorded separately, never treated as channels.
@@ -313,9 +314,35 @@ def main():
         else:
             temperature_rows.extend(data);temperature_missing+=missing_values;temperature_unmapped.extend(unmapped)
 
-    fields=["source_file","sheet_name","source_row_1based","timestamp","raw_date","raw_time","channel","value","unit","quality_flag"]
+    fields=["source_file","sheet_name","source_row_1based","timestamp","raw_date","raw_time","channel","value","value_raw","unit","quality_flag"]
     write_dict_csv(OUT/"pressure-drop-observations.csv",fields,pressure_rows)
     write_dict_csv(OUT/"temperature-observations.csv",fields,temperature_rows)
+    grouped={}
+    for rec in pressure_rows+temperature_rows:
+        key=(rec["source_file"],rec["sheet_name"],rec["channel"],rec["unit"])
+        grouped.setdefault(key,[]).append(rec)
+    session_summary=[]
+    for (source_file,sheet_name,channel,unit),items in grouped.items():
+        numeric=[float(x["value"]) for x in items if x["value"]!=""]
+        stamps=[datetime.fromisoformat(x["timestamp"]) for x in items if x["timestamp"]]
+        ordered=sorted(stamps)
+        steps=[(b-a).total_seconds() for a,b in zip(ordered,ordered[1:])]
+        positive=[x for x in steps if x>0]
+        session_summary.append({
+            "source_file":source_file,"sheet_name":sheet_name,"channel":channel,"unit":unit,
+            "records_including_missing":len(items),"numeric_value_count":len(numeric),
+            "missing_numeric_count":len(items)-len(numeric),
+            "timestamp_missing_count":sum(1 for x in items if not x["timestamp"]),
+            "minimum":min(numeric) if numeric else "","maximum":max(numeric) if numeric else "",
+            "mean":statistics.fmean(numeric) if numeric else "",
+            "median":statistics.median(numeric) if numeric else "",
+            "negative_value_count":sum(1 for x in numeric if x<0),
+            "extreme_temperature_count":sum(1 for x in numeric if unit=="°C" and (x>300 or x< -50)),
+            "first_timestamp":min(stamps).isoformat() if stamps else "",
+            "last_timestamp":max(stamps).isoformat() if stamps else "",
+            "median_positive_sampling_step_seconds":statistics.median(positive) if positive else ""
+        })
+    write_dict_csv(OUT/"session-summary.csv",list(session_summary[0].keys()) if session_summary else [],session_summary)
     sensitivity=export_sensitivity(RAW/"2025_11_Raw_data_Sensitivity analysis.xlsx")
     write_dict_csv(OUT/"sensitivity-cell-audit.csv",["sheet","cell","value_or_cached_value","formula_or_source_value","is_formula"],sensitivity)
     write_dict_csv(OUT/"unmapped-temperature-cells.csv",["source_file","sheet_name","source_row_1based","column_index_1based","value","reason"],temperature_unmapped)
@@ -326,6 +353,7 @@ def main():
     nonmonotonic=sum(sh["timestamp_stats"]["nonmonotonic_step_count"] for sh in sheets)
     negative_pressure=sum(1 for r in pressure_rows if "negative_pressure" in r["quality_flag"])
     extreme_temp=sum(1 for r in temperature_rows if "extreme_temperature" in r["quality_flag"])
+    temperature_numeric=sum(1 for r in temperature_rows if r["value"]!="")
     total_sheets=sum(len(w.get("sheets",[])) for w in profiles)
     total_data_rows=sum(sh.get("nonempty_data_rows",0) for w in profiles for sh in w.get("sheets",[]))
     summary={
@@ -335,7 +363,8 @@ def main():
         "workbook_sheet_count":total_sheets,
         "nonempty_sheet_rows_including_metadata_and_sensitivity":total_data_rows,
         "pressure_drop_observations":len(pressure_rows),
-        "temperature_channel_observations":len(temperature_rows),
+        "temperature_channel_records_including_missing":len(temperature_rows),
+        "temperature_numeric_observations":temperature_numeric,
         "missing_numeric_pressure_values":pressure_missing,
         "missing_numeric_temperature_values":temperature_missing,
         "missing_timestamps_across_time_series_sheets":timestamp_missing,
@@ -350,7 +379,8 @@ def main():
             "pressure":"pressure-drop-observations.csv",
             "temperature":"temperature-observations.csv",
             "sensitivity":"sensitivity-cell-audit.csv",
-            "unmapped_temperature_cells":"unmapped-temperature-cells.csv"
+            "unmapped_temperature_cells":"unmapped-temperature-cells.csv",
+            "session_summary":"session-summary.csv"
         },
         "workbooks":profiles,
         "scientific_boundary":"Timestamped experimental measurements from the Mokrá cement plant test device; not refinery historian data. Normalized exports preserve source file/sheet/row provenance and do not impute or delete flagged values."
@@ -361,10 +391,11 @@ def main():
         "- Source record: https://zenodo.org/records/18755474",
         "- Data collection dates on record: 1 October 2024 to 29 November 2025.",
         f"- Files profiled: {len(profiles)}; workbook sheets: {total_sheets}; nonempty sheet rows including metadata/sensitivity: {total_data_rows}.",
-        f"- Exported {len(pressure_rows)} pressure-drop observations and {len(temperature_rows)} temperature-channel observations.",
+        f"- Exported {len(pressure_rows)} pressure-drop channel records and {len(temperature_rows)} temperature-channel records (including missing values); numeric temperature values: {temperature_numeric}.",
         f"- Timestamp rows missing: {timestamp_missing}; duplicate timestamps: {duplicates}; non-monotonic steps: {nonmonotonic}.",
         f"- Negative pressure readings: {negative_pressure}; extreme temperature candidates: {extreme_temp}; unmapped numeric temperature cells: {len(temperature_unmapped)}.",
-        "- Raw workbooks were not modified; exports preserve source file, sheet and Excel row number.",
+        "- Raw workbooks were not modified; exports preserve source file, sheet and Excel row number. Missing numeric cells are retained as blank values with explicit flags.",
+        "- Per-session min/max/mean/median, negative counts and sampling intervals are in session-summary.csv.",
         "",
         "## Measurement structure","",
         "Pressure-drop workbooks contain 14 session sheets with a median sampling interval of 1 second. Temperature workbooks contain 13 session sheets, with 1-second sampling in the earliest sessions and 10-second sampling in later sessions. Each session remains separate; no cross-session interpolation or joining is performed.",
