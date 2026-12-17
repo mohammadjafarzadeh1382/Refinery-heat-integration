@@ -356,8 +356,32 @@ def main():
     temperature_numeric=sum(1 for r in temperature_rows if r["value"]!="")
     total_sheets=sum(len(w.get("sheets",[])) for w in profiles)
     total_data_rows=sum(sh.get("nonempty_data_rows",0) for w in profiles for sh in w.get("sheets",[]))
+    sensitivity_formula_count=sum(1 for x in sensitivity if x["is_formula"])
+    expected = {
+        "pressure_records":50900,"temperature_records_including_missing":86454,
+        "temperature_numeric_values":86383,"missing_temperature_values":71,
+        "missing_timestamps":11,"negative_pressure_values":70,
+        "extreme_temperature_candidates":2,"unmapped_temperature_cells":2,
+        "sensitivity_cells":554,"sensitivity_formula_cells":27,
+        "workbook_sheets":36,"nonempty_sheet_rows":63095
+    }
+    observed = {
+        "pressure_records":len(pressure_rows),"temperature_records_including_missing":len(temperature_rows),
+        "temperature_numeric_values":temperature_numeric,"missing_temperature_values":temperature_missing,
+        "missing_timestamps":timestamp_missing,"negative_pressure_values":negative_pressure,
+        "extreme_temperature_candidates":extreme_temp,"unmapped_temperature_cells":len(temperature_unmapped),
+        "sensitivity_cells":len(sensitivity),"sensitivity_formula_cells":sensitivity_formula_count,
+        "workbook_sheets":total_sheets,"nonempty_sheet_rows":total_data_rows
+    }
+    failed = {k:{"expected":v,"observed":observed.get(k)} for k,v in expected.items() if observed.get(k)!=v}
+    if failed:
+        raise AssertionError("Immutable-version data profile changed; review source update: "+json.dumps(failed))
+    checks = {k:"PASS" for k in expected}
     summary={
-        "status":"PROFILED_AND_EXPORTED",
+        "status":"PASS_WITH_REVIEW_FLAGS",
+        "expected_counts":expected,
+        "observed_counts":observed,
+        "checks":checks,
         "zenodo_record":"18755474",
         "expected_files":len(EXPECTED),"profiled_files":len(profiles),
         "workbook_sheet_count":total_sheets,
@@ -386,6 +410,7 @@ def main():
         "scientific_boundary":"Timestamped experimental measurements from the Mokrá cement plant test device; not refinery historian data. Normalized exports preserve source file/sheet/row provenance and do not impute or delete flagged values."
     }
     (OUT/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    (OUT/"validation-summary.json").write_text(json.dumps({"status":summary["status"],"expected_counts":expected,"observed_counts":observed,"checks":checks,"review_flags":{"negative_pressure":negative_pressure,"extreme_temperature":extreme_temp,"missing_temperature_values":temperature_missing,"missing_timestamps":timestamp_missing,"unmapped_temperature_cells":len(temperature_unmapped)}},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     lines=[
         "# Zenodo 18755474 — raw workbook profile and normalized exports","",
         "- Source record: https://zenodo.org/records/18755474",
