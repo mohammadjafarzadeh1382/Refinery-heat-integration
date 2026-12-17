@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/build_fouling_18755474_candidate_panel.py"
+      - "scripts/validate_fouling_18755474_candidate_panel.py"
       - ".github/workflows/build-fouling-18755474-candidate-panel.yml"
       - "datasets/open-data-2022-plus/validation/18755474/pressure-drop-observations.csv"
       - "datasets/open-data-2022-plus/validation/18755474/temperature-observations.csv"
