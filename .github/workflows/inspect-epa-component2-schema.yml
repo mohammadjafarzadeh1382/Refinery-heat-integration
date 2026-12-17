@@ -56,7 +56,7 @@ jobs:
               --archive datasets/raw-public-binaries/EPA/Component-2/non-cbi-all-pollutants.zip \
               --output "$RUNNER_TEMP/epa-component2-all-pollutants.accdb"
             java -Xmx4g -cp "datasets/EPA-2011-Refinery-ICR/component1-schema/target/classes:datasets/EPA-2011-Refinery-ICR/component1-schema/target/dependency/*" \
-              org.mahras.research.EpaAccessInventory \
+              org.refineryresearch.audit.EpaAccessInventory \
               "$RUNNER_TEMP/epa-component2-all-pollutants.accdb" \
               datasets/EPA-2011-Refinery-ICR/component2-schema/generated
             python datasets/EPA-2011-Refinery-ICR/component2-schema/validate_component2_schema_inventory.py \
