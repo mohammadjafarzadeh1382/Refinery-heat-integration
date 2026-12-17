@@ -1,0 +1,27 @@
+name: Validate PINCHCO Case 24 benchmark
+
+on:
+  push:
+    paths:
+      - 'datasets/PINCHCO-Case-24-Crude-Fractionation/**'
+      - 'scripts/validate_pinchco_case24.py'
+      - '.github/workflows/validate-pinchco-case24.yml'
+  pull_request:
+    paths:
+      - 'datasets/PINCHCO-Case-24-Crude-Fractionation/**'
+      - 'scripts/validate_pinchco_case24.py'
+      - '.github/workflows/validate-pinchco-case24.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  case24-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source transcription and balances
+        run: python scripts/validate_pinchco_case24.py
