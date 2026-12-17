@@ -24,3 +24,10 @@ EORC-022,2018 Fuel article,VGO asphaltenes,source_dash_preserved,categorical,sou
 EORC-023,2018 Fuel article,Reuse licence,CC_BY_NC_ND_4_0,licence,source_reported,Do not redistribute derivatives without rights review
 EORC-024,Repository audit,Raw E155AB historian,not_acquired,status,repository_assessment,No public complete timestamped row-level file located
 EORC-025,Repository audit,2018 sample chemistry tables,transcribed,status,repository_assessment,Seven sample rows with source labels preserved
+EORC-026,2017 Applied Energy article,Tube-side duty trend,30 to 9-10,MW,source_reported,Approximate decline from immediately after first shutdown to around day 700; calculated from tube-side measurements
+EORC-027,2017 Applied Energy article,Gross-error measurements excluded,about_9,percent,source_reported,Filtered analysis dataset; not raw unfiltered Historian
+EORC-028,2017 Applied Energy article,Shell-side outlet temperature availability,intermittent_with_gaps,categorical,source_reported,Original measured observations were not continuously available
+EORC-029,2017 Applied Energy article,Shell-side data processing,interpolation_and_heat_balance_reconciliation,categorical,source_reported,Interpolated shell outlet and reconciled shell inlet temperatures must be distinguished from measured values
+EORC-030,2017 Applied Energy article,Tube-side pressure-drop trend,1.7_to_nearly_4.5,bar,source_reported,Approximate increase during the 1256-day operating interval
+EORC-031,2017 Applied Energy article,Deposit thickness and effective conductivity,model_inferred,categorical,derived_model_output,Inverse thermo-hydraulic model outputs; not direct sensor measurements
+EORC-032,2017 Applied Energy article,Operating interval boundary,between_two_major_shutdowns,categorical,source_reported,1256 days after network structural change; not proof of uniform sampling cadence
