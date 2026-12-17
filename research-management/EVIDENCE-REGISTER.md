@@ -138,7 +138,7 @@
 
 | شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
 |---|---|---|---|
-| EV-067 | ممیزی پوشش مستندات 43 پوشه سطح اول datasets | datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md؛ datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv | 21 پوشه دارای دست‌کم یک فایل با نام QA/Review، 18 پوشه فقط README، 4 پوشه فاقد هر دو؛ presence-only و نه ارزیابی کیفیت علمی |
+| EV-067 | ممیزی کامل پوشه‌ها و QA — نسخه نهایی | datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md؛ datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv | 47 پوشه سطح اول؛ 47 README؛ 62 سند QA در 46 پوشه؛ 16 فایل مستقیم در ریشه datasets/ جدا از 1,090 فایل داخل پوشه‌ها؛ پوشش ساختاری، نه پذیرش علمی |
 
 ## 14. شواهد استخراج مستقل و QA بنچمارک PINCHCO Case 24 — 2026-12-17
 
@@ -149,11 +149,23 @@
 | EV-070 | CI اعتبارسنجی Case 24 | scripts/validate_pinchco_case24.py؛ .github/workflows/validate-pinchco-case24.yml؛ run 50046880287 | SUCCESS؛ validation checks source transcription/accounting; does not re-synthesize HEN |
 
 
-## 14. ممیزی نهایی رجیستر و بستن موارد مستنداتی — 2026-12-17
+## 15. ممیزی نهایی رجیستر و بستن موارد مستنداتی — 2026-12-17
 
 | شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
 |---|---|---|---|
-| EV-068 | ممیزی عمومی EPA و Swedish و تعیین مرز acquisition | literature/EPA-SWEDISH-PRIMARY-SOURCE-AUDIT-CLOSEOUT-2026-12-17.md؛ datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md | ممیزی شواهد عمومی موجود بسته شد؛ workbookها، ACCDBها، attachment screening و جدول 212 جریان همچنان دریافت/تکمیل نشده‌اند |
-| EV-069 | ممیزی منبع اولیه Preem و REF-X | literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md | ممیزی شواهد منتشرشده بسته شد؛ raw historian و crosswalk دقیق ردیف‌ها دریافت نشده‌اند |
-| EV-070 | ممیزی Brazil و Petrobras و بازتولید محاسبات | literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md؛ literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv؛ datasets/industrial-refinery-fouling/PETROBRAS-FOULINGTR/source-evidence.csv | ledger پتروبراس 70 ردیف؛ کنترل‌های عددی منتشرشده بازحساب شده؛ raw data و مرز 25/35 HX همچنان باز |
-| EV-071 | بستن اداری رجیسترها و اسناد | research-management/REGISTER-AND-DOCUMENTATION-CLOSEOUT-2026-12-17.md | شمارش‌ها و وضعیت P0-05/P0-06/P0-07 تفکیک شد؛ P0-06 و موانع خارجی صریحاً باز باقی ماندند |
+| EV-071 | ممیزی عمومی EPA و Swedish و تعیین مرز acquisition | literature/EPA-SWEDISH-PRIMARY-SOURCE-AUDIT-CLOSEOUT-2026-12-17.md؛ datasets/EPA-2011-Refinery-ICR/EPA-PUBLIC-ASSET-AND-ACCESS-AUDIT-2026-12-17.md | ممیزی شواهد عمومی موجود بسته شد؛ workbookها، ACCDBها، attachment screening و جدول 212 جریان همچنان دریافت/تکمیل نشده‌اند |
+| EV-072 | ممیزی منبع اولیه Preem و REF-X | literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md | ممیزی شواهد منتشرشده بسته شد؛ raw historian و crosswalk دقیق ردیف‌ها دریافت نشده‌اند |
+| EV-073 | ممیزی Brazil و Petrobras و بازتولید محاسبات | literature/BRAZIL-PETROBRAS-COMPREHENSIVE-AUDIT-AND-CALCULATION-RECONCILIATION-2026-12-17.md؛ literature/BRAZIL-PETROBRAS-CALCULATION-RECONCILIATION-2026-12-17.csv؛ datasets/industrial-refinery-fouling/PETROBRAS-FOULINGTR/source-evidence.csv | ledger پتروبراس 70 ردیف؛ کنترل‌های عددی منتشرشده بازحساب شده؛ raw data و مرز 25/35 HX همچنان باز |
+| EV-074 | بستن اداری رجیسترها و اسناد | research-management/REGISTER-AND-DOCUMENTATION-CLOSEOUT-2026-12-17.md | شمارش‌ها و وضعیت P0-05/P0-06/P0-07 تفکیک شد؛ P0-06 و موانع خارجی صریحاً باز باقی ماندند |
+
+## 16. بازاجرای مستقل کنترل‌های ساختاری و QA — 2026-12-17
+
+| شناسه | موضوع | مسیر دقیق / منبع | نتیجه |
+|---|---|---|---|
+| EV-075 | اصلاح ماتریس پوشه و کنترل پوشش | datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv؛ scripts/validate_dataset_directory_coverage.py | schema ماتریس با validator هماهنگ شد؛ 47/47 پوشه دقیقاً یک‌بار ثبت؛ README، artifact paths و alias کنترل شدند؛ بازاجرای مستقل assertions بدون خطا |
+| EV-076 | کنترل رجیستر مرکزی و قرارداد ادغام fouling | research-management/MASTER-DATASET-REGISTER.csv؛ research-management/FOULING-DATASET-INTEGRATION-MATRIX-v1.csv؛ research-management/CANONICAL-DATA-INTEGRATION-CONTRACT-v1.json | 47 رکورد یکتا، 20 ستون، مسیرهای ثبت‌شده موجود؛ 6 خانواده در integration matrix؛ vocabulary و gating با قرارداد سازگار |
+| EV-077 | اصلاح provenance در بازاجرای ممیزی 180 ردیف | datasets/normalized/rerun_energy_balance_audit.py؛ datasets/normalized/ENERGY-BALANCE-AUDIT-RERUN-2026-12-16.md | provenance نوع reported_source_CP_and_enthalpy_change به allowlist محاسبه مستقیم افزوده شد؛ 137 کنترل مستقیم، 42 مشتق‌شده و 1 missing؛ همه 180 خروجی و 19 خلاصه با بازحساب مستقل منطبق |
+| EV-078 | کنترل سه لایه انرژی/جریان و aggregate | datasets/normalized/QA-REPORT.md؛ datasets/processed/quality-and-normalization/refinery-stream-energy-balance-audit.csv؛ scripts/validate_refinery_stream_energy_balance_audit.py؛ Suez/Swedish validation CSVs | canonical 223: 130 pass، 2 review، 1 fail، 64 CP غیرمستقل، 23 duty غیرمستقل، 3 phase-change؛ staging 223: 207/10/2/4؛ Suez/Swedish arithmetic checks reproduced |
+| EV-079 | بازبینی assertionهای source-evidence ledger | INA-MOL-Rijeka، Japan، Polish CDU، Apio، Brazil Soares، Petrobras، Preem/US، REF-X و TOTAL Normandy source-evidence CSVs و validator scripts | ledger row counts/IDs/source assertions بازبینی شدند؛ نقص unit در PTBR-069 اصلاح شد؛ کنترل‌ها source-level هستند و raw Historian validation نیستند |
+
+**روش اجرا:** کنترل‌های فوق با خواندن مستقیم فایل‌های GitHub و بازاجرای مستقل منطق assertionها روی داده‌های CSV/JSON انجام شد؛ این کار معادل اجرای اسکریپت‌های Python یا موفقیت GitHub Actions نیست. Actions run 50134520351 در attempt دوم نیز بدون step و بدون log قابل دریافت خاتمه یافت؛ وضعیت CI همچنان EXECUTION UNVERIFIED است.
