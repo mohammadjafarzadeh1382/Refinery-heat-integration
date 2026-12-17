@@ -56,7 +56,19 @@ def main() -> int:
     for r in table23:
         total = number(r, 'utility_cost_kUSD_per_y') + number(r, 'area_cost_kUSD_per_y')
         close(total, number(r, 'total_cost_kUSD_per_y'), 0.02, f"{r['record_id']} cost components")
+    for group in ('NO_EMAT', 'EMAT_10_C'):
+        group_rows = [r for r in table23 if r['scenario_group'] == group]
+        own = [r for r in group_rows if r['source_label'].startswith('This research;')]
+        best = min(number(r, 'total_cost_kUSD_per_y') for r in own)
+        for r in group_rows:
+            delta = (number(r, 'total_cost_kUSD_per_y') - best) / best * 100.0
+            close(delta, number(r, 'source_cost_delta_percent'), 0.015, f"{r['record_id']} cost delta")
     assert len(bands) == 15, f'Expected 15 Table 24.4 reduced-grid rows, got {len(bands)}'
+    expected_band_names = {
+        'Heating', 'VR1', 'VR2', 'LCR', 'SR-Quench', 'HVGO', 'LGO', 'HGO',
+        'MCR', 'Kerosene', 'TCR', 'LVGO', 'Crude 1', 'Crude 2', 'Cooling',
+    }
+    assert {r['stream_id_or_utility'] for r in bands} == expected_band_names
     assert len(results) == 23, f'Expected 23 network/result records, got {len(results)}'
     print('PASS: 13 process stream duties; 11 hot/2 cold; 2 utilities.')
     print(f'PASS: max stream-duty residual = {max_abs:.5f} kW; aggregate energy balance = {balance:.5f} kW.')
