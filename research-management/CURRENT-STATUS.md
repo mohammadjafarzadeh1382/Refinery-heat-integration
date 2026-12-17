@@ -941,3 +941,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - پس از تکمیل اجرای GitHub Actions، CI مربوط به Polish CDU 2018 با run 50080110679 موفق شد.
 - CI مربوط به INA/MOL Rijeka 2025 با runهای 50080398914 و 50080459485 موفق شد.
 - یادداشت قبلی که در لحظه بررسی اولیه «run مشاهده نشد» می‌گفت، با نتایج نهایی فوق جایگزین می‌شود. این CIها فقط ساختار/سازگاری رجیستر شواهد را می‌سنجند؛ نه صحت داده خام یا اعتبار مدل صنعتی.
+
+ 
+### نتیجه نهایی CI ژاپن — اصلاح وضعیت
+- اجرای workflow اختصاصی Japan برای هر دو commit مستندات با runهای 50080789407 و 50080820835 پایان یافت؛ هر دو job با conclusion=success.
+- این نتیجه فقط validator رجیستر شواهد 35 ردیفی را اجرا می‌کند و raw-data validation یا reproduction مدل نیست.
