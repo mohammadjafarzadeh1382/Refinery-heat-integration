@@ -27,3 +27,14 @@ The 1,240-day network case and 1,174-day E04 case share the same hot-end refiner
 - Francesco Coletti: f.coletti@hexxcell.com
 
 Request original daily records, channel tags, units, timestamps, raw and cleaned versions, event logs, cleaning history and permission conditions. Do not digitize plots and call the results raw Historian data.
+
+
+## Source re-check and temporal-validation classification (2026-12-17)
+
+The 2019 E04 article confirms 1,174 daily-average operating days, with 445 days for parameter estimation and the next 729 days for forward prediction. It reports gross-error filtering and remaining heat-balance residuals within ±10%; the duty used for fouling analysis is the average of tube-side and shell-side calculations. This is a valuable same-site temporal prediction test, not independent validation on another refinery.
+
+The 2022 five-exchanger network reports daily-average plant flow and stream temperatures over 1,240 days. Its 37-exchanger / eight-network model comparison is not 37 separate raw plant datasets. The five-exchanger industrial schedule optimization compares Model B with Model A under the same simulated decisions; the reported 1.4% cost difference is model-to-model, not measured plant outcome validation.
+
+The two papers share hot-end network context and identifiers E04/E02AB/E05AB, but exact row/timestamp overlap between the 1,240-day and 1,174-day histories is not established. Do not concatenate the windows.
+
+The 2022 article is CC BY-NC-ND 4.0. Preserve attribution; no altered figures or derived graph datasets are added. See QA-REPORT.md for the full source audit and open acquisition actions.
