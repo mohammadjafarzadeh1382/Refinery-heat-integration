@@ -76,3 +76,10 @@ Conflicts between records must be logged and reconciled, never silently overwrit
 - Report: ../datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.md
 - CSV inventory: ../datasets/FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv
 - Coverage is presence-only and is not equivalent to scientific review completion.
+
+## Scientific dataset QA follow-up — 2026-12-17
+
+- Full repository-side QA follow-up: SCIENTIFIC-DATASET-QA-FOLLOW-UP-AND-CLOSURE-2026-12-17.md
+- Current status: CURRENT-STATUS.md
+- Evidence IDs EV-075–EV-079 record matrix, register, energy-balance, aggregate and source-evidence checks.
+- Repository-side structural and available-source checks are closed for the audited scope; raw historian acquisition, source permissions, independent reviewer, source discrepancies, independent refinery validation and successful Actions execution remain open.
