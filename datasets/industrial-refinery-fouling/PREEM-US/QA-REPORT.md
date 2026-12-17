@@ -60,3 +60,17 @@ A cross-publication review is stored in [RIJEKA-PREEM-FOULING-LINEAGE-AND-AGEING
 - Derived Rf, deposit thickness and conductivity in the Preem/US paper are calculated/inferred from monitoring data, not direct sensors or deposit laboratory measurements. The authors state that deposit samples were not analyzed.
 
 No source values were altered and no raw Historian records were acquired.
+
+
+## Comprehensive primary-source audit closeout (2026-12-17)
+
+The consolidated review is recorded in literature/PREEM-REFX-COMPREHENSIVE-PRIMARY-SOURCE-AUDIT-2026-12-17.md.
+
+Additional verified distinctions:
+- Table 2 E45 surface-temperature range is 220–260 °C, while the E45 period-A discussion gives 220–240 °C; these are different scopes, not a contradiction.
+- E45 period-A shear is 7–15 Pa, within the Table 2 broader range 5–15 Pa.
+- E45 fitted α = 50 h⁻¹ is conditional on assumed fouling activation energy 43.3 kJ/mol. Period-B age 20–23 days and k_a 0.04–0.07 day⁻¹ are fitted model estimates under λg = 0.1 and λc = 0.9 W/mK and the no-growth interpretation.
+- The assumed ±10% pressure-drop uncertainty and roughness scenarios 43/200 μm are sensitivity assumptions; they are not calibration evidence or direct roughness measurements.
+- No laboratory deposit analysis was performed; the authors explicitly call for shutdown sampling/lab work for physical confirmation of ageing.
+- US event E is retained as printed (2008-10-28 to 2009-01-02); Figure 6 axis boundary around 2008-11-06 and end-2008 shutdown make its plotted coverage unresolved. Some bypass actions were not logged.
+- Closeout: available-source review closed; raw process time series and complete event logs not acquired. Do not treat this case as a row-level dataset.
