@@ -4,24 +4,9 @@
 
 ## 1. Newly verified evidence
 
-### FOU-14 — Japanese multi-refinery plant-data family (Kansha et al., 2022)
+### FOU-14 — Alias of canonical FOU-04 (Japan 2022; duplicate citation, not another dataset)
 
-**Citation:** Kansha, Y., Horikoshi, S., Kiyomoto, H., Kato, S., & Mei, X. (2022). “Fouling Management in Crude Oil Heat Exchangers using Plant Data.” *Chemical Engineering Transactions*, 94, 937–942. DOI: https://doi.org/10.3303/CET2294156
-
-**Evidence class:** Real industrial operating data from four Japanese oil companies; processed/aggregated historical datasets, not an openly released raw time-series package.
-
-Verified from the complete six-page paper:
-- Data contributors are Cosmo Oil, ENEOS, Idemitsu Kosan and Taiyo Oil.
-- Four refinery cases A–D are represented; the paper states that the plants/processes and crude oils differ, so a common model is not assumed.
-- The targeted equipment is shell-and-tube exchangers near the furnace / hot end of crude-oil CDU preheat networks.
-- The paper reports 14, 12, 3 and 2 data sets for refineries A, B, C and D respectively (31 data sets total). These are not 31 independent refineries and not necessarily 31 independent exchangers.
-- Maximum crude-oil temperatures are reported as 565, 562, 533 and 515 K for A–D.
-- U is calculated from heat duty, area and LMTD; the paper defines conventional fouling resistance as 1/U - 1/U0, then also proposes an approximation Rf ≈ 1/U to avoid the uncertain clean reference during induction.
-- Processed crude volume since cleaning is a key predictor. Linear relationship with U / fouling behavior is reported.
-- Validation is reported for refinery A: among seven datasets exceeding the selected threshold, option 2 predicts cleaning timing within ±10% in six cases; one case exceeds ±20%. Option 1 is weaker.
-- No raw row count, sampling cadence, calendar date range, full tag dictionary or downloadable raw historian file is reported in the paper.
-
-**Critical interpretation:** This is a valuable multi-company industrial evidence family and should not be collapsed into the Rijeka or Tehran cases. However, the 31 data sets are historical case segments, not a 31-site public dataset. The paper's Rf ≈ 1/U approximation is not interchangeable with the conventional clean-reference definition. Store both target definitions distinctly.
+The complete six-page source extraction and all reported case counts, equations, threshold values, correlations and validation limits are recorded under canonical matrix entry FOU-04 and in `JAPAN-FOUR-REFINERIES-2022-INDUSTRIAL-FOULING-DATASET-AUDIT-2026-12-17.md`. This supplementary ID is retained only to preserve references from earlier review notes. It does not create another publication, refinery or dataset family. Canonical evidence family: DF-06.
 
 ### FOU-15 — Dologlu et al. (2023), real refinery preheat exchanger model
 
@@ -54,21 +39,11 @@ Verified:
 - Funding acknowledgement names Brazil's ANP and Petrobras.
 - The publisher abstract does not disclose the refinery identity, exchanger count, sample count, cadence, period, input tag list, numerical validation metrics or public data link.
 
-**Critical interpretation:** Independent industrial method evidence for missing-sensor estimation and network-level fouling monitoring. Do not treat reconstructed hidden states as directly measured labels. This paper is especially relevant to the independent refinery-fouling project' soft-sensor and uncertainty layer.
+**Critical interpretation:** Independent industrial method evidence for missing-sensor estimation and network-level fouling monitoring. Do not treat reconstructed hidden states as directly measured labels. This paper is especially relevant to this study's soft-sensor and uncertainty layer.
 
-### FOU-17 — Radhakrishnan et al. (2007), historical refinery data and maintenance scheduling
+### FOU-17 — Alias of canonical FOU-06 (Malaysia 2007; duplicate citation, not another dataset)
 
-**Citation:** Radhakrishnan, V. R., Ramasamy, M., Zabiri, H., Do Thanh, V., Tahir, N. M., Mukhtar, H., Hamdi, M. R., & Ramli, N. (2007). “Heat exchanger fouling model and preventive maintenance scheduling tool.” *Applied Thermal Engineering*, 27(17–18), 2791–2802. DOI: https://doi.org/10.1016/j.applthermaleng.2007.02.009
-
-**Evidence class:** Historical plant operating data; raw data unavailable in the accessible publisher record.
-
-Verified:
-- The paper develops a neural-network fouling model from historical refinery plant operating data.
-- It predicts tube- and shell-side outlet temperatures and uses the model for preventive maintenance scheduling.
-- Reported prediction RMSE is 1.83% (tube-side outlet) and 0.93% (shell-side outlet), R² = 0.98, and correct directional change above 92%.
-- The abstract does not expose row count, sampling cadence, exact date span, refinery identity, full feature dictionary or split protocol.
-
-**Critical interpretation:** Important early field-data precedent, but the reported percentages and R² must be interpreted only after inspecting full methods and target definitions. Do not compare the percentages directly with temperature RMSE in kelvin from Rijeka.
+The full source-level extraction is recorded under canonical matrix entry FOU-06 and in `MALAYSIA-2007-REFINERY-FOULING-DATASET-AUDIT-2026-12-17.md`. It includes the 996×44 Data Set A, dates, 63 PCA outliers / 933 retained rows, later Data Set B, cleaning history, model split and regime-drift results. This supplementary ID is preserved only for traceability and does not create another publication or data family. Canonical evidence family: DF-05.
 
 ## 2. Important related evidence, but not raw refinery datasets
 
@@ -111,10 +86,10 @@ The 2023 Dologlu chapter should be treated as an industrial multi-exchanger heat
 3. Dologlu et al. (2023) add an eight-parallel-exchanger industrial case and a 15-day forecasting objective; the target is heat-transfer rate.
 4. Apio et al. (2023) add a real-refinery HEN state-estimation approach for missing measurements and fouling resistance, but the public abstract is insufficient for data-scale extraction.
 5. The 2025 JBTH Brazilian study reports 57,225 records across 25 exchangers but modest R² values around 0.29–0.30; this is a warning against selecting datasets/models based on row count or headline accuracy alone.
-6. No public raw historian file for the above refinery cases has been verified in the the independent refinery-fouling project repository during this pass. A paper's mention of CSV or historical data does not prove that the file is publicly downloadable or redistributable.
+6. No public raw historian file for the above refinery cases has been verified in this study's repository during this pass. A paper's mention of CSV or historical data does not prove that the file is publicly downloadable or redistributable.
 7. Industrial studies frequently calculate Rf from U and a clean reference or approximate it by 1/U. These targets are not interchangeable. Preserve target formula, reference period and units in the schema.
 
-## 5. Updated the independent refinery-fouling project validation and data-acquisition protocol
+## 5. Updated validation and data-acquisition protocol
 
 ### A. Minimum data contract per exchanger/cycle
 - Timestamp with timezone and source historian tag.
