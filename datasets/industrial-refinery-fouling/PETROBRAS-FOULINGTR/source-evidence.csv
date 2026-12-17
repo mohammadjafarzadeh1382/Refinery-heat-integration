@@ -51,3 +51,21 @@ PTBR-049,Lineage review,25-versus-35 exchanger scope,unresolved,status,repositor
 PTBR-050,Lineage review,2009-2011-2013 exact row overlap,unresolved,status,repository_assessment,Related Petrobras case family but no proven identical tag/time rows
 PTBR-051,2024 keynote,Programme scope,18_years_and_more_than_20_units,programme_summary,source_reported,Programme-level history; not one continuous public CSV
 PTBR-052,Availability,Raw data and redistribution permission,not_acquired_or_established,status,repository_assessment,No raw historian file or data-use permission received
+PTBR-053,COBEM 2011 paper metadata,Hydraulic fouling case,Brazilian refinery branch,text,source_reported,"Tavares et al. Hydraulic Investigation of Fouling in a Crude Preheat Train; Petrobras acknowledged for data access and support; exact refinery identity not stated"
+PTBR-054,COBEM 2011 Section 4.2,Hydraulic time-series period,2007-02_to_2008-03,date_range,source_reported,"Operational flow and pressure-drop series; exact timestamps and sampling cadence not published"
+PTBR-055,COBEM 2011 Figure 1 and Tables 2-3,Branch exchanger count,7,exchangers,source_reported,"HE-1A through HE-7A; one investigated branch"
+PTBR-056,COBEM 2011 Figure 1 and Table 1,Connected pipe segments,8,segments,source_reported,"Pipeline segments 1 through 8 in the investigated branch"
+PTBR-057,COBEM 2011 Section 3,Pressure indicator count,2,instruments,source_reported,"Pressure indicators at the two extremities of the branch; no individual HX pressure taps"
+PTBR-058,COBEM 2011 Section 4.2,Operational signals,flow_rate_and_branch_pressure_drop,variable_classes,source_reported,"Time-series figures; row-level measurements and tag names unavailable"
+PTBR-059,COBEM 2011 Figure 4,Estimated effective fouling thickness,0.12_to_0.54,mm,source_reported,"Model-fitted effective/lumped branch thickness; not direct deposit-thickness measurements for each HX"
+PTBR-060,COBEM 2011 Figure 6,First-HX fouling resistance,0.000248_to_0.001118,m2_K_per_W,source_reported,"Calculated using assumed fouling thermal conductivity 0.5 W/(m K); not directly measured"
+PTBR-061,COBEM 2011 Table 3,HE-1A tube inner diameter,0.01485,m,source_reported,"Used for approximate cylindrical-layer dimensional check; tube-side crude service"
+PTBR-062,COBEM 2011 Section 4.2,Assumed fouling thermal conductivity,0.5,W_per_m_K,source_reported,"Assumption attributed to Ishiyama et al. 2008; not a measured deposit property in this case"
+PTBR-063,COBEM 2011 Eq. 15 and Figure 6,Recalculated low-end Rf,0.0002419605,m2_K_per_W,calculated_from_published_values,"Using Di=0.01485 m; delta=0.12 mm; kf=0.5 W/(m K); differs from printed 0.000248 by -2.44 percent; approximate endpoint check only"
+PTBR-064,COBEM 2011 Eq. 15 and Figure 6,Recalculated high-end Rf,0.0011212872,m2_K_per_W,calculated_from_published_values,"Using Di=0.01485 m; delta=0.54 mm; kf=0.5 W/(m K); differs from printed 0.001118 by +0.29 percent; approximate endpoint check only"
+PTBR-065,HEFC 2011 environmental study Abstract and Results,Three refinery cases,3,refineries,source_reported,"Anonymized Refineries 1-3; no explicit crosswalk to the 360000 bpd single-HX case"
+PTBR-066,HEFC 2011 environmental study Results,Refinery throughputs,190000;105000;308000,bbl_per_day,source_reported,"Ordered Refineries 1-3; source values"
+PTBR-067,HEFC 2011 environmental study Results,Time-series horizons,2076;1250;1574,days,source_reported,"Refineries A-C; row counts and cadence not disclosed"
+PTBR-068,HEFC 2011 environmental study Results,Mean absorbed-energy reduction,10.5;16.2;6.9,percent,source_reported,"Refineries 1-3 respectively; clean-versus-dirty total preheat-train heat load"
+PTBR-069,HEFC 2011 environmental study Figures 4-5,Approximate fuel cost and CO2 values,0.083;0.115;0.042 US$/bbl and 0.86;1.28;0.47 kg_CO2/bbl,figure_digitized,"Approximate figure-derived means for Refineries 1-3; not exact table data"
+PTBR-070,Availability,2011 hydraulic and three-refinery raw rows,not_publicly_obtained,status,repository_assessment,"No timestamped raw export, row counts, cadence, complete tags or event logs acquired; retain as published-summary evidence only"
