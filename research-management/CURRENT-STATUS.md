@@ -1295,5 +1295,5 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - مطالعه 2011 سه پالایشگاه ناشناس نیز جدا ثبت شد: throughputهای 190k/105k/308k bpd، افق‌های 2076/1250/1574 روز و افت متوسط heat absorbed برابر 10.5/16.2/6.9%.
 - رجیستر Petrobras از 52 به 70 ردیف شواهد افزایش یافت؛ validator برای ساختار و فرمول Rf توسعه داده شد.
 - محدودیت‌ها: raw Historian/CSV، cadence، timestamp، tag dictionary، cleaning logs و مجوز بازتوزیع دریافت نشده‌اند؛ 25 در برابر 35 مبدل همچنان حل‌نشده است؛ هیچ اعتبارسنجی مستقل بین پالایشگاه‌ها انجام نشده است.
-- وضعیت CI این تغییرات: تا زمان بررسی نهایی run واقعی و logها، موفقیت CI ادعا نمی‌شود.
+- وضعیت CI این تغییرات: سه workflow مربوط به Petrobras، Brazil و master register با conclusion=failure خاتمه یافتند، اما jobها runner_id=0 و steps=[] داشتند؛ اسکریپت‌های QA اصلاً اجرا نشده‌اند. این شکست زیرساختی/عدم تخصیص runner است، نه شکست assertionهای validator. موفقیت CI ادعا نمی‌شود.
 - گام بعد: بازخوانی فایل‌های تغییرکرده و commit نهایی، سپس بررسی وضعیت واقعی Actions.
