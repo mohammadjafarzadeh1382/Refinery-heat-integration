@@ -1,0 +1,46 @@
+name: Validate Kuwait refinery CDU HEN case
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/Kuwait-refinery-CDU-preheat-train-2021/**'
+      - '.github/workflows/validate-kuwait-cdu.yml'
+  pull_request:
+    paths:
+      - 'datasets/Kuwait-refinery-CDU-preheat-train-2021/**'
+      - '.github/workflows/validate-kuwait-cdu.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-kuwait-cdu
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate Table A3 stream transcription and derived CP values
+        run: python datasets/Kuwait-refinery-CDU-preheat-train-2021/validate_kuwait_cdu.py
+
+      - name: Upload source and derived-field QA outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: kuwait-cdu-source-qa
+          path: |
+            datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/validation-summary.json
+            datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/QA-REPORT.md
+            datasets/Kuwait-refinery-CDU-preheat-train-2021/validation/derived-cp-reconciliation.csv
+          if-no-files-found: error
+          retention-days: 90
