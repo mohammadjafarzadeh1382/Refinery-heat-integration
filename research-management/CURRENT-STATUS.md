@@ -1486,5 +1486,5 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Source duty QA: cold CP×ΔT exceeds source ΔH sum by 0.014 kW due to displayed CP rounding; hot rows match to printed precision. This is not independent sensor validation.
 - 2022 hot-utility target remains 23,831.5 kW, about 374.4 kW higher; the 2026 article attributes this to stream-data/net-balance differences. 2022 remains a separate source version; 2024 and 2026 are treated as one matching data lineage.
 - Added case QA, source-version audit, and a source-hash-guarded run entry to `scripts/run_pta_reference_cases.py`.
-- The summary CSV and provenance manifest have not yet been regenerated after the runner update. GitHub Actions remains unresolved; latest run 50154647784 failed with both jobs returning no steps and log downloads 404. Do not claim CI pass.
+- The summary CSV and provenance manifest have not yet been regenerated after the runner update. GitHub Actions remains unresolved; latest run 50156132392 failed with both Python matrix jobs returning `steps=null` and no logs URL. Previous job-log requests returned 404. Do not claim CI pass.
 - Raw Historian/time-series/fouling data and independent refinery validation remain unavailable.
