@@ -2,7 +2,7 @@
 
 **Review date:** 2026-12-17  
 **Repository:** Japharzadeh/Refinery-heat-integration  
-**Purpose:** Extract reproducible methodological details, identify validation weaknesses and translate defensible elements into the the independent refinery-fouling project refinery-fouling research plan.
+**Purpose:** Extract reproducible methodological details, identify validation weaknesses and translate defensible elements into the this study refinery-fouling research plan.
 
 ## 1. Rijeka refinery study — Sensors (2025)
 
@@ -95,7 +95,7 @@ This distinction is essential: the reported Rf trajectory is a **model-derived i
 
 ### 1.7 Critical methodological audit
 
-| Issue | Assessment | Consequence for the independent refinery-fouling project |
+| Issue | Assessment | Consequence for this study |
 |---|---|---|
 | Single exchanger | External validity limited | Do not claim cross-exchanger generalization |
 | Clean baseline = first 5,000 samples | Operator-informed but not independently labeled by direct deposit measurement | Test baseline sensitivity and cleaning-event evidence |
@@ -123,18 +123,42 @@ This distinction is essential: the reported Rf trajectory is a **model-derived i
 
 ### 2.2 Available process measurements
 
-The publisher abstract/snippet identifies five measured process signals:
-- Shell-side inlet temperature.
-- Shell-side outlet temperature.
-- Tube-side inlet temperature.
-- Tube-side outlet temperature.
-- Crude-oil volumetric flow rate on the tube side.
+The full article identifies five plant DCS channels, sampled every two hours over approximately six months / 185 relative operating days:
 
-The paper's sampling interval is stated as 2 hours. A secondary review of ANN applications reports three network inputs—tube-side crude flow, tube-side inlet temperature and shell-side inlet temperature—and a single fouling-resistance output (Rfo). The exact full feature/lag matrix should be confirmed from the full article before coding an exact reproduction.
+| Measured channel | Stream | Reported range |
+|---|---|---:|
+| Inlet temperature | Shell-side iso-feed | 272–298 °C |
+| Outlet temperature | Shell-side iso-feed | 226–258 °C |
+| Inlet temperature | Tube-side crude oil | 186–210 °C |
+| Outlet temperature | Tube-side crude oil | 222–251 °C |
+| Volumetric flow | Tube-side crude oil | 641–854 m³/h |
 
-**Not established from accessible publisher text:** total row count, calendar start/end dates, missingness, crude assays, cleaning-event labels, pressure-drop measurements and raw-data availability.
+The five measurements are DCS input signals, not five observations. The publisher/full-text sources confirm a two-hour cadence and about six months of coverage; they do not disclose the exact number of rows or absolute calendar start/end timestamps. Crude properties and a public historian tag dictionary are not specified as available data files.
 
-### 2.3 Modeling method
+### 2.3 Operating-event chronology and data quality
+
+The article gives this relative-day sequence:
+
+| Relative day(s) | Event | Relevance to data handling |
+|---|---|---|
+| 0 | Exchanger re-entered the preheat train after cross-revamping | New operating-cycle boundary; process configuration may differ from the pre-revamp period |
+| 1–144 | Major startup, light crude processed | Main initial operating segment |
+| 145–146 | Minor shutdown; exchanger taken out of the train for two days for welding | Maintenance/process interruption, not a cleaning event |
+| 147–175 | Process resumed | Post-welding continuation |
+| 176–177 | Sensor unplugged; iso-feed flow-rate signal disappeared | Explicit two-day missing-signal interval |
+| 178–185 | Operation and data gathering continued | Post-sensor interruption |
+
+Thus the time axis runs to approximately 185 days. It does not provide absolute timestamps or an exact row count. The two-day welding event must not be labelled as exchanger cleaning or a clean-state reset. The missing iso-feed flow signal should be represented explicitly rather than silently interpolated or ignored.
+
+The accessible article does not provide a complete row-level historian file, raw DCS tag names, sensor calibration history, exact timestamp convention, pressure-drop tags, cleaning work orders or data redistribution licence.
+
+### 2.4 Fouling-resistance target construction
+
+The ANN output is a fouling-resistance / fouling-behaviour series calculated from the four inlet/outlet temperatures and exchanger/process information. It is not a direct instrument measurement of deposit mass, thickness or resistance. The reported target combines tube-side and shell-side fouling; the article does not supply two independently measured side-specific targets.
+
+The online ANN uses three input variables: tube-side crude-oil volumetric flow rate, tube-side crude-oil inlet temperature and shell-side iso-feed inlet temperature. The outlet temperatures participate in construction of the thermal fouling target but are not part of this three-variable online input set. The model therefore estimates a process-derived engineering target (pseudo-label), not independent physical ground truth. Report model error as agreement with calculated Rf, not with a direct deposit assay.
+
+### 2.5 Modeling method
 
 - Feed-forward ANN with one hidden layer and five neurons in the optimized structure.
 - Moving-window training/update strategy: model is automatically updated when a new block of measurements becomes available.
@@ -144,53 +168,76 @@ The paper's sampling interval is stated as 2 hours. A secondary review of ANN ap
 - Training-window/prediction-window ratios (TWPW) were compared across scenarios.
 - 2-hour sampling means a 50-hour prediction horizon corresponds to 25 sampling intervals.
 
-### 2.4 Reported results
+### 2.6 Training/prediction windows and reported results
 
-- Training-subset mean relative error (MRE): approximately 6.61%.
-- Prediction-subset MRE: approximately 8.06%.
-- Fouling-rate prediction over the next 50 hours: approximately 8% MRE.
-- The article describes multi-step-ahead prediction and online updating.
+Sampling cadence is 2 h. The tested block sizes therefore correspond to 25 samples = 50 h, 50 samples = 100 h, 100 samples = 200 h, 250 samples = 500 h, 500 samples = 1,000 h and 1,000 samples = 2,000 h.
 
-### 2.5 Critical methodological audit
+Three training windows (1,000, 500 and 250 samples) and three prediction spans (25, 50 and 100 samples) were compared:
 
-| Issue | Assessment | Consequence for the independent refinery-fouling project |
+| Training samples | Prediction samples | TWPW | Training MRE | Prediction MRE |
+|---:|---:|---:|---:|---:|
+| 1,000 | 25 | 40 | 12.32% | 14.06% |
+| 1,000 | 50 | 20 | 13.24% | 16.58% |
+| 1,000 | 100 | 10 | 15.83% | 17.69% |
+| 500 | 25 | 20 | 11.02% | 12.85% |
+| 500 | 50 | 10 | 11.97% | 13.73% |
+| 500 | 100 | 5 | 12.41% | 13.95% |
+| 250 | 25 | 10 | 6.62% | 8.07% |
+| 250 | 50 | 5 | 7.35% | 9.55% |
+| 250 | 100 | 2.5 | 12.32% | 14.06% |
+
+The best table configuration is 250 samples (500 h of recent history) predicting the next 25 samples (50 h), with prediction MRE 8.07% (the abstract rounds this to about 8.06%). With a 50-sample / 100-h forecast, the best reported prediction MRE is 9.55%; at a 100-sample / 200-h forecast it is 14.06% in the table. The article's narrative also discusses approximately 11% MRE for a longer 200-h forecast in a distinct comparison; preserve the table/narrative distinction rather than silently harmonizing them.
+
+The reported metric is MRE against the calculated Rf target. It is not temperature RMSE or error against deposit mass/thickness measured independently. The article describes multi-step-ahead prediction and updating as new measurements arrive.
+
+### 2.7 Model structure and training details
+
+- Feed-forward ANN with one hidden layer and five neurons.
+- Hyperbolic-tangent activation.
+- Twelve back-propagation training functions compared; Levenberg–Marquardt selected for performance/convergence.
+- Modified leave-one-out validation and early stopping used for model-structure selection.
+- The moving-window approach appends the newest measurements and discards the oldest samples before updating the model.
+
+### 2.8 Critical methodological audit
+
+| Issue | Assessment | Consequence for this study |
 |---|---|---|
 | Industrial refinery data | Strong field relevance | Valuable independent methodological precedent |
 | Sparse signals | Only a few routine process measurements | Practical for plants with limited instrumentation |
 | Two-hour cadence | Coarse relative to 5-minute Rijeka data | Model cadence must match source process and prediction horizon |
 | Moving-window updates | Explicit adaptation to gradual drift | Candidate for online/periodic retraining, with safeguards |
 | Window-size sensitivity | TWPW scenarios are central to results | Tune window length and horizon using chronological validation |
-| Full data unavailable in publisher record | Exact row count and date span unresolved | Do not invent dataset size or claim reproducibility |
-| Modified leave-one-out | Not equivalent to modern blocked time-series validation | Add rolling-origin and forward-chaining tests |
-| One refinery/exchanger case | Generalization still limited | Require validation on separate assets/sites |
+| Exact timestamps and total row count | Approximately 185 relative days, but exact rows and absolute dates are not reported | Do not infer a row count from the cadence or figure axis |
+| Modified leave-one-out | Not equivalent to a modern untouched chronological test block | Add rolling-origin, forward-chaining and a final holdout cycle |
+| One refinery/exchanger case | Generalization still limited | Require validation on separate assets/sites |\n| Derived Rf target | Based on thermal measurements and design/process calculations | Treat as a pseudo-label; seek independent inspection/deposit evidence |\n| Day 145–146 shutdown | Two-day welding removal, not a documented cleaning | Do not reset the fouling label as clean |\n| Day 176–177 gap | Iso-feed flow signal lost after sensor unplugging | Preserve signal-missingness and quantify calculation impact |
 
 ## 3. Direct comparison
 
 | Dimension | Rijeka 2025 | Tehran 2012 |
 |---|---|---|
 | Data cadence | 5 min | 2 h |
-| Data volume | 61,170 points | Not confirmed from accessible record |
+| Data volume | 61,170 points | Exact row count not reported; ~185 relative days |
 | Equipment | One TEMA AES exchanger | Two 6 m shells in series |
-| Inputs | Six process channels explicitly listed; lab properties collected, predictor use not fully explicit | Five measured signals; secondary source identifies three ANN inputs |
+| Inputs | Six process channels; lab properties collected, predictor use not fully explicit | Five DCS signals; three online ANN predictors (crude flow, crude inlet T, iso-feed inlet T) |
 | Main prediction | Clean outlet temperatures, then derived fouling indicator | Fouling resistance / fouling behavior |
 | Model | LSTM and XGBoost; ε-NTU baseline | Feed-forward ANN, moving window |
 | Adaptation | Clean reference trained initially; monitor residual drift | Periodic/online model updating |
 | Validation | 4,000/1,000 development split plus 1,000 early-fouling observation segment; temporal split details need scrutiny | Modified leave-one-out and early stopping; prediction subset |
 | Reported error | LSTM RMSE ~0.3 K cold, ~0.8 K hot | MRE ~8.06% prediction |
-| Main weakness | Derived Rf and one exchanger; no independent raw public dataset | Incomplete accessible data metadata and older validation design |
+| Main weakness | Derived Rf and one exchanger; no independent raw public dataset | Derived combined shell/tube Rf; no absolute timestamps/row count; event-aware chronological validation limited |
 
-## 4. Methodological synthesis for the independent refinery-fouling project
+## 4. Methodological synthesis for this study
 
 The two papers support complementary, not competing, modeling strategies:
 
 - Rijeka pattern: **clean-state virtual sensor**. Train on verified clean operation, estimate expected outlet temperatures, calculate residuals and derive fouling indicators.
 - Tehran pattern: **adaptive moving-window model**. Update the predictor as new process data arrive to follow non-stationary fouling dynamics.
-- Recommended the independent refinery-fouling project architecture: maintain a frozen clean-reference model and a separately versioned adaptive model. Never let the adaptive model silently absorb fouling degradation into its new baseline.
+- Recommended this study architecture: maintain a frozen clean-reference model and a separately versioned adaptive model. Never let the adaptive model silently absorb fouling degradation into its new baseline.
 - Add a physics/data-quality gate before either model: energy-balance residual, sensor plausibility, operating-regime flag, missingness and crude-batch identity.
 - Maintain distinct outputs: (a) outlet-temperature forecast error, (b) fouling-onset alarm, (c) derived Rf estimate with uncertainty, (d) trend/rate estimate, and (e) cleaning decision support.
 - Do not use the derived Rf from the same model as a supervised ground-truth target for that model. It can be an indicator or pseudo-label, but independent labels or independent physical constraints are needed for validation.
 
-## 5. Proposed the independent refinery-fouling project experiment protocol
+## 5. Proposed this study experiment protocol
 
 ### 5.1 Data schema
 
@@ -228,7 +275,7 @@ Minimum required columns per exchanger and timestamp:
 
 ## 6. Open questions and unresolved evidence
 
-1. Obtain the full publisher PDF for Tehran 2012 to confirm total observations, calendar range, exact input lags, window sizes and table-level results.
+1. Obtain authorized raw Tehran DCS data or author clarification for exact row count, absolute timestamps, full tag dictionary, and treatment of the days 176–177 iso-feed flow gap; the accessible full text and all nine window-scenario table results have now been extracted.
 2. Obtain raw Rijeka data and feature dictionary from corresponding authors; confirm whether lab properties were model inputs or contextual analyses only.
 3. Check whether the 2024-online/2025-issue Petroleum Science and Technology study shares the same Rijeka exchanger and historian lineage. Do not count it as a separate independent plant dataset until resolved.
 4. Seek independent cleaning/inspection records or deposit measurements to validate derived Rf.
@@ -246,10 +293,10 @@ Minimum required columns per exchanger and timestamp:
 ## 8. Review status
 
 - Rijeka paper: publisher full text reviewed; methods, data, split, formulas and limitations extracted.
-- Tehran paper: publisher abstract and accessible section snippets reviewed; detailed full-text extraction incomplete.
+- Tehran paper: full accessible article text reviewed; equipment, five DCS signals, ranges, relative-day events, three ANN inputs, derived Rf target, architecture and all nine window-scenario results extracted. Exact row count, absolute dates and raw data remain unavailable.
 - Independent reproduction: not performed; raw datasets unavailable.
 - Novelty: no novelty claim established.
-- Next step: source verification of Tehran full text and 2024/2025 Rijeka lineage, then dataset/feature crosswalk and experiment specification.
+- Next step: obtain permitted raw Tehran and Rijeka historian extracts or written data-access decisions; then build a tag-to-schema crosswalk and leakage-safe temporal benchmark.
 
 
 ## 9. Additional lineage check — Petroleum Science and Technology (online 2024 / issue 2025)
