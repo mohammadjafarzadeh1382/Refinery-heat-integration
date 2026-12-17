@@ -6,7 +6,8 @@
   "workbook_sheet_count": 36,
   "nonempty_sheet_rows_including_metadata_and_sensitivity": 63095,
   "pressure_drop_observations": 50900,
-  "temperature_channel_observations": 86383,
+  "temperature_channel_records_including_missing": 86454,
+  "temperature_numeric_observations": 86383,
   "missing_numeric_pressure_values": 0,
   "missing_numeric_temperature_values": 71,
   "missing_timestamps_across_time_series_sheets": 11,
@@ -21,7 +22,8 @@
     "pressure": "pressure-drop-observations.csv",
     "temperature": "temperature-observations.csv",
     "sensitivity": "sensitivity-cell-audit.csv",
-    "unmapped_temperature_cells": "unmapped-temperature-cells.csv"
+    "unmapped_temperature_cells": "unmapped-temperature-cells.csv",
+    "session_summary": "session-summary.csv"
   },
   "workbooks": [
     {

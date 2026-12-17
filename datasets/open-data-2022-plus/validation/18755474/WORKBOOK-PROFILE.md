@@ -3,10 +3,11 @@
 - Source record: https://zenodo.org/records/18755474
 - Data collection dates on record: 1 October 2024 to 29 November 2025.
 - Files profiled: 8; workbook sheets: 36; nonempty sheet rows including metadata/sensitivity: 63095.
-- Exported 50900 pressure-drop observations and 86383 temperature-channel observations.
+- Exported 50900 pressure-drop channel records and 86454 temperature-channel records (including missing values); numeric temperature values: 86383.
 - Timestamp rows missing: 11; duplicate timestamps: 0; non-monotonic steps: 0.
 - Negative pressure readings: 70; extreme temperature candidates: 2; unmapped numeric temperature cells: 2.
-- Raw workbooks were not modified; exports preserve source file, sheet and Excel row number.
+- Raw workbooks were not modified; exports preserve source file, sheet and Excel row number. Missing numeric cells are retained as blank values with explicit flags.
+- Per-session min/max/mean/median, negative counts and sampling intervals are in session-summary.csv.
 
 ## Measurement structure
 
