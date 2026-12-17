@@ -1,0 +1,32 @@
+name: Validate canonical dataset integration contract
+
+on:
+  push:
+    paths:
+      - 'research-management/CANONICAL-DATA-INTEGRATION-CONTRACT-v1.json'
+      - 'research-management/CANONICAL-DATASET-SCHEMA-AND-INTEGRATION-v1.md'
+      - 'research-management/FOULING-DATASET-INTEGRATION-MATRIX-v1.csv'
+      - 'scripts/validate_canonical_integration_contract.py'
+      - '.github/workflows/validate-canonical-integration-contract.yml'
+  pull_request:
+    paths:
+      - 'research-management/CANONICAL-DATA-INTEGRATION-CONTRACT-v1.json'
+      - 'research-management/CANONICAL-DATASET-SCHEMA-AND-INTEGRATION-v1.md'
+      - 'research-management/FOULING-DATASET-INTEGRATION-MATRIX-v1.csv'
+      - 'scripts/validate_canonical_integration_contract.py'
+      - '.github/workflows/validate-canonical-integration-contract.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate canonical contract and integration matrix
+        run: python scripts/validate_canonical_integration_contract.py
