@@ -2,7 +2,7 @@
 
 **Review date:** 2026-12-17  
 **Repository:** Japharzadeh/Refinery-heat-integration  
-**Purpose:** Extract reproducible methodological details, identify validation weaknesses and translate defensible elements into the Mahras refinery-fouling research plan.
+**Purpose:** Extract reproducible methodological details, identify validation weaknesses and translate defensible elements into the the independent refinery-fouling project refinery-fouling research plan.
 
 ## 1. Rijeka refinery study — Sensors (2025)
 
@@ -95,7 +95,7 @@ This distinction is essential: the reported Rf trajectory is a **model-derived i
 
 ### 1.7 Critical methodological audit
 
-| Issue | Assessment | Consequence for Mahras |
+| Issue | Assessment | Consequence for the independent refinery-fouling project |
 |---|---|---|
 | Single exchanger | External validity limited | Do not claim cross-exchanger generalization |
 | Clean baseline = first 5,000 samples | Operator-informed but not independently labeled by direct deposit measurement | Test baseline sensitivity and cleaning-event evidence |
@@ -153,7 +153,7 @@ The paper's sampling interval is stated as 2 hours. A secondary review of ANN ap
 
 ### 2.5 Critical methodological audit
 
-| Issue | Assessment | Consequence for Mahras |
+| Issue | Assessment | Consequence for the independent refinery-fouling project |
 |---|---|---|
 | Industrial refinery data | Strong field relevance | Valuable independent methodological precedent |
 | Sparse signals | Only a few routine process measurements | Practical for plants with limited instrumentation |
@@ -179,18 +179,18 @@ The paper's sampling interval is stated as 2 hours. A secondary review of ANN ap
 | Reported error | LSTM RMSE ~0.3 K cold, ~0.8 K hot | MRE ~8.06% prediction |
 | Main weakness | Derived Rf and one exchanger; no independent raw public dataset | Incomplete accessible data metadata and older validation design |
 
-## 4. Methodological synthesis for Mahras
+## 4. Methodological synthesis for the independent refinery-fouling project
 
 The two papers support complementary, not competing, modeling strategies:
 
 - Rijeka pattern: **clean-state virtual sensor**. Train on verified clean operation, estimate expected outlet temperatures, calculate residuals and derive fouling indicators.
 - Tehran pattern: **adaptive moving-window model**. Update the predictor as new process data arrive to follow non-stationary fouling dynamics.
-- Recommended Mahras architecture: maintain a frozen clean-reference model and a separately versioned adaptive model. Never let the adaptive model silently absorb fouling degradation into its new baseline.
+- Recommended the independent refinery-fouling project architecture: maintain a frozen clean-reference model and a separately versioned adaptive model. Never let the adaptive model silently absorb fouling degradation into its new baseline.
 - Add a physics/data-quality gate before either model: energy-balance residual, sensor plausibility, operating-regime flag, missingness and crude-batch identity.
 - Maintain distinct outputs: (a) outlet-temperature forecast error, (b) fouling-onset alarm, (c) derived Rf estimate with uncertainty, (d) trend/rate estimate, and (e) cleaning decision support.
 - Do not use the derived Rf from the same model as a supervised ground-truth target for that model. It can be an indicator or pseudo-label, but independent labels or independent physical constraints are needed for validation.
 
-## 5. Proposed Mahras experiment protocol
+## 5. Proposed the independent refinery-fouling project experiment protocol
 
 ### 5.1 Data schema
 
