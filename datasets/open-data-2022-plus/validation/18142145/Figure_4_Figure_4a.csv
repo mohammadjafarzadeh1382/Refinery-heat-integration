@@ -1,0 +1,1063 @@
+﻿source_row_1based,Refinery number,Country,Configuration,Cumulative CO2 emissions (Mt)
+2,1,Venezuela,Deep (FCC),519.058535
+3,2,South Korea,Deep (FCC),466.2154515
+4,3,United Arab Emirates,Deep (FCC&GO-HC),1113.795158
+5,4,South Korea,Deep (FCC&GO-HC),814.4816056
+6,5,India,Deep (FCC&GO-HC),1087.509951
+7,6,South Korea,Deep (FCC&GO-HC),681.1102427
+8,7,India,Deep (FCC&GO-HC),1015.214381
+9,8,South Korea,Deep (FCC&GO-HC),419.5593049
+10,9,United States,Deep (FCC&GO-HC),239.4875383
+11,10,Singapore,Hydroskimming,19.03732051
+12,11,United States,Deep (FCC&GO-HC),386.6591655
+13,12,United States,Deep (FCC&GO-HC),415.5627532
+14,13,United States,Deep (FCC&GO-HC),307.8348402
+15,14,Saudi Arabia,Deep (FCC),1034.345321
+16,15,Taiwan,Deep (FCC&GO-HC),594.5071029
+17,16,United States,Deep (FCC&GO-HC),219.1648246
+18,17,Kuwait,Deep (FCC&GO-HC),720.4808619
+19,18,Singapore,Deep (FCC),933.1909314
+20,19,Russia,Deep (FCC&GO-HC),329.9869431
+21,20,United States,Deep (FCC&GO-HC),139.5436703
+22,21,Saudi Arabia,Deep (FCC),517.614788
+23,22,Brazil,Deep (FCC&GO-HC),48.1242477
+24,23,United States,Deep (FCC&GO-HC),305.5608479
+25,24,Iran,Hydroskimming,216.9060735
+26,25,Netherlands,Deep (FCC),381.1673087
+27,26,India,Deep (FCC&GO-HC),622.9724614
+28,27,Russia,Deep (FCC),429.007386
+29,28,Saudi Arabia,Hydroskimming,180.7550612
+30,29,Saudi Arabia,Medium (FCC&GO-HC),318.8084815
+31,30,Taiwan,Medium (FCC&GO-HC),273.1434925
+32,31,Saudi Arabia,Medium (FCC&GO-HC),318.8084815
+33,32,Iran,Deep (FCC&GO-HC),828.4491747
+34,33,United States,Deep (FCC&GO-HC),137.1602812
+35,34,Netherlands,Medium (FCC),127.5353326
+36,35,South Korea,Medium (FCC),43.80273608
+37,36,Iran,Hydroskimming,10.16684957
+38,37,United States,Deep (FCC&GO-HC),269.6125127
+39,38,Ukraine,Medium (FCC&GO-HC),5.805794477
+40,39,United States,Deep (FCC&GO-HC),266.0176794
+41,40,United States,Deep (FCC&GO-HC),133.6807007
+42,41,United States,Deep (FCC&GO-HC),204.1482993
+43,42,Algeria,Hydroskimming,3.290968467
+44,43,United States,Deep (FCC&GO-HC),265.2987126
+45,44,Canada,Hydroskimming,0
+46,45,Canada,Hydroskimming,5.721455129
+47,46,Indonesia,Deep (FCC),644.3461198
+48,47,Iran,Deep (GO-HC),539.4793197
+49,48,Russia,Deep (FCC&GO-HC),408.6886746
+50,49,Russia,Medium (FCC&GO-HC),155.3721028
+51,50,United States,Deep (FCC&GO-HC),213.2728933
+52,51,United States,Deep (FCC&GO-HC),209.6445725
+53,52,Belgium,Deep (FCC),290.8229126
+54,53,Curacao,Deep (FCC),306.4727969
+55,54,United States,Deep (FCC&GO-HC),175.5312944
+56,55,United States,Deep (FCC&GO-HC),251.6383453
+57,56,Mexico,Medium (FCC&GO-HC),47.60313885
+58,57,Poland,Deep (FCC),281.7024308
+59,58,United States,Medium (FCC&GO-HC),38.18338672
+60,59,Germany,Hydroskimming,16.96131522
+61,60,Russia,Hydroskimming,84.97077204
+62,61,Canada,Deep (FCC),337.6409876
+63,62,Mexico,Medium (FCC&GO-HC),42.97890036
+64,63,India,Deep (FCC&GO-HC),476.8431186
+65,64,Russia,Deep (FCC&GO-HC),227.1108345
+66,65,Belgium,Deep (FCC),153.3629795
+67,66,Saudi Arabia,Hydroskimming,10.33238281
+68,67,India,Deep (FCC&GO-HC),463.3069268
+69,68,Russia,Deep (GO-HC),401.6098516
+70,69,Malaysia,Medium (FCC&GO-HC),241.8783603
+71,70,Italy,Deep (FCC),258.1268455
+72,71,India,Deep (FCC&GO-HC),461.4610825
+73,72,India,Deep (FCC&GO-HC),461.4610825
+74,73,Iraq,Hydroskimming,10.16299948
+75,74,United States,Deep (FCC&GO-HC),144.0019288
+76,75,Germany,Deep (FCC),156.3603016
+77,76,Mexico,Deep (FCC&GO-HC),164.7468512
+78,77,Italy,Deep (FCC&GO-HC),270.9888801
+79,78,Belarus,Deep (FCC&GO-HC),318.7323194
+80,79,Thailand,Hydroskimming,9.004138082
+81,80,Brazil,Medium (FCC&GO-HC),11.92068741
+82,81,Thailand,Medium (FCC&GO-HC),223.3343528
+83,82,Singapore,Deep (FCC&GO-HC),594.5898257
+84,83,United States,Deep (FCC&GO-HC),130.6803831
+85,84,India,Deep (FCC&GO-HC),423.0059923
+86,85,Mexico,Deep (FCC&GO-HC),158.96626
+87,86,Thailand,Deep (FCC),509.18156
+88,87,Kuwait,Hydroskimming,2.101686465
+89,88,Japan,Medium (FCC&GO-HC),23.14694182
+90,89,United Kingdom,Medium (FCC),45.25007508
+91,90,Bahrain,Deep (FCC),502.1276373
+92,91,Germany,Deep (FCC),132.3817249
+93,92,United States,Deep (FCC&GO-HC),187.8565665
+94,93,Russia,Deep (FCC),165.0441171
+95,94,United Kingdom,Medium (FCC),28.31158058
+96,95,Indonesia,Deep (FCC&GO-HC),533.080533
+97,96,United States,Deep (FCC&GO-HC),105.7542998
+98,97,United States,Medium (FCC),22.04630353
+99,98,United States,Deep (FCC&GO-HC),147.3022308
+100,99,Russia,Deep (FCC),273.1109693
+101,100,Japan,Medium (FCC&GO-HC),13.05477651
+102,101,United States,Deep (FCC&GO-HC),293.8820306
+103,102,Canada,Hydroskimming,10.61223463
+104,103,United States,Deep (FCC&GO-HC),102.9070686
+105,104,France,Deep (FCC),217.6869731
+106,105,Brazil,Deep (FCC&GO-HC),43.36529622
+107,106,Spain,Deep (FCC),216.8265502
+108,107,United States,Hydroskimming,0
+109,108,Saudi Arabia,Hydroskimming,8.469166235
+110,109,Canada,Hydroskimming,9.726725604
+111,110,Iran,Deep (FCC&GO-HC),519.0784301
+112,111,United States,Deep (FCC&GO-HC),183.3365087
+113,112,Colombia,Deep (FCC&GO-HC),252.3892748
+114,113,United States,Deep (FCC&GO-HC),173.8550337
+115,114,Mexico,Deep (FCC&GO-HC),222.6659276
+116,115,Iran,Hydroskimming,2.434580734
+117,116,India,Deep (FCC&GO-HC),52.91797905
+118,117,Russia,Hydroskimming,6.533264779
+119,118,France,Medium (FCC),29.69195762
+120,119,Brazil,Deep (FCC&GO-HC),20.24790986
+121,120,Turkey,Deep (FCC),204.7597178
+122,121,United States,Deep (FCC&GO-HC),160.8671274
+123,122,United States,Deep (FCC),150.7237849
+124,123,Aruba,Hydroskimming,0
+125,124,Japan,Deep (FCC&GO-HC),122.3148345
+126,125,Canada,Medium (FCC&GO-HC),34.38920719
+127,126,Turkmenistan,Deep (FCC),143.0519223
+128,127,Germany,Medium (FCC),37.54012846
+129,128,United States,Deep (FCC&GO-HC),133.7920225
+130,129,Germany,Medium (FCC),74.23210385
+131,130,Turkey,Deep (FCC),117.3999911
+132,131,India,Deep (FCC&GO-HC),349.1260731
+133,132,Norway,Deep (FCC),112.8991315
+134,133,Spain,Deep (FCC),191.0138657
+135,134,United Kingdom,Deep (FCC),110.4013631
+136,135,Spain,Deep (FCC),109.9018094
+137,136,Spain,Hydroskimming,7.453250246
+138,137,Sweden,Deep (FCC),189.2930201
+139,138,Portugal,Deep (FCC),109.9018094
+140,139,Libya,Hydroskimming,2.039473419
+141,140,France,Medium (FCC),28.12919272
+142,141,Belarus,Hydroskimming,0
+143,142,Turkey,Deep (FCC),110.6766435
+144,143,United States,Deep (FCC&GO-HC),100.8802202
+145,144,United Arab Emirates,Hydroskimming,8.932528466
+146,145,Poland,Deep (FCC),181.4631724
+147,146,India,Deep (FCC&GO-HC),324.407141
+148,147,United Kingdom,Deep (FCC),129.0634228
+149,148,France,Deep (FCC),180.6887918
+150,149,Iraq,Medium (FCC&GO-HC),167.3744528
+151,150,Nigeria,Medium (FCC),10.28517048
+152,151,Brazil,Deep (FCC&GO-HC),35.79357782
+153,152,Germany,Deep (FCC),177.9354389
+154,153,Finland,Deep (FCC),177.2471006
+155,154,Russia,Deep (FCC&GO-HC),151.431858
+156,155,Lithuania,Medium (FCC&GO-HC),4.419038573
+157,156,Brazil,Deep (FCC&GO-HC),22.28795801
+158,157,Russia,Deep (FCC&GO-HC),238.997833
+159,158,Morocco,Hydroskimming,0
+160,159,Italy,Deep (FCC),172.0845637
+161,160,United States,Deep (FCC&GO-HC),194.4727724
+162,161,Taiwan,Medium (FCC&GO-HC),136.5717462
+163,162,United States,Deep (FCC&GO-HC),211.2058991
+164,163,Italy,Deep (FCC),172.0845637
+165,164,Vietnam,Medium (FCC),146.6881641
+166,165,U.S. Virgin Islands,Deep (FCC&GO-HC),128.4237843
+167,166,Oman,Medium (FCC&GO-HC),157.8101982
+168,167,Venezuela,Hydroskimming,0
+169,168,Japan,Medium (FCC&GO-HC),22.6552014
+170,169,Israel,Deep (FCC&GO-HC),193.4204381
+171,170,Bulgaria,Deep (FCC),169.3742318
+172,171,United Kingdom,Medium (FCC&GO-HC),25.99280777
+173,172,Venezuela,Medium (FCC&GO-HC),0
+174,173,United States,Deep (FCC&GO-HC),221.2449261
+175,174,Austria,Medium (FCC),30.24433237
+176,175,Netherlands,Hydroskimming,9.199357406
+177,176,Canada,Medium (FCC),28.52471536
+178,177,Russia,Deep (FCC),202.7609844
+179,178,Italy,Medium (FCC),25.78237962
+180,179,Venezuela,Hydroskimming,0
+181,180,Japan,Deep (FCC&GO-HC),193.4393813
+182,181,United States,Deep (FCC&GO-HC),129.4140061
+183,182,United States,Deep (FCC&GO-HC),88.63075139
+184,183,Argentina,Deep (FCC),102.7246734
+185,184,South Korea,Hydroskimming,2.808709724
+186,185,Greece,Deep (FCC),159.1782214
+187,186,Japan,Deep (FCC&GO-HC),57.63618481
+188,187,Philippines,Deep (FCC&GO-HC),233.9810509
+189,188,South Africa,Medium (FCC),8.815860407
+190,189,Russia,Hydroskimming,47.58786251
+191,190,Iran,Deep (FCC&GO-HC),373.73647
+192,191,United States,Deep (FCC),86.05902958
+193,192,Mexico,Deep (FCC&GO-HC),66.15810244
+194,193,Japan,Medium (FCC&GO-HC),13.63382638
+195,194,Malaysia,Deep (FCC),195.6021423
+196,195,Trinidad and Tobago,Deep (FCC),37.15411357
+197,196,United States,Deep (FCC&GO-HC),55.50032338
+198,197,Thailand,Medium (FCC&GO-HC),141.0957101
+199,198,Spain,Deep (FCC&GO-HC),165.7542225
+200,199,Russia,Medium (FCC),68.94353266
+201,200,Brazil,Deep (FCC&GO-HC),14.40227899
+202,201,United States,Deep (FCC&GO-HC),98.73070372
+203,202,United States,Deep (FCC&GO-HC),122.2243392
+204,203,Indonesia,Hydroskimming,5.466798116
+205,204,United States,Deep (FCC&GO-HC),51.78151553
+206,205,Russia,Medium (FCC),67.65109416
+207,206,Thailand,Medium (FCC),122.4846171
+208,207,United States,Deep (FCC&GO-HC),112.8773542
+209,208,Russia,Hydroskimming,45.13708745
+210,209,India,Deep (FCC),38.98839333
+211,210,Hungary,Deep (FCC),81.27738356
+212,211,Qatar,Hydroskimming,72.3020245
+213,212,Brunei,Hydroskimming,75.75614459
+214,213,India,Deep (FCC&GO-HC),448.3602325
+215,214,Egypt,Hydroskimming,1.483253395
+216,215,United States,Deep (FCC),68.8464358
+217,216,Yemen,Hydroskimming,0
+218,217,Japan,Medium (FCC&GO-HC),23.28266805
+219,218,Russia,Deep (FCC),97.90355337
+220,219,United States,Deep (FCC&GO-HC),75.21636748
+221,220,Brazil,Deep (FCC&GO-HC),13.30092822
+222,221,Malaysia,Medium (FCC),114.4167682
+223,222,India,Hydroskimming,6.601468392
+224,223,United States,Deep (FCC&GO-HC),93.32205689
+225,224,Australia,Medium (FCC),94.4199511
+226,225,India,Deep (FCC&GO-HC),247.0354995
+227,226,Russia,Hydroskimming,39.81517815
+228,227,India,Deep (FCC&GO-HC),27.5970408
+229,228,Spain,Deep (FCC),74.93305188
+230,229,Japan,Deep (FCC&GO-HC),152.7153012
+231,230,Colombia,Deep (FCC),81.5275187
+232,231,United Arab Emirates,Hydroskimming,5.081499741
+233,232,United States,Deep (FCC&GO-HC),89.70959008
+234,233,Russia,Deep (FCC&GO-HC),109.8453735
+235,234,Greece,Deep (FCC),127.3425773
+236,235,United States,Hydroskimming,0.802437408
+237,236,Netherlands,Hydroskimming,9.805420663
+238,237,Qatar,Hydroskimming,65.97559726
+239,238,Japan,Medium (FCC&GO-HC),18.61867011
+240,239,Japan,Medium (FCC&GO-HC),17.16246518
+241,240,Canada,Deep (FCC),84.26290331
+242,241,Russia,Hydroskimming,37.17140806
+243,242,Russia,Medium (FCC&GO-HC),63.96871934
+244,243,Japan,Deep (FCC&GO-HC),57.68921555
+245,244,Iraq,Hydroskimming,0.648097148
+246,245,Venezuela,Medium (FCC&GO-HC),0.638758521
+247,246,United States,Deep (FCC&GO-HC),87.81825015
+248,247,United States,Deep (FCC&GO-HC),72.46644905
+249,248,Japan,Deep (FCC&GO-HC),51.06643775
+250,249,Qatar,Medium (FCC),98.00587689
+251,250,United States,Hydroskimming,2.239541003
+252,251,Canada,Deep (FCC),144.5525479
+253,252,United States,Deep (FCC&GO-HC),107.1260384
+254,253,Venezuela,Hydroskimming,0
+255,254,Japan,Deep (FCC&GO-HC),138.4618729
+256,255,United States,Deep (FCC&GO-HC),160.2092085
+257,256,United States,Deep (FCC&GO-HC),97.06050468
+258,257,Japan,Medium (FCC),13.22262949
+259,258,United States,Deep (FCC&GO-HC),66.57623427
+260,259,France,Medium (FCC),43.49281852
+261,260,Syria,Deep (FCC),244.4816214
+262,261,Russia,Medium (FCC&GO-HC),60.31076432
+263,262,United States,Deep (FCC&GO-HC),51.75706771
+264,263,Italy,Medium (FCC),18.70710266
+265,264,Venezuela,Hydroskimming,0
+266,265,United States,Medium (FCC&GO-HC),16.62845959
+267,266,Egypt,Hydroskimming,0
+268,267,Vietnam,Medium (FCC),95.34730683
+269,268,Canada,Hydroskimming,1.413386661
+270,269,Saudi Arabia,Hydroskimming,2.724728142
+271,270,Canada,Deep (FCC),72.52253895
+272,271,Brazil,Hydroskimming,2.643256532
+273,272,Japan,Deep (FCC&GO-HC),131.3351589
+274,273,Japan,Medium (FCC&GO-HC),5.446447036
+275,274,Nigeria,Medium (FCC),6.122125281
+276,275,New Zealand,Hydroskimming,1.089672656
+277,276,Sweden,Hydroskimming,7.14724997
+278,277,Indonesia,Medium (FCC&GO-HC),100.7826502
+279,278,United States,Deep (FCC&GO-HC),89.87083764
+280,279,Russia,Hydroskimming,5.449548626
+281,280,Malaysia,Hydroskimming,3.987546865
+282,281,Slovakia,Deep (FCC&GO-HC),118.0516992
+283,282,Algeria,Hydroskimming,2.283774283
+284,283,Kazakhstan,Deep (FCC),73.35215569
+285,284,Turkmenistan,Hydroskimming,0
+286,285,Kazakhstan,Deep (FCC&GO-HC),85.30716418
+287,286,Pakistan,Hydroskimming,5.200007014
+288,287,Thailand,Deep (FCC),222.188317
+289,288,United States,Hydroskimming,0
+290,289,United States,Medium (FCC&GO-HC),15.48604632
+291,290,Japan,Medium (FCC&GO-HC),8.212616265
+292,291,Spain,Deep (FCC),59.94644157
+293,292,South Africa,Medium (FCC),5.877240275
+294,293,Azerbaijan,Deep (FCC&GO-HC),84.95319271
+295,294,India,Deep (FCC&GO-HC),184.5844331
+296,295,Libya,Hydroskimming,1.112440048
+297,296,Russia,Hydroskimming,31.72524164
+298,297,Australia,Medium (FCC),74.54206669
+299,298,Romania,Deep (FCC&GO-HC),71.80628172
+300,299,Russia,Deep (GO-HC),160.1102398
+301,300,Japan,Deep (FCC),25.59454044
+302,301,Russia,Hydroskimming,31.72524164
+303,302,Canada,Deep (FCC),32.63781356
+304,303,United States,Medium (FCC&GO-HC),17.41410917
+305,304,Indonesia,Medium (FCC),86.54601692
+306,305,Peru,Medium (FCC),2.115467883
+307,306,Egypt,Hydroskimming,0
+308,307,Norway,Hydroskimming,6.099640536
+309,308,Chile,Deep (FCC),63.04794754
+310,309,Oman,Hydroskimming,3.929693129
+311,310,Egypt,Hydroskimming,2.152738047
+312,311,Syria,Hydroskimming,1.071215521
+313,312,Canada,Medium (FCC),17.38683752
+314,313,Portugal,Hydroskimming,6.817491738
+315,314,Uzbekistan,Hydroskimming,0
+316,315,Ecuador,Medium (FCC),1.988901418
+317,316,Nigeria,Medium (FCC),5.387470243
+318,317,Israel,Medium (FCC&GO-HC),41.45774946
+319,318,Kazakhstan,Deep (FCC),66.96047438
+320,319,Germany,Medium (FCC),17.02167146
+321,320,South Africa,Medium (FCC),4.897700221
+322,321,Iran,Hydroskimming,2.982275875
+323,322,United States,Deep (FCC),58.08488081
+324,323,Czech Republic,Hydroskimming,6.289579974
+325,324,United States,Medium (FCC&GO-HC),11.79272105
+326,325,Spain,Deep (FCC),54.9509047
+327,326,United Kingdom,Medium (FCC),35.64449038
+328,327,France,Medium (FCC),16.86692899
+329,328,South Africa,Deep (FCC),14.44673823
+330,329,Australia,Medium (FCC),67.70904391
+331,330,Denmark,Hydroskimming,4.670096804
+332,331,Turkey,Hydroskimming,7.323239008
+333,332,Greece,Hydroskimming,6.54578011
+334,333,Argentina,Deep (FCC&GO-HC),67.74354641
+335,334,United States,Medium (FCC&GO-HC),14.35022893
+336,335,Chile,Deep (FCC&GO-HC),66.78036795
+337,336,Italy,Hydroskimming,5.946511986
+338,337,United States,Medium (FCC&GO-HC),14.21356008
+339,338,France,Medium (FCC),33.02838102
+340,339,Russia,Hydroskimming,26.54345218
+341,340,Russia,Hydroskimming,26.54345218
+342,341,Indonesia,Hydroskimming,3.215763611
+343,342,Iraq,Hydroskimming,49.70764183
+344,343,United States,Hydroskimming,5.636609845
+345,344,Jordan,Deep (FCC),188.0627858
+346,345,Sudan,Deep (FCC&GO-HC),9.283407932
+347,346,Germany,Medium (FCC),32.70136733
+348,347,United States,Deep (FCC&GO-HC),118.6734877
+349,348,United States,Deep (FCC&GO-HC),118.6734877
+350,349,Japan,Deep (FCC&GO-HC),64.54758539
+351,350,Malaysia,Hydroskimming,3.215763611
+352,351,Pakistan,Hydroskimming,2.402698808
+353,352,Iraq,Hydroskimming,4.193675328
+354,353,Argentina,Deep (FCC&GO-HC),69.34884368
+355,354,United States,Medium (FCC&GO-HC),12.43961099
+356,355,Germany,Hydroskimming,4.194438788
+357,356,Serbia,Deep (FCC),48.15697465
+358,357,Argentina,Deep (FCC),7.625759766
+359,358,Canada,Hydroskimming,2.754422816
+360,359,United States,Deep (FCC&GO-HC),52.98763225
+361,360,Egypt,Hydroskimming,1.70347098
+362,361,United States,Medium (GO-HC),16.68988877
+363,362,Croatia,Deep (FCC),77.78222277
+364,363,Russia,Medium (GO-HC),47.99253645
+365,364,Egypt,Hydroskimming,0.837111132
+366,365,Singapore,Hydroskimming,42.75487406
+367,366,Romania,Deep (FCC&GO-HC),54.0342269
+368,367,United States,Deep (FCC&GO-HC),66.94217831
+369,368,Netherlands,Hydroskimming,5.96275583
+370,369,Greece,Hydroskimming,5.146019994
+371,370,Netherlands,Medium (FCC),28.77720323
+372,371,Malaysia,Hydroskimming,2.829871977
+373,372,Algeria,Hydroskimming,0.806519035
+374,373,Australia,Medium (FCC),54.66418223
+375,374,Japan,Deep (FCC&GO-HC),33.64716344
+376,375,United Arab Emirates,Hydroskimming,1.781553013
+377,376,Italy,Hydroskimming,2.87966487
+378,377,Canada,Deep (FCC&GO-HC),100.8724646
+379,378,Germany,Hydroskimming,3.049056927
+380,379,Italy,Hydroskimming,2.454644653
+381,380,United States,Medium (FCC&GO-HC),12.86625732
+382,381,Sweden,Hydroskimming,3.171943302
+383,382,Egypt,Hydroskimming,0.744407797
+384,383,Cote d'Ivoire,Hydroskimming,0.349759791
+385,384,United Arab Emirates,Hydroskimming,3.354940275
+386,385,Canada,Hydroskimming,2.702803509
+387,386,United States,Medium (FCC&GO-HC),8.576524374
+388,387,Canada,Hydroskimming,4.452921784
+389,388,United Arab Emirates,Medium (FCC),55.94204052
+390,389,Canada,Deep (FCC),89.68588744
+391,390,Germany,Hydroskimming,4.878458775
+392,391,Ireland,Hydroskimming,3.243122777
+393,392,United States,Deep (FCC&GO-HC),53.92250256
+394,393,United States,Deep (FCC&GO-HC),70.82521285
+395,394,Denmark,Hydroskimming,4.231171986
+396,395,United States,Medium (FCC&GO-HC),14.31876444
+397,396,United States,Medium (FCC&GO-HC),9.266240829
+398,397,United States,Deep (GO-HC),62.49645874
+399,398,United Arab Emirates,Hydroskimming,32.53591109
+400,399,United States,Medium (FCC&GO-HC),9.703488116
+401,400,Romania,Deep (FCC),35.11862364
+402,401,Singapore,Hydroskimming,33.14331334
+403,402,United States,Medium (FCC&GO-HC),6.798795915
+404,403,Japan,Deep (FCC&GO-HC),18.28745812
+405,404,Czech Republic,Medium (FCC),22.30233251
+406,405,United States,Hydroskimming,0
+407,406,Egypt,Hydroskimming,0
+408,407,Switzerland,Hydroskimming,3.575651345
+409,408,Russia,Hydroskimming,17.52290838
+410,409,Uzbekistan,Hydroskimming,0
+411,410,Angola,Hydroskimming,0
+412,411,Cuba,Medium (GO-HC),1.965485875
+413,412,Pakistan,Hydroskimming,1.561754222
+414,413,United States,Medium (FCC&GO-HC),6.410293301
+415,414,United States,Deep (FCC&GO-HC),34.81366343
+416,415,Russia,Hydroskimming,0
+417,416,India,Deep (FCC&GO-HC),92.5998572
+418,417,Bulgaria,Hydroskimming,4.244023256
+419,418,Russia,Hydroskimming,15.86262091
+420,419,United States,Medium (GO-HC),7.598004555
+421,420,Bosnia and Herzegovina,Hydroskimming,1.471893152
+422,421,United States,Deep (FCC&GO-HC),43.13800206
+423,422,United States,Deep (FCC&GO-HC),46.73283554
+424,423,United States,Hydroskimming,1.989793987
+425,424,Canada,Hydroskimming,2.276053796
+426,425,Finland,Medium (FCC&GO-HC),9.259401477
+427,426,Germany,Medium (FCC),7.057924341
+428,427,Algeria,Hydroskimming,0.253575847
+429,428,Brazil,Medium (FCC&GO-HC),3.022537057
+430,429,Cameroon,Hydroskimming,0.52470089
+431,430,Iran,Hydroskimming,1.257566834
+432,431,United States,Deep (FCC),34.41724217
+433,432,Canada,Medium (FCC),6.613240715
+434,433,Romania,Deep (FCC),27.12576483
+435,434,Iraq,Hydroskimming,1.173729045
+436,435,Pakistan,Hydroskimming,0.224751571
+437,436,Argentina,Hydroskimming,0
+438,437,Uzbekistan,Hydroskimming,0
+439,438,Russia,Hydroskimming,13.2188506
+440,439,United States,Hydroskimming,2.81830493
+441,440,United States,Hydroskimming,2.526968242
+442,441,Uruguay,Medium (FCC&GO-HC),0
+443,442,Indonesia,Hydroskimming,1.023474119
+444,443,United States,Medium (FCC&GO-HC),6.833442343
+445,444,Serbia,Hydroskimming,3.087632128
+446,445,Iran,Hydroskimming,1.006053468
+447,446,India,Deep (FCC&GO-HC),83.06299484
+448,447,Brazil,Medium (FCC),2.20580783
+449,448,Ghana,Medium (FCC),2.203965094
+450,449,Ecuador,Hydroskimming,0
+451,450,United States,Deep (FCC),42.25129648
+452,451,Brazil,Hydroskimming,0.435993164
+453,452,Pakistan,Hydroskimming,0.180979728
+454,453,United States,Hydroskimming,0
+455,454,North Korea,Medium (FCC),26.08972331
+456,455,Bolivia,Hydroskimming,0
+457,456,Iraq,Hydroskimming,18.07550623
+458,457,Djibouti,Hydroskimming,0.748778451
+459,458,Brazil,Hydroskimming,0.577976733
+460,459,Italy,Hydroskimming,1.287379591
+461,460,Sri Lanka,Hydroskimming,0.91302554
+462,461,Cuba,Medium (FCC),0
+463,462,Jamaica,Medium (GO-HC),0.387935892
+464,463,Pakistan,Hydroskimming,1.053825165
+465,464,Egypt,Hydroskimming,0.324461676
+466,465,United States,Hydroskimming,1.972813448
+467,466,Tunisia,Hydroskimming,0.148647914
+468,467,Dominican Republic,Hydroskimming,0
+469,468,United States,Medium (FCC),3.967944431
+470,469,Papua New Guinea,Hydroskimming,0.99360657
+471,470,Russia,Hydroskimming,8.4865021
+472,471,United States,Medium (FCC&GO-HC),4.209400479
+473,472,Argentina,Medium (FCC),0.911176597
+474,473,Sweden,Hydroskimming,0.880457662
+475,474,Bangladesh,Hydroskimming,0.410116707
+476,475,Iraq,Hydroskimming,13.55662957
+477,476,Russia,Hydroskimming,7.931310449
+478,477,Iraq,Hydroskimming,0.813347972
+479,478,Malaysia,Hydroskimming,14.20427723
+480,479,Cuba,Hydroskimming,0
+481,480,Iraq,Hydroskimming,1.258102611
+482,481,Canada,Hydroskimming,0
+483,482,Spain,Hydroskimming,1.577493243
+484,483,Iraq,Hydroskimming,0.813347972
+485,484,Iraq,Hydroskimming,13.55662957
+486,485,United States,Deep (FCC&GO-HC),27.84872566
+487,486,North Korea,Hydroskimming,0.696782646
+488,487,Turkey,Hydroskimming,1.239182013
+489,488,United States,Hydroskimming,1.389832551
+490,489,United States,Hydroskimming,0.446273502
+491,490,Russia,Hydroskimming,7.138179368
+492,491,United States,Hydroskimming,0
+493,492,Russia,Hydroskimming,6.902883833
+494,493,Russia,Hydroskimming,6.90024014
+495,494,Argentina,Hydroskimming,0
+496,495,United States,Medium (FCC&GO-HC),3.513808594
+497,496,United States,Medium (GO-HC),4.321368199
+498,497,Argentina,Hydroskimming,0
+499,498,Costa Rica,Hydroskimming,0
+500,499,Myanmar,Hydroskimming,0.803940904
+501,500,Belgium,Hydroskimming,1.711756048
+502,501,Gabon,Hydroskimming,0.22248801
+503,502,Bolivia,Hydroskimming,0
+504,503,Senegal,Hydroskimming,0.10492794
+505,504,United States,Medium (GO-HC),4.236947491
+506,505,Zambia,Hydroskimming,0.204874376
+507,506,Canada,Hydroskimming,0
+508,507,United States,Hydroskimming,0.72959114
+509,508,Algeria,Hydroskimming,0.20394734
+510,509,Iran,Hydroskimming,0.214243104
+511,510,United States,Hydroskimming,0
+512,511,Iraq,Hydroskimming,9.037753101
+513,512,Ukraine,Hydroskimming,0
+514,513,Equatorial Guinea,Hydroskimming,0.374389225
+515,514,Niger,Medium (FCC),0.979540044
+516,515,Chad,Hydroskimming,0.374389225
+517,516,Russia,Hydroskimming,7.931310449
+518,517,Iraq,Hydroskimming,0.83873506
+519,518,India,Deep (FCC&GO-HC),3.817756775
+520,519,Nicaragua,Hydroskimming,0
+521,520,Albania,Hydroskimming,1.325056846
+522,521,Congo Republic,Hydroskimming,0.185406677
+523,522,Ecuador,Hydroskimming,0
+524,523,Myanmar,Hydroskimming,0.409389648
+525,524,Libya,Hydroskimming,0.185406677
+526,525,Russia,Hydroskimming,5.28754037
+527,526,United States,Medium (FCC),2.010181812
+528,527,United Kingdom,Hydroskimming,0.946495942
+529,528,Russia,Hydroskimming,4.758786306
+530,529,Kazakhstan,Hydroskimming,0
+531,530,Brazil,Medium (FCC),0.518453848
+532,531,Kyrgyzstan,Hydroskimming,0
+533,532,United States,Hydroskimming,0.351099328
+534,533,Iraq,Hydroskimming,0
+535,534,Chile,Hydroskimming,0
+536,535,Dominican Republic,Hydroskimming,0
+537,536,Germany,Hydroskimming,0.467551363
+538,537,Martinique,Hydroskimming,0
+539,538,United States,Medium (GO-HC),2.534522455
+540,539,Peru,Hydroskimming,0
+541,540,Suriname,Hydroskimming,0
+542,541,Brazil,Hydroskimming,0.075915282
+543,542,United States,Hydroskimming,0.329155619
+544,543,Angola,Hydroskimming,322.3635914
+545,544,Iraq,Hydroskimming,0.092585304
+546,545,United States,Hydroskimming,0.451019978
+547,546,Algeria,Medium (FCC),0.636701042
+548,547,India,Hydroskimming,0.083862424
+549,548,United States,Hydroskimming,0
+550,549,United Kingdom,Hydroskimming,0.633626453
+551,550,Pakistan,Hydroskimming,0.231473572
+552,551,Iraq,Hydroskimming,0
+553,552,Peru,Medium (GO-HC),0.362858939
+554,553,Brunei,Hydroskimming,0.385891634
+555,554,Canada,Medium (FCC),1.54496152
+556,555,Sweden,Hydroskimming,0.475658009
+557,556,United States,Hydroskimming,0
+558,557,Turkmenistan,Hydroskimming,0
+559,558,Iraq,Hydroskimming,0.338766649
+560,559,United States,Hydroskimming,0
+561,560,Libya,Hydroskimming,0
+562,561,Sudan,Hydroskimming,0.092703335
+563,562,Indonesia,Hydroskimming,4.734759141
+564,563,Kyrgyzstan,Hydroskimming,0
+565,564,Albania,Hydroskimming,0.61752643
+566,565,United States,Hydroskimming,0
+567,566,Yemen,Hydroskimming,0.419367537
+568,567,Libya,Hydroskimming,0.092703335
+569,568,United States,Hydroskimming,0
+570,569,Romania,Hydroskimming,0.292219604
+571,570,Russia,Hydroskimming,2.643770073
+572,571,Iran,Hydroskimming,4.112177616
+573,572,Russia,Hydroskimming,2.337092765
+574,573,Egypt,Hydroskimming,0
+575,574,Germany,Hydroskimming,0.11961166
+576,575,Argentina,Hydroskimming,0
+577,576,United States,Hydroskimming,0.130776118
+578,577,Brazil,Hydroskimming,0.040488149
+579,578,Kyrgyzstan,Hydroskimming,0
+580,579,Iran,Hydroskimming,3.615101185
+581,580,United States,Hydroskimming,0
+582,581,United Arab Emirates,Hydroskimming,0.31871932
+583,582,Paraguay,Hydroskimming,0
+584,583,Poland,Hydroskimming,0.210398107
+585,584,Russia,Hydroskimming,1.858570346
+586,585,Vietnam,Hydroskimming,0.225103446
+587,586,Ghana,Hydroskimming,0.124671609
+588,587,Russia,Hydroskimming,1.74488827
+589,588,United States,Hydroskimming,0.142634097
+590,589,Iraq,Hydroskimming,0.304807025
+591,590,Nigeria,Hydroskimming,0.205914078
+592,591,Myanmar,Hydroskimming,0.122816896
+593,592,Iran,Hydroskimming,2.711325884
+594,593,Venezuela,Hydroskimming,0
+595,594,Argentina,Hydroskimming,0
+596,595,Russia,Hydroskimming,1.454073691
+597,596,Vietnam,Hydroskimming,2.556769944
+598,597,Russia,Hydroskimming,1.374760509
+599,598,Russia,Hydroskimming,1.327172584
+600,599,Guatemala,Hydroskimming,0
+601,600,United States,Hydroskimming,0.165816174
+602,601,United States,Hydroskimming,0.109718542
+603,602,Pakistan,Hydroskimming,0.150546449
+604,603,Iraq,Hydroskimming,0
+605,604,Russia,Hydroskimming,1.110383491
+606,605,Argentina,Hydroskimming,0
+607,606,Bangladesh,Hydroskimming,0.173333563
+608,607,Indonesia,Hydroskimming,0
+609,608,Bangladesh,Hydroskimming,0.112909832
+610,609,Afghanistan,Hydroskimming,0.134086599
+611,610,Georgia,Hydroskimming,0
+612,611,Peru,Hydroskimming,0
+613,612,United States,Hydroskimming,0.112754996
+614,613,Algeria,Hydroskimming,0
+615,614,Afghanistan,Hydroskimming,1.323326212
+616,615,Bolivia,Hydroskimming,0
+617,616,Pakistan,Hydroskimming,0.090327875
+618,617,Afghanistan,Hydroskimming,0.090327875
+619,618,Bolivia,Hydroskimming,0
+620,619,Kazakhstan,Hydroskimming,0
+621,620,Cuba,Hydroskimming,0
+622,621,Vietnam,Hydroskimming,1.231037441
+623,622,Bangladesh,Hydroskimming,0.10833349
+624,623,Colombia,Hydroskimming,0
+625,624,Bangladesh,Hydroskimming,0.075273235
+626,625,Kyrgyzstan,Hydroskimming,0
+627,626,Bangladesh,Hydroskimming,0.057664767
+628,627,Vietnam,Hydroskimming,1.136342143
+629,628,Colombia,Hydroskimming,0
+630,629,India,Hydroskimming,0.040180027
+631,630,Peru,Hydroskimming,0
+632,631,Russia,Hydroskimming,0.528754057
+633,632,Russia,Hydroskimming,0.528754057
+634,633,Tajikistan,Hydroskimming,0
+635,634,Bolivia,Hydroskimming,0
+636,635,Peru,Hydroskimming,0
+637,636,Russia,Hydroskimming,0.528754057
+638,637,Poland,Hydroskimming,0.052599529
+639,638,Colombia,Hydroskimming,0
+640,639,Tajikistan,Hydroskimming,0
+641,640,Tajikistan,Hydroskimming,0
+642,641,Russia,Hydroskimming,0.343690173
+643,642,Australia,Hydroskimming,0.030033731
+644,643,Kyrgyzstan,Hydroskimming,0.312013593
+645,644,Russia,Hydroskimming,0.317252396
+646,645,Russia,Hydroskimming,0.264377025
+647,646,Bangladesh,Hydroskimming,0.036635682
+648,647,Russia,Hydroskimming,0.264377025
+649,648,Russia,Hydroskimming,0.264377025
+650,649,Russia,Hydroskimming,0.264377025
+651,650,Russia,Hydroskimming,0.17184509
+652,651,Russia,Hydroskimming,0.17184509
+653,652,Moldova,Hydroskimming,0
+654,653,Kazakhstan,Hydroskimming,0
+655,654,Russia,Hydroskimming,0.116325796
+656,655,Kazakhstan,Hydroskimming,0
+657,656,Tajikistan,Hydroskimming,0
+658,657,Tajikistan,Hydroskimming,0.063722263
+659,658,Zimbabwe,Hydroskimming,2.968737392
+660,659,Pakistan,Deep (FCC&GO-HC),0.165300735
+661,660,Sri Lanka,Deep (FCC&GO-HC),0.063806122
+662,661,Mexico,Hydroskimming,0.019371896
+663,662,Nigeria,Hydroskimming,7.434545269
+664,663,Nigeria,Hydroskimming,1.724106833
+665,664,Canada,Hydroskimming,0.00861386
+666,665,Nigeria,Hydroskimming,7.434545269
+667,666,Nigeria,Hydroskimming,13.27961771
+668,667,Turkey,Deep (FCC&GO-HC),0.124817702
+669,668,South Africa,Deep (FCC&GO-HC),62.07009945
+670,669,Morocco,Deep (FCC&GO-HC),44.44354256
+671,670,Australia,Hydroskimming,0.024227211
+672,671,Egypt,Deep (FCC&GO-HC),27.35778207
+673,672,United States,Hydroskimming,0.005541613
+674,673,Syria,Hydroskimming,0.278890138
+675,674,Myanmar,Deep (FCC&GO-HC),0.425781696
+676,675,Russia,Hydroskimming,0.128593166
+677,676,Malaysia,Hydroskimming,0.081376565
+678,677,Malaysia,Hydroskimming,0.081376565
+679,678,Bangladesh,Deep (FCC&GO-HC),0.104911962
+680,679,Equatorial Guinea,Hydroskimming,2.968737392
+681,680,Nigeria,Hydroskimming,4.61127275
+682,681,Nigeria,Deep (FCC&GO-HC),29.67308719
+683,682,Myanmar,Deep (FCC&GO-HC),0.425781696
+684,683,Iraq,Deep (FCC&GO-HC),0.770138641
+685,684,Djibouti,Deep (FCC&GO-HC),34.74971752
+686,685,Canada,Hydroskimming,0.022607195
+687,686,Jordan,Deep (FCC&GO-HC),8.528926058
+688,687,Brazil,Hydroskimming,14.32457897
+689,688,Brazil,Hydroskimming,14.32457897
+690,689,Brazil,Hydroskimming,71.78334779
+691,690,Brazil,Hydroskimming,4.87852451
+692,691,Brazil,Hydroskimming,1.701108152
+693,692,Brazil,Hydroskimming,14.32457897
+694,693,Brazil,Hydroskimming,27.04680108
+695,694,Brazil,Hydroskimming,56.88008476
+696,695,Brazil,Hydroskimming,56.88008476
+697,696,Brazil,Hydroskimming,14.32457897
+698,697,Mexico,Deep (FCC&GO-HC),0.038989215
+699,698,Myanmar,Deep (FCC&GO-HC),0.425781696
+700,699,Indonesia,Deep (FCC&GO-HC),0.425781696
+701,700,Nigeria,Hydroskimming,2.968737392
+702,701,Nigeria,Hydroskimming,2.968737392
+703,702,Pakistan,Deep (FCC&GO-HC),0.3241345
+704,703,Mexico,Deep (FCC&GO-HC),0.017037769
+705,704,Canada,Hydroskimming,0.00861386
+706,705,Pakistan,Deep (FCC&GO-HC),0.100640699
+707,706,United States,Hydroskimming,0.039247686
+708,707,Pakistan,Hydroskimming,0.078103716
+709,708,Jordan,Deep (FCC&GO-HC),1.246187576
+710,709,Kazakhstan,Hydroskimming,0.095475854
+711,710,India,Deep (FCC&GO-HC),2.387430996
+712,711,United States,Hydroskimming,0.00861386
+713,712,Pakistan,Deep (FCC&GO-HC),0.165300735
+714,713,Nigeria,Hydroskimming,0.093597305
+715,714,Nigeria,Hydroskimming,7.434545269
+716,715,Georgia,Hydroskimming,0.095475854
+717,716,Egypt,Deep (FCC&GO-HC),8.541632216
+718,717,Bangladesh,Deep (FCC&GO-HC),0.260727042
+719,718,Sri Lanka,Deep (FCC&GO-HC),0.100640699
+720,719,Ethiopia,Hydroskimming,7.434545269
+721,720,Malaysia,Hydroskimming,0.037757486
+722,721,Kazakhstan,Hydroskimming,0.025922276
+723,722,Egypt,Deep (FCC&GO-HC),62.07009945
+724,723,South Africa,Deep (FCC&GO-HC),44.44354256
+725,724,Egypt,Deep (FCC&GO-HC),72.72025051
+726,725,Zambia,Deep (FCC&GO-HC),44.44354256
+727,726,Oman,Deep (FCC&GO-HC),1.207699405
+728,727,Kazakhstan,Hydroskimming,0.102575503
+729,728,Colombia,Deep (FCC&GO-HC),0.158678652
+730,729,Ecuador,Deep (FCC&GO-HC),0.425189443
+731,730,India,Deep (FCC),3.545001395
+732,731,Iran,Deep (FCC&GO-HC),1.28143227
+733,732,United States,Hydroskimming,0.022607195
+734,733,Sudan,Deep (FCC&GO-HC),72.72025051
+735,734,Nigeria,Hydroskimming,2.968737392
+736,735,Myanmar,Deep (FCC&GO-HC),0.425781696
+737,736,Russia,Deep (FCC&GO-HC),0.36648453
+738,737,Somalia,Hydroskimming,9.508495395
+739,738,United Arab Emirates,Deep (FCC&GO-HC),0.873769915
+740,739,Equatorial Guinea,Hydroskimming,6.348423116
+741,740,Iran,Hydroskimming,0.002066101
+742,741,Nigeria,Hydroskimming,6.348423116
+743,742,Nigeria,Hydroskimming,2.968737392
+744,743,Nigeria,Hydroskimming,2.968737392
+745,744,Iran,Hydroskimming,1.807550575
+746,745,Indonesia,Deep (FCC&GO-HC),0.352387868
+747,746,Nigeria,Hydroskimming,7.434545269
+748,747,Congo Republic,Deep (FCC&GO-HC),13.8761393
+749,748,Brazil,Hydroskimming,4.87852451
+750,749,Iran,Hydroskimming,0.11489565
+751,750,Nigeria,Hydroskimming,2.968737392
+752,751,Nigeria,Hydroskimming,6.348423116
+753,752,Nigeria,Hydroskimming,1.724106833
+754,753,Nigeria,Hydroskimming,13.27961771
+755,754,Nigeria,Hydroskimming,2.968737392
+756,755,Nigeria,Hydroskimming,4.61127275
+757,756,Liberia,Hydroskimming,1.724106833
+758,757,Iran,Hydroskimming,0.190166752
+759,758,Pakistan,Hydroskimming,0.041467006
+760,759,United States,Deep (FCC&GO-HC),0.1965299
+761,760,Ghana,Medium (FCC&GO-HC),12.96552506
+762,761,Iraq,Medium (FCC&GO-HC),0.463591808
+763,762,Serbia,Deep (FCC&GO-HC),0.160826105
+764,763,Sierra Leone,Medium (GO-HC),3.573074927
+765,764,Kyrgyzstan,Hydroskimming,0.004714599
+766,765,Oman,Hydroskimming,0.262842962
+767,766,Nigeria,Hydroskimming,2.968737392
+768,767,Guinea,Hydroskimming,6.348423116
+769,768,Kazakhstan,Hydroskimming,0.004714599
+770,769,Iran,Medium (FCC&GO-HC),0.463591808
+771,770,Nigeria,Hydroskimming,7.434545269
+772,771,Nigeria,Deep (FCC&GO-HC),34.74971752
+773,772,Pakistan,Hydroskimming,0.041467006
+774,773,Pakistan,Deep (FCC&GO-HC),0.09120244
+775,774,Pakistan,Deep (FCC&GO-HC),0.100640699
+776,775,Philippines,Deep (FCC&GO-HC),0.425781696
+777,776,Pakistan,Deep (FCC&GO-HC),0.104911962
+778,777,India,Deep (FCC&GO-HC),1.94658846
+779,778,Guinea,Hydroskimming,7.434545269
+780,779,Indonesia,Deep (FCC&GO-HC),0.269945253
+781,780,Nigeria,Deep (FCC&GO-HC),348.096206
+782,781,Iraq,Hydroskimming,0.167612505
+783,782,South Sudan,Hydroskimming,2.968737392
+784,783,Bahamas,Hydroskimming,0.059879867
+785,784,Turkey,Hydroskimming,0.12664178
+786,785,Nigeria,Hydroskimming,1.724106833
+787,786,Nigeria,Hydroskimming,1.724106833
+788,787,Ethiopia,Deep (FCC&GO-HC),72.72025051
+789,788,Egypt,Deep (FCC&GO-HC),72.72025051
+790,789,Ghana,Deep (FCC&GO-HC),72.72025051
+791,790,Iraq,Deep (FCC&GO-HC),1.246187576
+792,791,Angola,Medium (FCC),6.999623178
+793,792,Guyana,Hydroskimming,0.031373313
+794,793,Pakistan,Deep (FCC&GO-HC),0.100640699
+795,794,Nigeria,Hydroskimming,6.348423116
+796,795,Iraq,Hydroskimming,0.167612505
+797,796,Iraq,Hydroskimming,0.167612505
+798,797,Nigeria,Hydroskimming,2.968737392
+799,798,Iraq,Hydroskimming,0.271219504
+800,799,India,Deep (FCC&GO-HC),3.946872109
+801,800,Brazil,Deep (FCC&GO-HC),59.68084427
+802,801,Nigeria,Deep (FCC&GO-HC),44.44354256
+803,802,Iraq,Deep (FCC&GO-HC),1.246187576
+804,803,India,Deep (FCC&GO-HC),5.600472756
+805,804,Angola,Hydroskimming,7.434545269
+806,805,Indonesia,Hydroskimming,0.098325326
+807,806,Nigeria,Hydroskimming,2.968737392
+808,807,United States,Hydroskimming,0.039247686
+809,808,India,Deep (FCC&GO-HC),1.513629331
+810,809,Canada,Hydroskimming,0.042158395
+811,810,Azerbaijan,Deep (FCC&GO-HC),0.467654932
+812,811,Iran,Deep (FCC&GO-HC),1.246187576
+813,812,Oman,Hydroskimming,0.190166752
+814,813,Indonesia,Deep (FCC),0.384509864
+815,814,Laos,Hydroskimming,9.469518061
+816,815,Georgia,Deep (FCC&GO-HC),0.77718522
+817,816,Nigeria,Hydroskimming,2.968737392
+818,817,Indonesia,Deep (GO-HC),0.47151614
+819,818,Egypt,Deep (FCC&GO-HC),44.44354256
+820,819,Sri Lanka,Deep (FCC&GO-HC),0.100640699
+821,820,Oman,Deep (FCC&GO-HC),0.774008528
+822,821,Bangladesh,Deep (FCC&GO-HC),0.100640699
+823,822,Sri Lanka,Deep (FCC&GO-HC),0.104911962
+824,823,South Sudan,Hydroskimming,6.348423116
+825,824,Algeria,Deep (GO-HC),33.55952734
+826,825,Tajikistan,Hydroskimming,0.004714599
+827,826,Iran,Hydroskimming,0.167612505
+828,827,Nigeria,Hydroskimming,1.724106833
+829,828,United Arab Emirates,Hydroskimming,9.037753101
+830,829,Russia,Deep (GO-HC),0.44883238
+831,830,South Sudan,Hydroskimming,1.724106833
+832,831,Mongolia,Hydroskimming,0.021061285
+833,832,Uganda,Deep (FCC&GO-HC),62.07009945
+834,833,Brazil,Deep (FCC&GO-HC),190.2222796
+835,834,Iraq,Deep (FCC&GO-HC),1.207699405
+836,835,Saudi Arabia,Hydroskimming,0.002066101
+837,836,Algeria,Deep (FCC&GO-HC),170.5629921
+838,837,Angola,Deep (FCC&GO-HC),44.44354256
+839,838,Canada,Hydroskimming,0.00861386
+840,839,Cameroon,Deep (FCC&GO-HC),62.07009945
+841,840,Canada,Hydroskimming,0.004278917
+842,841,Nigeria,Deep (FCC&GO-HC),21.55349382
+843,842,Timor-Leste,Hydroskimming,0.074852044
+844,843,Pakistan,Hydroskimming,0.024227211
+845,844,Oman,Hydroskimming,0.11489565
+846,845,Iran,Hydroskimming,0.002066101
+847,846,Kuwait,Medium (FCC&GO-HC),0.003644106
+848,847,Iran,Deep (FCC&GO-HC),1.246187576
+849,848,Angola,Deep (FCC&GO-HC),29.67308719
+850,849,India,Deep (FCC&GO-HC),1.476201577
+851,850,Algeria,Deep (FCC&GO-HC),170.5629921
+852,851,Czech Republic,Hydroskimming,4.685154923
+853,852,Germany,Hydroskimming,10.20625037
+854,853,Iraq,Deep (FCC&GO-HC),1.207699405
+855,854,Iraq,Medium (FCC&GO-HC),0.20264831
+856,855,Iraq,Deep (FCC),1.160661415
+857,856,Pakistan,Deep (FCC&GO-HC),0.0665141
+858,857,Iran,Hydroskimming,0.278890138
+859,858,China,Deep (FCC),182.1011912
+860,859,China,Deep (FCC&GO-HC),282.9365328
+861,860,China,Deep (FCC&GO-HC),294.6104085
+862,861,China,Deep (FCC&GO-HC),215.6790148
+863,862,China,Deep (FCC),241.7214787
+864,863,China,Deep (FCC&GO-HC),401.7414663
+865,864,China,Hydroskimming,43.97979752
+866,865,China,Hydroskimming,16.89548003
+867,866,China,Deep (FCC),186.7430056
+868,867,China,Deep (FCC),188.2654119
+869,868,China,Deep (FCC&GO-HC),148.0162699
+870,869,China,Deep (FCC),268.1899611
+871,870,China,Deep (FCC),159.2582021
+872,871,China,Deep (FCC),108.2744244
+873,872,China,Deep (FCC&GO-HC),176.2305898
+874,873,China,Deep (FCC),109.53583
+875,874,China,Deep (FCC),138.7521843
+876,875,China,Deep (FCC&GO-HC),201.5403022
+877,876,China,Deep (FCC&GO-HC),160.6965865
+878,877,China,Deep (FCC&GO-HC),127.410591
+879,878,China,Deep (FCC&GO-HC),154.0008954
+880,879,China,Deep (FCC),78.30381983
+881,880,China,Deep (FCC&GO-HC),121.8398249
+882,881,China,Deep (FCC&GO-HC),92.58680673
+883,882,China,Deep (FCC&GO-HC),213.7554573
+884,883,China,Deep (FCC),193.035733
+885,884,China,Deep (FCC),75.79206329
+886,885,China,Deep (FCC),193.035733
+887,886,China,Deep (FCC&GO-HC),127.1790595
+888,887,China,Deep (FCC),109.3560929
+889,888,China,Deep (FCC&GO-HC),189.4719093
+890,889,China,Deep (FCC&GO-HC),132.8425114
+891,890,China,Deep (FCC),176.250017
+892,891,China,Deep (FCC&GO-HC),116.5460995
+893,892,China,Deep (FCC),91.25338981
+894,893,China,Deep (FCC),161.8967396
+895,894,China,Deep (FCC&GO-HC),168.9766461
+896,895,China,Medium (FCC),29.689705
+897,896,China,Deep (FCC&GO-HC),100.4353665
+898,897,China,Deep (FCC),54.0130652
+899,898,China,Deep (FCC&GO-HC),93.73967548
+900,899,China,Deep (FCC&GO-HC),93.73967548
+901,900,China,Deep (FCC&GO-HC),100.1678055
+902,901,China,Deep (FCC),74.84557668
+903,902,China,Deep (FCC&GO-HC),72.37533546
+904,903,China,Deep (FCC),69.08822455
+905,904,China,Hydroskimming,12.01078939
+906,905,China,Deep (FCC),51.67812945
+907,906,China,Deep (FCC),69.08822455
+908,907,China,Deep (FCC&GO-HC),73.98738669
+909,908,China,Hydroskimming,9.95250648
+910,909,China,Hydroskimming,11.55253175
+911,910,China,Deep (FCC),80.4605647
+912,911,China,Deep (FCC),56.78420115
+913,912,China,Hydroskimming,9.893790107
+914,913,China,Deep (FCC&GO-HC),61.22468527
+915,914,China,Medium (FCC&GO-HC),21.31694938
+916,915,China,Medium (FCC),21.57665874
+917,916,China,Hydroskimming,10.50230158
+918,917,China,Deep (FCC&GO-HC),66.95691109
+919,918,China,Deep (FCC),50.61982022
+920,919,China,Deep (FCC),74.84557668
+921,920,China,Deep (FCC&GO-HC),105.6104038
+922,921,China,Deep (FCC),53.6784646
+923,922,China,Medium (FCC&GO-HC),22.06309206
+924,923,China,Deep (FCC),57.57352051
+925,924,China,Deep (FCC),95.3733859
+926,925,China,Deep (FCC),95.3733859
+927,926,China,Deep (FCC),50.61982022
+928,927,China,Medium (FCC),16.08935474
+929,928,China,Hydroskimming,7.134944797
+930,929,China,Deep (FCC&GO-HC),47.07070842
+931,930,China,Deep (FCC&GO-HC),47.07070842
+932,931,China,Deep (FCC),40.47418485
+933,932,China,Medium (FCC&GO-HC),15.5103537
+934,933,China,Deep (FCC&GO-HC),47.07070842
+935,934,China,Deep (FCC&GO-HC),47.07070842
+936,935,China,Hydroskimming,5.985885177
+937,936,China,Deep (FCC&GO-HC),40.36377663
+938,937,China,Deep (FCC),32.44811491
+939,938,China,Hydroskimming,1.677263791
+940,939,China,Hydroskimming,5.731739001
+941,940,China,Deep (FCC),34.68804618
+942,941,China,Deep (FCC&GO-HC),40.30806041
+943,942,China,Medium (FCC&GO-HC),12.27985034
+944,943,China,Hydroskimming,6.02541268
+945,944,China,Medium (FCC),13.39611276
+946,945,China,Medium (FCC),11.23941536
+947,946,China,Deep (FCC&GO-HC),36.29064585
+948,947,China,Hydroskimming,0
+949,948,China,Hydroskimming,4.274415886
+950,949,China,Deep (FCC&GO-HC),21.774884
+951,950,China,Deep (FCC&GO-HC),30.80017901
+952,951,China,Medium (FCC),9.183902584
+953,952,China,Medium (FCC),8.112037496
+954,953,China,Medium (FCC&GO-HC),9.859163278
+955,954,China,Medium (FCC),8.652240175
+956,955,China,Medium (FCC&GO-HC),9.157129398
+957,956,China,Medium (FCC),7.339462468
+958,957,China,Medium (FCC),6.425063121
+959,958,China,Hydroskimming,3.424773506
+960,959,China,Medium (FCC&GO-HC),7.643527676
+961,960,China,Hydroskimming,2.565500993
+962,961,China,Hydroskimming,1.271384871
+963,962,China,Hydroskimming,2.713500402
+964,963,China,Hydroskimming,2.562946561
+965,964,China,Medium (FCC),5.585375729
+966,965,China,Hydroskimming,3.002697353
+967,966,China,Hydroskimming,0
+968,967,China,Hydroskimming,2.704485468
+969,968,China,Deep (FCC),17.27205617
+970,969,China,Hydroskimming,3.002697353
+971,970,China,Deep (FCC),28.6120158
+972,971,China,Medium (FCC),5.566819681
+973,972,China,Deep (FCC),16.17815922
+974,973,China,Hydroskimming,2.533201358
+975,974,China,Hydroskimming,2.524186425
+976,975,China,Deep (FCC),14.96911533
+977,976,China,Deep (FCC),14.96911533
+978,977,China,Medium (FCC),4.627469293
+979,978,China,Hydroskimming,2.213840888
+980,979,China,Medium (FCC),4.47201181
+981,980,China,Hydroskimming,2.283182347
+982,981,China,Medium (FCC&GO-HC),5.095685149
+983,982,China,Hydroskimming,1.710617836
+984,983,China,Hydroskimming,1.710617836
+985,984,China,Hydroskimming,1.910262554
+986,985,China,Medium (FCC),4.16503516
+987,986,China,Hydroskimming,0.310827436
+988,987,China,Medium (GO-HC),4.660639222
+989,988,China,Medium (FCC),4.315331741
+990,989,China,Hydroskimming,0
+991,990,China,Medium (GO-HC),4.851100188
+992,991,China,Hydroskimming,1.36832395
+993,992,China,Hydroskimming,1.446899723
+994,993,China,Hydroskimming,1.442392239
+995,994,China,Hydroskimming,1.442392239
+996,995,China,Medium (FCC),2.821896085
+997,996,China,Hydroskimming,1.197177049
+998,997,China,Hydroskimming,1.262093216
+999,998,China,Hydroskimming,0.067096935
+1000,999,China,Hydroskimming,1.064346561
+1001,1000,China,Hydroskimming,1.026030106
+1002,1001,China,Hydroskimming,1.265527346
+1003,1002,China,Hydroskimming,1.086301663
+1004,1003,China,Medium (FCC),2.144654038
+1005,1004,China,Hydroskimming,0
+1006,1005,China,Hydroskimming,1.081794172
+1007,1006,China,Medium (FCC),2.408446119
+1008,1007,China,Hydroskimming,1.081794172
+1009,1008,China,Hydroskimming,1.02177271
+1010,1009,China,Hydroskimming,0.905101139
+1011,1010,China,Medium (FCC),1.931437489
+1012,1011,China,Hydroskimming,0
+1013,1012,China,Medium (FCC),1.931437489
+1014,1013,China,Medium (FCC),1.779795872
+1015,1014,China,Medium (FCC),1.855606557
+1016,1015,China,Hydroskimming,0
+1017,1016,China,Hydroskimming,0.03614494
+1018,1017,China,Hydroskimming,0.51344078
+1019,1018,China,Medium (FCC),1.16465679
+1020,1019,China,Medium (FCC),1.118930737
+1021,1020,China,Hydroskimming,0.543601565
+1022,1021,China,Medium (FCC),1.253675561
+1023,1022,China,Hydroskimming,0.600539473
+1024,1023,China,Medium (FCC),1.249510563
+1025,1024,China,Hydroskimming,0
+1026,1025,China,Hydroskimming,0.540897096
+1027,1026,China,Medium (FCC),0.969581577
+1028,1027,China,Hydroskimming,0
+1029,1028,China,Medium (FCC),0.833007017
+1030,1029,China,Medium (FCC),0.772574985
+1031,1030,China,Hydroskimming,0.104372362
+1032,1031,China,Hydroskimming,0.36059806
+1033,1032,China,Medium (FCC),0.742242616
+1034,1033,China,Hydroskimming,0
+1035,1034,China,Hydroskimming,0.06216549
+1036,1035,China,Hydroskimming,0.380530384
+1037,1036,China,Hydroskimming,0.380530384
+1038,1037,China,Hydroskimming,0.015424583
+1039,1038,China,Hydroskimming,0.030971653
+1040,1039,China,Hydroskimming,0.228318239
+1041,1040,China,Hydroskimming,0.180299023
+1042,1041,China,Hydroskimming,0
+1043,1042,China,Hydroskimming,0.190265185
+1044,1043,China,Deep (FCC&GO-HC),0.265679543
+1045,1044,China,Hydroskimming,0.011360822
+1046,1045,China,Hydroskimming,0.076837519
+1047,1046,China,Deep (FCC&GO-HC),0.411413423
+1048,1047,China,Deep (FCC),0.180165235
+1049,1048,China,Deep (FCC&GO-HC),0.049196175
+1050,1049,China,Deep (FCC&GO-HC),0.126485051
+1051,1050,China,Medium (FCC),18.89642891
+1052,1051,China,Medium (FCC),20.3145982
+1053,1052,China,Medium (FCC),21.02091362
+1054,1053,China,Medium (FCC),20.3145982
+1055,1054,China,Medium (FCC),21.02091362
+1056,1055,China,Hydroskimming,9.888001634
+1057,1056,China,Medium (FCC),19.60707101
+1058,1057,China,Medium (FCC),19.60707101
+1059,1058,China,Hydroskimming,9.423545896
+1060,1059,China,Deep (FCC&GO-HC),0.411413423
+1061,1060,China,Deep (FCC),0.026819299
+1062,1061,China,Hydroskimming,0.076837519
+1063,1062,China,Deep (FCC&GO-HC),133.9138221

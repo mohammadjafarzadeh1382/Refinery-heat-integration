@@ -1,0 +1,11 @@
+﻿source_row_1based,column_1,Figure 2(a),Figure 2(b),Figure 2(c)
+2,Mitgatuib cost (US$2020 per tCO2),2030,2050,2070
+3,Bio-crude,1239.9598,208.93917,22.19641
+4,post-combustion CCS,75.03151,68.69797,66.92371
+5,oxy-combustion CCS,86.24742,45.95884,24.49019
+6,post-combustion CCS,93.914,58.113,36.77
+7,oxy-combustion CCS,53.1565,23.88042,10.72822
+8,post-combustion CCS,35.5389,18.71041,9.36295
+9,eSMR with post-combustion CCS,33.2,39.9,40.8
+10,biomass gasification,28.4,34.2,23.6
+11,solar photovoltaic electrolysis,38.9,22.3,8.7

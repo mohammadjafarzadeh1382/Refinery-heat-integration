@@ -1,0 +1,328 @@
+{
+  "archive": "refinery cost.zip",
+  "bytes": 33619878,
+  "sha256": "e40084c7e905a5417cfad38186d9fc66ac15e2f7660738f5e13612a4cc6252b1",
+  "file_count": 54,
+  "uncompressed_total_bytes": 236471790,
+  "extension_counts": {
+    "[no extension]": 2,
+    ".csv": 23,
+    ".r": 13,
+    ".xlsx": 14,
+    ".m": 1,
+    ".pdf": 1
+  },
+  "largest_files": [
+    {
+      "path": "refinery cost/Accelerated deployment with bio-refinery scenario for Stated Policy Scenario.csv",
+      "bytes_compressed": 2154263,
+      "bytes_uncompressed": 19403866,
+      "extension": ".csv",
+      "crc32": "ceeb7640"
+    },
+    {
+      "path": "refinery cost/Accelerated deployment scenario for Stated Policy Scenario.csv",
+      "bytes_compressed": 2079620,
+      "bytes_uncompressed": 19281151,
+      "extension": ".csv",
+      "crc32": "1f4e1781"
+    },
+    {
+      "path": "refinery cost/CCS retrofitting scenario for Stated Policy Scenario.csv",
+      "bytes_compressed": 1944215,
+      "bytes_uncompressed": 18930612,
+      "extension": ".csv",
+      "crc32": "37339d7e"
+    },
+    {
+      "path": "refinery cost/Bio-refinery scenario for Stated Policy Scenario.csv",
+      "bytes_compressed": 1976057,
+      "bytes_uncompressed": 18930349,
+      "extension": ".csv",
+      "crc32": "9c9fdca1"
+    },
+    {
+      "path": "refinery cost/CCS and clean hydrogen scenario for Stated Policy Scenario.csv",
+      "bytes_compressed": 1947819,
+      "bytes_uncompressed": 18924285,
+      "extension": ".csv",
+      "crc32": "8b189809"
+    },
+    {
+      "path": "refinery cost/accelerated deployment with bio-refinery scenario.csv",
+      "bytes_compressed": 1715032,
+      "bytes_uncompressed": 18249130,
+      "extension": ".csv",
+      "crc32": "1ad0e948"
+    },
+    {
+      "path": "refinery cost/Accelerated deployment scenario.csv",
+      "bytes_compressed": 1653381,
+      "bytes_uncompressed": 18157478,
+      "extension": ".csv",
+      "crc32": "d4e19243"
+    },
+    {
+      "path": "refinery cost/CCS retrofitting scenario.csv",
+      "bytes_compressed": 1559046,
+      "bytes_uncompressed": 17919112,
+      "extension": ".csv",
+      "crc32": "f99c46e3"
+    },
+    {
+      "path": "refinery cost/bio-refinery scenario.csv",
+      "bytes_compressed": 1581971,
+      "bytes_uncompressed": 17918919,
+      "extension": ".csv",
+      "crc32": "9fa202dd"
+    },
+    {
+      "path": "refinery cost/CCS and clean hydrogen scenario.csv",
+      "bytes_compressed": 1560055,
+      "bytes_uncompressed": 17915064,
+      "extension": ".csv",
+      "crc32": "e51b8c3b"
+    },
+    {
+      "path": "refinery cost/Stated Policy Scenario.csv",
+      "bytes_compressed": 1173330,
+      "bytes_uncompressed": 14788659,
+      "extension": ".csv",
+      "crc32": "ad8a0cb3"
+    },
+    {
+      "path": "refinery cost/Announced Pledges Scenario.csv",
+      "bytes_compressed": 1083751,
+      "bytes_uncompressed": 14595966,
+      "extension": ".csv",
+      "crc32": "b7af7042"
+    },
+    {
+      "path": "refinery cost/.RData",
+      "bytes_compressed": 11547726,
+      "bytes_uncompressed": 11547726,
+      "extension": "",
+      "crc32": "293a241c"
+    },
+    {
+      "path": "refinery cost/runs of Stated Policy from 2020 to 2070.csv",
+      "bytes_compressed": 161282,
+      "bytes_uncompressed": 1644745,
+      "extension": ".csv",
+      "crc32": "bd846d73"
+    },
+    {
+      "path": "refinery cost/runs of Announced Pledges from 2020 to 2070.csv",
+      "bytes_compressed": 142573,
+      "bytes_uncompressed": 1488452,
+      "extension": ".csv",
+      "crc32": "ed9cf63f"
+    },
+    {
+      "path": "refinery cost/Capacity of Stated Policy from 2021 to 2070.csv",
+      "bytes_compressed": 57004,
+      "bytes_uncompressed": 1318955,
+      "extension": ".csv",
+      "crc32": "8ee749cf"
+    },
+    {
+      "path": "refinery cost/Capacity of Announced Pledges from 2021 to 2070.csv",
+      "bytes_compressed": 61463,
+      "bytes_uncompressed": 1226520,
+      "extension": ".csv",
+      "crc32": "0e9e8952"
+    },
+    {
+      "path": "refinery cost/Stated Policy.csv",
+      "bytes_compressed": 42360,
+      "bytes_uncompressed": 784188,
+      "extension": ".csv",
+      "crc32": "82293cc2"
+    },
+    {
+      "path": "refinery cost/Announced Pledges.csv",
+      "bytes_compressed": 42684,
+      "bytes_uncompressed": 747157,
+      "extension": ".csv",
+      "crc32": "505a0af8"
+    },
+    {
+      "path": "refinery cost/decarbonization pathway model for stated policy scenario.R",
+      "bytes_compressed": 28659,
+      "bytes_uncompressed": 274737,
+      "extension": ".r",
+      "crc32": "bb5c5b4a"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment with bio-refinery scenario.R",
+      "bytes_compressed": 33404,
+      "bytes_uncompressed": 252884,
+      "extension": ".r",
+      "crc32": "69f58b3c"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of bio-refinery scenario.R",
+      "bytes_compressed": 33294,
+      "bytes_uncompressed": 252545,
+      "extension": ".r",
+      "crc32": "d4060b4b"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment scenario.R",
+      "bytes_compressed": 32725,
+      "bytes_uncompressed": 244113,
+      "extension": ".r",
+      "crc32": "497f5f63"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of CCS and clean hydrogen scenario.R",
+      "bytes_compressed": 31878,
+      "bytes_uncompressed": 240123,
+      "extension": ".r",
+      "crc32": "76743434"
+    },
+    {
+      "path": "refinery cost/Figure 4.xlsx",
+      "bytes_compressed": 213538,
+      "bytes_uncompressed": 222849,
+      "extension": ".xlsx",
+      "crc32": "bac692aa"
+    },
+    {
+      "path": "refinery cost/Supplementary data/Figure 4.xlsx",
+      "bytes_compressed": 213538,
+      "bytes_uncompressed": 222849,
+      "extension": ".xlsx",
+      "crc32": "bac692aa"
+    },
+    {
+      "path": "refinery cost/README.pdf",
+      "bytes_compressed": 120506,
+      "bytes_uncompressed": 124818,
+      "extension": ".pdf",
+      "crc32": "4d9f46f4"
+    },
+    {
+      "path": "refinery cost/Figure 5.xlsx",
+      "bytes_compressed": 67469,
+      "bytes_uncompressed": 69206,
+      "extension": ".xlsx",
+      "crc32": "77c60b22"
+    },
+    {
+      "path": "refinery cost/Supplementary data/Figure 5.xlsx",
+      "bytes_compressed": 67469,
+      "bytes_uncompressed": 69206,
+      "extension": ".xlsx",
+      "crc32": "77c60b22"
+    },
+    {
+      "path": "refinery cost/Supplementary data/Uncertainty of emissions.csv",
+      "bytes_compressed": 9052,
+      "bytes_uncompressed": 61191,
+      "extension": ".csv",
+      "crc32": "961eda19"
+    }
+  ],
+  "executable_or_script_extensions": [
+    {
+      "path": "refinery cost/Accelerated deployment scenario.R",
+      "bytes_compressed": 4898,
+      "bytes_uncompressed": 38637,
+      "extension": ".r",
+      "crc32": "8c0ee6e5"
+    },
+    {
+      "path": "refinery cost/Accelerated deployment with bio-refinery scenario.R",
+      "bytes_compressed": 5021,
+      "bytes_uncompressed": 40459,
+      "extension": ".r",
+      "crc32": "5af2e61d"
+    },
+    {
+      "path": "refinery cost/Bio-refinery scenario.R",
+      "bytes_compressed": 4960,
+      "bytes_uncompressed": 40336,
+      "extension": ".r",
+      "crc32": "1de3de70"
+    },
+    {
+      "path": "refinery cost/CCS and clean hydrogen scenario.R",
+      "bytes_compressed": 4881,
+      "bytes_uncompressed": 38383,
+      "extension": ".r",
+      "crc32": "770491e0"
+    },
+    {
+      "path": "refinery cost/CCS retrofitting scenario.R",
+      "bytes_compressed": 4857,
+      "bytes_uncompressed": 38514,
+      "extension": ".r",
+      "crc32": "35d9c517"
+    },
+    {
+      "path": "refinery cost/Moore’s Law with the Stochastic Exponent Method.m",
+      "bytes_compressed": 693,
+      "bytes_uncompressed": 2044,
+      "extension": ".m",
+      "crc32": "513d230a"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment scenario.R",
+      "bytes_compressed": 32725,
+      "bytes_uncompressed": 244113,
+      "extension": ".r",
+      "crc32": "497f5f63"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of Accelerated deployment with bio-refinery scenario.R",
+      "bytes_compressed": 33404,
+      "bytes_uncompressed": 252884,
+      "extension": ".r",
+      "crc32": "69f58b3c"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of CCS and clean hydrogen scenario.R",
+      "bytes_compressed": 31878,
+      "bytes_uncompressed": 240123,
+      "extension": ".r",
+      "crc32": "76743434"
+    },
+    {
+      "path": "refinery cost/Uncertainty and sensitivity of bio-refinery scenario.R",
+      "bytes_compressed": 33294,
+      "bytes_uncompressed": 252545,
+      "extension": ".r",
+      "crc32": "d4060b4b"
+    },
+    {
+      "path": "refinery cost/data processing for oil refining costs.R",
+      "bytes_compressed": 2049,
+      "bytes_uncompressed": 33646,
+      "extension": ".r",
+      "crc32": "1db629ad"
+    },
+    {
+      "path": "refinery cost/decarbonization pathway model for stated policy scenario.R",
+      "bytes_compressed": 28659,
+      "bytes_uncompressed": 274737,
+      "extension": ".r",
+      "crc32": "bb5c5b4a"
+    },
+    {
+      "path": "refinery cost/mitigation cost and mitigation potential of oil refineries.R",
+      "bytes_compressed": 1987,
+      "bytes_uncompressed": 30368,
+      "extension": ".r",
+      "crc32": "eadc213c"
+    },
+    {
+      "path": "refinery cost/retirement and new refinery model.R",
+      "bytes_compressed": 1743,
+      "bytes_uncompressed": 10009,
+      "extension": ".r",
+      "crc32": "5372c8b2"
+    }
+  ],
+  "readme_or_dependency_files": []
+}
