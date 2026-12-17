@@ -92,10 +92,13 @@ Updated 15 December 2026. All reported/derived distinctions are retained in each
 - Repository: `datasets/refinery-fouling-2025/`.
 - Reports 61,170 observations at five-minute intervals across six variables; raw data available on request only. Summary statistics and exchanger geometry transcribed.
 
-### EPA 2011 Petroleum Refinery Information Collection Request (ICR) – non-CBI public files
+### EPA 2011 Petroleum Refinery Information Collection Request (ICR) — public non-CBI archive
 - Official EPA page: https://www.epa.gov/stationary-sources-air-pollution/comprehensive-data-collected-petroleum-refining-sector
 - Repository: `datasets/EPA-2011-Refinery-ICR/`.
-- Component 1 includes a 56.75 MB non-CBI Access database; Component 2 has a non-CBI emissions ZIP; Component 3 has a non-CBI distillation-feed analysis spreadsheet plus an anonymized aggregate that incorporates CBI data; Component 4 includes FCC, coker, reformer, hydrogen, sulfur-recovery, cooling-water, fuel-gas and wastewater source-test files. Raw facility submissions are in docket EPA-HQ-OAR-2010-0682 documents 0064–0069. Some facility information is CBI and is not available publicly. These are multi-refinery process/emissions data, not a confirmed HEN stream/time-series archive. The request draft is in `requests/04_EPA_REFINERY_ICR_CROSSWALK_REQUEST.md`.
+- 15 original binaries are archived and manifest-verified: one Component 1 non-CBI ACCDB, three Component 2 ZIPs and eleven docket PDFs (0074, 0076, 0078–0086). The three ZIPs contain 248 file members / 695.9 MB uncompressed; member CRC, safe paths and SHA-256 checks pass.
+- Component 1 schema: 209 tables / 1,010 fields (read-only metadata only; no row values exported). Component 2 all-pollutants ACCDB: one table / 350,743 rows / 66 fields / 13 indexes, schema-only; it includes emissions, facility/process/release-point and stack-source descriptors, not HEN stream records. No actual records were exported.
+- Component 3 contains selected PDF-derived non-CBI transcriptions (nine facility-average examples and three aggregate tables); the companion workbook remains unmirrored. Component 4 memo PDFs are archived; companion summary spreadsheets are not. Facility submissions 0064–0069 require per-item public/non-CBI screening before any addition; CBI data are not included.
+- Use for public facility/unit/emissions context and selected feed chemistry only. It is not a complete hot/cold stream table, exchanger-level HEN dataset or raw refinery Historian. See the dataset README and QA-REPORT.md.
 
 ## 3. Oil-field treatment/stabilization and other industrial process cases (not refinery HEN datasets)
 
