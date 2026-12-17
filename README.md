@@ -188,3 +188,6 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 - [Independent audit of external AI download leads](literature/EXTERNAL-AI-DATASET-LEADS-AND-DOWNLOAD-LINKS-AUDIT-2026-12-17.md) documents all eight priority refinery sources, the alternative datasets, verification limits and next actions.
 - [Machine-readable candidate register](literature/EXTERNAL-AI-DATASET-LEADS-AND-DOWNLOAD-LINKS-REGISTER-2026-12-17.csv) separates public pages, direct files, access blockers, data class, licence and verification status.
 - No new raw refinery Historian binary was acquired in this pass. RareTech is only a potential PHE auxiliary benchmark; the claimed 11-HX Figshare record remains unverified; GitHub optimization outputs are simulated/calculated; Petrobras 3W is upstream oil-well data already documented under `datasets/open-industrial-historian/`.
+
+## Fouling model design audit — 17 December 2026
+- [REF-X model input sufficiency audit](research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md): separates a possible nominal/scenario model from unavailable 1,240-day reproduction and independent validation.
