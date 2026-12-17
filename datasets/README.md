@@ -27,6 +27,7 @@ This index separates plant-level evidence from academic benchmarks, derived opti
 ## Other industrial process and sector-level energy datasets (not plant-level refinery HEN)
 
 | `open-data-2022-plus` | 26 raw files across 6 Zenodo records; 26/26 file sizes, SHA-256 and Zenodo source checksums verified; includes experimental fouling, heat-pump/gas-cooler tests and refinery/industry context | Heterogeneous sources must stay separate; one record is CC BY-NC 4.0; individual scientific audits pending; IndustryForge README/data-dictionary version mismatch flagged |
+| `FOULING-EXPERIMENTAL-18755474` | 50,900 pressure-drop records and 86,454 temperature-channel records from Mokrá cement plant test device; normalized time-series and sensitivity exports; 18 fixed-version QA assertions pass | Industrial cement test rig, not refinery; 70 negative pressure readings, 2 extreme temperatures, 71 missing numeric cells, 11 missing timestamps; physical model validation pending |
 
 | Folder | Archived status | Limitation |
 |---|---|---|
@@ -213,3 +214,5 @@ The number of CSV rows, benchmark instances, streams, exchanger matches and plan
 - [OPSU 2026 scientific suitability review](Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md).
 
 - [Open thermal/process collection acquisition QA](open-data-2022-plus/COLLECTION-QA-REPORT.md).
+
+- [Zenodo 18755474 fouling data quality report](open-data-2022-plus/validation/18755474/DATA-QUALITY-REPORT.md).
