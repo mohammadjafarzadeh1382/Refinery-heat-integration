@@ -357,13 +357,19 @@ def main():
     total_sheets=sum(len(w.get("sheets",[])) for w in profiles)
     total_data_rows=sum(sh.get("nonempty_data_rows",0) for w in profiles for sh in w.get("sheets",[]))
     sensitivity_formula_count=sum(1 for x in sensitivity if x["is_formula"])
+    model_config=next(x for x in profiles if x.get("format")=="json_text")
+    model_radius_count=len(model_config.get("r_list",[]))
+    model_case_count=len(model_config.get("cases",[]))
     expected = {
         "pressure_records":50900,"temperature_records_including_missing":86454,
         "temperature_numeric_values":86383,"missing_temperature_values":71,
         "missing_timestamps":11,"negative_pressure_values":70,
         "extreme_temperature_candidates":2,"unmapped_temperature_cells":2,
         "sensitivity_cells":554,"sensitivity_formula_cells":27,
-        "workbook_sheets":36,"nonempty_sheet_rows":63095
+        "workbook_sheets":36,"nonempty_sheet_rows":63095,
+        "missing_pressure_values":0,"duplicate_timestamps":0,
+        "nonmonotonic_timestamp_steps":0,"profiled_files":8,
+        "model_radius_count":13,"model_case_count":2
     }
     observed = {
         "pressure_records":len(pressure_rows),"temperature_records_including_missing":len(temperature_rows),
@@ -371,7 +377,10 @@ def main():
         "missing_timestamps":timestamp_missing,"negative_pressure_values":negative_pressure,
         "extreme_temperature_candidates":extreme_temp,"unmapped_temperature_cells":len(temperature_unmapped),
         "sensitivity_cells":len(sensitivity),"sensitivity_formula_cells":sensitivity_formula_count,
-        "workbook_sheets":total_sheets,"nonempty_sheet_rows":total_data_rows
+        "workbook_sheets":total_sheets,"nonempty_sheet_rows":total_data_rows,
+        "missing_pressure_values":pressure_missing,"duplicate_timestamps":duplicates,
+        "nonmonotonic_timestamp_steps":nonmonotonic,"profiled_files":len(profiles),
+        "model_radius_count":model_radius_count,"model_case_count":model_case_count
     }
     failed = {k:{"expected":v,"observed":observed.get(k)} for k,v in expected.items() if observed.get(k)!=v}
     if failed:
