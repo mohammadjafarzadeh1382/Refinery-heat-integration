@@ -152,3 +152,15 @@
 - CI run 49937681171 SUCCESS؛ source CSVs, workbook inspection, validation summary و QA report از قبل در canonical folder commit شده‌اند.
 - alias README اصلاح و master dataset register به‌روزرسانی شد؛ هیچ دیتاست دومی برای alias ساخته نشد.
 - disposition: CLOSED_FOR_SECTOR_LEVEL_WASTE_HEAT_AND_HEAT_PUMP_SCREENING; NOT_PLANT_LEVEL_HEN; NOT_RAW_HISTORIAN.
+
+
+## 2026-12-17 — ممیزی و تثبیت دیتاست نهم: IndustryHeat-EU v1.2.0
+- تأیید Zenodo record 22728673، نسخه 1.2.0، DOI نسخه و concept DOI؛ ثبت mismatch شناسه داخلی v1.0.0 در citation metadata اصلی.
+- آرشیو 79,524 بایتی با MD5/SHA-256 و 62 عضو کنترل و حفظ شد.
+- inventory: 56 CSV، 28 جغرافیا برای هر نوع انرژی، 7 دسته × 12 subsector، 392 category rows، 4,704 numeric values و 313 process mappings.
+- بازحساب EU27 final energy = 2,222.588337 TWh و useful energy = 1,266.026254 TWh؛ Chemicals final/useful = 513.096678 / 299.707184 TWh.
+- اصلاح دامنه Chemicals نسخه 1.2.0 و حذف Feedstock از useful/final output ثبت شد.
+- محدودیت علمی ثبت شد: EU27 macro energy context؛ هیچ subsector مستقل refinery؛ chemicals proxy نیست؛ 100–400°C به 200°C قابل تفکیک نیست؛ HEN / stream / historian / fouling absent.
+- CI run 49938852294 SUCCESS؛ archive manifest, extracted files, quality summary و corrected v1.2.0 citation ثبت شدند.
+- افزودن canonical row به master register، checklist و dataset index؛ عدم ادغام با EU28-2020 یا refinery stream datasets.
+- disposition: CLOSED_FOR_EU27_MACRO_ENERGY_CONTEXT; NOT_REFINERY; NOT_STREAM_HEN; NOT_RAW_HISTORIAN.
