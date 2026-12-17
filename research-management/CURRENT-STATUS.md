@@ -683,3 +683,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Located a 2023 conference abstract comparing NTU and NN across CDU preheat-train monitoring, with fouling trend from overhaul to process stop.
 - Located metadata for a 69-page 2024 master's thesis on industrial exchanger fouling prediction using machine learning; full text acquisition/review remains open.
 - Matrix now includes FOU-12 and explicit scope cautions. Research chronology and links verified in repository after commit.
+
+
+## 2022 E005A/E005B conference poster extraction — 2026-12-17
+
+- Full abstract and graphical summary were extracted from the official XIV Meeting of Young Chemical Engineers Book of Abstracts (printed page 43).
+- The poster explicitly shows two serial crude-oil preheat exchangers E005A/E005B and describes NN estimation of unmeasured hot-stream inlet temperatures using surrounding known variables, exchanger design equations and crude-oil physicochemical properties, followed by fouling-factor trend estimation.
+- Graph axis spans approximately 0–60,000 minutes. It is not a verified raw row count, sampling cadence or complete observation period.
+- Refinery identity, exact tag mapping, feature list, data period and validation split are not provided. This poster must remain separate from the single-exchanger 61,170-row Sensors 2025 dataset pending lineage proof.
+- Added FOU-13 to literature matrix and expanded research chronology. Thesis full text remains unavailable through the public CroRIS record; only 69-page bibliographic metadata and Croatian abstract are verified.
