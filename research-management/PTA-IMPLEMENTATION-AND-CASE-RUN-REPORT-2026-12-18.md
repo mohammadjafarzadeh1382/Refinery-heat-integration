@@ -2,7 +2,7 @@
 
 **Repository:** \`Japharzadeh/Refinery-heat-integration\`  
 **Implementation version:** \`0.1.0\`  
-**Status:** local implementation and reference-case calculations completed; GitHub commit/CI status pending publication and verification.
+**Status:** implementation and reference-case files published on `feature/pta-engine-v0.1`; draft PR #3 is open; local verification completed; GitHub Actions runs 5 and 6 failed before exposing steps/logs, so CI root cause is unresolved.
 
 ## 1. What was implemented
 
@@ -84,7 +84,7 @@ This implementation has not yet been cross-checked against an independently publ
 - Shiraz's tiny net utility sign is unresolved under printed precision.
 - The three-case comparison planned in the protocol is not complete: only Shiraz and Zawia were run here; the Zawiya CDU case remains pending exact path/transcription verification and lineage selection.
 - External academic numeric benchmark comparison and independent human review remain pending.
-- GitHub Actions execution remains pending until the branch/PR triggers the workflow; local tests must not be described as CI success.
+- GitHub Actions run IDs 50152701068 and 50152732437 were observed with conclusion `failure`. The retried run 50152732437 also concluded failure; its job step lists were empty (`steps=[]`/`steps=null`) and the log endpoint returned 404. The available evidence does not reveal whether the cause is runner allocation, repository Actions policy/billing, or workflow infrastructure. Do not attribute this to PTA code without logs; local tests must not be described as CI success.
 - Industrial validation, fouling validation and temporal generalization remain blocked by missing raw historian series and independent measurement data.
 
 ## 6. Reproduction
