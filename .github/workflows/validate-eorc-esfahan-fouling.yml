@@ -1,0 +1,19 @@
+name: Validate EORC Esfahan fouling evidence
+
+on:
+  push:
+    paths:
+      - 'datasets/industrial-refinery-fouling/EORC-ESFAHAN/**'
+      - '.github/workflows/validate-eorc-esfahan-fouling.yml'
+  workflow_dispatch:
+
+jobs:
+  source-evidence-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate EORC source evidence and transcriptions
+        run: python datasets/industrial-refinery-fouling/EORC-ESFAHAN/validate_eorc_dataset.py
