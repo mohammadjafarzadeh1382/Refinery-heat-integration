@@ -14,3 +14,40 @@ PTBR-012,Availability,Raw Historian rows,not_disclosed,status,repository_assessm
 PTBR-013,Availability,Sampling cadence and timestamps,not_disclosed,status,repository_assessment,Do not infer from term real-time
 PTBR-014,Availability,Per-unit asset tags and data dictionary,not_disclosed,status,repository_assessment,No full unit-by-unit tag map in keynote abstract
 PTBR-015,Availability,Cleaning event records,not_disclosed,status,repository_assessment,No actual event table included in proceedings abstract
+PTBR-016,2007 publisher abstract,Refinery nameplate capacity,360000,bbl_per_day,source_reported,One largest Petrobras refinery described; not a full dataset descriptor
+PTBR-017,2007 publisher abstract,Monitored preheat-train exchanger count,25,exchangers,source_reported,2007 FoulingTR implementation scope
+PTBR-018,2011 proceedings section Numerical Results,Refinery nameplate capacity,360000,bbl_per_day,source_reported,Same capacity class as 2007 description; exact asset identity inferred only as likely lineage
+PTBR-019,2011 proceedings section Numerical Results,Selected CDU throughput,200000,bbl_per_day,source_reported,Larger of two CDUs at the refinery
+PTBR-020,2011 proceedings section Numerical Results,Preheat train branch configuration,5,branches,source_reported,Three upstream and two downstream of desalter
+PTBR-021,2011 proceedings section Numerical Results,Analyzed exchanger count,1,exchanger,source_reported,One exchanger downstream of desalter
+PTBR-022,2011 Table 2,Parameter-estimation period,2005-04_to_2006-12,date_range,source_reported,Exact daily timestamps not published
+PTBR-023,2011 Table 2,Parameter-estimation duration,604,days,source_reported,Published summary
+PTBR-024,2011 Table 2,Parameter-estimation observations,378,observations,source_reported,No raw row-level values or cadence published
+PTBR-025,2011 Table 2,Prediction period,2008-12_to_2009-08,date_range,source_reported,After another unit shutdown; exact daily timestamps not published
+PTBR-026,2011 Table 2,Prediction duration,245,days,source_reported,Published summary
+PTBR-027,2011 Table 2,Prediction observations,77,observations,source_reported,No raw row-level values or cadence published
+PTBR-028,2011 Prediction Results,Average relative prediction error,8.9,percent,source_reported,Model parameters not refitted; comparison is against FoulingTR-derived Rf
+PTBR-029,2011 Table 4,Tube count,1520,tubes,source_reported,Geometry of the one analyzed exchanger
+PTBR-030,2011 Table 4,Tube passes,2,passes,source_reported,Geometry of the one analyzed exchanger
+PTBR-031,2011 Table 4,Tube outside diameter,19.05,mm,source_reported,Geometry of the one analyzed exchanger
+PTBR-032,2011 Table 4,Tube inside diameter,14.85,mm,source_reported,Geometry of the one analyzed exchanger
+PTBR-033,2011 Table 3,Crude density,819,kg_per_m3,source_reported,Physical property reported for the analyzed case
+PTBR-034,2011 Table 3,Crude heat capacity,2378,J_per_kg_K,source_reported,Physical property reported for the analyzed case
+PTBR-035,2011 methods,Operational input channels,flow_pressure_temperature,variable_classes,source_reported,PI System process inputs; not the calculated Rf target
+PTBR-036,2011 methods,Derived Rf toolchain,PI_System_Petrox_Xist_FoulingTR,text,source_reported,Rf determined from process data and simulator/rating chain; not a direct Rf sensor
+PTBR-037,2011 methods,Programme deployment,4,Brazilian_refineries,source_reported,2011 article describes FoulingTR installation in four refineries
+PTBR-038,2013 proceedings results,Network exchanger count,35,exchangers,source_reported,Exchanger IDs 28 through 62
+PTBR-039,2013 proceedings results,Network branch count,5,branches,source_reported,Three upstream and two downstream of desalter
+PTBR-040,2013 proceedings results,Post-preflash section,excluded,status,source_reported,Monitoring system not installed in that section
+PTBR-041,2013 proceedings results,Network equipment and flowsheet source,Oliveira_Filho_2009,publication_lineage,source_reported,2013 paper refers to 2009 for full flowsheet and exchanger data
+PTBR-042,2013 proceedings results,Stream-data source,Assis_2012,publication_lineage,source_reported,2013 paper states stream data were based on Assis et al. 2012
+PTBR-043,2013 proceedings results,Fouling-rate model,linear_assumed,model_class,source_reported,Upstream rate 0.7e-11 and downstream 1.6e-11 m2K/J
+PTBR-044,2013 proceedings results,Optimization horizon,105,weeks,source_reported,Weekly discretization; modelled planning horizon, not observed historian period
+PTBR-045,2013 proceedings results,Reported cleaning actions,65,actions,source_reported,Optimization result; not actual plant maintenance events
+PTBR-046,2009 publisher abstract,Real refinery network,one,Brazilian_refinery_case,source_reported,Petrobras access acknowledged; exact site and tag identity not disclosed in accessible record
+PTBR-047,Availability,2011 row-level historian export,not_publicly_obtained,status,repository_assessment,Only published counts/figures available; no original 455-row file acquired
+PTBR-048,Availability,2011 timestamps and sampling cadence,not_disclosed,status,repository_assessment,Do not infer regular cadence from duration divided by observation count
+PTBR-049,Lineage review,25-versus-35 exchanger scope,unresolved,status,repository_assessment,Keep 2007 and 2013 equipment counts separate until tag/flowsheet crosswalk
+PTBR-050,Lineage review,2009-2011-2013 exact row overlap,unresolved,status,repository_assessment,Related Petrobras case family but no proven identical tag/time rows
+PTBR-051,2024 keynote,Programme scope,18_years_and_more_than_20_units,programme_summary,source_reported,Programme-level history; not one continuous public CSV
+PTBR-052,Availability,Raw data and redistribution permission,not_acquired_or_established,status,repository_assessment,No raw historian file or data-use permission received
