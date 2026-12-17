@@ -136,6 +136,63 @@ def main():
         eq(val(r,"true_boiling_point_F_source"),farenheit,f"TBP F {vol}")
         eq(val(r,"true_boiling_point_C_derived"),(farenheit-32)*5/9,f"TBP C {vol}",1e-6)
 
+    # Independently validate the Table 2 pinch bottleneck records.
+    bottlenecks=read("pinch-crossing-bottlenecks.csv")
+    expected_bottlenecks=[
+        ("E1","Heat exchanger",5.45,"All"),
+        ("E2","Heat exchanger",6.34,"Almost all"),
+        ("E3","Heat exchanger",1.81,"Part"),
+        ("C1","Air cooler",3.24,"Part"),
+        ("C2","Air cooler",21.27,"Part"),
+        ("E0","Heat exchanger",19.27,"part"),
+    ]
+    if len(bottlenecks)!=6: raise AssertionError("Expected six Table 2 pinch-crossing bottleneck rows")
+    for row, expected in zip(bottlenecks,expected_bottlenecks,strict=True):
+        eid, etype, duty, across = expected
+        if row["equipment_id"]!=eid or row["equipment_type"]!=etype or row["heat_transferred_across_pinch"]!=across:
+            raise AssertionError(f"Table 2 bottleneck identity/type mismatch for {eid}")
+        eq(val(row,"heat_load_MW"),duty,f"Table 2 bottleneck load {eid}")
+        if row["source_provenance"]!="source_published":
+            raise AssertionError(f"Table 2 provenance missing for {eid}")
+
+    cooler_rows=read("cooling-utility-inventory.csv")
+    if len(cooler_rows)!=4: raise AssertionError("Expected C1, C2, C3-C6 aggregate residual and total cooling records")
+    cooler_by={r["cooler_group"]:r for r in cooler_rows}
+    for key,duty in [("C1",3.24),("C2",21.27),("C3-C6",50.99),("All coolers",75.50)]:
+        eq(val(cooler_by[key],"heat_duty_MW"),duty,f"Cooling utility inventory {key}")
+    if cooler_by["C3-C6"]["source_provenance"]!="derived_unallocated":
+        raise AssertionError("C3-C6 residual must remain explicitly unallocated and derived")
+
+    # Aggregate heat reconciliation. Keep furnace duty outside the HEN recovery
+    # closure and preserve the unresolved difference between Tables A2 and A3.
+    crude_hen_demand=sum(val(r,"enthalpy_change_MW") for r in srows if r["side"]=="cold" and r["stage"] in ("HEN1","HEN2","HEN3"))
+    furnace_duty=val(next(r for r in srows if r["stage"]=="fired_furnace"),"enthalpy_change_MW")
+    cooler_total=val(cooler_by["All coolers"],"heat_duty_MW")
+    exchanger_total=sum(val(r,"heat_load_MW") for r in erows)
+    aggregate_residual=hot_sum-crude_hen_demand-cooler_total
+    exchanger_to_hen_gap=crude_hen_demand-exchanger_total
+    eq(crude_hen_demand,160.61,"Crude HEN1-HEN3 demand")
+    eq(furnace_duty,93.06,"Furnace-stage enthalpy increase")
+    eq(cooler_total,75.50,"Total cooling duty")
+    eq(exchanger_total,158.61,"Table A2 exchanger load sum")
+    eq(aggregate_residual,0.12,"Aggregate hot-side reconciliation residual")
+    eq(exchanger_to_hen_gap,2.00,"Table A2 vs A3 HEN demand difference")
+    aggregate_rows=[
+        {"reconciliation_id":"HOT_PROCESS_STREAM_SUM","quantity":"Eight hot process stream enthalpy changes","heat_duty_MW":round(hot_sum,2),"value_basis":"derived_from_Table_A3","calculation":"sum of eight hot Table A3 rows","status":"calculated"},
+        {"reconciliation_id":"CRUDE_HEN1_3_SUM","quantity":"Crude-feed heating in HEN1-HEN3","heat_duty_MW":round(crude_hen_demand,2),"value_basis":"derived_from_Table_A3","calculation":"58.60+75.07+26.94; excludes fired furnace","status":"calculated"},
+        {"reconciliation_id":"COOLING_DUTY_TOTAL","quantity":"Current total cooling duty","heat_duty_MW":round(cooler_total,2),"value_basis":"source_published","calculation":"Section 3.1; two water and four air coolers","status":"source"},
+        {"reconciliation_id":"C1_C2_COOLER_SUM","quantity":"Known C1 and C2 air cooler duties","heat_duty_MW":round(val(cooler_by["C1"],"heat_duty_MW")+val(cooler_by["C2"],"heat_duty_MW"),2),"value_basis":"derived_from_Table_2","calculation":"3.24+21.27","status":"calculated"},
+        {"reconciliation_id":"C3_C6_COOLER_RESIDUAL","quantity":"Combined unallocated C3-C6 cooler duty","heat_duty_MW":round(val(cooler_by["C3-C6"],"heat_duty_MW"),2),"value_basis":"derived_unallocated","calculation":"75.50-3.24-21.27; no individual cooler assignments","status":"derived_unallocated"},
+        {"reconciliation_id":"HOT_MINUS_HEN_AND_COOLING","quantity":"Aggregate hot-side reconciliation residual","heat_duty_MW":round(aggregate_residual,2),"value_basis":"derived_aggregate_balance","calculation":"236.23-160.61-75.50","status":"near_balance_with_rounding_or_source_precision"},
+        {"reconciliation_id":"TABLE_A2_EXCHANGER_LOAD_SUM","quantity":"Sum of 19 Table A2 exchanger records","heat_duty_MW":round(exchanger_total,2),"value_basis":"derived_inventory_sum","calculation":"sum of all 19 A2 heat loads","status":"calculated"},
+        {"reconciliation_id":"HEN_DEMAND_MINUS_TABLE_A2","quantity":"Crude HEN1-HEN3 demand minus Table A2 exchanger sum","heat_duty_MW":round(exchanger_to_hen_gap,2),"value_basis":"derived_cross_table_difference","calculation":"160.61-158.61","status":"unresolved_review"},
+        {"reconciliation_id":"FURNACE_DUTY_TABLE_A3","quantity":"Crude furnace-stage enthalpy increase","heat_duty_MW":round(furnace_duty,2),"value_basis":"source_published","calculation":"Table A3 265 to 365 C","status":"separate_external_utility"},
+    ]
+    with (V/"aggregate-energy-reconciliation.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        writer=csv.DictWriter(f,fieldnames=list(aggregate_rows[0]))
+        writer.writeheader()
+        writer.writerows(aggregate_rows)
+
     # Check that the retained pre-QA CP history is one-to-one and records the
     # corrected values without modifying source Table A3 temperature or duty.
     audit=read_csv_file(V/"derived-cp-reconciliation.csv")
@@ -159,6 +216,15 @@ def main():
         "stream_rows":12,"hot_process_streams":8,"crude_feed_stage_rows":4,
         "hot_enthalpy_sum_MW":round(hot_sum,2),"crude_feed_stage_enthalpy_sum_MW":round(cold_sum,2),
         "difference_between_unlike_boundaries_MW":round(cold_sum-hot_sum,2),
+        "crude_HEN1_3_demand_MW":round(crude_hen_demand,2),
+        "current_cooling_duty_MW":round(cooler_total,2),
+        "aggregate_hot_minus_HEN_and_cooling_residual_MW":round(aggregate_residual,2),
+        "aggregate_residual_percent_of_hot_stream_sum":round(abs(aggregate_residual)/hot_sum*100,6),
+        "table_A2_exchanger_load_sum_MW":round(exchanger_total,2),
+        "table_A2_vs_HEN1_3_cross_table_gap_MW":round(exchanger_to_hen_gap,2),
+        "table2_pinch_bottleneck_rows":len(bottlenecks),
+        "known_C1_C2_cooler_duty_MW":round(val(cooler_by["C1"],"heat_duty_MW")+val(cooler_by["C2"],"heat_duty_MW"),2),
+        "unallocated_C3_C6_cooler_residual_MW":round(val(cooler_by["C3-C6"],"heat_duty_MW"),2),
         "exchanger_rows":19,"train_row_counts":dict(trains),
         "listed_exchanger_heat_load_sum_MW":round(sum(trainload.values()),2),
         "listed_exchanger_area_sum_m2":round(sum(trainarea.values()),2),
