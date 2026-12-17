@@ -1,0 +1,25 @@
+evidence_id,source_section,claim,value,unit,provenance,qualification
+RX-001,2022 article,Industrial network exchanger count,5,exchangers,source_reported,Four double-shell exchangers and one single-shell exchanger
+RX-002,2022 article,Industrial data duration,1240,days,source_reported,Daily average plant flow and stream temperatures
+RX-003,2022 article,2022 data variables,flow_and_stream_temperatures,variable_classes,source_reported,Daily averages; raw file not publicly located
+RX-004,2022 article,Optimization control,crude_flow_split_between_parallel_branches,text,source_reported,One continuous control degree of freedom
+RX-005,2022 article,Model comparison scope,37_exchangers_in_8_networks,case_count,source_reported,Model A vs Model B comparison; not 37 raw plant datasets
+RX-006,2022 article,Model B industrial cost difference,1.4,percent,source_reported,One-year Model A versus Model B simulated operating cost
+RX-007,2019 article,Case exchanger,E04,asset_tag,source_reported,Single-shell exchanger at hot end
+RX-008,2019 article,Related network assets,E02AB_and_E05AB,asset_tags,source_reported,Adjacent double-shell exchangers in same network
+RX-009,2019 article,Plant-data duration,1174,days,source_reported,Daily average inlet/outlet temperatures and flow rates for both fluids
+RX-010,2019 article,Estimation horizon,445,days,source_reported,Period P1
+RX-011,2019 article,Prediction horizon,729,days,source_reported,Periods P2 and P3; two intermediate cleanings
+RX-012,2019 article,Heat-balance residual,within_plus_minus_10,percent,source_reported,After gross-error filtering and property calculation
+RX-013,2019 article,Heat-duty reconciliation,average_of_tube_and_shell_side_calculations,text,source_reported,Not an exact measured equality
+RX-014,2019 article,Tube-side and shell-side fouling,both_significant_in_E04,status,source_reported,Shell-side contribution estimated by fitted model
+RX-015,2019 article,Shell-side fouling share_at_end,40,percent,source_reported,Model-estimated resistance fraction
+RX-016,2019 article,Shell-side deposit thickness,about_2.5,mm,source_reported,Model-estimated; below 3.175 mm geometry limit
+RX-017,2019 article,Clearance blockage,tube_to_baffle_after_120_days,text,source_reported,Model-estimated clearance occlusion
+RX-018,2019 article,Model limitation,physical_properties_from_correlations,text,source_reported,Cp conductivity viscosity density calculated locally over time
+RX-019,Lineage crosswalk,Shared exchanger identifiers,E04_E02AB_E05AB,text,repository_assessment,2022 5-HX case and 2019 E04 study share hot-end network context
+RX-020,Lineage crosswalk,Exact row overlap,not_verified,status,repository_assessment,1240-day and 1174-day windows must not be concatenated
+RX-021,Availability,Raw historian export,not_publicly_obtained,status,repository_assessment,Only published tables and figures located
+RX-022,Licensing,2022 journal license,CC_BY_NC_ND_4_0,licence,source_reported,No altered figures or derivative visualizations without rights review
+RX-023,Availability,Sampling cadence,one_day_average,source_reported,Daily averages in both studies; original raw subdaily cadence unknown
+RX-024,2019 article,Model temporal validation,445_day_fit_plus_729_day_forward_prediction,text,source_reported,Same exchanger/site, not independent external site validation
