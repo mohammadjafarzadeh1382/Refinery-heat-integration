@@ -521,7 +521,7 @@ The next actual child directory after Nynas, `Oilfield-treatment-stabilization-2
 - Machine report: processed/computed-audit.json; human report: processed/AUTOMATED-QA.md and processed/QA-REPORT.md.
 - Scientific review: datasets/Oilfield-treatment-stabilization-2026/SCIENTIFIC-SUITABILITY-REVIEW.md.
 - CI runs 50010848189 and 50010813597 — SUCCESS; calculation, artifact upload and output commit steps passed.
-- Master dataset register contains 14 records and 20 columns; this source is categorized as oil-field OPSU literature case, not refinery.
+- Master dataset register contains 15 records and 20 columns; OPSU and the cement-plant fouling test-rig dataset are classified separately from refinery plant cases.
 
 ### Remaining acquisition
 Request the author's full-precision stream/HEN workbook, Table 5 economic calculation workbook, and confirmation of Table 4 scale, USD 60 discrepancy and stream 4 notation. Public table QA is complete; source-workbook reconciliation is not.
@@ -543,3 +543,22 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 ### Next constituent dataset
 اولین منبع برای ممیزی محتوایی طبق اولویت کاربرد پژوهش، Zenodo 18755474 است: داده‌های آزمایشگاهی fouling، افت فشار و دما. Collection-level checksum verification به‌معنی scientific validation نیست.
+
+
+## ممیزی منبع پانزدهم — Zenodo 18755474: Fouling experiment — 2026-12-17
+
+**Disposition: PASS_WITH_REVIEW_FLAGS FOR STRUCTURAL / TIMESTAMP / NORMALIZATION QA; PHYSICAL MODEL VALIDATION PENDING; NOT REFINERY HISTORIAN.**
+
+- محل آزمایش در METADATA workbookها: Mokrá cement production plant؛ mobile test equipment روی جریان گاز دارای ذرات ساینده.
+- 8 فایل خام (7 XLSX + model config text)، 36 sheet.
+- 50,900 pressure-drop records و 86,454 temperature-channel records شامل 71 missing numeric cell؛ 86,383 مقدار دمایی عددی.
+- 14 pressure sessions با sampling میانه 1 s؛ 13 temperature sessions با sampling 1 s در جلسات اولیه و 10 s در جلسات بعدی.
+- 0 duplicate timestamp و 0 non-monotonic step؛ 11 ردیف دما timestamp کامل ندارند.
+- 70 pressure reading منفی در SS long-term؛ 2 دمای extreme candidate (32,281.5859°C و 510.3583°C)؛ 2 numeric cell بدون channel header. همه حفظ و flag شده‌اند.
+- Sensitivity workbook: 554 nonempty cells، 27 formula cells؛ 13 particle radii و 2 gas-temperature model cases.
+- خروجی‌های normalized pressure/temperature، session summary، sensitivity cell audit و unmapped cells در validation/18755474 ذخیره شدند؛ raw files تغییر نکردند.
+- CI run 50014998921 SUCCESS؛ 18 count/integrity assertions PASS.
+- این منبع برای توسعه مدل fouling ذرات مفید است اما داده cement-plant test rig است؛ SS/TS semantics، sensor calibration، flow, particle loading و cleaning history هنوز نیازمند تأییدند.
+- رجیستر مرکزی اکنون 15 رکورد و 20 ستون دارد.
+- منبع بعدی طبق ترتیب manifest: Zenodo 14258572 (variable-capacity heat-pump experiments).
+
