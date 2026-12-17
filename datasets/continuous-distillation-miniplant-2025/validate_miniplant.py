@@ -381,7 +381,12 @@ def inspect_csv_member(archive: zipfile.ZipFile, info: zipfile.ZipInfo) -> tuple
         "columns_json": json.dumps(headers, ensure_ascii=False),
         "timestamp_candidate_columns_json": json.dumps(timestamp_candidates, ensure_ascii=False),
         "time_column_parsed": time_column or "",
-        "time_interval_count": len(time_deltas),
+        "time_interval_count": len(interval_details),
+        "time_precise_interval_count": len(time_deltas),
+        "time_coarse_precision_ambiguous_intervals": time_profile["coarse_precision_ambiguous_intervals"],
+        "time_minute_precision_repeated_rows": coarse_precision_repeated_rows,
+        "time_second_precision_timestamps": len(second_precision_points),
+        "time_minute_precision_timestamps": len(minute_precision_points),
         "time_exact_30s_intervals": time_profile["interval_exact_30s_count"],
         "time_exact_20s_intervals": time_profile["interval_exact_20s_count"],
         "time_other_intervals": time_profile["interval_other_count"],
@@ -570,6 +575,11 @@ def validate_archive() -> bool:
         "timestamped_csv_count": sum(1 for x in time_profiles if x["time_column"]),
         "timestamp_parse_failures": sum(x["timestamp_parse_failure_count"] for x in time_profiles),
         "time_interval_count": sum(x["interval_count"] for x in time_profiles),
+        "time_precise_interval_count": sum(x["precise_interval_count"] for x in time_profiles),
+        "second_precision_timestamp_count": sum(x["second_precision_timestamp_count"] for x in time_profiles),
+        "minute_precision_timestamp_count": sum(x["minute_precision_timestamp_count"] for x in time_profiles),
+        "coarse_precision_ambiguous_intervals": sum(x["coarse_precision_ambiguous_intervals"] for x in time_profiles),
+        "coarse_precision_repeated_timestamp_rows": sum(x["coarse_precision_repeated_timestamp_rows"] for x in time_profiles),
         "nominal_30s_interval_count": sum(x["interval_exact_30s_count"] for x in time_profiles),
         "near_nominal_30s_interval_count": sum(1 for x in interval_details_all if x["interval_status"] == "near_nominal_30s_rounding"),
         "duplicate_timestamp_intervals": sum(1 for x in interval_details_all if x["interval_status"] == "duplicate_timestamp"),
@@ -592,7 +602,7 @@ def validate_archive() -> bool:
     print(f"PASS: ZIP CRC check; {len(member_inventory)} members, {len(csv_profiles)} CSV files, {len(yaml_inventory)} YAML files")
     print(f"PASS: SHA-256: {actual_sha256}")
     print(f"PASS: CSV rows: {summary['total_csv_rows']}; exact duplicate rows: {summary['duplicate_rows_screened']}; malformed rows: {summary['malformed_csv_rows_screened']}")
-    print(f"TIME_GRID: timed CSVs={summary['timestamped_csv_count']}; intervals={summary['time_interval_count']}; 30s={summary['intervals_exact_30_seconds']}; 20s={summary['intervals_exact_20_seconds']}; other={summary['intervals_other_or_irregular']}; duplicate timestamps={summary['duplicate_timestamps']}; out-of-order={summary['out_of_order_time_transitions']}")
+    print(f"TIME_GRID: timed CSVs={summary['timestamped_csv_count']}; intervals={summary['time_interval_count']}; precise intervals={summary['time_precise_interval_count']}; minute-resolution ambiguous intervals={summary['coarse_precision_ambiguous_intervals']}; 30s precise intervals={summary['intervals_exact_30_seconds']}; exact duplicate timestamps={summary['duplicate_timestamps']}; coarse repeated timestamp rows={summary['coarse_precision_repeated_timestamp_rows']}; out-of-order={summary['out_of_order_time_transitions']}")
     print(f"LABELS: columns={summary['label_columns_screened']}; invalid values={summary['invalid_label_values']}; invalid rows={summary['invalid_label_value_rows']}")
     print(f"YAML: files={summary['yaml_file_count']}; documents={summary['yaml_document_count']}; parse failures={summary['yaml_parse_failures']}; anomaly events={summary['yaml_anomaly_event_count']}")
     print(f"YAML_CONDITIONS: {summary['yaml_experiment_condition_rows']} condition fields")
