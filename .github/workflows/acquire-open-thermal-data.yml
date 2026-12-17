@@ -7,11 +7,14 @@ on:
     paths:
       - "scripts/acquire_open_thermal_datasets.py"
       - "scripts/validate_open_data_manifest.py"
-      - "scripts/audit_fouling_18755474.py"
       - ".github/workflows/acquire-open-thermal-data.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: open-data-acquisition
+  cancel-in-progress: true
 
 jobs:
   acquire:
@@ -32,8 +35,6 @@ jobs:
         run: python scripts/acquire_open_thermal_datasets.py
       - name: Re-validate every archived file against manifest
         run: python scripts/validate_open_data_manifest.py
-      - name: Profile raw fouling experiment workbooks
-        run: python scripts/audit_fouling_18755474.py
       - name: Commit acquired data
         run: |
           git config user.name "github-actions[bot]"
