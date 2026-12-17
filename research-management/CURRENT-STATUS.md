@@ -1411,3 +1411,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - سایر ادعاهای Kaggle synthetic shell-and-tube و OpenPinch crude_preheat_train.json تا دریافت URL و فایل/metadata رسمی تأیید نشده‌اند.
 - **تغییر در شمار datasetهای اصلی:** هیچ موردی به‌عنوان raw refinery dataset جدید به master register افزوده نشد؛ این مرحله فقط source-lead screening است. هیچ فایل داده جدیدی دانلود یا به مخزن اضافه نشده است.
 - **نتیجه کلیدی:** شکاف raw refinery Historian و independent refinery-HX validation همچنان باز است. برچسب‌های raw/measured، digitized، calculated، simulated و synthetic نباید مخلوط شوند.
+
+
+### تکمیل طراحی محاسباتی مقدماتی — 2026-12-17
+- سند روش محاسباتی: `research-management/COMPUTATIONAL-METHOD-SPECIFICATION-v1.md`؛ تعریف داده canonical، الگوریتم PTA، طبقه‌بندی استقلال داده، سناریوهای عدم‌قطعیت، فرمول fouling و آزمون‌های نرم‌افزاری.
+- ممیزی کفایت ورودی REF-X: `research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md`؛ جدول 4 مقاله 2022 ورودی‌های اسمی/خواص پنج جریان را گزارش می‌کند، اما سری خام 1,240روزه منتشر نشده است.
+- رأی فعلی REF-X: بازتولید دینامیکی 1,240روزه و اعتبارسنجی مستقل غیرقابل انجام با داده‌های فعلی؛ اجرای سناریوی اسمی فقط پس از تکمیل RX-01 تا RX-06 مجاز است.
+- هیچ PTA یا شبیه‌ساز جدیدی در این مرحله اجرا نشده و هیچ نتیجه عددی تازه تولید نشده است.
