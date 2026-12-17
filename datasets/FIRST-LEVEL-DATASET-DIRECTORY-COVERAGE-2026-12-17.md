@@ -2,7 +2,7 @@
 
 ## Snapshot and method
 
-This is a refreshed recursive Git-tree inventory of every first-level directory immediately under datasets/, taken from main at commit `3b80a0435b958b58b185da837f00cbf72a0bece5`. The Git tree contains **1,228 tracked files** and **224 directory entries**; datasets/ contains **47 first-level directories**.
+This is a refreshed recursive Git-tree inventory of every first-level directory immediately under datasets/, taken from main at commit `3653e2a60c1f3bc7cde15f83af1916fae3bc6aa1`. The Git tree contains **1,228 tracked files** and **224 directory entries**; datasets/ contains **47 first-level directories**.
 
 For each dataset directory, the inventory records tracked file count and bytes, presence of a root-level README.md, review/QA-named artifacts, data-like file count, formats, and a coverage class. Review artifacts are files whose names contain QA, REVIEW, or VALIDATION-REPORT and whose extension is Markdown or JSON. Data-like formats counted are CSV, JSON, XLS/XLSX, PDF, ZIP, ACCDB, DAT, GZ, Parquet, SQLite and DB. This is a directory-presence scan, not a scientific assessment.
 
@@ -22,7 +22,7 @@ The earlier 43-row CSV omitted four directories that already existed in the repo
 
 The uppercase EU28-Industrial-Waste-Heat folder is a navigation alias for the canonical EU28-industrial-waste-heat-2020 folder. It is not a second dataset.
 
-The current scan includes the new QA package under independent-historian-validation. That package audits protocol and intake schemas only; raw historian data remain unavailable.
+The current scan includes the QA package under independent-historian-validation. That package audits protocol and intake schemas only; raw historian data remain unavailable.
 
 ## README-only directories requiring scientific-scope review
 
