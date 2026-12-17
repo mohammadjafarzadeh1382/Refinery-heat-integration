@@ -1,15 +1,15 @@
-﻿case,source_file,source_row,utility_id,supply_temperature,target_temperature,heat_duty_source_value,heat_duty_source_field,annual_cost_source_value,currency,notes
-Case-2-Gundersen-Large-3H2C,Case-2-Gundersen-Large-3H2C/utilities.csv,2,Heating,376,376,10050.0,heat_duty_kW,110.0,source_units,The source notes 376°C exceeds the hottest process stream; this utility temperature is unusual and utility type is unclear.
-Case-2-Gundersen-Large-3H2C,Case-2-Gundersen-Large-3H2C/utilities.csv,3,Cooling,15,30,7800.0,heat_duty_kW,10.0,source_units,Cost currency is not explicitly identified in this table.
-Case-3-Bjork-Westerlund-3H2C,Case-3-Bjork-Westerlund-3H2C/utilities.csv,2,Heating,220,220,,heat_duty_kW,120.0,USD,Source Table 3.1 does not state heating duty; this is a threshold case with no heating in the reported optimal network.
-Case-3-Bjork-Westerlund-3H2C,Case-3-Bjork-Westerlund-3H2C/utilities.csv,3,Cooling,20,30,,heat_duty_kW,20.0,USD,Source Table 3.1 does not state cooling duty.
-Case-4-Barbaro-Bagajewicz-3H4C,Case-4-Barbaro-Bagajewicz-3H4C/utilities.csv,2,Heating,180,179,3780.0,heat_duty_MJ_per_h,,,
-Case-4-Barbaro-Bagajewicz-3H4C,Case-4-Barbaro-Bagajewicz-3H4C/utilities.csv,3,Cooling,10,20,0.0,heat_duty_MJ_per_h,,,
-Case-5-4-Ziyatdinov-8-stream-4H4C,Case-5-4-Ziyatdinov-8-stream-4H4C/utilities.csv,2,Heating,620,619.9,2150.0,heat_duty_kW,85.0,USD,Source Table 5.5.
-Case-5-4-Ziyatdinov-8-stream-4H4C,Case-5-4-Ziyatdinov-8-stream-4H4C/utilities.csv,3,Cooling,300,315,7200.0,heat_duty_kW,15.0,USD,Source Table 5.5.
-Case-5-Ziyatdinov-7-stream-3H4C,Case-5-Ziyatdinov-7-stream-3H4C/utilities.csv,2,Heating,627.0,626.9,5106.4,heat_duty_kW,100.0,USD,Global DTmin 5 K; 1 heater design in source.
-Case-5-Ziyatdinov-7-stream-3H4C,Case-5-Ziyatdinov-7-stream-3H4C/utilities.csv,3,Cooling,303.0,315.0,1847.0,heat_duty_kW,10.0,USD,Source Table 5.2.
-Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/utilities.csv,2,Heating,627.0,626.9,1068.7,heat_duty_kW,100.0,USD,Conventional 1-heater network.
-Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/utilities.csv,3,Cooling,303.0,315.0,1900.0,heat_duty_kW,10.0,USD,Conventional network cooling requirement.
-Case-7-Ciric-Floudas-4H3C,Case-7-Ciric-Floudas-4H3C/utilities.csv,2,Heating,300,300,230.0,heat_duty_kW,80.0,USD,Heating load selected from source trade-off minimum.
-Case-7-Ciric-Floudas-4H3C,Case-7-Ciric-Floudas-4H3C/utilities.csv,3,Cooling,70,90,513.77,heat_duty_kW,20.0,USD,Source Table 7.1.
+﻿case,source_file,source_row,utility_id,supply_temperature,target_temperature,heat_duty_source_value,heat_duty_source_field,heat_duty_kW_standardized,U_source_field,U_source_value,U_kW_m2_K_standardized,U_source_unit_text,annual_cost_source_value,currency,notes
+Case-2-Gundersen-Large-3H2C,Case-2-Gundersen-Large-3H2C/utilities.csv,2,Heating,376,376,10050.0,heat_duty_kW,10050.0,U_f_kW_m2_K,1.0,1.0,,110.0,source_units,The source notes 376°C exceeds the hottest process stream; this utility temperature is unusual and utility type is unclear.
+Case-2-Gundersen-Large-3H2C,Case-2-Gundersen-Large-3H2C/utilities.csv,3,Cooling,15,30,7800.0,heat_duty_kW,7800.0,U_f_kW_m2_K,0.6,0.6,,10.0,source_units,Cost currency is not explicitly identified in this table.
+Case-3-Bjork-Westerlund-3H2C,Case-3-Bjork-Westerlund-3H2C/utilities.csv,2,Heating,220,220,,heat_duty_kW,,U_f_kW_m2_K,2.0,2.0,,120.0,USD,Source Table 3.1 does not state heating duty; this is a threshold case with no heating in the reported optimal network.
+Case-3-Bjork-Westerlund-3H2C,Case-3-Bjork-Westerlund-3H2C/utilities.csv,3,Cooling,20,30,,heat_duty_kW,,U_f_kW_m2_K,2.0,2.0,,20.0,USD,Source Table 3.1 does not state cooling duty.
+Case-4-Barbaro-Bagajewicz-3H4C,Case-4-Barbaro-Bagajewicz-3H4C/utilities.csv,2,Heating,180,179,3780.0,heat_duty_MJ_per_h,1050.0,U_f_source_unit,0.4,0.11111111111111112,MJ/(h m2 K),,,
+Case-4-Barbaro-Bagajewicz-3H4C,Case-4-Barbaro-Bagajewicz-3H4C/utilities.csv,3,Cooling,10,20,0.0,heat_duty_MJ_per_h,0.0,U_f_source_unit,1.0,0.2777777777777778,MJ/(h m2 K),,,
+Case-5-4-Ziyatdinov-8-stream-4H4C,Case-5-4-Ziyatdinov-8-stream-4H4C/utilities.csv,2,Heating,620,619.9,2150.0,heat_duty_kW,2150.0,U_f_kW_m2_K,2.5,2.5,,85.0,USD,Source Table 5.5.
+Case-5-4-Ziyatdinov-8-stream-4H4C,Case-5-4-Ziyatdinov-8-stream-4H4C/utilities.csv,3,Cooling,300,315,7200.0,heat_duty_kW,7200.0,U_f_kW_m2_K,1.0,1.0,,15.0,USD,Source Table 5.5.
+Case-5-Ziyatdinov-7-stream-3H4C,Case-5-Ziyatdinov-7-stream-3H4C/utilities.csv,2,Heating,627.0,626.9,5106.4,heat_duty_kW,5106.4,U_f_kW_m2_K,2.5,2.5,,100.0,USD,Global DTmin 5 K; 1 heater design in source.
+Case-5-Ziyatdinov-7-stream-3H4C,Case-5-Ziyatdinov-7-stream-3H4C/utilities.csv,3,Cooling,303.0,315.0,1847.0,heat_duty_kW,1847.0,U_f_kW_m2_K,1.0,1.0,,10.0,USD,Source Table 5.2.
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/utilities.csv,2,Heating,627.0,626.9,1068.7,heat_duty_kW,1068.7,U_f_kW_m2_K,2.5,2.5,,100.0,USD,Conventional 1-heater network.
+Case-5-Ziyatdinov-7-stream-4H3C,Case-5-Ziyatdinov-7-stream-4H3C/utilities.csv,3,Cooling,303.0,315.0,1900.0,heat_duty_kW,1900.0,U_f_kW_m2_K,1.0,1.0,,10.0,USD,Conventional network cooling requirement.
+Case-7-Ciric-Floudas-4H3C,Case-7-Ciric-Floudas-4H3C/utilities.csv,2,Heating,300,300,230.0,heat_duty_kW,230.0,U_f_kW_m2_K,1.6,1.6,,80.0,USD,Heating load selected from source trade-off minimum.
+Case-7-Ciric-Floudas-4H3C,Case-7-Ciric-Floudas-4H3C/utilities.csv,3,Cooling,70,90,513.77,heat_duty_kW,513.77,U_f_kW_m2_K,1.6,1.6,,20.0,USD,Source Table 7.1.
