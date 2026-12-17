@@ -172,3 +172,10 @@ Request separately for Normandy and Grandpuits:
 **Completed:** review of complete conference paper; two refinery/site boundaries; Normandy 12-shell post-desalter train; Normandy plant cleaning observations and illustrative optimization; Grandpuits E31AB/E31CD tube-insert comparison and pump-limited FIP; preliminary validation qualification; data lineage versus 2023 proposal.
 
 **Open:** raw historian access, row counts/cadence/date ranges, complete tags/geometry, cleaning and deposit-sampling records, validation residuals, realized savings and data-use permissions.
+
+
+## 10. Bibliographic lineage cross-check — 2026-12-17
+
+The 2019 Heat Exchanger Fouling & Cleaning conference paper is an earlier conference version of the case-study work subsequently published as Ishiyama et al. (2022), *Heat Transfer Engineering*, 43(15–16), 1365–1377, DOI: https://doi.org/10.1080/01457632.2021.1963542. The journal version has an expanded author list including Enrique Gomez Suarez and James Kennedy. Both publications describe the Normandy and Grandpuits SmartPM case-study lineage; they are **not two independent refinery datasets**. Keep the conference and journal texts as two bibliographic versions of the same underlying case-study family unless a source-level crosswalk proves additional independent observations.
+
+Publisher journal record: https://www.tandfonline.com/doi/abs/10.1080/01457632.2021.1963542. It explicitly names Normandy and Grandpuits and confirms the journal metadata. The journal publication does not remove the raw-data access limitations or upgrade the Grandpuits preliminary hydraulic validation statement in the case-study evidence.
