@@ -66,3 +66,12 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - Two 2025 papers report the same E101 CBA 290-day campaign; do not count them as independent data sources before raw-row crosswalk.
 - Published flow ranges differ and the SAGE reciprocal-U RFC unit basis requires clarification. No raw historian has been acquired.
 - Full audit: ALGIERS-REFINERY/SOURCE-LINEAGE-REVIEW-2026-12-17.md.
+
+## TOTAL Normandy and Grandpuits (newly registered case family, 2026-12-17)
+
+- The 2019 HECF proceedings paper and 2022 *Heat Transfer Engineering* journal article are the same-title two-site case-study family; do not count as separate refinery datasets.
+- Normandy and Grandpuits are two distinct refinery sites and must remain separate process boundaries.
+- Normandy cleaning schedule and economics in the conference paper are illustrative, not actual plant actions/costs.
+- Grandpuits hydraulic simulation is explicitly preliminary and was still under validation with the refinery at publication.
+- No row-level Historian export, timestamps, cadence or full tag dictionary is publicly supplied.
+- Dossier: `TOTAL-NORMANDY-GRANDPUITS/README.md`; evidence ledger and CI validator are stored in that folder.
