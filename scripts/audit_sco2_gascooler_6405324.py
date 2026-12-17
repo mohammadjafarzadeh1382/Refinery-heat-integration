@@ -82,9 +82,10 @@ def main():
     total_rows=sum(x.get("data_rows",0) for x in profiles)
     # Derive pressure and temperature differences from paired inlet/outlet source columns; retain all raw fields.
     normalized=[]
+    wb_derived=load_workbook(RAW,read_only=True,data_only=True)
     for p in profiles:
         if not p.get("headers"):continue
-        ws=wbv[p["sheet"]]
+        ws=wb_derived[p["sheet"]]
         rows=list(ws.iter_rows(values_only=True))
         hrow=p["header_row_1based"]-1
         header=rows[hrow]
@@ -103,6 +104,7 @@ def main():
             c2dt=(num("CO2 inlet temperature")-num("CO2 outlet temperature")) if num("CO2 inlet temperature") is not None and num("CO2 outlet temperature") is not None else None
             wdt=(num("water outlet temperature")-num("water inlet temperature")) if num("water outlet temperature") is not None and num("water inlet temperature") is not None else None
             normalized.append({"source_sheet":p["sheet"],"source_row_1based":ri,"No":num("No."),"HX_no":r[idx["hx no."]] if "hx no." in idx else "","Mode":r[idx["mode"]] if "mode" in idx else "","pass_type":r[idx["pass type"]] if "pass type" in idx else "","CO2_pressure_drop_MPa_derived":co2dp,"water_pressure_drop_MPa_derived":waterdp,"CO2_temperature_drop_C_derived":c2dt,"water_temperature_rise_C_derived":wdt})
+    wb_derived.close()
     with (OUT/"derived-deltas.csv").open("w",newline="",encoding="utf-8-sig") as f:
         writer=csv.DictWriter(f,fieldnames=list(normalized[0].keys()))
         writer.writeheader();writer.writerows(normalized)
