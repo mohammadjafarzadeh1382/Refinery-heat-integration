@@ -1,27 +1,34 @@
 DATA AVAILABILITY — continuous distillation mini-plant dataset
 
-Available remotely:
+Available in this repository:
+- Original Zenodo v1 archive `ContinuousDistillationData.zip` at `datasets/raw-public-binaries/Ancillary-lab-data/TUM-continuous-distillation-2025/ContinuousDistillationData.zip`.
+- Source ZIP size: 3,563,071 bytes.
+- MD5: `9d57e894374486e130ff9885cd741f7e` (verified).
+- SHA-256: `8076e5cec0c1137ab0902c305a2603a4c4ec672308db563ff9749a9b9a7a34ec`.
+- ZIP CRC integrity passed; 98 members, including 45 CSV files and 28 YAML files.
+- 69,817 CSV rows across all CSVs; 69,528 timestamped records in 28 experiment-series files.
+- 28 YAML files parse; 37 anomaly events and 140 extracted experiment-condition/metadata fields.
+
+The binary is stored once in the repository's shared `raw-public-binaries` area and is not duplicated inside this dataset directory. QA profiles, not extracted source CSV/YAML copies, are stored under `validation/`.
+
+Published metadata:
 - Zenodo DOI: https://doi.org/10.5281/zenodo.17628963
-- Version: v1; record published 2025-11-17.
-- One listed source archive: ContinuousDistillationData.zip (3.6 MB; MD5 9d57e894374486e130ff9885cd741f7e).
-- Zenodo licence: CC BY 4.0.
-- The record describes 28 experiments, 630 hours, three process scenarios, multivariate time series and per-experiment metadata.
-- Publisher article: https://doi.org/10.1038/s41597-026-08308-7, published 2026-10-01.
+- Version: v1, published 2025-11-17.
+- Licence: CC BY 4.0.
+- Related article: https://doi.org/10.1038/s41597-026-08308-7, published 2026-10-01.
 
-Not acquired locally / not in this GitHub folder:
-- Original ZIP binary.
-- Extracted per-scenario CSV files.
-- Per-experiment YAML metadata.
-- Scenario feature-overview CSV files.
-- Scenario B analytical concentration data.
+Data-level findings:
+- 28 experiment series: A 12, B 9, C 7.
+- 69,528 timestamped rows imply 579.4 hours at 30 seconds per row; first-to-last timestamp sums yield approximately 579.156 hours.
+- 38,434 second-precision intervals are exactly 30 seconds; 15 are near 30 seconds; 3 are non-nominal longer intervals; one exact second-precision timestamp is repeated. 31,047 intervals remain unresolved due minute-only timestamps.
+- Six exact whole-row duplicates remain unmodified.
+- One advanced hard-fault label value 0.5 is outside the documented 0|1|2|3 schema and remains unmodified.
+- All 37 YAML anomaly events have a paired time-series CSV and clock-window candidate match. Five event windows have multiple calendar-day candidates; one has no calendar-day candidate. Three have complete perturbation windows and candidate 1→2→3 advanced-label phase evidence.
 
-Not validated:
-- ZIP checksum or ZIP integrity.
-- Exact file/directory inventory and file-level byte sizes.
-- Exact number of rows and time points per experiment.
-- Timestamp gaps, duplicate rows, missingness, sensor-range violations or label conflicts.
-- Anomaly intervals versus label columns.
-- Recomputed material balances from raw files.
-- Exact duration and volume represented by the binary.
+Not yet performed:
+- Independent material-balance closure across the process.
+- Independent calibration or physical plausibility validation of all sensor channels.
+- Calendar-day proof for clock-only B/C experiments or the five ambiguous Scenario A event windows.
+- Correction/author confirmation for the 0.5 advanced label and six duplicate records.
 
-Do not fabricate or reconstruct raw files from article figures or summary tables. Source-level metadata may be used for planning but is not a substitute for the original archive.
+Do not change source values to remove these flags. No source measurements or anomaly labels were imputed, rounded or removed.
