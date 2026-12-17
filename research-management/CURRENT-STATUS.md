@@ -595,3 +595,21 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - رجیستر مرکزی اکنون 17 رکورد و 20 ستون دارد.
 - منبع بعدی طبق ترتیب manifest: Zenodo 14059681 (refinery decarbonization context).
 
+
+## ممیزی منبع هجدهم — خانواده داده‌های کاهش کربن پالایشگاه‌ها (v3/v11 + مدل) — 2026-12-17
+
+**Disposition: PASS FOR SOURCE ACQUISITION, STRUCTURAL COMPLETENESS AND REFINERY-ID CROSSWALK; OPEN FOR COST-OUTLIER / FIGURE-4 VERSION RECONCILIATION; MODEL STATIC AUDIT ONLY; NOT HEN STREAM DATA.**
+
+- مقاله: Ma et al. (2026), *Nature Chemical Engineering*, 3, 298–310; DOI 10.1038/s44286-026-00394-z.
+- Zenodo v3: record 14059681؛ v11: record 18142145؛ model archive: record 18142127. بررسی صفحه رسمی هر سه رکورد نشان داد concept DOI مشترک 10.5281/zenodo.11200978 است. مقدار اشتباه 11200961 که در manifest و چند سند قبلی وارد شده بود، در manifest، downloader، audit script و source reviews اصلاح شد.
+- نسخه v11 شامل 7 XLSX و 2 CSV است؛ نسخه v3 جداگانه حفظ شده و هیچ فایل خامی بازنویسی نشده است.
+- جدول process-unit emissions دارای 1,062 refinery ID یکتا، 10 region و 10 label پیکربندی است؛ در 9 ستون داده هیچ خانه خالی وجود ندارد.
+- refinery IDهای جدول process-unit emissions با Figure 4a برای هر 1,062 ردیف دقیقاً منطبق‌اند. 10 label تفصیلی به labelهای Figure 4a crosswalk شدند؛ مقدار منبعی «Mediumn» در 66 ردیف بدون اصلاح خاموش حفظ و flag شد.
+- در مقایسه v3/v11، workbook انتشار process-unit صفر تغییر سلول غیرخالی دارد؛ workbook هزینه فناوری 720 سلول تغییر کرده؛ Figure 4a تعداد 962 سلول تغییر کرده و sheetهای 4d/4g/4j/4m تغییر ساختاری بزرگ دارند. دو uncertainty CSV فقط در v11 اضافه شده‌اند.
+- جدول هزینه فناوری 51 سال از 2021 تا 2070 را دارد؛ learning-rateهای منفی و یک مقدار بسیار بزرگ از نظر قدرمطلق (حدود -0.478) به‌عنوان flag نیازمند ردیابی فرمول ثبت شدند؛ هیچ مقداری اصلاح یا حذف نشد.
+- آرشیو مدل 18142127: ZIP با 54 entry، حجم فشرده 33,619,878 بایت، حجم بازشده 236,471,790 بایت و SHA-256 ثبت‌شده. 13 R script و یک MATLAB source فقط به‌صورت متنی بررسی شدند؛ هیچ کدی اجرا نشد.
+- ممیزی ایستا: مسیرهای مطلق Windows، چند ورودی ناموجود/نامنطبق با نام فایل‌های تولیدشده، نبود dependency lockfile و نبود set.seed در اسکریپت‌های stochastic شناسایی شدند. اجرای مدل و بازتولید عددی تا رفع این موارد تأیید نشده است.
+- گزارش‌ها: `datasets/open-data-2022-plus/validation/18142145/DATA-QA-REPORT.md` و `datasets/open-data-2022-plus/validation/18142127/MODEL-CODE-REVIEW.md`؛ فایل static audit توسط CI تولید می‌شود.
+- رجیستر مرکزی اکنون 18 رکورد و 20 ستون دارد.
+- منبع بعدی طبق ترتیب manifest: Zenodo 15862451 (DLR CoBra high-temperature heat-pump demonstrator)؛ سپس 23158813 (IndustryForge).
+
