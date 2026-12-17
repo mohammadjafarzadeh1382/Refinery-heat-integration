@@ -1,0 +1,7 @@
+﻿source_a,source_b,relationship,handling
+PINCHCO Case 9 compact streams.csv,OpenHENS Eleven-stream-Castillo-et-al-1998-1.csv,same underlying 11-stream Castillo benchmark; different formats/transcription context,"one benchmark lineage, not independent datasets; Case 9 enhanced version adds process/utility boundary metadata and corrected C4 BFW duty"
+PINCHCO Case 16 Bjork-Pettersson 15-stream,OpenHENS Fifteen-stream-Bjork-and-Petterson-2003-1.csv,same 15-stream literature benchmark topology and source values,one benchmark lineage; do not count as two independent industrial datasets
+PINCHCO Case 8 Shenoy 2H2C variants,PINCHCO Case 21 Shenoy 4-stream,same four process streams; utility/shift and optimization context varies,same benchmark family; preserve each source variant and settings separately
+PINCHCO Case 13 Ahmad mid-size,PINCHCO Case 19 Ahmad small,same five-stream temperature topology; heat duties scale approximately 10:1,"scale variants of a related literature problem, not independent plants"
+PINCHCO Case 20 Problem 1,PINCHCO Case 22 Example 1 2018 literature variant,same six-stream values and source mCp; separate literature cross-reference,one stream-data lineage; retain case-specific literature results and provenance
+PINCHCO Case 15 9SP Aromatics,PINCHCO Case 4 9SP Aromatics Table 4.1,same nine streams; Case 4 supplies the reported mCp crosswalk absent from Case 15 Table 15.1,"one 9SP dataset; mCp is source-reported cross-source, not independently derived"

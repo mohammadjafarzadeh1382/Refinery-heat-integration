@@ -1,0 +1,10 @@
+﻿source_file_a,source_file_b,shared_streams,rows_a,rows_b,same_supply_target_temperatures,mean_Q_ratio_a_over_b,max_Q_ratio_deviation,relationship
+Case-13-Ahmad-Mid-Size/streams.csv,Case-19-Ahmad-small/streams.csv,5,5,5,True,9.99999679,0.00052103,shared_topology_scaled_or_partial_variant
+Case-20-Problem-1/streams.csv,Case-22-Example-1-Gundersen-Grossmann/streams-2018-literature-variant.csv,6,6,6,True,1.0,0.0,same_streams_same_duties
+Case-21-Shenoy-4-stream/streams.csv,Case-8-Shenoy-2H2C/streams-table8-1-base.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
+Case-21-Shenoy-4-stream/streams.csv,Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
+Case-21-Shenoy-4-stream/streams.csv,Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
+Case-8-Shenoy-2H2C/streams-table8-1-base.csv,Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
+Case-8-Shenoy-2H2C/streams-table8-1-base.csv,Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
+Case-8-Shenoy-2H2C/streams-table8-2-modified.csv,Case-8-Shenoy-2H2C/streams-table8-3-crisscross.csv,4,4,4,True,1.0,0.0,same_streams_same_duties
+Case-9-Castillo-11-stream/streams-with-mcp-and-flow.csv,Case-9-Castillo-11-stream/streams.csv,11,12,11,True,1.72624406,7.26245651,same_temperatures_but_duty_values_differ

@@ -1,0 +1,5 @@
+﻿file,row,stream_id,severity,issue
+Case-14-Multiple-Utilities/streams.csv,5,HP_Steam,review,missing source temperature or heat duty
+Case-14-Multiple-Utilities/streams.csv,6,MP_Steam,review,missing source temperature or heat duty
+Case-14-Multiple-Utilities/streams.csv,7,LP_Steam,review,missing source temperature or heat duty
+Case-14-Multiple-Utilities/streams.csv,8,Cooling,review,missing source temperature or heat duty
