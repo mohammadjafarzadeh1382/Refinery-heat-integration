@@ -1,6 +1,6 @@
 # وضعیت جاری پژوهش — داشبورد اصلی
 
-**آخرین به‌روزرسانی:** 2026-12-16  
+**آخرین به‌روزرسانی:** 2026-12-17  
 **مخزن:** Japharzadeh/Refinery-heat-integration
 
 ## وضعیت کلان
@@ -16,7 +16,7 @@
 | فاز | عنوان | وضعیت | توضیح |
 |---|---|---|---|
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | فایل‌های کنترل ایجاد شده و README پیوند داده شده؛ تطبیق رجیسترها باقی است |
-| 1 | ممیزی و تثبیت داده | IN_PROGRESS | 10SP1 برای benchmark، Aramco Yanbu برای aggregate case-study و Azzawiya برای HEN/exergy case-study بررسی و ثبت شدند؛ inventory کل مخزن ادامه دارد |
+| 1 | ممیزی و تثبیت داده | IN_PROGRESS | ممیزی 10SP1، Aramco Yanbu، Azzawiya، Canadian FCC، 6H1C و EPA ICR ثبت شده؛ TUM mini-plant فقط metadata-reviewed است؛ inventory کل مخزن و شکاف‌های Historian ادامه دارد |
 | 2 | مرور نظام‌مند ادبیات | NOT_STARTED | منابع پراکنده موجود؛ پروتکل نظام‌مند لازم است |
 | 3 | مدل پایه | NEEDS_REVIEW | کدها و فرمول‌ها باید ممیزی شوند؛ تکمیل مدل تأیید نشده |
 | 4 | مدل Fouling | NEEDS_REVIEW | منابع و پارامترهای منتشرشده موجود؛ مدل یکپارچه و اعتبار آن باید بررسی شود |
@@ -255,4 +255,37 @@ Table 1 جریان‌های گرم/سرد در مقاله دوم فقط به‌�
 
 ### محدودیت و وضعیت کلی
 این Gate فقط برای بازتولید ادبیات و آزمون HRAT/path-combination بسته است. این مورد یک پالایشگاه مستقل جدید نیست؛ داده خام Historian، تاریخچه Fouling/Cleaning، فشارافت متغیر و تأیید اپراتور پالایشگاه در دسترس نیست. Phase 1 کل مخزن همچنان IN_PROGRESS است.
-- پوشه بعدی طبق فهرست واقعی پوشه‌های datasets/: EPA-2011-Refinery-ICR.
+- پوشه بعدی طبق ترتیب الفبایی فهرست واقعی datasets/ برای مرحله بعد: EU28-Industrial-Waste-Heat.
+
+
+## بسته‌شدن ممیزی دیتاست هفتم — EPA-2011-Refinery-ICR — 2026-12-17
+
+**Disposition: CLOSED FOR PUBLIC FACILITY / UNIT / ENERGY-CONTEXT AND SCHEMA REVIEW; OPEN FOR EXPANDED SOURCE ACQUISITION. NOT STREAM-LEVEL HEN; NOT RAW HISTORIAN.**
+
+### آرشیو و اعتبار فایل‌ها
+- 15 فایل اصلی عمومی EPA در repository تأیید شد: یک ACCDB مربوط به Component 1، سه ZIP مربوط به Component 2 و یازده PDF یادداشت‌های docket.
+- Archive validator run 49959101862 — SUCCESS؛ SHA-256، اندازه فایل، امضای PDF/ZIP/ACCDB، docket crosswalk و استخراج‌های Component 3 کنترل شدند.
+
+### Component 1 — شِمای پایگاه Access
+- فایل 59,506,688 بایت؛ SHA-256 برابر `3a0a542b630cab09691b6514e696439e38d476410848d552bbd0cb2542faa171` و منطبق با manifest.
+- Jackcess 5.0.4 و Java 17؛ فقط read-only.
+- 209 جدول، 1,010 تعریف فیلد، 8 نوع داده و صفر خطای inventory.
+- فیلدهای زمینه‌ای اصلی: process throughput / steam demand؛ process-heater heat input، operating hours و air preheat؛ boiler/steam generation capacity و steam pressure؛ cooling-water flow/make-up؛ facility fuel consumption.
+- هیچ جدول روشن stream-level hot/cold، exchanger/HEN-connectivity یا historian time-series در schema شناسایی نشد.
+- هیچ مقدار رکوردی، facility ID یا sample row استخراج نشد. بنابراین این بررسی، schema-level است نه row-level validation.
+
+### Component 3 و مرز داده
+- رونویسی فعلی شامل 9 ردیف منتخب از IV-1A/IV-1B و جدول‌های تجمیعی V-1/V-2/V-3 است؛ 9 ردیف نمونه معادل کل 130 submission نیست.
+- workbook کامل Component 3، companion spreadsheetهای Component 4، دو ACCDB حجیم Component 2 و screening جداگانه submissions 0064–0069 همچنان باز هستند.
+- CBI دریافت، بازسازی یا انتشار نشده است.
+- داده کامل HEN، exchanger duty/area/U/pressure drop و raw historian/fouling series در این آرشیو وجود ندارد.
+
+### شواهد و فایل‌های ثبت‌شده
+- Schema CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872 — SUCCESS.
+- Archive CI: https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959101862 — SUCCESS.
+- خروجی‌ها: `datasets/EPA-2011-Refinery-ICR/component1-schema/generated/`.
+- تحلیل علمی: `datasets/EPA-2011-Refinery-ICR/component1-schema/SCIENTIFIC-SUITABILITY-REVIEW.md`.
+- رکورد master dataset register افزوده شد؛ checklist وظایف باز را صریحاً حفظ می‌کند.
+
+### مرحله بعد
+طبق ترتیب الفبایی پوشه‌های واقعی، مورد بعدی `EU28-Industrial-Waste-Heat` است. این یک منبع زمینه‌ای انرژی صنعتی است و باید از داده‌های واقعی پالایشگاهی و stream-level HEN جدا طبقه‌بندی شود.
