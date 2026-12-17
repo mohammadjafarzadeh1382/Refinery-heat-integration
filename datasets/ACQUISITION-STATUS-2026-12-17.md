@@ -80,3 +80,14 @@ No emails or external requests have been sent. Drafts are stored under requests/
 - No row values were extracted. Schema did not identify dedicated hot/cold HEN stream, exchanger-connectivity or timestamped historian tables.
 - Schema CI [49959125872](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49959125872) — SUCCESS. Generated metadata and scientific interpretation are committed under `datasets/EPA-2011-Refinery-ICR/component1-schema/`.
 - This closes the schema/context review only. Component 3 workbook, Component 4 companion spreadsheets, two oversized Component 2 ACCDB files, screened public facility submissions and independent historian data remain open.
+
+
+## 7. IndustryHeat-EU v1.2.0 — archived and validated
+
+- Public Zenodo record 22728673, version 1.2.0, published 12 September 2026, reference year 2023, CC BY 4.0.
+- Original 79,524-byte ZIP committed with matching publisher MD5 and SHA-256; 62 of 62 members extracted.
+- Archive contents: 56 country/aggregate CSV tables, 392 category rows, 4,704 numeric subsector values and 313 process-category mappings.
+- Independent validator confirmed EU27 final energy 2,222.588337 TWh, useful energy 1,266.026254 TWh, and Chemicals useful energy 299.707184 TWh.
+- Citation correction: use v1.2.0 version DOI 10.5281/zenodo.22728673 and concept DOI 10.5281/zenodo.17414345; original embedded 10.5281/zenodo.17414346 is the stale v1.0.0 DOI and remains preserved unchanged.
+- CI [49938852294](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49938852294) — SUCCESS.
+- Classification: EU27 macro-sector energy context only; no separate refinery subsector, no stream-level HEN, and no raw historian/fouling information. The 100–400°C band cannot be split at 200°C using this dataset.
