@@ -1,0 +1,7 @@
+{
+  "api_version_doi": "10.5281/zenodo.22728673",
+  "api_concept_doi": "10.5281/zenodo.17414345",
+  "embedded_json_citation_doi": "10.5281/zenodo.17414346",
+  "embedded_bibtex_doi": "10.5281/zenodo.17414346",
+  "note": "The original embedded citation fields are preserved unchanged. Use the version DOI from the Zenodo API for v1.2.0; the embedded citation string appears to retain the v1.0.0 version DOI."
+}
