@@ -128,7 +128,7 @@ The article reports the following MRE values for the tested combinations:
 | 250 | 50 | 5 | 7.35% | 9.55% |
 | 250 | 100 | 2.5 | 12.32% | 14.06% |
 
-The abstract rounds the best values to 6.61% training MRE and 8.06% prediction MRE. In time terms, the best configuration uses the most recent 500 h of measurements to forecast the next 50 h with approximately 8% MRE. The authors also report an approximately 11% MRE for extending the forecast to 200 h (about 10 days) using the same measurement history.
+The abstract rounds the best values to 6.61% training MRE and 8.06% prediction MRE. In time terms, the best table configuration uses the most recent 500 h of measurements to forecast the next 50 h with approximately 8% MRE. **The source contains an internal long-horizon reporting inconsistency:** Table 4 reports 14.06% prediction MRE for 250 training samples and 100 prediction samples (200 h at 2 h sampling), while the Results prose reports about 11% MRE for 200 h ahead and the Conclusions state about 11% for an extension to about 10 days. Retain the table result and narrative/conclusion result separately; do not silently select or average them.
 
 The error reported is mean relative error on the calculated fouling trajectory. It is not RMSE in temperature, not error against an independent deposit mass, and not a demonstrated improvement in actual refinery energy consumption.
 
