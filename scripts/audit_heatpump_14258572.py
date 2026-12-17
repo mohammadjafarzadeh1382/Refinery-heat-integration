@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Profile and export the CC BY-NC Zenodo 14258572 heat-pump experiment workbook."""
+from __future__ import annotations
+import csv, json, statistics, re
+from collections import Counter
+from datetime import date, datetime, time
+from pathlib import Path
+from openpyxl import load_workbook
+
+ROOT=Path("datasets/open-data-2022-plus")
+RAW=ROOT/"raw/14258572/Experimental data.xlsx"
+OUT=ROOT/"validation/14258572"
+
+def clean(v):
+    if isinstance(v,(datetime,date,time)): return v.isoformat()
+    if isinstance(v,(str,int,float,bool)) or v is None: return v
+    return str(v)
+
+def nonempty(v):
+    return v is not None and str(v).strip()!=""
+
+def main():
+    if not RAW.is_file(): raise SystemExit(f"Missing raw workbook: {RAW}")
+    OUT.mkdir(parents=True,exist_ok=True)
+    wbv=load_workbook(RAW,read_only=True,data_only=True)
+    wbf=load_workbook(RAW,read_only=True,data_only=False)
+    profiles=[]
+    exported=[]
+    for ws in wbv.worksheets:
+        rows=list(ws.iter_rows(values_only=True))
+        nonempty_rows=[i for i,r in enumerate(rows) if any(nonempty(v) for v in r)]
+        header_idx=next((i for i in nonempty_rows if sum(isinstance(v,str) and nonempty(v) for v in rows[i])>=2),None)
+        if header_idx is None:
+            profiles.append({"sheet":ws.title,"nonempty_rows":len(nonempty_rows),"max_row":ws.max_row,"max_column":ws.max_column,"headers":[]})
+            continue
+        header=rows[header_idx]
+        unit_idx=None
+        if header_idx+1<len(rows):
+            cand=rows[header_idx+1]
+            vals={str(v).strip() for v in cand if nonempty(v)}
+            if vals and all(len(v)<12 and (v in {"°C","K","bar","kPa","Pa","%","W","kW","m3/h","L/min","rpm","kg","g","Hz","-"} or re.fullmatch(r"[A-Za-z0-9/%°._ -]+",v)) for v in vals):
+                unit_idx=header_idx+1
+        data_start=unit_idx+1 if unit_idx is not None else header_idx+1
+        max_col=max(len(r) for r in rows)
+        effective=[j for j in range(max_col) if any(j<len(r) and nonempty(r[j]) for r in rows)]
+        last=max(effective) if effective else -1
+        headers=[str(header[j]).strip() if j<len(header) and nonempty(header[j]) else f"column_{j+1}" for j in range(last+1)]
+        units=[str(rows[unit_idx][j]).strip() if unit_idx is not None and j<len(rows[unit_idx]) and nonempty(rows[unit_idx][j]) else "" for j in range(last+1)]
+        data=[r for r in rows[data_start:] if any(nonempty(v) for v in r)]
+        col_stats=[]
+        for j,h in enumerate(headers):
+            vals=[r[j] for r in data if j<len(r) and r[j] is not None]
+            nums=[float(v) for v in vals if isinstance(v,(int,float)) and not isinstance(v,bool)]
+            col_stats.append({"column":h,"unit":units[j],"nonempty_count":len(vals),"numeric_count":len(nums),"min":min(nums) if nums else None,"max":max(nums) if nums else None,"mean":statistics.fmean(nums) if nums else None})
+        wsf=wbf[ws.title]
+        formulas=sum(1 for row in wsf.iter_rows() for c in row if isinstance(c.value,str) and c.value.startswith("="))
+        keys=[tuple(clean(v) for v in r[:last+1]) for r in data]
+        duplicates=len(keys)-len(set(keys))
+        # Export original header and unit row, with source row number; preserve all nonempty rows.
+        outpath=OUT/(re.sub(r"[^A-Za-z0-9_-]+","_",ws.title.strip())+".csv")
+        with outpath.open("w",newline="",encoding="utf-8-sig") as f:
+            writer=csv.writer(f)
+            writer.writerow(["source_row_1based"]+headers)
+            if unit_idx is not None: writer.writerow(["UNITS"]+units)
+            for k,r in enumerate(rows[data_start:],start=data_start+1):
+                if any(nonempty(v) for v in r):
+                    writer.writerow([k]+[clean(r[j]) if j<len(r) else "" for j in range(last+1)])
+        exported.append({"sheet":ws.title,"csv":outpath.name,"data_rows":len(data),"units_row":unit_idx+1 if unit_idx is not None else None})
+        profiles.append({
+            "sheet":ws.title,"max_row_including_formatting":ws.max_row,"max_column_including_formatting":ws.max_column,
+            "nonempty_rows":len(nonempty_rows),"header_row_1based":header_idx+1,
+            "units_row_1based":unit_idx+1 if unit_idx is not None else None,
+            "data_rows":len(data),"effective_columns":len(effective),"headers":headers,"units":units,
+            "duplicate_full_rows":duplicates,"formula_cells":formulas,"columns":col_stats,
+            "preview":[[clean(v) for v in r[:min(last+1,20)]] for r in rows[:6]]
+        })
+    wbv.close();wbf.close()
+    total_rows=sum(x.get("data_rows",0) for x in profiles)
+    summary={
+        "status":"PROFILED",
+        "zenodo_record":"14258572",
+        "zenodo_doi":"10.5281/zenodo.14258572",
+        "article_doi":"10.1080/23744731.2024.2312798",
+        "license":"CC BY-NC 4.0 — non-commercial use only",
+        "raw_workbook_bytes":RAW.stat().st_size,
+        "sheet_count":len(profiles),
+        "data_rows_across_sheets":total_rows,
+        "sheets":profiles,
+        "exports":exported,
+        "raw_file_modified":False,
+        "boundary":"Experimental brine-to-water heat-pump data, not refinery process or fouling data."
+    }
+    (OUT/"workbook-profile.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+    lines=[
+        "# Zenodo 14258572 — variable-capacity heat-pump workbook profile","",
+        "- Zenodo: https://zenodo.org/records/14258572",
+        "- Peer-reviewed article: https://doi.org/10.1080/23744731.2024.2312798",
+        "- License: CC BY-NC 4.0; non-commercial use only.",
+        "- Zenodo describes 75 experiments; the article's experimental procedure reports 175 test conditions. The workbook row count is profiled below and must be reconciled with this difference.",
+        f"- Workbook sheets: {len(profiles)}; nonempty data rows across sheets: {total_rows}.",
+        "- Raw workbook unchanged; each sheet exported to CSV with source row numbers.",
+        "",
+        "## Sheet inventory",""
+    ]
+    for p in profiles:
+        lines.append(f"### {p['sheet']}")
+        lines.append(f"- Data rows: {p.get('data_rows',0)}; effective columns: {p.get('effective_columns',0)}; duplicate full rows: {p.get('duplicate_full_rows',0)}; formula cells: {p.get('formula_cells',0)}.")
+        if p.get("headers"):
+            lines.append("- Columns: "+", ".join(f"{h} [{u or 'unit not stated'}]" for h,u in zip(p["headers"],p["units"])))
+        lines.append("")
+    lines += [
+        "## Scientific scope","",
+        "The associated paper studies a brine-to-water heat pump using R410A, a variable-speed scroll compressor and an electronic expansion valve. Test conditions include B0W35 and B0W45 water-temperature levels, refrigerant charge variation, compressor speed and part-load capacity. The dataset records temperatures, gauge pressures, volumetric flow rates, compressor electric power and atmospheric pressure.",
+        "",
+        "This is useful for heat-pump thermodynamic and measurement-pipeline testing, not refinery HEN or fouling validation. The non-commercial license must be respected. Sensor positions are in Figure 1 and sensor types/accuracies in Table 2 of the article.",
+        ""
+    ]
+    (OUT/"WORKBOOK-PROFILE.md").write_text("\n".join(lines),encoding="utf-8")
+    print(f"Profiled {len(profiles)} sheets and {total_rows} data rows; raw workbook unchanged.")
+
+if __name__=="__main__":
+    main()
