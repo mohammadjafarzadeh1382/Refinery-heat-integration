@@ -109,6 +109,9 @@ def main():
    "detail_keys_resolve_to_unit_master":True,"300_control_rows_per_unit":True,"120_hx_rows_per_unit":True,
    "all_hx_inlet_above_outlet":True,"one_label_per_unit":True,"blending_has_no_refinery_linkage":True},
   "disposition":"SYNTHETIC SOFTWARE TEST FIXTURE ONLY; EXCLUDE FROM MEASURED REFINERY DATA AND INDUSTRIAL VALIDATION"}
+ with (OUT/"data-quality-flags.csv").open("w",encoding="utf-8-sig",newline="") as f:
+  fields=["table","row_number","record_key","field","value","severity","rule"]
+  writer=csv.DictWriter(f,fieldnames=fields); writer.writeheader(); writer.writerows(quality_flags)
  (OUT/"profile-summary.json").write_text(json.dumps(profile,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
  lines=["# OIL-019 sample — independent profile and structural QA","","**Classification:** synthetic sample; not measured refinery data.",
   "**Pinned revision:** a57667616d96ded1ea754097b08ae5c0871013b8.","**License:** CC-BY-NC-4.0 (non-commercial only).","",
