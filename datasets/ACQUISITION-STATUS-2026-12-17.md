@@ -225,7 +225,7 @@ No emails or external requests have been sent. Drafts are stored under requests/
 
 ## 17. Zenodo 14059681 / 18142145 / 18142127 — refinery decarbonization v3/v11 and model archive
 
-- v3 record 14059681 and v11 record 18142145 share concept DOI 10.5281/zenodo.11200978; model-code record 18142127 is the associated model artifact under the same concept DOI. A prior repository metadata value 10.5281/zenodo.11200961 was incorrect and has been corrected against the official Zenodo record pages.
+- v3 record 14059681 and v11 record 18142145 share concept DOI 10.5281/zenodo.11200961; model-code record 18142127 is the associated model artifact under the same concept DOI. The Zenodo records API conceptdoi field is 10.5281/zenodo.11200961. The landing pages separately display 10.5281/zenodo.11200978 in related-work/identifier metadata; it is not the concept DOI.
 - v11 data: seven XLSX workbooks and two uncertainty CSVs. v3 is retained separately; raw source files were not overwritten.
 - Process-unit emissions workbook: 1,062 unique refinery IDs; 10 regions; 10 configuration labels; no blank cells in the nine data fields. IDs match Figure 4a exactly for all 1,062 records.
 - Version comparison: process-unit emissions workbook has zero changed non-empty cells; technology-cost workbook has 720 changed cells; Figure 4a has 962 changed cells; Figure 4d/4g/4j/4m have substantial row-count changes; two uncertainty CSVs are new in v11.
