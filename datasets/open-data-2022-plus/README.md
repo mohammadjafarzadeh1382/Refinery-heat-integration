@@ -85,3 +85,13 @@ The raw workbooks remain unchanged. The normalized exports preserve source file,
 - [B0W45 source-sheet export](validation/14258572/B0W45.csv)
 
 The workbook and article both contain 175 test conditions (96 B0W35 and 79 B0W45), while the Zenodo description says 75 experiments. This metadata discrepancy remains flagged. License is CC BY-NC 4.0; non-commercial use only. This is a heat-pump benchmark, not refinery or fouling data.
+
+
+### Zenodo 6405324 — supercritical CO2 tripartite gas cooler
+
+- [Source and scientific-scope review](validation/6405324/SOURCE-REVIEW.md)
+- [Workbook profile](validation/6405324/WORKBOOK-PROFILE.md)
+- [Machine validation summary](validation/6405324/validation-summary.json)
+- [Derived inlet/outlet deltas](validation/6405324/derived-deltas.csv)
+
+This is a supercritical-CO2 brazed-plate heat-exchanger benchmark (DHW, SH and combined modes), not refinery or fouling data.
