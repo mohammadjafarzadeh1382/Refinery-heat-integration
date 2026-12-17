@@ -1,6 +1,6 @@
 # Data acquisition and completion tracker
 
-**Last reviewed:** 16 December 2026  
+**Last reviewed:** 17 December 2026  
 **Repository:** https://github.com/Japharzadeh/Refinery-heat-integration
 
 This tracker separates data already present, public source material, and data requiring author/owner permission. A paper reporting a dataset does not mean its row-level file is present here.
@@ -157,3 +157,28 @@ Run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/496800
 - CI run https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49879451515 SUCCESS; tested commit 38e6a8a8d8d1ca73f9e45cad3622ec64328291bd; artifact 17037643252.
 - Disposition: literature-case reproduction/HRAT regression only; not a new independent refinery and not raw Historian/fouling data.
 - Next directory in alphabetical order: EPA-2011-Refinery-ICR.
+
+
+## Verified additions and corrections — 17 December 2026
+
+### IndustryHeat-EU v1.2.0
+- CI run 49939128053 succeeded. The pinned v1.2.0 archive contains 56 CSV tables, 28 geographic regions and 313 process-to-energy-group mappings.
+- Archive integrity and ZIP/MD5/SHA-256 checks passed. A version/DOI metadata discrepancy inside the archive is documented.
+- Classification: macro industrial energy-context data only. It is not refinery-specific and contains no stream-level HEN or exchanger measurements. Keep outside the canonical refinery stream table.
+
+### OIL-019 XpertSystems synthetic refinery sample
+- Pinned source revision: a57667616d96ded1ea754097b08ae5c0871013b8; CC-BY-NC-4.0.
+- Eight CSVs / 210,820 rows / 30 refinery IDs / 360 units / 14,750,463 raw CSV bytes archived under datasets/synthetic-refinery-data/OIL-019-XpertSystems/.
+- Independent CI structural checks pass: schemas/row counts, unit foreign keys, 300 control snapshots per unit, 120 HX records per unit, cooling temperature direction, one label per unit and timestamp parsing.
+- One physically impossible value was identified: cracking conversion_pct = 102.17% at source row 4953 (unit REF_0011_UNIT_003). Original source row is preserved; it is flagged and must not be silently corrected.
+- Publisher disclosures also make this unsuitable for meaningful supervised label prediction, fouling-progression modelling, tray-profile physics validation or independent industrial validation. Keep only as a synthetic software/pipeline test fixture; the CC-BY-NC-4.0 licence is non-commercial.
+
+### Oil-field treatment/stabilization OPSU 2026 — published table transcription
+- Kaldybayeva et al. (2026), Energies 19(3), 685, DOI 10.3390/en19030685. This is an oil-field preparation/stabilization unit, not a refinery.
+- The publisher-indexed HTML text made Table 1's six process streams and the published Tables 2–4 accessible. Transcriptions are now archived in datasets/Oilfield-treatment-stabilization-2026/streams/ and processed/.
+- Reproducible CI recalculates CP = mass flow × Cp / 3.6 and exchanger areas A = Q/(LMTD×K×0.9). All Table 2/3 exchanger areas reproduce within 2%.
+- Source caveats: Table 1 stream 4 duty printed as “15.373” is interpreted as 15,373 kW from CP×ΔT but awaits author workbook confirmation; Table 4 utility capacities appear scaled by ×10; Table 4 annual cost arithmetic differs by USD 60; the reported project utility target differs by about 5 kW depending on the section/table used; Table 5 remains image-only. Source values are preserved.
+- Supporting data remain available from the corresponding author upon request. This is a published engineering benchmark, not raw historian data or time-series fouling validation.
+
+### Current acquisition boundary
+The three additions above do not close the outstanding raw-data requests. Preem LYR, Rijeka 61,170-point series, the 1,240-day fouling series, Swedish 212-stream table and Suez detailed stream table remain unavailable pending author/owner delivery and reuse permission. No emails have been sent. Do not mark the overall collection or independent industrial validation as complete.
