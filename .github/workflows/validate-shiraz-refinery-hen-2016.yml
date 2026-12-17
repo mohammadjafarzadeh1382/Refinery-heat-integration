@@ -1,0 +1,23 @@
+name: Validate Shiraz refinery 2016 HEN evidence
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "datasets/Shiraz-refinery-distillation-2016/**"
+      - ".github/workflows/validate-shiraz-refinery-hen-2016.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source tables and engineering reproductions
+        run: python datasets/Shiraz-refinery-distillation-2016/validate_shiraz_hen.py
