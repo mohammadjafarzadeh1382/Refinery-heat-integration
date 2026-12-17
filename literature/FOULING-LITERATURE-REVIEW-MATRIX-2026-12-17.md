@@ -23,6 +23,8 @@
 
 | FOU-12 | Rimac & Ujević Andrijić (online 2024 / issue 2025), *Monitoring of Heat Exchangers in Preheat Trains Using Neural Networks*, Petroleum Science and Technology 43(19), 2609–2627. DOI: https://doi.org/10.1080/10916466.2024.2399738 | Continuous process data plus laboratory crude-property measurements; acknowledges INA/MOL Rijeka. Asset count/tags, row count, cadence and date range not established from accessible abstract. | Clean outlet-temperature prediction; derived fouling resistance and effectiveness decline. Exact predictor list unavailable. | Neural-network models for shell-and-tube exchangers and moving-window NN. Abstract reports ~97% correlation on train/test and MSE ~0.002 / 0.003. | Reports gradual prediction/measurement divergence, increasing fouling resistance and ~20% effectiveness decline. | Same Rijeka acknowledgement and research team as FOU-01/FOU-11. Exact asset and data overlap unresolved; do not count as an independent dataset. Full text remains to be acquired. |
 
+| FOU-13 | Rimac & Ujević Andrijić (2022), “Fouling Deposition Monitoring Using Neural Network Models with Estimated Unmeasured Process Variables in Crude Oil Pre-Heat Heat Exchangers”, XIV Meeting of Young Chemical Engineers, Book of Abstracts, printed p. 43. | Conference poster abstract; describes a crude-oil preheat exchanger set and a schematic with two serial exchangers E005A/E005B. Graph shows ~0–60,000 min; this is not a verified row count or sampling cadence. Refinery identity and historian period not stated. | Neural-network soft sensor estimates unmeasured hot-stream inlet temperatures from surrounding known variables, exchanger design equations and crude physicochemical properties; used to infer fouling factor/trend. | Abstract and schematic/plots only; no architecture, row-level dataset, train/test split or quantitative validation details disclosed. | Illustrates combining soft sensing with fouling monitoring where a key process temperature is not measured. | Not equivalent to the single-exchanger 61,170-row Sensors 2025 dataset. E005A/E005B asset identity and overlap with other Rijeka publications remain unverified. Conference evidence, not an independent open dataset. |
+
 ## 2. Evidence classification
 
 | Evidence class | Studies | Permitted interpretation |
@@ -110,3 +112,12 @@ The Petroleum Science and Technology paper (online 2024 / issue 2025) and the Se
 - The 2024-online/2025-issue Petroleum Science and Technology paper (FOU-12) adds moving-window NN; it acknowledges INA/MOL Rijeka and reports ~97% correlation, MSE ~0.002/0.003 and ~20% effectiveness decline. Asset/tag/row overlap remains unknown.
 - A 69-page 2024 master's thesis by Filip Vretenar is identified in the University of Zagreb repository; its title/keywords mention NN and XGBoost, but full text has not yet been reviewed.
 - Distinguish the two-exchanger soft-sensor work from the detailed single-exchanger 2025 dataset. Do not equate asset scope without tag-level evidence.
+
+
+## 10. 2022 conference poster: E005A/E005B soft-sensor detail — 2026-12-17
+
+- Full abstract and schematic extracted from the official XIV Meeting of Young Chemical Engineers Book of Abstracts, printed p. 43.
+- Two serial exchangers are explicitly labelled E005A and E005B. The work estimates unmeasured hot-stream inlet temperatures using surrounding known variables, exchanger design equations and crude-oil physicochemical properties, then estimates fouling factor/trend using NN.
+- The graph spans approximately 60,000 minutes. This is not a confirmed row count, sample interval or exact observation period.
+- The abstract does not identify the refinery, report the data dictionary or explain validation. Do not equate this two-exchanger poster with the 2025 one-exchanger Sensors dataset.
+- Added FOU-13. Full extraction is in the research chronology document.
