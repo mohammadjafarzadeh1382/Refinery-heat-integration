@@ -18,7 +18,7 @@
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | بازبین انسانی مستقل هنوز منصوب نشده؛ بعضی وظایف حاکمیتی و مسئولیت‌ها باز هستند |
 | 1 | ممیزی منابع عمومی شناسایی‌شده | CLOSED_WITH_SCOPE_LIMITS | ممیزی منابع عمومی در دامنه فعلی بسته شد؛ موارد raw Historian و فایل‌های author-request-only به‌عنوان محدودیت بیرونی ثبت شده‌اند؛ جامعیت مطلق اینترنت ادعا نمی‌شود |
 | 2 | طراحی پژوهش و مرور شکاف ادبیات | IN_PROGRESS | منشور طراحی، سؤال‌ها/فرضیه‌ها، case-selection register و novelty map نسخه 1 در GitHub ثبت شده‌اند؛ PRISMA و جست‌وجوی چندپایگاهی هنوز تکمیل نشده |
-| 3 | مدل پایه | NOT_STARTED_FOR_DESIGN_V1 | ابتدا فرمول‌بندی و انتخاب داده نهایی؛ سپس پیاده‌سازی و آزمون |
+| 3 | مدل پایه | IN_PROGRESS — PTA v0.1.0 on feature branch; local tests/schema pass, GitHub Actions pending | پیاده‌سازی ثابت-CP و شش اجرای اولیه برای Shiraz/Zawia ثبت شده؛ benchmark خارجی مستقل و اجرای CI هنوز باز است |
 | 4 | مدل Fouling | CONDITIONAL / INPUT_AUDIT_REQUIRED | REF-X تنها نامزد فعلی مدل‌سازی مشروط است؛ قبل از شبیه‌سازی باید کفایت متغیرهای ورودی تأیید شود |
 | 5 | Data Reconciliation و Uncertainty | DESIGN_IN_PROGRESS | پروتکل تفکیک variability، epistemic/source ambiguity و model-parameter uncertainty تعریف اولیه شده؛ پیاده‌سازی نشده |
 | 6 | Optimization | DEFERRED_PENDING_NOVELTY | از بازتولید صرف الگوریتم cleaning schedule اجتناب می‌شود؛ دامنه پس از novelty review تعیین می‌شود |
@@ -1436,3 +1436,30 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - این سه مورد، سه مجموعه Historian مستقل نیستند و هیچ‌کدام اعتبارسنجی مستقل حسگر/داده خام را فراهم نمی‌کنند.
 - G2 فقط برای شروع پیاده‌سازی PTA به‌صورت PROVISIONAL GO است؛ بازبینی مستقل رونویسی‌ها، مرزبندی جریان‌ها، مجوزها و checklist سند هنوز لازم است.
 - Fouling و temporal validation همچنان از این تصمیم عبور نکرده‌اند.
+
+
+## اجرای اولیه الگوریتم Pinch — 2026-12-18
+
+**وضعیت:** PTA v0.1.0 روی شاخه \`feature/pta-engine-v0.1\` ایجاد شده و Pull Request برای بازبینی آماده‌سازی می‌شود؛ هنوز به \`main\` ادغام نشده است.
+
+### خروجی‌های ثبت‌شده
+- ماژول \`pta.py\` با الگوریتم heat-cascade برای جریان‌های sensible با CP ثابت.
+- 12 آزمون واحد محلی موفق؛ آزمون‌های تحلیلی دستی، edge case، invariance ترتیب جریان، split-stream، scaling، و ورودی ناقص.
+- schema خروجی JSON و اسکریپت بازتولید با کنترل SHA-1 فایل منبع.
+- شش اجرای اولیه: یک اجرای Shiraz با ΔTmin منبع 22.3°C و پنج اجرای حساسیت Zawia در 10، 15، 20، 25 و 30°C.
+- خلاصه نتایج و manifest provenance ثبت شده‌اند.
+- اجرای محلی compileall و اعتبارسنجی schema برای شش خروجی موفق بوده‌اند؛ این‌ها هنوز نتیجه GitHub Actions نیستند.
+
+### محدودیت‌های قطعی
+- Shiraz و Zawia فقط رونویسی جداول steady-state هستند؛ raw Historian، سری زمانی fouling و اعتبارسنجی مستقل سنسوری محسوب نمی‌شوند.
+- QHmin بسیار کوچک Shiraz (0.273 kW در مبنای CP×ΔT) با دقت/مبنای اعداد چاپ‌شده پایدار نیست؛ sign عدم‌توازن میان مبنای duty چاپ‌شده و CP×ΔT تغییر می‌کند.
+- مقایسه عددی با benchmark آکادمیک مستقل هنوز تکمیل نشده است؛ CP خالی 10SP1 از Q/ΔT استنتاج نشده است.
+- اجرای Zawiya CDU به انتخاب نسخه و تأیید مسیر/ورودی دقیق نیاز دارد.
+- GitHub Actions هنوز باید اجرا و logهای آن بررسی شوند؛ نتیجه CI تا زمان مشاهده run ثبت نمی‌شود.
+- بازبین مستقل انسانی منصوب نشده و اعتبارسنجی صنعتی مستقل همچنان باز است.
+
+### وضعیت مرحله‌ای
+- PTA core + local tests: COMPLETED FOR v0.1.0 (local).
+- Source-hash-guarded case runner + six initial runs: COMPLETED locally.
+- GitHub publication: branch created; PR/merge and CI verification pending.
+- External literature benchmark, third refinery case, independent review: PENDING.
