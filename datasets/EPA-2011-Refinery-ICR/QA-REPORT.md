@@ -148,3 +148,29 @@ A passing CI run establishes integrity of the committed files and internal trans
 - Generated inventory commit: `3b2e0c6318211740244cf587f2924b12340de0d8`.
 
 The dataset is accepted for public refinery facility/unit and energy-context use, alongside the limited Component 3 feed-chemistry transcriptions. It is **not** accepted as a stream-level HEN benchmark or raw historian validation dataset.
+
+
+## 7. Component 2 ZIP member-level audit — 17 December 2026
+
+Three public ZIP packages were opened read-only and every file member was hashed separately. The original ZIP files remain unchanged.
+
+| Package | ZIP member entries | Files | Directories | File bytes after decompression | Member types |
+|---|---:|---:|---:|---:|---|
+| Revised all-pollutant inventory | 1 | 1 | 0 | 597,458,944 | 1 ACCDB |
+| HEM risk-model inputs | 113 | 104 | 9 | 93,224,448 | 104 XLS |
+| Refinery aerial maps | 143 | 143 | 0 | 5,226,933 | 142 KMZ + 1 XLSX |
+| **Total** | **257** | **248** | **9** | **695,910,325** | |
+
+Results:
+- All 248 file members have a SHA-256 recorded.
+- All parent ZIP CRC checks pass.
+- No duplicate member names, unsafe member paths, encrypted files or nested archive files were found.
+- The all-pollutant ZIP contains one 597.46 MB ACCDB. The separate HAP-only ACCDB (220.07 MB) is a distinct EPA package and is still not mirrored.
+- The HEM and refinery-map packages are risk-model/supporting geospatial materials, not thermal stream data.
+
+Machine-readable outputs:
+- validation/component2-zip-profile.csv
+- validation/component2-zip-member-inventory.csv
+- validation/epa-icr-deep-audit-summary.json
+
+The ACCDB member is being prepared for a separate, temporary, read-only schema inventory. It will be extracted only to a CI temporary directory; the uncompressed binary will not be committed as a duplicate and no row values will be exported. A schema-level keyword screen is a discovery aid only, not proof of process measurement or HEN suitability.
