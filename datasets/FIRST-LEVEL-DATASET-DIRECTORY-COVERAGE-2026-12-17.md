@@ -1,70 +1,142 @@
-# First-level dataset-directory documentation coverage — reconciled 2026-12-17
+# Full dataset-folder and QA-document audit — 2026-12-17
 
-## Snapshot and method
+**Repository:** Japharzadeh/Refinery-heat-integration  
+**Branch:** main  
+**Tree baseline before this audit's documentation additions:** 090384054dff6f9571a2f598fa11e2ff014da777  
+**Audit scope:** all first-level directories under datasets/, every QA-named document in the tree, README presence, validators, review artifacts, data provenance and folder role.  
+**Audit type:** repository-wide structural/documentary review; not a claim that every source value was independently recalculated or every binary re-hashed.
 
-This is a refreshed recursive Git-tree inventory of every first-level directory immediately under datasets/, taken from main at commit `3653e2a60c1f3bc7cde15f83af1916fae3bc6aa1`. The Git tree contains **1,228 tracked files** and **224 directory entries**; datasets/ contains **47 first-level directories**.
+## 1. Current inventory and coverage
 
-For each dataset directory, the inventory records tracked file count and bytes, presence of a root-level README.md, review/QA-named artifacts, data-like file count, formats, and a coverage class. Review artifacts are files whose names contain QA, REVIEW, or VALIDATION-REPORT and whose extension is Markdown or JSON. Data-like formats counted are CSV, JSON, XLS/XLSX, PDF, ZIP, ACCDB, DAT, GZ, Parquet, SQLite and DB. This is a directory-presence scan, not a scientific assessment.
+- First-level directories: **47**
+- Tracked files under datasets/: **1106** (pre-audit baseline)
+- Root README present: **47/47**
+- QA-named artifacts: **62** across **46** first-level folders.
+- Folders with at least one validation script: **23**
+- Folders with an explicit source/scientific review artifact: **15**
+- The remaining first-level folder without a separate QA artifact is industrial-case-studies, a container whose two child case folders have their own README and are qualitative/non-tabular examples.
 
-## Coverage totals
+The full machine-readable inventory is in FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv. It records file count/bytes, README, QA, validator and review paths separately. Folder count is not dataset count: aliases, containers, staging layers, multi-source collections and related publication versions must not be double-counted.
 
-| Coverage class | Folders | Meaning |
-|---|---:|---|
-| HAS_REVIEW_OR_QA_ARTIFACT | 28 | At least one matching review/QA-named artifact exists |
-| README_ONLY | 16 | Root README exists; no matching review/QA artifact was detected |
-| NO_REVIEW_ARTIFACT | 2 | No root README or matching review/QA artifact was detected |
-| NAVIGATION_ALIAS | 1 | Navigation-only alias; not a separate dataset |
-| **Total** | **47** | All first-level dataset directories on the snapshot commit |
+## 2. First-level folder matrix
 
-## Reconciliation against the prior inventory
+| Folder | Files | Root README | QA artifacts | Validators | Role |
+|---|---:|---|---:|---:|---|
+| 10SP1 | 9 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Aramco-Yanbu-VDU-B1001-2022 | 9 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Azzawiya-refinery-CDU-exergy-2026 | 17 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Canadian-FCC-refinery-2012 | 22 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Crude-preheat-train-6H1C-literature-case | 24 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| EPA-2011-Refinery-ICR | 36 | Yes | 1 | 4 | SOURCE_OR_BENCHMARK_FOLDER |
+| EU28-Industrial-Waste-Heat | 2 | Yes | 1 | 0 | NAVIGATION_ALIAS |
+| EU28-industrial-waste-heat-2020 | 14 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| INA-MOL-Rijeka-2025 | 6 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| IndustryHeat-EU-2026 | 82 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Japan-four-refineries-2022 | 4 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Kaduna-refinery-VDU-pinch-2021 | 11 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Kuwait-refinery-CDU-preheat-train-2021 | 21 | Yes | 1 | 2 | SOURCE_OR_BENCHMARK_FOLDER |
+| Nynas-refinery-2011 | 8 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Oilfield-treatment-stabilization-2026 | 14 | Yes | 2 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| OpenHENS-benchmarks | 29 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| PINCHCO-Benchmarks | 74 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| PINCHCO-Case-23-Bandar-Imam | 8 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| PINCHCO-Case-24-Crude-Fractionation | 8 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| PINCHCO-literature-problems-2018 | 38 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| PINCHCO-small-network-benchmarks-2018 | 43 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| Polish-CDU-26-exchanger-fouling-2018 | 4 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Preem-LYR-2013 | 8 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Preem-LYR-HCU-2015-transcription | 5 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Refinery-Fouling-Time-Series | 2 | Yes | 1 | 0 | NAVIGATION_ALIAS |
+| Shiraz-refinery-distillation-2016 | 8 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| Suez-refinery-ADU-2023 | 7 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| Swedish-Refinery-212-Streams | 2 | Yes | 1 | 0 | NAVIGATION_ALIAS |
+| Swedish-refinery-2020 | 9 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| Zawia-refinery-2026 | 6 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| Zawiya-refinery-CDU-2022-Rahouma | 5 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| Zawiya-refinery-CDU-2026 | 4 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| continuous-distillation-miniplant-2025 | 36 | Yes | 1 | 1 | SOURCE_OR_BENCHMARK_FOLDER |
+| independent-historian-validation | 16 | Yes | 1 | 1 | SUPPORT_CONTAINER |
+| industrial-case-studies | 3 | Yes | 0 | 0 | SUPPORT_CONTAINER |
+| industrial-refinery-fouling | 47 | Yes | 7 | 7 | MULTI_CASE_EVIDENCE_PARENT |
+| min-matches-benchmarks | 141 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| normalized | 17 | Yes | 1 | 1 | DERIVED_HARMONIZATION_LAYER |
+| open-data-2022-plus | 184 | Yes | 10 | 0 | MULTI_SOURCE_COLLECTION |
+| open-industrial-historian | 3 | Yes | 1 | 0 | SUPPORT_CONTAINER |
+| processed | 34 | Yes | 1 | 0 | SUPPORT_CONTAINER |
+| raw-public-binaries | 25 | Yes | 1 | 0 | SUPPORT_CONTAINER |
+| recovered-public | 5 | Yes | 1 | 0 | SUPPORT_CONTAINER |
+| refinery-fouling-2025 | 9 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| refinery-preheat-train-2020 | 5 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| refinery-preheat-train-dynamic-model-2022 | 6 | Yes | 1 | 0 | SOURCE_OR_BENCHMARK_FOLDER |
+| synthetic-refinery-data | 20 | Yes | 1 | 0 | SUPPORT_CONTAINER |
 
-The earlier 43-row CSV omitted four directories that already existed in the repository: INA-MOL-Rijeka-2025, Japan-four-refineries-2022, Polish-CDU-26-exchanger-fouling-2018 and open-industrial-historian. The first three already had QA packages; the historian source register already had a README and acquisition register.
+## 3. QA documents reviewed
 
-The uppercase EU28-Industrial-Waste-Heat folder is a navigation alias for the canonical EU28-industrial-waste-heat-2020 folder. It is not a second dataset.
+All QA-named documents found in the repository tree were opened and reviewed for scope, disposition, limitations, source classification and claims of validation. The reports cover:
+- Published HEN/pinch benchmarks: 10SP1, PINCHCO Cases 23/24, PINCHCO benchmark collections, OpenHENS, literature-problem and small-network collections, minimum-matches archive.
+- Industrial published cases: Aramco/Yanbu, Azzawiya exergy, Canadian FCC, crude preheat 6H1C, Kaduna, Kuwait, Nynas, Shiraz, Suez, Swedish, Zawia and Zawiya versions.
+- Fouling evidence families: Rijeka, Brazil/Apio, EORC/Esfahan, Petrobras, Preem/US, REF-X, TOTAL Normandy/Grandpuits and Polish CDU.
+- Experimental/non-refinery datasets: TUM continuous-distillation mini-plant, CoBra, heat-pump and supercritical-CO2 experimental datasets, IndustryHeat-EU and IndustryForge.
+- Multi-source and support packages: EPA ICR, normalized stream layer, raw public binaries, recovered-public staging, open industrial Historian source register, independent-Historian intake protocol, synthetic OIL-019 sample.
 
-The current scan includes the QA package under independent-historian-validation. That package audits protocol and intake schemas only; raw historian data remain unavailable.
+## 4. Newly added standardized QA documentation
 
-## README-only directories requiring scientific-scope review
+The following missing or non-standardized QA dossiers were added during this audit:
+- normalized/QA-REPORT.md
+- Zawia-refinery-2026/QA-REPORT.md
+- Zawiya-refinery-CDU-2022-Rahouma/QA-REPORT.md
+- Zawiya-refinery-CDU-2026/QA-REPORT.md
+- Kaduna-refinery-VDU-pinch-2021/QA-REPORT.md
+- refinery-fouling-2025/QA-REPORT.md
+- refinery-preheat-train-2020/QA-REPORT.md
+- refinery-preheat-train-dynamic-model-2022/QA-REPORT.md
+- raw-public-binaries/QA-REPORT.md
+- open-industrial-historian/QA-REPORT.md
+- recovered-public/QA-REPORT.md
+- processed/quality-and-normalization/QA-REPORT.md
+- EU28-Industrial-Waste-Heat/QA-REPORT.md (alias disposition)
+- Swedish-Refinery-212-Streams/QA-REPORT.md (availability-index disposition)
+- Refinery-Fouling-Time-Series/QA-REPORT.md (availability-index disposition)
 
-- `datasets/normalized`
-- `datasets/open-industrial-historian`
-- `datasets/Preem-LYR-2013`
-- `datasets/Preem-LYR-HCU-2015-transcription`
-- `datasets/raw-public-binaries`
-- `datasets/refinery-fouling-2025`
-- `datasets/Refinery-Fouling-Time-Series`
-- `datasets/refinery-preheat-train-2020`
-- `datasets/refinery-preheat-train-dynamic-model-2022`
-- `datasets/Shiraz-refinery-distillation-2016`
-- `datasets/Suez-refinery-ADU-2023`
-- `datasets/Swedish-refinery-2020`
-- `datasets/Swedish-Refinery-212-Streams`
-- `datasets/Zawia-refinery-2026`
-- `datasets/Zawiya-refinery-CDU-2022-Rahouma`
-- `datasets/Zawiya-refinery-CDU-2026`
+README navigation was also added for the industrial-case-studies, processed, recovered-public, synthetic-refinery-data and independent-historian-validation containers.
 
-## Directories without a root README or matching review/QA artifact
+## 5. High-priority scientific findings retained
 
-- `datasets/industrial-case-studies`
-- `datasets/recovered-public`
+1. **Normalized stream layer:** 223 records; reported staging screen has 207 pass, 10 review, 2 fail and 4 not testable. It is not a physically homogeneous or raw Historian dataset. PINCHCO Case 23 C10 remains a major source discrepancy (~13.0444%).
+2. **Zawiya CDU lineage:** 2022, 2024 and 2026 publications concern one refinery case family, not three independent refineries. The 2022 C-1/C-2 duty conflicts remain preserved; 2024/2026 values match at published precision.
+3. **Zawia catalytic reformer:** seven published streams pass arithmetic screening (maximum 0.00753%); the prose/Table 2 exchanger-count mismatch remains unresolved.
+4. **Rijeka:** 61,170 rows and five-minute interval are source-reported; raw timestamps and values are not in the repository.
+5. **REF-X:** 1,240 daily points and 22 channels are source-reported; raw time-series panel is not archived. The 2020 and 2022 publications are one related hot-end network family.
+6. **Preem/Swedish:** 31 rows in the 2014 Part II/HCU crosswalk are a subset/lineage family; they do not replace the complete 212-stream Swedish table.
+7. **Petrobras:** the 70-row source-evidence ledger is source-level evidence; raw historian and exact 25-vs-35 exchanger boundary remain unresolved.
+8. **Synthetic OIL-019:** generated data only; never use as measured refinery validation.
+9. **CoBra/TUM/heat-pump/CO2 experimental data:** retain their separate physical-system labels; they are not refinery historian datasets.
+10. **Raw public binary archive:** manifest contains 25 attempts, 22 successful downloads and 3 failures; successful manifest byte sum is 163,089,034. This audit reconciled manifest metadata, not a fresh binary re-hash.
 
-These are filename/presence flags only. A directory can contain other useful documents even if no QA/review-named artifact is detected.
+## 6. Standardization and acceptance rules
 
-## Interpretation cautions
+- QA artifact presence is not a scientific PASS. Each report's scope/disposition governs.
+- Every source row must retain source file, table/page, original units, transformation, uncertainty and reuse status.
+- A derived duty/CP cannot validate the quantity from which it was calculated.
+- A source-reported observation count is not a local row count.
+- A published steady-state table is not a time series.
+- Raw, published transcription, digitized, derived, simulated, laboratory and synthetic evidence must remain separate.
+- A folder with no QA report is not automatically a failed dataset; aliases and containers receive explicit non-dataset dispositions.
+- No missing source values, tags, timestamps, events or properties may be inferred to make a dataset appear complete.
 
-1. A review artifact's presence is not a PASS and does not prove that every file under its parent directory was reviewed.
-2. Directory count is not dataset count: containers, aliases, collections, normalized stores and supporting archives remain separate.
-3. Related publications and reused plant campaigns must continue to be deduplicated by evidence lineage, not folder count.
-4. Raw historian, published transcription, derived, simulated, laboratory and synthetic records remain separate evidence classes.
-5. The inventory does not imply that missing proprietary data have been acquired or that independent industrial validation is complete.
+## 7. Remaining blockers
 
-## Machine-readable detail
+- No authorized raw refinery Historian cohort is available for independent cross-refinery validation.
+- Author/owner data requests remain drafts unless a verifiable send receipt exists.
+- Rights/redistribution terms remain unresolved for selected sources, including Preem, REF-X and source tables with restrictive licences.
+- PINCHCO Case 23 C10, Zawiya 2022 C-1/C-2 and other documented source conflicts require authoritative correction or remain flagged.
+- GitHub Actions execution on the latest audit commits must be verified from actual runner steps/logs; prior CI success is commit-specific.
 
-See FIRST-LEVEL-DATASET-DIRECTORY-COVERAGE-2026-12-17.csv for all 47 directories and the current file/byte counts, artifact paths, data-like counts and formats.
+## 8. Audit disposition
 
-**Status:** FIRST-LEVEL DIRECTORY COVERAGE RECONCILED AGAINST THE CURRENT MAIN TREE; SCIENTIFIC SOURCE REVIEWS, RAW-DATA ACQUISITION AND MASTER-REGISTER RECONCILIATION REMAIN OPEN.
+**STRUCTURAL DIRECTORY COVERAGE: COMPLETE for all 47 first-level folders.**  
+**QA DOCUMENT REVIEW: COMPLETE for all 62 QA-named artifacts found before the standardized additions.**  
+**STANDARDIZED QA GAP CLOSURE: COMPLETED for scientific folders and explicit alias/support dispositions.**  
+**SCIENTIFIC DATA VALIDATION AND RAW-DATA ACQUISITION: NOT COMPLETE.**
 
-
-## Automated verification
-- Repository inventory and first-level dataset coverage CI: run 50087894072 — SUCCESS.
-- Master dataset register integrity CI: run 50087894041 — SUCCESS.
+The audit does not claim independent industrial validation, raw historian acquisition, author confirmation or a fresh binary-level hash run.
