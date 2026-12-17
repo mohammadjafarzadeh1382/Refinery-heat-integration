@@ -1,0 +1,6 @@
+stream_id,supply_temperature_C,target_temperature_C,heat_duty_kW,U_f_kW_m2_K,mCp_kW_K_reported,mass_flow_t_per_h,direction,source_description,boundary_role,source_table_classification,source_locator
+H4,180,77,62.799,1.5,0.6097,0.520,hot,Condensate from steam,utility_related,utility_related,PINCHCO Case 10 Table 10.1
+H5,180,179,292.70,0.8,292.7,0.520,hot,Steam for NH3 evaporation,utility_related,utility_related,PINCHCO Case 10 Table 10.1
+C4,90,180,493.21,1.5,5.4801,4.607,cold,Boiler-feed-water preheat corrected,utility_related,utility_related_corrected,PINCHCO Case 10 Table 10.1
+C5,180,181,2581.10,0.8,2581.1,4.607,cold,Steam,utility_related,utility_related,PINCHCO Case 10 Table 10.1
+CW,20,40,885.34,0.8,44.267,38.063,cold,Cooling water,utility,cold_utility,PINCHCO Case 10 Table 10.1
