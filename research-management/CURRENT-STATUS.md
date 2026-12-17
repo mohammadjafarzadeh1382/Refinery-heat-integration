@@ -1083,4 +1083,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - QA report و validator اختصاصی اضافه شد؛ این کنترل فقط ساختار اسناد و مرزهای شواهد را بررسی می‌کند.
 - وضعیت داده خام تغییری نکرد: Rijeka 61,170-row و REF-X 1,240-day panels دریافت نشده‌اند؛ هیچ درخواست ایمیلی ارسال نشده و اعتبارسنجی مستقل اجرا نشده است.
 - coverage inventory مجدداً از Git tree بازسازی شد: 1,228 فایل، 224 directory entry، 47 پوشه datasets؛ 28 دارای QA/review، 16 README_ONLY، دو بدون README و QA artifact، و یک alias.
-- CI اجرای مستقل package پس از پایان اجرا ثبت خواهد شد.
+- CI اجرای مستقل package با run 50087568082 با نتیجه SUCCESS ثبت شد؛ خطای اولیه validator درباره 11 ستون Table 3 اصلاح شد و فایل منبع تغییر نکرد.
+
+
+## نتیجه نهایی CI بسته Historian
+
+- Run: `50087568082` — SUCCESS.
+- کنترل تعداد ستون‌های Table 3 ابتدا یک خطای assertion در validator را آشکار کرد؛ validator از 10 به 11 ستون اصلاح شد، زیرا جدول شامل دو ستون مشخصه و نه ستون مبدل است.
+- داده خام همچنان موجود نیست؛ این موفقیت فقط ساختار schema/protocol و مرزبندی شواهد را تأیید می‌کند.
