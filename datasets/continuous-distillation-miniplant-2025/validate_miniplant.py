@@ -127,6 +127,15 @@ def yaml_event_rows(path: str, document: dict) -> tuple[list[dict], list[dict]]:
     for index, event in enumerate(events):
         if not isinstance(event, dict):
             event = {"event_value": event}
+        perturbation_mode = event.get("PerturbationMode")
+        if not isinstance(perturbation_mode, dict):
+            perturbation_mode = {}
+        happened_at = perturbation_mode.get("happenedAt")
+        if not isinstance(happened_at, dict):
+            happened_at = {}
+        system = happened_at.get("System")
+        if not isinstance(system, dict):
+            system = {}
         event_rows.append({
             "metadata_file": path,
             "event_index": index,
@@ -138,6 +147,11 @@ def yaml_event_rows(path: str, document: dict) -> tuple[list[dict], list[dict]]:
             "recovery_action": yaml_value(event.get("hasRecoveryAction")),
             "perturbation": yaml_value(event.get("Perturbation")),
             "perturbation_mode": yaml_value(event.get("PerturbationMode")),
+            "perturbation_beginning": yaml_value(perturbation_mode.get("hasBeginning")),
+            "perturbation_end": yaml_value(perturbation_mode.get("hasEnd")),
+            "affected_system_id": yaml_value(system.get("id")),
+            "affected_system_label": yaml_value(system.get("label")),
+            "affected_system_function": yaml_value(system.get("hasFunction")),
             "originating_observations": yaml_value(event.get("wasOriginatedBy")),
             "event_json": json.dumps(event, ensure_ascii=False, sort_keys=True, default=str),
         })
