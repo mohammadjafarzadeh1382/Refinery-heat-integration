@@ -238,3 +238,11 @@ Do not combine all datasets by merely renaming their targets Rf. Sources use dif
 | Gelfilter | Differential-pressure run-to-failure ZIP/CSV | Industrial RUL series; Historian origin unconfirmed | Not mirrored; licence review pending |
 
 The TUM continuous-distillation mini-plant 2025 ZIP is already present in the shared raw archive and was not downloaded again. See `datasets/open-industrial-historian/` for full source and acquisition notes.
+
+## 2026-12-17 cross-case re-check — Algiers and Brazil
+
+See `literature/ALGIERS-BRAZIL-FOULING-CROSSCASE-AUDIT-2026-12-17.md`.
+
+- Algiers SAGE 2025 has internal Table 2/Table 3 discrepancies in MFC and MFH ranges; its process narrative mentions E102 while the experimental cell is E101 CBA. These are open source-boundary clarifications.
+- Two Algiers 2025 publications report the same E101 CBA 290-day campaign and must be treated as one likely overlapping campaign.
+- Brazil Apio 2023 (constrained EKF/smoothing, plant boundary undisclosed) and Soares 2025 (25 exchangers, 57,225 reported records) remain separate evidence families; no shared refinery or row overlap is established.
