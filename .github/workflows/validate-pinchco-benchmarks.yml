@@ -1,0 +1,63 @@
+name: Validate PINCHCO benchmark archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasets/PINCHCO-Benchmarks/Case-*/**'
+      - 'datasets/PINCHCO-Benchmarks/validation/energy-balance-summary.csv'
+      - 'datasets/PINCHCO-Benchmarks/validation/audit_pinchco_benchmarks.py'
+      - '.github/workflows/validate-pinchco-benchmarks.yml'
+  pull_request:
+    paths:
+      - 'datasets/PINCHCO-Benchmarks/Case-*/**'
+      - 'datasets/PINCHCO-Benchmarks/validation/energy-balance-summary.csv'
+      - 'datasets/PINCHCO-Benchmarks/validation/audit_pinchco_benchmarks.py'
+      - '.github/workflows/validate-pinchco-benchmarks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit PINCHCO stream tables, units, utilities and overlaps
+        run: python datasets/PINCHCO-Benchmarks/validation/audit_pinchco_benchmarks.py
+      - name: Upload audit outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: pinchco-benchmark-audit
+          path: datasets/PINCHCO-Benchmarks/validation/
+      - name: Commit reproducible QA outputs
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add datasets/PINCHCO-Benchmarks/validation/audit-summary.json \
+            datasets/PINCHCO-Benchmarks/validation/stream-balance-audit-detail.csv \
+            datasets/PINCHCO-Benchmarks/validation/normalized-streams-source-preserving.csv \
+            datasets/PINCHCO-Benchmarks/validation/case-stream-file-profile.csv \
+            datasets/PINCHCO-Benchmarks/validation/utility-source-profile.csv \
+            datasets/PINCHCO-Benchmarks/validation/source-file-integrity.csv \
+            datasets/PINCHCO-Benchmarks/validation/within-archive-overlap-review.csv \
+            datasets/PINCHCO-Benchmarks/validation/cross-archive-lineage-review.csv \
+            datasets/PINCHCO-Benchmarks/validation/data-quality-flags.csv \
+            datasets/PINCHCO-Benchmarks/validation/QA-REPORT.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add independent PINCHCO benchmark archive audit'
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then exit 0; fi
+              echo "Push race on attempt $attempt; retrying"
+              sleep 2
+            done
+            exit 1
+          fi
