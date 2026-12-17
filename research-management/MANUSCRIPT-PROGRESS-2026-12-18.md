@@ -157,3 +157,13 @@ The seven-run batch is reproducible from three published case lineages, not seve
 3. Retain the Shiraz exchanger-side segment discrepancy as unresolved unless the source publication provides sufficient data to reconcile it.
 4. Complete the Zawiya CDU publication-version discussion without inventing a controlled 2022 sensitivity case from inconsistent source duties.
 5. Keep PR #3 Draft and unmerged until review is complete.
+
+
+## 10. First manuscript figure set committed — 18 December 2026
+
+Three vector SVG figure drafts have been committed:
+- `manuscript/figures/FIGURE-1-ZAWIA-UTILITY-TARGETS.svg`: QHmin and QCmin against ΔTmin for the five Zawia sensitivity runs.
+- `manuscript/figures/FIGURE-2-ZAWIA-HEAT-RECOVERY.svg`: maximum process heat recovery against ΔTmin for the same source table.
+- `manuscript/figures/FIGURE-3-EVIDENCE-LINEAGE.svg`: three refinery publication lineages versus seven computational executions, including the explicit no-Historian/no-temporal-validation boundary.
+
+Captions and limitations were added to the Results draft. These are vector figure drafts, not final journal-formatted figures. Remaining review: typography and sizing against target journal requirements, grayscale legibility, figure-caption cross-references, and independent verification that plotted values match the final locked result table. The figures do not create new empirical evidence.
