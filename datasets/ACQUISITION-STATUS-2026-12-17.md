@@ -1,0 +1,50 @@
+# Dataset acquisition status — 17 December 2026
+
+This report records three newly completed acquisition/review workstreams. It does not declare the overall refinery data collection complete.
+
+## 1. IndustryHeat-EU v1.2.0
+
+- Archive inventory CI: [49939128053](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49939128053) — SUCCESS.
+- 56 CSV tables, 28 geographic regions and 313 process-to-energy-group mappings.
+- Archive checksum and ZIP integrity checks passed; DOI/version metadata mismatch is documented.
+- Classification: macro industrial energy-context data only. Not refinery-specific, not exchanger-level and not HEN stream data.
+- Files: datasets/IndustryHeat-EU-2026/.
+
+## 2. OIL-019 XpertSystems synthetic refinery sample
+
+- Acquisition and structural QA CI: [49948623540](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49948623540) — SUCCESS.
+- Pinned source revision: a57667616d96ded1ea754097b08ae5c0871013b8; licence CC-BY-NC-4.0.
+- Eight CSVs, 210,820 rows, 30 refinery IDs, 360 units and 14,750,463 raw CSV bytes.
+- Structural checks passed: schemas, row counts, foreign keys, control/HX rows per unit, cooling temperature direction, labels and timestamps.
+- One physical-domain error flagged: cracking_operations.csv source row 4953, unit REF_0011_UNIT_003, conversion_pct = 102.17%. Original source data remain unchanged.
+- Publisher disclosure: labels are independently sampled; fouling is not runtime-conditioned; distillation temperature is not tray-conditioned; blending has no refinery foreign key. Use only as a synthetic software/pipeline test fixture. Exclude from measured refinery evidence, supervised plant prediction claims and industrial validation.
+- Files: datasets/synthetic-refinery-data/OIL-019-XpertSystems/.
+
+## 3. Oil-field preparation/stabilization OPSU 2026
+
+- Source: Kaldybayeva et al. (2026), Energies 19(3), 685, DOI 10.3390/en19030685.
+- This is an oil-field preparation and stabilization unit, not a petroleum refinery.
+- Published Table 1 six-stream transcription and Tables 2–4 exchanger/energy transcriptions are archived under datasets/Oilfield-treatment-stabilization-2026/.
+- Automated calculation CI: [49948574169](https://github.com/Japharzadeh/Refinery-heat-integration/actions/runs/49948574169) — SUCCESS.
+- Independent CP/duty reconciliation and exchanger area calculations were performed. All Table 2/3 exchanger areas reproduce within 2%.
+- Open source discrepancies:
+  1. Stream 4 Table 1 duty prints “15.373”; CP×ΔT supports 15,373 kW, but author confirmation is requested.
+  2. Table 4 hot-utility capacities appear ten times the levels implied by annual utility costs and USD 200/(kW·year).
+  3. Table 4 annual cost difference is USD 2,739,440, but the printed saving is USD 2,739,380 (USD 60 difference).
+  4. Hot utility appears as approximately 4,076–4,081.1 kW across sections/tables.
+  5. Table 5 is image-only in accessible HTML and remains untranscribed.
+- Supporting data are stated to be available from the corresponding author upon request. Request 12 is drafted but not sent.
+
+## Outstanding critical raw-data blockers
+
+| Dataset / source | Current status | What is still required |
+|---|---|---|
+| Preem LYR whole-refinery workbook | Not obtained | CIT/Preem delivery and redistribution permission |
+| INA/MOL Rijeka 61,170-point series | Summary only | Author-provided chronological raw data and dictionary |
+| 1,240-day refinery fouling series | Not obtained | Raw daily data and permission |
+| Swedish refinery 212 stream rows | Aggregate evidence only | Original row-level stream table and crosswalk to Preem |
+| Suez ADU Table S1 | Confidential/unavailable | Owner-authorized non-confidential extract |
+| Yanbu VDU B-1001 Table 1 | Not reliably transcribed | Readable source table or authorized CSV |
+| OPSU original workbook/Table 5 | Published transcriptions only | Full-precision workbook, Table 5 and source clarifications |
+
+No emails or external requests have been sent. Drafts are stored under requests/. Synthetic samples, published table transcriptions, academic benchmarks, measured plant data and raw historian series remain separate. Overall collection and independent industrial validation are **not complete**.
