@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'pta.py'
+      - 'requirements-dev.txt'
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
       - 'tests/test_single_exchanger_bounds.py'
@@ -17,6 +18,7 @@ on:
       - 'research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md'
       - 'research-management/EXP-13-ZAWIYA-CDU-OAT-2026-12-18.md'
       - 'research-management/EXPERIMENT-REGISTER.md'
+      - 'research-management/EXP-21-JOINT-HEAT-DUTY-ALLOCATION-SUPERSTRUCTURE-2026-12-18.md'
       - 'datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv'
       - 'schema/pta_output_schema.json'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
