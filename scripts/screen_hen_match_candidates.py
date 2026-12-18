@@ -74,7 +74,7 @@ def write_candidates(rows: list[dict], path: Path) -> None:
     """Write stable UTF-8 CSV bytes (LF line endings and canonical numbers)."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\\n")
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows([{key: _csv_value(value) for key, value in row.items()} for row in rows])
 
