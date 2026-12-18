@@ -30,3 +30,12 @@ def test_csv_numeric_serialization_is_canonical():
     assert module._csv_value(75.0) == "75"
     assert module._csv_value(19.4621) == "19.4621"
     assert module._csv_value("H-1") == "H-1"
+
+
+def test_candidate_csv_uses_stable_lf_bytes(tmp_path):
+    row = {"case_id": "X", "zone": "above", "overlap_width_K": 75.0}
+    target = tmp_path / "candidates.csv"
+    module.write_candidates([row], target)
+    raw = target.read_bytes()
+    assert b"75\\n" in raw
+    assert b"\\r\\n" not in raw
