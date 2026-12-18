@@ -6,22 +6,32 @@ on:
       - 'pta.py'
       - 'tests/test_pta.py'
       - 'scripts/run_pta_reference_cases.py'
+      - 'scripts/run_source_version_sensitivity.py'
+      - 'research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md'
+      - 'research-management/EXPERIMENT-REGISTER.md'
+      - 'datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv'
       - 'schema/pta_output_schema.json'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
       - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
       - 'results/pta/**'
+      - 'results/source-sensitivity/**'
       - '.github/workflows/pta-ci.yml'
   pull_request:
     paths:
       - 'pta.py'
       - 'tests/test_pta.py'
       - 'scripts/run_pta_reference_cases.py'
+      - 'scripts/run_source_version_sensitivity.py'
+      - 'research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md'
+      - 'research-management/EXPERIMENT-REGISTER.md'
+      - 'datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv'
       - 'schema/pta_output_schema.json'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
       - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
       - 'results/pta/**'
+      - 'results/source-sensitivity/**'
       - '.github/workflows/pta-ci.yml'
   workflow_dispatch:
 
@@ -44,6 +54,8 @@ jobs:
         run: python -m pytest -q
       - name: Reproduce archived reference cases
         run: python scripts/run_pta_reference_cases.py
+      - name: Run source-version and displayed-precision experiment
+        run: python scripts/run_source_version_sensitivity.py
       - name: Validate result JSON against schema
         run: |
           python - <<'PY'
@@ -71,7 +83,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/pta/CASE-RUNS-2026-12-18.json results/pta/CASE-SUMMARY-2026-12-18.csv results/pta/PROVENANCE-MANIFEST-2026-12-18.json
+          git add results/pta/CASE-RUNS-2026-12-18.json results/pta/CASE-SUMMARY-2026-12-18.csv results/pta/PROVENANCE-MANIFEST-2026-12-18.json results/source-sensitivity/
           if git diff --cached --quiet; then
             echo "PTA artifacts already match the committed versions"
           else
@@ -87,4 +99,5 @@ jobs:
             results/pta/CASE-RUNS-2026-12-18.json
             results/pta/CASE-SUMMARY-2026-12-18.csv
             results/pta/PROVENANCE-MANIFEST-2026-12-18.json
+            results/source-sensitivity/
           if-no-files-found: warn
