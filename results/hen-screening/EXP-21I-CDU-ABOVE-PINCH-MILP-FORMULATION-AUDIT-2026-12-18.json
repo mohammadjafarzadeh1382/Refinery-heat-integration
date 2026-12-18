@@ -1,0 +1,52 @@
+{
+  "experiment_id": "EXP-21I",
+  "case_id": "ZAWIYA_CDU_2026",
+  "zone": "above",
+  "branches_per_parent_segment": 3,
+  "stages": 9,
+  "root_lp_time_limit_seconds": 60,
+  "model_dimensions": {
+    "parent_segments": 7,
+    "branch_segments": 21,
+    "candidate_branch_edges": 90,
+    "variables_total": 1830,
+    "variables_continuous": 1020,
+    "variables_binary": 810,
+    "constraints_two_sided_rows": 2858,
+    "matrix_nonzeros": 12132,
+    "matrix_density": 0.0023196319792586815,
+    "row_nonzeros_min": 1,
+    "row_nonzeros_median": 3,
+    "row_nonzeros_max": 270,
+    "coefficient_abs_min": 0.01257529457627545,
+    "coefficient_abs_max": 4191.371
+  },
+  "big_m_audit": {
+    "interpretation": "For the two inactive terminal-gap constraints, M=max(0,cold.high-hot.low) equals the maximum possible negative gap implied by the temperature bounds; it is valid and tight for those bounds.",
+    "edge_count": 90,
+    "minimum": 0,
+    "median": 85,
+    "maximum": 226,
+    "maximum_to_minimum_ratio": 22.6,
+    "qmax_minimum_kW": 509.24333333333334,
+    "qmax_median_kW": 670.4200000000001,
+    "qmax_maximum_kW": 4191.371
+  },
+  "root_lp_relaxation": {
+    "status": "OPTIMAL",
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective_lower_bound": 15.664909085098904,
+    "active_binary_sum_at_lp": 15.664909085098905,
+    "fractional_binary_count": 30,
+    "fractional_binary_min": 0.05464480874316924,
+    "fractional_binary_max": 0.9382716049382713,
+    "interpretation": "This is the continuous relaxation only. It is not a physically implementable HEN or a MIP incumbent."
+  },
+  "formulation_checks": {
+    "qmax_bounds": "Each qmax component is a valid upper bound from branch duty availability and terminal-temperature bounds.",
+    "big_m": "The existing deactivation M is sufficient and tight for the current variable bounds.",
+    "symmetry_constraints": 14,
+    "symmetry_validity_scope": "Identical equal-CP branches with identical intervals, eligibility and complete within-zone candidate graph.",
+    "known_limitation": "No primal MIP solution was found in the prior 300 s EXP-21H run; this diagnostic does not establish feasibility or infeasibility."
+  }
+}
