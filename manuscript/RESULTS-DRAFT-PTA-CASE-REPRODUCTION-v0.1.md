@@ -114,6 +114,15 @@ The source cross-check confirms rather than removes the existing limitations. In
 
 The audit also identified a Shiraz bibliographic pagination conflict: the primary PDF's printed pages run 1269–1276, while a WASET bibliographic export lists 1277–1284. The project records the PDF pagination and retains the conflict for final metadata resolution. EXP-14 is a desk audit by one reviewer, not an independent second-person review, independent industrial validation or raw-Historian validation.
 
+
+### 4.11 EXP-15 — independent algorithmic cross-implementation verification
+
+A separate interval-overlap implementation recomputed the constant-CP PTA without importing the repository engine or reusing its active-stream and cascade routines. It reproduced the three canonical refinery cases and all five Zawia reformer ΔTmin sensitivity executions at displayed precision. For the canonical Shiraz, Zawia reformer at ΔTmin = 25 °C, and Zawiya CDU cases, independently calculated QHmin/QCmin/maximum heat recovery were respectively 0.000/0.273/25,812.816 kW; 4,450.035/3,932.777/4,177.467 kW; and 23,457.156/10,882.814/47,800.391 kW. The complete seven-run comparison, interval counts and residuals are archived in the EXP-15 report.
+
+The independent calculation integrated each stream's overlap with every shifted-temperature interval, accumulated the resulting net enthalpy cascade, and derived the utility targets and heat recovery from the cascade identities. The energy-identity residuals remained at approximately 10⁻¹² kW. The review found no numerical discrepancy in the reviewed engine equations or results within the constant-CP sensible-heat scope.
+
+EXP-15 is an independent computational formulation, not an independent second-person review: both calculation paths use the same archived source transcriptions and modelling assumptions. It does not resolve the Shiraz exchanger-side discrepancy, the Zawiya 2022 source-duty conflict, or the absence of raw timestamped Historian and maintenance-event data. It does not constitute plant validation, exchanger-network design validation or fouling-model validation.
+
 ## 5. Interpretation and limits
 
 The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.
