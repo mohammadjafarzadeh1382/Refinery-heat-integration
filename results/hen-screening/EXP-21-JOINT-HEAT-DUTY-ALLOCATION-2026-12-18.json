@@ -28,14 +28,53 @@
       "minimum_cold_utility_below_pinch_kW": 3932.7766999999994,
       "max_terminal_approach_violation_C": 0.0,
       "max_split_fraction_residual": 0.0,
-      "max_parent_energy_balance_residual_kW": 4.547473508864641e-13
+      "max_parent_energy_balance_residual_kW": 4.547473508864641e-13,
+      "infeasibility_diagnostics": []
     },
     {
       "case_id": "ZAWIYA_CDU_2026",
       "status": "INFEASIBLE",
       "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
       "solver": "SciPy linprog / HiGHS",
-      "candidate_edges": 20
+      "candidate_edges": 20,
+      "infeasibility_diagnostics": [
+        {
+          "segment_id": "H-1:above",
+          "role": "hot",
+          "zone": "above",
+          "required_duty_kW": 13261.223,
+          "compatible_counterpart_capacity_kW": 2011.26,
+          "compatible_counterpart_segments": [
+            "C-1:above"
+          ],
+          "deficit_kW": 11249.963,
+          "diagnostic": "NECESSARY_FULL_SPAN_COUNTERPART_CAPACITY_DEFICIT"
+        },
+        {
+          "segment_id": "H-2:above",
+          "role": "hot",
+          "zone": "above",
+          "required_duty_kW": 4703.684,
+          "compatible_counterpart_capacity_kW": 2011.26,
+          "compatible_counterpart_segments": [
+            "C-1:above"
+          ],
+          "deficit_kW": 2692.424,
+          "diagnostic": "NECESSARY_FULL_SPAN_COUNTERPART_CAPACITY_DEFICIT"
+        },
+        {
+          "segment_id": "H-4:above",
+          "role": "hot",
+          "zone": "above",
+          "required_duty_kW": 3614.205,
+          "compatible_counterpart_capacity_kW": 2011.26,
+          "compatible_counterpart_segments": [
+            "C-1:above"
+          ],
+          "deficit_kW": 1602.945,
+          "diagnostic": "NECESSARY_FULL_SPAN_COUNTERPART_CAPACITY_DEFICIT"
+        }
+      ]
     }
   ]
 }
