@@ -187,3 +187,28 @@ Results §4.4 was tightened to report the source-published Zawiya CDU utility-ta
 - The 2026 nine-stream table remains the sole canonical PTA input; 2024/2026 are one matching lineage.
 
 Current figure set: five SVG drafts. Current PR remains Draft/unmerged. Final branch head at this checkpoint: `b111ff66053b3b8c91ed831c90ecd9f46ddf2f80`.
+
+
+## 13. Independent manuscript and figure consistency pass — 18 December 2026
+
+### Repository state rechecked
+- Branch: `feature/pta-engine-v0.1`; head at review start: `17e29d5d4b4db05d2dd1d3c26f34f7fd3f08b75c`.
+- PR #3 remains open, Draft and unmerged.
+- The PR description was found to contain stale historical statements that contradicted the committed seven-run outputs and successful CI evidence. It is being replaced with a concise current-state description after this review.
+
+### Figure/data audit
+- Re-read all five SVG source files and compared the plotted Zawia sensitivity values with `CASE-SUMMARY-2026-12-18.csv` and `FIGURE-DATA-ZAWIA-REFORMER-DTMIN-SENSITIVITY-2026-12-18.csv`. The five QHmin, QCmin and heat-recovery values match the committed tables at displayed precision.
+- Re-read the 12 Shiraz residual labels in Figure 4. The largest absolute diagnostic remains 1,156.900 kW (E104 cold side). The graphic and Results text correctly describe these as calculated-minus-reported diagnostics, not independent measured errors.
+- Figure 5 uses independent panel scales. The numeric source values are QHmin 23,831.5 versus 23,457.156 kW (difference −374.344 kW; −1.57%) and QCmin 10,882.8 versus 10,882.814 kW (difference +0.014 kW; approximately +0.00013%). The figure subtitle/callouts and Results caption are being clarified so the small cold-utility difference is not visually exaggerated or mistaken for a shared-scale comparison.
+- Figure 3 correctly distinguishes three source-data lineages from seven computational executions. The two educational benchmarks are software checks, not industrial cases.
+
+### Manuscript consistency corrections
+- The Methods editorial note is updated: the seven-run batch and figure drafts are no longer described as pending/absent. Bibliographic verification and independent review remain open.
+- The Results reproducibility section now distinguishes the CI-tested implementation revision from later manuscript-only commits; it no longer reports the old implementation SHA as the current branch head.
+- The Results pre-freeze list now marks the seven-run output, source-version comparison and first SVG figure rendering as completed draft work, while preserving the open independent-review, journal-formatting and novelty tasks.
+
+### Scientific review findings retained
+- The 2022 Zawiya CDU values remain comparison-only; no hybrid input or invented 2022 PTA reconstruction is introduced.
+- Shiraz exchanger-side residuals remain unresolved because published flow-split/exchanger-side basis information is insufficient.
+- No raw timestamped refinery Historian cohort with verified tags and maintenance events is present. No temporal fouling validation or independent industrial validation is claimed.
+- PR #3 remains Draft and unmerged pending independent technical review and final manuscript-readiness work.
