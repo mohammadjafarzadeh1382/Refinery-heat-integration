@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-18  
 **Branch:** `feature/pta-engine-v0.1`  
-**Status:** IMPLEMENTED; hosted CI reproduction pending at document creation.
+**Status:** IMPLEMENTED; hosted CI reproduction verified in run `50273732306` (success). Output CSV committed to the branch; the workflow artifact now also includes it.
 
 ## 1. Objective
 
