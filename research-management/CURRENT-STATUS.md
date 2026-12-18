@@ -1596,3 +1596,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - نتیجه: Zawia Reformer با ۱۰ یال کاندید و ۴ تخصیص مرحله‌ای feasible است؛ بازیافت فرایندی 4,177.4669 kW و بیشینه نقض terminal gap و باقیمانده duty اجباری هر دو صفر است. این اعداد با EXP-21 سازگارند و اعتبارسنجی مستقل نیستند.
 - Zawiya CDU با ۲۰ یال کاندید در ساختار سه‌مرحله‌ای بدون split همچنان infeasible است. این نتیجه فقط به همین ساختار محدود است و اثبات ناممکن‌بودن HEN واقعی نیست.
 - اجرای محلی: ۴ تست EXP-21B و compileall موفق؛ CI میزبانی‌شده هنوز اجرا/تأیید نشده است. گام بعدی پس از CI، طراحی superstructure محدود split-and-stage با خطی‌سازی MILP اثبات‌شده یا مدل‌سازی غیرخطی صریح است؛ حاصل‌ضرب duty و split fraction نباید به‌اشتباه خطی فرض شود.
+
+
+## EXP-21B CI serialization correction — 2026-12-18
+
+- نخستین اجرای hosted روی EXP-21B، پس از موفقیت compile، unit tests، EXP-19، EXP-20A، EXP-21 و خود مدل EXP-21B، در مرحله مقایسه deterministic متوقف شد.
+- علت مشخص‌شده صرفاً نبود newline انتهایی در چهار فایل خروجی CSV/JSON ثبت‌شده بود؛ اسکریپت خروجی را با newline تولید می‌کند. هر چهار فایل با newline نهایی اصلاح و commit شدند.
+- اجرای مجدد Push/PR برای commitهای اصلاحی در صف/حال اجراست؛ تا پایان موفق مقایسه deterministic و سایر مراحل، CI را PASS تلقی نکنید.
