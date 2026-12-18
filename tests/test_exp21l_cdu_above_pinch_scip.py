@@ -23,6 +23,8 @@ def test_scip_backend_solves_toy_and_preserves_physical_balances():
             seg("C", "cold", "above", 1, 100, 200)]
     result = exp.run(rows, branches=2, stages=2, time_limit=20)
     assert result["solver"] == "PySCIPOpt / SCIP"
+    assert result["solver_version"]
+    assert result["solver_interface_version"] == "6.3.0"
     assert result["status"] == "FEASIBLE"
     assert result["primal_solution_available"] is True
     assert result["optimality_proven"] is True
