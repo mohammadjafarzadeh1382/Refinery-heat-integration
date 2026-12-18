@@ -69,6 +69,22 @@ The present results do not yet demonstrate that provenance screening changes a f
 5. **Open but bounded:** retain the Shiraz exchanger-side segment residuals as unresolved unless the source provides flow-split or exchanger-side basis data sufficient to reconcile them.
 6. **Open:** verify complete bibliographic metadata, finish the literature-based novelty assessment, and prepare the final journal-specific figures and manuscript template before any submission.
 
+### 4.8 EXP-12 — source-version and displayed-precision sensitivity
+
+The archived 2022 and 2026 Zawiya CDU stream tables contain identical CP/T inputs for all nine streams at displayed precision. Running the constant-CP PTA at ΔTmin = 20 °C on both tables produced identical targets: QHmin = 23,457.156 kW, QCmin = 10,882.814 kW and heat recovery = 47,800.391 kW. Both energy-identity residuals were zero at reported floating-point precision. This is a CP/T-only arithmetic reconstruction of the 2022 input and not a reproduction of its published QHmin = 23,831.5 kW. The 2022 reported QHmin remains 374.344 kW above the PTA result from the CP/T values printed in its own table. The calculation does not identify the reason for the discrepancy.
+
+The canonical 2026 table was then subjected to 10,000 independent uniform perturbation draws bounded by half the last displayed decimal unit of each temperature and CP field (seed 20261218). The baseline and 2.5th–97.5th percentile ranges were:
+
+| Metric | Baseline (kW) | 2.5th percentile (kW) | 97.5th percentile (kW) | Relative percentile width |
+|---|---:|---:|---:|---:|
+| QHmin | 23,457.156 | 23,217.503 | 23,695.359 | 2.04% |
+| QCmin | 10,882.814 | 10,674.217 | 11,093.997 | 3.86% |
+| Heat recovery | 47,800.391 | 47,657.578 | 47,943.652 | 0.60% |
+
+The percentile width is calculated relative to each baseline. Under this assumed display-rounding model, the utility targets vary more than the maximum heat-recovery estimate. Integer-displayed temperatures (±0.5 °C under the model) are a major contributor to the propagated spread. These percentiles are not empirical measurement uncertainty, confidence intervals, instrument accuracy or operating variability. They must not be used as probability statements about the refinery's actual performance.
+
+The run used the canonical and historical input SHA-256 values recorded in the JSON output, and all 10,000 samples completed. Full numerical results and exact settings are archived under `results/source-sensitivity/`. This experiment quantifies display-precision sensitivity only; it does not demonstrate economic materiality or explain the historical source discrepancy.
+
 **Claim boundary:** These are preliminary computational reproductions of published steady-state case tables plus academic numerical regression benchmarks. They are not independent refinery measurements, experimental validation, or temporal fouling-model validation.
 
 
