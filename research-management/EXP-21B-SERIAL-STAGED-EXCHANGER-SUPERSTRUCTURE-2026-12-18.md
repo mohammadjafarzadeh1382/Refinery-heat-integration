@@ -34,7 +34,7 @@ The Zawiya CDU remains infeasible in this three-stage, no-splitting serial struc
 
 ## Verification
 
-The local exact-branch test set for this experiment passed 4 tests, including a hand-checkable two-stage serial-train example, per-stage stream exclusivity, reproduction of the Zawia Reformer result and the CDU infeasibility status. Compilation also passed. Hosted GitHub Actions verification is pending until the workflow run completes.
+The local exact-branch test set for this experiment passed 4 tests, including a hand-checkable two-stage serial-train example, per-stage stream exclusivity, reproduction of the Zawia Reformer result and the CDU infeasibility status. Compilation also passed. Hosted PR workflow [50281700183](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50281700183) passed all 35 repository tests, compilation, EXP-19/20A/21/21B rebuilds, deterministic EXP-21 and EXP-21B output checks, EXP-12/13, PTA JSON Schema validation and artifact upload. Artifact ID: 17220516749; SHA-256: 8c145b6ae37d08f8a9902817a3280b709c280f86bb7ad0cbbe7b86555b2ce623.
 
 ## Interpretation and next step
 
