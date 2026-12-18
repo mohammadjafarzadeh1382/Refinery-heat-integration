@@ -1,0 +1,9 @@
+segment_id,role,zone,initial_shifted_C,final_shifted_C,allocated_process_duty_kW,unallocated_segment_duty_kW
+H1:below,hot,below,123.5,91.4910593199,254.9064,390.1452
+H2:below,hot,below,187.5,104.466862399,1657.275,1137.013
+H3:above,hot,above,287.5,212.5,1459.6575,0
+H3:below,hot,below,212.5,171.105289254,805.628,2405.6185
+C1:below,cold,below,46.5,70.5,254.9064,0
+C2:below,cold,below,46.5,192.5,805.628,0
+C3:above,cold,above,212.5,248.314103272,1459.6575,4450.035
+C4:below,cold,below,32.5,107.5,1657.275,0
