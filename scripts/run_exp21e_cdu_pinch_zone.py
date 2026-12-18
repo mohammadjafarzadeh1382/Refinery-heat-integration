@@ -70,7 +70,7 @@ def solve_zone_subproblems(segments: list[dict], branches: int = 3,
 def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\\n")
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows([{k: (json.dumps(v, ensure_ascii=False, sort_keys=True)
                                 if isinstance(v, (list, dict)) else v)
@@ -128,7 +128,7 @@ def main() -> int:
                         for r in results],
     }
     (OUT / "EXP-21E-CDU-PINCH-ZONE-2026-12-18.json").write_text(
-        json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False) + "\\n",
+        json.dumps(payload, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
         encoding="utf-8")
     print(json.dumps(payload, indent=2, ensure_ascii=False))
     return 0
