@@ -1,0 +1,47 @@
+{
+  "experiment_id": "EXP-21C",
+  "method": "MILP with fixed equal-CP parallel branches and serial staged exchangers",
+  "split_policy": "Every pinch-zone parent segment is divided into the same fixed number of equal-CP branches; branch fractions are parameters, not optimization variables.",
+  "stage_policy": "Each branch may participate in at most one exchanger per stage and may pass through multiple stages; branches recombine only after the final stage.",
+  "temperature_note": "EXP-18 shifted-temperature coordinates are used; nonnegative terminal gaps enforce the specified actual DeltaTmin.",
+  "assumptions": [
+    "constant CP and sensible heat only",
+    "counter-current exchangers",
+    "fixed equal branch fractions; no continuous split optimization",
+    "no inter-stage mixing or recombination",
+    "same-pinch-zone matches only",
+    "one exchanger per branch per stage",
+    "no area, UA, pressure drop, hydraulics, controllability, fouling or economics",
+    "feasibility model only; no global HEN optimality claim"
+  ],
+  "cases": [
+    {
+      "case_id": "ZAWIA_REFORMER_2026",
+      "branches_per_parent_segment": 3,
+      "stages": 5,
+      "dtmin_C": 25.0,
+      "candidate_branch_edges": 90,
+      "status": "FEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE",
+      "solver": "SciPy milp / HiGHS",
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "active_exchanger_stage_assignments": 17,
+      "total_process_heat_recovery_kW": 4177.466899999999,
+      "minimum_hot_utility_above_pinch_kW": 4450.035,
+      "minimum_cold_utility_below_pinch_kW": 3932.776699999999,
+      "max_terminal_gap_violation_C": 0.0,
+      "max_branch_energy_residual_kW": 8.526512829121202e-13,
+      "max_parent_enthalpy_residual_kW": 1.1368683772161603e-12,
+      "max_mandatory_branch_residual_kW": 0.0
+    },
+    {
+      "case_id": "ZAWIYA_CDU_2026",
+      "branches_per_parent_segment": 3,
+      "stages": 5,
+      "dtmin_C": 20.0,
+      "candidate_branch_edges": 180,
+      "status": "INFEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE",
+      "solver": "SciPy milp / HiGHS",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    }
+  ]
+}
