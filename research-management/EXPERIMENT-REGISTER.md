@@ -39,3 +39,5 @@ An experiment is not DONE merely because an output file exists. Input, code, set
 - Results, including failed runs:
 - Deviations and limitations:
 - Reviewer/status:
+
+| EXP-16 | Pinch, heat-cascade and composite-curve coordinate audit | Independently reconstruct shifted pinch locations, interval cascades and separate hot/cold composite-curve coordinates | Three refinery source lineages; seven PTA executions | Pinch summary, 81-row interval cascade, separate composite-curve coordinates, existing figure-coordinate checks | COMPLETED: all stored pinch locations and interval cascade values reproduced; composite curves exported with independent origins (not horizontally aligned); second-person and plant validation remain open |
