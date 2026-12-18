@@ -40,3 +40,13 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 4. Distinguish source-reported, transcribed, source-calculated and project-calculated values in both prose and tables.
 5. The citation key must be traceable to a record in `references.csv`. Any incomplete record must be resolved before submission.
 6. Re-check publisher metadata, page locations, reuse permissions and journal citation style at manuscript freeze.
+
+## HEN synthesis formulation and computational implementation
+
+| Manuscript use | BibTeX key | Source boundary |
+|---|---|---|
+| Classical heat-recovery-network structural optimization and superstructure context | `PapouliasGrossmann1983HeatRecoveryNetworks` | Foundational HEN synthesis literature; EXP-21E is a restricted feasibility superstructure, not a reproduction of the full structural optimization model. |
+| Scientific computing implementation | `VirtanenEtAl2020SciPy` | Cite the SciPy software ecosystem used for numerical implementation. |
+| HiGHS optimization solver method | `HuangfuHall2018ParallelDualRevisedSimplex` | Solver-method citation; cite alongside SciPy and the official HiGHS project where required. |
+| Canonical Zawiya CDU 2026 published stream table used in EXP-21E | `AliEtAl2026ZawiyaHEN` | Table 1, printed pp. 157–158; published stream data, not raw historian observations. |
+
