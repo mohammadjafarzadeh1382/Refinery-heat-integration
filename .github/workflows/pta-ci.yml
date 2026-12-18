@@ -13,6 +13,10 @@ on:
       - 'tests/test_exp21e_cdu_pinch_zone.py'
       - 'tests/test_exp21f_cdu_above_pinch_extended.py'
       - 'tests/test_exp21g_cdu_above_pinch_min_matches.py'
+      - 'tests/test_exp21h_cdu_above_pinch_symmetry_reduction.py'
+      - 'scripts/run_exp21h_cdu_above_pinch_symmetry_reduction.py'
+      - 'research-management/EXP-21H-CDU-ABOVE-PINCH-SYMMETRY-REDUCTION-2026-12-18.md'
+      - 'results/hen-screening/EXP-21H-*.json'
       - 'scripts/run_exp21g_cdu_above_pinch_min_matches.py'
       - 'research-management/EXP-21G-CDU-ABOVE-PINCH-MIN-MATCHES-2026-12-18.md'
       - 'results/hen-screening/EXP-21G-*.json'
@@ -180,6 +184,12 @@ jobs:
         run: |
           python scripts/run_exp21g_cdu_above_pinch_min_matches.py
           git diff --exit-code -- results/hen-screening/EXP-21G-CDU-ABOVE-PINCH-MIN-MATCHES-2026-12-18.json
+      - name: Run EXP-21H CDU above-pinch branch symmetry reduction
+        run: python scripts/run_exp21h_cdu_above_pinch_symmetry_reduction.py
+      - name: Verify deterministic EXP-21H output
+        run: |
+          python scripts/run_exp21h_cdu_above_pinch_symmetry_reduction.py
+          git diff --exit-code -- results/hen-screening/EXP-21H-CDU-ABOVE-PINCH-SYMMETRY-REDUCTION-2026-12-18.json
       - name: Run EXP-21E independent CDU pinch-zone subproblems
         run: python scripts/run_exp21e_cdu_pinch_zone.py
       - name: Verify deterministic EXP-21E outputs
@@ -241,4 +251,5 @@ jobs:
             results/hen-screening/EXP-21F-*.csv
             results/hen-screening/EXP-21F-*.json
             results/hen-screening/EXP-21G-*.json
+            results/hen-screening/EXP-21H-*.json
           if-no-files-found: warn
