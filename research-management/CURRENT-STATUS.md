@@ -1540,3 +1540,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Latest Actions run `50164063231` failed for both Python matrix jobs. Both jobs expose no steps or log URLs, and the run produced no artifacts; the configured artifact-upload step was not reached.
 - The GitHub-hosted CI failure remains an observability/runner blocker with unknown cause. Do not infer a code failure from the empty job payload.
 - Local seven-case runner execution, 14 pytest tests, compileall and 7/7 schema validation are complete and recorded above. The full interval-level JSON batch remains generated locally but not committed.
+
+## EXP-19 update — 2026-12-18
+
+- The active computational branch is feature/pta-engine-v0.1; draft PR #3 remains the canonical PTA implementation line.
+- EXP-15 to EXP-18 are already documented on that branch. A separate duplicate PTA implementation/PR was closed after this fuller implementation was discovered; do not merge the duplicate branch.
+- EXP-19 generated a pinch-zone stream-pair compatibility graph from the committed EXP-18 segmentation: 29 candidate pairs across Zawia reformer (1 above, 9 below) and Zawiya CDU (9 above, 10 below).
+- Script: scripts/screen_hen_match_candidates.py; test: tests/test_hen_match_candidates.py; output: results/hen-screening/EXP-19-MATCH-COMPATIBILITY-CANDIDATES-2026-12-18.csv; report: research-management/EXP-19-PINCH-ZONE-MATCH-COMPATIBILITY-SCREEN-2026-12-18.md.
+- The new script and test were added to PTA CI path filters. GitHub Actions runs were queued at the time of this update; no passing status is claimed yet.
+- EXP-19 is only a necessary-condition compatibility screen. No exchanger duty allocation, match topology, exchanger sizing, hydraulics, economics or field validation is established.
+- Next: formulate a constrained above-/below-pinch duty-allocation model with explicit segment energy conservation, temperature feasibility, stream splitting and no cross-pinch transfer. Treat infeasibility as a valid outcome; do not force a network.
