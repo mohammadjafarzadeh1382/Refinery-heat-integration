@@ -19,8 +19,7 @@
 | EXP-21D | COMPLETED AS TEST / NOT_SOLVED | حل ۹ مرحله‌ای CDU به محدودیت ۱۲۰ ثانیه رسید و primal solution نداد؛ نه feasible و نه infeasible. |
 | EXP-21E | COMPLETED / CI-VERIFIED | پایین pinch FEASIBLE؛ بالا NOT_SOLVED در ۱۲۰ ثانیه؛ اصلاح JSON/CSV و deterministic output در run 50313160437 با موفقیت تأیید شد. |
 | EXP-21F | EXECUTED / NOT_SOLVED | حل بالای pinch با همان فرمول‌بندی و ۳۰۰ ثانیه نیز بدون primal solution timeout شد؛ این infeasible نیست. |
-| EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |
-| EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |
+| EXP-21G | COMPLETED / CI-VERIFIED / NOT_SOLVED | objective کمینه‌سازی matchهای فعال نیز در ۳۰۰ ثانیه primal solution نداد؛ خروجی JSON ثبت شده؛ deterministic check اختصاصی در workflow بعدی اجرا می‌شود. |
 | EXP-21H | IMPLEMENTED; CI PENDING | کاهش تقارن branch-permutation با ترتیب شمار matchهای فعال شاخه‌های همسان؛ آزمون حفظ optimum روی نمونه کوچک افزوده شده است. |
 | مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
 | مدل Fouling | CONDITIONAL / NOT_STARTED | تا وقتی داده/ورودی‌های کافی و قابل‌ردیابی وجود نداشته باشد، مدل زمانی/ML ادعا نمی‌شود. |
