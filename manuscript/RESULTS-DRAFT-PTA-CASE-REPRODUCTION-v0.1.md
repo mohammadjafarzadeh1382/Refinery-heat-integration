@@ -123,6 +123,14 @@ The independent calculation integrated each stream's overlap with every shifted-
 
 EXP-15 is an independent computational formulation, not an independent second-person review: both calculation paths use the same archived source transcriptions and modelling assumptions. It does not resolve the Shiraz exchanger-side discrepancy, the Zawiya 2022 source-duty conflict, or the absence of raw timestamped Historian and maintenance-event data. It does not constitute plant validation, exchanger-network design validation or fouling-model validation.
 
+### 4.12 EXP-16 — pinch and heat-cascade verification
+
+Independent reconstruction of the shifted-temperature intervals identified no internal pinch for Shiraz, one pinch for each of the five Zawia reformer sensitivity runs, and one pinch for the Zawiya CDU case. The Zawia reformer pinch pairs were (hot/cold actual temperatures) 210/200, 215/200, 220/200, 225/200 and 230/200 °C for ΔTmin values of 10, 15, 20, 25 and 30 °C, respectively. The Zawiya CDU pair was 126/106 °C at ΔTmin = 20 °C. Each pair satisfies the declared approach-temperature difference. The reformer pinch coincides with the C3 cold-stream supply endpoint after shifting; the CDU pinch coincides with the H-6 hot-stream supply endpoint after shifting.
+
+All 81 interval heat-cascade rows were independently reconstructed from the source CSVs and matched the archived interval records within floating-point precision. Separate hot and cold composite-curve coordinate datasets were generated with independent enthalpy origins. They are not horizontally aligned, so no composite-curve utility-gap reading is claimed. Figure 1 and Figure 2 plotted coordinates match the five-run summary; both use truncated vertical axes, which must be disclosed in final captions or addressed in final journal graphics.
+
+No internal pinch was identified in the Shiraz transcription; its upper zero-cascade boundary is terminal and is not classified as an internal pinch. This is a mathematical result for the archived stream table, not proof that the physical refinery section lacks a pinch. EXP-16 does not establish measured operating temperatures, exchanger matches, network design, fouling behaviour or field performance.
+
 ## 5. Interpretation and limits
 
 The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.
