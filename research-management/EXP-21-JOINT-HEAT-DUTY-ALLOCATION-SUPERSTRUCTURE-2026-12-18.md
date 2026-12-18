@@ -108,3 +108,24 @@ The solver dependency is declared in `requirements-dev.txt` as SciPy; the LP bac
 ## 9. Claim boundary and next model extension
 
 EXP-21 does not model discrete topology selection, multiple exchangers in series on a branch, intermediate branch mixing between exchangers, exchanger area/UA, pressure drop, hydraulics, operability, fouling, economics or independent plant validation. A case reported infeasible must be revisited with a richer superstructure before drawing a plant-level conclusion. A case reported feasible is only a thermodynamic allocation proof under the stated assumptions.
+
+
+## 10. First hosted case results (18 December 2026)
+
+The first hosted execution completed the model run and uploaded all four EXP-21 outputs. Results:
+
+| Case | Candidate edges | Active matches | Result | Process heat recovery (kW) | Hot utility above pinch (kW) | Cooling utility below pinch (kW) |
+|---|---:|---:|---|---:|---:|---:|
+| Zawia reformer 2026 | 10 | 4 | FEASIBLE_RESTRICTED_SUPERSTRUCTURE | 4,177.4669 | 4,450.0350 | 3,932.7767 |
+| Zawiya CDU 2026 | 20 | — | INFEASIBLE in this superstructure | — | — | — |
+
+For the Zawia reformer solution, maximum terminal-approach violation is 0 °C, split-fraction residual is 0, and maximum parent energy-balance residual is 4.55×10⁻¹³ kW. The calculated utility residuals agree with the corresponding EXP-18 pinch-side energy deficits; this is an internal consistency check, not independent industrial validation.
+
+For the Zawiya CDU, the necessary full-span counterpart-capacity diagnostic identifies three above-pinch hot segments whose only full-span terminal-compatible sink in this superstructure is C-1:above, with 2,011.260 kW of available capacity:
+- H-1:above requires 13,261.223 kW; local deficit 11,249.963 kW.
+- H-2:above requires 4,703.684 kW; local deficit 2,692.424 kW.
+- H-4:above requires 3,614.205 kW; local deficit 1,602.945 kW.
+
+These are sufficient local bottleneck certificates for the declared one-exchanger-per-parallel-branch structure. They do not prove that the CDU has no feasible HEN. A richer series / staged-exchanger superstructure may overcome these limitations and is a distinct next experiment.
+
+The first hosted model/test/artifact run passed compilation, all then-current unit tests, EXP-19, EXP-20A, EXP-21 execution, EXP-12, EXP-13 and PTA schema validation. Its automated branch-push step failed because concurrently regenerated outputs caused a Git rebase conflict; the artifact upload itself succeeded. The workflow was then changed to verify committed EXP-21 outputs deterministically and avoid concurrent automated pushes. Final completion requires the follow-up workflow run to pass that deterministic comparison.
