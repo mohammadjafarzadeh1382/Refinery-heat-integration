@@ -222,3 +222,20 @@ Current figure set: five SVG drafts. Current PR remains Draft/unmerged. Final br
 - The narrow candidate contribution is an auditable source-admissibility/lineage and calculation-dependency workflow for published refinery heat-integration targets, retaining source-version and exchanger-side inconsistencies without silent correction.
 - The current evidence does not yet demonstrate that source screening changes a retrofit choice or economic decision. The fouling component is not an implemented, validated model and should not remain a central empirical claim unless a complete source-supported model and uncertainty analysis are delivered.
 - The literature screen is preliminary and not systematic; novelty is not established. A saved multi-database search and full-text screening log remain required before the Introduction and title are frozen.
+
+
+## 15. Central reference library and focused literature audit — 18 December 2026
+
+Created the canonical `references/` directory:
+- `references/README.md`: citation workflow, evidence-status vocabulary and no-invention rules.
+- `references/references.bib`: five DOI-linked BibTeX entries.
+- `references/references.csv`: structured bibliographic and evidence-status register.
+- `references/SCREENING-LOG-2026-12-18.md`: dated targeted literature screen and claim boundaries.
+
+The central register currently contains Apio et al. (2023), Ujević Andrijić and Rimac (2025), Ren et al. (2025), Dologlu et al. (2023), and Patil et al. (2023). The Patil author list was verified from the publisher record and added to the BibTeX file. Metadata and abstract/full-text inspection levels are distinguished in the CSV.
+
+The 2025 Sensors paper by Ujević Andrijić and Rimac was reviewed at full-text level. It reports 61,170 observations at five-minute intervals over slightly more than seven months, six process channels, and a single refinery exchanger. Its Data Availability Statement says the data are available on request from the corresponding authors. The paper acknowledges INA/MOL–Refinery Rijeka. This corroborates the existing Rijeka data lineage but does not make the raw data publicly downloadable and must not be counted as an independent dataset beyond that lineage.
+
+The targeted screen reinforces that generic refinery fouling monitoring, LSTM/XGBoost virtual sensing, online fouling estimation, and network-level thermal/hydraulic monitoring are established prior art. The candidate contribution remains limited to source-lineage-aware and evidence-admissible reproduction of published refinery heat-integration targets, subject to further novelty review and an explicit source-perturbation experiment.
+
+The root README and PR #3 description now point to the central reference library. PR #3 remains open, Draft and unmerged.
