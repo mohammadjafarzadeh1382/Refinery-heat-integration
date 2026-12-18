@@ -358,3 +358,15 @@ EXP-14 is a single-reviewer source-document cross-check, not an independent seco
 - No PTA code or canonical input was changed. EXP-16 is a computational cross-check, not a second-person review or plant validation. Full report: `research-management/EXP-16-PINCH-CASCADE-COMPOSITE-CURVE-AUDIT-2026-12-18.md`.
 
 - Post-write verification fetched all EXP-16 artifacts back from GitHub: 81 cascade rows, 90 composite-curve coordinate points, and matching hot/cold curve enthalpy totals for all seven runs. Figures 1 and 2 were mapped back to the summary values; maximum SVG coordinate discrepancy was below 0.0003 px. Their truncated vertical axes remain a final-figure disclosure/design item.
+
+
+## 8. EXP-17 — horizontally aligned composite curves — 2026-12-18
+
+- Reconstructed hot and cold T–H curves from the archived Zawia reformer and Zawiya CDU stream tables using shifted temperatures and cumulative enthalpy from each curve's lower endpoint.
+- Applied the explicit horizontal translation (H_{c,aligned}=H_c+Q_{C,min}), which makes both curves coincide at the internal pinch.
+- Verified Zawia reformer (ΔTmin 25°C): pinch 212.5°C shifted; hot/cold pinch enthalpy 6,650.5861 / 2,717.8094 kW before translation; endpoint gaps 4,450.035 / 3,932.7767 kW.
+- Verified Zawiya CDU (ΔTmin 20°C): pinch 116°C shifted; hot/cold pinch enthalpy 28,599.493 / 17,716.679 kW before translation; endpoint gaps 23,457.156 / 10,882.814 kW.
+- Added aligned-coordinate and utility-gap CSVs and publication-vector SVG Figures 6–7. Added full derivation and limitations report.
+- Shiraz was not forced into a pinch alignment: it has no internal pinch, and its upper-terminal cascade zero is not an internal pinch anchor. It remains a separate boundary case.
+- EXP-17 is a computational reconstruction from published stream tables, not independent source validation, second-person review, HEN design or plant validation. Constant-CP assumptions remain.
+- PR #3 remains Draft and unmerged.
