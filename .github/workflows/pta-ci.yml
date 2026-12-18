@@ -224,4 +224,6 @@ jobs:
             results/hen-screening/EXP-21D-*.json
             results/hen-screening/EXP-21E-*.csv
             results/hen-screening/EXP-21E-*.json
+            results/hen-screening/EXP-21F-*.csv
+            results/hen-screening/EXP-21F-*.json
           if-no-files-found: warn
