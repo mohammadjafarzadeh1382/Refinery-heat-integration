@@ -65,7 +65,7 @@ For the feasible Zawia solution, maximum shifted terminal-gap violation was 0 °
 
 The CDU result remains infeasible even with three fixed equal branches and five serial stages. This only rules out the declared fixed-split superstructure. It does not establish that no CDU HEN exists.
 
-CI artifact: ID 17223700239; SHA-256 e0665c5900fe850750c025e42b9c6565ec2e9edf8c953db4749bac88454025a6 (22 files). The solver outputs have now been committed as tracked files. A follow-up hosted run is required to verify byte-for-byte deterministic regeneration against those committed outputs; the first successful run preceded output archiving, so its diff check did not establish tracked-output equality.
+CI artifact: ID 17223700239; SHA-256 e0665c5900fe850750c025e42b9c6565ec2e9edf8c953db4749bac88454025a6 (22 files). The solver outputs are committed as tracked files. Follow-up PR workflow 50289137429 passed on HEAD 10d8a8c0cb0823063e649e4a1b0f16312f075102, including byte-for-byte deterministic regeneration checks against the committed EXP-21C CSV/JSON outputs and the existing EXP-21 outputs. All 40 tests passed; the full workflow and artifact upload succeeded. Artifact ID 17221608853; SHA-256 6ef7d5208357c00a174683b119eebe11941e250b0b6c69363cdabe52d7692cbf.
 
 A first CI attempt exposed a branch-balance audit bug: the residual check grouped by stream ID and branch number, inadvertently combining above- and below-pinch segments of a stream crossing the pinch. The check was corrected to use the exact segment ID plus branch number. The corrected revision passed all 40 tests and the model run.
 
