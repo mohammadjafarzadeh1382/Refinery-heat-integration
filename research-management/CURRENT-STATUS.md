@@ -1581,6 +1581,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Implemented a continuous LP using SciPy/HiGHS for a declared parallel-branch superstructure with one exchanger per active branch.
 - Added branch split fractions, parent CP conservation, joint duty allocation, both counter-current terminal-approach constraints, enthalpy-weighted recombination, same-pinch-zone match eligibility and utility-side equalities.
 - Added post-solve checks for split fractions, parent energy balances and terminal approach violations; infeasible cases are recorded as infeasible for this restricted superstructure, not interpreted as proof that no HEN exists.
-- Added eight unit tests and deterministic outputs for case summary, active matches, parent stream balances and JSON metadata.
+- Added nine unit tests and deterministic outputs for case summary, active matches, parent stream balances and JSON metadata.
 - Script: `scripts/solve_joint_heat_duty_allocation.py`; protocol: `research-management/EXP-21-JOINT-HEAT-DUTY-ALLOCATION-SUPERSTRUCTURE-2026-12-18.md`.
-- Hosted CI is required before marking EXP-21 complete. Scope excludes discrete topology selection, series exchanger trains, area/UA, pressure drop, hydraulics, fouling, economics and plant validation.
+- First hosted run produced a feasible restricted-superstructure allocation for Zawia Reformer (4 active matches; 4,177.4669 kW process recovery; QH=4,450.035 kW; QC=3,932.7767 kW; max parent energy residual 4.55e-13 kW) and an infeasibility result for Zawiya CDU with local full-span sink-capacity deficits on H-1/H-2/H-4. This is not a claim that no CDU HEN exists.
+- The first CI model/test run passed, but automated output commit conflicted with concurrent generated-file updates. Workflow was changed to deterministic diff verification and artifact upload without concurrent pushes. Follow-up CI run `50276006300` is pending.
+- Scope excludes discrete topology selection, series exchanger trains, area/UA, pressure drop, hydraulics, fouling, economics and plant validation.
