@@ -1,6 +1,6 @@
 # EXP-12 — Zawiya CDU source-version and displayed-precision experiment
 
-**Status:** Implemented; awaiting hosted execution.  
+**Status:** COMPLETED — hosted experiment and schema validation passed; generated outputs archived.  
 **Date:** 2026-12-18  
 **Case lineage:** Zawiya atmospheric crude-distillation unit, 2022/2024/2026 publications.  
 **Canonical input:** 2026 nine-stream published table.  
@@ -61,6 +61,28 @@ It records input SHA-256 values, sample count, seed and interpretation warning. 
 - Exactly 10,000 seeded perturbations complete.
 - Outputs contain the fixed seed, sample count, source hashes and interpretation warning.
 - No Monte Carlo interval is described as empirical uncertainty or confidence interval.
+
+## Executed results — hosted run 18 December 2026
+
+The experiment completed 10,000 perturbations with seed 20261218. The 2022 and 2026 CP/T stream signatures were identical. Both deterministic PTA runs returned:
+- QHmin = 23,457.156 kW
+- QCmin = 10,882.814 kW
+- Heat recovery = 47,800.391 kW
+- Energy-identity residual = 0 kW
+
+The 2022 CP/T-only calculation remains an arithmetic reconstruction, not reproduction of the 2022 reported QHmin (23,831.5 kW).
+
+| Metric | Baseline (kW) | P2.5 (kW) | P97.5 (kW) | P97.5−P2.5 / baseline |
+|---|---:|---:|---:|---:|
+| QHmin | 23,457.156 | 23,217.503 | 23,695.359 | 2.04% |
+| QCmin | 10,882.814 | 10,674.217 | 11,093.997 | 3.86% |
+| Heat recovery | 47,800.391 | 47,657.578 | 47,943.652 | 0.60% |
+| Total hot duty | 58,683.205 | 58,474.329 | 58,890.889 | 0.71% |
+| Total cold duty | 71,257.547 | 71,005.721 | 71,504.062 | 0.70% |
+
+The percentiles quantify the hypothetical displayed-digit rounding model only. They are not empirical uncertainty intervals or confidence intervals. The larger relative spread for utility targets is consistent with the effect of integer-displayed temperatures under the chosen ±0.5 °C perturbation bounds.
+
+Outputs are committed under `results/source-sensitivity/`. The GitHub Actions run validated the script, all existing tests, the seven-case PTA batch and the new JSON schema check. The push run's first attempt uploaded the artifact but its generated-output push was rejected because the branch advanced concurrently; the pull-request execution passed. Generated output files were subsequently committed through the repository connector. A rebase safeguard was added to the workflow to reduce recurrence.
 
 ## Known limitations
 
