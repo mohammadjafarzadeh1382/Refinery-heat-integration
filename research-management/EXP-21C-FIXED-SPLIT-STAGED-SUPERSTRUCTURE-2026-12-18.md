@@ -52,9 +52,22 @@ This is not a continuous split optimization. It does not choose branch fractions
 
 Post-solve acceptance checks cover terminal gaps, branch energy residuals, parent enthalpy residuals and mandatory branch endpoint residuals. The CI workflow rebuilds all outputs and requires a clean deterministic diff.
 
-## Results
+## Results — hosted solver run
 
-Numerical results are intentionally not stated until the hosted workflow has completed and the generated outputs have been inspected. A solver timeout or other non-optimal termination is reported as `NOT_SOLVED`, not mislabeled infeasible.
+The PR workflow 50288105221 completed successfully on code commit c854d6021081c4cdaee0ef663234bc1e6e4387e4. All 40 repository tests passed; the EXP-21C solver execution and regeneration command completed successfully.
+
+| Case | Candidate branch edges | Status | Active exchanger-stage assignments | Process heat recovery | Hot utility above pinch | Cooling utility below pinch |
+|---|---:|---|---:|---:|---:|---:|
+| Zawia Reformer 2026 | 90 | FEASIBLE | 17 | 4,177.4669 kW | 4,450.035 kW | 3,932.7767 kW |
+| Zawiya CDU 2026 | 180 | INFEASIBLE in this structure | — | — | — | — |
+
+For the feasible Zawia solution, maximum shifted terminal-gap violation was 0 °C; maximum branch energy residual was 8.53e-13 kW; maximum parent enthalpy residual was 1.14e-12 kW; and mandatory-branch residual was 0 kW. These are numerical balance checks, not independent physical validation.
+
+The CDU result remains infeasible even with three fixed equal branches and five serial stages. This only rules out the declared fixed-split superstructure. It does not establish that no CDU HEN exists.
+
+CI artifact: ID 17223700239; SHA-256 e0665c5900fe850750c025e42b9c6565ec2e9edf8c953db4749bac88454025a6 (22 files). The solver outputs have now been committed as tracked files. A follow-up hosted run is required to verify byte-for-byte deterministic regeneration against those committed outputs; the first successful run preceded output archiving, so its diff check did not establish tracked-output equality.
+
+A first CI attempt exposed a branch-balance audit bug: the residual check grouped by stream ID and branch number, inadvertently combining above- and below-pinch segments of a stream crossing the pinch. The check was corrected to use the exact segment ID plus branch number. The corrected revision passed all 40 tests and the model run.
 
 ## Interpretation gate
 
