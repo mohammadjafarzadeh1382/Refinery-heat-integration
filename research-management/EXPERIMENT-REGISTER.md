@@ -22,6 +22,8 @@ An experiment is not DONE merely because an output file exists. Input, code, set
 | EXP-14 | Primary-source transcription cross-check for PTA cases | Compare archived case tables and reported targets directly with the primary source PDFs; identify transcription and metadata discrepancies | Shiraz 2016, Zawia reformer 2026, Zawiya CDU 2022/2026 | Row-level source comparison, CP×ΔT checks, citation corrections and unresolved-source register | COMPLETED AS SINGLE-REVIEWER DESK AUDIT: all four stream tables cross-checked; no numeric transcription mismatch found; Shiraz pagination conflict logged; independent second-person review remains open |
 | EXP-15 | Independent algorithmic cross-implementation verification of PTA | Recompute targets without importing the PTA engine and review the governing equations | Shiraz 2016, Zawia reformer 2026 (five ΔTmin values), Zawiya CDU 2026 | Independent interval-overlap cascade, target comparison, energy-identity checks and limitations | COMPLETED: all seven executions reproduced at displayed precision; separate calculation path; second-person review and industrial validation remain open |
 
+| EXP-20 | Heat-match feasibility formulation and scope gate | Specify exchanger-level terminal approach, branch splitting/recombination, pinch isolation and validation requirements before numerical allocation | EXP-18 segments and EXP-19 overlap screen; constant-CP assumptions | Mathematical formulation, superstructure contract, validation tests and claim boundaries | DESIGN SPECIFIED ONLY: no optimizer or numerical allocation run; EXP-19 overlap list is incomplete as a general match graph |
+
 ## Experiment execution template
 
 - Experiment ID:
