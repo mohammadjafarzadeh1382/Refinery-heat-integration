@@ -343,3 +343,16 @@ EXP-14 is a single-reviewer source-document cross-check, not an independent seco
 - This is a separate calculation path, not a second-person review. Both implementations use the same transcribed source tables and assumptions. It is not raw-Historian validation or independent industrial validation.
 - No code, input CSV, source value or existing result artifact was changed; therefore no new code CI run is claimed. Full report: `research-management/EXP-15-INDEPENDENT-PTA-CROSS-IMPLEMENTATION-VERIFICATION-2026-12-18.md`.
 - PR #3 remains open, Draft and unmerged. A qualified second-person review, final journal figures and novelty assessment remain open.
+
+
+---
+
+## 15. EXP-16 — pinch, heat-cascade and composite-curve audit — 18 December 2026
+
+- Independently reconstructed shifted stream endpoints and interval cascades for all seven PTA executions using the archived source CSVs.
+- Reproduced the five Zawia reformer pinch pairs and the Zawiya CDU pinch pair. No internal pinch was found for Shiraz; its upper cascade zero is terminal and is not classified as an internal pinch.
+- For every pinch pair, hot actual minus cold actual temperature equals the declared ΔTmin. Reformer pinch contact is at the C3 cold-stream supply endpoint; CDU pinch contact is at the H-6 hot-stream supply endpoint.
+- Reproduced all 81 interval cascade rows and matched stored pinch-point records. The independent maximum energy-identity residual and interval-data differences are documented in the EXP-16 report.
+- Generated a pinch summary CSV, detailed heat-cascade CSV and separate hot/cold composite-curve coordinate CSV. The composite curves have independent enthalpy origins and are deliberately not horizontally aligned; no combined overlay or utility-gap reading is claimed.
+- Checked Figures 1 and 2 against the five-run summary. Plotted coordinates match; both figures use truncated y-axes and should disclose this in final captions or be redesigned with explicit value labels.
+- No PTA code or canonical input was changed. EXP-16 is a computational cross-check, not a second-person review or plant validation. Full report: `research-management/EXP-16-PINCH-CASCADE-COMPOSITE-CURVE-AUDIT-2026-12-18.md`.
