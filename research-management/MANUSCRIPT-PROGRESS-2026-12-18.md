@@ -239,3 +239,17 @@ The 2025 Sensors paper by Ujević Andrijić and Rimac was reviewed at full-text 
 The targeted screen reinforces that generic refinery fouling monitoring, LSTM/XGBoost virtual sensing, online fouling estimation, and network-level thermal/hydraulic monitoring are established prior art. The candidate contribution remains limited to source-lineage-aware and evidence-admissible reproduction of published refinery heat-integration targets, subject to further novelty review and an explicit source-perturbation experiment.
 
 The root README and PR #3 description now point to the central reference library. PR #3 remains open, Draft and unmerged.
+
+
+## 16. EXP-12 implementation and source bibliography expansion — 18 December 2026
+
+Implemented `scripts/run_source_version_sensitivity.py` and pre-registered EXP-12 in `research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md`. The experiment has two parts:
+
+1. Exact source-version comparison of the 2022 and 2026 CP/T stream bases, followed by deterministic PTA calculations at ΔTmin = 20 °C. The script fails closed if stream ID, role, supply/target temperature or CP differs. The 2022 run is explicitly labelled CP/T arithmetic reconstruction, not reproduction of the 2022 reported target.
+2. 10,000 seeded Monte Carlo perturbations of the canonical 2026 source values, with each field perturbed within half of its last displayed decimal unit. This is a display-rounding propagation model only—not measurement uncertainty, a confidence interval, instrument accuracy or process variability.
+
+The PTA GitHub Actions workflow now runs EXP-12, commits generated result files on push and uploads them as part of the workflow artifact. The run is not marked complete until hosted CI succeeds and generated outputs are verified.
+
+The central bibliography was expanded with the three primary Zawiya CDU publication versions: Rahouma et al. (2022), Rashed et al. (2024), and Ali et al. (2026). Their stable BibTeX keys and full source-lineage status are registered in `references/references.bib` and `references/references.csv`. The 2022 record has no DOI identified in the archived source record; the 2026 journal-displayed DOI is retained exactly as printed. The 2024/2026 stream tables match at displayed precision and are one lineage.
+
+Current interpretation boundary: the 2022 reported QHmin remains unreproduced; identical printed CP/T inputs cannot explain its reported difference. EXP-12 can quantify only numerical sensitivity to printed precision and source-version inputs, not operational or economic significance.
