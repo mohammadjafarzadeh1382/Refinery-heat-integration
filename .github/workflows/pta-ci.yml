@@ -73,6 +73,10 @@ jobs:
         run: python -m pytest -q
       - name: Reproduce archived reference cases
         run: python scripts/run_pta_reference_cases.py
+      - name: Rebuild EXP-19 match compatibility candidates
+        run: |
+          python scripts/screen_hen_match_candidates.py
+          git diff --exit-code -- results/hen-screening/EXP-19-MATCH-COMPATIBILITY-CANDIDATES-2026-12-18.csv
       - name: Run source-version and displayed-precision experiment
         run: python scripts/run_source_version_sensitivity.py
       - name: Run Zawiya CDU OAT printed-resolution experiment
