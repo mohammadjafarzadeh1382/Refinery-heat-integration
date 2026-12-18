@@ -29,3 +29,15 @@ FEASIBLE means a solution exists in this declared above-pinch fixed-split, nine-
 4. Huangfu, Q., & Hall, J. A. J. (2018). Parallelizing the dual revised simplex method. *Mathematical Programming Computation*, 10(1), 119–142. https://doi.org/10.1007/s12532-017-0130-5.
 
 The literature references contextualize the model and solver; they do not validate the CDU data or EXP-21F outcome.
+
+
+## Hosted result — EXP-21F (run 50299319580)
+
+- The above-pinch CDU subproblem was executed twice by the workflow at the declared 300 s time limit. Both executions returned NOT_SOLVED: HiGHS reported time limit reached (Status 13) with primal_status=None.
+- Model dimensions remained 7 parent segments, 21 equal-CP branch segments, 90 candidate branch edges, 3 branches per parent segment and 9 stages. No primal match schedule, heat-recovery value, utility value or energy residual is available.
+- Increasing the time limit from EXP-21E's 120 s to 300 s did not resolve the solve. It does not prove infeasibility.
+- EXP-21F execution and its own deterministic regeneration step both passed in run [50299319580](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50299319580). The overall workflow later failed at the separate EXP-21E tracked-output comparison; do not describe the overall run as successful.
+- Artifact [17229281140](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50299319580) was uploaded despite the later failure. The archive SHA-256 is 46fc33abcc9f85f0da855a3e08acd385708710c1545d42bd2e98c2df6299a477.
+- Conclusion: the unresolved bottleneck persists in the above-pinch MILP under the unchanged fixed-split nine-stage formulation. A next formulation experiment may test an objective-based search strategy, but must preserve a zero-objective baseline and separately verify that the feasible set is unchanged.
+
+**Claim boundary:** EXP-21F is a computational solver-performance diagnostic on published-table-derived segments. It is not proof of physical HEN infeasibility, a complete CDU design, an industrial validation or an optimized network.
