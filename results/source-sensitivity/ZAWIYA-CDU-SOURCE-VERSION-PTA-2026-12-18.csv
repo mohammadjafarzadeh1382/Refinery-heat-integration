@@ -1,0 +1,3 @@
+basis,QHmin_kW,QCmin_kW,heat_recovery_kW,energy_identity_residual_kW,input_sha256,note
+2022_CP_T_arithmetic_reconstruction,23457.156000000003,10882.813999999998,47800.391,0,b3fcc9b9f5703dfad2ec57fe20bc45a71d695007d335e167fbab51c66043aa64,2022 CP/T-only reconstruction is not reproduction of the 2022 reported PTA target.
+2026_canonical,23457.156000000003,10882.813999999998,47800.391,0,18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337,Canonical 2026 PTA reproduction.
