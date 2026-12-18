@@ -25,11 +25,12 @@ def test_nonoverlapping_shifted_ranges_can_still_have_feasible_pair_bound():
 
 
 def test_terminal_headroom_limits_pairwise_duty():
-    rows = [row("H1", "hot", 2, 50, 100), row("C1", "cold", 3, 20, 70)]
+    rows = [row("H1", "hot", 2, 0, 100), row("C1", "cold", 3, 20, 90)]
     result = module.pairwise_bounds(rows)
     assert len(result) == 1
     assert result[0]["terminal_headroom_K"] == 80
-    assert result[0]["single_exchanger_Qmax_kW"] == 100
+    assert result[0]["terminal_hot_duty_bound_kW"] == 160
+    assert result[0]["single_exchanger_Qmax_kW"] == 160
 
 
 def test_cross_pinch_pairs_are_not_generated():
@@ -49,3 +50,11 @@ def test_duty_bound_never_exceeds_either_stream_segment_availability():
     assert len(result) == 1
     assert result[0]["single_exchanger_Qmax_kW"] <= result[0]["hot_available_duty_kW"]
     assert result[0]["single_exchanger_Qmax_kW"] <= result[0]["cold_available_duty_kW"]
+
+
+def test_cold_terminal_constraint_can_be_binding():
+    rows = [row("H1", "hot", 10, 0, 100), row("C1", "cold", 1.5, 0, 90)]
+    result = module.pairwise_bounds(rows)
+    assert len(result) == 1
+    assert result[0]["terminal_cold_duty_bound_kW"] == 150
+    assert result[0]["single_exchanger_Qmax_kW"] == 135
