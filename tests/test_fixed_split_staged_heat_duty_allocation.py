@@ -61,8 +61,8 @@ def test_each_branch_has_at_most_one_exchanger_per_stage():
                 count = sum(
                     1 for match in result["active_matches"]
                     if match["stage"] == stage and (
-                        (match["hot_stream_id"] == stream and match["hot_branch"] == branch) or
-                        (match["cold_stream_id"] == stream and match["cold_branch"] == branch)
+                        (match["hot_segment_id"] == stream + ":above" and match["hot_branch"] == branch) or
+                        (match["cold_segment_id"] == stream + ":above" and match["cold_branch"] == branch)
                     )
                 )
                 assert count <= 1
