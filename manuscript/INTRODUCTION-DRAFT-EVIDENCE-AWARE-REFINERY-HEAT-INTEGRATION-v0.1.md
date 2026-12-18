@@ -1,0 +1,58 @@
+# Manuscript Introduction Draft — Evidence-Aware Refinery Heat Integration
+
+**Version:** 0.1  
+**Prepared:** 2026-12-19  
+**Status:** Working draft; requires author verification, source-page checks and independent technical review  
+**Target manuscript scope:** Reproducible, source-audited heat-integration targeting and bounded network-formulation assessment using published refinery case tables.
+
+## 1. Introduction
+
+Heat recovery in refinery process units is commonly studied through heat-integration methods that identify thermodynamic targets and guide the design or retrofit of heat-exchanger networks (HENs). Pinch analysis and the Problem Table Algorithm (PTA) provide a systematic route from hot- and cold-stream data to minimum utility targets, heat-recovery estimates and pinch locations. HEN synthesis, however, is a distinct and more demanding task: a thermodynamic target does not by itself specify a feasible exchanger network, establish equipment-level constraints, or demonstrate that a proposed topology can be implemented under process and operational restrictions. Structural optimization approaches to heat-recovery networks have therefore treated network configuration as an explicit optimization problem rather than as an automatic consequence of targeting (Papoulias and Grossmann, 1983).
+
+A further complication is that the numerical outputs of a published case study are only as reproducible as the underlying stream data, definitions and source record. Stream tables may be transcribed from figures or tables, rounded to different precisions, calculated from other reported quantities, or repeated across later publications describing the same process unit. A small algebraic residual can confirm that a calculation is internally consistent with its inputs, but it cannot establish that the inputs are independent measurements or that the reconstructed case represents the refinery's operating state. Similarly, multiple papers describing one refinery unit should not be treated as independent plant replications merely because they have different publication dates. These distinctions matter when reported utility targets are compared, when source versions disagree, and when a calculation is presented as validation rather than reproduction.
+
+Fouling adds a time-dependent layer to this problem. Deposits alter heat-transfer performance and can interact with flow distribution, operating conditions and cleaning interventions. Prior work has addressed refinery preheat-train dynamic modelling and optimization (Lozano-Santamaria and Macchietto, 2022), closed-loop cleaning scheduling (Lozano Santamaria and Macchietto, 2020), constrained state estimation for refinery HEN monitoring (Apio et al., 2023), and data-driven fouling detection or modelling (Dologlu et al., 2023; Ujević Andrijić and Rimac, 2025). Network-level thermal and hydraulic indicators have also been investigated (Patil et al., 2023), while deposition/removal-informed temporal estimation has been reported more recently (Ren et al., 2025). Accordingly, generic claims that data-driven fouling detection, dynamic refinery modelling, or cleaning-aware estimation are themselves new would not be justified by the present study.
+
+Despite this established body of work, reproducing a published heat-integration case and assessing whether its evidence can support a stronger operational claim are not the same exercise. A published steady-state stream table can support a transparent PTA calculation, source-version comparison and sensitivity analysis to stated input precision. It does not, without the underlying timestamped records, provide the temporal observations required to estimate process variability, identify fouling trajectories, test chronological generalization, or validate cleaning-event effects. For example, the 2025 refinery preheat-train study by Ujević Andrijić and Rimac reports a substantial five-minute observation series, but its data-availability statement makes the underlying data available on request rather than as an openly downloadable dataset. The distinction between a dataset described in a paper and a dataset actually available for independent analysis is therefore material to the design and scope of a reproducible study.
+
+The present work addresses this issue through an evidence-aware computational workflow for refinery heat-integration cases. The workflow preserves source values separately from normalized inputs and project-derived quantities; records bibliographic version and case lineage; checks the arithmetic consistency of reported stream duties where the relevant basis is available; executes a reproducible constant-heat-capacity PTA; and quantifies selected source-version and displayed-precision sensitivities. It then treats exchanger-network formulation as a separate feasibility-screening problem, with explicit reporting of solver outcomes and unresolved cases. In particular, a time-limited optimization run without a primal incumbent is reported as **not solved**, not as infeasible. This distinction prevents computational limits from being misrepresented as physical impossibility.
+
+The computational study currently uses three published refinery case-data lineages: the Shiraz distillation case, the Zawia catalytic-reformer case, and the Zawiya crude-distillation-unit (CDU) case. The 2022, 2024 and 2026 Zawiya CDU publications are treated as versions of one lineage, not as three independent refineries. The primary targeting set is restricted to cases for which the published stream tables provide the fields required by the constant-CP sensible-heat PTA. Source conflicts and incomplete exchanger-side information are retained as limitations or quarantined comparisons rather than resolved by undocumented imputation.
+
+The study does not claim independent industrial validation, raw-Historian-based fouling prediction, temporal validation, or a completed retrofit HEN for every case. The available evidence is primarily published steady-state stream tables; raw timestamped refinery historian data with a verified tag crosswalk and maintenance-event record have not been obtained for the present analysis. The optimization experiments therefore assess the behaviour and limits of declared mathematical formulations on the archived case inputs. They do not establish that the resulting candidate allocations are plant-ready designs.
+
+### 1.1 Aim and research questions
+
+The aim is to establish a reproducible and evidence-traceable workflow for evaluating what published refinery heat-integration cases can—and cannot—support computationally.
+
+The study is guided by four research questions:
+
+1. **Reproducibility:** To what extent can selected published refinery stream tables be transcribed, provenance-tracked and reproduced using a constant-CP PTA implementation with machine-readable outputs and automated checks?
+2. **Evidence sensitivity:** How do publication-version conflicts and explicitly modelled displayed-precision perturbations affect the calculated utility targets, heat-recovery estimates and their interpretation?
+3. **Targeting-to-synthesis boundary:** When the PTA results are used to formulate restricted exchanger-network screening models, which cases and pinch regions yield feasible solutions, and which remain unresolved under the declared formulation and computational limits?
+4. **Claim readiness:** Which conclusions are supportable from published steady-state tables alone, and which require raw timestamped historian data, tag definitions, process-property information or maintenance-event records?
+
+### 1.2 Contributions
+
+The contributions are deliberately framed around reproducibility and evidence qualification rather than an unsupported claim of a new universal fouling model:
+
+1. **A provenance-aware case representation.** Published inputs, source-calculated values, project-calculated quantities and alternative publication versions are recorded separately, with explicit lineage rules to avoid counting repeated publications as independent refinery cases.
+2. **A reproducible PTA calculation and audit workflow.** A constant-CP sensible-heat implementation, case runner, structured outputs, source guards, schema validation and regression tests provide a repeatable calculation path for the eligible published cases.
+3. **Quantified source and display-resolution sensitivity.** The Zawiya CDU publication lineage is compared field-by-field, and deterministic perturbation experiments quantify sensitivity to the printed precision of the canonical stream table without treating those ranges as empirical measurement uncertainty.
+4. **A separated targeting and network-formulation assessment.** Pinch targeting, candidate exchanger screening and restricted optimization formulations are reported as distinct analytical stages. Feasible solutions, time-limited unresolved models and proven infeasibility are not conflated.
+5. **An explicit evidence boundary for fouling-related claims.** The study distinguishes prior literature that reports industrial fouling observations from raw datasets that are actually accessible for independent fitting or temporal validation, and specifies the data requirements for such validation.
+
+The contribution is therefore a transparent computational and evidence-audit framework applied to selected refinery cases. The study does not claim that the current case set is statistically representative of refineries, that a source-table reproduction validates plant performance, or that a time-limited MILP proves the absence of a feasible network.
+
+### 1.3 Paper organization
+
+Section 2 describes the evidence classification, source acquisition and lineage rules, case eligibility, PTA implementation, sensitivity experiments and network-formulation workflow. Section 3 presents the published case inputs and source-quality findings. Section 4 reports PTA reproduction, source-version and precision sensitivity results, followed by the restricted HEN screening experiments. Section 5 discusses the implications for reproducibility, evidence quality and the targeting-to-synthesis boundary. Section 6 summarizes the conclusions and identifies the additional data and independent review required before operational or temporal fouling claims can be made.
+
+## Editorial and evidence notes
+
+- The cited literature is drawn from the repository's central bibliography. Before submission, every citation must be checked against the exact source passage supporting the associated sentence; several fouling references are currently metadata- or abstract-reviewed rather than full-text audited.
+- The Introduction intentionally avoids numerical claims about refinery energy consumption, emissions, or economic savings because no such cross-industry estimate is required for the present research questions and none has been verified in this draft.
+- The term **validation** is reserved for an independent comparison against suitable reference observations or independently specified benchmarks. Internal energy-identity closure and reproduction of published inputs are described as computational checks or reproductions.
+- The term **uncertainty** is qualified by its source. EXP-12 and EXP-13 are displayed-precision sensitivity analyses, not empirical measurement uncertainty, confidence intervals, or operating variability.
+- The HEN optimization status must be updated from the latest archived results at manuscript freeze. EXP-21L's time limit and lack of a primal incumbent must be reported as **NOT_SOLVED**, not **INFEASIBLE**.
+- This draft should be integrated into the full manuscript only after the authors approve the final title, target journal, author list and scope.
