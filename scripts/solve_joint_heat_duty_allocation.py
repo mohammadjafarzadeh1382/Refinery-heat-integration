@@ -49,6 +49,50 @@ def load_segments(path: Path) -> list[dict]:
     return result
 
 
+def mandatory_capacity_diagnostics(segs: list[dict], edges: list[dict],
+                                     tolerance: float = TOL) -> list[dict]:
+    """Necessary local capacity checks for pinch-mandatory stream segments.
+
+    A mandatory segment can reach its full endpoint only through branches whose
+    terminal headroom is at least that segment's full shifted temperature span.
+    The summed counterpart capacity is a necessary (not sufficient) condition.
+    """
+    diagnostics = []
+    for seg in segs:
+        mandatory = (seg["zone"] == "above" and seg["role"] == "hot") or (
+                    seg["zone"] == "below" and seg["role"] == "cold")
+        if not mandatory:
+            continue
+        span = seg["high"] - seg["low"]
+        required = seg["cp"] * span
+        compatible_capacity = 0.0
+        compatible_ids = []
+        for edge in edges:
+            if edge["headroom"] + tolerance < span:
+                continue
+            if seg["role"] == "hot" and edge["hot"] is seg:
+                other = edge["cold"]
+            elif seg["role"] == "cold" and edge["cold"] is seg:
+                other = edge["hot"]
+            else:
+                continue
+            other_span = other["high"] - other["low"]
+            compatible_capacity += other["cp"] * min(other_span, edge["headroom"])
+            compatible_ids.append(other["segment_id"])
+        if compatible_capacity + tolerance < required:
+            diagnostics.append({
+                "segment_id": seg["segment_id"],
+                "role": seg["role"],
+                "zone": seg["zone"],
+                "required_duty_kW": required,
+                "compatible_counterpart_capacity_kW": compatible_capacity,
+                "compatible_counterpart_segments": sorted(compatible_ids),
+                "deficit_kW": required - compatible_capacity,
+                "diagnostic": "NECESSARY_FULL_SPAN_COUNTERPART_CAPACITY_DEFICIT"
+            })
+    return diagnostics
+
+
 def solve_case(segments: list[dict], case_id: str, dtmin: float,
                tolerance: float = TOL) -> dict:
     segs = [s for s in segments if s["case_id"] == case_id]
@@ -59,10 +103,12 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
             if head > tolerance:
                 edges.append({"hot": h, "cold": c, "headroom": head})
     n = len(edges)
+    diagnostics = mandatory_capacity_diagnostics(segs, edges, tolerance)
     if n == 0:
         return {"case_id": case_id, "status": "INFEASIBLE",
                 "solver_message": "No same-zone hot/cold pair has positive terminal headroom",
-                "candidate_edges": 0, "matches": [], "streams": []}
+                "candidate_edges": 0, "infeasibility_diagnostics": diagnostics,
+                "matches": [], "streams": []}
 
     # Variables per candidate edge: hot split fraction, cold split fraction, exchanger duty.
     def ih(k): return 3 * k
@@ -113,7 +159,8 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
     if not result.success:
         return {"case_id": case_id, "status": "INFEASIBLE",
             "solver_message": result.message, "solver": "SciPy linprog / HiGHS",
-            "candidate_edges": n, "matches": [], "streams": []}
+            "candidate_edges": n, "infeasibility_diagnostics": diagnostics,
+            "matches": [], "streams": []}
 
     dt_half = dtmin / 2.0
     active, allocations = [], {s["segment_id"]: [] for s in segs}
@@ -199,6 +246,7 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "max_terminal_approach_violation_C": max_terminal_violation,
         "max_split_fraction_residual": max_split_residual,
         "max_parent_energy_balance_residual_kW": max_parent_energy_residual,
+        "infeasibility_diagnostics": [],
         "matches": active, "streams": stream_rows}
 
 
