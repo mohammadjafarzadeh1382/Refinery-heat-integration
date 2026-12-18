@@ -38,7 +38,7 @@ on:
       - 'research-management/EXPERIMENT-REGISTER.md'
       - 'datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv'
       - 'schema/pta_output_schema.json'
-      - 'datasets/Shiraz-refinery-distillation-2016/processed/streams.csv'
+      - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
       - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
       - 'results/pta/**'
