@@ -1641,3 +1641,11 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - ۴۰ تست موفق؛ compileall، بازتولید PTA و EXP-19/20A/21/21B/21C، کنترل byte-for-byte deterministic برای فایل‌های tracked مربوط به EXP-21C و EXP-21، EXP-12/13 و JSON Schema validation موفق شدند.
 - Artifact ID: `17221608853`؛ SHA-256: `6ef7d5208357c00a174683b119eebe11941e250b0b6c69363cdabe52d7692cbf`.
 - EXP-21C از نظر اجرای مدل، آرشیو خروجی‌ها، تست‌ها و CI بسته شد؛ نتیجه CDU فقط برای fixed equal 3-way split / 5-stage superstructure infeasible است.
+
+
+## EXP-21D — آزمون عمق مرحله‌ای CDU (2026-12-18)
+
+- از روی جدول canonical و shifted segments، برای هر شاخه اجباری hot بالای pinch حداقل تعداد عبور مبدل محاسبه شد: H-1=2، H-2=2، H-3=1، H-4=2 و H-5=2 عبور برای هر شاخه.
+- با سه شاخه مساوی، حداقل ۲۷ تخصیص مبدل‌ـ‌مرحله لازم است. سه شاخه C-2 در پنج مرحله فقط ۱۵ slot دارند؛ بنابراین EXP-21C پنج‌مرحله‌ای از این شرط لازم عبور نمی‌کند. نه مرحله اولین عمقی است که ۲۷ slot فراهم می‌کند.
+- این شمارش شرط لازم است، نه کافی؛ ترتیب دمایی شاخه‌ها و محدودیت‌های پایین pinch را حل نمی‌کند.
+- کد و دو تست lower-bound به مخزن اضافه شدند. اجرای MILP نه‌مرحله‌ای CDU و خروجی‌های ماشین‌خوان در انتظار CI هستند؛ در صورت timeout نتیجه NOT_SOLVED ثبت خواهد شد، نه infeasible.
