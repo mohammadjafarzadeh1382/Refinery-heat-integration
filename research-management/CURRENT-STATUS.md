@@ -1623,3 +1623,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - کد: `scripts/solve_fixed_split_staged_heat_duty_allocation.py`؛ پنج تست اختصاصی؛ خروجی‌های summary/matches/branch balances/parent balances و JSON؛ گزارش `research-management/EXP-21C-FIXED-SPLIT-STAGED-SUPERSTRUCTURE-2026-12-18.md`.
 - نتیجه عددی Zawia/CDU و CI میزبانی‌شده هنوز در انتظار اجرای workflow است؛ تا دریافت artifact هیچ نتیجه feasible/infeasible اعلام نمی‌شود.
 - محدودیت: فقط ساختار سه‌شاخه مساوی و پنج‌مرحله‌ای بررسی می‌شود؛ این مدل نه split optimization پیوسته است، نه global HEN synthesis و نه اعتبارسنجی صنعتی.
+
+
+## EXP-21C — نتایج عددی و CI اولیه (2026-12-18)
+
+- مدل با سه شاخه مساوی و پنج مرحله روی Zawia Reformer با ۹۰ یال شاخه‌ای feasible شد: ۱۷ تخصیص مبدل‌ـ‌مرحله، بازیافت فرایندی 4,177.4669 kW، QH=4,450.035 kW و QC=3,932.7767 kW.
+- حداکثر terminal-gap violation برابر صفر؛ باقیمانده انرژی شاخه‌ها 8.53e-13 kW؛ باقیمانده آنتالپی parent برابر 1.14e-12 kW؛ mandatory-branch residual صفر.
+- Zawiya CDU با ۱۸۰ یال کاندید در همین superstructure سه‌شاخه/پنج‌مرحله‌ای infeasible شد؛ این نتیجه اثبات عدم وجود HEN برای CDU نیست.
+- اجرای PR workflow شماره 50288105221 موفق شد؛ ۴۰ تست، compileall، اجرای EXP-19/20A/21/21B/21C، بازتولید EXP-12/13 و schema validation موفق بودند. Artifact ID 17223700239؛ SHA-256 e0665c5900fe850750c025e42b9c6565ec2e9edf8c953db4749bac88454025a6.
+- یک خطای audit در محاسبه branch residual به‌علت تجمیع branchهای هم‌شماره در دو سوی pinch شناسایی و اصلاح شد؛ معیار residual اکنون segment_id و شماره شاخه را با هم تطبیق می‌دهد.
+- چهار خروجی CSV و JSON EXP-21C اکنون به‌صورت tracked files ثبت شده‌اند. اجرای CI نهایی روی HEAD جدید برای کنترل deterministic واقعی در برابر فایل‌های ثبت‌شده همچنان لازم است؛ اجرای موفق قبلی پیش از commit خروجی‌ها بود.
