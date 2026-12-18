@@ -1571,5 +1571,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - آزمون‌ها: `tests/test_single_exchanger_bounds.py`
 - خروجی مورد انتظار: `results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv`
 - این مقادیر مستقل و pairwise هستند و به علت استفاده تکراری از یک stream در چند ردیف قابل جمع‌زدن نیستند؛ هنوز stream duty allocation، stream splitting، network topology یا HEN feasibility اثبات نشده است.
-- CI جدید برای EXP-20A در حال اجراست؛ تا بررسی خروجی کامل و تطبیق byte-for-byte، EXP-20A را CI-verified اعلام نمی‌کنیم.
-- گام بعد: بررسی نتایج pairwise پس از CI و طراحی joint stream-duty allocation با موازنه parent stream و بدون دوباره‌شماری duty.
+- GitHub Actions run `50273732306` روی commit `64179f9e225a3332f695807c4ccb2c8a148c7c64` با موفقیت کامل شد؛ هر ۱۵ مرحله از جمله تست‌ها، بازتولید EXP-19/EXP-20A، EXP-12/13 و schema validation موفق بودند.
+- بررسی artifact نشان داد خروجی EXP-20A در فهرست artifact قبلی قرار نگرفته بود و به‌علت untracked بودن، کنترل `git diff` به‌تنهایی وجود آن را اثبات نمی‌کرد. CSV شامل ۳۰ ردیف pairwise با commit `0d326274760b6fb7c0acf114b241f7645314bfa2` به شاخه اضافه شد؛ workflow اصلاح شد تا در اجراهای بعدی آن را در artifact نیز بایگانی کند.
+- EXP-20A از نظر بازتولید CI تأیید شده است؛ اجرای مجدد CI روی commitهای اصلاحی برای تأیید artifact نهایی همچنان لازم است.
+- گام بعد: طراحی joint stream-duty allocation با موازنه parent stream، جلوگیری از دوباره‌شماری duty، تقسیم و recombination جریان‌ها و محدودیت‌های دو سر مبدل.
