@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP-21B",
+  "method": "mixed-integer linear feasibility model for fixed-CP serial staged exchangers; no stream splitting",
+  "coordinate_note": "EXP-18 shifted-temperature coordinates are used; nonnegative shifted terminal gaps are equivalent to actual terminal approaches meeting ΔTmin.",
+  "assumptions": [
+    "constant CP",
+    "sensible heat only",
+    "counter-current exchangers",
+    "no stream splitting or mixing",
+    "at most one exchanger per stream segment per stage",
+    "a stream segment may pass through multiple exchangers in sequence",
+    "same-pinch-zone matches only",
+    "no area, pressure drop, hydraulics, controllability, fouling or economics"
+  ],
+  "cases": [
+    {
+      "case_id": "ZAWIA_REFORMER_2026",
+      "stages": 3,
+      "dtmin_C": 25,
+      "candidate_edges": 10,
+      "status": "FEASIBLE_STAGED_RESTRICTED_SUPERSTRUCTURE",
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solver": "SciPy milp / HiGHS",
+      "active_exchanger_stage_assignments": 4,
+      "total_process_heat_recovery_kW": 4177.4669,
+      "minimum_hot_utility_above_pinch_kW": 4450.035,
+      "minimum_cold_utility_below_pinch_kW": 3932.7767,
+      "max_terminal_gap_violation_C": 0,
+      "max_mandatory_terminal_residual_kW": 0.0
+    },
+    {
+      "case_id": "ZAWIYA_CDU_2026",
+      "stages": 3,
+      "dtmin_C": 20,
+      "candidate_edges": 20,
+      "status": "INFEASIBLE_STAGED_RESTRICTED_SUPERSTRUCTURE",
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "solver": "SciPy milp / HiGHS"
+    }
+  ]
+}
