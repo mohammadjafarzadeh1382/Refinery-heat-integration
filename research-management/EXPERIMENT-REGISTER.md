@@ -24,6 +24,8 @@ An experiment is not DONE merely because an output file exists. Input, code, set
 
 | EXP-20 | Heat-match feasibility formulation and scope gate | Specify exchanger-level terminal approach, branch splitting/recombination, pinch isolation and validation requirements before numerical allocation | EXP-18 segments and EXP-19 overlap screen; constant-CP assumptions | Mathematical formulation, superstructure contract, validation tests and claim boundaries | DESIGN SPECIFIED ONLY: no optimizer or numerical allocation run; EXP-19 overlap list is incomplete as a general match graph |
 
+| EXP-21E | Independent CDU pinch-zone subproblem diagnosis | Determine whether the nine-stage CDU solve difficulty is localized above or below the pinch by solving two mathematically disjoint zone-specific MILPs | Zawiya CDU 2026; EXP-18 segments; EXP-21C fixed equal split; 3 branches; 9 stages; ΔTmin 20°C | Per-zone solver classification, match schedule, branch/parent balances, deterministic outputs, tests and hosted CI artifact | IMPLEMENTED; hosted CI result pending. FEASIBLE/INFEASIBLE/NOT_SOLVED preserved separately; no plant-wide or industrial feasibility claim |
+
 ## Experiment execution template
 
 - Experiment ID:
