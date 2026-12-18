@@ -212,3 +212,13 @@ Current figure set: five SVG drafts. Current PR remains Draft/unmerged. Final br
 - Shiraz exchanger-side residuals remain unresolved because published flow-split/exchanger-side basis information is insufficient.
 - No raw timestamped refinery Historian cohort with verified tags and maintenance events is present. No temporal fouling validation or independent industrial validation is claimed.
 - PR #3 remains Draft and unmerged pending independent technical review and final manuscript-readiness work.
+
+
+## 14. Preliminary literature-gap and novelty screen — 18 December 2026
+
+- Added `research-management/LITERATURE-GAP-AND-NOVELTY-SCREEN-2026-12-18.md` with a targeted 2022–2025 screen of HEN uncertainty, fouling-aware network design, refinery cleaning optimization and preheat-train monitoring.
+- Recent prior work already covers robust utility targeting under parametric uncertainty (2023), real-refinery cleaning scheduling across a 26-exchanger HEN (2023), neural-network preheat-train monitoring (2024), and coupled HEN/exchanger design under flow uncertainty and fouling (2025). Refinery-specific ML fouling detection is also represented in 2025 literature.
+- Consequently, generic novelty claims around uncertainty-aware pinch targeting, fouling-aware HEN design, neural fouling detection or cleaning optimization are rejected.
+- The narrow candidate contribution is an auditable source-admissibility/lineage and calculation-dependency workflow for published refinery heat-integration targets, retaining source-version and exchanger-side inconsistencies without silent correction.
+- The current evidence does not yet demonstrate that source screening changes a retrofit choice or economic decision. The fouling component is not an implemented, validated model and should not remain a central empirical claim unless a complete source-supported model and uncertainty analysis are delivered.
+- The literature screen is preliminary and not systematic; novelty is not established. A saved multi-database search and full-text screening log remain required before the Introduction and title are frozen.
