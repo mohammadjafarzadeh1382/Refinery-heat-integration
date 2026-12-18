@@ -72,6 +72,14 @@ def as_linprog(c, matrix, lower, upper, bounds):
     )
 
 
+def canonical_number(value):
+    """Serialize mathematically integral floats as integers for stable JSON diffs."""
+    if value is None:
+        return None
+    numeric = float(value)
+    return int(round(numeric)) if numeric.is_integer() else numeric
+
+
 def run() -> dict:
     rows = model.load_segments(model.DEFAULT_INPUT)
     selected = [s for s in rows if s["case_id"] == CASE_ID and s["zone"] == ZONE]
@@ -175,7 +183,7 @@ def run() -> dict:
             "matrix_nonzeros": int(a.nnz),
             "matrix_density": float(a.nnz / (a.shape[0] * a.shape[1])),
             "row_nonzeros_min": int(row_nnz.min()) if len(row_nnz) else 0,
-            "row_nonzeros_median": float(np.median(row_nnz)) if len(row_nnz) else 0,
+            "row_nonzeros_median": canonical_number(np.median(row_nnz)) if len(row_nnz) else 0,
             "row_nonzeros_max": int(row_nnz.max()) if len(row_nnz) else 0,
             "coefficient_abs_min": float(abs_data.min()) if len(abs_data) else 0,
             "coefficient_abs_max": float(abs_data.max()) if len(abs_data) else 0,
@@ -183,9 +191,9 @@ def run() -> dict:
         "big_m_audit": {
             "interpretation": "For the two inactive terminal-gap constraints, M=max(0,cold.high-hot.low) equals the maximum possible negative gap implied by the temperature bounds; it is valid and tight for those bounds.",
             "edge_count": len(big_m_values),
-            "minimum": float(min(big_m_values)) if big_m_values else None,
-            "median": float(np.median(big_m_values)) if big_m_values else None,
-            "maximum": float(max(big_m_values)) if big_m_values else None,
+            "minimum": canonical_number(min(big_m_values)) if big_m_values else None,
+            "median": canonical_number(np.median(big_m_values)) if big_m_values else None,
+            "maximum": canonical_number(max(big_m_values)) if big_m_values else None,
             "maximum_to_minimum_ratio": (
                 float(max(big_m_values) / min(x for x in big_m_values if x > 0))
                 if any(x > 0 for x in big_m_values) else None
