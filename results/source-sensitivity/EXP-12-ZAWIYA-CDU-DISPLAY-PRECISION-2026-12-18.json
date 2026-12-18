@@ -1,0 +1,105 @@
+{
+  "experiment_id": "EXP-12",
+  "run_id": "EXP-12-ZAWIYA-CDU-2026-12-18",
+  "delta_T_min_C": 20,
+  "sample_count": 10000,
+  "random_seed": 20261218,
+  "canonical_input": "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv",
+  "historical_input": "datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv",
+  "canonical_sha256": "18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337",
+  "historical_sha256": "b3fcc9b9f5703dfad2ec57fe20bc45a71d695007d335e167fbab51c66043aa64",
+  "cp_t_bases_identical": true,
+  "source_version_results": [
+    {
+      "basis": "2022_CP_T_arithmetic_reconstruction",
+      "QHmin_kW": 23457.156000000003,
+      "QCmin_kW": 10882.813999999998,
+      "heat_recovery_kW": 47800.391,
+      "energy_identity_residual_kW": 0,
+      "input_sha256": "b3fcc9b9f5703dfad2ec57fe20bc45a71d695007d335e167fbab51c66043aa64",
+      "note": "2022 CP/T-only reconstruction is not reproduction of the 2022 reported PTA target."
+    },
+    {
+      "basis": "2026_canonical",
+      "QHmin_kW": 23457.156000000003,
+      "QCmin_kW": 10882.813999999998,
+      "heat_recovery_kW": 47800.391,
+      "energy_identity_residual_kW": 0,
+      "input_sha256": "18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337",
+      "note": "Canonical 2026 PTA reproduction."
+    }
+  ],
+  "precision_summary": [
+    {
+      "metric": "QHmin_kW",
+      "n": 10000,
+      "seed": 20261218,
+      "baseline": 23457.156000000003,
+      "minimum": 23068.51516222899,
+      "p2_5": 23217.5028706295,
+      "median": 23456.768858062256,
+      "mean": 23457.255293494705,
+      "p97_5": 23695.35916978803,
+      "maximum": 23859.3322915934,
+      "sample_sd": 123.36153380287011,
+      "interpretation": "Printed-digit rounding propagation only; not measurement uncertainty or a confidence interval."
+    },
+    {
+      "metric": "QCmin_kW",
+      "n": 10000,
+      "seed": 20261218,
+      "baseline": 10882.813999999998,
+      "minimum": 10524.115400683158,
+      "p2_5": 10674.217354310005,
+      "median": 10881.986361493859,
+      "mean": 10883.151672385588,
+      "p97_5": 11093.996790679339,
+      "maximum": 11203.168196644416,
+      "sample_sd": 109.24570226155636,
+      "interpretation": "Printed-digit rounding propagation only; not measurement uncertainty or a confidence interval."
+    },
+    {
+      "metric": "heat_recovery_kW",
+      "n": 10000,
+      "seed": 20261218,
+      "baseline": 47800.391,
+      "minimum": 47564.44933670282,
+      "p2_5": 47657.57790514898,
+      "median": 47799.35609629687,
+      "mean": 47799.920627652355,
+      "p97_5": 47943.65193356422,
+      "maximum": 48031.19210203078,
+      "sample_sd": 75.45373227914787,
+      "interpretation": "Printed-digit rounding propagation only; not measurement uncertainty or a confidence interval."
+    },
+    {
+      "metric": "total_hot_duty_kW",
+      "n": 10000,
+      "seed": 20261218,
+      "baseline": 58683.205,
+      "minimum": 58352.820448364866,
+      "p2_5": 58474.32872347616,
+      "median": 58682.04021686768,
+      "mean": 58683.07230003793,
+      "p97_5": 58890.88878367293,
+      "maximum": 59056.31976178897,
+      "sample_sd": 108.00579048241767,
+      "interpretation": "Printed-digit rounding propagation only; not measurement uncertainty or a confidence interval."
+    },
+    {
+      "metric": "total_cold_duty_kW",
+      "n": 10000,
+      "seed": 20261218,
+      "baseline": 71257.547,
+      "minimum": 70847.68258052276,
+      "p2_5": 71005.72137609843,
+      "median": 71257.1393245971,
+      "mean": 71257.17592114706,
+      "p97_5": 71504.06162284054,
+      "maximum": 71656.37424857884,
+      "sample_sd": 128.5689852072282,
+      "interpretation": "Printed-digit rounding propagation only; not measurement uncertainty or a confidence interval."
+    }
+  ],
+  "warning": "Independent uniform perturbations bounded by half the last displayed decimal unit represent a hypothetical rounding model only. They are not empirical measurement uncertainty, confidence intervals, sensor accuracy or process variability."
+}
