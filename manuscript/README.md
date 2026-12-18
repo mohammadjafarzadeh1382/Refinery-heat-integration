@@ -9,8 +9,8 @@
 | Manuscript section | File | Status |
 |---|---|---|
 | 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial draft added 2026-12-19; author and source-page review required |
-| 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Existing technical draft; requires reconciliation with latest EXP-21 results and final citation checks |
-| 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Existing draft; requires latest HEN solver status, figure and table freeze |
+| 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with restricted HEN formulation and solver-status protocol; final citation and technical review required |
+| 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Updated 2026-12-19 with EXP-21 restricted HEN outcomes; figure/table freeze and cross-check against raw outputs remain |
 | 5. Discussion | Not yet drafted as a standalone section | Pending results freeze and literature synthesis |
 | 6. Conclusions | Not yet drafted as a standalone section | Pending discussion and final scope lock |
 
