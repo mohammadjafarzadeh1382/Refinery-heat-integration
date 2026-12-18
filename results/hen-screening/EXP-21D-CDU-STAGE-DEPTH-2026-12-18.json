@@ -22,6 +22,8 @@
     "status": "NOT_SOLVED",
     "solver": "SciPy milp / HiGHS",
     "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "symmetry_breaking": false,
+    "symmetry_breaking_constraints": 0,
     "stages_tested": 9,
     "mandatory_above_pinch_hot_branches": 15,
     "above_pinch_cold_branches": 6,
