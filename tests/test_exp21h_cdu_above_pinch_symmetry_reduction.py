@@ -22,8 +22,9 @@ def test_symmetry_breaking_preserves_toy_feasibility_and_objective():
         seg("CB", "cold", "below", 1, 0, 100),
     ]
     r = model.run(rows, branches=2, stages=2, time_limit=10)
+    above_rows = [row for row in rows if row["zone"] == "above"]
     baseline = solve_case(
-        rows, model.CASE_ID, model.DTMIN_C, branches=2, stages=2,
+        above_rows, model.CASE_ID, model.DTMIN_C, branches=2, stages=2,
         time_limit=10, objective_mode="minimize_active_matches",
         accept_time_limit_incumbent=True, symmetry_breaking=False,
     )
