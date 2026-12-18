@@ -45,11 +45,13 @@ This is not a universal statement that every physical HEN can be decomposed with
 
 ## References and reproducibility sources
 
-1. EXP-18 project artifact: `results/hen-screening/EXP-18-PINCH-SEGMENTATION-2026-12-18.csv` (source-derived shifted-temperature intervals; repository commit provenance).
+1. Ali, A. M., Sultan Husayn, R. H., Omar, N. M. A., & Abdullah, A.-B. (2026). Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery: A Comparison of Pinch Analysis and a Simplified Superstructure Approach. *Alqalam Almoner Journal of Humanities and Applied Sciences*, 2(2), 154–177. https://doi.org/10.5281/bjwzfy38. Input source: Table 1, printed pp. 157–158; see `datasets/Zawiya-refinery-CDU-2026/README.md`.
 2. EXP-21C formulation and implementation: `research-management/EXP-21C-FIXED-SPLIT-STAGED-SUPERSTRUCTURE-2026-12-18.md` and `scripts/solve_fixed_split_staged_heat_duty_allocation.py`.
 3. EXP-21D depth test and lower-bound analysis: `research-management/EXP-21D-CDU-NINE-STAGE-FEASIBILITY-TEST-2026-12-18.md` and `scripts/run_exp21d_cdu_stage_depth.py`.
-4. SciPy optimization API, `scipy.optimize.milp`: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html
-5. HiGHS optimization software: https://highs.dev/ and https://github.com/ERGO-Code/HiGHS
-6. Papoulias, S.A. & Grossmann, I.E. (1983). A structural optimization approach in process synthesis—II. Heat recovery networks. *Computers & Chemical Engineering*, 7(6), 707–721. https://doi.org/10.1016/0098-1354(83)85023-6
+4. Papoulias, S. A., & Grossmann, I. E. (1983). A structural optimization approach in process synthesis—II: Heat recovery networks. *Computers & Chemical Engineering*, 7(6), 707–721. https://doi.org/10.1016/0098-1354(83)85023-6.
+5. Virtanen, P., Gommers, R., Oliphant, T. E., et al. (2020). SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python. *Nature Methods*, 17(3), 261–272. https://doi.org/10.1038/s41592-019-0686-2.
+6. Huangfu, Q., & Hall, J. A. J. (2018). Parallelizing the dual revised simplex method. *Mathematical Programming Computation*, 10(1), 119–142. https://doi.org/10.1007/s12532-017-0130-5.
+7. SciPy developers. `scipy.optimize.milp` API and solver status definitions: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html.
+8. HiGHS project. Solver software and citation guidance: https://highs.dev/.
 
 **Citation discipline:** references 4–6 describe solver/optimization context; they do not validate the refinery data or establish industrial feasibility. The case inputs remain published-table data, not historian measurements.
