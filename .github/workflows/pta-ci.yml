@@ -131,6 +131,7 @@ jobs:
             echo "PTA artifacts already match the committed versions"
           else
             git commit -m "chore(data): regenerate PTA sensitivity outputs"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
       - name: Verify deterministic EXP-21 regeneration
