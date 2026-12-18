@@ -1595,7 +1595,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - خروجی‌ها و کد در شاخه feature/pta-engine-v0.1 ثبت شدند: اسکریپت solve_staged_heat_duty_allocation.py، چهار آزمون و چهار فایل خروجی CSV/JSON؛ گزارش کامل در EXP-21B-SERIAL-STAGED-EXCHANGER-SUPERSTRUCTURE-2026-12-18.md.
 - نتیجه: Zawia Reformer با ۱۰ یال کاندید و ۴ تخصیص مرحله‌ای feasible است؛ بازیافت فرایندی 4,177.4669 kW و بیشینه نقض terminal gap و باقیمانده duty اجباری هر دو صفر است. این اعداد با EXP-21 سازگارند و اعتبارسنجی مستقل نیستند.
 - Zawiya CDU با ۲۰ یال کاندید در ساختار سه‌مرحله‌ای بدون split همچنان infeasible است. این نتیجه فقط به همین ساختار محدود است و اثبات ناممکن‌بودن HEN واقعی نیست.
-- اجرای محلی: ۴ تست EXP-21B و compileall موفق؛ CI میزبانی‌شده هنوز اجرا/تأیید نشده است. گام بعدی پس از CI، طراحی superstructure محدود split-and-stage با خطی‌سازی MILP اثبات‌شده یا مدل‌سازی غیرخطی صریح است؛ حاصل‌ضرب duty و split fraction نباید به‌اشتباه خطی فرض شود.
+- اجرای محلی اولیه EXP-21B: ۴ تست و compileall موفق؛ سپس PR workflow شماره 50281700183 با موفقیت کامل شد (۳۵ تست و کنترل‌های deterministic). مرحله بعدی به EXP-21C fixed equal-split-and-stage ارتقا یافت تا از حاصل‌ضرب متغیر split fraction و duty اجتناب شود.
 
 
 ## EXP-21B CI serialization correction — 2026-12-18
@@ -1612,3 +1612,14 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - کنترل deterministic EXP-21B پس از افزودن newline نهایی به هر چهار فایل خروجی موفق شد؛ اختلاف serialization رفع شده است.
 - Artifact ID: `17220516749`؛ SHA-256: `8c145b6ae37d08f8a9902817a3280b709c280f86bb7ad0cbbe7b86555b2ce623`.
 - CI این revision را تأیید می‌کند؛ نتیجه علمی CDU همچنان فقط infeasible در superstructure سه‌مرحله‌ای بدون split است. PR #3 همچنان Draft و unmerged باقی می‌ماند.
+
+
+## EXP-21C — تقسیم مساوی ثابت و مبدل‌های ترتیبی (2026-12-18)
+
+- مدل MILP با تقسیم هر pinch-zone segment به سه شاخه هم‌ظرفیت (CP/3) و پنج مرحله ترتیبی طراحی و به شاخه `feature/pta-engine-v0.1` افزوده شد.
+- سهم شاخه‌ها پارامتر ثابت است، نه متغیر تصمیم؛ بنابراین duty در split fraction ضرب نمی‌شود و قیود stage-wise انرژی خطی باقی می‌مانند.
+- هر شاخه در هر مرحله حداکثر یک مبدل دارد؛ امکان عبور متوالی از مراحل، same-pinch-zone matching، دو terminal gap در shifted-temperature coordinates و الزام رسیدن تمام شاخه‌های mandatory به انتهای pinch اعمال شده‌اند.
+- موازنه انرژی branch و parent پس از recombination نهایی کنترل می‌شود؛ هیچ اختلاط بین‌مرحله‌ای وجود ندارد.
+- کد: `scripts/solve_fixed_split_staged_heat_duty_allocation.py`؛ پنج تست اختصاصی؛ خروجی‌های summary/matches/branch balances/parent balances و JSON؛ گزارش `research-management/EXP-21C-FIXED-SPLIT-STAGED-SUPERSTRUCTURE-2026-12-18.md`.
+- نتیجه عددی Zawia/CDU و CI میزبانی‌شده هنوز در انتظار اجرای workflow است؛ تا دریافت artifact هیچ نتیجه feasible/infeasible اعلام نمی‌شود.
+- محدودیت: فقط ساختار سه‌شاخه مساوی و پنج‌مرحله‌ای بررسی می‌شود؛ این مدل نه split optimization پیوسته است، نه global HEN synthesis و نه اعتبارسنجی صنعتی.
