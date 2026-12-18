@@ -126,11 +126,21 @@ For each case, the manuscript reports the source lineage, stream count, evidence
 
 The following claims are outside the scope of the present evidence: independent industrial validation, sensor-level energy-balance validation, raw-historian-based fouling prediction, temporal generalization, and a universal refinery fouling model. The results are interpreted as reproducible calculations on published source tables with explicit evidence and provenance limitations.
 
+### 2.10 Source-version and displayed-precision experiment
+
+For the Zawiya CDU lineage, the 2022 and 2026 published stream tables were compared field-by-field using stream identifier, hot/cold role, supply temperature, target temperature and heat-capacity flow rate. The archived tables contain identical values for these five CP/T fields at displayed precision. PTA was therefore executed on both CP/T tables at ΔTmin = 20 °C. The 2022 calculation is explicitly classified as an arithmetic reconstruction from its printed CP/T values; it is not a reproduction of the 2022 article's reported utility target because that article's C-1/C-2 enthalpy-change entries conflict with its own CP×|ΔT| basis (Rahouma et al., 2022; Rashed et al., 2024; Ali et al., 2026).
+
+A separate deterministic Monte Carlo experiment perturbed each canonical 2026 CP and temperature independently within half of its last displayed decimal unit, using 10,000 samples and a fixed seed. The resulting empirical distribution describes only the consequences of this explicitly assumed display-rounding model. It is not a measurement-uncertainty distribution, confidence interval, instrument-accuracy specification or process-variability model. No correlation structure or hidden source precision is inferred. Outputs include the input SHA-256 hashes, seed, sample count and full summary statistics.
+
+The method is limited to assessing numerical sensitivity to publication precision. It does not estimate uncertainty in the actual refinery operating state and does not establish economic or operational materiality.
+
 ## 3. References to be formatted in the final manuscript
 
 - Khorshidi, J., Zare, E., & Khademi, A. R. (2016). *Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery*. International Journal of Energy and Power Engineering, 10(9). Source table: Table I, printed p. 1270. Archived source: https://zenodo.org/records/1128147/files/10006068.pdf
 - Eltnay, E., Alhanish, H., Alrameh, M., Alazrag, T., & Almode, M. (2026). *Heat Exchanger Network Retrofit for Energy Savings in a Catalytic Reforming Naphtha Unit at Zawia Oil Refinery Using Pinch Technology*. Journal of Technology Research, 4(1), 24–33. https://doi.org/10.26629/jtr.2026.03
-- Ali et al. (2026). Zawiya CDU heat-exchanger-network study. Table 1, printed pp. 157–158; Table 2, printed p. 163. Journal landing page: https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/view/181. Full author metadata and DOI display require final bibliographic verification.
+- Rahouma, A. A., Krir, N. A. M., & Abduallah, A. (2022). *Optimizing Design of Heat Exchanger Network Grassroots for Crude Oil Distillation Unit at Zawia Oil Refining Plant*. International Science and Technology Journal, 31. Table 1, printed p. 7; utility targets, printed p. 10. https://www.stcrs.com.ly/istj/docs/volumes/Heat%20Exchanger%20Network.pdf.
+- Rashed, A., Sakal, S., Ali, A., & Abduallah, A. (2024). *Simplified Superstructure Approach for Designing Heat Exchanger Network in Heating Systems of Distillation Crude Oil Unit: Zawiya Refinery Plant Case Study*. Journal of Applied Science, 13, 109–127. https://jas.sabu.edu.ly/index.php/JS/article/view/20.
+- Ali, A. M., Sultan, R. H., Omar, N. M. A., & Abduallah, A.-B. (2026). *Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery: A Comparison of Pinch Analysis and a Simplified Superstructure Approach*. Alqalam Almoner Journal of Humanities and Applied Sciences, 2(2), 154–177. https://doi.org/10.5281/bjwzfy38.
 - NPTEL. *Tutorial-02: Problem Table Analysis*, Problem 1. https://archive.nptel.ac.in/content/storage2/courses/103107094/module4/lecture2/Problem%20Table%20Analysis.pdf
 - Cornell University Process Design. *Pinch analysis* (example attributed to Towler and Sinnott). https://design.cbe.cornell.edu/index.php?title=Pinch_analysis
 - Lozano Santamaria et al. (2020). *Processes*, 8(12), 1623. https://doi.org/10.3390/pr8121623
