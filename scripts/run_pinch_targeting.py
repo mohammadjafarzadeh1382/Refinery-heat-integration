@@ -99,7 +99,7 @@ def solve_pta(streams: list[dict], dtmin: float) -> tuple[dict, list[dict], list
                     for s in streams if s["stream_type"] == "hot")
     total_cold = sum(s["cp"] * (s["target"] - s["supply"])
                      for s in streams if s["stream_type"] == "cold")
-    heat_recovery = total_cold - qcmin
+    heat_recovery = total_cold - qhmin
     energy_residual = (total_hot + qhmin) - (total_cold + qcmin)
     summary = {
         "deltaTmin_C": dtmin, "hot_utility_min_kW": qhmin,
