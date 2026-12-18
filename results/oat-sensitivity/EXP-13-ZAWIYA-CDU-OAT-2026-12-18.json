@@ -1,7 +1,7 @@
 {
   "experiment_id": "EXP-13",
   "title": "Zawiya CDU one-at-a-time printed-resolution sensitivity",
-  "generated_utc": "2026-12-18T00:25:44.873991+00:00",
+  "generated_utc": "2026-12-18T00:27:45.648286+00:00",
   "case_id": "ZAWIYA_CDU_2026",
   "delta_T_min_C": 20.0,
   "source": {
