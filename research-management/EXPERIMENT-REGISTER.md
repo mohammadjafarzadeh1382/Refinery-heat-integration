@@ -18,7 +18,7 @@ An experiment is not DONE merely because an output file exists. Input, code, set
 | EXP-10 | External exchanger/site validation | Assess transferability | Independent licensed data | external test metrics | BLOCKED |
 | EXP-11 | Exergy/environmental extension | Supplementary analysis | Valid properties and emission factors | exergy/CO2 analysis | DEFERRED pending core model |
 | EXP-12 | Zawiya source-version and displayed-precision propagation | Separate printed CP/T lineage from conflicting source enthalpy; quantify rounding-only numerical sensitivity | Zawiya CDU 2022 and 2026 published stream tables | source-version PTA comparison, 10,000-run seeded precision propagation, hashes and interpretation limits | COMPLETED: 10,000 seeded runs; outputs committed; CI tests/reproduction/experiment/schema validation passed |
-| EXP-13 | Zawiya CDU one-at-a-time printed-resolution sensitivity | Rank individual CP and endpoint-temperature fields by impact on PTA targets | Canonical Zawiya CDU 2026 nine-stream table; ΔTmin 20 °C | 27 OAT parameters, 54 endpoint runs, per-metric rankings, hashes and CI-verified JSON/CSV | REGISTERED: awaiting hosted execution and artifact verification |
+| EXP-13 | Zawiya CDU one-at-a-time printed-resolution sensitivity | Rank individual CP and endpoint-temperature fields by impact on PTA targets | Canonical Zawiya CDU 2026 nine-stream table; ΔTmin 20 °C | 27 OAT parameters, 54 endpoint runs, per-metric rankings, hashes and CI-verified JSON/CSV | COMPLETED: 27 parameters / 54 endpoint runs; zero exclusions; energy-identity residual ≤1.46×10⁻¹¹ kW; outputs committed; push CI run 50192118339 passed |
 
 ## Experiment execution template
 

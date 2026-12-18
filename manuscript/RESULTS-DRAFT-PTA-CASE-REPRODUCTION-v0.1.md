@@ -86,6 +86,25 @@ The percentile width is calculated relative to each baseline. Under this assumed
 The run used the canonical and historical input SHA-256 values recorded in the JSON output, and all 10,000 samples completed. Full numerical results and exact settings are archived under `results/source-sensitivity/`. This experiment quantifies display-precision sensitivity only; it does not demonstrate economic materiality or explain the historical source discrepancy.
 
 
+
+### 4.9 EXP-13 — one-at-a-time printed-resolution sensitivity
+
+The canonical nine-stream Zawiya CDU 2026 input was evaluated at ΔTmin = 20 °C using 27 one-at-a-time input perturbations (CP, supply temperature and target temperature for each of nine streams), with both low and high endpoints evaluated for each field. Thus, 54 perturbed PTA executions were completed in addition to the baseline. Integer-displayed temperatures were perturbed by ±0.5 °C and three-decimal CP values by ±0.0005 kW/K. No parameter was excluded, and all perturbed streams retained their original hot/cold direction and positive CP. The maximum absolute energy-identity residual across the 54 endpoint calculations was (1.46\times10^{-11}) kW.
+
+The baseline targets were QHmin = 23,457.156 kW, QCmin = 10,882.814 kW and maximum heat recovery = 47,800.391 kW. Total hot and cold process duties were 58,683.205 and 71,257.547 kW, respectively. The largest individual effects for each metric are summarized below; each value is the maximum absolute difference from the unperturbed baseline across the two endpoints.
+
+| Output metric | Most influential input field(s) | Maximum absolute change (kW) |
+|---|---|---:|
+| QHmin | C-2 supply or target temperature | 119.282 |
+| QCmin | H-6 target temperature | 114.798 |
+| Heat recovery | C-1 supply temperature | 100.563 |
+| Total hot duty | H-6 supply or target temperature | 114.798 |
+| Total cold duty | C-2 supply or target temperature | 119.282 |
+
+For comparison, the largest CP-only changes were 0.345 kW for QHmin (H-3), 0.460 kW for QCmin (H-5), 0.345 kW for heat recovery (H-3), 0.695 kW for total hot duty (H-5), and 0.108 kW for total cold duty (C-2). The larger temperature effects are conditional on the source table's integer-degree temperature display versus three-decimal CP display; they do not establish greater operational uncertainty or normalized physical importance. The detailed signed endpoint effects and per-metric rankings are archived in `results/oat-sensitivity/ZAWIYA-CDU-OAT-DETAIL-2026-12-18.csv`, with the experiment metadata and source hashes in `results/oat-sensitivity/EXP-13-ZAWIYA-CDU-OAT-2026-12-18.json`.
+
+EXP-13 complements EXP-12 by isolating one source field at a time; it does not estimate interactions among simultaneous perturbations. These are deterministic printed-resolution sensitivity results, not empirical measurement uncertainty, confidence intervals, sensor-accuracy estimates, process variability or raw-Historian/independent industrial validation. The case remains a published steady-state stream-table reproduction under constant-CP PTA assumptions.
+
 ## 5. Interpretation and limits
 
 The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.

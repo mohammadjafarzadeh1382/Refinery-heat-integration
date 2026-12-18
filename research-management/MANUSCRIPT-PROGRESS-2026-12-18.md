@@ -277,3 +277,27 @@ These are conditional outputs of a hypothetical independent uniform rounding mod
 Generated JSON/CSV outputs are committed in `results/source-sensitivity/`. The initial push run 50190093540 uploaded its artifact but its generated-output push was rejected because the branch advanced concurrently. A synchronization step was added before output generation. The subsequent push workflow run 50190517262 passed all steps, including branch synchronization, unit tests, seven-case PTA reproduction, EXP-12, schema validation, generated-output commit step and artifact upload. Its artifact (ID 17179967134) has ZIP SHA-256 `058a40193a873d2092d024d9cef3b76c8838fb70bb97e3f3a9c9f97b635614f4`; all three EXP-12 files were extracted, parsed and hash-checked. The current-head pull-request run 50190703745 has passed tests, reproduction, EXP-12, schema validation and artifact upload; final job cleanup was still in progress at the last status check.
 
 The central reference library now contains 15 records, including the primary Shiraz and Zawia case sources, the three primary Zawiya CDU publication versions, PTA educational benchmarks and recent fouling/network-monitoring prior art. A claim-to-reference mapping is maintained in `references/CITATION-MAP.md`. A claim-to-reference mapping is maintained in `references/CITATION-MAP.md`. Manuscript Methods and Results drafts were updated with the EXP-12 protocol, quantitative results, citation keys/source records and strict interpretation boundaries.
+
+
+---
+
+## 18. EXP-13 Zawiya CDU OAT sensitivity — 18 December 2026
+
+### Implementation and reproducibility
+- Added `scripts/run_zawiya_oat_sensitivity.py`, a pre-specified protocol at `research-management/EXP-13-ZAWIYA-CDU-OAT-2026-12-18.md`, and a CI step in `.github/workflows/pta-ci.yml`.
+- Source: canonical 2026 Zawiya CDU nine-stream table, SHA-256 `18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337`; Git blob SHA-1 `43756ac2f8000cfc8e6afa002b7a5a6ef28bee08`.
+- The experiment varied CP, supply temperature and target temperature independently for all nine streams: 27 parameters and 54 endpoint executions (± half the last displayed unit). No parameter was excluded.
+- Push run [50192118339](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50192118339) succeeded. Unit tests, compilation, seven-case PTA reproduction, EXP-12, EXP-13, schema validation, generated-output commit and artifact upload all passed.
+- Generated outputs are committed: `results/oat-sensitivity/EXP-13-ZAWIYA-CDU-OAT-2026-12-18.json` and `results/oat-sensitivity/ZAWIYA-CDU-OAT-DETAIL-2026-12-18.csv`.
+- Maximum absolute energy-identity residual across all 54 endpoints: (1.46\times10^{-11}) kW. No perturbation changed the stream's hot/cold direction or violated positive CP.
+- Generated-output commit: `72faff0a501762fa72101d169f857cc137e51ef4`.
+
+### Main findings
+- QHmin was most sensitive to C-2 supply/target temperature (±119.282 kW per endpoint), followed by C-1 target temperature (±100.563 kW).
+- QCmin was most sensitive to H-6 target temperature (±114.798 kW), C-1 supply temperature (±100.563 kW), and H-6 supply temperature (±100.119 kW).
+- Maximum heat recovery was most sensitive to C-1 supply temperature (±100.563 kW), then H-3 supply/target temperature (±47.565 kW).
+- The largest CP-only effects were 0.345 kW for QHmin, 0.460 kW for QCmin, 0.345 kW for heat recovery, 0.695 kW for total hot duty, and 0.108 kW for total cold duty. Temperature effects are larger in this particular test because source temperatures are printed as integer °C while CP is printed to three decimals; this is not a normalized comparison of parameter importance.
+- EXP-13 complements EXP-12 by isolating one input at a time; it does not estimate interactions among simultaneous rounding perturbations.
+
+### Claim boundary
+The OAT ranges are deterministic printed-resolution perturbations, not empirical measurement uncertainty, confidence intervals, instrument accuracy, process variability, raw-Historian validation or independent plant validation. The baseline remains a published steady-state table analysed under constant-CP PTA assumptions. PR #3 remains Draft and unmerged.
