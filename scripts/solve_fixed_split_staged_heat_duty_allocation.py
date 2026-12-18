@@ -243,6 +243,7 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
     if objective_mode == "minimize_active_matches":
         objective[n_temp + n_duty:] = 1.0
 
+    solver_metadata = {}
     if solver_backend == "highs":
         result = milp(
             objective, integrality=integrality,
@@ -253,12 +254,17 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         )
     elif solver_backend == "scip":
         try:
+            import pyscipopt
             from pyscipopt import Model, quicksum
         except ImportError as exc:
             raise RuntimeError(
                 "SCIP backend requires PySCIPOpt; install the optional pyscipopt dependency"
             ) from exc
         scip = Model("fixed_split_staged_heat_duty_allocation")
+        solver_metadata = {
+            "solver_version": f"{scip.getMajorVersion()}.{scip.getMinorVersion()}.{scip.getTechVersion()}",
+            "solver_interface_version": getattr(pyscipopt, "__version__", "unknown"),
+        }
         scip.setParam("display/verblevel", 0)
         scip.setParam("limits/time", float(time_limit))
         scip.setParam("limits/gap", 0.0)
@@ -318,6 +324,7 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "active_matches": [], "branch_balances": [], "parent_balances": [],
         "symmetry_breaking": bool(symmetry_breaking),
         "symmetry_breaking_constraints": symmetry_constraint_count,
+        **solver_metadata,
     }
     if objective_mode != "feasibility" or accept_time_limit_incumbent:
         output.update({
