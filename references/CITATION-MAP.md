@@ -25,6 +25,9 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 |---|---|---|
 | Constrained Kalman filtering for refinery HEN fouling monitoring | `ApioEtAl2023ConstrainedEKF` | Actual CDU case; do not imply its raw historian is publicly available. |
 | Data-driven crude-oil exchanger fouling modelling | `DologluEtAl2023DataDrivenCrudeOil` | Prior art for online sensor/laboratory data modelling and cleaning scheduling. |
+| Standalone exchanger xTH monitoring under temperature control | `PatilSrinivasanSrinivasan2022xTH` | Prior work on excess thermal/hydraulic load monitoring for individual exchangers. |
+| Dynamic refinery preheat-train modelling and optimization under fouling | `LozanoSantamariaMacchietto2022DynamicRefineryPreheat` | Prior art for dynamic modelling and optimization of refinery preheat trains. |
+| Closed-loop cleaning scheduling and control under fouling | `LozanoSantamariaMacchietto2020ClosedLoopCleaning` | Prior art for cleaning scheduling/control in fouling HENs. |
 | Network-level thermal/hydraulic performance monitoring | `PatilSrinivasanSrinivasan2023xTH` | Prior art for network interactions and excess thermal/hydraulic loads. |
 | Neural-network and gradient-boosting fouling detection in refinery preheat train | `UjevicAndrijicRimac2025DataDrivenFouling` | Full-text reviewed; 61,170 rows reported, but raw data are on request, not public download. |
 | Deposition/removal-informed hybrid temporal fouling estimation | `RenEtAl2025DepositionRemovalTemporal` | Bounds novelty claims around hybrid temporal and cleaning-aware estimation. |
