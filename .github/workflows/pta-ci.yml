@@ -11,9 +11,17 @@ on:
       - 'tests/test_fixed_split_staged_heat_duty_allocation.py'
       - 'tests/test_exp21d_cdu_stage_depth.py'
       - 'tests/test_exp21e_cdu_pinch_zone.py'
+      - 'tests/test_exp21i_cdu_milp_formulation_audit.py'
+      - 'scripts/run_exp21i_cdu_milp_formulation_audit.py'
+      - 'research-management/EXP-21I-CDU-ABOVE-PINCH-MILP-FORMULATION-AUDIT-2026-12-18.md'
+      - 'results/hen-screening/EXP-21I-*.json'
       - 'tests/test_exp21f_cdu_above_pinch_extended.py'
       - 'tests/test_exp21g_cdu_above_pinch_min_matches.py'
       - 'tests/test_exp21h_cdu_above_pinch_symmetry_reduction.py'
+      - 'tests/test_exp21i_cdu_milp_formulation_audit.py'
+      - 'scripts/run_exp21i_cdu_milp_formulation_audit.py'
+      - 'research-management/EXP-21I-CDU-ABOVE-PINCH-MILP-FORMULATION-AUDIT-2026-12-18.md'
+      - 'results/hen-screening/EXP-21I-*.json'
       - 'scripts/run_exp21h_cdu_above_pinch_symmetry_reduction.py'
       - 'research-management/EXP-21H-CDU-ABOVE-PINCH-SYMMETRY-REDUCTION-2026-12-18.md'
       - 'results/hen-screening/EXP-21H-*.json'
@@ -191,6 +199,10 @@ jobs:
           sha256sum results/hen-screening/EXP-21H-CDU-ABOVE-PINCH-SYMMETRY-REDUCTION-2026-12-18.json > /tmp/exp21h-output.sha256
           python scripts/run_exp21h_cdu_above_pinch_symmetry_reduction.py
           sha256sum --check /tmp/exp21h-output.sha256
+      - name: Run EXP-21I CDU above-pinch MILP formulation audit
+        run: |
+          python scripts/run_exp21i_cdu_milp_formulation_audit.py
+          git diff --exit-code -- results/hen-screening/EXP-21I-CDU-ABOVE-PINCH-MILP-FORMULATION-AUDIT-2026-12-18.json
       - name: Run EXP-21E independent CDU pinch-zone subproblems
         run: python scripts/run_exp21e_cdu_pinch_zone.py
       - name: Verify deterministic EXP-21E outputs
@@ -253,4 +265,5 @@ jobs:
             results/hen-screening/EXP-21F-*.json
             results/hen-screening/EXP-21G-*.json
             results/hen-screening/EXP-21H-*.json
+            results/hen-screening/EXP-21I-*.json
           if-no-files-found: warn
