@@ -14,7 +14,7 @@ def test_candidates_are_same_zone_only_and_require_positive_overlap():
         {"case_id": "X", "stream_id": "C1", "role": "cold", "CP_kW_per_K": "3",
          "shifted_low_C": "20", "shifted_high_C": "80", "pinch_shifted_C": "50"},
         {"case_id": "X", "stream_id": "C2", "role": "cold", "CP_kW_per_K": "1",
-         "shifted_low_C": "90", "shifted_high_C": "110", "pinch_shifted_C": "50"},
+         "shifted_low_C": "110", "shifted_high_C": "120", "pinch_shifted_C": "50"},
     ]
     result = module.candidates(rows)
     pairs = {(r["zone"], r["hot_stream_id"], r["cold_stream_id"]) for r in result}
