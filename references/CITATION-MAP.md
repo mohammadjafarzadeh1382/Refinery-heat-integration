@@ -48,5 +48,8 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 | Classical heat-recovery-network structural optimization and superstructure context | `PapouliasGrossmann1983HeatRecoveryNetworks` | Foundational HEN synthesis literature; EXP-21E is a restricted feasibility superstructure, not a reproduction of the full structural optimization model. |
 | Scientific computing implementation | `VirtanenEtAl2020SciPy` | Cite the SciPy software ecosystem used for numerical implementation. |
 | HiGHS optimization solver method | `HuangfuHall2018ParallelDualRevisedSimplex` | Solver-method citation; cite alongside SciPy and the official HiGHS project where required. |
+
+| PySCIPOpt Python interface used for alternative MILP backend | `MaherMiltenbergerPedrosoRehfeldtSchwarzSerrano2016` | Cite the modelling interface; pair with the report for the exact SCIP suite version. |
+| SCIP Optimization Suite solver backend | `HojnyEtAl2025SCIP10` | Cite only if the runtime confirms SCIP 10.0; record the exact solver version in the EXP-21L output. |
 | Canonical Zawiya CDU 2026 published stream table used in EXP-21E | `AliEtAl2026ZawiyaHEN` | Table 1, printed pp. 157–158; published stream data, not raw historian observations. |
 
