@@ -136,4 +136,5 @@ jobs:
             results/pta/PROVENANCE-MANIFEST-2026-12-18.json
             results/source-sensitivity/
             results/oat-sensitivity/
+            results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv
           if-no-files-found: warn
