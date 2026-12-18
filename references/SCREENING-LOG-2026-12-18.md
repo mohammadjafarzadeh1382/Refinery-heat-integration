@@ -34,3 +34,18 @@ That contribution must be tested rather than asserted. The next research task is
 
 ## Source verification policy
 Publisher landing pages/authoritative bibliographic records were checked on 2026-12-18 for the records above. The review performed here is primarily metadata and abstract-level. It is not a full-text audit, and it does not verify raw-data availability. See `references.csv` for record-level status.
+
+
+## Additional primary and prior-art bibliography verification
+
+The manuscript bibliography was reconciled against publisher records for the following items and added to the central BibTeX/CSV register:
+
+- **Lozano Santamaria & Macchietto (2020), Processes 8(12), 1623, DOI 10.3390/pr8121623.** Publisher metadata confirms the article title *Stability of Optimal Closed-Loop Cleaning Scheduling and Control with Application to Heat Exchanger Networks under Fouling*. This is prior art for closed-loop cleaning scheduling/control.
+- **Lozano-Santamaria & Macchietto (2022), Heat Transfer Engineering 43(15–16), 1349–1364, DOI 10.1080/01457632.2021.1963537.** Publisher record confirms *Assessment of a Dynamic Model for the Optimization of Refinery Preheat Trains under Fouling*. It compares dynamic thermo-hydraulic models and reports an industrial preheat-train application. This rules out broad novelty claims for dynamic refinery preheat-train modelling and cleaning/flow-distribution optimization.
+- **Patil, Srinivasan & Srinivasan (2022), Chemical Engineering Research and Design 181, 41–54, DOI 10.1016/j.cherd.2022.02.032.** Publisher record confirms the xTH monitoring method for standalone exchangers under temperature control.
+- **Patil, Srinivasan & Srinivasan (2023), Chemical Engineering Research and Design 200, 225–243, DOI 10.1016/j.cherd.2023.10.031.** Publisher record confirms the network-level extension accounting for upstream exchanger interactions and input changes.
+- **Apio et al. (2023), Chemical Engineering Communications 210(12), 2229–2248, DOI 10.1080/00986445.2023.2202316.** Publisher metadata confirms all five authors and the refinery CDU/HEN constrained-EKF application.
+- **Dologlu et al. (2023), Computer Aided Chemical Engineering 52, 685–690, DOI 10.1016/B978-0-443-15274-0.50109-8.** ScienceDirect metadata confirms the book-series volume and pages and describes modelling from crude planning, online sensor and laboratory data.
+- **Ren et al. (2025), Energy 337, 138367, DOI 10.1016/j.energy.2025.138367.** Bibliographic record retained for the deposition–removal-informed hybrid temporal model; full-text/data-availability review remains outstanding.
+
+These are prior-art records, not independent refinery datasets for the present PTA experiments. The 2020/2022 Lozano papers and 2022/2023 Patil papers must be cited to bound novelty around cleaning scheduling, dynamic refinery fouling models, and thermal/hydraulic monitoring.
