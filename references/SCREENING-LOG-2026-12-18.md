@@ -11,6 +11,14 @@ Targeted search for recent work (2023–2025) on refinery heat-exchanger-network
 4. **Dologlu et al. (2023), Computer Aided Chemical Engineering, DOI: 10.1016/B978-0-443-15274-0.50109-8.** The abstract describes a real-refinery crude-oil exchanger model using planning, online sensor and laboratory data, with predictions used for cleaning scheduling. This is relevant prior art for operational data-driven fouling models; public raw data access has not been demonstrated.
 5. **Performance monitoring of heat exchanger networks using excess thermal and hydraulic loads (2023), Chemical Engineering Research and Design, DOI: 10.1016/j.cherd.2023.10.031.** The publisher abstract describes a network-level fouling-monitoring method accounting for upstream/downstream interactions and inlet-condition changes. Author metadata must be completed from the publisher record before final citation.
 
+6. **Patil, Srinivasan and Srinivasan (2023), Chemical Engineering Research and Design 200, 225–243, DOI: 10.1016/j.cherd.2023.10.031.** Publisher metadata confirms the author list. The abstract describes network-level excess thermal/hydraulic load monitoring that accounts for upstream exchanger interactions and inlet-condition changes. This is relevant prior art; its two case studies do not establish that raw operating records are publicly available.
+
+## Important primary-source finding: Rijeka 2025 data access
+
+The full publisher article for Ujević Andrijić and Rimac (2025) was inspected beyond the abstract. It reports one year of historian coverage, with the selected post-overhaul cycle comprising **61,170 samples at five-minute cadence**, slightly more than seven months, and six process channels (four temperatures and two mass-flow rates). The paper's Data Availability Statement explicitly says the data are available **on request from the corresponding authors**. Therefore, the 61,170-row series is not an open downloadable dataset in the paper; it remains an author-request acquisition lead. The article acknowledges experts from INA/MOL–Refinery Rijeka, consistent with the existing Rijeka evidence-lineage audit. Do not count this publication as a new independent dataset separate from the already tracked Rijeka lineage.
+
+The full text also reports local-window mean imputation for short missing segments and uses the first 5,000 samples as the initiation/clean phase, with the following 1,000 observations as a subsequent blind phase. These design choices are methodological details to audit if the data are obtained; they are not independent validation evidence for our PTA study.
+
 ## Consequences for our manuscript
 
 The manuscript must not claim as novel:
