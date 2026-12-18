@@ -42,6 +42,8 @@ def run(segments, branches=3, stages=9, time_limit=300):
         "time_limit_seconds": time_limit,
         "objective": "minimize sum of active exchanger-stage binary variables",
         "solver": result["solver"], "solver_message": result["solver_message"],
+        "solver_version": result.get("solver_version"),
+        "solver_interface_version": result.get("solver_interface_version"),
         "formulation_additions": [
             "mandatory_branch_cover_cuts", "branch_permutation_symmetry_breaking",
             "independent_SCIP_MILP_backend",
