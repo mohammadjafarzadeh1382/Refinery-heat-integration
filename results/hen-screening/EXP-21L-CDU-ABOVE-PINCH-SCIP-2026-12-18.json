@@ -1,0 +1,42 @@
+{
+  "experiment_id": "EXP-21L",
+  "case_id": "ZAWIYA_CDU_2026",
+  "zone": "above",
+  "branches_per_parent_segment": 3,
+  "stages": 9,
+  "time_limit_seconds": 300,
+  "objective": "minimize sum of active exchanger-stage binary variables",
+  "solver": "PySCIPOpt / SCIP",
+  "solver_message": "SCIP status: timelimit",
+  "solver_version": "10.0.2",
+  "solver_interface_version": "6.3.0",
+  "formulation_additions": [
+    "mandatory_branch_cover_cuts",
+    "branch_permutation_symmetry_breaking",
+    "independent_SCIP_MILP_backend"
+  ],
+  "mandatory_parent_segments": 5,
+  "mandatory_branches": 15,
+  "cover_cut_count": 15,
+  "symmetry_breaking_constraints": 14,
+  "parent_segments": 7,
+  "branch_segments": 21,
+  "candidate_branch_edges": 90,
+  "objective_value": null,
+  "optimality_proven": false,
+  "primal_solution_available": false,
+  "time_limit_incumbent_accepted": false,
+  "status": "NOT_SOLVED",
+  "solver_status": "NOT_SOLVED",
+  "active_match_count": 0,
+  "process_heat_recovery_kW": null,
+  "minimum_hot_utility_above_pinch_kW": null,
+  "max_terminal_gap_violation_C": null,
+  "max_branch_energy_residual_kW": null,
+  "max_parent_enthalpy_residual_kW": null,
+  "max_mandatory_branch_residual_kW": null,
+  "comparison": {
+    "EXP-21K": "same MILP formulation, SciPy/HiGHS backend; NOT_SOLVED at 300 s with no primal solution",
+    "interpretation": "Backend comparison only. A timeout is NOT_SOLVED, not infeasible. A feasible incumbent is local to the fixed equal-split above-pinch superstructure and is not a complete refinery HEN or independent industrial validation."
+  }
+}
