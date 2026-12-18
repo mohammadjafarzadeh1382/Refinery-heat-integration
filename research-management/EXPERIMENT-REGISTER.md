@@ -50,3 +50,6 @@ An experiment is not DONE merely because an output file exists. Input, code, set
 
 
 | EXP-19 | Pinch-zone stream-pair compatibility screening | Enumerate hot/cold stream-segment pairs with positive shifted-temperature overlap within the same pinch zone; create a candidate graph for constrained duty allocation | Zawia reformer 2026 (ΔTmin 25°C); Zawiya CDU 2026 (ΔTmin 20°C); EXP-18 stream segmentation | Reproducible candidate-pair CSV, generation script, unit test and interpretation report | COMPLETED FOR NECESSARY-CONDITION SCREENING: 29 candidate pairs (Zawia 1 above/9 below; Zawiya CDU 9 above/10 below). No duty allocation, exchanger matching or feasible HEN topology claimed |
+
+
+| EXP-20A | Pairwise single-exchanger thermodynamic duty bounds | Compute isolated counter-current exchanger duty upper bounds for every same-pinch-zone hot/cold segment pair without using EXP-19 overlap as a hard filter | EXP-18 shifted-temperature segments; constant-CP sensible-heat assumptions | Pairwise CSV, reproducible script, analytical tests and scope report | IMPLEMENTED; hosted CI reproduction pending; values are independent pairwise bounds, not jointly achievable network duties |
