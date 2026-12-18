@@ -363,6 +363,8 @@ jobs:
           d = json.loads(p.read_text())
           assert d['experiment_id'] == 'EXP-21L'
           assert d['solver'] == 'PySCIPOpt / SCIP'
+          assert d['solver_version']
+          assert d['solver_interface_version'] == '6.3.0'
           assert d['status'] in {'FEASIBLE', 'INFEASIBLE', 'NOT_SOLVED'}
           assert d['cover_cut_count'] == 15
           assert d['symmetry_breaking_constraints'] == 14
