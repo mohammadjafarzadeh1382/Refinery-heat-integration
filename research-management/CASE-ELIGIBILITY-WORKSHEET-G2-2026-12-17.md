@@ -16,7 +16,7 @@ Legend: **PASS** = evidence in the repository supports the condition; **PARTIAL*
 |---|---|---|---|---|---|---|
 | Zawia naphtha reformer 2026 | PASS — source and unit identified | PASS — 7 streams, 3 hot/4 cold, CP and endpoints | FAIL — Q arithmetic consistency only | PARTIAL — equipment count wording differs | INCLUDE candidate with disclosure | FAIL — no raw time series or fouling history |
 | Shiraz distillation 2016 | PASS — unit and preheat boundary described | PASS — 7 streams, 5 hot/2 cold | FAIL — Q author-calculated from operating inputs | PARTIAL — exchanger-side residuals up to 1,156.9 kW remain | INCLUDE candidate with segment-level flags | FAIL — no temporal/fouling data |
-| Zawiya CDU 2026 lineage | PASS — unit and 2022 lineage identified | PASS — 9 streams, 6 hot/3 cold | FAIL — source CP×ΔT consistency is not independent | PARTIAL — version conflicts preserved; one lineage only | INCLUDE one publication version; compare versions separately | FAIL — no raw time series/fouling data |
+| Zawiya CDU 2026 lineage | PASS — Unit 10 boundary and source identified | PASS — 9 streams, 6 hot/3 cold; PTA target reproduced from 2026 table | FAIL — CP×ΔT consistency is not independent duty evidence | PARTIAL — 2022/2024/2026 version conflict retained; 2024/2026 matching version treated as one lineage | INCLUDE 2026 table for primary PTA; 2022 remains a separate source-version scenario | FAIL — no raw time series/fouling data |
 | Kaduna VDU 2021 | PASS — VDU/PFD source identified | PARTIAL — 8 PFD-derived streams; source duties formula-defined | FAIL — no independent duty measurement | PARTIAL — TAC source values differ slightly | SECONDARY method-reproduction case only | FAIL — no temporal/fouling data |
 | PINCHCO Case 23 | PASS — benchmark source identified | PARTIAL — C10 major discrepancy | FAIL — not an industrial measured-duty validation | FAIL for base case — C10 13.04442% discrepancy | QUARANTINE C10; stress-test only | Not applicable |
 | Preem LYR subset | PARTIAL — unit subsets, not full refinery | PARTIAL — 31 published rows | FAIL — historical process-data basis, not raw tag series | OPEN — overlap/crosswalk to related sources | Supplementary only pending boundary crosswalk | FAIL — no raw historian cohort |
@@ -69,3 +69,13 @@ Not allowed:
 **G4/G5/G6 remain open:** source uncertainty implementation, fouling input sufficiency and validation-tier declaration must be resolved before final manuscript claims.
 
 This worksheet is a screening snapshot. A later source re-check or independent review may change a case's disposition; all changes must be versioned.
+
+
+### Zawiya CDU version selection update — 2026-12-18
+
+- Selected Ali et al. (2026) as the canonical PTA input because its Table 1 contains all nine streams and Table 2 reports reproducible targets.
+- PTA at ΔTmin=20 °C reproduces QHmin=23,457.156 kW, QCmin=10,882.814 kW and 126/106 °C pinch temperatures.
+- Rahouma et al. (2022) remains a separate source version with QHmin=23,831.5 kW; the 2026 article attributes the approximately 374.4 kW difference to different stream data/net balance.
+- Rashed et al. (2024) and Ali et al. (2026) share the same target values and are not counted as independent cases.
+- Detailed QA: `datasets/Zawiya-refinery-CDU-2026/validation/PTA-REPRODUCTION-QA-2026-12-18.md`; full audit: `research-management/ZAWIYA-CDU-2026-PTA-SOURCE-AND-VERSION-AUDIT-2026-12-18.md`.
+- Independent transcription review and row-level 2022/2024/2026 crosswalk remain OPEN.

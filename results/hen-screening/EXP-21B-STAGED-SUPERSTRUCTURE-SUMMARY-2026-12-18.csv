@@ -1,0 +1,3 @@
+case_id,stages,dtmin_C,candidate_edges,status,solver_message,solver,active_exchanger_stage_assignments,total_process_heat_recovery_kW,minimum_hot_utility_above_pinch_kW,minimum_cold_utility_below_pinch_kW,max_terminal_gap_violation_C,max_mandatory_terminal_residual_kW
+ZAWIA_REFORMER_2026,3,25,10,FEASIBLE_STAGED_RESTRICTED_SUPERSTRUCTURE,Optimization terminated successfully. (HiGHS Status 7: Optimal),SciPy milp / HiGHS,4,4177.4669,4450.035,3932.7767,0,0
+ZAWIYA_CDU_2026,3,20,20,INFEASIBLE_STAGED_RESTRICTED_SUPERSTRUCTURE,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),SciPy milp / HiGHS,,,,,,

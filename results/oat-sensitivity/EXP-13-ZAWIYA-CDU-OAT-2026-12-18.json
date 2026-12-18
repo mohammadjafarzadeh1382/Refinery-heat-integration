@@ -1,0 +1,1142 @@
+{
+  "experiment_id": "EXP-13",
+  "title": "Zawiya CDU one-at-a-time printed-resolution sensitivity",
+  "generated_utc": "2026-12-18T10:26:14.972898+00:00",
+  "case_id": "ZAWIYA_CDU_2026",
+  "delta_T_min_C": 20.0,
+  "source": {
+    "path": "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv",
+    "sha256": "18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337",
+    "git_blob_sha1": "43756ac2f8000cfc8e6afa002b7a5a6ef28bee08",
+    "stream_count": 9,
+    "row_count": 9
+  },
+  "method": {
+    "design": "one factor at a time; all other source fields fixed at printed baseline",
+    "perturbation": "each individual CP or endpoint temperature changed by plus/minus half of its last displayed decimal unit",
+    "runs": 54,
+    "parameter_count": 27,
+    "temperature_resolution": "integer °C fields: ±0.5 °C",
+    "CP_resolution": "per-cell half of the last displayed decimal unit; values vary with source formatting",
+    "CP_half_display_unit_by_stream": {
+      "H-1": 0.0005,
+      "H-2": 0.0005,
+      "H-3": 0.005,
+      "H-4": 0.0005,
+      "H-5": 0.005,
+      "H-6": 0.0005,
+      "C-1": 0.0005,
+      "C-2": 0.0005,
+      "C-3": 0.0005
+    },
+    "classification": "printed-rounding resolution sensitivity only; not empirical measurement uncertainty"
+  },
+  "baseline": {
+    "QHmin_kW": 23457.156000000003,
+    "QCmin_kW": 10882.813999999998,
+    "heat_recovery_kW": 47800.391,
+    "total_hot_duty_kW": 58683.205,
+    "total_cold_duty_kW": 71257.547
+  },
+  "baseline_energy_identity_residual_kW": 0.0,
+  "rankings_by_metric": {
+    "QHmin_kW": [
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 119.28150000000096,
+        "delta_low": 119.28150000000096,
+        "delta_high": -119.28150000000096
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 119.28150000000096,
+        "delta_low": -119.28150000000096,
+        "delta_high": 119.28150000000096
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 100.56299999999828,
+        "delta_low": -100.56299999999828,
+        "delta_high": 100.56299999999828
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 47.56500000000233,
+        "delta_low": -47.56500000000233,
+        "delta_high": 47.56499999999505
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 47.56499999999869,
+        "delta_low": 47.56499999999869,
+        "delta_high": -47.56499999999869
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 34.355500000001484,
+        "delta_low": 34.355500000001484,
+        "delta_high": -34.355500000001484
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 20.645000000004075,
+        "delta_low": 20.6449999999968,
+        "delta_high": -20.645000000004075
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 17.210500000001048,
+        "delta_low": 17.21049999999741,
+        "delta_high": -17.210500000001048
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 14.678500000001804,
+        "delta_low": 14.678500000001804,
+        "delta_high": -14.678499999998166
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 13.673500000000786,
+        "delta_low": 13.673500000000786,
+        "delta_high": -13.673500000000786
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.34500000000116415,
+        "delta_low": 0.34500000000116415,
+        "delta_high": -0.34500000000116415
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.23500000000058208,
+        "delta_low": 0.2349999999969441,
+        "delta_high": -0.23500000000058208
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.1080000000038126,
+        "delta_low": -0.1080000000038126,
+        "delta_high": 0.10799999999653664
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.09650000000328873,
+        "delta_low": 0.0964999999923748,
+        "delta_high": -0.09650000000328873
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.08600000000296859,
+        "delta_low": 0.08599999999569263,
+        "delta_high": -0.08600000000296859
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.05250000000523869,
+        "delta_low": 0.05249999999796273,
+        "delta_high": -0.05250000000523869
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.005000000001018634,
+        "delta_low": -0.005000000001018634,
+        "delta_high": 0.005000000001018634
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      }
+    ],
+    "QCmin_kW": [
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 114.79750000000058,
+        "delta_low": 114.79750000000058,
+        "delta_high": -114.79750000000058
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 100.5630000000001,
+        "delta_low": -100.5630000000001,
+        "delta_high": 100.5630000000001
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 100.11900000000242,
+        "delta_low": -100.11900000000242,
+        "delta_high": 100.11899999999878
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 34.355500000001484,
+        "delta_low": 34.355500000001484,
+        "delta_high": -34.355499999997846
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 20.645000000000437,
+        "delta_low": 20.645000000000437,
+        "delta_high": -20.645000000000437
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 17.210500000001048,
+        "delta_low": 17.21049999999923,
+        "delta_high": -17.210500000001048
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 13.673500000000786,
+        "delta_low": 13.673499999998967,
+        "delta_high": -13.673500000000786
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 11.048500000004424,
+        "delta_low": 11.048499999997148,
+        "delta_high": -11.048500000004424
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 11.048500000000786,
+        "delta_low": -11.048500000000786,
+        "delta_high": 11.048500000000786
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.46000000000640284,
+        "delta_low": -0.4599999999991269,
+        "delta_high": 0.46000000000640284
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.042999999999665306,
+        "delta_low": 0.042999999999665306,
+        "delta_high": -0.042999999999665306
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.03950000000259024,
+        "delta_low": -0.03950000000259024,
+        "delta_high": 0.03950000000077125
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.03950000000259024,
+        "delta_low": -0.03950000000259024,
+        "delta_high": 0.03950000000077125
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.03650000000016007,
+        "delta_low": -0.03650000000016007,
+        "delta_high": 0.03650000000016007
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.023000000001047738,
+        "delta_low": -0.023000000001047738,
+        "delta_high": 0.023000000001047738
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.009500000000116415,
+        "delta_low": 0.009500000000116415,
+        "delta_high": -0.009500000000116415
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      }
+    ],
+    "heat_recovery_kW": [
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 100.5630000000092,
+        "delta_low": 100.56299999999464,
+        "delta_high": -100.5630000000092
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 47.56500000000233,
+        "delta_low": -47.56500000000233,
+        "delta_high": 47.56500000000233
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 47.56500000000233,
+        "delta_low": 47.56500000000233,
+        "delta_high": -47.56500000000233
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 34.35550000000512,
+        "delta_low": -34.35550000000512,
+        "delta_high": 34.35550000000512
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 20.645000000004075,
+        "delta_low": -20.645000000004075,
+        "delta_high": 20.645000000004075
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 17.210500000001048,
+        "delta_low": -17.210500000001048,
+        "delta_high": 17.210500000001048
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 14.678499999994528,
+        "delta_low": -14.678499999994528,
+        "delta_high": 14.678499999994528
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 13.673500000004424,
+        "delta_low": -13.673500000004424,
+        "delta_high": 13.673500000004424
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 11.048500000004424,
+        "delta_low": 11.048499999997148,
+        "delta_high": -11.048500000004424
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 11.048500000004424,
+        "delta_low": -11.048500000004424,
+        "delta_high": 11.048499999997148
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.34500000000116415,
+        "delta_low": -0.34500000000116415,
+        "delta_high": 0.34500000000116415
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.23500000000058208,
+        "delta_low": -0.23500000000058208,
+        "delta_high": 0.23500000000058208
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.09649999999965075,
+        "delta_low": -0.09649999999965075,
+        "delta_high": 0.09649999999965075
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.08599999999569263,
+        "delta_low": -0.08599999999569263,
+        "delta_high": 0.08599999999569263
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.05250000000523869,
+        "delta_low": -0.05250000000523869,
+        "delta_high": 0.05250000000523869
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.043000000005122274,
+        "delta_low": -0.043000000005122274,
+        "delta_high": 0.04299999999057036
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.009500000000116415,
+        "delta_low": -0.009500000000116415,
+        "delta_high": 0.009500000000116415
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 7.275957614183426e-12,
+        "delta_low": -7.275957614183426e-12,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 7.275957614183426e-12,
+        "delta_low": 0.0,
+        "delta_high": -7.275957614183426e-12
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 7.275957614183426e-12,
+        "delta_low": -7.275957614183426e-12,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      }
+    ],
+    "total_hot_duty_kW": [
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 114.79750000000058,
+        "delta_low": -114.79750000000058,
+        "delta_high": 114.7974999999933
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 114.79750000000058,
+        "delta_low": 114.7974999999933,
+        "delta_high": -114.79750000000058
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 47.56500000000233,
+        "delta_low": -47.56500000000233,
+        "delta_high": 47.56500000000233
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 47.56500000000233,
+        "delta_low": 47.56500000000233,
+        "delta_high": -47.56500000000233
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 34.35550000000512,
+        "delta_low": -34.35550000000512,
+        "delta_high": 34.355499999997846
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 34.35550000000512,
+        "delta_low": 34.355499999997846,
+        "delta_high": -34.35550000000512
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 20.645000000004075,
+        "delta_low": -20.645000000004075,
+        "delta_high": 20.6449999999968
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 20.645000000004075,
+        "delta_low": 20.6449999999968,
+        "delta_high": -20.645000000004075
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 17.210500000001048,
+        "delta_low": -17.210500000001048,
+        "delta_high": 17.210500000001048
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 17.210500000001048,
+        "delta_low": 17.210500000001048,
+        "delta_high": -17.210500000001048
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 13.673500000004424,
+        "delta_low": -13.673500000004424,
+        "delta_high": 13.673499999997148
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 13.673500000004424,
+        "delta_low": 13.673499999997148,
+        "delta_high": -13.673500000004424
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.694999999999709,
+        "delta_low": -0.694999999999709,
+        "delta_high": 0.694999999999709
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.34500000000116415,
+        "delta_low": -0.34500000000116415,
+        "delta_high": 0.34500000000116415
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.12550000000192085,
+        "delta_low": -0.12550000000192085,
+        "delta_high": 0.1254999999946449
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.11950000000069849,
+        "delta_low": -0.11950000000069849,
+        "delta_high": 0.11950000000069849
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.09200000000419095,
+        "delta_low": -0.09200000000419095,
+        "delta_high": 0.091999999996915
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.03650000000197906,
+        "delta_low": -0.03650000000197906,
+        "delta_high": 0.0364999999947031
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      }
+    ],
+    "total_cold_duty_kW": [
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 119.28150000001187,
+        "delta_low": 119.28149999999732,
+        "delta_high": -119.28150000001187
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 119.28150000001187,
+        "delta_low": -119.28150000001187,
+        "delta_high": 119.28149999999732
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 100.5630000000092,
+        "delta_low": 100.56299999999464,
+        "delta_high": -100.5630000000092
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 100.5630000000092,
+        "delta_low": -100.5630000000092,
+        "delta_high": 100.56299999999464
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 11.048500000004424,
+        "delta_low": 11.048499999989872,
+        "delta_high": -11.048500000004424
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 11.048500000004424,
+        "delta_low": -11.048500000004424,
+        "delta_high": 11.048499999989872
+      },
+      {
+        "stream_id": "C-2",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.10800000000745058,
+        "delta_low": -0.10800000000745058,
+        "delta_high": 0.10799999999289867
+      },
+      {
+        "stream_id": "C-1",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.04800000000977889,
+        "delta_low": -0.04800000000977889,
+        "delta_high": 0.04799999999522697
+      },
+      {
+        "stream_id": "C-3",
+        "role": "cold",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.009500000000116415,
+        "delta_low": -0.009500000000116415,
+        "delta_high": 0.009500000000116415
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-1",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-2",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-3",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-4",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-5",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "CP_kW_per_K",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "supply_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      },
+      {
+        "stream_id": "H-6",
+        "role": "hot",
+        "parameter": "target_temperature_C",
+        "max_abs_delta": 0.0,
+        "delta_low": 0.0,
+        "delta_high": 0.0
+      }
+    ]
+  },
+  "excluded_parameters": [],
+  "limitations": [
+    "The OAT design changes one source field at a time and does not estimate interactions among rounding perturbations.",
+    "Perturbation bounds represent half of the last displayed digit, not instrument accuracy or process variability.",
+    "The source table is a published steady-state case; this is not raw-Historian or independent plant validation.",
+    "PTA assumes constant heat-capacity flow and sensible-heat streams.",
+    "Rankings are metric-specific and are not normalized across unlike input units."
+  ]
+}

@@ -1,3 +1,57 @@
+# وضعیت جاری پژوهش — داشبورد اجرایی معتبر (به‌روزرسانی 2026-12-18)
+
+> **این بخش، مرجع وضعیت فعلی است و بر هر یادداشت تاریخی/قدیمی‌تر در ادامه فایل اولویت دارد.** متن‌های تاریخی پایین‌تر برای حفظ ردپای تصمیم‌ها نگهداری شده‌اند و نباید به‌عنوان وضعیت زنده خوانده شوند.
+
+**مخزن:** `mohammadjafarzadeh1382/Refinery-heat-integration`  
+**شاخه فعال:** `feature/pta-engine-v0.1`  
+**Baseline پیش از EXP-21E:** `2ebdd3d8397196a29e4ec288dc56b9dc8ee5fe7c`  
+**PR:** [#3 — Draft / Open / Unmerged](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/pull/3)
+
+## وضعیت فعلی بسته‌های کاری
+
+| بسته | وضعیت | تفسیر دقیق |
+|---|---|---|
+| ممیزی منابع عمومی در دامنه تعریف‌شده | CLOSED_WITH_SCOPE_LIMITS | ممیزی دامنه فعلی بسته است؛ جامعیت مطلق منابع عمومی ادعا نمی‌شود. |
+| PTA v0.1 و بازتولید جداول منتشرشده | IMPLEMENTED / CI-VERIFIED | محاسبات ثابت-CP و کنترل‌های عددی اجرا شده‌اند؛ داده‌ها raw Historian نیستند. |
+| EXP-19 تا EXP-20A | COMPLETED / CI-VERIFIED | غربالگری و bounds زوجی؛ زوج‌های منفرد به‌معنای شبکه مشترک قابل‌اجرا نیستند. |
+| EXP-21 | COMPLETED / CI-VERIFIED | LP موازی؛ Zawia feasible در ساختار محدود، CDU infeasible در همان ساختار محدود. |
+| EXP-21B/21C | COMPLETED / CI-VERIFIED | ساختارهای سری/تقسیم ثابت؛ نتایج فقط به سوپرساختارهای اعلام‌شده محدودند. |
+| EXP-21D | COMPLETED AS TEST / NOT_SOLVED | حل ۹ مرحله‌ای CDU به محدودیت ۱۲۰ ثانیه رسید و primal solution نداد؛ نه feasible و نه infeasible. |
+| EXP-21E | IMPLEMENTED; CI PENDING | دو MILP مستقل بالا/پایین pinch برای CDU؛ نتیجه فقط پس از بررسی CI و artifact ثبت می‌شود. |
+| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
+| مدل Fouling | CONDITIONAL / NOT_STARTED | تا وقتی داده/ورودی‌های کافی و قابل‌ردیابی وجود نداشته باشد، مدل زمانی/ML ادعا نمی‌شود. |
+| Data reconciliation و uncertainty جامع | DESIGN / PARTIAL | آزمایش‌های precision محدودند؛ uncertainty تجربی جامع هنوز اجرا نشده است. |
+| اعتبارسنجی مستقل صنعتی | NOT_DONE | raw historian مستقل، tag crosswalk و maintenance-event log در اختیار پروژه نیست. |
+| نگارش و ارسال مقاله | NOT_STARTED | نتایج و novelty باید تثبیت شوند؛ Q1 یا پذیرش مقاله تضمین‌شده نیست. |
+
+## وضعیت مدل HEN و تصمیم بعدی
+
+- EXP-21D: lower-bound pass count برابر 24 است؛ 30 slot در پنج مرحله و 54 slot در نه مرحله موجود بوده و این شمارش علت infeasibility پنج‌مرحله‌ای را توضیح نمی‌دهد. مدل ۹ مرحله‌ای timeout شد.
+- EXP-21E: مدل بالا و پایین pinch را جدا می‌کند. این جداسازی در مدل فعلی معتبر است چون cross-pinch match ممنوع، CP و split ثابت، و متغیر/قید تصمیم مشترک میان دو ناحیه وجود ندارد.
+- طبقه‌بندی solver باید بدون تفسیر اضافی حفظ شود: FEASIBLE، INFEASIBLE فقط در صورت اثبات solver، و NOT_SOLVED برای timeout/وضعیت نامشخص.
+- اگر هر دو ناحیه feasible شوند، نتیجه فقط برای اجتماع همین دو زیرمسئله و تحت فرض استقلال ساختاری معتبر است؛ نه طراحی نهایی شبکه، نه بهینه‌سازی اقتصادی و نه اعتبارسنجی پالایشگاه.
+- اگر یکی از نواحی infeasible شود، تنها همان ساختار zone-specific رد می‌شود؛ امکان وجود HEN در سوپرساختارهای دیگر نفی نمی‌شود.
+
+## کنترل کیفیت و حاکمیت
+
+1. هیچ درصد کلی پروژه گزارش نمی‌شود؛ وزن‌دهی و معیار پذیرش تمام بسته‌ها تعریف نشده است.
+2. PR #3 باید Draft و unmerged بماند تا بازبینی فنی، شواهد CI، منابع و ادعاهای مقاله کامل شوند.
+3. همه نتایج باید از فایل‌های ورودی نسخه‌دار و workflow قابل‌بازتولید تولید شوند.
+4. هر نتیجه منفی، timeout و مورد نامشخص باید ثبت شود؛ timeout هرگز infeasible نام‌گذاری نشود.
+5. هیچ‌یک از PTA/HEN computational checks به‌تنهایی independent industrial validation نیست.
+
+## گام‌های بعدی به ترتیب
+
+1. دریافت و بررسی CI برای EXP-21E؛ بازبینی تست‌ها، log، خروجی‌های CSV/JSON و artifact.
+2. تحلیل اینکه کدام zone FEASIBLE/INFEASIBLE/NOT_SOLVED شده و آیا residualها قابل‌قبول‌اند.
+3. اگر هر دو zone feasible باشند، ممیزی اتصال/فرض استقلال و سپس بررسی superstructure توسعه‌یافته با inter-stage mixing یا branch reallocation؛ در غیر این صورت علت solver/status را محدود و دقیق ثبت کن.
+4. به‌روزرسانی EXPERIMENT-REGISTER، این داشبورد و PR #3 با نتایج تأییدشده.
+5. سپس بازبینی ادبیات و نوآوری پیش از افزودن مدل Fouling یا نگارش نتایج مقاله.
+
+---
+
+## سوابق تاریخی
+
 # وضعیت جاری پژوهش — داشبورد اصلی
 
 **آخرین به‌روزرسانی:** 2026-12-17 — خاتمه ممیزی عمومی منابع شناسایی‌شده و آغاز فاز طراحی روش‌شناسی و شکاف پژوهشی  
@@ -18,7 +72,7 @@
 | 0 | نظام مدیریت پژوهش | IN_PROGRESS | بازبین انسانی مستقل هنوز منصوب نشده؛ بعضی وظایف حاکمیتی و مسئولیت‌ها باز هستند |
 | 1 | ممیزی منابع عمومی شناسایی‌شده | CLOSED_WITH_SCOPE_LIMITS | ممیزی منابع عمومی در دامنه فعلی بسته شد؛ موارد raw Historian و فایل‌های author-request-only به‌عنوان محدودیت بیرونی ثبت شده‌اند؛ جامعیت مطلق اینترنت ادعا نمی‌شود |
 | 2 | طراحی پژوهش و مرور شکاف ادبیات | IN_PROGRESS | منشور طراحی، سؤال‌ها/فرضیه‌ها، case-selection register و novelty map نسخه 1 در GitHub ثبت شده‌اند؛ PRISMA و جست‌وجوی چندپایگاهی هنوز تکمیل نشده |
-| 3 | مدل پایه | NOT_STARTED_FOR_DESIGN_V1 | ابتدا فرمول‌بندی و انتخاب داده نهایی؛ سپس پیاده‌سازی و آزمون |
+| 3 | مدل پایه | IN_PROGRESS — PTA v0.1.0 on feature branch; local tests/schema pass; PR #3 open; Actions runs fail before steps/logs | پیاده‌سازی ثابت-CP و شش اجرای اولیه برای Shiraz/Zawia ثبت شده؛ benchmark خارجی مستقل و اجرای CI هنوز باز است |
 | 4 | مدل Fouling | CONDITIONAL / INPUT_AUDIT_REQUIRED | REF-X تنها نامزد فعلی مدل‌سازی مشروط است؛ قبل از شبیه‌سازی باید کفایت متغیرهای ورودی تأیید شود |
 | 5 | Data Reconciliation و Uncertainty | DESIGN_IN_PROGRESS | پروتکل تفکیک variability، epistemic/source ambiguity و model-parameter uncertainty تعریف اولیه شده؛ پیاده‌سازی نشده |
 | 6 | Optimization | DEFERRED_PENDING_NOVELTY | از بازتولید صرف الگوریتم cleaning schedule اجتناب می‌شود؛ دامنه پس از novelty review تعیین می‌شود |
@@ -1436,3 +1490,225 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - این سه مورد، سه مجموعه Historian مستقل نیستند و هیچ‌کدام اعتبارسنجی مستقل حسگر/داده خام را فراهم نمی‌کنند.
 - G2 فقط برای شروع پیاده‌سازی PTA به‌صورت PROVISIONAL GO است؛ بازبینی مستقل رونویسی‌ها، مرزبندی جریان‌ها، مجوزها و checklist سند هنوز لازم است.
 - Fouling و temporal validation همچنان از این تصمیم عبور نکرده‌اند.
+
+
+## اجرای اولیه الگوریتم Pinch — 2026-12-18
+
+**وضعیت:** PTA v0.1.0 روی شاخه \`feature/pta-engine-v0.1\` ایجاد شده و Pull Request برای بازبینی آماده‌سازی می‌شود؛ هنوز به \`main\` ادغام نشده است.
+
+### خروجی‌های ثبت‌شده
+- ماژول \`pta.py\` با الگوریتم heat-cascade برای جریان‌های sensible با CP ثابت.
+- 12 آزمون واحد محلی موفق؛ آزمون‌های تحلیلی دستی، edge case، invariance ترتیب جریان، split-stream، scaling، و ورودی ناقص.
+- schema خروجی JSON و اسکریپت بازتولید با کنترل SHA-1 فایل منبع.
+- شش اجرای اولیه: یک اجرای Shiraz با ΔTmin منبع 22.3°C و پنج اجرای حساسیت Zawia در 10، 15، 20، 25 و 30°C.
+- خلاصه نتایج و manifest provenance ثبت شده‌اند.
+- اجرای محلی compileall و اعتبارسنجی schema برای شش خروجی موفق بوده‌اند؛ این‌ها هنوز نتیجه GitHub Actions نیستند.
+
+### محدودیت‌های قطعی
+- Shiraz و Zawia فقط رونویسی جداول steady-state هستند؛ raw Historian، سری زمانی fouling و اعتبارسنجی مستقل سنسوری محسوب نمی‌شوند.
+- QHmin بسیار کوچک Shiraz (0.273 kW در مبنای CP×ΔT) با دقت/مبنای اعداد چاپ‌شده پایدار نیست؛ sign عدم‌توازن میان مبنای duty چاپ‌شده و CP×ΔT تغییر می‌کند.
+- مقایسه عددی با benchmark آکادمیک مستقل هنوز تکمیل نشده است؛ CP خالی 10SP1 از Q/ΔT استنتاج نشده است.
+- اجرای Zawiya CDU به انتخاب نسخه و تأیید مسیر/ورودی دقیق نیاز دارد.
+- GitHub Actions هنوز باید اجرا و logهای آن بررسی شوند؛ نتیجه CI تا زمان مشاهده run ثبت نمی‌شود.
+- بازبین مستقل انسانی منصوب نشده و اعتبارسنجی صنعتی مستقل همچنان باز است.
+
+### وضعیت مرحله‌ای
+- PTA core + local tests: COMPLETED FOR v0.1.0 (local).
+- Source-hash-guarded case runner + six initial runs: COMPLETED locally.
+- GitHub publication: branch created; draft PR #3 open and not merged; two Actions runs failed without step/log payload; CI infrastructure/runner cause unresolved.
+- External literature benchmark, third refinery case, independent review: PENDING.
+
+
+### ثبت داده‌ها و ارجاعات کامل PTA — 2026-12-18
+
+دو سند مرجع به شاخه پژوهش افزوده شد:
+- \`research-management/PTA-DATA-PACK-AND-FULL-REFERENCES-2026-12-18.md\`: ارجاعات کامل، لینک مقاله و PDF، محل دقیق جدول/صفحه، داده‌های ورودی، مبنای duty، نتایج شش اجرا، محدودیت مجوز، hashها و محدودیت ادعاها.
+- \`research-management/PTA-SOURCE-REGISTER-2026-12-18.csv\`: رجیستر ساختاریافته منابع و provenance.
+
+فایل‌های ورودی اصلی بدون جایگزینی حفظ شده‌اند:
+- \`datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv\`
+- \`datasets/Zawia-refinery-2026/processed/streams.csv\`
+
+محدودیت‌ها: داده‌ها رونویسی جداول منتشرشده‌اند، نه raw Historian. مجوز بازنشر مقاله Shiraz مشخص نیست و برای Zawia مجوز CC BY-NC 4.0 درج شده است. اختلاف صفحه‌بندی منبع Shiraz و اختلاف جزئی targetهای Zawia ثبت شده‌اند. PR #3 باز و ادغام‌نشده است.
+
+
+## PTA case expansion — Zawiya CDU 2026 — 2026-12-18
+
+- Added Ali et al. (2026) Zawiya CDU Unit 10 as the third steady-state PTA case; canonical nine-stream input already existed at `datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv` and was not duplicated.
+- Verified source locations: Table 1, printed pp.157–158; Table 2/Section 4.1, printed p.163; journal landing identifies CC BY-NC 4.0.
+- Independent constant-CP heat-cascade calculation at ΔTmin=20 °C reproduces QHmin=23,457.156 kW, QCmin=10,882.814 kW, heat recovery=47,800.391 kW and pinch 126/106 °C.
+- Source duty QA: cold CP×ΔT exceeds source ΔH sum by 0.014 kW due to displayed CP rounding; hot rows match to printed precision. This is not independent sensor validation.
+- 2022 hot-utility target remains 23,831.5 kW, about 374.4 kW higher; the 2026 article attributes this to stream-data/net-balance differences. 2022 remains a separate source version; 2024 and 2026 are treated as one matching data lineage.
+- Added case QA, source-version audit, and a source-hash-guarded run entry to `scripts/run_pta_reference_cases.py`.
+- The summary CSV and provenance manifest have not yet been regenerated after the runner update. GitHub Actions remains unresolved; latest run 50156132392 failed with both Python matrix jobs returning `steps=null` and no logs URL. Previous job-log requests returned 404. Do not claim CI pass.
+- Raw Historian/time-series/fouling data and independent refinery validation remain unavailable.
+
+
+## Zawiya CDU source-version crosswalk — 2026-12-18
+
+- Directly compared Rahouma et al. (2022) Table 1 p.6/Figure 5 p.11, Rashed et al. (2024) Table 1 pp.112–113 and Ali et al. (2026) Table 1 pp.157–158.
+- 2024 and 2026 stream tables match at displayed precision for all nine streams and are treated as one data lineage.
+- 2022 repeats the same Ts/Tt/CP values but its cold ΔH entries do not match CP×|ΔT|: C-1 residual +2,011.296 kW; C-2 residual −2,385.592 kW; C-3 residual +0.043 kW. Figure 5 also shows C-2 53,951.2 kW vs Table 1 53,915.2 kW.
+- 2022 Table 1 ΔH net deficit = 12,948.3 kW; CP×|ΔT| net deficit = 12,574.342 kW. 2022 reported QHmin−QCmin = 12,948.7 kW. The 2022 QHmin cannot be reproduced from the published CP/T inputs with standard PTA.
+- The 2024/2026 tables yield net duty 12,574.328 kW and target difference 12,574.342 kW. No source values were altered or combined.
+- Full calculation: `research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md`.
+- Status: 2024/2026 selected for reproducible PTA; 2022 retained as a conflicting source record pending original HINT input or author clarification. This is not independent plant validation.
+- PTA CI path filters now include the Zawiya CDU 2026 CSV for both push and pull_request events. Latest workflow run 50157358447 still failed with both jobs returning steps=null and logs_url=null; root cause remains undetermined.
+
+
+## PTA v0.1 next-step checkpoint — 2026-12-18
+
+- The source-hash-guarded runner contains seven declared executions: Shiraz (1), Zawia reformer sensitivity (5), and Zawiya CDU (1). All three CSV source files were fetched from the branch and their current Git blob SHA-1 values match the runner guards.
+- `PTA-ENGINE-README.md` was corrected from six to seven cases and verified after commit `8b94351508f02eb0a8880c2b66dee84611b23e36`.
+- GitHub Actions run `50157847677` was retried (attempt 2) and failed again. Both matrix jobs expose empty step lists; job-log retrieval returns 404/BlobNotFound. The failure stage and cause remain unknown; do not classify it as a code/test failure or a pass.
+- The current summary CSV is still the six-row version; the provenance manifest is still the old two-source version. The seven-run JSON batch and regenerated summary/manifest have not been verified or committed. No seven-run result is asserted here.
+- PR #3 remains open, draft and unmerged. Merge is blocked pending verified seven-run regeneration, diagnosable/passing CI, and independent review.
+- Next action: execute the exact repository runner in a working Python environment, validate all seven JSON outputs against Draft 2020-12 schema, rerun pytest and compileall, then update and verify the batch JSON, summary CSV and manifest. If execution remains unavailable, preserve the blocker explicitly rather than inserting expected values as if generated output.
+
+
+## External PTA numerical benchmark checkpoint — 2026-12-18
+
+- Added two literature-derived regression cases in `tests/test_pta_literature_benchmarks.py`: NPTEL Tutorial-02 Problem 1 (7 streams, ΔTmin=10 °C) and Cornell Process Design's Towler–Sinnott example (4 streams, ΔTmin=20 °C).
+- Independent interval-cascade calculations reproduce NPTEL QHmin=3,025 kW, QCmin=3,575 kW, shifted pinch 35 °C (actual hot/cold 40/30 °C), and Cornell QHmin=2,900 kW, QCmin=600 kW, shifted pinch 90 °C (actual hot/cold 100/80 °C).
+- Full input tables, sources, calculations and claim limits are recorded in `research-management/PTA-INDEPENDENT-NUMERICAL-BENCHMARK-2026-12-18.md`.
+- These are academic teaching benchmarks, not refinery/experimental validation. The regression tests are committed but GitHub Actions execution remains unverified: run 50163022471 failed with empty step payloads and no logs URL.
+- The seven-row summary CSV and three-source manifest have been updated. The full batch JSON remains uncommitted pending a diagnosable exact runner execution and artifact verification.
+- CI workflow now attempts to upload the three PTA result files as a run artifact, allowing the generated batch and provenance files to be retained when the runner reaches those steps.
+
+
+## PTA seven-case reproduction completed locally — 2026-12-18
+
+- Normalized the runner's result input paths to repository-relative paths for portable, deterministic output. Updated runner Git blob SHA-1: `5884a547500a3e63a29b7bab962c819cbd08cdcd`.
+- Executed the exact branch runner locally using exact fetched branch copies of the PTA engine, runner, original tests, schema and three source CSVs. Runner exit code 0; all seven cases completed.
+- All three source hash guards passed. All 7 result objects passed Draft 2020-12 schema validation (0 errors). Full pytest suite: **14 passed**. `compileall`: passed.
+- Maximum absolute energy identity residual: 3.637978807091713e-12 kW.
+- Seven-row summary CSV is committed and its Git blob SHA-1 matches local runner output exactly: `25805765bca5a3954d3bc0a4bf39cbab10a5d7c7`.
+- Provenance manifest is committed and its Git blob SHA-1 matches local runner output exactly: `07ee254c759d9e6e4cc15de9393905bd297da4a2`.
+- Full interval-level JSON batch was generated locally and its SHA-256/Git blob hash are recorded in the manifest, but the 67 KB JSON batch file is not yet committed. The workflow includes an artifact upload step to retain it when CI can run.
+- Latest GitHub Actions run `50163111462` still failed with empty job-step payloads, no log URLs and no artifacts. Local validation is complete; GitHub-hosted CI remains unverified and the infrastructure cause is unresolved.
+- PR #3 remains open, draft and unmerged. Next gates: obtain a diagnosable/passing GitHub Actions run, commit the full batch JSON (or retrieve it from the workflow artifact), and complete independent review.
+
+
+## Latest CI observation — 2026-12-18
+
+- Latest Actions run `50164063231` failed for both Python matrix jobs. Both jobs expose no steps or log URLs, and the run produced no artifacts; the configured artifact-upload step was not reached.
+- The GitHub-hosted CI failure remains an observability/runner blocker with unknown cause. Do not infer a code failure from the empty job payload.
+- Local seven-case runner execution, 14 pytest tests, compileall and 7/7 schema validation are complete and recorded above. The full interval-level JSON batch remains generated locally but not committed.
+
+## EXP-19 update — 2026-12-18
+
+- The active computational branch is feature/pta-engine-v0.1; draft PR #3 remains the canonical PTA implementation line.
+- EXP-15 to EXP-18 are already documented on that branch. A separate duplicate PTA implementation/PR was closed after this fuller implementation was discovered; do not merge the duplicate branch.
+- EXP-19 generated a pinch-zone stream-pair compatibility graph from the committed EXP-18 segmentation: 29 candidate pairs across Zawia reformer (1 above, 9 below) and Zawiya CDU (9 above, 10 below).
+- Script: scripts/screen_hen_match_candidates.py; test: tests/test_hen_match_candidates.py; output: results/hen-screening/EXP-19-MATCH-COMPATIBILITY-CANDIDATES-2026-12-18.csv; report: research-management/EXP-19-PINCH-ZONE-MATCH-COMPATIBILITY-SCREEN-2026-12-18.md.
+- The new script and test were added to PTA CI path filters. GitHub Actions runs were queued at the time of this update; no passing status is claimed yet.
+- EXP-19 is only a necessary-condition compatibility screen. No exchanger duty allocation, match topology, exchanger sizing, hydraulics, economics or field validation is established.
+- Next: formulate a constrained above-/below-pinch duty-allocation model with explicit segment energy conservation, temperature feasibility, stream splitting and no cross-pinch transfer. Treat infeasibility as a valid outcome; do not force a network.
+
+## EXP-20 formulation gate — 2026-12-18
+
+- سند `research-management/EXP-20-HEAT-MATCH-FEASIBILITY-FORMULATION-AND-SCOPE-GATE-2026-12-18.md` ثبت شد.
+- این مرحله فقط specification است؛ هیچ duty allocation، solver run یا feasible HEN ادعا نمی‌شود.
+- اصلاح تفسیر EXP-19: 29 زوج ثبت‌شده فقط زوج‌های دارای هم‌پوشانی بازه دمایی shifted هستند؛ این فهرست برای تمام matchهای ممکن کامل نیست و حذف یک زوج از CSV اثبات عدم امکان تبادل حرارت نیست.
+- مدل بعدی باید برای هر مبدل دو terminal approach، موازنه duty، تقسیم CP، recombination enthalpy، جداسازی pinch-zone و رفتار صریح infeasibility را کنترل کند.
+- گام بعد: انتخاب و آزمون یک superstructure محدود و شفاف؛ سپس پیاده‌سازی، نه افزودن شتاب‌زده LP ساده.
+- CI اصلاح serialization خروجی EXP-19 در run `50272645873` در حال اجراست؛ تا پایان موفق workflow، PASS ثبت نمی‌شود.
+
+
+## به‌روزرسانی EXP-20A — 2026-12-18
+
+- CI اصلاح‌شده EXP-19 در Push run شماره `50272932327` با موفقیت کامل شد؛ تمام ۱۵ تست و بازتولید خروجی‌ها و آزمایش‌ها از جمله CSV EXP-19 موفق بودند.
+- EXP-20A به‌عنوان گام محدود و مستقل پیاده‌سازی شد: محاسبه کران بالای duty برای یک مبدل counter-current منفرد بین هر جفت segment گرم/سرد در یک ناحیه pinch.
+- رابطه محاسبه، چهار محدودیت duty (دو محدودیت موجودی انرژی segment و دو محدودیت terminal approach در مختصات shifted)، فرضیات و مرز ادعا در سند EXP-20A ثبت شد.
+- برخلاف EXP-19، در EXP-20A هم‌پوشانی بازه‌های shifted شرط اجباری نیست؛ زوج‌هایی با overlap صفر نیز بررسی می‌شوند، مشروط بر مثبت بودن headroom ترمینال.
+- اسکریپت: `scripts/evaluate_single_exchanger_bounds.py`
+- آزمون‌ها: `tests/test_single_exchanger_bounds.py`
+- خروجی مورد انتظار: `results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv`
+- این مقادیر مستقل و pairwise هستند و به علت استفاده تکراری از یک stream در چند ردیف قابل جمع‌زدن نیستند؛ هنوز stream duty allocation، stream splitting، network topology یا HEN feasibility اثبات نشده است.
+- GitHub Actions run `50273732306` روی commit `64179f9e225a3332f695807c4ccb2c8a148c7c64` با موفقیت کامل شد؛ هر ۱۵ مرحله از جمله تست‌ها، بازتولید EXP-19/EXP-20A، EXP-12/13 و schema validation موفق بودند.
+- بررسی artifact نشان داد خروجی EXP-20A در فهرست artifact قبلی قرار نگرفته بود و به‌علت untracked بودن، کنترل `git diff` به‌تنهایی وجود آن را اثبات نمی‌کرد. CSV شامل ۳۰ ردیف pairwise با commit `0d326274760b6fb7c0acf114b241f7645314bfa2` به شاخه اضافه شد؛ workflow اصلاح شد تا در اجراهای بعدی آن را در artifact نیز بایگانی کند.
+- EXP-20A از نظر بازتولید CI تأیید شده است؛ اجرای مجدد CI روی commitهای اصلاحی برای تأیید artifact نهایی همچنان لازم است.
+- گام بعد: طراحی joint stream-duty allocation با موازنه parent stream، جلوگیری از دوباره‌شماری duty، تقسیم و recombination جریان‌ها و محدودیت‌های دو سر مبدل.
+
+## EXP-21 — Joint heat-duty allocation (2026-12-18)
+
+- Implemented a continuous LP using SciPy/HiGHS for a declared parallel-branch superstructure with one exchanger per active branch.
+- Added branch split fractions, parent CP conservation, joint duty allocation, both counter-current terminal-approach constraints, enthalpy-weighted recombination, same-pinch-zone match eligibility and utility-side equalities.
+- Added post-solve checks for split fractions, parent energy balances and terminal approach violations; infeasible cases are recorded as infeasible for this restricted superstructure, not interpreted as proof that no HEN exists.
+- Added nine unit tests and deterministic outputs for case summary, active matches, parent stream balances and JSON metadata.
+- Script: `scripts/solve_joint_heat_duty_allocation.py`; protocol: `research-management/EXP-21-JOINT-HEAT-DUTY-ALLOCATION-SUPERSTRUCTURE-2026-12-18.md`.
+- First hosted run produced a feasible restricted-superstructure allocation for Zawia Reformer (4 active matches; 4,177.4669 kW process recovery; QH=4,450.035 kW; QC=3,932.7767 kW; max parent energy residual 4.55e-13 kW) and an infeasibility result for Zawiya CDU with local full-span sink-capacity deficits on H-1/H-2/H-4. This is not a claim that no CDU HEN exists.
+- The first CI model/test run passed, but automated output commit conflicted with concurrent generated-file updates. Workflow was changed to deterministic diff verification and artifact upload without concurrent pushes. Follow-up CI run `50276006300` passed: all 31 tests, EXP-19/20A/21 rebuilds, EXP-12/13, PTA schema validation, deterministic EXP-21 output diff and artifact upload succeeded.
+- Scope excludes discrete topology selection, series exchanger trains, area/UA, pressure drop, hydraulics, fouling, economics and plant validation.
+
+
+## EXP-21B — ساختار ترتیبی چندمرحله‌ای بدون تقسیم جریان (2026-12-18)
+
+- مدل MILP با SciPy milp / HiGHS برای سه مرحله ساخته شد؛ هر segment در هر مرحله حداکثر در یک مبدل شرکت می‌کند، اما می‌تواند در مراحل متوالی مبدل‌های متفاوتی داشته باشد.
+- تقسیم جریان، bypass، اختلاط میانی و recombination در این مدل وجود ندارد؛ CP هر segment ثابت است. محدودیت‌های دو سر counter-current در مختصات shifted اعمال شده و dutyهای اجباری pinch در انتهای مرحله سوم کنترل می‌شوند.
+- خروجی‌ها و کد در شاخه feature/pta-engine-v0.1 ثبت شدند: اسکریپت solve_staged_heat_duty_allocation.py، چهار آزمون و چهار فایل خروجی CSV/JSON؛ گزارش کامل در EXP-21B-SERIAL-STAGED-EXCHANGER-SUPERSTRUCTURE-2026-12-18.md.
+- نتیجه: Zawia Reformer با ۱۰ یال کاندید و ۴ تخصیص مرحله‌ای feasible است؛ بازیافت فرایندی 4,177.4669 kW و بیشینه نقض terminal gap و باقیمانده duty اجباری هر دو صفر است. این اعداد با EXP-21 سازگارند و اعتبارسنجی مستقل نیستند.
+- Zawiya CDU با ۲۰ یال کاندید در ساختار سه‌مرحله‌ای بدون split همچنان infeasible است. این نتیجه فقط به همین ساختار محدود است و اثبات ناممکن‌بودن HEN واقعی نیست.
+- اجرای محلی اولیه EXP-21B: ۴ تست و compileall موفق؛ سپس PR workflow شماره 50281700183 با موفقیت کامل شد (۳۵ تست و کنترل‌های deterministic). مرحله بعدی به EXP-21C fixed equal-split-and-stage ارتقا یافت تا از حاصل‌ضرب متغیر split fraction و duty اجتناب شود.
+
+
+## EXP-21B CI serialization correction — 2026-12-18
+
+- نخستین اجرای hosted روی EXP-21B، پس از موفقیت compile، unit tests، EXP-19، EXP-20A، EXP-21 و خود مدل EXP-21B، در مرحله مقایسه deterministic متوقف شد.
+- علت مشخص‌شده صرفاً نبود newline انتهایی در چهار فایل خروجی CSV/JSON ثبت‌شده بود؛ اسکریپت خروجی را با newline تولید می‌کند. هر چهار فایل با newline نهایی اصلاح و commit شدند.
+- اجرای مجدد Push/PR برای commitهای اصلاحی در صف/حال اجراست؛ تا پایان موفق مقایسه deterministic و سایر مراحل، CI را PASS تلقی نکنید.
+
+
+## EXP-21B CI نهایی — 2026-12-18
+
+- اجرای PR workflow شماره 50281700183 روی HEAD شاخه `7aea642c3cca076cdaee0ef663234bc1e6e4387d` با موفقیت کامل شد.
+- هر ۳۵ تست، compileall، بازتولید PTA، EXP-19، EXP-20A، EXP-21، اجرای EXP-21B، کنترل deterministic هر دو EXP-21 و EXP-21B، آزمایش‌های EXP-12/13، اعتبارسنجی JSON Schema و بارگذاری artifact موفق شدند.
+- کنترل deterministic EXP-21B پس از افزودن newline نهایی به هر چهار فایل خروجی موفق شد؛ اختلاف serialization رفع شده است.
+- Artifact ID: `17220516749`؛ SHA-256: `8c145b6ae37d08f8a9902817a3280b709c280f86bb7ad0cbbe7b86555b2ce623`.
+- CI این revision را تأیید می‌کند؛ نتیجه علمی CDU همچنان فقط infeasible در superstructure سه‌مرحله‌ای بدون split است. PR #3 همچنان Draft و unmerged باقی می‌ماند.
+
+
+## EXP-21C — تقسیم مساوی ثابت و مبدل‌های ترتیبی (2026-12-18)
+
+- مدل MILP با تقسیم هر pinch-zone segment به سه شاخه هم‌ظرفیت (CP/3) و پنج مرحله ترتیبی طراحی و به شاخه `feature/pta-engine-v0.1` افزوده شد.
+- سهم شاخه‌ها پارامتر ثابت است، نه متغیر تصمیم؛ بنابراین duty در split fraction ضرب نمی‌شود و قیود stage-wise انرژی خطی باقی می‌مانند.
+- هر شاخه در هر مرحله حداکثر یک مبدل دارد؛ امکان عبور متوالی از مراحل، same-pinch-zone matching، دو terminal gap در shifted-temperature coordinates و الزام رسیدن تمام شاخه‌های mandatory به انتهای pinch اعمال شده‌اند.
+- موازنه انرژی branch و parent پس از recombination نهایی کنترل می‌شود؛ هیچ اختلاط بین‌مرحله‌ای وجود ندارد.
+- کد: `scripts/solve_fixed_split_staged_heat_duty_allocation.py`؛ پنج تست اختصاصی؛ خروجی‌های summary/matches/branch balances/parent balances و JSON؛ گزارش `research-management/EXP-21C-FIXED-SPLIT-STAGED-SUPERSTRUCTURE-2026-12-18.md`.
+- نتیجه عددی از artifact اجرای CI استخراج و در بخش‌های بعدی همین فایل ثبت شد: Zawia Reformer feasible و Zawiya CDU در ساختار ثابت سه‌شاخه/پنج‌مرحله‌ای infeasible است. CI نهایی PR شماره 50289137429 نیز موفق شد؛ جزئیات و hash artifact در بخش «بستن کنترل deterministic در CI» آمده است.
+- محدودیت: فقط ساختار سه‌شاخه مساوی و پنج‌مرحله‌ای بررسی می‌شود؛ این مدل نه split optimization پیوسته است، نه global HEN synthesis و نه اعتبارسنجی صنعتی.
+
+
+## EXP-21C — نتایج عددی و CI اولیه (2026-12-18)
+
+- مدل با سه شاخه مساوی و پنج مرحله روی Zawia Reformer با ۹۰ یال شاخه‌ای feasible شد: ۱۷ تخصیص مبدل‌ـ‌مرحله، بازیافت فرایندی 4,177.4669 kW، QH=4,450.035 kW و QC=3,932.7767 kW.
+- حداکثر terminal-gap violation برابر صفر؛ باقیمانده انرژی شاخه‌ها 8.53e-13 kW؛ باقیمانده آنتالپی parent برابر 1.14e-12 kW؛ mandatory-branch residual صفر.
+- Zawiya CDU با ۱۸۰ یال کاندید در همین superstructure سه‌شاخه/پنج‌مرحله‌ای infeasible شد؛ این نتیجه اثبات عدم وجود HEN برای CDU نیست.
+- اجرای PR workflow شماره 50288105221 موفق شد؛ ۴۰ تست، compileall، اجرای EXP-19/20A/21/21B/21C، بازتولید EXP-12/13 و schema validation موفق بودند. Artifact ID 17223700239؛ SHA-256 e0665c5900fe850750c025e42b9c6565ec2e9edf8c953db4749bac88454025a6.
+- یک خطای audit در محاسبه branch residual به‌علت تجمیع branchهای هم‌شماره در دو سوی pinch شناسایی و اصلاح شد؛ معیار residual اکنون segment_id و شماره شاخه را با هم تطبیق می‌دهد.
+- چهار خروجی CSV و JSON EXP-21C به‌صورت tracked files ثبت شدند و اجرای PR workflow شماره 50289137429 روی HEAD برابر 10d8a8c0cb0823063e649e4a1b0f16312f075102 موفق شد؛ ۴۰ تست، بازتولید همه آزمایش‌ها، کنترل deterministic فایل‌های EXP-21C و EXP-21 و schema validation موفق بودند. Artifact ID: 17221608853؛ SHA-256: 6ef7d5208357c00a174683b119eebe11941e250b0b6c69363cdabe52d7692cbf.
+
+
+## EXP-21C — بستن کنترل deterministic در CI (2026-12-18)
+
+- PR workflow شماره 50289137429 روی HEAD `10d8a8c0cb0823063e649e4a1b0f16312f075102` با وضعیت success تکمیل شد.
+- ۴۰ تست موفق؛ compileall، بازتولید PTA و EXP-19/20A/21/21B/21C، کنترل byte-for-byte deterministic برای فایل‌های tracked مربوط به EXP-21C و EXP-21، EXP-12/13 و JSON Schema validation موفق شدند.
+- Artifact ID: `17221608853`؛ SHA-256: `6ef7d5208357c00a174683b119eebe11941e250b0b6c69363cdabe52d7692cbf`.
+- EXP-21C از نظر اجرای مدل، آرشیو خروجی‌ها، تست‌ها و CI بسته شد؛ نتیجه CDU فقط برای fixed equal 3-way split / 5-stage superstructure infeasible است.
+
+
+## EXP-21D — آزمون عمق مرحله‌ای CDU (2026-12-18)
+
+- ممیزی اصلاح‌شده هر دو sink سرد بالای pinch یعنی C-1 و C-2 را در نظر می‌گیرد؛ در مجموع شش شاخه سرد بالای pinch وجود دارد.
+- حداقل عبورهای مبدل برای هر شاخه گرم: H-1=2، H-2=2، H-3=1، H-4=2 و H-5=1. با سه شاخه مساوی، مجموع حد پایین ۲۴ عبور است.
+- در پنج مرحله، شش شاخه سرد ۳۰ slot دارند؛ بنابراین شمارش slot به‌تنهایی infeasibility مدل پنج‌مرحله‌ای EXP-21C را توضیح نمی‌دهد. نه مرحله صرفاً یک آزمون عمق بیشتر برای بررسی انعطاف ترتیبی است، نه حد آستانه‌ای که از این شمارش استخراج شده باشد.
+- کد و دو تست lower-bound به مخزن اضافه شدند. اجرای MILP نه‌مرحله‌ای CDU و خروجی‌های ماشین‌خوان در انتظار CI هستند؛ در صورت timeout نتیجه NOT_SOLVED ثبت خواهد شد، نه infeasible.
+
+
+## EXP-21D — نتیجه حل نه‌مرحله‌ای (2026-12-18)
+
+- مدل CDU با ۳ شاخه مساوی، ۹ مرحله و ۱۸۰ یال کاندید اجرا شد؛ محدودیت زمانی HiGHS برابر ۱۲۰ ثانیه بود.
+- نتیجه solver: NOT_SOLVED؛ time limit reached و primal solution موجود نبود. این نتیجه نه feasible است و نه infeasible؛ هیچ match schedule یا بازیافت حرارت ادعا نمی‌شود.
+- lower bound اصلاح‌شده: ۲۴ عبور اجباری برای ۱۵ شاخه hot؛ شش شاخه cold بالای pinch (C-1 و C-2) وجود دارد. ظرفیت slot در پنج مرحله ۳۰ و در نه مرحله ۵۴ است؛ این شمارش علت infeasibility پنج‌مرحله‌ای را توضیح نمی‌دهد.
+- CI PR شماره 50290557951 موفق شد؛ ۴۲ تست، compileall، اجرای EXP-21D و سایر بازتولیدها موفق بودند. Artifact ID 17223753309؛ SHA-256 b1d8ef67548336557446135abf9b3ffc8a73219960410ea56844adcd1dcd94bd.
+- شش خروجی CSV/JSON EXP-21D اکنون tracked هستند؛ کنترل deterministic نهایی در اجرای بعدی باید آن‌ها را با خروجی بازتولیدشده مقایسه کند.

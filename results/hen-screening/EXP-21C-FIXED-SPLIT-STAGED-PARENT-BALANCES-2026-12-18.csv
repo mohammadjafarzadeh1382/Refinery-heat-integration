@@ -1,0 +1,9 @@
+segment_id,role,zone,parent_CP_kW_per_K,branch_count,recombined_outlet_shifted_C,parent_initial_shifted_C,allocated_process_duty_kW,available_parent_duty_kW,unallocated_parent_duty_kW,parent_enthalpy_residual_kW
+C1:below,cold,below,10.6211,3,70.5,46.5,254.9064,254.9064,0,0
+C2:below,cold,below,5.518,3,192.5,46.5,805.628,805.628,0,0
+C3:above,cold,above,40.7565,3,248.314103272,212.5,1459.6575,5909.6925,4450.035,1.13686837722e-12
+C4:below,cold,below,22.097,3,107.5,32.5,1657.275,1657.275,2.27373675443e-13,0
+H1:below,hot,below,7.9636,3,64.0536859377,123.5,473.406666667,645.0516,171.644933333,5.68434188608e-14
+H2:below,hot,below,19.9592,3,109.477722621,187.5,1557.26223866,2794.288,1237.02576134,0
+H3:above,hot,above,19.4621,3,212.5,287.5,1459.6575,1459.6575,0,0
+H3:below,hot,below,19.4621,3,177.193404377,212.5,687.140494676,3211.2465,2524.10600532,-2.27373675443e-13

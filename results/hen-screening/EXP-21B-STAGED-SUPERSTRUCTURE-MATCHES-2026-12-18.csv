@@ -1,0 +1,5 @@
+stage,zone,hot_stream_id,cold_stream_id,duty_kW,hot_in_shifted_C,hot_out_shifted_C,cold_in_shifted_C,cold_out_shifted_C,hot_in_cold_out_shifted_gap_C,hot_out_cold_in_shifted_gap_C
+3,below,H1,C1,254.9064,123.5,91.4910593199,46.5,70.5,53,44.9910593199
+1,below,H2,C4,1657.275,187.5,104.466862399,32.5,107.5,80,71.9668623993
+3,above,H3,C3,1459.6575,287.5,212.5,212.5,248.314103272,39.1858967281,0
+3,below,H3,C2,805.628,212.5,171.105289254,46.5,192.5,20,124.605289254

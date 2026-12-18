@@ -1,0 +1,1918 @@
+{
+  "batch_id": "PTA-REFERENCE-CASES-2026-12-18-v0.1.0",
+  "engine_version": "0.1.0",
+  "method": "constant-CP sensible-heat Problem Table Algorithm",
+  "run_count": 7,
+  "runs": [
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "SHIRAZ_DISTILLATION_2016",
+      "parameters": {
+        "delta_T_min_C": 22.3,
+        "temperature_shift_each_side_C": 11.15,
+        "numerical_tolerance_kW": 2.5813089000000003e-06,
+        "temperature_tolerance_C": 3.989e-10,
+        "heat_capacity_tolerance_kW_per_K": 1.5376e-10
+      },
+      "input": {
+        "path": "datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv",
+        "sha256": "927506a5e973efa522fbd7628c68cb8c33213957c7d96dc14854ec64cec75e5d",
+        "column_mapping": {
+          "stream_id": "stream_name",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "FCP_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Khorshidi, Zare & Khademi (2016), Table I, printed p.1270; DOI not assigned in repository source record.",
+        "source_url": "https://zenodo.org/records/1128147/files/10006068.pdf",
+        "source_blob_sha1": "517449f5b97118bf472761694cd8baef8b596498",
+        "evidence_class": "published_operating_data_table_transcription; stream duties author-calculated from operating inputs",
+        "dTmin_basis": "source-reported optimum ΔTmin = 22.3 °C"
+      },
+      "counts": {
+        "stream_count": 7,
+        "hot_stream_count": 5,
+        "cold_stream_count": 2,
+        "interval_count": 12
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 25813.089,
+        "total_cold_process_duty_kW": 25812.816,
+        "minimum_hot_utility_QHmin_kW": 0.0,
+        "minimum_cold_utility_QCmin_kW": 0.27299999999740976,
+        "maximum_process_heat_recovery_kW": 25812.816,
+        "energy_identity_residual_kW": 3.637978807091713e-12,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 387.75,
+          "shifted_low_C": 262.75,
+          "active_hot_streams": [
+            "H5"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 44.9,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 5612.5,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": 5612.5,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 5612.5
+        },
+        {
+          "shifted_high_C": 262.75,
+          "shifted_low_C": 243.25,
+          "active_hot_streams": [
+            "H4",
+            "H5"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 125.88,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 2454.66,
+          "cascade_before_kW": 5612.5,
+          "cascade_after_kW": 8067.16,
+          "adjusted_cascade_before_kW": 5612.5,
+          "adjusted_cascade_after_kW": 8067.16
+        },
+        {
+          "shifted_high_C": 243.25,
+          "shifted_low_C": 240.45,
+          "active_hot_streams": [
+            "H4"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 80.98,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 226.74400000000094,
+          "cascade_before_kW": 8067.16,
+          "cascade_after_kW": 8293.904,
+          "adjusted_cascade_before_kW": 8067.16,
+          "adjusted_cascade_after_kW": 8293.904
+        },
+        {
+          "shifted_high_C": 240.45,
+          "shifted_low_C": 215.55,
+          "active_hot_streams": [
+            "H3",
+            "H4"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 102.37,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 2549.0129999999976,
+          "cascade_before_kW": 8293.904,
+          "cascade_after_kW": 10842.916999999998,
+          "adjusted_cascade_before_kW": 8293.904,
+          "adjusted_cascade_after_kW": 10842.916999999998
+        },
+        {
+          "shifted_high_C": 215.55,
+          "shifted_low_C": 182.15,
+          "active_hot_streams": [
+            "H3",
+            "H4"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 102.37,
+          "sum_CP_cold_kW_per_K": 153.76,
+          "delta_H_kW": -1716.426,
+          "cascade_before_kW": 10842.916999999998,
+          "cascade_after_kW": 9126.490999999998,
+          "adjusted_cascade_before_kW": 10842.916999999998,
+          "adjusted_cascade_after_kW": 9126.490999999998
+        },
+        {
+          "shifted_high_C": 182.15,
+          "shifted_low_C": 171.04999999999998,
+          "active_hot_streams": [
+            "H2",
+            "H3",
+            "H4"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 183.51,
+          "sum_CP_cold_kW_per_K": 153.76,
+          "delta_H_kW": 330.2250000000007,
+          "cascade_before_kW": 9126.490999999998,
+          "cascade_after_kW": 9456.715999999999,
+          "adjusted_cascade_before_kW": 9126.490999999998,
+          "adjusted_cascade_after_kW": 9456.715999999999
+        },
+        {
+          "shifted_high_C": 171.04999999999998,
+          "shifted_low_C": 146.04999999999998,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3",
+            "H4"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 206.14000000000001,
+          "sum_CP_cold_kW_per_K": 153.76,
+          "delta_H_kW": 1309.5000000000007,
+          "cascade_before_kW": 9456.715999999999,
+          "cascade_after_kW": 10766.215999999999,
+          "adjusted_cascade_before_kW": 9456.715999999999,
+          "adjusted_cascade_after_kW": 10766.215999999999
+        },
+        {
+          "shifted_high_C": 146.04999999999998,
+          "shifted_low_C": 132.15,
+          "active_hot_streams": [
+            "H1",
+            "H3",
+            "H4"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 125.0,
+          "sum_CP_cold_kW_per_K": 153.76,
+          "delta_H_kW": -399.7639999999992,
+          "cascade_before_kW": 10766.215999999999,
+          "cascade_after_kW": 10366.452,
+          "adjusted_cascade_before_kW": 10766.215999999999,
+          "adjusted_cascade_after_kW": 10366.452
+        },
+        {
+          "shifted_high_C": 132.15,
+          "shifted_low_C": 130.54999999999998,
+          "active_hot_streams": [
+            "H1",
+            "H3",
+            "H4"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 125.0,
+          "sum_CP_cold_kW_per_K": 286.96,
+          "delta_H_kW": -259.13600000000366,
+          "cascade_before_kW": 10366.452,
+          "cascade_after_kW": 10107.315999999995,
+          "adjusted_cascade_before_kW": 10366.452,
+          "adjusted_cascade_after_kW": 10107.315999999995
+        },
+        {
+          "shifted_high_C": 130.54999999999998,
+          "shifted_low_C": 129.45,
+          "active_hot_streams": [
+            "H1",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 44.019999999999996,
+          "sum_CP_cold_kW_per_K": 286.96,
+          "delta_H_kW": -267.2339999999986,
+          "cascade_before_kW": 10107.315999999995,
+          "cascade_after_kW": 9840.081999999997,
+          "adjusted_cascade_before_kW": 10107.315999999995,
+          "adjusted_cascade_after_kW": 9840.081999999997
+        },
+        {
+          "shifted_high_C": 129.45,
+          "shifted_low_C": 115.44999999999999,
+          "active_hot_streams": [
+            "H1",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1"
+          ],
+          "sum_CP_hot_kW_per_K": 44.019999999999996,
+          "sum_CP_cold_kW_per_K": 133.2,
+          "delta_H_kW": -1248.52,
+          "cascade_before_kW": 9840.081999999997,
+          "cascade_after_kW": 8591.561999999996,
+          "adjusted_cascade_before_kW": 9840.081999999997,
+          "adjusted_cascade_after_kW": 8591.561999999996
+        },
+        {
+          "shifted_high_C": 115.44999999999999,
+          "shifted_low_C": 37.75,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C1"
+          ],
+          "sum_CP_hot_kW_per_K": 22.63,
+          "sum_CP_cold_kW_per_K": 133.2,
+          "delta_H_kW": -8591.288999999999,
+          "cascade_before_kW": 8591.561999999996,
+          "cascade_after_kW": 0.27299999999740976,
+          "adjusted_cascade_before_kW": 8591.561999999996,
+          "adjusted_cascade_after_kW": 0.27299999999740976
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state case; not raw Historian or independent measured-duty validation. Preserve the exchanger-side segment residuals in the case QA report."
+    },
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "ZAWIA_REFORMER_2026",
+      "parameters": {
+        "delta_T_min_C": 10.0,
+        "temperature_shift_each_side_C": 5.0,
+        "numerical_tolerance_kW": 8.6275019e-07,
+        "temperature_tolerance_C": 3.45e-10,
+        "heat_capacity_tolerance_kW_per_K": 4.07565e-11
+      },
+      "input": {
+        "path": "datasets/Zawia-refinery-2026/processed/streams.csv",
+        "sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+        "column_mapping": {
+          "stream_id": "stream_id",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "heat_capacity_flow_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
+        "source_url": "https://doi.org/10.26629/jtr.2026.03",
+        "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+        "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
+        "dTmin_basis": "declared sensitivity grid value; not asserted as source-reported optimum"
+      },
+      "counts": {
+        "stream_count": 7,
+        "hot_stream_count": 3,
+        "cold_stream_count": 4,
+        "interval_count": 11
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 8110.2436,
+        "total_cold_process_duty_kW": 8627.5019,
+        "minimum_hot_utility_QHmin_kW": 4158.1035,
+        "minimum_cold_utility_QCmin_kW": 3640.8452000000007,
+        "maximum_process_heat_recovery_kW": 4469.398399999999,
+        "energy_identity_residual_kW": 0.0,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [
+          {
+            "shifted_temperature_C": 205.0,
+            "hot_actual_temperature_C": 210.0,
+            "cold_actual_temperature_C": 200.0
+          }
+        ],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 350.0,
+          "shifted_low_C": 295.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -2241.6075,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": -2241.6075,
+          "adjusted_cascade_before_kW": 4158.1035,
+          "adjusted_cascade_after_kW": 1916.496
+        },
+        {
+          "shifted_high_C": 295.0,
+          "shifted_low_C": 205.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -1916.4960000000003,
+          "cascade_before_kW": -2241.6075,
+          "cascade_after_kW": -4158.1035,
+          "adjusted_cascade_before_kW": 1916.496,
+          "adjusted_cascade_after_kW": 0.0
+        },
+        {
+          "shifted_high_C": 205.0,
+          "shifted_low_C": 195.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 194.62099999999998,
+          "cascade_before_kW": -4158.1035,
+          "cascade_after_kW": -3963.4825,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 194.6210000000001
+        },
+        {
+          "shifted_high_C": 195.0,
+          "shifted_low_C": 185.0,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 394.213,
+          "cascade_before_kW": -3963.4825,
+          "cascade_after_kW": -3569.2695,
+          "adjusted_cascade_before_kW": 194.6210000000001,
+          "adjusted_cascade_after_kW": 588.8340000000003
+        },
+        {
+          "shifted_high_C": 185.0,
+          "shifted_low_C": 131.0,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 1830.7782000000002,
+          "cascade_before_kW": -3569.2695,
+          "cascade_after_kW": -1738.4912999999997,
+          "adjusted_cascade_before_kW": 588.8340000000003,
+          "adjusted_cascade_after_kW": 2419.6122000000005
+        },
+        {
+          "shifted_high_C": 131.0,
+          "shifted_low_C": 100.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 1297.8739,
+          "cascade_before_kW": -1738.4912999999997,
+          "cascade_after_kW": -440.61739999999963,
+          "adjusted_cascade_before_kW": 2419.6122000000005,
+          "adjusted_cascade_after_kW": 3717.4861000000005
+        },
+        {
+          "shifted_high_C": 100.0,
+          "shifted_low_C": 63.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 27.615000000000002,
+          "delta_H_kW": 731.4863,
+          "cascade_before_kW": -440.61739999999963,
+          "cascade_after_kW": 290.8689000000004,
+          "adjusted_cascade_before_kW": 3717.4861000000005,
+          "adjusted_cascade_after_kW": 4448.972400000001
+        },
+        {
+          "shifted_high_C": 63.0,
+          "shifted_low_C": 55.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": 73.19040000000001,
+          "cascade_before_kW": 290.8689000000004,
+          "cascade_after_kW": 364.0593000000004,
+          "adjusted_cascade_before_kW": 4448.972400000001,
+          "adjusted_cascade_after_kW": 4522.162800000001
+        },
+        {
+          "shifted_high_C": 55.0,
+          "shifted_low_C": 50.0,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 7.9636,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -151.3625,
+          "cascade_before_kW": 364.0593000000004,
+          "cascade_after_kW": 212.6968000000004,
+          "adjusted_cascade_before_kW": 4522.162800000001,
+          "adjusted_cascade_after_kW": 4370.800300000001
+        },
+        {
+          "shifted_high_C": 50.0,
+          "shifted_low_C": 39.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -420.5971,
+          "cascade_before_kW": 212.6968000000004,
+          "cascade_after_kW": -207.90029999999962,
+          "adjusted_cascade_before_kW": 4370.800300000001,
+          "adjusted_cascade_after_kW": 3950.2032000000004
+        },
+        {
+          "shifted_high_C": 39.0,
+          "shifted_low_C": 25.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -309.358,
+          "cascade_before_kW": -207.90029999999962,
+          "cascade_after_kW": -517.2582999999996,
+          "adjusted_cascade_before_kW": 3950.2032000000004,
+          "adjusted_cascade_after_kW": 3640.8452000000007
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state refinery case; no raw timestamped Historian, uncertainty series or fouling history."
+    },
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "ZAWIA_REFORMER_2026",
+      "parameters": {
+        "delta_T_min_C": 15.0,
+        "temperature_shift_each_side_C": 7.5,
+        "numerical_tolerance_kW": 8.6275019e-07,
+        "temperature_tolerance_C": 3.45e-10,
+        "heat_capacity_tolerance_kW_per_K": 4.07565e-11
+      },
+      "input": {
+        "path": "datasets/Zawia-refinery-2026/processed/streams.csv",
+        "sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+        "column_mapping": {
+          "stream_id": "stream_id",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "heat_capacity_flow_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
+        "source_url": "https://doi.org/10.26629/jtr.2026.03",
+        "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+        "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
+        "dTmin_basis": "declared sensitivity grid value; not asserted as source-reported optimum"
+      },
+      "counts": {
+        "stream_count": 7,
+        "hot_stream_count": 3,
+        "cold_stream_count": 4,
+        "interval_count": 11
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 8110.2436,
+        "total_cold_process_duty_kW": 8627.5019,
+        "minimum_hot_utility_QHmin_kW": 4255.414000000001,
+        "minimum_cold_utility_QCmin_kW": 3738.1557000000003,
+        "maximum_process_heat_recovery_kW": 4372.087899999999,
+        "energy_identity_residual_kW": 9.094947017729282e-13,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [
+          {
+            "shifted_temperature_C": 207.5,
+            "hot_actual_temperature_C": 215.0,
+            "cold_actual_temperature_C": 200.0
+          }
+        ],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 352.5,
+          "shifted_low_C": 292.5,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -2445.3900000000003,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": -2445.3900000000003,
+          "adjusted_cascade_before_kW": 4255.414000000001,
+          "adjusted_cascade_after_kW": 1810.0240000000003
+        },
+        {
+          "shifted_high_C": 292.5,
+          "shifted_low_C": 207.5,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -1810.0240000000003,
+          "cascade_before_kW": -2445.3900000000003,
+          "cascade_after_kW": -4255.414000000001,
+          "adjusted_cascade_before_kW": 1810.0240000000003,
+          "adjusted_cascade_after_kW": 0.0
+        },
+        {
+          "shifted_high_C": 207.5,
+          "shifted_low_C": 192.5,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 291.93149999999997,
+          "cascade_before_kW": -4255.414000000001,
+          "cascade_after_kW": -3963.4825000000005,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 291.93150000000014
+        },
+        {
+          "shifted_high_C": 192.5,
+          "shifted_low_C": 187.5,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 197.1065,
+          "cascade_before_kW": -3963.4825000000005,
+          "cascade_after_kW": -3766.3760000000007,
+          "adjusted_cascade_before_kW": 291.93150000000014,
+          "adjusted_cascade_after_kW": 489.038
+        },
+        {
+          "shifted_high_C": 187.5,
+          "shifted_low_C": 128.5,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 2000.2947000000001,
+          "cascade_before_kW": -3766.3760000000007,
+          "cascade_after_kW": -1766.0813000000005,
+          "adjusted_cascade_before_kW": 489.038,
+          "adjusted_cascade_after_kW": 2489.3327
+        },
+        {
+          "shifted_high_C": 128.5,
+          "shifted_low_C": 102.5,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 1088.5394000000001,
+          "cascade_before_kW": -1766.0813000000005,
+          "cascade_after_kW": -677.5419000000004,
+          "adjusted_cascade_before_kW": 2489.3327,
+          "adjusted_cascade_after_kW": 3577.8721000000005
+        },
+        {
+          "shifted_high_C": 102.5,
+          "shifted_low_C": 65.5,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 27.615000000000002,
+          "delta_H_kW": 731.4863,
+          "cascade_before_kW": -677.5419000000004,
+          "cascade_after_kW": 53.94439999999963,
+          "adjusted_cascade_before_kW": 3577.8721000000005,
+          "adjusted_cascade_after_kW": 4309.3584
+        },
+        {
+          "shifted_high_C": 65.5,
+          "shifted_low_C": 52.5,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": 118.93440000000001,
+          "cascade_before_kW": 53.94439999999963,
+          "cascade_after_kW": 172.87879999999964,
+          "adjusted_cascade_before_kW": 4309.3584,
+          "adjusted_cascade_after_kW": 4428.2928
+        },
+        {
+          "shifted_high_C": 52.5,
+          "shifted_low_C": 47.5,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 7.9636,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -151.3625,
+          "cascade_before_kW": 172.87879999999964,
+          "cascade_after_kW": 21.51629999999963,
+          "adjusted_cascade_before_kW": 4428.2928,
+          "adjusted_cascade_after_kW": 4276.9303
+        },
+        {
+          "shifted_high_C": 47.5,
+          "shifted_low_C": 41.5,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -229.41660000000002,
+          "cascade_before_kW": 21.51629999999963,
+          "cascade_after_kW": -207.90030000000039,
+          "adjusted_cascade_before_kW": 4276.9303,
+          "adjusted_cascade_after_kW": 4047.5137000000004
+        },
+        {
+          "shifted_high_C": 41.5,
+          "shifted_low_C": 27.5,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -309.358,
+          "cascade_before_kW": -207.90030000000039,
+          "cascade_after_kW": -517.2583000000004,
+          "adjusted_cascade_before_kW": 4047.5137000000004,
+          "adjusted_cascade_after_kW": 3738.1557000000003
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state refinery case; no raw timestamped Historian, uncertainty series or fouling history."
+    },
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "ZAWIA_REFORMER_2026",
+      "parameters": {
+        "delta_T_min_C": 20.0,
+        "temperature_shift_each_side_C": 10.0,
+        "numerical_tolerance_kW": 8.6275019e-07,
+        "temperature_tolerance_C": 3.45e-10,
+        "heat_capacity_tolerance_kW_per_K": 4.07565e-11
+      },
+      "input": {
+        "path": "datasets/Zawia-refinery-2026/processed/streams.csv",
+        "sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+        "column_mapping": {
+          "stream_id": "stream_id",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "heat_capacity_flow_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
+        "source_url": "https://doi.org/10.26629/jtr.2026.03",
+        "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+        "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
+        "dTmin_basis": "declared sensitivity grid value; not asserted as source-reported optimum"
+      },
+      "counts": {
+        "stream_count": 7,
+        "hot_stream_count": 3,
+        "cold_stream_count": 4,
+        "interval_count": 10
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 8110.2436,
+        "total_cold_process_duty_kW": 8627.5019,
+        "minimum_hot_utility_QHmin_kW": 4352.7245,
+        "minimum_cold_utility_QCmin_kW": 3835.4662000000003,
+        "maximum_process_heat_recovery_kW": 4274.777399999999,
+        "energy_identity_residual_kW": 4.547473508864641e-13,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [
+          {
+            "shifted_temperature_C": 210.0,
+            "hot_actual_temperature_C": 220.0,
+            "cold_actual_temperature_C": 200.0
+          }
+        ],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 355.0,
+          "shifted_low_C": 290.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -2649.1725,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": -2649.1725,
+          "adjusted_cascade_before_kW": 4352.7245,
+          "adjusted_cascade_after_kW": 1703.5520000000001
+        },
+        {
+          "shifted_high_C": 290.0,
+          "shifted_low_C": 210.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -1703.5520000000001,
+          "cascade_before_kW": -2649.1725,
+          "cascade_after_kW": -4352.7245,
+          "adjusted_cascade_before_kW": 1703.5520000000001,
+          "adjusted_cascade_after_kW": 0.0
+        },
+        {
+          "shifted_high_C": 210.0,
+          "shifted_low_C": 190.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 389.24199999999996,
+          "cascade_before_kW": -4352.7245,
+          "cascade_after_kW": -3963.4825,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 389.2420000000002
+        },
+        {
+          "shifted_high_C": 190.0,
+          "shifted_low_C": 126.0,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 2169.8112,
+          "cascade_before_kW": -3963.4825,
+          "cascade_after_kW": -1793.6713,
+          "adjusted_cascade_before_kW": 389.2420000000002,
+          "adjusted_cascade_after_kW": 2559.0532000000003
+        },
+        {
+          "shifted_high_C": 126.0,
+          "shifted_low_C": 105.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 879.2049000000001,
+          "cascade_before_kW": -1793.6713,
+          "cascade_after_kW": -914.4663999999999,
+          "adjusted_cascade_before_kW": 2559.0532000000003,
+          "adjusted_cascade_after_kW": 3438.2581000000005
+        },
+        {
+          "shifted_high_C": 105.0,
+          "shifted_low_C": 68.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 27.615000000000002,
+          "delta_H_kW": 731.4863,
+          "cascade_before_kW": -914.4663999999999,
+          "cascade_after_kW": -182.98009999999988,
+          "adjusted_cascade_before_kW": 3438.2581000000005,
+          "adjusted_cascade_after_kW": 4169.7444000000005
+        },
+        {
+          "shifted_high_C": 68.0,
+          "shifted_low_C": 50.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": 164.6784,
+          "cascade_before_kW": -182.98009999999988,
+          "cascade_after_kW": -18.30169999999987,
+          "adjusted_cascade_before_kW": 4169.7444000000005,
+          "adjusted_cascade_after_kW": 4334.4228
+        },
+        {
+          "shifted_high_C": 50.0,
+          "shifted_low_C": 45.0,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 7.9636,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -151.3625,
+          "cascade_before_kW": -18.30169999999987,
+          "cascade_after_kW": -169.66419999999988,
+          "adjusted_cascade_before_kW": 4334.4228,
+          "adjusted_cascade_after_kW": 4183.0603
+        },
+        {
+          "shifted_high_C": 45.0,
+          "shifted_low_C": 44.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -38.2361,
+          "cascade_before_kW": -169.66419999999988,
+          "cascade_after_kW": -207.90029999999987,
+          "adjusted_cascade_before_kW": 4183.0603,
+          "adjusted_cascade_after_kW": 4144.8242
+        },
+        {
+          "shifted_high_C": 44.0,
+          "shifted_low_C": 30.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -309.358,
+          "cascade_before_kW": -207.90029999999987,
+          "cascade_after_kW": -517.2582999999998,
+          "adjusted_cascade_before_kW": 4144.8242,
+          "adjusted_cascade_after_kW": 3835.4662000000003
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state refinery case; no raw timestamped Historian, uncertainty series or fouling history."
+    },
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "ZAWIA_REFORMER_2026",
+      "parameters": {
+        "delta_T_min_C": 25.0,
+        "temperature_shift_each_side_C": 12.5,
+        "numerical_tolerance_kW": 8.6275019e-07,
+        "temperature_tolerance_C": 3.45e-10,
+        "heat_capacity_tolerance_kW_per_K": 4.07565e-11
+      },
+      "input": {
+        "path": "datasets/Zawia-refinery-2026/processed/streams.csv",
+        "sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+        "column_mapping": {
+          "stream_id": "stream_id",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "heat_capacity_flow_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
+        "source_url": "https://doi.org/10.26629/jtr.2026.03",
+        "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+        "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
+        "dTmin_basis": "declared sensitivity grid value; not asserted as source-reported optimum"
+      },
+      "counts": {
+        "stream_count": 7,
+        "hot_stream_count": 3,
+        "cold_stream_count": 4,
+        "interval_count": 11
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 8110.2436,
+        "total_cold_process_duty_kW": 8627.5019,
+        "minimum_hot_utility_QHmin_kW": 4450.035000000001,
+        "minimum_cold_utility_QCmin_kW": 3932.7767000000003,
+        "maximum_process_heat_recovery_kW": 4177.466899999999,
+        "energy_identity_residual_kW": 9.094947017729282e-13,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [
+          {
+            "shifted_temperature_C": 212.5,
+            "hot_actual_temperature_C": 225.0,
+            "cold_actual_temperature_C": 200.0
+          }
+        ],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 357.5,
+          "shifted_low_C": 287.5,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -2852.9550000000004,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": -2852.9550000000004,
+          "adjusted_cascade_before_kW": 4450.035000000001,
+          "adjusted_cascade_after_kW": 1597.0800000000004
+        },
+        {
+          "shifted_high_C": 287.5,
+          "shifted_low_C": 212.5,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -1597.0800000000002,
+          "cascade_before_kW": -2852.9550000000004,
+          "cascade_after_kW": -4450.035000000001,
+          "adjusted_cascade_before_kW": 1597.0800000000004,
+          "adjusted_cascade_after_kW": 0.0
+        },
+        {
+          "shifted_high_C": 212.5,
+          "shifted_low_C": 192.5,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 389.24199999999996,
+          "cascade_before_kW": -4450.035000000001,
+          "cascade_after_kW": -4060.7930000000006,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 389.2420000000002
+        },
+        {
+          "shifted_high_C": 192.5,
+          "shifted_low_C": 187.5,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 69.72049999999999,
+          "cascade_before_kW": -4060.7930000000006,
+          "cascade_after_kW": -3991.0725000000007,
+          "adjusted_cascade_before_kW": 389.2420000000002,
+          "adjusted_cascade_after_kW": 458.9625000000001
+        },
+        {
+          "shifted_high_C": 187.5,
+          "shifted_low_C": 123.5,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 2169.8112,
+          "cascade_before_kW": -3991.0725000000007,
+          "cascade_after_kW": -1821.2613000000006,
+          "adjusted_cascade_before_kW": 458.9625000000001,
+          "adjusted_cascade_after_kW": 2628.7737
+        },
+        {
+          "shifted_high_C": 123.5,
+          "shifted_low_C": 107.5,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 669.8704,
+          "cascade_before_kW": -1821.2613000000006,
+          "cascade_after_kW": -1151.3909000000006,
+          "adjusted_cascade_before_kW": 2628.7737,
+          "adjusted_cascade_after_kW": 3298.6441000000004
+        },
+        {
+          "shifted_high_C": 107.5,
+          "shifted_low_C": 70.5,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 27.615000000000002,
+          "delta_H_kW": 731.4863,
+          "cascade_before_kW": -1151.3909000000006,
+          "cascade_after_kW": -419.9046000000005,
+          "adjusted_cascade_before_kW": 3298.6441000000004,
+          "adjusted_cascade_after_kW": 4030.1304
+        },
+        {
+          "shifted_high_C": 70.5,
+          "shifted_low_C": 47.5,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": 210.42240000000004,
+          "cascade_before_kW": -419.9046000000005,
+          "cascade_after_kW": -209.4822000000005,
+          "adjusted_cascade_before_kW": 4030.1304,
+          "adjusted_cascade_after_kW": 4240.5528
+        },
+        {
+          "shifted_high_C": 47.5,
+          "shifted_low_C": 46.5,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 7.9636,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": -30.2725,
+          "cascade_before_kW": -209.4822000000005,
+          "cascade_after_kW": -239.7547000000005,
+          "adjusted_cascade_before_kW": 4240.5528,
+          "adjusted_cascade_after_kW": 4210.2803
+        },
+        {
+          "shifted_high_C": 46.5,
+          "shifted_low_C": 42.5,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 7.9636,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -56.53360000000001,
+          "cascade_before_kW": -239.7547000000005,
+          "cascade_after_kW": -296.2883000000005,
+          "adjusted_cascade_before_kW": 4210.2803,
+          "adjusted_cascade_after_kW": 4153.746700000001
+        },
+        {
+          "shifted_high_C": 42.5,
+          "shifted_low_C": 32.5,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -220.97000000000003,
+          "cascade_before_kW": -296.2883000000005,
+          "cascade_after_kW": -517.2583000000005,
+          "adjusted_cascade_before_kW": 4153.746700000001,
+          "adjusted_cascade_after_kW": 3932.7767000000003
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state refinery case; no raw timestamped Historian, uncertainty series or fouling history."
+    },
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "ZAWIA_REFORMER_2026",
+      "parameters": {
+        "delta_T_min_C": 30.0,
+        "temperature_shift_each_side_C": 15.0,
+        "numerical_tolerance_kW": 8.6275019e-07,
+        "temperature_tolerance_C": 3.45e-10,
+        "heat_capacity_tolerance_kW_per_K": 4.07565e-11
+      },
+      "input": {
+        "path": "datasets/Zawia-refinery-2026/processed/streams.csv",
+        "sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+        "column_mapping": {
+          "stream_id": "stream_id",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "heat_capacity_flow_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
+        "source_url": "https://doi.org/10.26629/jtr.2026.03",
+        "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+        "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
+        "dTmin_basis": "declared sensitivity grid value; not asserted as source-reported optimum"
+      },
+      "counts": {
+        "stream_count": 7,
+        "hot_stream_count": 3,
+        "cold_stream_count": 4,
+        "interval_count": 11
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 8110.2436,
+        "total_cold_process_duty_kW": 8627.5019,
+        "minimum_hot_utility_QHmin_kW": 4547.3455,
+        "minimum_cold_utility_QCmin_kW": 4030.0872,
+        "maximum_process_heat_recovery_kW": 4080.1563999999994,
+        "energy_identity_residual_kW": 9.094947017729282e-13,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [
+          {
+            "shifted_temperature_C": 215.0,
+            "hot_actual_temperature_C": 230.0,
+            "cold_actual_temperature_C": 200.0
+          }
+        ],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 360.0,
+          "shifted_low_C": 285.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -3056.7375,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": -3056.7375,
+          "adjusted_cascade_before_kW": 4547.3455,
+          "adjusted_cascade_after_kW": 1490.6080000000002
+        },
+        {
+          "shifted_high_C": 285.0,
+          "shifted_low_C": 215.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C3"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 40.7565,
+          "delta_H_kW": -1490.6080000000002,
+          "cascade_before_kW": -3056.7375,
+          "cascade_after_kW": -4547.3455,
+          "adjusted_cascade_before_kW": 1490.6080000000002,
+          "adjusted_cascade_after_kW": 0.0
+        },
+        {
+          "shifted_high_C": 215.0,
+          "shifted_low_C": 195.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 389.24199999999996,
+          "cascade_before_kW": -4547.3455,
+          "cascade_after_kW": -4158.1035,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 389.2420000000002
+        },
+        {
+          "shifted_high_C": 195.0,
+          "shifted_low_C": 185.0,
+          "active_hot_streams": [
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 19.4621,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 139.44099999999997,
+          "cascade_before_kW": -4158.1035,
+          "cascade_after_kW": -4018.6625000000004,
+          "adjusted_cascade_before_kW": 389.2420000000002,
+          "adjusted_cascade_after_kW": 528.683
+        },
+        {
+          "shifted_high_C": 185.0,
+          "shifted_low_C": 121.0,
+          "active_hot_streams": [
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 39.4213,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 2169.8112,
+          "cascade_before_kW": -4018.6625000000004,
+          "cascade_after_kW": -1848.8513000000003,
+          "adjusted_cascade_before_kW": 528.683,
+          "adjusted_cascade_after_kW": 2698.4942
+        },
+        {
+          "shifted_high_C": 121.0,
+          "shifted_low_C": 110.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 5.518,
+          "delta_H_kW": 460.5359,
+          "cascade_before_kW": -1848.8513000000003,
+          "cascade_after_kW": -1388.3154000000002,
+          "adjusted_cascade_before_kW": 2698.4942,
+          "adjusted_cascade_after_kW": 3159.0301
+        },
+        {
+          "shifted_high_C": 110.0,
+          "shifted_low_C": 73.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 27.615000000000002,
+          "delta_H_kW": 731.4863,
+          "cascade_before_kW": -1388.3154000000002,
+          "cascade_after_kW": -656.8291000000002,
+          "adjusted_cascade_before_kW": 3159.0301,
+          "adjusted_cascade_after_kW": 3890.5164000000004
+        },
+        {
+          "shifted_high_C": 73.0,
+          "shifted_low_C": 49.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C1",
+            "C2",
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 38.2361,
+          "delta_H_kW": 219.57120000000003,
+          "cascade_before_kW": -656.8291000000002,
+          "cascade_after_kW": -437.2579000000001,
+          "adjusted_cascade_before_kW": 3890.5164000000004,
+          "adjusted_cascade_after_kW": 4110.0876
+        },
+        {
+          "shifted_high_C": 49.0,
+          "shifted_low_C": 45.0,
+          "active_hot_streams": [
+            "H1",
+            "H2",
+            "H3"
+          ],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 47.3849,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": 101.1516,
+          "cascade_before_kW": -437.2579000000001,
+          "cascade_after_kW": -336.10630000000015,
+          "adjusted_cascade_before_kW": 4110.0876,
+          "adjusted_cascade_after_kW": 4211.2392
+        },
+        {
+          "shifted_high_C": 45.0,
+          "shifted_low_C": 40.0,
+          "active_hot_streams": [
+            "H1"
+          ],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 7.9636,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -70.667,
+          "cascade_before_kW": -336.10630000000015,
+          "cascade_after_kW": -406.7733000000002,
+          "adjusted_cascade_before_kW": 4211.2392,
+          "adjusted_cascade_after_kW": 4140.5722000000005
+        },
+        {
+          "shifted_high_C": 40.0,
+          "shifted_low_C": 35.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C4"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 22.097,
+          "delta_H_kW": -110.48500000000001,
+          "cascade_before_kW": -406.7733000000002,
+          "cascade_after_kW": -517.2583000000002,
+          "adjusted_cascade_before_kW": 4140.5722000000005,
+          "adjusted_cascade_after_kW": 4030.0872
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state refinery case; no raw timestamped Historian, uncertainty series or fouling history."
+    },
+    {
+      "schema_version": "1.0.0",
+      "engine": {
+        "name": "PTA Problem Table Algorithm",
+        "version": "0.1.0"
+      },
+      "case_id": "ZAWIYA_CDU_2026",
+      "parameters": {
+        "delta_T_min_C": 20.0,
+        "temperature_shift_each_side_C": 10.0,
+        "numerical_tolerance_kW": 7.125754700000001e-06,
+        "temperature_tolerance_C": 3.32e-10,
+        "heat_capacity_tolerance_kW_per_K": 2.38563e-10
+      },
+      "input": {
+        "path": "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv",
+        "sha256": "18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337",
+        "column_mapping": {
+          "stream_id": "stream_id",
+          "role": "stream_type",
+          "supply": "supply_temperature_C",
+          "target": "target_temperature_C",
+          "cp": "heat_capacity_flow_kW_per_K"
+        },
+        "input_class": "published_table_transcription_or_user_supplied_csv; verify case-specific provenance",
+        "source_reference": "Ali et al. (2026), Table 1, printed pp.157-158; Table 2, printed p.163; DOI as displayed by journal: 10.5281/bjwzfy38.",
+        "source_url": "https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/view/181",
+        "source_blob_sha1": "43756ac2f8000cfc8e6afa002b7a5a6ef28bee08",
+        "evidence_class": "published_table_transcription from refinery CDU process/PFD data; source enthalpy changes preserved separately",
+        "dTmin_basis": "source-reported TAC optimum ΔTmin = 20 °C"
+      },
+      "counts": {
+        "stream_count": 9,
+        "hot_stream_count": 6,
+        "cold_stream_count": 3,
+        "interval_count": 15
+      },
+      "targets": {
+        "total_hot_process_duty_kW": 58683.205,
+        "total_cold_process_duty_kW": 71257.547,
+        "minimum_hot_utility_QHmin_kW": 23457.156000000003,
+        "minimum_cold_utility_QCmin_kW": 10882.813999999998,
+        "maximum_process_heat_recovery_kW": 47800.391,
+        "energy_identity_residual_kW": 0.0,
+        "minimum_adjusted_cascade_kW": 0.0,
+        "adjusted_cascade_nonnegative": true
+      },
+      "pinch": {
+        "pinch_points": [
+          {
+            "shifted_temperature_C": 116.0,
+            "hot_actual_temperature_C": 126.0,
+            "cold_actual_temperature_C": 106.0
+          }
+        ],
+        "pinch_zones": [],
+        "interpretation": "Only internal zero-cascade locations with both hot and cold shifted curves are reported; terminal zeroes are excluded."
+      },
+      "intervals": [
+        {
+          "shifted_high_C": 342.0,
+          "shifted_low_C": 309.0,
+          "active_hot_streams": [],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 0.0,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -7872.579,
+          "cascade_before_kW": 0.0,
+          "cascade_after_kW": -7872.579,
+          "adjusted_cascade_before_kW": 23457.156000000003,
+          "adjusted_cascade_after_kW": 15584.577000000003
+        },
+        {
+          "shifted_high_C": 309.0,
+          "shifted_low_C": 288.0,
+          "active_hot_streams": [
+            "H-1"
+          ],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 68.711,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -3566.8919999999994,
+          "cascade_before_kW": -7872.579,
+          "cascade_after_kW": -11439.471,
+          "adjusted_cascade_before_kW": 15584.577000000003,
+          "adjusted_cascade_after_kW": 12017.685000000003
+        },
+        {
+          "shifted_high_C": 288.0,
+          "shifted_low_C": 251.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2"
+          ],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 96.05799999999999,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -5272.6849999999995,
+          "cascade_before_kW": -11439.471,
+          "cascade_after_kW": -16712.156,
+          "adjusted_cascade_before_kW": 12017.685000000003,
+          "adjusted_cascade_after_kW": 6745.000000000004
+        },
+        {
+          "shifted_high_C": 251.0,
+          "shifted_low_C": 221.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-3"
+          ],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 191.188,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -1421.25,
+          "cascade_before_kW": -16712.156,
+          "cascade_after_kW": -18133.406,
+          "adjusted_cascade_before_kW": 6745.000000000004,
+          "adjusted_cascade_after_kW": 5323.750000000004
+        },
+        {
+          "shifted_high_C": 221.0,
+          "shifted_low_C": 182.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-3",
+            "H-4"
+          ],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 225.60899999999998,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -505.2060000000003,
+          "cascade_before_kW": -18133.406,
+          "cascade_after_kW": -18638.612,
+          "adjusted_cascade_before_kW": 5323.750000000004,
+          "adjusted_cascade_after_kW": 4818.544000000002
+        },
+        {
+          "shifted_high_C": 182.0,
+          "shifted_low_C": 163.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-4"
+          ],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 130.47899999999998,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -2053.596,
+          "cascade_before_kW": -18638.612,
+          "cascade_after_kW": -20692.208000000002,
+          "adjusted_cascade_before_kW": 4818.544000000002,
+          "adjusted_cascade_after_kW": 2764.9480000000003
+        },
+        {
+          "shifted_high_C": 163.0,
+          "shifted_low_C": 126.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-4",
+            "H-5"
+          ],
+          "active_cold_streams": [
+            "C-2"
+          ],
+          "sum_CP_hot_kW_per_K": 171.769,
+          "sum_CP_cold_kW_per_K": 238.563,
+          "delta_H_kW": -2471.3779999999992,
+          "cascade_before_kW": -20692.208000000002,
+          "cascade_after_kW": -23163.586000000003,
+          "adjusted_cascade_before_kW": 2764.9480000000003,
+          "adjusted_cascade_after_kW": 293.5699999999997
+        },
+        {
+          "shifted_high_C": 126.0,
+          "shifted_low_C": 116.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-4",
+            "H-5"
+          ],
+          "active_cold_streams": [
+            "C-1"
+          ],
+          "sum_CP_hot_kW_per_K": 171.769,
+          "sum_CP_cold_kW_per_K": 201.126,
+          "delta_H_kW": -293.57,
+          "cascade_before_kW": -23163.586000000003,
+          "cascade_after_kW": -23457.156000000003,
+          "adjusted_cascade_before_kW": 293.5699999999997,
+          "adjusted_cascade_after_kW": 0.0
+        },
+        {
+          "shifted_high_C": 116.0,
+          "shifted_low_C": 109.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-4",
+            "H-5",
+            "H-6"
+          ],
+          "active_cold_streams": [
+            "C-1"
+          ],
+          "sum_CP_hot_kW_per_K": 401.364,
+          "sum_CP_cold_kW_per_K": 201.126,
+          "delta_H_kW": 1401.6659999999997,
+          "cascade_before_kW": -23457.156000000003,
+          "cascade_after_kW": -22055.49,
+          "adjusted_cascade_before_kW": 0.0,
+          "adjusted_cascade_after_kW": 1401.666000000001
+        },
+        {
+          "shifted_high_C": 109.0,
+          "shifted_low_C": 90.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-4",
+            "H-5",
+            "H-6"
+          ],
+          "active_cold_streams": [
+            "C-1",
+            "C-3"
+          ],
+          "sum_CP_hot_kW_per_K": 401.364,
+          "sum_CP_cold_kW_per_K": 223.223,
+          "delta_H_kW": 3384.678999999999,
+          "cascade_before_kW": -22055.49,
+          "cascade_after_kW": -18670.811,
+          "adjusted_cascade_before_kW": 1401.666000000001,
+          "adjusted_cascade_after_kW": 4786.345000000001
+        },
+        {
+          "shifted_high_C": 90.0,
+          "shifted_low_C": 70.0,
+          "active_hot_streams": [
+            "H-1",
+            "H-2",
+            "H-4",
+            "H-5",
+            "H-6"
+          ],
+          "active_cold_streams": [
+            "C-1"
+          ],
+          "sum_CP_hot_kW_per_K": 401.364,
+          "sum_CP_cold_kW_per_K": 201.126,
+          "delta_H_kW": 4004.7599999999993,
+          "cascade_before_kW": -18670.811,
+          "cascade_after_kW": -14666.051000000003,
+          "adjusted_cascade_before_kW": 4786.345000000001,
+          "adjusted_cascade_after_kW": 8791.105
+        },
+        {
+          "shifted_high_C": 70.0,
+          "shifted_low_C": 43.0,
+          "active_hot_streams": [
+            "H-2",
+            "H-4",
+            "H-5",
+            "H-6"
+          ],
+          "active_cold_streams": [
+            "C-1"
+          ],
+          "sum_CP_hot_kW_per_K": 332.653,
+          "sum_CP_cold_kW_per_K": 201.126,
+          "delta_H_kW": 3551.2290000000003,
+          "cascade_before_kW": -14666.051000000003,
+          "cascade_after_kW": -11114.822000000004,
+          "adjusted_cascade_before_kW": 8791.105,
+          "adjusted_cascade_after_kW": 12342.333999999999
+        },
+        {
+          "shifted_high_C": 43.0,
+          "shifted_low_C": 37.0,
+          "active_hot_streams": [
+            "H-2",
+            "H-4",
+            "H-5"
+          ],
+          "active_cold_streams": [
+            "C-1"
+          ],
+          "sum_CP_hot_kW_per_K": 103.05799999999999,
+          "sum_CP_cold_kW_per_K": 201.126,
+          "delta_H_kW": -588.4080000000001,
+          "cascade_before_kW": -11114.822000000004,
+          "cascade_after_kW": -11703.230000000003,
+          "adjusted_cascade_before_kW": 12342.333999999999,
+          "adjusted_cascade_after_kW": 11753.926
+        },
+        {
+          "shifted_high_C": 37.0,
+          "shifted_low_C": 30.0,
+          "active_hot_streams": [
+            "H-5"
+          ],
+          "active_cold_streams": [
+            "C-1"
+          ],
+          "sum_CP_hot_kW_per_K": 41.29,
+          "sum_CP_cold_kW_per_K": 201.126,
+          "delta_H_kW": -1118.852,
+          "cascade_before_kW": -11703.230000000003,
+          "cascade_after_kW": -12822.082000000004,
+          "adjusted_cascade_before_kW": 11753.926,
+          "adjusted_cascade_after_kW": 10635.073999999999
+        },
+        {
+          "shifted_high_C": 30.0,
+          "shifted_low_C": 24.0,
+          "active_hot_streams": [
+            "H-5"
+          ],
+          "active_cold_streams": [],
+          "sum_CP_hot_kW_per_K": 41.29,
+          "sum_CP_cold_kW_per_K": 0.0,
+          "delta_H_kW": 247.74,
+          "cascade_before_kW": -12822.082000000004,
+          "cascade_after_kW": -12574.342000000004,
+          "adjusted_cascade_before_kW": 10635.073999999999,
+          "adjusted_cascade_after_kW": 10882.813999999998
+        }
+      ],
+      "limitations": [
+        "Constant-CP sensible-heat streams only; phase-change and variable-CP services require enthalpy segmentation.",
+        "PTA targets are algorithmic results from the supplied published stream table, not raw historian validation.",
+        "A zero-cascade terminal boundary alone is not classified as a pinch."
+      ],
+      "case_claim_limit": "Published steady-state case; not raw Historian or independent sensor validation. Same Zawiya CDU lineage as Rahouma et al. (2022) and Rashed et al. (2024), not an independent refinery replication."
+    }
+  ],
+  "non_claims": [
+    "No raw Historian cohort was used.",
+    "No result is independent sensor-level energy-balance validation.",
+    "No external academic benchmark result is asserted in this batch.",
+    "No Q-to-CP inference, imputation or synthetic refinery stream was used."
+  ]
+}

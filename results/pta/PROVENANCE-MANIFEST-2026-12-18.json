@@ -1,0 +1,81 @@
+{
+  "manifest_id": "PTA-PROVENANCE-2026-12-18-v0.1.0",
+  "generated_by": "scripts/run_pta_reference_cases.py",
+  "engine_version": "0.1.0",
+  "source_files": {
+    "datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv": {
+      "source_url": "https://zenodo.org/records/1128147/files/10006068.pdf",
+      "source_reference": "Khorshidi, Zare & Khademi (2016), Table I, printed p.1270; DOI not assigned in repository source record.",
+      "source_blob_sha1": "517449f5b97118bf472761694cd8baef8b596498",
+      "input_sha256": "927506a5e973efa522fbd7628c68cb8c33213957c7d96dc14854ec64cec75e5d",
+      "evidence_class": "published_operating_data_table_transcription; stream duties author-calculated from operating inputs",
+      "dTmin_values_run": [
+        22.3
+      ]
+    },
+    "datasets/Zawia-refinery-2026/processed/streams.csv": {
+      "source_url": "https://doi.org/10.26629/jtr.2026.03",
+      "source_reference": "Eltnay et al. (2026), Table 1; DOI 10.26629/jtr.2026.03.",
+      "source_blob_sha1": "ab75cf4ec235c31723a4887d4d2b08a4b92519b0",
+      "input_sha256": "afb2690547392bd15fb4012b8a729bd777b2145ed68f5f4f632a54facdff460b",
+      "evidence_class": "published_table_transcription from operating/PFD inputs; Q arithmetic consistency is not independent sensor validation",
+      "dTmin_values_run": [
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0
+      ]
+    },
+    "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv": {
+      "source_url": "https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/view/181",
+      "source_reference": "Ali et al. (2026), Table 1, printed pp.157-158; Table 2, printed p.163; DOI as displayed by journal: 10.5281/bjwzfy38.",
+      "source_blob_sha1": "43756ac2f8000cfc8e6afa002b7a5a6ef28bee08",
+      "input_sha256": "18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337",
+      "evidence_class": "published_table_transcription from refinery CDU process/PFD data; source enthalpy changes preserved separately",
+      "dTmin_values_run": [
+        20.0
+      ]
+    }
+  },
+  "software_artifacts": {
+    "pta.py": {
+      "sha256": "ba32a0727277ba8aa47ce666dd716c0e50e9eae1bad9bcbf9bff08b0c3144887",
+      "git_blob_sha1": "5de638dd2651bff5cacb646777c579c954442bc3"
+    },
+    "tests/test_pta.py": {
+      "sha256": "e67f399e166e477447f2aa7bb9e8409cdc586fc4d6bad4158c7c5207ef728ccb",
+      "git_blob_sha1": "575208dbd320984f48839ed7c2989c44a5728148"
+    },
+    "scripts/run_pta_reference_cases.py": {
+      "sha256": "5c747bcc36802dd0a96665bc7925baab008875412805bbf3ff0fe229b9baf927",
+      "git_blob_sha1": "5884a547500a3e63a29b7bab962c819cbd08cdcd"
+    },
+    "schema/pta_output_schema.json": {
+      "sha256": "864d4d230aa340361d003a1cbe890c5b1192c99bc1b1ac9ef0aa0f5822a8ebdb",
+      "git_blob_sha1": "249f830e00b27bb64be91c0dcafe0996900bca0a"
+    }
+  },
+  "result_files": {
+    "results/pta/CASE-RUNS-2026-12-18.json": {
+      "sha256": "9b946291ae3a8e4894acb1e647c786fb6fc8a1efc01e5e3f48c8db0a0e43f4a7",
+      "git_blob_sha1": "0760d8fe2b78f32231b56eb43a5dbec4f91ee181"
+    }
+  },
+  "result_csv_files": {
+    "results/pta/CASE-SUMMARY-2026-12-18.csv": {
+      "sha256": "5bd6e1b1ee3fdc04212d43fdd45b7f0125c873edab4b9aecca3417e27163cf7a",
+      "git_blob_sha1": "25805765bca5a3954d3bc0a4bf39cbab10a5d7c7"
+    },
+    "results/pta/FIGURE-DATA-ZAWIA-REFORMER-DTMIN-SENSITIVITY-2026-12-18.csv": {
+      "sha256": "e55c60ca8e7aff48672864a27c1d6367a2d28ed237c223b47c3f73bb315ed0ff",
+      "git_blob_sha1": "18baacabe7db5351d114bd63662f2d63467b4667"
+    },
+    "results/pta/FIGURE-DATA-ZAWIYA-CDU-SOURCE-VERSION-COMPARISON-2026-12-18.csv": {
+      "sha256": "7840b82548d984f3d00b96b82917e76b96768687ece7b23a2d03483537178924",
+      "git_blob_sha1": "32b71736ebb2147116a9a2c340e7c3b2e0816572"
+    }
+  },
+  "reproducible_command": "python scripts/run_pta_reference_cases.py",
+  "note": "Hashes identify exact source bytes and generated artifacts; Git blob SHA-1s are integrity identifiers, not cryptographic authenticity proofs."
+}

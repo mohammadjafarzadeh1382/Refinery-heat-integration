@@ -62,3 +62,8 @@ The same Zawiya CDU stream table appears in three publications:
 - Ali et al. (2026), this source's Table 1, reproduces the same nine stream values as the 2024 table.
 
 The 2022, 2024 and 2026 publications concern the same Zawiya crude-distillation unit. Treat them as source/data versions, not three independent refineries. The 2024 and 2026 stream values match at published precision; the 2022 C-1/C-2 values remain preserved in `../Zawiya-refinery-CDU-2022-Rahouma/`. Do not replace the 2022 transcription or merge versions without a primary-source correction.
+
+
+## PTA reproduction added — 18 December 2026
+
+The archived Table 1 stream table is now included in the reproducible PTA runner at ΔTmin=20 °C. The calculation reproduces QHmin=23,457.156 kW, QCmin=10,882.814 kW, heat recovery=47,800.391 kW and pinch temperatures 126/106 °C. See [PTA reproduction QA](validation/PTA-REPRODUCTION-QA-2026-12-18.md) and [source-version audit](../../research-management/ZAWIYA-CDU-2026-PTA-SOURCE-AND-VERSION-AUDIT-2026-12-18.md). The 2022 version remains separate; no raw Historian or independent sensor validation is claimed.

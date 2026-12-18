@@ -1,0 +1,42 @@
+{
+  "experiment_id": "EXP-21D",
+  "method": "fixed equal-CP branch serial-stage MILP with analytical mandatory-pass lower bound",
+  "lower_bound_interpretation": "The required pass count is a necessary lower bound based on the maximum single-exchanger duty for each mandatory above-pinch hot branch. It is not a sufficient feasibility certificate.",
+  "lower_bound": {
+    "case_id": "ZAWIYA_CDU_2026",
+    "branches_per_parent_segment": 3,
+    "stages_tested": 9,
+    "mandatory_above_pinch_hot_branches": 15,
+    "above_pinch_cold_branches": 6,
+    "minimum_required_exchanger_passes": 24,
+    "available_cold_branch_stage_slots": 54,
+    "minimum_stages_from_slot_bound": 4,
+    "slot_bound_infeasibility_at_tested_depth": false
+  },
+  "solver_result": {
+    "case_id": "ZAWIYA_CDU_2026",
+    "branches_per_parent_segment": 3,
+    "stages": 9,
+    "dtmin_C": 20.0,
+    "candidate_branch_edges": 180,
+    "status": "NOT_SOLVED",
+    "solver": "SciPy milp / HiGHS",
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "stages_tested": 9,
+    "mandatory_above_pinch_hot_branches": 15,
+    "above_pinch_cold_branches": 6,
+    "minimum_required_exchanger_passes": 24,
+    "available_cold_branch_stage_slots": 54,
+    "minimum_stages_from_slot_bound": 4,
+    "slot_bound_infeasibility_at_tested_depth": false
+  },
+  "assumptions": [
+    "three equal-CP branches per parent pinch-zone segment by default",
+    "fixed branch fractions, not continuous split optimization",
+    "one exchanger per branch per stage",
+    "same-pinch-zone matching only",
+    "no inter-stage mixing or recombination",
+    "constant CP, sensible heat and counter-current terminal constraints",
+    "no area, UA, hydraulics, pressure drop, economics or plant validation"
+  ]
+}

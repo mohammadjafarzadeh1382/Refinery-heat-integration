@@ -2,7 +2,7 @@
 
 ## Primary source
 
-J. Khorshidi, E. Zare and A.R. Khademi (2016), “Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery,” *International Journal of Energy and Power Engineering*, Vol. 10, No. 9, pp. 1269–1274.
+J. Khorshidi, E. Zare and A.R. Khademi (2016), “Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery,” *International Journal of Energy and Power Engineering*, Vol. 10, No. 9, pp. 1269–1276 (PDF-printed pagination; publisher metadata elsewhere lists 1277–1284).
 - Officially indexed PDF: https://zenodo.org/records/1128147/files/10006068.pdf
 - Source stream table: Table I, printed p. 1270.
 - Existing exchanger schedule: Table III, printed p. 1271.

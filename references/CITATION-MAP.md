@@ -1,0 +1,42 @@
+# Manuscript citation map
+
+This file maps manuscript claims and dataset lineages to the stable keys in `references.bib`. It is a navigation aid, not a substitute for checking the cited page/table and exact claim support.
+
+## Primary refinery heat-integration cases
+
+| Manuscript use | BibTeX key | Source location / permitted use |
+|---|---|---|
+| Shiraz distillation stream table and exchanger schedule | `KhorshidiZareKhademi2016ShirazHEN` | Table I and exchanger schedule; source transcription and diagnostic reconciliation. No raw Historian claim. |
+| Zawia naphtha reformer case and five-point ΔTmin grid | `EltnayEtAl2026ZawiaReformer` | Published seven-stream table; steady-state case, not raw timestamped Historian validation. |
+| Zawiya CDU historical version and reported 2022 targets | `RahoumaKrirAbduallah2022ZawiaHEN` | Table 1 and reported targets; preserve C-1/C-2 inconsistency, comparison-only. |
+| Zawiya CDU intermediate publication version | `RashedEtAl2024ZawiaHEN` | Nine-stream table; corroborates same lineage, not independent refinery replication. |
+| Canonical Zawiya CDU PTA input and 2026 reported targets | `AliEtAl2026ZawiyaHEN` | Table 1 and Table 2; canonical 2026 stream-table reproduction. |
+
+## PTA method and educational benchmarks
+
+| Manuscript use | BibTeX key | Source boundary |
+|---|---|---|
+| Educational Problem Table Analysis benchmark | `NPTELProblemTableAnalysis` | Worked academic example; software benchmark only. |
+| Pinch-analysis explanation and example | `CornellPinchAnalysis` | Educational method resource; not an industrial data source. |
+
+## Fouling and network-monitoring prior art
+
+| Manuscript claim being bounded | BibTeX key | Why it is relevant |
+|---|---|---|
+| Constrained Kalman filtering for refinery HEN fouling monitoring | `ApioEtAl2023ConstrainedEKF` | Actual CDU case; do not imply its raw historian is publicly available. |
+| Data-driven crude-oil exchanger fouling modelling | `DologluEtAl2023DataDrivenCrudeOil` | Prior art for online sensor/laboratory data modelling and cleaning scheduling. |
+| Standalone exchanger xTH monitoring under temperature control | `PatilSrinivasanSrinivasan2022xTH` | Prior work on excess thermal/hydraulic load monitoring for individual exchangers. |
+| Dynamic refinery preheat-train modelling and optimization under fouling | `LozanoSantamariaMacchietto2022DynamicRefineryPreheat` | Prior art for dynamic modelling and optimization of refinery preheat trains. |
+| Closed-loop cleaning scheduling and control under fouling | `LozanoSantamariaMacchietto2020ClosedLoopCleaning` | Prior art for cleaning scheduling/control in fouling HENs. |
+| Network-level thermal/hydraulic performance monitoring | `PatilSrinivasanSrinivasan2023xTH` | Prior art for network interactions and excess thermal/hydraulic loads. |
+| Neural-network and gradient-boosting fouling detection in refinery preheat train | `UjevicAndrijicRimac2025DataDrivenFouling` | Full-text reviewed; 61,170 rows reported, but raw data are on request, not public download. |
+| Deposition/removal-informed hybrid temporal fouling estimation | `RenEtAl2025DepositionRemovalTemporal` | Bounds novelty claims around hybrid temporal and cleaning-aware estimation. |
+
+## Rules for use
+
+1. Cite the source version that actually supplies the value used in a calculation.
+2. When discussing the Zawiya discrepancy, cite all three publication versions as one lineage; do not count them as independent refinery cases.
+3. A paper describing measured plant data does not prove that the raw data are accessible to this project.
+4. Distinguish source-reported, transcribed, source-calculated and project-calculated values in both prose and tables.
+5. The citation key must be traceable to a record in `references.csv`. Any incomplete record must be resolved before submission.
+6. Re-check publisher metadata, page locations, reuse permissions and journal citation style at manuscript freeze.

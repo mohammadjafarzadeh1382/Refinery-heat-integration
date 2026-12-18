@@ -51,6 +51,15 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx`: original EU28 multi-sector workbook recovered (83,341 bytes; SHA-256 verified); its refinery entries are distillation reboiler/condenser heat aggregates. `datasets/IndustryHeat-EU-2026/`: pinned v1.2.0 archive extracted and validated, 56 CSVs, 28 geographic regions and 313 process mappings; macro context only, not HEN stream data.
 - `datasets/Oilfield-treatment-stabilization-2026/`: published Table 1 six-stream transcription and Tables 2–4 exchanger/energy transcriptions, with independent CP/duty and exchanger-area QA; oil-field OPSU, not refinery or raw historian.
 
+## Central reference library
+
+- `references/README.md`: mandatory citation and verification workflow.
+- `references/references.bib`: central BibTeX bibliography.
+- `references/references.csv`: structured bibliographic and evidence-status register.
+- `references/SCREENING-LOG-2026-12-18.md`: dated novelty-screening record and claim boundaries.
+
+All new manuscript citations must use stable keys from `references/references.bib`; verify metadata and inspect status in `references/references.csv` before citing.
+
 ## Research folders
 | Path | Contents |
 |---|---|
@@ -196,3 +205,35 @@ The authoritative 46-record inventory, folder-alias crosswalk, review-status cou
 
 - [Computational method specification v1](research-management/COMPUTATIONAL-METHOD-SPECIFICATION-v1.md): canonical units, Pinch targeting, evidence classification, uncertainty scenarios, conditional fouling equations and verification tests.
 - [REF-X model input sufficiency audit](research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md): separates a possible nominal/scenario model from unavailable 1,240-day reproduction and independent validation.
+
+
+## Reproducible PTA implementation — 18 December 2026
+
+- [PTA engine usage and method notes](PTA-ENGINE-README.md)
+- [PTA implementation and initial refinery case-run report](research-management/PTA-IMPLEMENTATION-AND-CASE-RUN-REPORT-2026-12-18.md)
+- [Machine-readable PTA case summary](results/pta/CASE-SUMMARY-2026-12-18.csv)
+- [PTA source and artifact provenance manifest](results/pta/PROVENANCE-MANIFEST-2026-12-18.json)
+
+The implementation is a constant-CP sensible-heat Problem Table Algorithm, with unit tests, a JSON output schema, a source-hash-guarded case runner and a GitHub Actions workflow. The verified initial runs cover the Shiraz distillation 2016 table at its reported ΔTmin and the Zawia reformer 2026 table across the declared 10–30 °C sensitivity grid. These are published-table reproductions, not raw Historian or independent sensor-level validation. GitHub Actions runs were observed for this branch, but both attempts failed before exposing job steps; the job log endpoint returned 404. Local checks are not CI success, and runner/permission failure remains unresolved.
+
+
+### Full data citations and source provenance
+
+- [PTA data pack and complete references](research-management/PTA-DATA-PACK-AND-FULL-REFERENCES-2026-12-18.md)
+- [Structured PTA source register (CSV)](research-management/PTA-SOURCE-REGISTER-2026-12-18.csv)
+
+The data pack records the exact source papers, DOI/landing/PDF links, source table and printed page for every input table, row-level stream transcriptions, duty provenance, reuse/licensing constraints, SHA-256 and Git blob identifiers, all six PTA target rows, and unresolved source/precision issues. The source CSVs remain at their original dataset paths; no article PDF is republished by this addition.
+
+
+## Zawiya CDU 2026 PTA case
+
+- [Zawiya CDU 2026 stream table and source notes](datasets/Zawiya-refinery-CDU-2026/README.md)
+- [Zawiya CDU 2026 PTA transcription/reproduction QA](datasets/Zawiya-refinery-CDU-2026/validation/PTA-REPRODUCTION-QA-2026-12-18.md)
+- [Source-version audit and PTA reconciliation](research-management/ZAWIYA-CDU-2026-PTA-SOURCE-AND-VERSION-AUDIT-2026-12-18.md)
+
+The September 2026 nine-stream table is selected for the primary PTA run. The 2022 source version remains separate because its reported hot-utility target differs by approximately 374.4 kW; the 2024 and 2026 versions are treated as one data lineage. This is published-table reproduction, not raw Historian validation.
+
+
+## Zawiya CDU source-version crosswalk
+
+The 2024 and 2026 publications reproduce the same nine-stream table at displayed precision. The 2022 article repeats the same CP and temperature endpoints but contains major inconsistencies in the C-1/C-2 enthalpy values and a further C-2 Figure 5/Table 1 discrepancy. See [the full 2022–2026 source-version audit](research-management/ZAWIYA-CDU-2022-2026-SOURCE-VERSION-CROSSWALK-2026-12-18.md). The 2022 utility target is not reproducible from its published CP/T table and is retained as a comparison-only result.
