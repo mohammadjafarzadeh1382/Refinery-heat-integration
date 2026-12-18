@@ -83,6 +83,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
           git add results/pta/CASE-RUNS-2026-12-18.json results/pta/CASE-SUMMARY-2026-12-18.csv results/pta/PROVENANCE-MANIFEST-2026-12-18.json results/source-sensitivity/
           if git diff --cached --quiet; then
             echo "PTA artifacts already match the committed versions"
