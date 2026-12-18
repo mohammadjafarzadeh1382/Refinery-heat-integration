@@ -117,3 +117,12 @@ Do not redistribute author-supplied raw data unless the owner grants redistribut
 - None currently provides a raw historian file in this repository. Independent cross-refinery raw validation is therefore not yet possible.
 - Algiers and Soares Brazil have separate rows in `dataset-register.csv`; Apio 2023 remains a separate Brazil case.
 - Full plan: `literature/INDUSTRIAL-FOULING-DATASET-SELECTION-AND-VALIDATION-MATRIX-2026-12-17.md`.
+
+
+## Independent validation execution gate (2026-12-18)
+
+- The exact Rijeka 2025 source was rechecked: 61,170 five-minute measurements over one exchanger are reported, but the article's Data Availability Statement is **available on request**, not a public raw-data link. Corresponding authors and addresses are recorded in the source dossier and the request tracker.
+- Existing email templates are drafts only. No emails have been sent and no author data transfer is claimed.
+- Added `REQUEST-TRACKER-2026-12-18.csv` with six acquisition targets and explicit `DRAFT_NOT_SENT` status.
+- Added `research-management/INDEPENDENT-INDUSTRIAL-VALIDATION-PLAN-2026-12-18.md` defining the minimum data package, timestamp/tag traceability, thermodynamic QA, leakage-resistant temporal holdout, acceptance gates and the distinction between single-site temporal validation and cross-refinery external validation.
+- Current result remains **BLOCKED** until raw measured records, metadata, event labels and reuse permission are received. The openly available continuous-distillation mini-plant data may support a laboratory-process robustness test only; it is not refinery validation.
