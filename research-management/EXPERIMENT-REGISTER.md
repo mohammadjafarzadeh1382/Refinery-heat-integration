@@ -1,23 +1,26 @@
-# رجیستر آزمایش‌ها و اعتبارسنجی
+# Experiment register
 
-هیچ آزمایشی صرفاً با وجود یک فایل خروجی DONE نیست. ورودی، کد، تنظیمات، معیار، نسخه، خروجی و محدودیت باید ثبت شود.
+An experiment is not DONE merely because an output file exists. Input, code, settings, metric, version, output and limitations must be recorded. Completed status requires a successful reproducible run and verified artifacts.
 
-## برنامه آزمایش‌ها
-| ID | آزمایش | هدف | داده/مرجع | خروجی لازم | وضعیت |
+## Experiment plan
+
+| ID | Experiment | Objective | Data/reference | Required outputs | Status |
 |---|---|---|---|---|---|
-| EXP-01 | Reproduction Case 24 | بازتولید benchmark پایه | PINCHCO Case 24 | targets, pinch, curves, error, run log | NOT_STARTED |
-| EXP-02 | Case 23 reproduction | بازتولید پس از تعیین تکلیف منبع | PINCHCO Case 23 | discrepancy log؛ C10 quarantined تا حل | BLOCKED |
-| EXP-03 | OpenHENS benchmark suite | ارزیابی الگوریتم | OpenHENS | نتایج هر case و provenance | NOT_STARTED |
-| EXP-04 | ΔTmin sensitivity | اثر حداقل اختلاف دما | کیس منتخب ممیزی‌شده | utilities, pinch, area/cost | NOT_STARTED |
-| EXP-05 | Fouling severity scenarios | سنجش افت عملکرد | پارامترهای مستند/سناریویی | U, duty, utility impact | NOT_STARTED |
-| EXP-06 | Fouling time-series validation | ارزیابی مدل زمانی | Rijeka/REF-X در صورت دریافت | temporal holdout metrics | BLOCKED |
-| EXP-07 | Cleaning strategy comparison | مقایسه سیاست‌ها | مدل و هزینه مستند | TAC, cleaning count, downtime | NOT_STARTED |
-| EXP-08 | Uncertainty propagation | انتشار عدم‌قطعیت | توزیع‌های مستند | intervals, variance, robustness | NOT_STARTED |
-| EXP-09 | Ablation study | سنجش سهم هر جزء | مدل‌های M0–M5 | comparative metrics | NOT_STARTED |
-| EXP-10 | External exchanger/site validation | ارزیابی انتقال‌پذیری | داده مستقل با مجوز | external test metrics | BLOCKED |
-| EXP-11 | Exergy/environmental extension | ارزیابی تکمیلی | خواص و عوامل انتشار معتبر | exergy/CO2 analysis | DEFERRED pending core model |
+| EXP-01 | Reproduction Case 24 | Reproduce base benchmark | PINCHCO Case 24 | targets, pinch, curves, error, run log | NOT_STARTED |
+| EXP-02 | Case 23 reproduction | Reproduce after source resolution | PINCHCO Case 23 | discrepancy log; C10 quarantined until resolved | BLOCKED |
+| EXP-03 | OpenHENS benchmark suite | Evaluate algorithm | OpenHENS | per-case results and provenance | NOT_STARTED |
+| EXP-04 | ΔTmin sensitivity | Evaluate minimum approach effect | Audited case | utilities, pinch, area/cost | PARTIAL: Zawia reformer grid executed; no area/cost model |
+| EXP-05 | Fouling severity scenarios | Evaluate performance decline | Documented/scenario parameters | U, duty, utility impact | NOT_STARTED |
+| EXP-06 | Fouling time-series validation | Evaluate temporal model | Rijeka/REF-X if acquired | temporal holdout metrics | BLOCKED: raw data unavailable |
+| EXP-07 | Cleaning strategy comparison | Compare policies | Model and documented costs | TAC, cleaning count, downtime | NOT_STARTED |
+| EXP-08 | Uncertainty propagation | Propagate uncertainty | Documented distributions | intervals, variance, robustness | NOT_STARTED: no empirical input distributions |
+| EXP-09 | Ablation study | Assess component contribution | Models M0–M5 | comparative metrics | NOT_STARTED |
+| EXP-10 | External exchanger/site validation | Assess transferability | Independent licensed data | external test metrics | BLOCKED |
+| EXP-11 | Exergy/environmental extension | Supplementary analysis | Valid properties and emission factors | exergy/CO2 analysis | DEFERRED pending core model |
+| EXP-12 | Zawiya source-version and displayed-precision propagation | Separate printed CP/T lineage from conflicting source enthalpy; quantify rounding-only numerical sensitivity | Zawiya CDU 2022 and 2026 published stream tables | source-version PTA comparison, 10,000-run seeded precision propagation, hashes and interpretation limits | IMPLEMENTED; AWAITING HOSTED CI |
 
-## قالب ثبت اجرای آزمایش
+## Experiment execution template
+
 - Experiment ID:
 - Run ID:
 - Date/time:
