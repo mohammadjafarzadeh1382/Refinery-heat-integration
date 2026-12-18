@@ -8,6 +8,10 @@ on:
       - 'scripts/run_exp21j_cdu_above_pinch_branch_cover_cuts.py'
       - 'research-management/EXP-21J-CDU-ABOVE-PINCH-BRANCH-COVER-CUTS-2026-12-18.md'
       - 'results/hen-screening/EXP-21J-*.json'
+      - 'scripts/run_exp21k_cdu_above_pinch_cover_cut_milp.py'
+      - 'tests/test_exp21k_cdu_above_pinch_cover_cut_milp.py'
+      - 'research-management/EXP-21K-CDU-ABOVE-PINCH-COVER-CUT-MILP-2026-12-18.md'
+      - 'results/hen-screening/EXP-21K-*.json'
       - 'requirements-dev.txt'
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
@@ -111,6 +115,10 @@ on:
       - 'results/hen-screening/EXP-21H-*.json'
       - 'results/hen-screening/EXP-21I-*.json'
       - 'results/hen-screening/EXP-21J-*.json'
+      - 'scripts/run_exp21k_cdu_above_pinch_cover_cut_milp.py'
+      - 'tests/test_exp21k_cdu_above_pinch_cover_cut_milp.py'
+      - 'research-management/EXP-21K-CDU-ABOVE-PINCH-COVER-CUT-MILP-2026-12-18.md'
+      - 'results/hen-screening/EXP-21K-*.json'
       - 'research-management/EXPERIMENT-REGISTER.md'
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
@@ -235,6 +243,28 @@ jobs:
           sha256sum results/hen-screening/EXP-21J-CDU-ABOVE-PINCH-BRANCH-COVER-CUTS-2026-12-18.json > /tmp/exp21j-output.sha256
           python scripts/run_exp21j_cdu_above_pinch_branch_cover_cuts.py
           sha256sum --check /tmp/exp21j-output.sha256
+      - name: Run EXP-21K CDU above-pinch MILP with cover cuts
+        run: python scripts/run_exp21k_cdu_above_pinch_cover_cut_milp.py --time-limit 300
+      - name: Validate EXP-21K result classification
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path('results/hen-screening/EXP-21K-CDU-ABOVE-PINCH-COVER-CUT-MILP-2026-12-18.json')
+          d = json.loads(p.read_text())
+          assert d['experiment_id'] == 'EXP-21K'
+          assert d['status'] in {'FEASIBLE', 'INFEASIBLE', 'NOT_SOLVED'}
+          assert d['cover_cut_count'] == 15
+          assert d['symmetry_breaking_constraints'] == 14
+          if d['status'] == 'FEASIBLE':
+              assert d['primal_solution_available'] is True
+              assert d['max_terminal_gap_violation_C'] <= 1e-7
+              assert d['max_branch_energy_residual_kW'] <= 1e-5
+              assert d['max_parent_enthalpy_residual_kW'] <= 1e-5
+          if d['status'] == 'NOT_SOLVED':
+              assert d['primal_solution_available'] is False
+          print(d['status'], d['solver_message'])
+          PY
       - name: Run EXP-21E independent CDU pinch-zone subproblems
         run: python scripts/run_exp21e_cdu_pinch_zone.py
       - name: Verify deterministic EXP-21E outputs
@@ -299,4 +329,5 @@ jobs:
             results/hen-screening/EXP-21H-*.json
             results/hen-screening/EXP-21I-*.json
             results/hen-screening/EXP-21J-*.json
+            results/hen-screening/EXP-21K-*.json
           if-no-files-found: warn
