@@ -1,0 +1,1 @@
+segment_id,branch,role,zone,parent_CP_kW_per_K,branch_fraction,branch_CP_kW_per_K,initial_shifted_C,final_shifted_C,allocated_process_duty_kW,available_branch_duty_kW,unallocated_branch_duty_kW
