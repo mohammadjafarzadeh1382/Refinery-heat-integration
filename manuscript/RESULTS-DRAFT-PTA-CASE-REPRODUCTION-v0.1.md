@@ -157,3 +157,12 @@ For the Zawia reformer, the shifted pinch is 212.5°C. The hot and cold cumulati
 For the Zawiya CDU, the shifted pinch is 116°C. The corresponding hot and cold enthalpies before translation are 28,599.493 and 17,716.679 kW; their difference is QCmin = 10,882.814 kW. The upper and lower endpoint gaps are 23,457.156 and 10,882.814 kW, matching the PTA targets.
 
 Figures 6 and 7 show the aligned curves; the coordinate and target checks are archived in the EXP-17 CSV outputs. This is an independent coordinate reconstruction from the same published stream tables, not independent validation of those source data. The constant-CP assumption remains, and the figures are energy-targeting graphics rather than a heat-exchanger-network design. Shiraz is not shown as a pinch-aligned curve because it has no internal pinch; its terminal cascade zero is not a valid internal pinch anchor. EXP-17 therefore closes the aligned-curve check only for the two selected internal-pinch cases.
+
+
+### 4.14 Preliminary pinch-based HEN feasibility screen (EXP-18)
+
+A preliminary above-/below-pinch segmentation was completed for the Zawia reformer (ΔTmin = 25°C; shifted pinch 212.5°C) and Zawiya CDU (ΔTmin = 20°C; shifted pinch 116°C). For both cases, the difference between cold demand and hot supply above the pinch reproduces QHmin; the difference between hot supply and cold demand below the pinch reproduces QCmin.
+
+The aggregate heat-capacity-flow screens also have the expected sign. Above the pinch, total cold CP exceeds hot CP by 21.2944 kW/K for the reformer and 172.790 kW/K for the CDU. Below the pinch, total hot CP exceeds cold CP by 9.1488 and 178.141 kW/K, respectively. These are preliminary necessary-condition checks, not proof of an individually feasible exchanger-match topology.
+
+EXP-18 does not specify exchanger matches, stream splits, exchanger count, area, pressure drop, metallurgy, fouling allowance, control strategy or economics. Detailed network synthesis must still allocate matches interval by interval, close exchanger duties and terminal temperatures, and verify the no-cross-pinch constraint. The archived results are a feasibility screen only, based on the same published steady-state stream tables and constant-CP assumption.
