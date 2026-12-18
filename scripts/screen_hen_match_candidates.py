@@ -70,17 +70,22 @@ def _csv_value(value):
     return value
 
 
+def write_candidates(rows: list[dict], path: Path) -> None:
+    """Write stable UTF-8 CSV bytes (LF line endings and canonical numbers)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\\n")
+        writer.writeheader()
+        writer.writerows([{key: _csv_value(value) for key, value in row.items()} for row in rows])
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args()
     rows = candidates(load_segments(args.input))
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    with args.output.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
-        writer.writeheader()
-        writer.writerows([{key: _csv_value(value) for key, value in row.items()} for row in rows])
+    write_candidates(rows, args.output)
     counts = {}
     for row in rows:
         key = f'{row["case_id"]}:{row["zone"]}'
