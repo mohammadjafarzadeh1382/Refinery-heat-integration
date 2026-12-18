@@ -69,9 +69,15 @@ def expand_equal_branches(segments: list[dict], case_id: str, branches: int) -> 
 
 
 def solve_case(segments: list[dict], case_id: str, dtmin: float,
-               branches: int = 3, stages: int = 5, time_limit: int = 120) -> dict:
+               branches: int = 3, stages: int = 5, time_limit: int = 120,
+               objective_mode: str = "feasibility",
+               accept_time_limit_incumbent: bool = False) -> dict:
     if stages < 1:
         raise ValueError("stages must be positive")
+    if time_limit < 1:
+        raise ValueError("time_limit must be positive")
+    if objective_mode not in {"feasibility", "minimize_active_matches"}:
+        raise ValueError("objective_mode must be feasibility or minimize_active_matches")
     branch_segments = expand_equal_branches(segments, case_id, branches)
     edges = []
     hot = [s for s in branch_segments if s["role"] == "hot"]
@@ -178,14 +184,20 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         for column, value in coefficients.items():
             matrix[r, column] = value
 
+    objective = np.zeros(nvar)
+    if objective_mode == "minimize_active_matches":
+        objective[n_temp + n_duty:] = 1.0
+
     result = milp(
-        np.zeros(nvar), integrality=integrality,
+        objective, integrality=integrality,
         bounds=Bounds(lower, upper),
         constraints=LinearConstraint(matrix.tocsr(),
                                      np.asarray(row_lower), np.asarray(row_upper)),
         options={"time_limit": time_limit, "mip_rel_gap": 0.0},
     )
-    status = ("FEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE" if result.success else
+    has_primal = result.x is not None and bool(np.all(np.isfinite(result.x)))
+    accepted_incumbent = bool(accept_time_limit_incumbent and has_primal and result.status == 1)
+    status = ("FEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE" if result.success or accepted_incumbent else
               "INFEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE" if result.status == 2 else
               "NOT_SOLVED")
     output = {
@@ -195,7 +207,15 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "solver": "SciPy milp / HiGHS", "solver_message": str(result.message),
         "active_matches": [], "branch_balances": [], "parent_balances": [],
     }
-    if not result.success:
+    if objective_mode != "feasibility" or accept_time_limit_incumbent:
+        output.update({
+            "objective_mode": objective_mode,
+            "objective_value": (float(result.fun) if has_primal else None),
+            "optimality_proven": bool(result.success),
+            "primal_solution_available": has_primal,
+            "time_limit_incumbent_accepted": accepted_incumbent,
+        })
+    if not result.success and not accepted_incumbent:
         return output
 
     active_matches = []
