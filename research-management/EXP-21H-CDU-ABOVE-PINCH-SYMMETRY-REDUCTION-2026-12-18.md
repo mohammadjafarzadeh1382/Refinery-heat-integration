@@ -1,0 +1,53 @@
+# EXP-21H — Branch-permutation symmetry reduction for CDU above pinch
+
+**Date:** 2026-12-18  
+**Parent:** EXP-21G  
+**Question:** Can a mathematically valid symmetry-breaking rule reduce the branch-and-bound search enough to obtain a primal solution for the unresolved CDU above-pinch MILP?
+
+## Motivation and model
+
+EXP-21F (zero objective) and EXP-21G (minimize active exchanger-stage binaries) both reached 300 s without a primal solution. EXP-21H retains the EXP-21G objective, all variables, bounds, thermodynamic constraints, stage constraints and terminal-approach constraints. It adds only ordering constraints for interchangeable equal-CP branches.
+
+For each parent segment, its parallel branches have identical:
+- parent CP and fixed branch CP;
+- shifted-temperature interval and initial temperature;
+- zone and stream role;
+- allowable matching relationships, because the candidate graph is complete across the hot and cold branches within that zone.
+
+Branch labels therefore have no physical meaning. For each branch, define its active-stage count as the sum of all incident exchanger-stage binary variables. The symmetry breaker requires these counts to be non-increasing with branch number:
+`count(B1) >= count(B2) >= ... >= count(Bn)`.
+
+This is a valid orbit representative rule: any feasible labelled solution can independently permute the identical branches within each parent segment so their integer active-stage counts are sorted. Thus at least one representative of every physically distinct branch-permutation orbit satisfies the added inequalities. It removes label permutations, not physical exchanger choices.
+
+## Controlled comparison
+
+- Case: Zawiya CDU 2026, above pinch only.
+- 7 parent segments; 21 branch segments; 90 candidate branch edges.
+- 3 equal-CP branches per parent; 9 stages; ΔTmin = 20 °C.
+- Objective: same as EXP-21G, minimize active exchanger-stage binary variables.
+- Time limit: 300 s.
+- Baseline: EXP-21G without symmetry-breaking constraints, NOT_SOLVED at 300 s.
+- Expected symmetry constraints: two adjacent-branch inequalities for each parent segment with three branches (up to 14 in this case).
+
+## Validation requirements
+
+- Test a small feasible instance with and without branch symmetry reduction and verify that feasibility and objective value are preserved.
+- Check the exact number of added inequalities and deterministic JSON output.
+- If a primal incumbent appears, validate every terminal gap, branch energy balance, parent recombination and mandatory endpoint residual.
+- Distinguish a feasible incumbent from a proven optimum; timeout without primal remains NOT_SOLVED.
+
+## Interpretation limits
+
+- The symmetry rule preserves physical feasibility only under the stated identical-branch construction and complete within-zone candidate graph.
+- It does not relax equal branch fractions or add split optimization, mixing, cross-pinch matches, area, UA, hydraulics, cost or fouling.
+- INFEASIBLE, if proven, rejects only this declared superstructure.
+- No complete CDU network, plant-wide optimum or independent industrial validation is claimed.
+
+## References
+
+1. Sherali, H. D., & Smith, J. C. (2001). Improving discrete model representations via symmetry considerations. *Management Science*, 47(10), 1396–1407. https://doi.org/10.1287/mnsc.47.10.1396.10260.
+2. Margot, F. (2010). Symmetry in integer linear programming. In *50 Years of Integer Programming 1958–2008*, 647–686. https://doi.org/10.1007/978-3-540-68279-0_17.
+3. Ali, A. M., et al. (2026). Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery. https://doi.org/10.5281/bjwzfy38.
+4. SciPy developers. scipy.optimize.milp API: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html.
+
+The references support the general symmetry-breaking and solver methodology; they do not validate the industrial dataset or numerical result.
