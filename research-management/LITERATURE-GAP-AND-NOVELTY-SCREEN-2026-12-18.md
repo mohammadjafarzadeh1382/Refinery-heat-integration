@@ -72,7 +72,19 @@ Before locking the Introduction or claiming novelty:
 4. Either add a defensible, predeclared source-choice scenario analysis that links discrepancies to engineering materiality, or narrow the claims to reproducibility and evidence admissibility.
 5. Remove or demote the fouling component from the central research question unless a complete and source-supported model can be built without pretending the unavailable historian observations are accessible.
 
-## 7. References
+## 7. Central reference records
+
+The canonical, version-controlled bibliography and source-status register are maintained in [`references/`](../references/README.md). New or revised manuscript text must cite the stable BibTeX keys and must not rely on informal citations copied from search snippets. The following recently checked records are registered there:
+
+- `ApioEtAl2023ConstrainedEKF`
+- `UjevicAndrijicRimac2025DataDrivenFouling`
+- `RenEtAl2025DepositionRemovalTemporal`
+- `DologluEtAl2023DataDrivenCrudeOil`
+- `PatilSrinivasanSrinivasan2023xTH`
+
+The metadata and abstract-level review status for each is recorded in [`references.csv`](../references/references.csv). The 2025 synthesis paper cited below remains a screened prior-work item; its full metadata and complete-text audit should be checked before promotion to the central BibTeX register.
+
+## 8. References
 
 1. Li, N., Klemeš, J. J., Sunden, B., Wu, Z., Wang, Q., & Zeng, M. (2022). Heat exchanger network synthesis considering detailed thermal-hydraulic performance: Methods and perspectives. *Renewable and Sustainable Energy Reviews*, 168, 112810. https://doi.org/10.1016/j.rser.2022.112810
 2. Sudhanshu, R., & Chaturvedi, N. D. (2023). Utility Targeting in Heat Exchanger Network with Parametric Uncertainties. *Cleaner Energy Systems*, 4, 100054. https://doi.org/10.1016/j.cles.2023.100054
