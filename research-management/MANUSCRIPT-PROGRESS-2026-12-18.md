@@ -253,3 +253,27 @@ The PTA GitHub Actions workflow now runs EXP-12, commits generated result files 
 The central bibliography was expanded with the three primary Zawiya CDU publication versions: Rahouma et al. (2022), Rashed et al. (2024), and Ali et al. (2026). Their stable BibTeX keys and full source-lineage status are registered in `references/references.bib` and `references/references.csv`. The 2022 record has no DOI identified in the archived source record; the 2026 journal-displayed DOI is retained exactly as printed. The 2024/2026 stream tables match at displayed precision and are one lineage.
 
 Current interpretation boundary: the 2022 reported QHmin remains unreproduced; identical printed CP/T inputs cannot explain its reported difference. EXP-12 can quantify only numerical sensitivity to printed precision and source-version inputs, not operational or economic significance.
+
+
+## 17. EXP-12 execution results and hosted verification — 18 December 2026
+
+EXP-12 completed with 10,000 seeded samples (seed 20261218). The 2022 and 2026 Zawiya CDU CP/T stream tables were exactly identical across stream ID, role, supply temperature, target temperature and CP. PTA at ΔTmin = 20 °C produced identical results for both:
+- QHmin = 23,457.156 kW
+- QCmin = 10,882.814 kW
+- heat recovery = 47,800.391 kW
+- energy-identity residual = 0 kW
+
+This is a CP/T-only arithmetic reconstruction for the 2022 table, not a reproduction of the 2022 published QHmin = 23,831.5 kW. The 374.344 kW reported-target difference remains unresolved.
+
+The 10,000-run displayed-precision propagation produced the following P2.5–P97.5 ranges:
+- QHmin: 23,217.503–23,695.359 kW (2.04% of baseline width).
+- QCmin: 10,674.217–11,093.997 kW (3.86%).
+- Heat recovery: 47,657.578–47,943.652 kW (0.60%).
+- Total hot duty: 58,474.329–58,890.889 kW (0.71%).
+- Total cold duty: 71,005.721–71,504.062 kW (0.70%).
+
+These are conditional outputs of a hypothetical independent uniform rounding model, not measurement uncertainty, confidence intervals or refinery process variability. Integer-displayed temperatures (±0.5 °C in the experiment) materially contribute to the spread. No economic materiality threshold or operational decision effect is claimed.
+
+Generated JSON/CSV outputs are committed in `results/source-sensitivity/`. The push workflow run 50190093540 completed the experiment and schema validation and uploaded artifact 17178612402, but its final generated-output push was rejected because the branch advanced concurrently. The pull-request workflow run 50190097965 passed. The outputs were then committed directly through the GitHub repository connector, and a rebase safeguard was added to the workflow. Fresh push and pull-request runs for the committed outputs are being checked.
+
+The central reference library now contains eight records, including the three primary Zawiya CDU publication versions. Manuscript Methods and Results drafts were updated with the EXP-12 protocol, quantitative results, citation keys/source records and strict interpretation boundaries.
