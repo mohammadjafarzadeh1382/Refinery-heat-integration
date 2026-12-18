@@ -7,9 +7,11 @@ on:
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
       - 'tests/test_single_exchanger_bounds.py'
+      - 'tests/test_joint_heat_duty_allocation.py'
       - 'scripts/run_pta_reference_cases.py'
       - 'scripts/screen_hen_match_candidates.py'
       - 'scripts/evaluate_single_exchanger_bounds.py'
+      - 'scripts/solve_joint_heat_duty_allocation.py'
       - 'scripts/run_source_version_sensitivity.py'
       - 'scripts/run_zawiya_oat_sensitivity.py'
       - 'research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md'
@@ -26,6 +28,8 @@ on:
       - 'results/hen-screening/EXP-18-PINCH-SEGMENTATION-2026-12-18.csv'
       - 'results/hen-screening/EXP-19-MATCH-COMPATIBILITY-CANDIDATES-2026-12-18.csv'
       - 'results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv'
+      - 'results/hen-screening/EXP-21-*.csv'
+      - 'results/hen-screening/EXP-21-*.json'
       - '.github/workflows/pta-ci.yml'
   pull_request:
     paths:
@@ -87,6 +91,8 @@ jobs:
         run: |
           python scripts/evaluate_single_exchanger_bounds.py
           git diff --exit-code -- results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv
+      - name: Run EXP-21 joint heat-duty allocation superstructure
+        run: python scripts/solve_joint_heat_duty_allocation.py
       - name: Run source-version and displayed-precision experiment
         run: python scripts/run_source_version_sensitivity.py
       - name: Run Zawiya CDU OAT printed-resolution experiment
@@ -118,13 +124,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results/pta/CASE-RUNS-2026-12-18.json results/pta/CASE-SUMMARY-2026-12-18.csv results/pta/PROVENANCE-MANIFEST-2026-12-18.json results/source-sensitivity/ results/oat-sensitivity/
+          git add results/pta/CASE-RUNS-2026-12-18.json results/pta/CASE-SUMMARY-2026-12-18.csv results/pta/PROVENANCE-MANIFEST-2026-12-18.json results/source-sensitivity/ results/oat-sensitivity/ results/hen-screening/EXP-21-*
           if git diff --cached --quiet; then
             echo "PTA artifacts already match the committed versions"
           else
             git commit -m "chore(data): regenerate PTA sensitivity outputs"
             git push
           fi
+      - name: Verify deterministic EXP-21 regeneration
+        run: |
+          python scripts/solve_joint_heat_duty_allocation.py
+          git diff --exit-code -- results/hen-screening/EXP-21-*.csv results/hen-screening/EXP-21-*.json
       - name: Upload PTA reproduction and sensitivity outputs
         if: always()
         uses: actions/upload-artifact@v4
@@ -137,4 +147,6 @@ jobs:
             results/source-sensitivity/
             results/oat-sensitivity/
             results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv
+            results/hen-screening/EXP-21-*.csv
+            results/hen-screening/EXP-21-*.json
           if-no-files-found: warn
