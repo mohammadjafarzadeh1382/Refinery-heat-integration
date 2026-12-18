@@ -1,0 +1,38 @@
+name: PTA targeting engine v1
+
+on:
+  push:
+    branches:
+      - feature/pta-targeting-engine-v1
+    paths:
+      - "scripts/run_pinch_targeting.py"
+      - "tests/test_pinch_targeting.py"
+      - "datasets/Zawia-refinery-2026/processed/streams.csv"
+      - "datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv"
+      - "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv"
+      - ".github/workflows/run-pta-targeting-v1.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -p "test_pinch_targeting.py" -v
+      - name: Run three provisional refinery cases
+        run: python scripts/run_pinch_targeting.py --dtmins 10 15 20 25 30
+      - name: Upload reproducible PTA outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: pta-targeting-v1-outputs
+          path: outputs/pta-v1/
+          if-no-files-found: error
