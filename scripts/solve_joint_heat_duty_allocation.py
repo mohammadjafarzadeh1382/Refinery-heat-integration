@@ -69,8 +69,9 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
     def ic(k): return 3 * k + 1
     def iq(k): return 3 * k + 2
     nv = 3 * n
+    # Pinch-side equalities fix total process duty; this is a feasibility LP,
+    # not a meaningful heat-recovery optimization objective.
     objective = np.zeros(nv)
-    objective[2::3] = -1.0  # maximize total process heat exchange
 
     a_ub, b_ub = [], []
     for k, e in enumerate(edges):
