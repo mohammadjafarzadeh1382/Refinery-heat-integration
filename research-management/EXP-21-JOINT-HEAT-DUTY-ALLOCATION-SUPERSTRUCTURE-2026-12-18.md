@@ -54,7 +54,7 @@ Hot: `C_parent * (T_in - T_mix) = sum_e Q_e`.
 
 Cold: `C_parent * (T_mix - T_in) = sum_e Q_e`.
 
-The LP is a feasibility formulation: the pinch-side duty equalities fix total process duty, so maximizing total duty would be a constant and misleading objective. The solver output records branch fractions, branch CP rates, branch inlet/outlet temperatures, duty, both terminal approaches, parent CP conservation and parent energy-balance residuals.
+The LP is a feasibility formulation: the pinch-side duty equalities fix total process duty, so maximizing total duty would be a constant and misleading objective. The solver output records branch fractions, branch CP rates, branch inlet/outlet temperatures, duty, both terminal approaches, parent CP conservation and parent energy-balance residuals. Infeasible cases also carry explicit local mandatory-segment capacity-deficit diagnostics where such a necessary-condition failure can be established.
 
 ## 4. Pinch isolation and utility placement
 
@@ -64,7 +64,7 @@ Pinch utility rules are enforced as equalities:
 - above pinch, each hot segment's available process duty must be fully recovered; the remaining above-pinch cold demand is hot utility;
 - below pinch, each cold segment's demand must be fully met by process heat; remaining below-pinch hot duty is cooling utility.
 
-The model cannot silently place hot utility below the pinch or cooling utility above the pinch. An infeasible LP is reported as infeasible for this superstructure; it is not repaired with a fabricated match.
+The model cannot silently place hot utility below the pinch or cooling utility above the pinch. An infeasible LP is reported as infeasible for this superstructure; it is not repaired with a fabricated match. A local necessary-capacity diagnostic checks whether each pinch-mandatory segment has enough counterpart capacity among matches whose terminal headroom can accommodate that segment's full temperature span. This diagnostic can prove a local bottleneck when the available counterpart capacity is below the required duty; passing it is not sufficient to prove global feasibility.
 
 ## 5. Six implementation gates
 
