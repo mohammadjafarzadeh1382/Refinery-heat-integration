@@ -72,7 +72,8 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
                branches: int = 3, stages: int = 5, time_limit: int = 120,
                objective_mode: str = "feasibility",
                accept_time_limit_incumbent: bool = False,
-               symmetry_breaking: bool = False) -> dict:
+               symmetry_breaking: bool = False,
+               mandatory_branch_cover_cuts: bool = False) -> dict:
     if stages < 1:
         raise ValueError("stages must be positive")
     if time_limit < 1:
@@ -179,6 +180,33 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         if mandatory:
             target = segment["low"] if segment["role"] == "hot" else segment["high"]
             add({it(i, stage_count): 1.0}, target, target)
+
+    # Valid integer cover cuts for pinch-mandatory branches. Each such
+    # branch must transfer its full available duty; with at most one match
+    # per stage and q_e,t <= qmax_e*y_e,t, at least
+    # ceil(required_duty / max_incident_qmax) active assignments are needed.
+    if mandatory_branch_cover_cuts:
+        for i, segment in enumerate(branch_segments):
+            mandatory = ((segment["zone"] == "above" and segment["role"] == "hot") or
+                         (segment["zone"] == "below" and segment["role"] == "cold"))
+            if not mandatory:
+                continue
+            incident = [
+                (e, edge) for e, edge in enumerate(edges)
+                if edge["hot"] is segment or edge["cold"] is segment
+            ]
+            max_qmax = max((edge["qmax"] for _, edge in incident), default=0.0)
+            required_duty = segment["cp"] * (segment["high"] - segment["low"])
+            if max_qmax <= TOL:
+                add({}, lo=1.0)
+                continue
+            minimum_active = int(np.ceil(required_duty / max_qmax - 1e-10))
+            if minimum_active > 0:
+                coefficients = {
+                    iy(e, t): 1.0
+                    for e, _ in incident for t in range(stage_count)
+                }
+                add(coefficients, lo=minimum_active)
 
     # Symmetry breaking: branches created from one parent segment are
     # physically interchangeable. Sort their total active-stage counts in
