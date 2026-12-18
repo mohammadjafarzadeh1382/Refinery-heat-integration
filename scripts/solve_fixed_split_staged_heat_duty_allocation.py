@@ -71,7 +71,8 @@ def expand_equal_branches(segments: list[dict], case_id: str, branches: int) -> 
 def solve_case(segments: list[dict], case_id: str, dtmin: float,
                branches: int = 3, stages: int = 5, time_limit: int = 120,
                objective_mode: str = "feasibility",
-               accept_time_limit_incumbent: bool = False) -> dict:
+               accept_time_limit_incumbent: bool = False,
+               symmetry_breaking: bool = False) -> dict:
     if stages < 1:
         raise ValueError("stages must be positive")
     if time_limit < 1:
@@ -179,6 +180,30 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
             target = segment["low"] if segment["role"] == "hot" else segment["high"]
             add({it(i, stage_count): 1.0}, target, target)
 
+    # Symmetry breaking: branches created from one parent segment are
+    # physically interchangeable. Sort their total active-stage counts in
+    # non-increasing order; this retains at least one representative of every
+    # branch-permutation orbit without removing any physical network.
+    symmetry_constraint_count = 0
+    if symmetry_breaking:
+        active_terms = {s["branch_id"]: {} for s in branch_segments}
+        for e, edge in enumerate(edges):
+            for t in range(stage_count):
+                active_terms[edge["hot"]["branch_id"]][iy(e, t)] = 1.0
+                active_terms[edge["cold"]["branch_id"]][iy(e, t)] = 1.0
+        groups = {}
+        for segment in branch_segments:
+            groups.setdefault(segment["segment_id"], []).append(segment)
+        for group in groups.values():
+            group.sort(key=lambda s: s["branch_number"])
+            for left, right in zip(group, group[1:]):
+                coefficients = dict(active_terms[left["branch_id"]])
+                for column, value in active_terms[right["branch_id"]].items():
+                    coefficients[column] = coefficients.get(column, 0.0) - value
+                if coefficients:
+                    add(coefficients, lo=0.0)
+                    symmetry_constraint_count += 1
+
     matrix = lil_matrix((len(rows), nvar), dtype=float)
     for r, coefficients in enumerate(rows):
         for column, value in coefficients.items():
@@ -206,6 +231,8 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "candidate_branch_edges": ne, "status": status,
         "solver": "SciPy milp / HiGHS", "solver_message": str(result.message),
         "active_matches": [], "branch_balances": [], "parent_balances": [],
+        "symmetry_breaking": bool(symmetry_breaking),
+        "symmetry_breaking_constraints": symmetry_constraint_count,
     }
     if objective_mode != "feasibility" or accept_time_limit_incumbent:
         output.update({
