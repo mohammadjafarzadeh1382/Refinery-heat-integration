@@ -17,10 +17,11 @@
 | EXP-21 | COMPLETED / CI-VERIFIED | LP موازی؛ Zawia feasible در ساختار محدود، CDU infeasible در همان ساختار محدود. |
 | EXP-21B/21C | COMPLETED / CI-VERIFIED | ساختارهای سری/تقسیم ثابت؛ نتایج فقط به سوپرساختارهای اعلام‌شده محدودند. |
 | EXP-21D | COMPLETED AS TEST / NOT_SOLVED | حل ۹ مرحله‌ای CDU به محدودیت ۱۲۰ ثانیه رسید و primal solution نداد؛ نه feasible و نه infeasible. |
-| EXP-21E | NUMERICAL RESULT VERIFIED; DETERMINISM FIXED, RECHECK PENDING | پایین pinch feasible؛ بالای pinch پس از ۱۲۰ ثانیه NOT_SOLVED؛ فایل‌های JSON/CSV با generator همسان‌سازی شده‌اند و CI تازه لازم است. |
+| EXP-21E | COMPLETED / CI-VERIFIED | پایین pinch FEASIBLE؛ بالا NOT_SOLVED در ۱۲۰ ثانیه؛ اصلاح JSON/CSV و deterministic output در run 50313160437 با موفقیت تأیید شد. |
 | EXP-21F | EXECUTED / NOT_SOLVED | حل بالای pinch با همان فرمول‌بندی و ۳۰۰ ثانیه نیز بدون primal solution timeout شد؛ این infeasible نیست. |
 | EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |
 | EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |
+| EXP-21H | IMPLEMENTED; CI PENDING | کاهش تقارن branch-permutation با ترتیب شمار matchهای فعال شاخه‌های همسان؛ آزمون حفظ optimum روی نمونه کوچک افزوده شده است. |
 | مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
 | مدل Fouling | CONDITIONAL / NOT_STARTED | تا وقتی داده/ورودی‌های کافی و قابل‌ردیابی وجود نداشته باشد، مدل زمانی/ML ادعا نمی‌شود. |
 | Data reconciliation و uncertainty جامع | DESIGN / PARTIAL | آزمایش‌های precision محدودند؛ uncertainty تجربی جامع هنوز اجرا نشده است. |
@@ -1747,3 +1748,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 ## وضعیت بعدی
 
 گام بعدی باید تحلیل ساختار MILP باشد: بررسی ضرایب Big-M، قیود stage ordering، کران‌های متغیرها، mandatory endpoints و relaxationهای LP؛ سپس طراحی کاهش ابعاد/تقویت formulation با اثبات حفظ مجموعه شدنی و تست مستقل. زمان حل بیشتر یا تغییر objective بدون تشخیص ساختاری، فعلاً توجیه ندارد.
+
+
+## EXP-21G و تحلیل ساختاری مدل MILP (18 دسامبر 2026)
+
+- Run [50313160437](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50313160437) موفق شد: تست‌ها، اجرای EXP-21G و deterministic checks آزمایش‌های قبلی پاس شدند.
+- EXP-21G با objective کمینه‌سازی تعداد متغیرهای فعال نیز در ۳۰۰ ثانیه NOT_SOLVED شد؛ HiGHS مقدار primal نداشت. خروجی JSON ثبت شده است. این نتیجه infeasibility نیست.
+- بازبینی فرمول‌بندی نشان داد Big-M فعلی برای دو قید terminal approach از کران‌های دمایی همان دو شاخه محاسبه می‌شود: M = max(0, Tcold,high − Thot,low). با توجه به کران‌های متغیرها، این مقدار برای خاموش‌بودن binary حداقل relaxation لازم را می‌دهد؛ پس کاهش ساده و سراسری Big-M فعلاً توجیه ندارد.
+- مدل دارای تقارن جایگشت شاخه‌هاست: شاخه‌های تقسیم‌شده از یک parent segment، CP، بازه دما، دمای ورودی و مجموعه یال‌های کاندید یکسان دارند و برچسب B1/B2/B3 معنای فیزیکی ندارد.
+- EXP-21H این تقارن را با قید مرتب‌سازی غیرصعودی تعداد assignmentهای فعال هر شاخه در هر parent segment می‌شکند. چون جایگشت شاخه‌های همسان، مدل را invariant نگه می‌دارد، دست‌کم یک نماینده از هر orbit فیزیکی این ترتیب را ارضا می‌کند. آزمون کوچک، optimum و feasibility مدل پایه و مدل symmetry-reduced را مقایسه می‌کند.
+- EXP-21H هنوز نتیجه محاسباتی ندارد؛ منتظر CI و بررسی artifact هستیم. این روش symmetry-breaking است، نه تغییر فیزیکی شبکه یا اثبات امکان‌پذیری CDU.
