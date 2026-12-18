@@ -61,3 +61,8 @@ Both figures use truncated vertical axes rather than zero-based axes (Figure 1: 
 6. Shiraz's absence of an internal pinch under this transcription does not prove that the physical process has no pinch; the case remains sensitive to source precision and exchanger-side inconsistencies.
 
 **Disposition:** EXP-16 completed for independent pinch and heat-cascade reconstruction and separate composite-curve coordinate generation. No change to PTA code or canonical input data was required. PR #3 remains Draft and unmerged.
+
+
+## 7. Post-write artifact verification
+
+All three generated CSV files and this report were fetched back from the target branch. The heat-cascade file contains 81 interval rows; the composite-curve coordinate file contains 90 points. For each of the 14 separately stored hot/cold curves (seven executions × two curve types), the final cumulative enthalpy matches the corresponding total hot or cold process duty to floating-point precision. The maximum absolute coordinate discrepancy when mapping Figures 1 and 2 back to the five-row summary was less than 0.0003 SVG pixels; the figure polylines therefore reproduce the archived numerical values at their rendered coordinate precision. The two figures' truncated y-axis ranges are as stated in Section 5.
