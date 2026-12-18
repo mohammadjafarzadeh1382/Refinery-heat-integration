@@ -54,7 +54,7 @@ Hot: `C_parent * (T_in - T_mix) = sum_e Q_e`.
 
 Cold: `C_parent * (T_mix - T_in) = sum_e Q_e`.
 
-The solver output records branch fractions, branch CP rates, branch inlet/outlet temperatures, duty, both terminal approaches, parent CP conservation and parent energy-balance residuals.
+The LP is a feasibility formulation: the pinch-side duty equalities fix total process duty, so maximizing total duty would be a constant and misleading objective. The solver output records branch fractions, branch CP rates, branch inlet/outlet temperatures, duty, both terminal approaches, parent CP conservation and parent energy-balance residuals.
 
 ## 4. Pinch isolation and utility placement
 
@@ -80,7 +80,7 @@ The model cannot silently place hot utility below the pinch or cooling utility a
 - `FEASIBLE_RESTRICTED_SUPERSTRUCTURE`: a joint allocation satisfies the declared continuous parallel-branch superstructure.
 - `INFEASIBLE`: no solution exists in this restricted superstructure for the supplied case and constraints. This does **not** prove that no HEN exists; series arrangements, different branch topologies or other exchanger-network structures are outside this model.
 
-A feasible solution is not a claim of global optimality. The LP maximizes process heat exchange subject to mandatory pinch-side duty equalities; the resulting utility targets are diagnostic consistency checks, not a cost optimum.
+A feasible solution is not a claim of global optimality. The LP finds a feasible allocation subject to mandatory pinch-side duty equalities; it does not optimize network topology, exchanger count, area, cost or utility targets. Utility targets are diagnostic consistency checks.
 
 ## 7. Validation suite
 
