@@ -1,0 +1,2 @@
+case_id,branches_per_parent_segment,stages,dtmin_C,candidate_branch_edges,status,solver,solver_message,stages_tested,mandatory_above_pinch_hot_branches,above_pinch_cold_branches,minimum_required_exchanger_passes,available_cold_branch_stage_slots,minimum_stages_from_slot_bound,slot_bound_infeasibility_at_tested_depth
+ZAWIYA_CDU_2026,3,9,20.0,180,NOT_SOLVED,SciPy milp / HiGHS,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None),9,15,6,24,54,4,False
