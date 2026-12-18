@@ -24,3 +24,9 @@ def test_candidates_are_same_zone_only_and_require_positive_overlap():
     }
     assert all(r["screen_status"] == "CANDIDATE_ONLY_NOT_MATCH_ALLOCATION" for r in result)
     assert all(r["overlap_width_K"] > 0 for r in result)
+
+
+def test_csv_numeric_serialization_is_canonical():
+    assert module._csv_value(75.0) == "75"
+    assert module._csv_value(19.4621) == "19.4621"
+    assert module._csv_value("H-1") == "H-1"
