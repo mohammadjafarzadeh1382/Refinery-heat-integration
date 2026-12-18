@@ -51,3 +51,8 @@ This is a valid orbit representative rule: any feasible labelled solution can in
 4. SciPy developers. scipy.optimize.milp API: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html.
 
 The references support the general symmetry-breaking and solver methodology; they do not validate the industrial dataset or numerical result.
+
+
+## Initial CI test correction
+
+The first EXP-21H CI attempts exposed a test-harness scope mismatch, not a symmetry-breaker infeasibility: the reduced model runner correctly filtered the above-pinch rows, while the baseline side of the toy equivalence test accidentally passed both above- and below-pinch rows into the shared solver. This doubled the baseline candidate scope and made the objective values incomparable (2 versus 4). The test now filters the baseline to the same above-pinch rows before comparing feasibility and objective value. The next hosted run is the authoritative test result.
