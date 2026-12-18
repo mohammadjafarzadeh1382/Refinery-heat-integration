@@ -16,6 +16,14 @@ EXP-21F/G/H reached the 300 s limit without a primal MIP solution. EXP-21I inspe
 4. Relax binary variables to continuous [0,1] and solve the resulting LP with HiGHS, reporting the LP objective and fractionality.
 5. Keep all conclusions scoped to the fixed equal-split staged superstructure.
 
+## Numerical results (CI run 50336395679)
+
+The captured model contains 1,830 variables (1,020 continuous and 810 binary), 2,858 two-sided constraint rows and 12,132 matrix nonzeros (density 0.00231963). Row nonzeros range from 1 to 270, with median 3; absolute matrix coefficients range from 0.0125753 to 4,191.371.
+
+The 90 candidate edges have Big-M values from 0 to 226°C (median 85°C; largest-to-smallest positive ratio 22.6). Edge duty upper bounds range from 509.243 to 4,191.371 kW (median 670.420 kW). The M values are valid and tight with respect to the current temperature bounds; this does not imply the formulation is otherwise strong.
+
+HiGHS solved the continuous root relaxation to OPTIMAL within the 60 s limit. The LP objective lower bound is 15.664909 active-match units. Thirty of the 810 relaxed binary variables are fractional, ranging from 0.054645 to 0.938272. This confirms a non-integral root relaxation, but does not quantify an LP/MIP gap because no MIP incumbent exists.
+
 ## Mathematical observations before numerical execution
 
 For a candidate hot/cold branch pair, the current deactivation value is
