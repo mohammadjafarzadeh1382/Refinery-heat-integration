@@ -21,7 +21,7 @@ Q_{req}=CP_{branch}(T_{high}-T_{low})
 
 For each possible above-pinch cold-branch counterpart, the maximum isolated exchanger duty is bounded by the hot and cold branch capacities and the available shifted-temperature terminal headroom. The minimum number of exchanger passes for a hot branch is the ceiling of required duty divided by the largest single-pass duty available to it.
 
-| Hot segment | Shifted span | C-2 headroom | Minimum passes per hot branch |
+| Hot segment | Shifted span | C-1 / C-2 headroom | Minimum passes per hot branch |
 |---|---:|---:|---:|
 | H-1 above | 193 °C | C-1: 193 °C; C-2: 183 °C | 2 |
 | H-2 above | 172 °C | C-1: 172 °C; C-2: 162 °C | 2 |
