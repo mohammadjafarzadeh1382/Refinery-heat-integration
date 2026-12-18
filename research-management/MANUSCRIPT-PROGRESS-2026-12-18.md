@@ -305,3 +305,28 @@ The OAT ranges are deterministic printed-resolution perturbations, not empirical
 
 ### EXP-13 precision-metadata correction — 18 December 2026
 A final source-cell audit confirmed that CP display precision is not uniform across all nine rows: H-3 (95.13) and H-5 (41.29) are printed to two decimal places, while other CP entries are printed to three. The OAT script already calculated each perturbation half-unit from the raw cell string, so all 54 numerical executions and rankings were already using the correct per-cell resolution. The generic JSON metadata/prose was too broad. The script metadata and manuscript/protocol wording have been corrected to make the per-cell rule explicit; the regenerated JSON will include a per-stream CP half-display-unit map. Numerical OAT results are expected to remain unchanged.
+
+
+## 19. EXP-13 CI closure and primary-source transcription cross-check — 18 December 2026
+
+### EXP-13 correction and CI
+- Corrected a malformed newline in `scripts/run_zawiya_oat_sensitivity.py` that prevented Python compilation after the per-cell CP precision metadata edit.
+- The corrected commit was `b472e93858ae6ca2851791ef5391a4a7e46dc55b`; hosted push run [50193353774](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50193353774) completed successfully.
+- All workflow steps passed: compile, unit tests, seven-case PTA reproduction, EXP-12, EXP-13, JSON Schema validation, regenerated-output commit and artifact upload.
+- Regenerated EXP-13 JSON now records `CP_half_display_unit_by_stream`: H-3 and H-5 use ±0.005 kW/K; all other CP cells use ±0.0005 kW/K. Numerical baseline, rankings and 54 endpoint calculations remain as archived.
+- Workflow-generated branch HEAD at this checkpoint: `3ea7cd3516a72c01839456e49e4f8a00481bc361`.
+
+### EXP-14 scope and findings
+A primary-source desk cross-check was completed for the four published stream tables used by the three refinery PTA lineages:
+1. **Shiraz 2016:** all seven stream rows in the archived CSV match Table I in the primary PDF. The source explicitly says temperatures/flow data came from real operating data and stream Q was calculated, so Q is not an independent duty measurement. Table III confirms six schedule rows; E129 is presented as a grouped A/B/C arrangement in the figure. The existing side-level diagnostic remains unresolved.
+2. **Zawia catalytic reformer 2026:** all seven stream rows match Table 1 in the primary PDF, including signed hot loads and cold loads. Source CP×|ΔT| checks remain within the recorded rounding differences. The source describes operational/PFD inputs but supplies no raw historian export.
+3. **Zawiya CDU 2022:** all nine stream rows match the Table 1 source image. The source itself defines ΔH = CP(Ts−Tt). The two cold-stream enthalpy values remain inconsistent with their own CP×ΔT calculations: C-1 17,296.8 versus 19,308.096 kW; C-2 53,915.2 versus 51,529.608 kW. No values were silently changed.
+4. **Zawiya CDU 2026:** all nine stream rows match Table 1 in the primary PDF. The source explicitly reports 58,683.205 kW hot duty, 71,257.533 kW cold duty and a 0.014 kW difference between the utility-target balance and stream-duty balance, attributed to displayed CP rounding. The archived row-wise CP×ΔT checks reproduce the reported 0.006 and 0.008 kW cold-row differences.
+
+### Bibliographic correction
+- The Shiraz primary PDF's printed pagination runs from 1269 through 1276; Table I is on printed page 1270.
+- The WASET bibliographic export lists pages 1277–1284. This conflicts with the PDF's own printed page numbers. The README/BibTeX/CSV now record the PDF pagination and retain the WASET metadata discrepancy for resolution before submission.
+- This is a metadata correction, not a change to any numerical input or PTA result.
+
+### Review boundary
+EXP-14 is a single-reviewer source-document cross-check, not an independent second-person audit. No raw source spreadsheet, original HINT project file or raw timestamped historian was obtained. PR #3 remains Draft and unmerged. The remaining technical review item is a second-person transcription/equation review; the Shiraz exchanger-side residual and Zawiya 2022 cold-duty conflict remain explicitly unresolved.
