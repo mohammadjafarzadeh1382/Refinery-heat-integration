@@ -1621,7 +1621,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - هر شاخه در هر مرحله حداکثر یک مبدل دارد؛ امکان عبور متوالی از مراحل، same-pinch-zone matching، دو terminal gap در shifted-temperature coordinates و الزام رسیدن تمام شاخه‌های mandatory به انتهای pinch اعمال شده‌اند.
 - موازنه انرژی branch و parent پس از recombination نهایی کنترل می‌شود؛ هیچ اختلاط بین‌مرحله‌ای وجود ندارد.
 - کد: `scripts/solve_fixed_split_staged_heat_duty_allocation.py`؛ پنج تست اختصاصی؛ خروجی‌های summary/matches/branch balances/parent balances و JSON؛ گزارش `research-management/EXP-21C-FIXED-SPLIT-STAGED-SUPERSTRUCTURE-2026-12-18.md`.
-- نتیجه عددی Zawia/CDU و CI میزبانی‌شده هنوز در انتظار اجرای workflow است؛ تا دریافت artifact هیچ نتیجه feasible/infeasible اعلام نمی‌شود.
+- نتیجه عددی از artifact اجرای CI استخراج و در بخش‌های بعدی همین فایل ثبت شد: Zawia Reformer feasible و Zawiya CDU در ساختار ثابت سه‌شاخه/پنج‌مرحله‌ای infeasible است. CI نهایی PR شماره 50289137429 نیز موفق شد؛ جزئیات و hash artifact در بخش «بستن کنترل deterministic در CI» آمده است.
 - محدودیت: فقط ساختار سه‌شاخه مساوی و پنج‌مرحله‌ای بررسی می‌شود؛ این مدل نه split optimization پیوسته است، نه global HEN synthesis و نه اعتبارسنجی صنعتی.
 
 
