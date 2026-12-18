@@ -356,3 +356,5 @@ EXP-14 is a single-reviewer source-document cross-check, not an independent seco
 - Generated a pinch summary CSV, detailed heat-cascade CSV and separate hot/cold composite-curve coordinate CSV. The composite curves have independent enthalpy origins and are deliberately not horizontally aligned; no combined overlay or utility-gap reading is claimed.
 - Checked Figures 1 and 2 against the five-run summary. Plotted coordinates match; both figures use truncated y-axes and should disclose this in final captions or be redesigned with explicit value labels.
 - No PTA code or canonical input was changed. EXP-16 is a computational cross-check, not a second-person review or plant validation. Full report: `research-management/EXP-16-PINCH-CASCADE-COMPOSITE-CURVE-AUDIT-2026-12-18.md`.
+
+- Post-write verification fetched all EXP-16 artifacts back from GitHub: 81 cascade rows, 90 composite-curve coordinate points, and matching hot/cold curve enthalpy totals for all seven runs. Figures 1 and 2 were mapped back to the summary values; maximum SVG coordinate discrepancy was below 0.0003 px. Their truncated vertical axes remain a final-figure disclosure/design item.
