@@ -37,5 +37,5 @@ def test_candidate_csv_uses_stable_lf_bytes(tmp_path):
     target = tmp_path / "candidates.csv"
     module.write_candidates([row], target)
     raw = target.read_bytes()
-    assert b"75\\n" in raw
-    assert b"\\r\\n" not in raw
+    assert b"75\n" in raw
+    assert b"\r\n" not in raw
