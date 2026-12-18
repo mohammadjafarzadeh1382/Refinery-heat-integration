@@ -55,4 +55,13 @@ The references support the general symmetry-breaking and solver methodology; the
 
 ## Initial CI test correction
 
-The first EXP-21H CI attempts exposed a test-harness scope mismatch, not a symmetry-breaker infeasibility: the reduced model runner correctly filtered the above-pinch rows, while the baseline side of the toy equivalence test accidentally passed both above- and below-pinch rows into the shared solver. This doubled the baseline candidate scope and made the objective values incomparable (2 versus 4). The test now filters the baseline to the same above-pinch rows before comparing feasibility and objective value. The next hosted run is the authoritative test result.
+The first EXP-21H CI attempts exposed a test-harness scope mismatch, not a symmetry-breaker infeasibility: the reduced model runner correctly filtered the above-pinch rows, while the baseline side of the toy equivalence test accidentally passed both above- and below-pinch rows into the shared solver. This doubled the baseline candidate scope and made the objective values incomparable (2 versus 4). The test now filters the baseline to the same above-pinch rows before comparing feasibility and objective value. Hosted CI run 50327507040 completed successfully. The toy baseline-versus-symmetry test, exact 14-constraint count, compile/tests and deterministic output regeneration all passed. On the full CDU above-pinch MILP, HiGHS again reached the 300 s limit with no primal solution (Status 13; primal_status=None): EXP-21H remains NOT_SOLVED, not INFEASIBLE. The symmetry breaker therefore passes its mathematical/test and reproducibility checks, but did not obtain a primal incumbent or demonstrate a runtime benefit on this case.
+
+
+## Hosted CI result — 18 December 2026
+
+- Workflow run [50327507040](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50327507040) completed successfully on the PR branch. Compilation, full unit tests, EXP-19/20A/21/21B/21C/21D/21E/21F/21G/21H execution, all deterministic regeneration checks, sensitivity experiments, JSON Schema validation and artifact upload passed.
+- EXP-21H added exactly 14 branch-count ordering inequalities (two per each of seven parent segments). The controlled toy test passed with and without symmetry reduction and preserved feasibility/objective.
+- Full CDU above-pinch MILP: 7 parent segments, 21 branch segments, 90 candidate branch edges, 3 equal-CP branches, 9 stages, 300 s. HiGHS returned Status 13 / time limit, with no primal solution, no incumbent and no objective value. Classification is `NOT_SOLVED`, not infeasible.
+- The symmetry-breaking formulation and deterministic output are verified; however, no solver-performance improvement or industrial HEN feasibility is demonstrated by this run.
+- Artifact ID: `17243303677`; SHA-256: `45a5588566353ad41aecad20287227f74a02259ee6255d8adbaf1db58029d434`.
