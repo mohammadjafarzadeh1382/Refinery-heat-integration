@@ -1,0 +1,1 @@
+segment_id,role,zone,parent_CP_kW_per_K,branch_count,recombined_outlet_shifted_C,parent_initial_shifted_C,allocated_process_duty_kW,available_parent_duty_kW,unallocated_parent_duty_kW,parent_enthalpy_residual_kW
