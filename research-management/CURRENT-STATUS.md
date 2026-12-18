@@ -1550,3 +1550,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - The new script and test were added to PTA CI path filters. GitHub Actions runs were queued at the time of this update; no passing status is claimed yet.
 - EXP-19 is only a necessary-condition compatibility screen. No exchanger duty allocation, match topology, exchanger sizing, hydraulics, economics or field validation is established.
 - Next: formulate a constrained above-/below-pinch duty-allocation model with explicit segment energy conservation, temperature feasibility, stream splitting and no cross-pinch transfer. Treat infeasibility as a valid outcome; do not force a network.
+
+## EXP-20 formulation gate — 2026-12-18
+
+- سند `research-management/EXP-20-HEAT-MATCH-FEASIBILITY-FORMULATION-AND-SCOPE-GATE-2026-12-18.md` ثبت شد.
+- این مرحله فقط specification است؛ هیچ duty allocation، solver run یا feasible HEN ادعا نمی‌شود.
+- اصلاح تفسیر EXP-19: 29 زوج ثبت‌شده فقط زوج‌های دارای هم‌پوشانی بازه دمایی shifted هستند؛ این فهرست برای تمام matchهای ممکن کامل نیست و حذف یک زوج از CSV اثبات عدم امکان تبادل حرارت نیست.
+- مدل بعدی باید برای هر مبدل دو terminal approach، موازنه duty، تقسیم CP، recombination enthalpy، جداسازی pinch-zone و رفتار صریح infeasibility را کنترل کند.
+- گام بعد: انتخاب و آزمون یک superstructure محدود و شفاف؛ سپس پیاده‌سازی، نه افزودن شتاب‌زده LP ساده.
+- CI اصلاح serialization خروجی EXP-19 در run `50272645873` در حال اجراست؛ تا پایان موفق workflow، PASS ثبت نمی‌شود.
