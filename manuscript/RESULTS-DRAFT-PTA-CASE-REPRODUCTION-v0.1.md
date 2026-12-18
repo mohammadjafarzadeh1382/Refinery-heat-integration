@@ -105,6 +105,15 @@ For comparison, the largest CP-only changes were 0.345 kW for QHmin (H-3), 0.460
 
 EXP-13 complements EXP-12 by isolating one source field at a time; it does not estimate interactions among simultaneous perturbations. These are deterministic printed-resolution sensitivity results, not empirical measurement uncertainty, confidence intervals, sensor-accuracy estimates, process variability or raw-Historian/independent industrial validation. The case remains a published steady-state stream-table reproduction under constant-CP PTA assumptions.
 
+
+### 4.10 EXP-14 — primary-source transcription cross-check
+
+A single-reviewer desk audit compared the four archived stream tables used by the three refinery PTA case lineages directly with their primary source PDFs: seven Shiraz rows, seven Zawia catalytic-reformer rows, nine Zawiya CDU 2022 rows and nine Zawiya CDU 2026 rows. No numeric transcription mismatch was identified in the checked stream IDs, classifications, endpoint temperatures, heat-capacity flow rates or source duty/enthalpy fields. The row-level CP×|ΔT| calculations and source-specific discrepancies are recorded in `research-management/EXP-14-PRIMARY-SOURCE-TRANSCRIPTION-CROSSCHECK-2026-12-18.md`.
+
+The source cross-check confirms rather than removes the existing limitations. In the Shiraz case, the paper states that stream heat duties were calculated from operating temperature/flow inputs; they are not independent duty-meter observations. Applying the global stream FCP to individual exchanger-side terminal intervals still leaves unresolved discrepancies, including the E104 cold-side residual. In the Zawia reformer case, all seven table rows match the source and the row-wise CP×|ΔT| checks remain within printed rounding, but raw operating records are not supplied. In the 2022 Zawiya CDU table, the C-1 and C-2 enthalpy values conflict with the source's own CP×ΔT definition; those values remain preserved and the 2022 target is not claimed as independently reproduced. In the 2026 Zawiya CDU table, the source explicitly identifies the 0.006 and 0.008 kW cold-stream row differences and the 0.014 kW utility-balance residual as consequences of displayed CP rounding; the PTA calculation based on printed CP and temperatures therefore uses a slightly different total cold duty from the source enthalpy-column sum.
+
+The audit also identified a Shiraz bibliographic pagination conflict: the primary PDF's printed pages run 1269–1276, while a WASET bibliographic export lists 1277–1284. The project records the PDF pagination and retains the conflict for final metadata resolution. EXP-14 is a desk audit by one reviewer, not an independent second-person review, independent industrial validation or raw-Historian validation.
+
 ## 5. Interpretation and limits
 
 The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.
@@ -116,7 +125,7 @@ The present results do not yet demonstrate that provenance screening changes a f
 1. **Completed:** the seven-run batch JSON, summary CSV, figure-data CSVs and provenance manifest are committed and hash-verified; push and pull-request CI runs passed for the implementation/workflow revision recorded above.
 2. **Completed as draft assets:** five SVG figures have been rendered and committed from the archived result/diagnostic data. Final journal sizing, grayscale and typography checks remain.
 3. **Completed:** the Zawiya CDU source-version comparison is quantified; 2022 remains comparison-only because its published cold-stream duties conflict with its own CP×ΔT basis.
-4. **Open:** obtain an independent second-person review of source transcriptions, equations, case boundaries and figure labels.
+4. **Partially completed:** EXP-14 cross-checked all four primary-source stream tables and found no numeric transcription mismatch; an independent second-person review of transcriptions, equations, case boundaries and figure labels remains open.
 5. **Open but bounded:** retain the Shiraz exchanger-side segment residuals as unresolved unless the source provides flow-split or exchanger-side basis data sufficient to reconcile them.
 6. **Open:** verify complete bibliographic metadata, finish the literature-based novelty assessment, and prepare the final journal-specific figures and manuscript template before any submission.
 
