@@ -24,6 +24,8 @@
       "status": "FEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE",
       "solver": "SciPy milp / HiGHS",
       "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "symmetry_breaking": false,
+      "symmetry_breaking_constraints": 0,
       "active_exchanger_stage_assignments": 17,
       "total_process_heat_recovery_kW": 4177.466899999999,
       "minimum_hot_utility_above_pinch_kW": 4450.035,
@@ -41,7 +43,9 @@
       "candidate_branch_edges": 180,
       "status": "INFEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE",
       "solver": "SciPy milp / HiGHS",
-      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+      "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "symmetry_breaking": false,
+      "symmetry_breaking_constraints": 0
     }
   ]
 }
