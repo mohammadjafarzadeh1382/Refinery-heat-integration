@@ -8,7 +8,17 @@ on:
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
       - 'tests/test_single_exchanger_bounds.py'
+      - 'tests/test_staged_heat_duty_allocation.py'
+      - 'scripts/solve_staged_heat_duty_allocation.py'
+      - 'research-management/EXP-21B-SERIAL-STAGED-EXCHANGER-SUPERSTRUCTURE-2026-12-18.md'
+      - 'results/hen-screening/EXP-21B-*.csv'
+      - 'results/hen-screening/EXP-21B-*.json'
       - 'tests/test_joint_heat_duty_allocation.py'
+      - 'tests/test_staged_heat_duty_allocation.py'
+      - 'scripts/solve_staged_heat_duty_allocation.py'
+      - 'research-management/EXP-21B-SERIAL-STAGED-EXCHANGER-SUPERSTRUCTURE-2026-12-18.md'
+      - 'results/hen-screening/EXP-21B-*.csv'
+      - 'results/hen-screening/EXP-21B-*.json'
       - 'scripts/run_pta_reference_cases.py'
       - 'scripts/screen_hen_match_candidates.py'
       - 'scripts/evaluate_single_exchanger_bounds.py'
@@ -95,6 +105,12 @@ jobs:
           git diff --exit-code -- results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv
       - name: Run EXP-21 joint heat-duty allocation superstructure
         run: python scripts/solve_joint_heat_duty_allocation.py
+      - name: Run EXP-21B serial staged exchanger superstructure
+        run: python scripts/solve_staged_heat_duty_allocation.py
+      - name: Verify deterministic EXP-21B regeneration
+        run: |
+          python scripts/solve_staged_heat_duty_allocation.py
+          git diff --exit-code -- results/hen-screening/EXP-21B-*.csv results/hen-screening/EXP-21B-*.json
       - name: Run source-version and displayed-precision experiment
         run: python scripts/run_source_version_sensitivity.py
       - name: Run Zawiya CDU OAT printed-resolution experiment
@@ -139,4 +155,6 @@ jobs:
             results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv
             results/hen-screening/EXP-21-*.csv
             results/hen-screening/EXP-21-*.json
+            results/hen-screening/EXP-21B-*.csv
+            results/hen-screening/EXP-21B-*.json
           if-no-files-found: warn
