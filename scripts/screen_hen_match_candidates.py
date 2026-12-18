@@ -63,6 +63,13 @@ def candidates(rows: list[dict], tolerance: float = 1e-9) -> list[dict]:
     return output
 
 
+def _csv_value(value):
+    """Serialize numeric outputs canonically across Python/runtime versions."""
+    if isinstance(value, float):
+        return format(value, ".12g")
+    return value
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
@@ -73,7 +80,7 @@ def main() -> int:
     with args.output.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows([{key: _csv_value(value) for key, value in row.items()} for row in rows])
     counts = {}
     for row in rows:
         key = f'{row["case_id"]}:{row["zone"]}'
