@@ -215,8 +215,10 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
             active_matches.append({
                 "stage": t + 1, "zone": edge["hot"]["zone"],
                 "hot_stream_id": edge["hot"]["stream_id"],
+                "hot_segment_id": edge["hot"]["segment_id"],
                 "hot_branch": edge["hot"]["branch_number"],
                 "cold_stream_id": edge["cold"]["stream_id"],
+                "cold_segment_id": edge["cold"]["segment_id"],
                 "cold_branch": edge["cold"]["branch_number"],
                 "duty_kW": duty, "hot_in_shifted_C": hot_in,
                 "hot_out_shifted_C": hot_out, "cold_in_shifted_C": cold_in,
@@ -242,9 +244,9 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
             max_mandatory_residual = max(max_mandatory_residual, abs(residual))
         max_branch_residual = max(max_branch_residual, abs(
             duty - sum(m["duty_kW"] for m in active_matches
-                       if ((m["hot_stream_id"] == segment["stream_id"] and
+                       if ((m["hot_segment_id"] == segment["segment_id"] and
                             m["hot_branch"] == segment["branch_number"]) or
-                           (m["cold_stream_id"] == segment["stream_id"] and
+                           (m["cold_segment_id"] == segment["segment_id"] and
                             m["cold_branch"] == segment["branch_number"])))
         ))
         branch_balances.append({
