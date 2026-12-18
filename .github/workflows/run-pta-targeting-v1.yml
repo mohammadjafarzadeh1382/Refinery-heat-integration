@@ -11,6 +11,13 @@ on:
       - "datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv"
       - "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv"
       - ".github/workflows/run-pta-targeting-v1.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "scripts/run_pinch_targeting.py"
+      - "tests/test_pinch_targeting.py"
+      - ".github/workflows/run-pta-targeting-v1.yml"
   workflow_dispatch:
 
 permissions:
