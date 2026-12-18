@@ -330,3 +330,16 @@ A primary-source desk cross-check was completed for the four published stream ta
 
 ### Review boundary
 EXP-14 is a single-reviewer source-document cross-check, not an independent second-person audit. No raw source spreadsheet, original HINT project file or raw timestamped historian was obtained. PR #3 remains Draft and unmerged. The remaining technical review item is a second-person transcription/equation review; the Shiraz exchanger-side residual and Zawiya 2022 cold-duty conflict remain explicitly unresolved.
+
+
+---
+
+## 14. EXP-15 — independent algorithmic cross-implementation verification — 18 December 2026
+
+- Recomputed the three canonical refinery PTA cases and all five Zawia reformer ΔTmin sensitivity runs using a separate interval-overlap integration formulation. The independent calculation did not import or call `pta.py` or its test helpers.
+- Reproduced all seven runs at displayed precision: Shiraz QHmin/QCmin/recovery = 0.000/0.273/25,812.816 kW; Zawia reformer ΔTmin=25°C = 4,450.035/3,932.777/4,177.467 kW; Zawiya CDU = 23,457.156/10,882.814/47,800.391 kW.
+- Independent energy-identity residuals remained at approximately 10⁻¹² kW. The reformer sensitivity grid also reproduced all five targets and interval counts.
+- Reviewed stream-direction validation, temperature shifting, interval construction, interval heat, cascade, QHmin, QCmin, pinch reporting, recovery identities and energy-balance residual. No numerical or equation discrepancy was identified within the declared constant-CP PTA scope.
+- This is a separate calculation path, not a second-person review. Both implementations use the same transcribed source tables and assumptions. It is not raw-Historian validation or independent industrial validation.
+- No code, input CSV, source value or existing result artifact was changed; therefore no new code CI run is claimed. Full report: `research-management/EXP-15-INDEPENDENT-PTA-CROSS-IMPLEMENTATION-VERIFICATION-2026-12-18.md`.
+- PR #3 remains open, Draft and unmerged. A qualified second-person review, final journal figures and novelty assessment remain open.
