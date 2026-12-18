@@ -1603,3 +1603,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - نخستین اجرای hosted روی EXP-21B، پس از موفقیت compile، unit tests، EXP-19، EXP-20A، EXP-21 و خود مدل EXP-21B، در مرحله مقایسه deterministic متوقف شد.
 - علت مشخص‌شده صرفاً نبود newline انتهایی در چهار فایل خروجی CSV/JSON ثبت‌شده بود؛ اسکریپت خروجی را با newline تولید می‌کند. هر چهار فایل با newline نهایی اصلاح و commit شدند.
 - اجرای مجدد Push/PR برای commitهای اصلاحی در صف/حال اجراست؛ تا پایان موفق مقایسه deterministic و سایر مراحل، CI را PASS تلقی نکنید.
+
+
+## EXP-21B CI نهایی — 2026-12-18
+
+- اجرای PR workflow شماره 50281700183 روی HEAD شاخه `7aea642c3cca076cdaee0ef663234bc1e6e4387d` با موفقیت کامل شد.
+- هر ۳۵ تست، compileall، بازتولید PTA، EXP-19، EXP-20A، EXP-21، اجرای EXP-21B، کنترل deterministic هر دو EXP-21 و EXP-21B، آزمایش‌های EXP-12/13، اعتبارسنجی JSON Schema و بارگذاری artifact موفق شدند.
+- کنترل deterministic EXP-21B پس از افزودن newline نهایی به هر چهار فایل خروجی موفق شد؛ اختلاف serialization رفع شده است.
+- Artifact ID: `17220516749`؛ SHA-256: `8c145b6ae37d08f8a9902817a3280b709c280f86bb7ad0cbbe7b86555b2ce623`.
+- CI این revision را تأیید می‌کند؛ نتیجه علمی CDU همچنان فقط infeasible در superstructure سه‌مرحله‌ای بدون split است. PR #3 همچنان Draft و unmerged باقی می‌ماند.
