@@ -4,6 +4,10 @@ on:
   push:
     paths:
       - 'pta.py'
+      - 'tests/test_exp21j_cdu_above_pinch_branch_cover_cuts.py'
+      - 'scripts/run_exp21j_cdu_above_pinch_branch_cover_cuts.py'
+      - 'research-management/EXP-21J-CDU-ABOVE-PINCH-BRANCH-COVER-CUTS-2026-12-18.md'
+      - 'results/hen-screening/EXP-21J-*.json'
       - 'requirements-dev.txt'
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
@@ -203,6 +207,13 @@ jobs:
         run: |
           python scripts/run_exp21i_cdu_milp_formulation_audit.py
           git diff --exit-code -- results/hen-screening/EXP-21I-CDU-ABOVE-PINCH-MILP-FORMULATION-AUDIT-2026-12-18.json
+      - name: Run EXP-21J CDU above-pinch branch-cover cut relaxation
+        run: python scripts/run_exp21j_cdu_above_pinch_branch_cover_cuts.py
+      - name: Verify deterministic EXP-21J output
+        run: |
+          sha256sum results/hen-screening/EXP-21J-CDU-ABOVE-PINCH-BRANCH-COVER-CUTS-2026-12-18.json > /tmp/exp21j-output.sha256
+          python scripts/run_exp21j_cdu_above_pinch_branch_cover_cuts.py
+          sha256sum --check /tmp/exp21j-output.sha256
       - name: Run EXP-21E independent CDU pinch-zone subproblems
         run: python scripts/run_exp21e_cdu_pinch_zone.py
       - name: Verify deterministic EXP-21E outputs
@@ -266,4 +277,5 @@ jobs:
             results/hen-screening/EXP-21G-*.json
             results/hen-screening/EXP-21H-*.json
             results/hen-screening/EXP-21I-*.json
+            results/hen-screening/EXP-21J-*.json
           if-no-files-found: warn
