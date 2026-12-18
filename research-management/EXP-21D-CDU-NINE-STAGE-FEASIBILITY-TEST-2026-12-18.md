@@ -1,7 +1,7 @@
 # EXP-21D — CDU Nine-Stage Exploratory Test and Mandatory-Pass Diagnostic
 
 **Date:** 2026-12-18  
-**Status:** Implemented; hosted solver result pending.  
+**Status:** Solver executed; nine-stage CDU case returned NOT_SOLVED after the 120-second time limit. Outputs are archived; tracked-output deterministic rerun pending.  
 **Case:** Zawiya CDU 2026, ΔTmin = 20 °C.  
 **Superstructure:** Three fixed equal-CP branches per pinch-zone segment; nine serial exchanger stages.
 
@@ -46,7 +46,17 @@ The model tests the same three-branch architecture at nine serial stages as an e
 - Parent balances: `results/hen-screening/EXP-21D-CDU-STAGE-DEPTH-PARENT-BALANCES-2026-12-18.csv`
 - JSON: `results/hen-screening/EXP-21D-CDU-STAGE-DEPTH-2026-12-18.json`
 
-A solver timeout or other non-optimal termination is recorded as NOT_SOLVED, not mislabeled infeasible. A feasible result would establish feasibility only for this exact three-branch/nine-stage superstructure.
+## Numerical outcome
+
+The nine-stage CDU MILP was executed with 180 candidate branch edges and a 120-second HiGHS time limit. The solver returned:
+
+**NOT_SOLVED** — time limit reached; HiGHS reported no primal solution. This is neither FEASIBLE nor INFEASIBLE. No exchanger schedule, process heat recovery, or utility result is claimed.
+
+The corrected necessary pass-count diagnostic gives 24 required passes across 15 mandatory above-pinch hot branches. Six above-pinch cold branches (three C-1 and three C-2) provide 30 branch-stage slots at five stages and 54 at nine stages. The aggregate count therefore does not explain the EXP-21C five-stage infeasibility and does not guarantee a nine-stage solution.
+
+The PR workflow 50290557951 passed all 42 repository tests, compilation, the EXP-21D solver execution and the other experiment rebuilds. Artifact ID 17223753309; SHA-256 b1d8ef67548336557446135abf9b3ffc8a73219960410ea56844adcd1dcd94bd. The six EXP-21D output files are now committed as tracked files. A follow-up CI run is required to verify byte-for-byte regeneration against those tracked outputs.
+
+A feasible result, if obtained in a future run with a stronger formulation or longer solve budget, would establish feasibility only for this exact three-branch/nine-stage superstructure.
 
 ## Scope limits
 
