@@ -1733,3 +1733,17 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Artifact ID 17229281140; archive SHA-256 46fc33abcc9f85f0da855a3e08acd385708710c1545d42bd2e98c2df6299a477.
 - اختلاف deterministic EXP-21E فقط در JSON اصلی و CSV summary بود؛ فایل‌های tracked با خروجی generator همسان‌سازی شده‌اند. تأیید نهایی نیازمند اجرای مجدد CI است.
 - گام بعدی: EXP-21G به‌عنوان آزمون جداگانه با objective کمینه‌سازی تعداد matchهای فعال، در کنار baseline صفر، برای بررسی رفتار solver. این تغییر نباید به‌عنوان symmetry reduction یا تغییر بی‌اثر مدل معرفی شود؛ هم‌ارزی مجموعه شدنی باید با مقایسه قیود/تست‌ها مستند شود.
+
+
+## EXP-21G — نتیجه CI و حل‌گر (18 دسامبر 2026)
+
+- Run [50313160437](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50313160437) با موفقیت کامل شد؛ تست‌ها و اجرای EXP-21E/21F/21G موفق بودند و کنترل‌های deterministic آزمایش‌های قبلی نیز پاس شدند.
+- EXP-21G برای مدل بالای pinch CDU با ۷ parent segment، ۲۱ branch segment، ۹۰ یال کاندید، ۳ شاخه مساوی و ۹ مرحله، پس از ۳۰۰ ثانیه به NOT_SOLVED رسید. HiGHS هیچ primal solution نداشت.
+- objective کمینه‌سازی تعداد matchهای فعال در این زمان جواب اولیه ایجاد نکرد؛ بنابراین objective value، match schedule، heat recovery، utility و residual برای این آزمایش قابل گزارش نیست.
+- خروجی JSON در `results/hen-screening/EXP-21G-CDU-ABOVE-PINCH-MIN-MATCHES-2026-12-18.json` ثبت شد. Artifact ID: 17236905258.
+- کنترل deterministic اختصاصی EXP-21G در commit بعدی به workflow افزوده شده است؛ تا اجرای مجدد آن، بازتولید byte-for-byte این فایل را تأییدشده اعلام نمی‌کنیم.
+- نتیجه NOT_SOLVED است، نه INFEASIBLE. تغییر objective در این superstructure محدودشده مشکل پیدا کردن primal solution را در ۳۰۰ ثانیه حل نکرد.
+
+## وضعیت بعدی
+
+گام بعدی باید تحلیل ساختار MILP باشد: بررسی ضرایب Big-M، قیود stage ordering، کران‌های متغیرها، mandatory endpoints و relaxationهای LP؛ سپس طراحی کاهش ابعاد/تقویت formulation با اثبات حفظ مجموعه شدنی و تست مستقل. زمان حل بیشتر یا تغییر objective بدون تشخیص ساختاری، فعلاً توجیه ندارد.
