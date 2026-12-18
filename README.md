@@ -51,6 +51,15 @@ These counts describe rows and benchmark instances, not independent refineries. 
 - `datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx`: original EU28 multi-sector workbook recovered (83,341 bytes; SHA-256 verified); its refinery entries are distillation reboiler/condenser heat aggregates. `datasets/IndustryHeat-EU-2026/`: pinned v1.2.0 archive extracted and validated, 56 CSVs, 28 geographic regions and 313 process mappings; macro context only, not HEN stream data.
 - `datasets/Oilfield-treatment-stabilization-2026/`: published Table 1 six-stream transcription and Tables 2–4 exchanger/energy transcriptions, with independent CP/duty and exchanger-area QA; oil-field OPSU, not refinery or raw historian.
 
+## Central reference library
+
+- `references/README.md`: mandatory citation and verification workflow.
+- `references/references.bib`: central BibTeX bibliography.
+- `references/references.csv`: structured bibliographic and evidence-status register.
+- `references/SCREENING-LOG-2026-12-18.md`: dated novelty-screening record and claim boundaries.
+
+All new manuscript citations must use stable keys from `references/references.bib`; verify metadata and inspect status in `references/references.csv` before citing.
+
 ## Research folders
 | Path | Contents |
 |---|---|
