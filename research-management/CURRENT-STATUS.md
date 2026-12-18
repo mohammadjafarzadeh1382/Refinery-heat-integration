@@ -1586,3 +1586,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - First hosted run produced a feasible restricted-superstructure allocation for Zawia Reformer (4 active matches; 4,177.4669 kW process recovery; QH=4,450.035 kW; QC=3,932.7767 kW; max parent energy residual 4.55e-13 kW) and an infeasibility result for Zawiya CDU with local full-span sink-capacity deficits on H-1/H-2/H-4. This is not a claim that no CDU HEN exists.
 - The first CI model/test run passed, but automated output commit conflicted with concurrent generated-file updates. Workflow was changed to deterministic diff verification and artifact upload without concurrent pushes. Follow-up CI run `50276006300` passed: all 31 tests, EXP-19/20A/21 rebuilds, EXP-12/13, PTA schema validation, deterministic EXP-21 output diff and artifact upload succeeded.
 - Scope excludes discrete topology selection, series exchanger trains, area/UA, pressure drop, hydraulics, fouling, economics and plant validation.
+
+
+## EXP-21B — ساختار ترتیبی چندمرحله‌ای بدون تقسیم جریان (2026-12-18)
+
+- مدل MILP با SciPy milp / HiGHS برای سه مرحله ساخته شد؛ هر segment در هر مرحله حداکثر در یک مبدل شرکت می‌کند، اما می‌تواند در مراحل متوالی مبدل‌های متفاوتی داشته باشد.
+- تقسیم جریان، bypass، اختلاط میانی و recombination در این مدل وجود ندارد؛ CP هر segment ثابت است. محدودیت‌های دو سر counter-current در مختصات shifted اعمال شده و dutyهای اجباری pinch در انتهای مرحله سوم کنترل می‌شوند.
+- خروجی‌ها و کد در شاخه feature/pta-engine-v0.1 ثبت شدند: اسکریپت solve_staged_heat_duty_allocation.py، چهار آزمون و چهار فایل خروجی CSV/JSON؛ گزارش کامل در EXP-21B-SERIAL-STAGED-EXCHANGER-SUPERSTRUCTURE-2026-12-18.md.
+- نتیجه: Zawia Reformer با ۱۰ یال کاندید و ۴ تخصیص مرحله‌ای feasible است؛ بازیافت فرایندی 4,177.4669 kW و بیشینه نقض terminal gap و باقیمانده duty اجباری هر دو صفر است. این اعداد با EXP-21 سازگارند و اعتبارسنجی مستقل نیستند.
+- Zawiya CDU با ۲۰ یال کاندید در ساختار سه‌مرحله‌ای بدون split همچنان infeasible است. این نتیجه فقط به همین ساختار محدود است و اثبات ناممکن‌بودن HEN واقعی نیست.
+- اجرای محلی: ۴ تست EXP-21B و compileall موفق؛ CI میزبانی‌شده هنوز اجرا/تأیید نشده است. گام بعدی پس از CI، طراحی superstructure محدود split-and-stage با خطی‌سازی MILP اثبات‌شده یا مدل‌سازی غیرخطی صریح است؛ حاصل‌ضرب duty و split fraction نباید به‌اشتباه خطی فرض شود.
