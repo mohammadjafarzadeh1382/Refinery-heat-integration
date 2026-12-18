@@ -1,0 +1,148 @@
+{
+  "experiment_id": "EXP-21J",
+  "case_id": "ZAWIYA_CDU_2026",
+  "zone": "above",
+  "branches_per_parent_segment": 3,
+  "stages": 9,
+  "cut_type": "mandatory-branch active-assignment cover cuts",
+  "validity": "Each mandatory branch must transfer its full required duty; each active assignment carries at most the largest incident edge qmax. Therefore the integer assignment count is at least ceil(required_duty/max_incident_qmax).",
+  "mandatory_branches": 15,
+  "cover_cut_count": 15,
+  "sum_of_individual_integer_lower_bounds": 24,
+  "branch_cover_bounds": [
+    {
+      "branch_id": "H-1:above#B1",
+      "required_duty_kW": 4420.407666666667,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 4191.371,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-1:above#B2",
+      "required_duty_kW": 4420.407666666667,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 4191.371,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-1:above#B3",
+      "required_duty_kW": 4420.407666666667,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 4191.371,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-2:above#B1",
+      "required_duty_kW": 1567.8946666666668,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 1476.738,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-2:above#B2",
+      "required_duty_kW": 1567.8946666666668,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 1476.738,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-2:above#B3",
+      "required_duty_kW": 1567.8946666666668,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 1476.738,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-3:above#B1",
+      "required_duty_kW": 2187.99,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 2187.99,
+      "minimum_active_assignments": 1
+    },
+    {
+      "branch_id": "H-3:above#B2",
+      "required_duty_kW": 2187.99,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 2187.99,
+      "minimum_active_assignments": 1
+    },
+    {
+      "branch_id": "H-3:above#B3",
+      "required_duty_kW": 2187.99,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 2187.99,
+      "minimum_active_assignments": 1
+    },
+    {
+      "branch_id": "H-4:above#B1",
+      "required_duty_kW": 1204.735,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 1089.9983333333332,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-4:above#B2",
+      "required_duty_kW": 1204.735,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 1089.9983333333332,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-4:above#B3",
+      "required_duty_kW": 1204.735,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 1089.9983333333332,
+      "minimum_active_assignments": 2
+    },
+    {
+      "branch_id": "H-5:above#B1",
+      "required_duty_kW": 646.8766666666667,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 646.8766666666667,
+      "minimum_active_assignments": 1
+    },
+    {
+      "branch_id": "H-5:above#B2",
+      "required_duty_kW": 646.8766666666667,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 646.8766666666667,
+      "minimum_active_assignments": 1
+    },
+    {
+      "branch_id": "H-5:above#B3",
+      "required_duty_kW": 646.8766666666667,
+      "eligible_incident_edges": 6,
+      "no_eligible_edge": false,
+      "max_incident_edge_qmax_kW": 646.8766666666667,
+      "minimum_active_assignments": 1
+    }
+  ],
+  "baseline_EXP_21I_root_LP_objective": 15.664909085098904,
+  "strengthened_root_LP": {
+    "status": "OPTIMAL",
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective_lower_bound": 24.000000000000018,
+    "improvement_over_EXP_21I": 8.335090914901114
+  },
+  "model_dimensions": {
+    "variables": 1830,
+    "binary_variables": 810,
+    "constraint_rows_including_cover_cuts": 2873,
+    "matrix_nonzeros_including_cover_cuts": 12942
+  },
+  "interpretation": "This is a root-LP strengthening diagnostic. It does not solve the integer MILP, establish a feasible HEN, or prove infeasibility."
+}
