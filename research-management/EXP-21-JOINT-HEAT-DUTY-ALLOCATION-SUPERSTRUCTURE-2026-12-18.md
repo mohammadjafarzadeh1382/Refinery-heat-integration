@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-18  
 **Branch:** `feature/pta-engine-v0.1`  
-**Status:** IMPLEMENTED; hosted CI and case results pending.  
+**Status:** COMPLETED; hosted CI run `50276006300` passed, including 31 tests, case execution, deterministic EXP-21 output comparison and artifact upload.  
 **Input:** `results/hen-screening/EXP-18-PINCH-SEGMENTATION-2026-12-18.csv`  
 **Code:** `scripts/solve_joint_heat_duty_allocation.py`
 
