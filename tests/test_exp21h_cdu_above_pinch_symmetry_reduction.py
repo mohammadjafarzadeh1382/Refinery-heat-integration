@@ -1,10 +1,13 @@
 from pathlib import Path
 import importlib.util
+import sys
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "run_exp21h_cdu_above_pinch_symmetry_reduction.py"
 SPEC = importlib.util.spec_from_file_location("exp21h", SCRIPT)
 model = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(model)
+sys.path.insert(0, str(SCRIPT.parents[1] / "scripts"))
+from solve_fixed_split_staged_heat_duty_allocation import solve_case
 
 def seg(stream, role, zone, cp, low, high):
     return {"case_id": model.CASE_ID, "stream_id": stream,
@@ -19,7 +22,15 @@ def test_symmetry_breaking_preserves_toy_feasibility_and_objective():
         seg("CB", "cold", "below", 1, 0, 100),
     ]
     r = model.run(rows, branches=2, stages=2, time_limit=10)
+    baseline = solve_case(
+        rows, model.CASE_ID, model.DTMIN_C, branches=2, stages=2,
+        time_limit=10, objective_mode="minimize_active_matches",
+        accept_time_limit_incumbent=True, symmetry_breaking=False,
+    )
     assert r["status"] == "FEASIBLE"
+    assert baseline["status"] == "FEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE"
+    assert r["objective_value"] == baseline["objective_value"]
+    assert r["active_match_count"] == len(baseline["active_matches"])
     assert r["symmetry_breaking"] == "non-increasing total active-stage count across exchangeable branches of each parent segment"
     assert r["symmetry_breaking_constraints"] == 2
     assert r["primal_solution_available"] is True
