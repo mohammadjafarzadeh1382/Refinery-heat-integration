@@ -19,7 +19,9 @@
 | EXP-21D | COMPLETED AS TEST / NOT_SOLVED | حل ۹ مرحله‌ای CDU به محدودیت ۱۲۰ ثانیه رسید و primal solution نداد؛ نه feasible و نه infeasible. |
 | EXP-21E | NUMERICAL RESULT VERIFIED; DETERMINISM FIXED, RECHECK PENDING | پایین pinch feasible؛ بالای pinch پس از ۱۲۰ ثانیه NOT_SOLVED؛ فایل‌های JSON/CSV با generator همسان‌سازی شده‌اند و CI تازه لازم است. |
 | EXP-21F | EXECUTED / NOT_SOLVED | حل بالای pinch با همان فرمول‌بندی و ۳۰۰ ثانیه نیز بدون primal solution timeout شد؛ این infeasible نیست. |
-| EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |\n| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
+| EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |
+| EXP-21G | IMPLEMENTED; CI RUNNING | objective کمینه‌سازی تعداد matchهای فعال برای زیرمسئله بالای pinch؛ مجموعه قیود ثابت است؛ نتیجه فقط پس از CI و بررسی incumbent ثبت می‌شود. |
+| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
 | مدل Fouling | CONDITIONAL / NOT_STARTED | تا وقتی داده/ورودی‌های کافی و قابل‌ردیابی وجود نداشته باشد، مدل زمانی/ML ادعا نمی‌شود. |
 | Data reconciliation و uncertainty جامع | DESIGN / PARTIAL | آزمایش‌های precision محدودند؛ uncertainty تجربی جامع هنوز اجرا نشده است. |
 | اعتبارسنجی مستقل صنعتی | NOT_DONE | raw historian مستقل، tag crosswalk و maintenance-event log در اختیار پروژه نیست. |
