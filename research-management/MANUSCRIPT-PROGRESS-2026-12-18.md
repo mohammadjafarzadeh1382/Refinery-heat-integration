@@ -370,3 +370,14 @@ EXP-14 is a single-reviewer source-document cross-check, not an independent seco
 - Shiraz was not forced into a pinch alignment: it has no internal pinch, and its upper-terminal cascade zero is not an internal pinch anchor. It remains a separate boundary case.
 - EXP-17 is a computational reconstruction from published stream tables, not independent source validation, second-person review, HEN design or plant validation. Constant-CP assumptions remain.
 - PR #3 remains Draft and unmerged.
+
+
+## 9. EXP-18 — pinch-based HEN feasibility screen — 2026-12-18
+
+- Split all seven Zawia reformer streams at shifted pinch 212.5°C (ΔTmin 25°C) and all nine Zawiya CDU streams at shifted pinch 116°C (ΔTmin 20°C).
+- Reconstructed above-pinch utility balances: 4,450.035 kW (reformer) and 23,457.156 kW (CDU), matching QHmin.
+- Reconstructed below-pinch utility balances: 3,932.7767 kW (reformer) and 10,882.814 kW (CDU), matching QCmin.
+- Aggregate CP screens pass: above pinch cold CP exceeds hot CP by 21.2944 kW/K (reformer) and 172.790 kW/K (CDU); below pinch hot CP exceeds cold CP by 9.1488 and 178.141 kW/K, respectively.
+- Added stream segmentation and summary CSVs plus EXP-18 report. This is only a preliminary necessary-condition screen; aggregate CP inequalities do not prove individual match feasibility or define a network.
+- Detailed HEN synthesis remains gated on interval-by-interval match allocation, stream splitting, exchanger duty/terminal-temperature closure and no-cross-pinch verification. Area/economics require additional properties, U-values, fouling, pressure and utility-cost inputs.
+- No raw Historian or plant validation claim. PR #3 remains Draft and unmerged.
