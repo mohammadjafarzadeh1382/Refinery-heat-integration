@@ -1,0 +1,1 @@
+stage,zone,hot_stream_id,hot_segment_id,hot_branch,cold_stream_id,cold_segment_id,cold_branch,duty_kW,hot_in_shifted_C,hot_out_shifted_C,cold_in_shifted_C,cold_out_shifted_C,hot_in_cold_out_shifted_gap_C,hot_out_cold_in_shifted_gap_C
