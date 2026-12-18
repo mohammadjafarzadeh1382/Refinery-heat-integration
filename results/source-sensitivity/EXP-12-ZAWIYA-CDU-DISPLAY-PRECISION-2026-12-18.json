@@ -1,7 +1,7 @@
 {
   "experiment_id": "EXP-12",
   "run_id": "EXP-12-ZAWIYA-CDU-2026-12-18",
-  "delta_T_min_C": 20,
+  "delta_T_min_C": 20.0,
   "sample_count": 10000,
   "random_seed": 20261218,
   "canonical_input": "datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv",
@@ -15,7 +15,7 @@
       "QHmin_kW": 23457.156000000003,
       "QCmin_kW": 10882.813999999998,
       "heat_recovery_kW": 47800.391,
-      "energy_identity_residual_kW": 0,
+      "energy_identity_residual_kW": 0.0,
       "input_sha256": "b3fcc9b9f5703dfad2ec57fe20bc45a71d695007d335e167fbab51c66043aa64",
       "note": "2022 CP/T-only reconstruction is not reproduction of the 2022 reported PTA target."
     },
@@ -24,7 +24,7 @@
       "QHmin_kW": 23457.156000000003,
       "QCmin_kW": 10882.813999999998,
       "heat_recovery_kW": 47800.391,
-      "energy_identity_residual_kW": 0,
+      "energy_identity_residual_kW": 0.0,
       "input_sha256": "18b20104863cbec94cbbaf3e7cf94c5e009d9762fb49d500b4a885ce04660337",
       "note": "Canonical 2026 PTA reproduction."
     }
