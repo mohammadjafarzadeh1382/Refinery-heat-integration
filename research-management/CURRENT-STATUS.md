@@ -17,8 +17,8 @@
 | EXP-21 | COMPLETED / CI-VERIFIED | LP موازی؛ Zawia feasible در ساختار محدود، CDU infeasible در همان ساختار محدود. |
 | EXP-21B/21C | COMPLETED / CI-VERIFIED | ساختارهای سری/تقسیم ثابت؛ نتایج فقط به سوپرساختارهای اعلام‌شده محدودند. |
 | EXP-21D | COMPLETED AS TEST / NOT_SOLVED | حل ۹ مرحله‌ای CDU به محدودیت ۱۲۰ ثانیه رسید و primal solution نداد؛ نه feasible و نه infeasible. |
-| EXP-21E | IMPLEMENTED; CI PENDING | دو MILP مستقل بالا/پایین pinch برای CDU؛ نتیجه فقط پس از بررسی CI و artifact ثبت می‌شود. |
-| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
+| EXP-21E | NUMERICAL RESULT VERIFIED; DETERMINISM FIXED, RECHECK PENDING | پایین pinch feasible؛ بالای pinch پس از ۱۲۰ ثانیه NOT_SOLVED؛ فایل‌های JSON/CSV با generator همسان‌سازی شده‌اند و CI تازه لازم است. |
+| EXP-21F | EXECUTED / NOT_SOLVED | حل بالای pinch با همان فرمول‌بندی و ۳۰۰ ثانیه نیز بدون primal solution timeout شد؛ این infeasible نیست. |\n| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
 | مدل Fouling | CONDITIONAL / NOT_STARTED | تا وقتی داده/ورودی‌های کافی و قابل‌ردیابی وجود نداشته باشد، مدل زمانی/ML ادعا نمی‌شود. |
 | Data reconciliation و uncertainty جامع | DESIGN / PARTIAL | آزمایش‌های precision محدودند؛ uncertainty تجربی جامع هنوز اجرا نشده است. |
 | اعتبارسنجی مستقل صنعتی | NOT_DONE | raw historian مستقل، tag crosswalk و maintenance-event log در اختیار پروژه نیست. |
@@ -1720,3 +1720,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - lower bound اصلاح‌شده: ۲۴ عبور اجباری برای ۱۵ شاخه hot؛ شش شاخه cold بالای pinch (C-1 و C-2) وجود دارد. ظرفیت slot در پنج مرحله ۳۰ و در نه مرحله ۵۴ است؛ این شمارش علت infeasibility پنج‌مرحله‌ای را توضیح نمی‌دهد.
 - CI PR شماره 50290557951 موفق شد؛ ۴۲ تست، compileall، اجرای EXP-21D و سایر بازتولیدها موفق بودند. Artifact ID 17223753309؛ SHA-256 b1d8ef67548336557446135abf9b3ffc8a73219960410ea56844adcd1dcd94bd.
 - شش خروجی CSV/JSON EXP-21D اکنون tracked هستند؛ کنترل deterministic نهایی در اجرای بعدی باید آن‌ها را با خروجی بازتولیدشده مقایسه کند.
+
+
+## EXP-21F — نتیجه حل extended-time و اصلاح deterministic (18 دسامبر 2026)
+
+- Run [50299319580](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50299319580): اجرای EXP-21F و کنترل deterministic اختصاصی آن هر دو موفق شدند؛ اما کل workflow در مرحله جداگانه deterministic EXP-21E شکست خورد.
+- حل بالای pinch با ۳ شاخه مساوی، ۹ مرحله، ۹۰ یال و محدودیت ۳۰۰ ثانیه، دو بار NOT_SOLVED شد؛ HiGHS به time limit رسید و primal solution نداشت. افزایش زمان از ۱۲۰ به ۳۰۰ ثانیه کافی نبود.
+- هیچ schedule، بازیافت حرارت یا residual برای ناحیه بالا گزارش نمی‌شود. نتیجه نه infeasible است و نه feasible.
+- Artifact ID 17229281140; archive SHA-256 46fc33abcc9f85f0da855a3e08acd385708710c1545d42bd2e98c2df6299a477.
+- اختلاف deterministic EXP-21E فقط در JSON اصلی و CSV summary بود؛ فایل‌های tracked با خروجی generator همسان‌سازی شده‌اند. تأیید نهایی نیازمند اجرای مجدد CI است.
+- گام بعدی: EXP-21G به‌عنوان آزمون جداگانه با objective کمینه‌سازی تعداد matchهای فعال، در کنار baseline صفر، برای بررسی رفتار solver. این تغییر نباید به‌عنوان symmetry reduction یا تغییر بی‌اثر مدل معرفی شود؛ هم‌ارزی مجموعه شدنی باید با مقایسه قیود/تست‌ها مستند شود.
