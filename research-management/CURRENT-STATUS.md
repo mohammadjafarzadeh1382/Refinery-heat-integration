@@ -40,6 +40,14 @@
 4. هر نتیجه منفی، timeout و مورد نامشخص باید ثبت شود؛ timeout هرگز infeasible نام‌گذاری نشود.
 5. هیچ‌یک از PTA/HEN computational checks به‌تنهایی independent industrial validation نیست.
 
+
+### نتیجه به‌روزشده EXP-21E (CI run 50296802908)
+- CI کامل موفق؛ همه مراحل شامل Unit Tests، EXP-21E، deterministic regeneration و JSON schema validation موفق.
+- CDU پایین pinch: FEASIBLE، 10 stage assignments، بازیافت فرایندی زیرمسئله 17,716.679 kW؛ terminal violation صفر؛ حداکثر residual موازنه شاخه 9.095e-13 kW و موازنه والد 1.819e-12 kW.
+- CDU بالای pinch: NOT_SOLVED؛ 120 s timeout و بدون primal solution. این نتیجه نه infeasible است و نه مجوز ادعای بازیافت/utility برای ناحیه بالا.
+- فایل‌های نتایج EXP-21E و artifact run 50296802908 در مخزن آرشیو شده‌اند.
+- EXP-21F: تکرار زیرمسئله بالای pinch با همان فرمول‌بندی و محدودیت 300 s؛ CI pending.
+
 ## گام‌های بعدی به ترتیب
 
 1. دریافت و بررسی CI برای EXP-21E؛ بازبینی تست‌ها، log، خروجی‌های CSV/JSON و artifact.
