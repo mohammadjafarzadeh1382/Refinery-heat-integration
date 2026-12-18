@@ -36,3 +36,12 @@ The experiment uses the production solver function and accepts a finite time-lim
 - Runner: `scripts/run_exp21k_cdu_above_pinch_cover_cut_milp.py`
 - Tests: `tests/test_exp21k_cdu_above_pinch_cover_cut_milp.py`
 - Output: `results/hen-screening/EXP-21K-CDU-ABOVE-PINCH-COVER-CUT-MILP-2026-12-18.json`
+
+
+## Hosted numerical result and reproducibility verification (18 December 2026)
+
+- Hosted PR run [50362946351](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50362946351) completed successfully; all 33 workflow steps passed, including full tests, EXP-21K execution, result classification, deterministic experiment regeneration, JSON Schema validation and artifact upload. The parallel push run [50362937898](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50362937898) also completed successfully.
+- Verified EXP-21K configuration: 5 mandatory above-pinch parent segments, 15 mandatory branches, 15 cover cuts, 7 parent segments / 21 branch segments, 90 candidate branch edges and 14 symmetry-breaking constraints.
+- HiGHS reached the 300 s time limit (Status 13; `primal_status=None`). No primal solution, active schedule, objective value, process heat recovery, utility result or residuals are available. Classification: **NOT_SOLVED**, not INFEASIBLE.
+- Combined cover cuts and symmetry constraints passed the configured CI/test checks but did not yield an integer incumbent within the time limit. No speedup, complete CDU HEN feasibility, infeasibility or global optimality is claimed.
+- Artifact ID `17259437229`, name `pta-and-sensitivity-outputs-50362946351`; archive SHA-256 `ecacef8b2e8bae675905e1a97a8c201c6db5b2f086975ff6a9adc3642066f8f2`.
