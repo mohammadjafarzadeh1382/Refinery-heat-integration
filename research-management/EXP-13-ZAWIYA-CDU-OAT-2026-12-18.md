@@ -1,7 +1,7 @@
 # EXP-13 — Zawiya CDU one-at-a-time printed-resolution sensitivity
 
 **Date:** 2026-12-18  
-**Status:** COMPLETED after hosted execution and artifact verification (2026-12-18).  
+**Status:** COMPLETED after hosted execution and artifact verification (2026-12-18); source-cell precision metadata correction is being re-run through CI.  
 **Case:** Zawiya CDU 2026, nine published streams, six hot and three cold.  
 **Canonical input:** `datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv`.  
 **PTA setting:** constant-CP sensible-heat PTA, `ΔTmin = 20 °C`.
@@ -16,7 +16,7 @@ Which individual stream-level printed CP and endpoint-temperature fields have th
 2. For each of nine streams, vary CP, supply temperature, and target temperature independently.
 3. For each field, run two endpoints: baseline minus and plus half of the last displayed decimal unit. All other fields remain unchanged.
 4. This gives 27 one-factor parameters and 54 perturbed PTA executions, plus one baseline.
-5. Integer-displayed temperatures use ±0.5 °C; CP values displayed to three decimal places use ±0.0005 kW/K.
+5. Integer-displayed temperatures use ±0.5 °C. CP perturbations use half of the last displayed decimal unit separately for each source cell: for example, H-3 CP = 95.13 uses ±0.005 kW/K, whereas H-1 CP = 68.711 uses ±0.0005 kW/K. The detailed CSV records the exact half-unit for every field.
 6. Verify that all perturbed streams retain their original hot/cold temperature direction and positive CP. Any excluded parameter must be reported with a reason.
 7. Record the signed low/high changes and maximum absolute change for each output metric. Rank fields separately for each metric; do not compare rankings across unlike output units or claim normalized importance.
 8. Check the PTA energy-identity residual for every perturbed execution.

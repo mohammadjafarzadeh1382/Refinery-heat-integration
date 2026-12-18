@@ -301,3 +301,7 @@ The central reference library now contains 15 records, including the primary Shi
 
 ### Claim boundary
 The OAT ranges are deterministic printed-resolution perturbations, not empirical measurement uncertainty, confidence intervals, instrument accuracy, process variability, raw-Historian validation or independent plant validation. The baseline remains a published steady-state table analysed under constant-CP PTA assumptions. PR #3 remains Draft and unmerged.
+
+
+### EXP-13 precision-metadata correction — 18 December 2026
+A final source-cell audit confirmed that CP display precision is not uniform across all nine rows: H-3 (95.13) and H-5 (41.29) are printed to two decimal places, while other CP entries are printed to three. The OAT script already calculated each perturbation half-unit from the raw cell string, so all 54 numerical executions and rankings were already using the correct per-cell resolution. The generic JSON metadata/prose was too broad. The script metadata and manuscript/protocol wording have been corrected to make the per-cell rule explicit; the regenerated JSON will include a per-stream CP half-display-unit map. Numerical OAT results are expected to remain unchanged.
