@@ -1559,3 +1559,17 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - مدل بعدی باید برای هر مبدل دو terminal approach، موازنه duty، تقسیم CP، recombination enthalpy، جداسازی pinch-zone و رفتار صریح infeasibility را کنترل کند.
 - گام بعد: انتخاب و آزمون یک superstructure محدود و شفاف؛ سپس پیاده‌سازی، نه افزودن شتاب‌زده LP ساده.
 - CI اصلاح serialization خروجی EXP-19 در run `50272645873` در حال اجراست؛ تا پایان موفق workflow، PASS ثبت نمی‌شود.
+
+
+## به‌روزرسانی EXP-20A — 2026-12-18
+
+- CI اصلاح‌شده EXP-19 در Push run شماره `50272932327` با موفقیت کامل شد؛ تمام ۱۵ تست و بازتولید خروجی‌ها و آزمایش‌ها از جمله CSV EXP-19 موفق بودند.
+- EXP-20A به‌عنوان گام محدود و مستقل پیاده‌سازی شد: محاسبه کران بالای duty برای یک مبدل counter-current منفرد بین هر جفت segment گرم/سرد در یک ناحیه pinch.
+- رابطه محاسبه، چهار محدودیت duty (دو محدودیت موجودی انرژی segment و دو محدودیت terminal approach در مختصات shifted)، فرضیات و مرز ادعا در سند EXP-20A ثبت شد.
+- برخلاف EXP-19، در EXP-20A هم‌پوشانی بازه‌های shifted شرط اجباری نیست؛ زوج‌هایی با overlap صفر نیز بررسی می‌شوند، مشروط بر مثبت بودن headroom ترمینال.
+- اسکریپت: `scripts/evaluate_single_exchanger_bounds.py`
+- آزمون‌ها: `tests/test_single_exchanger_bounds.py`
+- خروجی مورد انتظار: `results/hen-screening/EXP-20A-PAIRWISE-SINGLE-EXCHANGER-BOUNDS-2026-12-18.csv`
+- این مقادیر مستقل و pairwise هستند و به علت استفاده تکراری از یک stream در چند ردیف قابل جمع‌زدن نیستند؛ هنوز stream duty allocation، stream splitting، network topology یا HEN feasibility اثبات نشده است.
+- CI جدید برای EXP-20A در حال اجراست؛ تا بررسی خروجی کامل و تطبیق byte-for-byte، EXP-20A را CI-verified اعلام نمی‌کنیم.
+- گام بعد: بررسی نتایج pairwise پس از CI و طراحی joint stream-duty allocation با موازنه parent stream و بدون دوباره‌شماری duty.
