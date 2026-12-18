@@ -1632,4 +1632,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Zawiya CDU با ۱۸۰ یال کاندید در همین superstructure سه‌شاخه/پنج‌مرحله‌ای infeasible شد؛ این نتیجه اثبات عدم وجود HEN برای CDU نیست.
 - اجرای PR workflow شماره 50288105221 موفق شد؛ ۴۰ تست، compileall، اجرای EXP-19/20A/21/21B/21C، بازتولید EXP-12/13 و schema validation موفق بودند. Artifact ID 17223700239؛ SHA-256 e0665c5900fe850750c025e42b9c6565ec2e9edf8c953db4749bac88454025a6.
 - یک خطای audit در محاسبه branch residual به‌علت تجمیع branchهای هم‌شماره در دو سوی pinch شناسایی و اصلاح شد؛ معیار residual اکنون segment_id و شماره شاخه را با هم تطبیق می‌دهد.
-- چهار خروجی CSV و JSON EXP-21C اکنون به‌صورت tracked files ثبت شده‌اند. اجرای CI نهایی روی HEAD جدید برای کنترل deterministic واقعی در برابر فایل‌های ثبت‌شده همچنان لازم است؛ اجرای موفق قبلی پیش از commit خروجی‌ها بود.
+- چهار خروجی CSV و JSON EXP-21C به‌صورت tracked files ثبت شدند و اجرای PR workflow شماره 50289137429 روی HEAD برابر 10d8a8c0cb0823063e649e4a1b0f16312f075102 موفق شد؛ ۴۰ تست، بازتولید همه آزمایش‌ها، کنترل deterministic فایل‌های EXP-21C و EXP-21 و schema validation موفق بودند. Artifact ID: 17221608853؛ SHA-256: 6ef7d5208357c00a174683b119eebe11941e250b0b6c69363cdabe52d7692cbf.
+
+
+## EXP-21C — بستن کنترل deterministic در CI (2026-12-18)
+
+- PR workflow شماره 50289137429 روی HEAD `10d8a8c0cb0823063e649e4a1b0f16312f075102` با وضعیت success تکمیل شد.
+- ۴۰ تست موفق؛ compileall، بازتولید PTA و EXP-19/20A/21/21B/21C، کنترل byte-for-byte deterministic برای فایل‌های tracked مربوط به EXP-21C و EXP-21، EXP-12/13 و JSON Schema validation موفق شدند.
+- Artifact ID: `17221608853`؛ SHA-256: `6ef7d5208357c00a174683b119eebe11941e250b0b6c69363cdabe52d7692cbf`.
+- EXP-21C از نظر اجرای مدل، آرشیو خروجی‌ها، تست‌ها و CI بسته شد؛ نتیجه CDU فقط برای fixed equal 3-way split / 5-stage superstructure infeasible است.
