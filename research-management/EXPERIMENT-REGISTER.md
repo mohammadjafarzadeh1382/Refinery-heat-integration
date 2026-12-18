@@ -17,7 +17,7 @@ An experiment is not DONE merely because an output file exists. Input, code, set
 | EXP-09 | Ablation study | Assess component contribution | Models M0–M5 | comparative metrics | NOT_STARTED |
 | EXP-10 | External exchanger/site validation | Assess transferability | Independent licensed data | external test metrics | BLOCKED |
 | EXP-11 | Exergy/environmental extension | Supplementary analysis | Valid properties and emission factors | exergy/CO2 analysis | DEFERRED pending core model |
-| EXP-12 | Zawiya source-version and displayed-precision propagation | Separate printed CP/T lineage from conflicting source enthalpy; quantify rounding-only numerical sensitivity | Zawiya CDU 2022 and 2026 published stream tables | source-version PTA comparison, 10,000-run seeded precision propagation, hashes and interpretation limits | IMPLEMENTED; AWAITING HOSTED CI |
+| EXP-12 | Zawiya source-version and displayed-precision propagation | Separate printed CP/T lineage from conflicting source enthalpy; quantify rounding-only numerical sensitivity | Zawiya CDU 2022 and 2026 published stream tables | source-version PTA comparison, 10,000-run seeded precision propagation, hashes and interpretation limits | COMPLETED: 10,000 seeded runs; outputs committed; CI tests/reproduction/experiment/schema validation passed |
 
 ## Experiment execution template
 
