@@ -23,6 +23,12 @@ def cover_lower_bound(required_duty: float, incident_qmax: list[float]) -> int:
         return 1
     return int(np.ceil(required_duty / maximum - 1e-10))
 
+def incident_qmax_for_branch(segment: dict, edge_qmax: list[tuple[dict, dict, float]]) -> list[float]:
+    """Match branch records by stable ID, not Python object identity."""
+    branch_id = segment["branch_id"]
+    return [q for hot, cold, q in edge_qmax
+            if hot["branch_id"] == branch_id or cold["branch_id"] == branch_id]
+
 def run() -> dict:
     segments = model.load_segments(model.DEFAULT_INPUT)
     selected = [s for s in segments if s["case_id"] == CASE_ID and s["zone"] == ZONE]
@@ -63,10 +69,12 @@ def run() -> dict:
     for segment in branch_segments:
         if not (segment["zone"] == "above" and segment["role"] == "hot"):
             continue
-        incident = [q for h,c,q in edge_qmax if h is segment or c is segment]
+        incident = incident_qmax_for_branch(segment, edge_qmax)
         required = segment["cp"] * (segment["high"] - segment["low"])
         cover_rows.append({
             "branch_id": segment["branch_id"], "required_duty_kW": float(required),
+            "eligible_incident_edges": len(incident),
+            "no_eligible_edge": not incident,
             "max_incident_edge_qmax_kW": float(max(incident)) if incident else None,
             "minimum_active_assignments": cover_lower_bound(required, incident),
         })
@@ -99,7 +107,7 @@ def main():
     result=run()
     out=ROOT/"results/hen-screening/EXP-21J-CDU-ABOVE-PINCH-BRANCH-COVER-CUTS-2026-12-18.json"
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False)+"\n",encoding="utf-8")
+    out.write_text(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False)+"\\n",encoding="utf-8")
     print(json.dumps(result,indent=2,ensure_ascii=False))
     return 0
 if __name__=="__main__":
