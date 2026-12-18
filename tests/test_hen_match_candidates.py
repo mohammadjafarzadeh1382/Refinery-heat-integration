@@ -1,0 +1,26 @@
+import importlib.util
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "screen_hen_match_candidates.py"
+SPEC = importlib.util.spec_from_file_location("hen_candidates", SCRIPT)
+module = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(module)
+
+
+def test_candidates_are_same_zone_only_and_require_positive_overlap():
+    rows = [
+        {"case_id": "X", "stream_id": "H1", "role": "hot", "CP_kW_per_K": "2",
+         "shifted_low_C": "0", "shifted_high_C": "100", "pinch_shifted_C": "50"},
+        {"case_id": "X", "stream_id": "C1", "role": "cold", "CP_kW_per_K": "3",
+         "shifted_low_C": "20", "shifted_high_C": "80", "pinch_shifted_C": "50"},
+        {"case_id": "X", "stream_id": "C2", "role": "cold", "CP_kW_per_K": "1",
+         "shifted_low_C": "90", "shifted_high_C": "110", "pinch_shifted_C": "50"},
+    ]
+    result = module.candidates(rows)
+    pairs = {(r["zone"], r["hot_stream_id"], r["cold_stream_id"]) for r in result}
+    assert pairs == {
+        ("above", "H1", "C1"),
+        ("below", "H1", "C1"),
+    }
+    assert all(r["screen_status"] == "CANDIDATE_ONLY_NOT_MATCH_ALLOCATION" for r in result)
+    assert all(r["overlap_width_K"] > 0 for r in result)
