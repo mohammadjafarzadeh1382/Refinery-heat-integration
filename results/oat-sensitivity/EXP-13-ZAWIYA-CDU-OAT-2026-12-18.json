@@ -1,7 +1,7 @@
 {
   "experiment_id": "EXP-13",
   "title": "Zawiya CDU one-at-a-time printed-resolution sensitivity",
-  "generated_utc": "2026-12-18T00:27:45.648286+00:00",
+  "generated_utc": "2026-12-18T00:33:52.795350+00:00",
   "case_id": "ZAWIYA_CDU_2026",
   "delta_T_min_C": 20.0,
   "source": {
@@ -17,7 +17,18 @@
     "runs": 54,
     "parameter_count": 27,
     "temperature_resolution": "integer °C fields: ±0.5 °C",
-    "CP_resolution": "three-decimal CP fields: ±0.0005 kW/K",
+    "CP_resolution": "per-cell half of the last displayed decimal unit; values vary with source formatting",
+    "CP_half_display_unit_by_stream": {
+      "H-1": 0.0005,
+      "H-2": 0.0005,
+      "H-3": 0.005,
+      "H-4": 0.0005,
+      "H-5": 0.005,
+      "H-6": 0.0005,
+      "C-1": 0.0005,
+      "C-2": 0.0005,
+      "C-3": 0.0005
+    },
     "classification": "printed-rounding resolution sensitivity only; not empirical measurement uncertainty"
   },
   "baseline": {
