@@ -18,7 +18,8 @@
 | EXP-21B/21C | COMPLETED / CI-VERIFIED | ساختارهای سری/تقسیم ثابت؛ نتایج فقط به سوپرساختارهای اعلام‌شده محدودند. |
 | EXP-21D | COMPLETED AS TEST / NOT_SOLVED | حل ۹ مرحله‌ای CDU به محدودیت ۱۲۰ ثانیه رسید و primal solution نداد؛ نه feasible و نه infeasible. |
 | EXP-21E | NUMERICAL RESULT VERIFIED; DETERMINISM FIXED, RECHECK PENDING | پایین pinch feasible؛ بالای pinch پس از ۱۲۰ ثانیه NOT_SOLVED؛ فایل‌های JSON/CSV با generator همسان‌سازی شده‌اند و CI تازه لازم است. |
-| EXP-21F | EXECUTED / NOT_SOLVED | حل بالای pinch با همان فرمول‌بندی و ۳۰۰ ثانیه نیز بدون primal solution timeout شد؛ این infeasible نیست. |\n| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
+| EXP-21F | EXECUTED / NOT_SOLVED | حل بالای pinch با همان فرمول‌بندی و ۳۰۰ ثانیه نیز بدون primal solution timeout شد؛ این infeasible نیست. |
+| مرور نظام‌مند و تثبیت نوآوری | IN_PROGRESS | نیازمند جست‌وجوی چندپایگاهی، معیارهای ورود/خروج و مقایسه نزدیک‌ترین کارهای پیشین است. |
 | مدل Fouling | CONDITIONAL / NOT_STARTED | تا وقتی داده/ورودی‌های کافی و قابل‌ردیابی وجود نداشته باشد، مدل زمانی/ML ادعا نمی‌شود. |
 | Data reconciliation و uncertainty جامع | DESIGN / PARTIAL | آزمایش‌های precision محدودند؛ uncertainty تجربی جامع هنوز اجرا نشده است. |
 | اعتبارسنجی مستقل صنعتی | NOT_DONE | raw historian مستقل، tag crosswalk و maintenance-event log در اختیار پروژه نیست. |
@@ -46,11 +47,11 @@
 - CDU پایین pinch: FEASIBLE، 10 stage assignments، بازیافت فرایندی زیرمسئله 17,716.679 kW؛ terminal violation صفر؛ حداکثر residual موازنه شاخه 9.095e-13 kW و موازنه والد 1.819e-12 kW.
 - CDU بالای pinch: NOT_SOLVED؛ 120 s timeout و بدون primal solution. این نتیجه نه infeasible است و نه مجوز ادعای بازیافت/utility برای ناحیه بالا.
 - فایل‌های نتایج EXP-21E و artifact run 50296802908 در مخزن آرشیو شده‌اند.
-- EXP-21F: تکرار زیرمسئله بالای pinch با همان فرمول‌بندی و محدودیت 300 s؛ CI pending.
+- EXP-21F: اجرا و کنترل deterministic اختصاصی موفق؛ حل‌گر در دو اجرای 300 s به NOT_SOLVED رسید. کل workflow run 50299319580 به‌علت اختلاف tracked output آزمایش EXP-21E شکست خورد؛ فایل‌های EXP-21E اصلاح شده و بازاجرای CI لازم است.
 
 ## گام‌های بعدی به ترتیب
 
-1. دریافت و بررسی CI برای EXP-21E؛ بازبینی تست‌ها، log، خروجی‌های CSV/JSON و artifact.
+1. اجرای مجدد CI برای تأیید deterministic output اصلاح‌شده EXP-21E؛ سپس بررسی گزینه‌های بهبود حل بالای pinch.
 2. تحلیل اینکه کدام zone FEASIBLE/INFEASIBLE/NOT_SOLVED شده و آیا residualها قابل‌قبول‌اند.
 3. اگر هر دو zone feasible باشند، ممیزی اتصال/فرض استقلال و سپس بررسی superstructure توسعه‌یافته با inter-stage mixing یا branch reallocation؛ در غیر این صورت علت solver/status را محدود و دقیق ثبت کن.
 4. به‌روزرسانی EXPERIMENT-REGISTER، این داشبورد و PR #3 با نتایج تأییدشده.
