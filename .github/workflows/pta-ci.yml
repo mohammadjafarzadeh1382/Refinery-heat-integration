@@ -5,7 +5,9 @@ on:
     paths:
       - 'pta.py'
       - 'tests/test_pta.py'
+      - 'tests/test_hen_match_candidates.py'
       - 'scripts/run_pta_reference_cases.py'
+      - 'scripts/screen_hen_match_candidates.py'
       - 'scripts/run_source_version_sensitivity.py'
       - 'scripts/run_zawiya_oat_sensitivity.py'
       - 'research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md'
@@ -19,12 +21,16 @@ on:
       - 'results/pta/**'
       - 'results/source-sensitivity/**'
       - 'results/oat-sensitivity/**'
+      - 'results/hen-screening/EXP-18-PINCH-SEGMENTATION-2026-12-18.csv'
+      - 'results/hen-screening/EXP-19-MATCH-COMPATIBILITY-CANDIDATES-2026-12-18.csv'
       - '.github/workflows/pta-ci.yml'
   pull_request:
     paths:
       - 'pta.py'
       - 'tests/test_pta.py'
+      - 'tests/test_hen_match_candidates.py'
       - 'scripts/run_pta_reference_cases.py'
+      - 'scripts/screen_hen_match_candidates.py'
       - 'scripts/run_source_version_sensitivity.py'
       - 'scripts/run_zawiya_oat_sensitivity.py'
       - 'research-management/EXP-12-ZAWIYA-CDU-SOURCE-VERSION-AND-PRECISION-2026-12-18.md'
@@ -38,6 +44,8 @@ on:
       - 'results/pta/**'
       - 'results/source-sensitivity/**'
       - 'results/oat-sensitivity/**'
+      - 'results/hen-screening/EXP-18-PINCH-SEGMENTATION-2026-12-18.csv'
+      - 'results/hen-screening/EXP-19-MATCH-COMPATIBILITY-CANDIDATES-2026-12-18.csv'
       - '.github/workflows/pta-ci.yml'
   workflow_dispatch:
 
