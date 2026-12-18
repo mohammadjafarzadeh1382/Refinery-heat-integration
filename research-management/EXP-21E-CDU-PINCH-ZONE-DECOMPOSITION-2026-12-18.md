@@ -43,6 +43,47 @@ This is not a universal statement that every physical HEN can be decomposed with
 - `results/hen-screening/EXP-21E-CDU-PARENT-BALANCES-2026-12-18.csv`
 - `results/hen-screening/EXP-21E-CDU-PINCH-ZONE-2026-12-18.json`
 
+
+## Hosted CI result and numerical audit (run 50296802908)
+
+**Hosted workflow:** https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50296802908  
+**Conclusion:** success. Compile, full unit-test suite, all earlier experiment runs, EXP-21D, EXP-21E, deterministic regeneration checks, JSON schema validation and artifact upload all passed.  
+**Artifact:** `pta-and-sensitivity-outputs-50296802908`, artifact ID `17226842831`, SHA-256 `8b1f39637a92ddd6cfbc7c63985bc647d20f82270a8c31b6bad0b80372273a3d`.
+
+### Per-zone results
+
+| Metric | Above pinch | Below pinch |
+|---|---:|---:|
+| Parent segments | 7 | 7 |
+| Equal-CP branch segments | 21 | 21 |
+| Candidate branch edges | 90 | 90 |
+| Stages | 9 | 9 |
+| Solver status | NOT_SOLVED | FEASIBLE (HiGHS optimal) |
+| Active exchanger-stage assignments | none returned | 10 |
+| Process heat recovery | not available | 17,716.679 kW |
+| Maximum terminal-gap violation | not available | 0 °C |
+| Maximum branch energy residual | not available | 9.095×10⁻¹³ kW |
+| Maximum parent enthalpy residual | not available | 1.819×10⁻¹² kW |
+| Mandatory-branch residual | not available | 0 kW |
+
+The above-pinch MILP reached its 120 s limit with no primal solution (`HiGHS Status 13; primal_status=None`). It is **NOT_SOLVED**, not infeasible. No match schedule, heat recovery, utility result or residual can be inferred for that zone.
+
+The below-pinch result has ten active exchanger-stage assignments. Its process heat recovery is a local subproblem total only; it must not be added to or interpreted as a complete CDU network recovery while the above-pinch problem remains unresolved.
+
+### Numerical audit of the feasible below-pinch solution
+
+- All ten reported matches are below-pinch and obey the model's two counter-current terminal inequalities; the smallest reported terminal gap is 0 °C in shifted coordinates, equivalent to the imposed actual ΔTmin of 20 °C under EXP-18 shifted-temperature convention.
+- Parent-stream recombination closes to floating-point precision; maximum absolute parent enthalpy residual is 1.819×10⁻¹² kW.
+- Maximum branch duty-balance residual is 9.095×10⁻¹³ kW.
+- Every below-pinch cold branch reaches its required endpoint; maximum mandatory-branch residual is zero.
+- The model uses fixed equal one-third branch fractions. It does not optimize split ratios or allow inter-stage mixing/recombination.
+
+### Interpretation and next diagnostic
+
+The current evidence localizes the computational bottleneck to the **above-pinch MILP** under the same 3-branch/9-stage structure and 120 s limit. It does not identify a thermodynamic infeasibility. The below-pinch model is feasible, but a complete CDU feasibility conclusion is unavailable until the above-pinch subproblem is solved or proved infeasible.
+
+Next experiment EXP-21F should isolate the above-pinch case and investigate solver performance without changing thermodynamic assumptions: first rerun with a longer time limit and capture solver diagnostics; then test a mathematically valid symmetry-reduced formulation for identical equal-CP branches. Any changed formulation must be separately identified and compared against the baseline. Do not silently overwrite EXP-21E.
+
 ## References and reproducibility sources
 
 1. Ali, A. M., Sultan Husayn, R. H., Omar, N. M. A., & Abdullah, A.-B. (2026). Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery: A Comparison of Pinch Analysis and a Simplified Superstructure Approach. *Alqalam Almoner Journal of Humanities and Applied Sciences*, 2(2), 154–177. https://doi.org/10.5281/bjwzfy38. Input source: Table 1, printed pp. 157–158; see `datasets/Zawiya-refinery-CDU-2026/README.md`.
