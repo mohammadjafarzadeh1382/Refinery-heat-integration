@@ -27,3 +27,7 @@ The production MILP builder receives an optional mandatory_branch_cover_cuts fla
 - A stronger root-LP bound is not a feasible integer solution.
 - The cover cuts do not alter the physical data or relax terminal approach constraints.
 - No MIP optimality, HEN topology, plant validation, or fouling prediction is claimed.
+
+## Audit correction before accepting the numerical result
+
+A post-implementation review found that the report-side incident-edge lookup compared Python object identity across two separately expanded branch lists. That could incorrectly report zero incident edges even though the MILP builder had created eligible edges. The diagnostic now joins edge endpoints to report branches by stable `branch_id`, records the number of eligible incident edges and an explicit `no_eligible_edge` flag, and includes regression tests using distinct dictionary objects with the same branch ID. The MILP builder itself uses a single shared branch list when constructing its cuts; its identity-based endpoint lookup is therefore internally consistent. Numerical EXP-21J output is not accepted until the corrected workflow execution and deterministic regeneration pass.
