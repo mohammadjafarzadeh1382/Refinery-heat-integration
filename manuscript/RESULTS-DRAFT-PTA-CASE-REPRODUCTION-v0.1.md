@@ -52,7 +52,7 @@ The verification checkpoint reports 14 passing tests, successful Python compilat
 
 The interval-level batch JSON `results/pta/CASE-RUNS-2026-12-18.json` is present in the current branch. Its SHA-256 and Git blob SHA-1 match the values recorded in the provenance manifest. A fresh download of the latest successful push-run artifact independently reproduced the same JSON SHA-256 and the same summary CSV SHA-256; the ZIP digest also matched the artifact metadata.
 
-GitHub-hosted Actions now pass on the current workflow revision. Push run [50187189655](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187189655) completed all steps, including regeneration, schema validation, the output-commit step and artifact upload. Pull-request run [50187197131](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187197131) independently passed tests, case reproduction and schema validation; its output-commit step was correctly skipped for a pull-request event. The current branch head is `34adf6aaf17aa36a3cc4fb5ed53bb8fb712ddd50`.
+GitHub-hosted Actions now pass on the current workflow revision. Push run [50187189655](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187189655) completed all steps, including regeneration, schema validation, the output-commit step and artifact upload. Pull-request run [50187197131](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187197131) independently passed tests, case reproduction and schema validation; its output-commit step was correctly skipped for a pull-request event. The CI runs above validate the PTA implementation/workflow revision used for those runs. Subsequent commits on the current branch primarily update manuscript text and SVG figures; the workflow path filters do not rerun CI for manuscript-only changes. The branch head at the latest status check is `17e29d5d4b4db05d2dd1d3c26f34f7fd3f08b75c`.
 
 ## 5. Interpretation and limits
 
@@ -62,12 +62,12 @@ The present results do not yet demonstrate that provenance screening changes a f
 
 ## 6. Required analyses before results freeze
 
-1. The full batch JSON and provenance manifest are now committed and hash-verified; retain the clean-checkout CI run as the reproducibility record.
-2. Render publication-quality figures from the verified outputs: (a) QHmin/QCmin versus ΔTmin for Zawia; (b) heat recovery versus ΔTmin; and (c) a source-lineage/evidence-class diagram for the three refinery cases.
-3. Complete the predeclared Zawiya CDU source-conflict comparison using only source-supported values; retain the 2022 version as comparison-only because its cold-stream duties conflict with CP×ΔT.
-4. Complete an independent second-person review of source transcriptions, equations, case boundaries and figure labels.
-5. Resolve or retain explicitly the Shiraz exchanger-side segment residuals; do not force reconciliation from insufficient published information.
-6. Do not freeze or submit the manuscript until figure production, independent review and the remaining source-conflict interpretation are complete.
+1. **Completed:** the seven-run batch JSON, summary CSV, figure-data CSVs and provenance manifest are committed and hash-verified; push and pull-request CI runs passed for the implementation/workflow revision recorded above.
+2. **Completed as draft assets:** five SVG figures have been rendered and committed from the archived result/diagnostic data. Final journal sizing, grayscale and typography checks remain.
+3. **Completed:** the Zawiya CDU source-version comparison is quantified; 2022 remains comparison-only because its published cold-stream duties conflict with its own CP×ΔT basis.
+4. **Open:** obtain an independent second-person review of source transcriptions, equations, case boundaries and figure labels.
+5. **Open but bounded:** retain the Shiraz exchanger-side segment residuals as unresolved unless the source provides flow-split or exchanger-side basis data sufficient to reconcile them.
+6. **Open:** verify complete bibliographic metadata, finish the literature-based novelty assessment, and prepare the final journal-specific figures and manuscript template before any submission.
 
 **Claim boundary:** These are preliminary computational reproductions of published steady-state case tables plus academic numerical regression benchmarks. They are not independent refinery measurements, experimental validation, or temporal fouling-model validation.
 
@@ -80,6 +80,6 @@ Three editable vector figures have been added under `manuscript/figures/` and ar
 - **Figure 2 — Heat recovery:** [`FIGURE-2-ZAWIA-HEAT-RECOVERY.svg`](figures/FIGURE-2-ZAWIA-HEAT-RECOVERY.svg). Maximum process heat recovery is plotted against ΔTmin for the same sensitivity runs.
 - **Figure 3 — Evidence lineage:** [`FIGURE-3-EVIDENCE-LINEAGE.svg`](figures/FIGURE-3-EVIDENCE-LINEAGE.svg). The diagram distinguishes the three published refinery case lineages from the seven computational executions and states the raw-Historian/temporal-validation boundary.
 - **Figure 4 — Shiraz exchanger-side diagnostic:** [`FIGURE-4-SHIRAZ-EXCHANGER-RESIDUALS.svg`](figures/FIGURE-4-SHIRAZ-EXCHANGER-RESIDUALS.svg). Calculated-minus-reported duties for each exchanger side, retaining the large unresolved E103/E104 cold-side residuals.
-- **Figure 5 — Zawiya publication-version targets:** [`FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg`](figures/FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg). Published 2022 versus 2024/2026 targets; the 2022 values are comparison-only and not reconstructed from a self-consistent source input.
+- **Figure 5 — Zawiya publication-version targets:** [`FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg`](figures/FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg). Published 2022 versus 2024/2026 targets; the 2022 values are comparison-only and not reconstructed from a self-consistent source input. The hot- and cold-utility panels use independent vertical scales; interpret the printed values and percentage annotations rather than comparing bar heights across panels.
 
 The figures are vector SVG drafts. Before submission, review typography, journal column sizing, grayscale legibility, exact caption terminology and consistency with the final manuscript template. They do not add new empirical observations or independent validation.
