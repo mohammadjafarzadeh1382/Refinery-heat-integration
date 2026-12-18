@@ -78,6 +78,8 @@ The canonical 2026 table was then subjected to 10,000 independent uniform pertur
 | QHmin | 23,457.156 | 23,217.503 | 23,695.359 | 2.04% |
 | QCmin | 10,882.814 | 10,674.217 | 11,093.997 | 3.86% |
 | Heat recovery | 47,800.391 | 47,657.578 | 47,943.652 | 0.60% |
+| Total hot duty | 58,683.205 | 58,474.329 | 58,890.889 | 0.71% |
+| Total cold duty | 71,257.547 | 71,005.721 | 71,504.062 | 0.70% |
 
 The percentile width is calculated relative to each baseline. Under this assumed display-rounding model, the utility targets vary more than the maximum heat-recovery estimate. Integer-displayed temperatures (±0.5 °C under the model) are a major contributor to the propagated spread. These percentiles are not empirical measurement uncertainty, confidence intervals, instrument accuracy or operating variability. They must not be used as probability statements about the refinery's actual performance.
 
