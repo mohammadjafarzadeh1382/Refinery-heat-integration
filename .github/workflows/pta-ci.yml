@@ -152,6 +152,12 @@ jobs:
         run: python scripts/run_exp21d_cdu_stage_depth.py
       - name: Verify deterministic EXP-21D outputs
         run: git diff --exit-code -- results/hen-screening/EXP-21D-*.csv results/hen-screening/EXP-21D-*.json
+      - name: Run EXP-21F extended-time CDU above-pinch diagnostic
+        run: python scripts/run_exp21f_cdu_above_pinch_extended.py
+      - name: Verify deterministic EXP-21F output
+        run: |
+          python scripts/run_exp21f_cdu_above_pinch_extended.py
+          git diff --exit-code -- results/hen-screening/EXP-21F-CDU-ABOVE-PINCH-EXTENDED-2026-12-18.json
       - name: Run EXP-21E independent CDU pinch-zone subproblems
         run: python scripts/run_exp21e_cdu_pinch_zone.py
       - name: Verify deterministic EXP-21E outputs
