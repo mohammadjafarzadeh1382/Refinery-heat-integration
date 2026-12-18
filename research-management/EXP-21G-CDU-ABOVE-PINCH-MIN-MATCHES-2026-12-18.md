@@ -42,3 +42,15 @@ EXP-21F reached the 300 s limit without a primal solution under a zero objective
 4. Huangfu, Q., & Hall, J. A. J. (2018). Parallelizing the dual revised simplex method. *Mathematical Programming Computation*, 10(1), 119–142. https://doi.org/10.1007/s12532-017-0130-5.
 
 The references contextualize the model and solver only; they do not validate the data or numerical outcome.
+
+
+## Hosted result — EXP-21G (18 December 2026)
+
+- Workflow run [50313160437](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50313160437) completed successfully; all test, EXP-21G execution and the surrounding EXP-21E/21F deterministic checks passed.
+- The above-pinch MILP (7 parent segments, 21 branch segments, 90 candidate branch edges; 3 equal-CP branches; 9 stages) reached the 300 s time limit.
+- HiGHS returned `NOT_SOLVED`, Status 13, `primal_status=None`. No objective value, primal incumbent, match schedule, process recovery, utility or energy residual is available.
+- The active-match-count objective did not produce a primal solution within the same 300 s limit. It did not establish infeasibility and did not improve on EXP-21F's zero-objective baseline classification.
+- Machine-readable output is tracked at `results/hen-screening/EXP-21G-CDU-ABOVE-PINCH-MIN-MATCHES-2026-12-18.json`. Artifact ID: 17236905258; artifact name: `pta-and-sensitivity-outputs-50313160437`.
+- A subsequent CI workflow change enables byte-for-byte deterministic verification of this tracked JSON. That new verification run must pass before deterministic reproducibility of EXP-21G is marked verified.
+
+**Interpretation:** This objective-only search change was unsuccessful as a primal-solution discovery strategy under the declared time budget. It is not evidence that the underlying fixed-split superstructure is infeasible, and it is not a full CDU network result.
