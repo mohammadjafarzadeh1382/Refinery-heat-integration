@@ -137,4 +137,4 @@ The following claims are outside the scope of the present evidence: independent 
 - Lozano-Santamaria & Macchietto (2022). *Heat Transfer Engineering*, 43(15–16), 1349–1364. https://doi.org/10.1080/01457632.2021.1963537
 - Ujević Andrijić & Rimac (2025). *Data-Driven Fouling Detection in Refinery Preheat Train Heat Exchangers Using Neural Networks and Gradient Boosting*. *Sensors*, 25(16), 4936. https://doi.org/10.3390/s25164936
 
-**Editorial note:** This is a methods draft, not a submission-ready manuscript section. Bibliographic metadata, final case eligibility, full-batch artifact availability, figure/table outputs and independent technical review remain to be completed before submission.
+**Editorial note:** This remains a methods draft, not a submission-ready manuscript section. The seven-run batch, provenance manifest, figure-data tables and five SVG figure drafts are committed and computationally checked. Remaining pre-submission work includes final bibliographic verification (especially the Ali et al. metadata), independent source-transcription/equation review, journal-specific figure preparation, and final case-eligibility and novelty review.
