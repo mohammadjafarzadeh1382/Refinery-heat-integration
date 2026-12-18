@@ -99,3 +99,15 @@ def test_stream_split_fractions_and_parent_energy_residuals_are_bounded():
 
 
 import pytest
+
+def test_infeasibility_diagnostic_identifies_mandatory_segment_sink_capacity_deficit():
+    rows = [seg("H", "hot", "above", 2, 0, 100),
+            seg("C1", "cold", "above", 2, 0, 10),
+            seg("C2", "cold", "above", 2, 90, 100)]
+    result = model.solve_case(rows, "X", 20)
+    assert result["status"] == "INFEASIBLE"
+    diag = next(d for d in result["infeasibility_diagnostics"] if d["segment_id"] == "H:above")
+    assert diag["required_duty_kW"] == pytest.approx(200)
+    assert diag["compatible_counterpart_capacity_kW"] == pytest.approx(20)
+    assert diag["deficit_kW"] == pytest.approx(180)
+
