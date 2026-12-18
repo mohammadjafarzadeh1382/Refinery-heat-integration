@@ -12,6 +12,7 @@ import argparse
 import csv
 import json
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
@@ -73,7 +74,8 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
                objective_mode: str = "feasibility",
                accept_time_limit_incumbent: bool = False,
                symmetry_breaking: bool = False,
-               mandatory_branch_cover_cuts: bool = False) -> dict:
+               mandatory_branch_cover_cuts: bool = False,
+               solver_backend: str = "highs") -> dict:
     if stages < 1:
         raise ValueError("stages must be positive")
     if time_limit < 1:
@@ -241,13 +243,68 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
     if objective_mode == "minimize_active_matches":
         objective[n_temp + n_duty:] = 1.0
 
-    result = milp(
-        objective, integrality=integrality,
-        bounds=Bounds(lower, upper),
-        constraints=LinearConstraint(matrix.tocsr(),
-                                     np.asarray(row_lower), np.asarray(row_upper)),
-        options={"time_limit": time_limit, "mip_rel_gap": 0.0},
-    )
+    if solver_backend == "highs":
+        result = milp(
+            objective, integrality=integrality,
+            bounds=Bounds(lower, upper),
+            constraints=LinearConstraint(matrix.tocsr(),
+                                         np.asarray(row_lower), np.asarray(row_upper)),
+            options={"time_limit": time_limit, "mip_rel_gap": 0.0},
+        )
+    elif solver_backend == "scip":
+        try:
+            from pyscipopt import Model, quicksum
+        except ImportError as exc:
+            raise RuntimeError(
+                "SCIP backend requires PySCIPOpt; install the optional pyscipopt dependency"
+            ) from exc
+        scip = Model("fixed_split_staged_heat_duty_allocation")
+        scip.setParam("display/verblevel", 0)
+        scip.setParam("limits/time", float(time_limit))
+        scip.setParam("limits/gap", 0.0)
+        scip.setParam("parallel/maxnthreads", 1)
+        variables = []
+        for i in range(nvar):
+            lb = float(lower[i]) if np.isfinite(lower[i]) else -scip.infinity()
+            ub = float(upper[i]) if np.isfinite(upper[i]) else scip.infinity()
+            vtype = "B" if integrality[i] else "C"
+            variables.append(scip.addVar(name=f"x_{i}", vtype=vtype, lb=lb, ub=ub))
+        csr = matrix.tocsr()
+        for row in range(csr.shape[0]):
+            start, end = csr.indptr[row], csr.indptr[row + 1]
+            expression = quicksum(
+                float(csr.data[k]) * variables[int(csr.indices[k])]
+                for k in range(start, end)
+            )
+            lo, hi = float(row_lower[row]), float(row_upper[row])
+            if np.isfinite(lo) and np.isfinite(hi) and abs(lo - hi) <= 1e-12:
+                scip.addCons(expression == lo)
+            else:
+                if np.isfinite(lo):
+                    scip.addCons(expression >= lo)
+                if np.isfinite(hi):
+                    scip.addCons(expression <= hi)
+        scip.setObjective(quicksum(
+            float(objective[i]) * variables[i]
+            for i in range(nvar) if objective[i] != 0.0
+        ), "minimize")
+        scip.optimize()
+        scip_status = str(scip.getStatus()).lower()
+        solution = scip.getBestSol()
+        has_solution = solution is not None
+        values = (np.asarray([scip.getSolVal(solution, variable) for variable in variables], dtype=float)
+                  if has_solution else None)
+        optimal = scip_status == "optimal"
+        infeasible = scip_status == "infeasible"
+        result = SimpleNamespace(
+            x=values,
+            fun=float(scip.getSolObjVal(solution)) if has_solution else None,
+            success=optimal,
+            status=0 if optimal else 2 if infeasible else 1,
+            message=f"SCIP status: {scip_status}",
+        )
+    else:
+        raise ValueError("solver_backend must be 'highs' or 'scip'")
     has_primal = result.x is not None and bool(np.all(np.isfinite(result.x)))
     accepted_incumbent = bool(accept_time_limit_incumbent and has_primal and result.status == 1)
     status = ("FEASIBLE_FIXED_SPLIT_STAGED_SUPERSTRUCTURE" if result.success or accepted_incumbent else
@@ -257,7 +314,7 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "case_id": case_id, "branches_per_parent_segment": branches,
         "stages": stage_count, "dtmin_C": dtmin,
         "candidate_branch_edges": ne, "status": status,
-        "solver": "SciPy milp / HiGHS", "solver_message": str(result.message),
+        "solver": ("SciPy milp / HiGHS" if solver_backend == "highs" else "PySCIPOpt / SCIP"), "solver_message": str(result.message),
         "active_matches": [], "branch_balances": [], "parent_balances": [],
         "symmetry_breaking": bool(symmetry_breaking),
         "symmetry_breaking_constraints": symmetry_constraint_count,
