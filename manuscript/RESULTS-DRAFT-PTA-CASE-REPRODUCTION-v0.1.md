@@ -146,3 +146,14 @@ The present results do not yet demonstrate that provenance screening changes a f
 5. **Open but bounded:** retain the Shiraz exchanger-side segment residuals as unresolved unless the source provides flow-split or exchanger-side basis data sufficient to reconcile them.
 6. **Open:** verify complete bibliographic metadata, finish the literature-based novelty assessment, and prepare the final journal-specific figures and manuscript template before any submission.
 
+
+
+### 4.13 Horizontally aligned composite curves and utility-gap verification (EXP-17)
+
+The hot and cold composite curves were reconstructed for the Zawia reformer at ΔTmin = 25°C and the Zawiya CDU at ΔTmin = 20°C. Each curve was represented by cumulative enthalpy from its own lower shifted-temperature endpoint. The cold curve was then translated horizontally by QCmin so that the two curves coincide at the internal pinch. This construction reproduces the expected endpoint overhangs: QHmin at the upper end and QCmin at the lower end.
+
+For the Zawia reformer, the shifted pinch is 212.5°C. The hot and cold cumulative enthalpies at the pinch before translation are 6,650.5861 and 2,717.8094 kW, respectively; their difference is QCmin = 3,932.7767 kW. The upper and lower endpoint gaps are 4,450.035 and 3,932.7767 kW, matching the PTA targets.
+
+For the Zawiya CDU, the shifted pinch is 116°C. The corresponding hot and cold enthalpies before translation are 28,599.493 and 17,716.679 kW; their difference is QCmin = 10,882.814 kW. The upper and lower endpoint gaps are 23,457.156 and 10,882.814 kW, matching the PTA targets.
+
+Figures 6 and 7 show the aligned curves; the coordinate and target checks are archived in the EXP-17 CSV outputs. This is an independent coordinate reconstruction from the same published stream tables, not independent validation of those source data. The constant-CP assumption remains, and the figures are energy-targeting graphics rather than a heat-exchanger-network design. Shiraz is not shown as a pinch-aligned curve because it has no internal pinch; its terminal cascade zero is not a valid internal pinch anchor. EXP-17 therefore closes the aligned-curve check only for the two selected internal-pinch cases.
