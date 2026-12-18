@@ -1,0 +1,24 @@
+{
+  "experiment_id":"EXP-21E",
+  "case_id":"ZAWIYA_CDU_2026",
+  "dtmin_C":20.0,
+  "method":"two independent fixed-equal-split serial-stage MILPs",
+  "branches_per_parent_segment":3,
+  "stages":9,
+  "time_limit_seconds_per_subproblem":120,
+  "artifact":{
+    "workflow_run_id":50296802908,
+    "artifact_id":17226842831,
+    "artifact_sha256":"8b1f39637a92ddd6cfbc7c63985bc647d20f82270a8c31b6bad0b80372273a3d"
+  },
+  "decomposition_basis":[
+    "cross-pinch exchanger edges prohibited",
+    "parent CP and equal branch fractions fixed",
+    "no shared decision variables or constraints between pinch zones"
+  ],
+  "subproblems":[
+    {"zone":"above","parent_segments":7,"branch_segments":21,"candidate_branch_edges":90,"status":"NOT_SOLVED","solver":"SciPy milp / HiGHS","solver_message":"Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)","active_matches":0,"process_heat_recovery_kW":null,"max_terminal_gap_violation_C":null,"max_branch_energy_residual_kW":null,"max_parent_enthalpy_residual_kW":null},
+    {"zone":"below","parent_segments":7,"branch_segments":21,"candidate_branch_edges":90,"status":"FEASIBLE","solver":"SciPy milp / HiGHS","solver_message":"Optimization terminated successfully. (HiGHS Status 7: Optimal)","active_matches":10,"process_heat_recovery_kW":17716.679,"max_terminal_gap_violation_C":0.0,"max_branch_energy_residual_kW":9.094947017729282e-13,"max_parent_enthalpy_residual_kW":1.8189894035458565e-12,"max_mandatory_branch_residual_kW":0.0}
+  ],
+  "interpretation":"The below-pinch subproblem is feasible in the declared structure. The above-pinch subproblem is unresolved due to time limit and no primal solution. No complete CDU feasibility conclusion follows."
+}
