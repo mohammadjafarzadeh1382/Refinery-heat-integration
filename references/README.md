@@ -5,6 +5,7 @@ This directory is the canonical bibliographic home for sources used in the manus
 ## Files
 - `references.bib`: BibTeX records with stable DOI identifiers.
 - `references.csv`: machine-readable source register, including verification and evidence-use status.
+- `CITATION-MAP.md`: maps manuscript claims and dataset lineages to stable BibTeX keys.
 - `SCREENING-LOG-2026-12-18.md`: concise literature-screening notes and claim boundaries.
 
 ## Mandatory citation workflow
