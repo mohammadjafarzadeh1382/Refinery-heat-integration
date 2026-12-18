@@ -107,7 +107,7 @@ def main():
     result=run()
     out=ROOT/"results/hen-screening/EXP-21J-CDU-ABOVE-PINCH-BRANCH-COVER-CUTS-2026-12-18.json"
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False)+"\\n",encoding="utf-8")
+    out.write_text(json.dumps(result,indent=2,ensure_ascii=False,allow_nan=False)+"\n",encoding="utf-8")
     print(json.dumps(result,indent=2,ensure_ascii=False))
     return 0
 if __name__=="__main__":
