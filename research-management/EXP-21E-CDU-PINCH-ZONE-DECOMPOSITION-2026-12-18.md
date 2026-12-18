@@ -103,3 +103,6 @@ Next experiment EXP-21F should isolate the above-pinch case and investigate solv
 A later workflow run ([50299319580](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50299319580)) executed EXP-21E successfully but failed the byte-for-byte regeneration step for two tracked files only: the JSON result payload and the summary CSV. The cause was a manual serialization/schema reconstruction that did not match the current generator (including renamed fields, additional per-subproblem metadata and one trailing empty CSV field). The model outcome itself did not change.
 
 Both tracked files have now been aligned to the generator's exact schema and serialization. The other three EXP-21E CSV outputs did not differ. A fresh hosted CI run is required before calling deterministic reproducibility re-verified. The earlier successful EXP-21E run and artifact remain the numerical provenance for the result.
+
+
+The corrected JSON and summary CSV are now committed against the generator output; this documentation commit also requests a fresh push-triggered CI verification. The corrected files are not considered deterministic-CI-verified until that run completes successfully.
