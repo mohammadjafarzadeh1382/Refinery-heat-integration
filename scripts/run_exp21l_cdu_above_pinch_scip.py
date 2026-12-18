@@ -83,7 +83,7 @@ def main():
     result = run(load_segments(DEFAULT_INPUT), args.branches, args.stages, args.time_limit)
     out = ROOT / "results/hen-screening/EXP-21L-CDU-ABOVE-PINCH-SCIP-2026-12-18.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\\n", encoding="utf-8")
+    out.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in result.items()
                       if k not in {"active_matches", "branch_balances", "parent_balances"}}, indent=2, ensure_ascii=False))
     return 0
