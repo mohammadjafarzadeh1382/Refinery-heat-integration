@@ -74,13 +74,17 @@ def load_nynas_segments(path: Path = SOURCE) -> tuple[list[EnthalpySegment], lis
 
 def run_nynas_pta(delta_T_min_C: float = 10.0, path: Path = SOURCE) -> dict[str, Any]:
     segments, audit, digest = load_nynas_segments(path)
+    try:
+        source_path = path.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        source_path = path.as_posix()
     result = analyze_enthalpy_segments(
         segments,
         delta_T_min_C,
         case_id="NYNAS_REFINERY_2011_TABLE5_FULL_22_SEGMENTS",
         input_metadata={
             "source": "Gunnarsson and Magnusson (2011), Table 5, printed page 22",
-            "source_path": str(path),
+            "source_path": source_path,
             "source_sha256": digest,
             "delta_T_min_basis": "10 C is an explicit computational scenario; not asserted as a source-reported optimum",
             "stream_role_rule": "normalized by temperature direction; original source label preserved in audit",
