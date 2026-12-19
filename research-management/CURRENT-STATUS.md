@@ -32,7 +32,8 @@
 ## شواهد آماده‌سازی نسخه مقاله
 
 - Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 13,107 کلمه، شامل 11,852 کلمه متن اصلی پیش از منابع.
-- Supplementary Material: `manuscript/SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md` — حدود 5,130 کلمه جزئیات prior-art و lineage منتقل‌شده از بحث اصلی.\n- Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
+- Supplementary Material: `manuscript/SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md` — حدود 5,130 کلمه جزئیات prior-art و lineage منتقل‌شده از بحث اصلی.
+- Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
 - شکل‌ها: 7 فایل SVG در manuscript/figures/؛ نمودارهای 1 و 2 با محور عمودی صفرمبنا بازطراحی شدند؛ بازبینی نهایی grayscale، ابعاد ژورنال و تطبیق کپشن/داده هنوز باز است.
 - کتابخانه منابع: 41 رکورد BibTeX در references/references.bib؛ هر 41 مدخل تطبیق اولیه نویسنده-سال در متن دارند، اما این موضوع به معنی بررسی تمام‌متن همه منابع یا تأیید معنایی تک‌تک استنادها نیست.
 - ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
