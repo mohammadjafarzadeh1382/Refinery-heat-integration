@@ -22,6 +22,8 @@ The difference between the total hot and cold duties is approximately 0.273 kW, 
 
 The seven-stream Zawia reformer table was evaluated at five declared ΔTmin values (10, 15, 20, 25 and 30 °C). These values form a sensitivity grid; except where independently stated by the source, they are not described as source-optimal design values (Eltnay et al., 2026).
 
+**Table 1.** Zawia reformer PTA utility targets and maximum heat recovery across the declared ΔTmin sensitivity grid. All five runs use the same seven-stream published table; the grid points are not described as source-optimal values unless the source explicitly states so.
+
 | ΔTmin (°C) | QHmin (kW) | QCmin (kW) | Heat recovery (kW) |
 |---:|---:|---:|---:|
 | 10 | 4,158.104 | 3,640.845 | 4,469.398 |
@@ -77,6 +79,8 @@ The archived 2022 and 2026 Zawiya CDU stream tables contain identical CP/T input
 
 The canonical 2026 table was then subjected to 10,000 independent uniform perturbation draws bounded by half the last displayed decimal unit of each temperature and CP field (seed 20261218). The baseline and 2.5th–97.5th percentile ranges were:
 
+**Table 2.** Propagated displayed-precision ranges for the Zawiya CDU at ΔTmin = 20 °C (10,000 independent uniform draws; seed 20261218). The percentiles describe the assumed rounding model only, not confidence intervals or measurement uncertainty.
+
 | Metric | Baseline (kW) | 2.5th percentile (kW) | 97.5th percentile (kW) | Relative percentile width |
 |---|---:|---:|---:|---:|
 | QHmin | 23,457.156 | 23,217.503 | 23,695.359 | 2.04% |
@@ -96,6 +100,8 @@ The run used the canonical and historical input SHA-256 values recorded in the J
 The canonical nine-stream Zawiya CDU 2026 input was evaluated at ΔTmin = 20 °C using 27 one-at-a-time input perturbations (CP, supply temperature and target temperature for each of nine streams), with both low and high endpoints evaluated for each field. Thus, 54 perturbed PTA executions were completed in addition to the baseline. Integer-displayed temperatures were perturbed by ±0.5 °C. CP perturbations used half of the last displayed decimal unit separately for each source cell (e.g., H-3 CP 95.13: ±0.005 kW/K; H-1 CP 68.711: ±0.0005 kW/K). No parameter was excluded, and all perturbed streams retained their original hot/cold direction and positive CP. The maximum absolute energy-identity residual across the 54 endpoint calculations was (1.46\times10^{-11}) kW.
 
 The baseline targets were QHmin = 23,457.156 kW, QCmin = 10,882.814 kW and maximum heat recovery = 47,800.391 kW. Total hot and cold process duties were 58,683.205 and 71,257.547 kW, respectively. The largest individual effects for each metric are summarized below; each value is the maximum absolute difference from the unperturbed baseline across the two endpoints.
+
+**Table 3.** Largest one-at-a-time printed-resolution effects on Zawiya CDU PTA outputs. Each value is the maximum absolute endpoint deviation from baseline across 54 perturbation runs; these are not empirical uncertainty estimates.
 
 | Output metric | Most influential input field(s) | Maximum absolute change (kW) |
 |---|---|---:|
