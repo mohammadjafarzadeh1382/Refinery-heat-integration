@@ -1217,3 +1217,23 @@ A second Preem Lysekil source was recovered and checked: Cristina Murcia Mayo (2
 ## 40. Bibliography crosswalk repair after Preem HCU addition
 
 A structural re-count of the live register found one empty CSV record and two existing CSV source keys without matching BibTeX entries: Patil et al. (2022), DOI 10.1016/j.cherd.2022.07.011, and Ujević Andrijić et al. (2022), DOI 10.1080/01457632.2021.2016149. The empty CSV record was removed, and the two corresponding BibTeX records were added. After normalization and re-count, the register contains 33 non-empty CSV records and 33 BibTeX entries. Key matching is exact in both directions (0 unmatched CSV keys; 0 unmatched BibTeX keys). This is a structural key-level check only; it does not replace full reference formatting review or claim-by-claim citation verification.
+
+
+## 41. Suez Oil Petroleum Company (SOPC) ADU: published stream-table reference, confidential underlying data
+
+Abo-mousa et al. (2023), *Graphical analysis and revamping of crude distillation units under variable operational scenarios*, DOI 10.1016/j.cscee.2023.100490, explicitly identifies SOPC (Suez, Egypt) as the provider of actual industrial data. The case is an atmospheric distillation unit processing more than 5,000 t/day and has two operating modes: reformer in operation without naphtha stabilizer, and operation with a naphtha stabilizer. The first mode is described as 9 hot streams + 2 cold streams and 11 exchanger units. The article says supplementary Table S1 contains supply/target temperatures, duties, flow rates and specific heat capacities; Table S5 is described similarly for the second mode. However, the article's data-availability statement explicitly says the data used are confidential. The UCL repository copy available in this audit exposed the main article PDF but not a retrievable supplementary workbook. Therefore no stream rows have been fabricated or digitized from diagrams.
+
+### 41.1 Reproducible published aggregates
+- Mode 1: fired-heater duty 23.94 MW; water cooling 3.5081 MW; air cooling 22.586 MW; total cooling 26.09 MW; reported ΔTmin ≈25°C; crude temperature before fired heater 253°C.
+- Mode 1 pinch targets: hot utility 20.71 MW; cold utility target approximately 22.86 MW. Reported graphical retrofit estimates hot utility savings of 13.5% and cold utility savings of 12.3%; the HYSYS solution reports 13.1% and 12.3%.
+- Mode 2: fired heater 23.94 MW plus boiler 4.3 MW; total hot utility 28.24 MW; water cooling 7.8081 MW and air cooling 22.586 MW; total cooling 30.3941 MW; ΔTmin ≈25°C; pinch temperatures 195°C hot / 170°C cold; targets 22.2 MW hot and 24.35 MW cold.
+- These are published case-level utility/target values and retrofit calculations, not a row-level independent energy-balance validation. Some article passages report slightly different rounded or modeled base-case values; preserve the distinction between reported operating base, simulated base and retrofit scenario.
+
+### 41.2 Eligibility and limitations
+**Eligible now:** source-audited benchmark for HEN topology, pinch targets, utility consumption and scenario comparison; aggregate-level reconstruction with uncertainty notes.
+**Not eligible now:** independent stream-by-stream heat balance, raw historian/time-series fouling model, or a claim that the confidential stream table has been downloaded.
+**Potential next action:** continue searching for the separately hosted supplementary Tables S1/S5; only if the exact publisher file is found should stream rows be transcribed, with original units and provenance preserved.
+
+### 41.3 Separate Egyptian refinery case: Hussein et al. (2021)
+Hussein et al. describe a Middle East Petroleum Refinery illustrative CDU with ten exchangers, crude feed entering the HEN at 25°C and 15 atm and reaching 220°C before the furnace; the article reports 96.29 MW actual versus 67.83 MW target total utilities (37.84→23.61 MW hot; 58.45→44.22 MW cold). The paper uses Aspen HYSYS 10.1 / Energy Analyzer and a Peng–Robinson fluid package. Its accessible PDF does not provide a complete machine-readable stream table or historian export. Although one author is affiliated with an institute in Suez, that does not prove that the case is SOPC or the same plant as the 2023 case. It is registered as a separate, site-unresolved Egyptian refinery case.
+
