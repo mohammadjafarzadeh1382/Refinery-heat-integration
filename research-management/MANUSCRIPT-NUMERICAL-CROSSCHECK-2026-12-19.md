@@ -89,7 +89,19 @@ The separate above-pinch MILP remains NOT_SOLVED. EXP-21N does not prove integer
 
 EXP-14 checked four primary-source tables (7 Shiraz + 7 reformer + 9 Zawiya 2022 + 9 Zawiya 2026 rows): no numeric transcription mismatch was found in the checked fields. This was a single-reviewer desk audit. It confirmed, rather than removed, the unresolved Shiraz exchanger-side residuals, the Zawiya 2022 C-1/C-2 source enthalpy conflicts and the small 2026 displayed-CP rounding differences.
 
-## 7. Disposition
+
+## 7. Xu et al. (2022) literature HEN benchmarks
+
+Primary source: Xu, K., Qin, K., Wu, H. and Smith, R. (2022), *A Novel Step-by-Step Automated Heat Exchanger Network Retrofit Methodology Considering Different Heat Transfer Equipment*, *Processes*, 10(8), 1459, DOI: 10.3390/pr10081459. Publisher full text and stream tables 2 and 4 were checked. Table 2 identifies Case Study 1 as a Tjoe–Linnhoff case later modified by Li and Chang; Table 4 identifies Case Study 2 as the simplified crude-oil preheat train attributed to Akpomiemie and Smith.
+
+| Case | Streams | ΔTmin | Published QHmin / QCmin (kW) | Reproduced QHmin / QCmin (kW) | Absolute differences (kW) | CI |
+|---|---:|---:|---:|---:|---:|---|
+| Modified Tjoe–Linnhoff, Case Study 1 | 3 hot + 2 cold | 19°C | 12,410 / 10,323 | 12,410.1 / 10,323.3 | 0.1 / 0.3 | Run 50527925587, PASS |
+| Simplified crude-oil preheat train, Case Study 2 | 5 hot + 1 cold | 10°C | 10,958 / 0 | 10,956.8 / 0 | 1.2 / 0 | Run 50528173941, PASS |
+
+Case 1 tolerance was ±1.0 kW and Case 2 tolerance ±2.0 kW. Case 2 energy-identity residual was approximately −3.64 × 10⁻¹² kW. The two test cases are from the same publication and are not independent publications or refinery sites. Inputs and targets are rounded published values. These checks are external numerical implementation benchmarks only; they are not raw Historian validation, sensor validation, or plant performance validation. Reports and artifacts: `research-management/EXTERNAL-HEN-BENCHMARK-VALIDATION-v1.md`, `research-management/EXTERNAL-HEN-BENCHMARK-CASE2-VALIDATION-v1.md`; artifact IDs `17325667435` and `17326075870`.
+
+## 8. Disposition
 
 - Selected numerical statements in the master were checked against their committed output files and match at the manuscript's displayed precision.
 - The report does not certify every numerical statement in the 13,209-word main manuscript; the remaining source-page and sentence-level audit is still required.
