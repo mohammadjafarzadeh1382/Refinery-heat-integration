@@ -6,7 +6,7 @@
 
 ## Assembled master manuscript
 
-- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,209-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 41-record working bibliography is now rendered from the central BibTeX register; all 41 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
+- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,454-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 42-record working bibliography is now rendered from the central BibTeX register; all 42 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
 - `MAIN-MANUSCRIPT-DRAFT-v0.1.md` is superseded and retained as a historical pointer only.
 
 ## Draft sections
@@ -43,7 +43,7 @@ Seven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based verti
 
 1. Count the 2022, 2024 and 2026 Zawiya CDU publications as one publication lineage, not three independent refineries.
 2. Describe the eligible PTA cases as reproductions/calculations from published steady-state stream tables; do not call them independent industrial validation.
-3. Treat the two educational PTA examples as numerical implementation benchmarks, not refinery validation.
+3. Treat the two educational PTA examples and the two Xu et al. (2022) literature cases as numerical implementation benchmarks, not refinery validation; the two Xu cases belong to one publication.
 4. Describe EXP-12/13 as displayed-precision sensitivity, not empirical uncertainty, confidence intervals or operating variability.
 5. Keep PTA targeting, exchanger candidate screening and restricted HEN optimization as separate stages.
 6. Report solver time limits without a primal incumbent as `NOT_SOLVED`; do not infer infeasibility.
