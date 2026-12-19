@@ -1129,3 +1129,59 @@ The label “REF-X” is not established by these primary publications as the fo
 - Lozano-Santamaria & Macchietto (2019), *Model Validation for the Optimization of Refinery Preheat Trains under Fouling*, Heat Exchanger Fouling and Cleaning 2019, pp. 1–8: https://heatexchanger-fouling.com/wp-content/uploads/2021/09/33_Lozano-F-Macchietto-S.-Model-for-optimization-of-refine.pdf — model-A/model-B synthetic-data validation protocol.
 
 **Audit status:** 2020 MDPI full text and 2019 conference paper full text reviewed; 2022 publisher full-text/indexed sections reviewed. The 1,240-day daily-average measured input history is described, but raw time-aligned historian data are not publicly retrieved by this project. The 2020/2022 publications are one industrial case lineage.
+
+
+## 39. Preem Lysekil and Swedish 212-stream refinery data audit (2026-12-19)
+
+### 39.1 Preem Lysekil — 2013 inventory report
+
+Primary source: Andersson, E., Franck, P.-Å., Åsblad, A. and Berntsson, T. (2013), *Pinch analysis at Preem LYR*, Chalmers University of Technology / CIT Industriell Energi AB, public PDF: https://publications.lib.chalmers.se/records/fulltext/193621/193621.pdf.
+
+The report states that the inventory was performed during November–December 2011 and that process-computer screenshots used in the extraction were captured on 2010-04-23 at approximately the same time under stable, normal operation. Inputs included PFDs, screenshots from the process computer, internal Preem studies, contact with process engineers and access to current and historical process-computer data. Stream duties were calculated from flow and physical data. The report explicitly warns that flow may be unavailable, composition may be unknown, and estimates may be made from nearby equipment data with process-engineer assistance. Historical logged data were useful in some cases.
+
+The report identifies the underlying extraction workbook as a separate file with worksheets by process unit and per-stream calculation areas. It says the file is administered by CIT Industriell Energi and updated when better information is found. The report points to a separate document, *Pinch Analysis at LYR-Data*, Appendix 1, for the resulting stream-data sheet (Tstart, Ttarget, Q and minimum temperature contribution). That separate stream workbook/document was not located as a public downloadable file in this review. The report itself therefore does not provide a complete public 212-row or full-refinery machine-readable dataset.
+
+The report documents substantial uncertainty sources: missing instrumentation, instrument accuracy, incorrect physical data from unknown composition or phase change, uncertain temperature/pressure, and possible mismatch between screenshot instrument position and actual stream location. It also notes that hot- and cold-side duties for a given exchanger can differ considerably. These statements must be carried into the dataset quality flags; the stream inventory is not a uniformly measured, independently closed dataset.
+
+Whole-refinery reported energy context includes 409 MW net heat demand, 167 MW process steam use and approximately 16.8–17 MW steam expanded for other purposes. The 2013 report's theoretical targeting cases are constrained by different process-integration assumptions; they are not observed savings.
+
+### 39.2 Preem Part II — what can actually be transcribed
+
+Primary source: Åsblad et al. (2014), *Pinch analysis at Preem LYR II: Modifications*, public PDF: https://publications.lib.chalmers.se/records/fulltext/198580/198580.pdf.
+
+This report republishes selected steady-state stream tables:
+- Table 5, ICR 810: 19 rows, with stream description, hot/cold type, Tin, target temperature and duty.
+- Table 6, MHC 240: 12 rows, with the same principal fields.
+These tables are useful for a traceable partial transcription. They do not represent every stream in the refinery, and they must not be relabelled as the complete Preem stream workbook. The report also specifies exclusions such as stripper steam not included as a heat demand; the MHC table includes flue-gas heat with an explicit caveat about existing air preheating. Table-level scope must be retained in any CSV.
+
+The published values permit a constant-CP-equivalent stream representation only if the reported duty and temperature span are used to calculate an apparent heat-capacity flow, CPdot_app = Q/|Ttarget−Tin|. This is a derived convenience for PTA, not a measured thermophysical property. It must not be labelled as Cp, mass flow or measured enthalpy. The reports discuss flow and physical properties as inputs to duty estimation but do not publish a complete per-row mass-flow/composition/pressure/property matrix in these tables.
+
+### 39.3 Swedish refinery — 212 thermal streams
+
+Primary source: Svensson, E., Morandin, M., Harvey, S. and Papadokonstantakis, S. (2020), “Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery,” *Energies*, 13(4), 958, DOI: 10.3390/en13040958; https://doi.org/10.3390/en13040958. Full-text PDF: https://research.chalmers.se/publication/516933/file/516933_Fulltext.pdf.
+
+The paper reports 90 cold and 122 hot streams (212 total), with stream temperatures and heat loads for the majority of refinery heat exchangers collected in 2008 with process-engineer assistance. It reports 1,226 MW total cold-stream heat demand and 1,372 MW total hot-stream cooling demand. The paper further reports 409 MW furnace heat, 167 MW heat delivered by the steam network, and about 25 MW high-pressure steam produced in utility boilers; it describes 817 MW as supplied by direct process recovery or via the steam network and estimates 650 MW direct process heat recovery. Indicated steam flows are explicitly described as rough estimates for current operation.
+
+The reviewed full-text article does not provide a complete 212-row stream table, row-level temperatures and duties for all streams, a downloadable raw measurement file, timestamped historian data, or full stream flow/composition/Cp/enthalpy/pressure records. The 212 count and aggregate loads are valid reported case descriptors, but they are insufficient for an independently reconstructed stream-level energy balance. Figure-based extraction must not be used to fabricate precise per-stream values.
+
+### 39.4 Lineage and comparability ruling
+
+The Swedish 212-stream article and the Preem Lysekil reports are both Swedish refinery heat-integration sources, but the reviewed primary texts do not establish that they describe the same refinery or identical data lineage. They must remain separate case records unless a primary source proves the relationship. Do not merge the 212-stream count with Preem's selected ICR/MHC tables or infer that Preem has exactly 212 streams.
+
+### 39.5 Dataset classification and permitted use
+
+| Case | Publicly recoverable data | Not publicly established | Permitted use |
+|---|---|---|---|
+| Preem LYR 2013 | Whole-refinery aggregate energy figures, methodology and source-quality description | Complete workbook, all stream rows, raw historian series, complete properties | Provenance/methodology audit; aggregate balance context |
+| Preem ICR 810 / MHC 240 (2014) | 31 selected rows in Tables 5–6 with type, Tin, target temperature and duty | Complete refinery inventory, measured mass flow/composition/property matrix, timestamped data | Transcribe selected tables; PTA using apparent CPdot with explicit derived label |
+| Swedish refinery 2020 | 212-stream count split, aggregate hot/cold loads and reported site-energy context | Complete row-level stream table, raw historian, full property matrix | Aggregate benchmark and constrained heat-integration literature comparison only |
+
+No independent raw historian validation or full stream-level energy-balance closure is available from these public records alone. A later PTA run may use the 31 Preem rows as a partial published-data benchmark, but it must preserve report table/page provenance, units, exclusions and the derived nature of CPdot_app. No stream values should be imputed from figures or guessed.
+
+### Sources reviewed
+- Preem Part I (2013): https://publications.lib.chalmers.se/records/fulltext/193621/193621.pdf
+- Preem Part II (2014): https://publications.lib.chalmers.se/records/fulltext/198580/198580.pdf
+- Swedish refinery article (2020): https://doi.org/10.3390/en13040958
+- Chalmers full-text copy: https://research.chalmers.se/publication/516933/file/516933_Fulltext.pdf
+
+This is a source and data-availability audit, not a reconstruction of the unavailable Preem workbook or the unreported Swedish 212-row table.
