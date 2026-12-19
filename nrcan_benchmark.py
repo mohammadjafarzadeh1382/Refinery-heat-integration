@@ -136,7 +136,7 @@ def run_nrcan_regression(data_dir: Path = DATA) -> dict[str, Any]:
     ]
     hashes = {}
     for name in source_files:
-        digest = hashlib.sha256((DATA / name).read_bytes()).hexdigest()
+        digest = hashlib.sha256((data_dir / name).read_bytes()).hexdigest()
         hashes[name] = digest
 
     return {
