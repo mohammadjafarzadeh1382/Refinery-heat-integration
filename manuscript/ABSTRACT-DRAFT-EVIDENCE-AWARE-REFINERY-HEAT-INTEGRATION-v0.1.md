@@ -1,7 +1,7 @@
 # Abstract — Evidence-Aware Refinery Heat Integration
 
 **Version:** 0.1  
-**Prepared:** 19 December 2026  
+**Prepared:** 20 December 2026  
 **Status:** Working draft; final numerical, citation, journal-format and independent technical review required.
 
 ## Abstract
