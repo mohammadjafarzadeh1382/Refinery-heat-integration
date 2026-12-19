@@ -34,12 +34,13 @@
 - Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 17,243 کلمه.
 - Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
 - شکل‌ها: 7 فایل SVG در manuscript/figures/؛ نمودارهای 1 و 2 با محور عمودی صفرمبنا بازطراحی شدند؛ بازبینی نهایی grayscale، ابعاد ژورنال و تطبیق کپشن/داده هنوز باز است.
-- کتابخانه منابع: 41 رکورد BibTeX در references/references.bib؛ این تعداد به معنی 41 منبع کاملاً full-text-reviewed یا 38 ارجاع نهایی در مقاله نیست.
+- کتابخانه منابع: 41 رکورد BibTeX در references/references.bib؛ این تعداد به معنی 41 منبع کاملاً full-text-reviewed یا 41 ارجاع کاری در مقاله درج شده است.
 - ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
 - Full local suite: 73 passed, 1 skipped روی checkout همگام‌شده با commit 1a5e374؛ یک تست اختیاری SCIP به‌دلیل نصب‌نبودن PySCIPOpt skip شد. این اجرای دستی self-hosted بود، نه GitHub Actions.
 - تست جداگانه SCIP toy-network با PySCIPOpt 6.3.0 روی commit c4d192f موفق شد؛ full CDU above-pinch همچنان NOT_SOLVED در 300s است.
 - Hosted workflow run 50508740185 completed successfully and produced the artifact containing EXP-21N JSON. Follow-up runs 50519588103 and 50519603606 were cancelled before checkout; no test steps ran in those attempts, so they are not new CI passes.
-- ممیزی ارجاع نسخه اصلی: 41 رکورد BibTeX، 41 مدخل در فهرست مقاله و برای هر 41 منبع حداقل یک تطبیق اولیه نویسنده-سال در متن پیدا شد؛ تطبیق معنایی جمله‌به‌منبع هنوز نیازمند بازبینی است.\n- ممیزی عددی انتخابی PTA/EXP-12/13/17/21 با خروجی‌های JSON/CSV انجام و در `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md` ثبت شد؛ این ممیزی هنوز تمام اعداد کل مقاله را پوشش نمی‌دهد.
+- ممیزی ارجاع نسخه اصلی: 41 رکورد BibTeX، 41 مدخل در فهرست مقاله و برای هر 41 منبع حداقل یک تطبیق اولیه نویسنده-سال در متن پیدا شد؛ تطبیق معنایی جمله‌به‌منبع هنوز نیازمند بازبینی است.
+- ممیزی عددی انتخابی PTA/EXP-12/13/17/21 با خروجی‌های JSON/CSV انجام و در `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md` ثبت شد؛ این ممیزی هنوز تمام اعداد کل مقاله را پوشش نمی‌دهد.
 - شکل‌های 1 و 2 به محور صفرمبنا تغییر کردند؛ Figure 3 اکنون شمار 14 تست را صریحاً به‌عنوان checkpoint پایه PTA معرفی می‌کند.
 - PR #3 همچنان Draft/Open/Unmerged است. commitهای مستنداتی بعدی trigger جدیدی نداشتند.
 
