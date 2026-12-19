@@ -1,0 +1,43 @@
+===== SCIP VALIDATION START =====
+2026-12-19T14:55:49+00:00
+===== CHECK ENVIRONMENT =====
+===== SYNC LATEST GITHUB COMMIT =====
+Updating 1a5e374..c4d192f
+Fast-forward
+ requirements-scip.txt                              |   4 +
+ .../LOCAL-SELF-HOSTED-FULL-SUITE-2026-12-19.md     |  34 ++++-
+ ...L-DEPENDENCY-AND-LOCAL-VALIDATION-2026-12-19.md | 145 +++++++++++++++++++++
+ 3 files changed, 181 insertions(+), 2 deletions(-)
+ create mode 100644 requirements-scip.txt
+ create mode 100644 research-management/SCIP-OPTIONAL-DEPENDENCY-AND-LOCAL-VALIDATION-2026-12-19.md
+===== SYSTEM CHECK =====
+x86_64
+glibc 2.39
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        20G   15G  3.6G  81% /
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       1.5Gi       111Mi        23Mi       470Mi       388Mi
+Swap:             0B          0B          0B
+===== INSTALL SCIP DEPENDENCY =====
+Collecting pyscipopt==6.3.0 (from -r requirements-scip.txt (line 4))
+  Downloading pyscipopt-6.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (7.5 kB)
+Downloading pyscipopt-6.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (18.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 24.0 MB/s eta 0:00:00
+Installing collected packages: pyscipopt
+Successfully installed pyscipopt-6.3.0
+===== VERIFY DEPENDENCIES =====
+No broken requirements found.
+PySCIPOpt: 6.3.0
+SCIP model initialization: SUCCESS
+===== RUN SCIP PHYSICAL-BALANCE TEST =====
+.                                                                        [100%]
+1 passed in 1.46s
+===== WRITE VALIDATION REPORT =====
+===== FINAL STATUS =====
+TEST_EXIT=0
+REPORT=/home/github-runner/refinery-ci/reports/scip-validation-20261219-145549.md
+LOG=/home/github-runner/refinery-ci/reports/scip-validation-20261219-145549.log
+JUNIT=/home/github-runner/refinery-ci/reports/scip-validation-20261219-145549.xml
+c4d192f326467cf87ec9fc4188c43bc6cca1d54c
+?? scripts/__pycache__/
+?? tests/__pycache__/
