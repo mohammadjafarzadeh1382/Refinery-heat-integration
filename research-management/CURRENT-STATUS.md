@@ -1898,5 +1898,5 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - فایل مقایسه ارقام: `datasets/Alazmi-Egypt-delayed-coker-2024/publication-version-outcomes.csv`.
 - گزارش ممیزی، README دیتاست، Citation Map، BibTeX، CSV مراجع، متن اصلی و Supplement به‌روزرسانی شدند. فهرست مراجع مرکزی اکنون 44 مدخل دارد؛ فهرست working bibliography متن اصلی نیز 44 رکورد اعلام و فصل Springer به آن افزوده شد.
 - هنوز جدول کامل stream-level، CP، duty، دماها، ΔTmin، utility targets یا داده Historian از نسخه‌های قابل‌دسترسی استخراج نشده است. مورد در صف استخراج باقی می‌ماند و وارد normalized PTA dataset نشده است.
-- Commit نهایی این دسته تغییرات: `a1a68db495df1bea8ca4c932e1bc6901900793d5`. CI run 217 (`50548740305`) در حال اجرا هنگام ثبت این وضعیت؛ نتیجه نهایی باید جداگانه بررسی شود.
+- Commit ثبت داده‌ها و مراجع: `a1a68db495df1bea8ca4c932e1bc6901900793d5`. CI run 217 (`50548740305`) با نتیجه **SUCCESS**؛ job مربوط به اعتبارسنجی شناسه‌ها، فیلدهای الزامی و مسیر پوشه‌ها موفق شد. پس از آن فقط اصلاحات مستنداتی/وضعیت تا HEAD فعلی `68f5b637f11b43327ff8377e961dc5a30c8632dc` ثبت شده‌اند.
 - PR #3 همچنان Open/Draft/Unmerged؛ هیچ ادغامی انجام نشده است.
