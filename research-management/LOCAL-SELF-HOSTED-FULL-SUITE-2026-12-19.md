@@ -90,8 +90,27 @@ The local checkout is not yet confirmed synchronized with the current GitHub bra
 - PR state: **Draft, open, unmerged**
 - No merge was performed.
 
+
+## Synchronized-revision rerun — 2026-12-19 (supersedes checkout concern above)
+
+After the earlier host inspection, the local checkout was synchronized to the GitHub branch head and verified clean before this rerun.
+
+- Source revision: `1a5e374bac80f8bb053574842366ad9dbd027f0a`
+- The source revision matched `origin/feature/pta-engine-v0.1` at synchronization.
+- The rerun was executed from `/home/github-runner/refinery-ci/repo`.
+- Compile check: `python -m compileall -q pta.py pta_segments.py nynas_pta_benchmark.py nrcan_benchmark.py tests scripts` completed without error.
+- Full suite: **73 passed, 1 skipped**, **101.27 seconds**, **0 failures**.
+- Pytest process exit code: **0**.
+- Thread limits: `OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1`.
+- JUnit report: `/home/github-runner/refinery-ci/reports/full-suite-synced.xml`
+- Console log: `/home/github-runner/refinery-ci/reports/full-suite-synced.log`
+
+The skipped test remains `tests.test_exp21l_cdu_above_pinch_scip.test_scip_backend_solves_toy_and_preserves_physical_balances`, skipped because `pyscipopt` is not installed. No SCIP solver validation is claimed.
+
+This is a second **manual host execution**, not a GitHub Actions run. It confirms the test result on the synchronized GitHub revision but does not restore or consume GitHub-hosted Actions quota. The earlier checkout-dirty observation and its proposed synchronization step are historical and have been superseded by this verified synchronized rerun.
+
 ## Remaining verification
 
-1. Install PySCIPOpt only if SCIP-backed test coverage is required and a compatible SCIP installation is available; otherwise retain the explicit skip and report it transparently.
-2. Synchronize the host's local clone with the GitHub branch head before the next local run. The latest host inspection showed local HEAD `0a636b4` and a dirty worktree: `nynas_pta_benchmark.py` modified, plus untracked `__pycache__/`, `scripts/__pycache__/`, and `tests/__pycache__/`. Do not discard the source modification until its diff is compared with the already-recorded GitHub fix; generated cache directories can be removed safely after confirming they contain only Python bytecode.
+1. Decide whether SCIP-backed coverage is required; if so, assess a compatible PySCIPOpt/SCIP installation before changing the environment. Until then, retain and disclose the one explicit skip.
+2. Keep GitHub Actions status separate: hosted CI remains pending while quota is exhausted; do not describe the manual host run as a GitHub Actions result.
 3. Review workflow trigger and runner trust boundaries before assigning any public pull-request job to the self-hosted runner.
