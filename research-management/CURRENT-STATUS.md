@@ -9,7 +9,7 @@
 - Zawia reformer 2026: Table 1 صفحه چاپی 28؛ هفت جریان (3 گرم، 4 سرد) و اختلاف PTA با utilityهای گزارش‌شده در حد 0.055 و 0.047 kW است. تعداد تجهیزات نیز با تفکیک 4 مبدل فرایندی + 1 heater + 3 cooler = 8 واحد کل قابل جمع‌بندی است؛ wording مقاله دقیق نیست، اما تناقض عددی قطعی نیست.
 - Rijeka Sensors 2025: هندسه مبدل Table 1، صفحه چاپی 9؛ شرح بازه، نرخ نمونه‌برداری 5 دقیقه و 61,170 نقطه و آمار Table 2 در صفحه چاپی 10؛ بیانیه دسترسی داده‌ها می‌گوید داده‌ها با درخواست از نویسندگان قابل دریافت‌اند، نه دانلود عمومی. این یک مبدل در سایت INA/MOL Rijeka است، نه یک مجموعه‌داده عمومی در مخزن.
 - REF-X / Imperial hot-end PHT: محل‌های منبع کنترل شد: مقاله 2020، Section 6.1 و Figures 14–15 (شبکه و تاریخچه‌های ورودی اندازه‌گیری‌شده)، Appendix A Tables A2–A3 (مشخصات تجهیزات/پارامترها و هزینه)؛ مقاله 2022، *Heat Transfer Engineering* 43(15–16), pp. 1349–1364، Figure 6، Tables 3–4 و Figure 8. داده‌های ورودی 1,240روزه میانگین روزانه‌اند؛ پاسخ‌های closed-loop با plant-model شبیه‌سازی‌شده و پارامتر رسوب تغییر‌یافته تولید شده‌اند. مقایسه 37 مبدل/8 شبکه نیز مبتنی بر trajectoryهای Model A است. Table 3 CSV مشخصات مدل است، نه داده خام historian. عبارت منبع درباره تعداد ورودی‌ها (پنج stream در برابر crude + پنج recycle) همچنان حل‌نشده است. این دو مقاله یک lineage هستند، نه دو پالایشگاه مستقل.
-- Preem Lysekil: گزارش Part I سال 2013، Section 2.1 صفحات چاپی 4–5، روش استخراج از snapshotهای 2010-04-23، برآورد برخی flow/propertyها و محدودیت‌های ابزار دقیق را توضیح می‌دهد؛ workbook کامل Appendix 1 در فایل جداگانه LYR-Data نزد CIT است. گزارش Part II سال 2014: Table 5 صفحه 18 شامل 19 ردیف ICR 810 و Table 6 صفحه 27 شامل 12 ردیف MHC 240 (31 ردیف منتخب). پایان‌نامه 2015: Section 4.1 صفحات 22–23 و Appendix 9.1 Tables 9.1–9.2 صفحات 59–60؛ 19 ردیف HCU و 32 متغیر دما، اما T2/T28/T29/T32 تخمینی‌اند. 19 ردیف Table 9.1 با Table 5 سال 2014 یک lineage ظاهراً مشترک دارند. واحد چاپی FCP در Table 9.1 («MJ/Kg») با رابطه Q=FCP×ΔT و واحد MW ناسازگار است؛ بدون اصلاح خام، به‌عنوان ایراد برچسب واحد ثبت شد.
+- Preem Lysekil: گزارش Part I سال 2013، Section 2.1 صفحات چاپی 4–5، روش استخراج از snapshotهای 2010-04-23، برآورد برخی flow/propertyها و محدودیت‌های ابزار دقیق را توضیح می‌دهد؛ workbook کامل Appendix 1 در فایل جداگانه LYR-Data نزد CIT است. گزارش Part II سال 2014: Table 5 صفحه 18 شامل 19 ردیف ICR 810 و Table 6 صفحه 27 شامل 12 ردیف MHC 240 (31 ردیف منتخب). پایان‌نامه 2015: Section 4.1 صفحات 22–23 و Appendix 9.1 Tables 9.1–9.2 صفحات 59–60؛ 19 ردیف HCU و 32 متغیر دما، اما T2/T28/T29/T32 تخمینی‌اند. 19 ردیف Table 9.1 با Table 5 سال 2014 یک lineage ظاهراً مشترک دارند. واحد چاپی FCP در Table 9.1 («MJ/Kg») با رابطه Q=FCP×ΔT و واحد MW ناسازگار است؛ بدون اصلاح خام، به‌عنوان ایراد برچسب واحد ثبت شد. مقاله Svensson et al. (2020)، Section 2.2 صفحات 6–7 و منابع 44–45 صفحه 28، همان سایت Preem LYR را نشان می‌دهد و 212 جریان (122 hot، 90 cold) را گزارش می‌کند؛ بنابراین نباید آن را پالایشگاه مستقل شمرد. اما تاریخ جمع‌آوری 2008 در مقاله با screenshotهای 2010-04-23 و inventory سال 2011 در Part I ناسازگار است؛ هویت سایت قطعی، هم‌پوشانی ردیفی/زمانی 212 جریان نامشخص است. جدول کامل 212 ردیفی هنوز موجود نیست.
 - این ممیزی فقط محل‌های بالا را مستقیماً از نسخه PDF/صفحه ناشر کنترل کرده است؛ به معنی ممیزی معنایی تمام جملات مقاله یا Supplement نیست.
 - گزارش تطبیق کامل سه نسخه زاویا: `research-management/ZAWIYA-CDU-SOURCE-VERSION-RECONCILIATION-2026-12-20.md`؛ داده‌های خام 2022 حفظ شده و هیچ مقدار منبعی بازنویسی نشده است.
 - PR #3 همچنان Draft/Open/Unmerged است؛ این تغییرات مستنداتی مجوز merge نیستند.
@@ -191,7 +191,7 @@
 5. Zawiya CDU 2022 C-1/C-2 دارای مغایرت‌های گزارش‌شده‌اند و محاسبات Q آن‌ها مستقل نیست.
 6. داده خام 61,170 مشاهده Rijeka در مخزن حاضر نیست؛ مقاله دسترسی از نویسندگان را اعلام کرده است.
 7. سری زمانی 1,240 روزه REF-X در مخزن به‌صورت خام حاضر نیست.
-8. داده کامل Preem LYR و جدول کامل 212 جریان سوئد در مخزن تأیید نشده‌اند.
+8. داده کامل Preem LYR و جدول ردیفی 212 جریان آن در مخزن تأیید نشده‌اند؛ مطالعه 2020 همان سایت Preem LYR است، نه پالایشگاه مستقل.
 9. ممیزی 180 ردیف، بازاجرای محاسباتی روی transcriptionهای آرشیوی است؛ بازاستخراج خط‌به‌خط همه منابع اصلی نیست.
 10. هیچ‌یک از این موارد به‌تنهایی اعتبارسنجی مستقل مدل روی Historian محسوب نمی‌شود.
 
@@ -1333,10 +1333,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Mode 2 Table 4 graphical savings = 21.13% hot and 19.68% cold. The prose/conclusion target discrepancies remain open and source-literal.
 - Confidential Table S1 was not obtained. This remains aggregate scenario evidence, not stream-level HEN or Historian data.
 
-### Swedish refinery 2020
+### Preem LYR site-wide 212-stream study (2020)
 - Detailed QA: `datasets/Swedish-refinery-2020/QA-REPORT.md`; arithmetic checks: `validation/aggregate-reconciliation.csv`.
 - Aggregate identities reconcile: 1,226−409=817 MW; 650+167=817 MW; 409+25=434 MW. The 146 MW hot/cold inventory difference is not a closed energy-balance residual.
-- 212 streams (122 hot, 90 cold) are reported, but individual rows are unavailable. Preem LYR citations establish source-family linkage only; 2008 vs 2010 screenshot dates mean row-level overlap remains unproven.
+- 212 streams (122 hot, 90 cold) are reported, but individual rows are unavailable. References 44–45 establish the same Preem LYR site lineage; the 2008 vs 2010/2011 date conflict leaves exact snapshot and 212-row overlap unproven.
 
 ### Project-level interpretation
 - These two source packages improve aggregate refinery evidence and literature lineage documentation; they do not supply raw timestamps, tag dictionaries, fouling resistance trends, cleaning events or pressure-drop histories.
@@ -1451,7 +1451,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - EPA: review of available archived primary-source evidence is closed. The archive still lacks the Component 3 Excel workbook, eight Component 4 companion spreadsheets, two standalone Component 2 ACCDBs and attachment-level screened facility submissions 0064–0069. Existing 15 binaries remain a verified subset, not a complete EPA asset mirror.
 - EPA scientific disposition: Component 1 and 2 schema inventories are contextual facility/unit/emissions data, not stream-level HEN data. Component 3 includes nine selected public facility-average transcriptions and aggregate tables, not the complete five-tab workbook/130 submissions; preserve BDL/DLL/ADL and EPA's non-final QA warning. Component 4 memo PDFs are archived; paired spreadsheets remain missing.
 - Swedish: full 2020 article/PDF and repository transcriptions re-reviewed. 90 cold + 122 hot = 212 streams; most exchanger temperatures/loads collected in 2008. Aggregate arithmetic and 28 Table 1 scenario rows are reconciled. The 146 MW hot/cold inventory difference is diagnostic-only, not a closed-network residual.
-- Swedish source lineage to Preem Part I/II is cited, but 2008 versus 2010 source basis and lack of row IDs mean overlap is unproven. Keep records separate.
+- The 2020 Swedish 212-stream paper cites Preem LYR Part I/II, establishing the same site lineage; 2008 versus 2010/2011 source dates and missing row IDs mean exact overlap is unproven. Keep aggregate and row-level records separate.
 - Closeout boundary: available-source review closed for both; EPA attachment acquisition and Swedish 212-row stream-table acquisition remain open. No raw Historian, complete 212-row table, new data rows or independent cross-refinery validation is claimed.
 - No new CI run is claimed for this documentation-only closeout.
 
