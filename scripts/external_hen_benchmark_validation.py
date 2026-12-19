@@ -6,11 +6,14 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 from pta import Stream
 from scripts.independent_pta_validation import independent_interval_targets
 
-ROOT = Path(__file__).resolve().parents[1]
 CASE = ROOT / "datasets/benchmarks/Tjoe-Linnhoff-modified-Case1-2022/streams.csv"
 DTMIN_C = 19.0
 PUBLISHED_QHMIN_KW = 12410.0
