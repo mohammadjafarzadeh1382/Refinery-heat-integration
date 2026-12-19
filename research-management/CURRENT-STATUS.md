@@ -1858,3 +1858,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 
 - Completed an SVG text-label and numeric cross-check for all seven figures against the archived PTA sensitivity, source-version and composite-curve CSVs and the numerical cross-check report. Figures 1/2, 5, 6/7 match at displayed precision; Figure 4 residual labels and diagnostic caveat match the audit; Figure 3 lineage/test wording is consistent.
 - No stale FCP shorthand was found in the SVG text payloads. This is not a visual-render, grayscale, typography or print-size review; those remain open.
+
+## وضعیت ارجاعات — بازبینی ۲۰ دسامبر ۲۰۲۶
+
+- یک دور ممیزی هدفمند ارجاعات در مقدمه و روش‌ها انجام شد: برای مثال‌های lineage پالایشگاه‌ها، سه مورد اصلی مطالعه، روش pinch/PTA، سری داده REF-X و داده Rijeka ارجاعات مجاور اضافه شد.
+- مرجع روش‌شناختی Linnhoff & Hindmarsh (1983), DOI `10.1016/0009-2509(83)80185-7` به BibTeX، CSV، Citation Map و انتهای فهرست منابع اضافه شد.
+- وضعیت فعلی ثبت منابع: **۴۳ BibTeX، ۴۳ ردیف CSV و ۴۳ مرجع شماره‌گذاری‌شده**. شمارش ۴۲ در addendum قبلی snapshot پیشین است.
+- شمارش تقریبی مقاله اصلی اکنون ۱۳٬۵۹۱ توکن جداشده با فاصله است (شامل منابع؛ نه شمارش رسمی واژه ژورنال).
+- اسکن نویسنده/سال برای هر ۴۳ رکورد تطابق متنی پیدا کرد؛ این فقط کنترل حضور ارجاع است و تأیید معنایی تک‌تک ادعاها یا محل دقیق صفحه/جدول نیست.
+- هنوز باید برای تمام اعداد و ادعاهای برگرفته از منبع، locator دقیق صفحه/جدول ثبت و با PDF/HTML ناشر تطبیق داده شود؛ ممیزی تکمیلی Supplementary Material نیز باز است.
+- این تغییرات فقط مستندات/متن مقاله‌اند؛ CI کدنویسی جدیدی برای آن‌ها اجرا نشده است.
