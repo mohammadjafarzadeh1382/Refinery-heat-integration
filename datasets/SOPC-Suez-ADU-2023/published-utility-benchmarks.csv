@@ -1,0 +1,15 @@
+mode,metric,value,unit,source_status,notes
+mode_1,fired_heater_duty,23.94,MW,published_base_case,Without naphtha stabilizer; reformer operating
+mode_1,water_cooling,3.5081,MW,published_base_case,Without naphtha stabilizer
+mode_1,air_cooling,22.586,MW,published_base_case,Without naphtha stabilizer
+mode_1,total_cooling,26.09,MW,published_aggregate,Reported rounded total
+mode_1,hot_utility_target,20.71,MW,published_pinch_target,DeltaTmin approximately 25 C
+mode_1,cold_utility_target,22.86,MW,published_pinch_target,Reported in text; table graphical solution reports 22.8 MW
+mode_1,hot_utility_saving_graphical,13.5,percent,published_retrofit_scenario,Calculated scenario; not measured realized savings
+mode_1,cold_utility_saving_graphical,12.3,percent,published_retrofit_scenario,Calculated scenario; not measured realized savings
+mode_2,total_hot_utility,28.24,MW,published_base_case,23.94 MW fired heater plus 4.3 MW boiler
+mode_2,total_cooling,30.3941,MW,published_base_case,7.8081 MW water plus 22.586 MW air
+mode_2,hot_utility_target,22.2,MW,published_pinch_target,DeltaTmin approximately 25 C
+mode_2,cold_utility_target,24.35,MW,published_pinch_target,Hot/cold pinch temperatures 195/170 C
+mode_2,hot_pinch_temperature,195,C,published_pinch_target,Hot pinch
+mode_2,cold_pinch_temperature,170,C,published_pinch_target,Cold pinch
