@@ -46,7 +46,7 @@ python -m pytest -q tests/test_nrcan_delayed_coker_regression.py
 python scripts/run_nrcan_benchmark_regression.py
 ```
 
-The test reconciles published utility, cross-pinch and selected-project totals; checks segmented 9 barg steam enthalpy accounting; and exercises PTA on the local E2 exchanger pair at ΔTmin=30°C. E2 effective CP values are derived from published duty and terminal temperatures, not measured. This is not a whole-network PTA reproduction. The latent-heat segment is not yet a native PTA cascade object; only its enthalpy accounting is tested.
+The test reconciles published utility, cross-pinch and selected-project totals; checks segmented 9 barg steam enthalpy accounting; and exercises PTA on the local E2 exchanger pair at ΔTmin=30°C. E2 effective CP values are derived from published duty and terminal temperatures, not measured. This is not a whole-network PTA reproduction. EXP-23 subsequently added a native isothermal enthalpy-segment cascade API. The EXP-22 regression itself remains a source-table arithmetic and local E2 pair test, not a whole-network PTA reproduction.
 
 Hosted CI note: NRCan regression runs 50481915638 and 50481953129 failed before runner allocation (runner_id=0, no steps). The implementation is not CI-verified yet.
 
