@@ -21,3 +21,11 @@ A related Springer conference chapter by overlapping authors was published onlin
 The source is an industrial steady-state HEN retrofit case, not a time-series fouling dataset. No stream-level CSV is included because the full text tables and figures have not yet been extracted and verified. The product mass-flow rates in the Springer abstract are product rates, not HEN stream data and must not be used to fabricate stream CP or duties. Do not use abstract-level figures as stream inputs, infer missing CP values, or claim historian/field validation.
 
 Promotion to the normalized dataset registry requires full-text extraction, exact table/figure locators, source-unit preservation, independent duty checks and reconciliation of the complete stream inventory.
+
+
+## Public-access close-out (2026-12-20)
+
+A dedicated access/extraction close-out is recorded at:
+`research-management/DELAYED-COKER-EGYPT-ALAZMI-2024-ACCESS-AND-EXTRACTION-CLOSEOUT-2026-12-20.md`.
+
+The journal preview and SSRN abstract are accessible, but the complete SSRN PDF could not be retrieved in this pass. A third-party Scribd copy of the proceedings volume has contaminated/interleaved extraction and is not accepted as a reliable source for table transcription. The Springer record confirms chapter pages 837–849, but no attributable 36-stream table or exchanger-service table has been recovered. Accordingly, the extraction gate remains **not passed** and this case remains excluded from normalized PTA inputs. No stream values have been inferred or fabricated.
