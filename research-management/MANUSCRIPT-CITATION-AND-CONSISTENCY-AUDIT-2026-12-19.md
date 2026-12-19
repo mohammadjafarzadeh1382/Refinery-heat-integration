@@ -108,3 +108,46 @@ The live Cornell Process Design page identifies **Micah Zuckerman** as author an
 - The NPTEL item remains an undated course tutorial PDF; the course instructor is not asserted to be its individual author.
 - The Cornell worked example is attributed by the page to Towler and Sinnott; verify the exact textbook edition and page before final journal formatting.
 - This resolves bibliographic metadata, not every numerical/source-content claim in the two educational benchmarks.
+
+
+## 10. Full-text audit — Lozano-Santamaria and Macchietto (2022) — 2026-12-19
+
+The publisher full text and PDF material for *Assessment of a Dynamic Model for the Optimization of Refinery Preheat Trains under Fouling* were reviewed (DOI: 10.1080/01457632.2021.1963537). This upgrades the CSV status from abstract-reviewed to full-text-reviewed and materially narrows the permissible novelty claims.
+
+### Model architecture and fouling formulation
+
+- **Model A:** high-fidelity, two-dimensional distributed dynamic shell-and-tube exchanger model, resolving axial and radial effects and including energy balances, heat transfer, fouling/deposit evolution and hydraulic pressure-drop behaviour.
+- **Model B:** lower-order dynamic model, radially distributed but axially lumped, intended to be computationally tractable for optimization.
+- Both models are embedded in a fixed, known HEN topology and exchanger geometry. Network inputs include inlet temperatures, flow rates, enthalpy and physical-property models; outputs include exchanger/network outlet temperatures, duties and pressure drops.
+- The fouling formulation uses the Ebert–Panchal deposition/removal structure: dRf/dt = α Re^(-0.66) Pr^(-0.33) exp[-Ef/(R Tf)] − γτ. The paper explicitly distinguishes fouling resistance from a fouling rate and notes that parameters must be estimated from plant or experimental data. Deposit thickness and hydraulic effects are linked through deposit conductivity/composition assumptions.
+- Operational decisions include continuous flow-split profiles and discrete cleaning allocations/timing. The article describes simultaneous optimization of cleaning schedule and branch flow distribution, with a predictive one-year horizon; the simpler-model decisions are subsequently simulated with Model A.
+
+### Evidence and case-study separation
+
+1. The 37-exchanger/eight-network exercise compares Model B against Model A over estimation/prediction horizons of 90, 180, 270 and 365 days. This is a model-comparison exercise; it must not be described as 37 independent plant historian datasets.
+2. The separate industrial example is the hot end of a real refinery preheat train. It contains five exchanger units (four double-shell exchangers) and reports plant measurements of flow rates and stream temperatures as daily averages over 1,240 days. It is not equivalent to a public, independently downloadable historian cohort.
+3. For the industrial example, the paper reports a 0.31 K average error in crude temperature entering the furnace and a 1.4% difference between Model B's predicted annual operating cost ($13.7 million) and Model A's simulated cost ($13.4 million). These are the paper's model-prediction/simulation comparison results, not results from the present repository.
+4. The article material reviewed exposes exchanger/network specifications and operating-property tables, but no public row-level 1,240-day historian export or explicit data-repository link was located. No definitive standalone data-availability statement was identified in the reviewed material. Therefore the correct register wording is “row-level public series not located in reviewed article material”; do not assert that the authors refused access or that the data are categorically unavailable.
+
+### Lineage and novelty implications
+
+- The 2022 article directly establishes prior art for dynamic refinery preheat-train modelling, Ebert–Panchal fouling dynamics, parameter fitting, cleaning scheduling, flow-split optimization and model-based operational assessment.
+- The 2020 Lozano Santamaria and Macchietto paper develops closed-loop cleaning-schedule stability metrics and applies them to illustrative and industrial refinery-preheat-train cases. It further bounds any claim of novelty in closed-loop schedule stability.
+- Remove or prohibit any “first dynamic refinery fouling model,” “first simultaneous cleaning and flow optimization,” or equivalent first-of-kind claim.
+- The defensible scope of the present manuscript remains the evidence-aware reproduction and audit of published steady-state heat-integration cases, explicit source-lineage and arithmetic qualification, restricted HEN allocation experiments, and a transparent statement of what would be required for independent temporal fouling validation. It is complementary to the dynamic-control literature, not a replacement for it.
+
+### Source locations used for this audit
+
+- Taylor & Francis full-text article: https://www.tandfonline.com/doi/full/10.1080/01457632.2021.1963537
+- Publisher abstract/metadata and article scope: https://www.tandfonline.com/doi/abs/10.1080/01457632.2021.1963537
+- Publisher PDF tables/equations: https://www.tandfonline.com/doi/pdf/10.1080/01457632.2021.1963537
+- 2020 companion full text: https://www.mdpi.com/2227-9717/8/12/1623
+
+### Files updated in this pass
+
+- `references/references.csv`: status changed to `full_text_reviewed`; scope and data-access wording qualified.
+- `references/CITATION-MAP.md`: detailed prior-art boundary added.
+- `manuscript/DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md`: full-text-supported comparative paragraph added to Section 5.5.
+- This audit report: full-text findings and novelty controls recorded.
+
+This review is a source-level literature audit, not an independent reproduction of the authors' simulation or optimization results.
