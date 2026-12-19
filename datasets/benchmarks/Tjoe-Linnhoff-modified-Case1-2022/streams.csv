@@ -1,0 +1,6 @@
+stream_id,role,supply_temperature_C,target_temperature_C,heat_capacity_flow_kW_per_K,source_reported_duty_kW,source_U_kW_per_m2K
+H1,hot,159,77,228.5,18737,0.40
+H2,hot,267,80,20.4,3815,0.30
+H3,hot,343,90,53.8,13611,0.25
+C1,cold,26,127,93.3,9423,0.15
+C2,cold,118,265,196.1,28826,0.50
