@@ -36,7 +36,7 @@ This supports the manuscript's narrow claim that the series is described in the 
 
 ### Apio et al. (2023)
 
-The Taylor & Francis publisher record confirms the article title, five authors, journal, volume/issue, pages, DOI and its application to an actual crude-oil distillation-unit preheating train. This pass verified bibliographic metadata and abstract-level scope only; it did **not** inspect the full article's detailed method, data statement or exact supporting passages.
+The Taylor & Francis publisher record confirms the article title, five authors, journal, volume/issue, pages, DOI and its application to an actual crude-oil distillation-unit preheating train. The publisher full-text endpoint was inaccessible in this audit, so the 2023 article itself remains abstract-reviewed, not full-text-reviewed. A publicly accessible 2020 doctoral dissertation by the same lead author was then examined in full, particularly Chapter 4 (pp. 53–74), as a detailed technical companion/precursor source. Do not silently transfer every thesis detail to the 2023 article without a direct full-text comparison.
 
 ## 4. Remaining bibliography and citation issues
 
@@ -193,3 +193,60 @@ The article presents case parameters, schedules, metrics and results, but the re
 - This audit report: full-text findings recorded.
 
 This review is a source-level literature audit, not a reproduction of the closed-loop optimization experiments.
+
+
+## 12. Full-text technical audit — Apio (2020) dissertation / Apio et al. (2023) article — 2026-12-19
+
+### Source-access distinction
+
+The Taylor & Francis record for Apio et al. (2023), DOI 10.1080/00986445.2023.2202316, verifies the bibliographic metadata and abstract-level scope: constrained Kalman filtering with smoothing is applied to an actual crude-oil distillation-unit preheating train. The publisher full-text endpoint was not accessible in this audit. Therefore the 2023 article remains marked `publisher_abstract_reviewed`, not full-text-reviewed.
+
+A publicly accessible 2020 doctoral dissertation by the same lead author was examined in full: Andressa Apio, *Estimação de parâmetros em tempo real através de filtro de Kalman com janela robusta suavizante e estimadores de estados não lineares*, Universidade Federal do Rio Grande do Sul (2020), Chapter 4, pp. 53–74. This is a detailed technical companion/precursor source for a closely related refinery PHT case. The thesis chapter and 2023 article share the same lead author, estimator family and industrial application; this is a likely shared case lineage, but exact identity of the 2023 article's final dataset is not asserted without direct article full-text comparison.
+
+### Case and data provenance in the dissertation
+
+- The case is a Brazilian refinery crude-distillation preheat train with **five heat exchangers** (HE-1 to HE-5).
+- Process measurements were collected from **OSIsoft PI ProcessBook**; exchanger geometry/equipment parameters came from equipment datasheets.
+- The chapter describes **255 days** of data at a **10-minute sampling interval**. This implies a nominal cadence, not a verified count of complete observations; do not calculate a row count without the actual exported file and missingness audit.
+- The measured variables include hot- and cold-side inlet/outlet temperatures and flow rates. Some temperatures are unavailable, especially around HE-2/HE-4; the estimator reconstructs missing temperatures using the network model and available measurements.
+- The dissertation does not provide the raw row-level PI historian export as a public downloadable dataset. A public dissertation PDF is not equivalent to public access to the underlying operating records.
+
+### Model and estimator details
+
+- Each exchanger uses lumped dynamic energy balances for the tube- and shell-side outlet temperatures, using inlet temperatures, mass flow rates, heat capacities, thermal capacitance/holdup, overall heat-transfer coefficient and LMTD.
+- The overall heat-transfer relation includes inner/outer convective resistances, wall conduction and combined fouling resistance; the chapter defines Rf = Rf,i + Rf,o.
+- **Critical modelling qualification:** the fouling resistance is augmented as a state with **dRf/dt = 0** (Equation 4.14). It is therefore estimated as a quasi-constant/slowly adapting state that absorbs mismatch in the simplified heat-transfer model. It is not a mechanistic deposition/removal kinetic law such as Ebert–Panchal.
+- The state vector comprises Rf, tube-side outlet temperature and shell-side outlet temperature for each exchanger. Across the network, the chapter reports 15 equations, 15 states, 8 output measurements and 19 input measurements; observability is assessed using the Popov–Belevitch–Hautus criterion.
+- The CEKF uses a constrained quadratic estimation problem with state and output bounds, followed by backward Rauch–Tung–Striebel smoothing. The reported smoothing horizon is N=4. The estimator runs forward through the measurements and the smoother uses later measurements to refine earlier state estimates.
+- The chapter states that the implementation was coded in Python 2.7 and the model implemented in JModelica; these are historical software details, not the software stack used in the present repository.
+
+### Assumptions, results and limitations
+
+- Fluid density, viscosity, thermal conductivity and heat capacity are treated as constant for simplification, although the text acknowledges that properties vary with temperature and crude-oil API gravity.
+- The fouling resistance is used to absorb model bias arising from the simplified model and uncertain fluid properties. This makes its estimated trajectory not uniquely attributable to deposit growth alone.
+- Monitoring is interpreted after an initial convergence period; the reported fouling plots begin around day 20.
+- The chapter reports near-zero estimated fouling slopes for HE-3 and HE-4, a slightly positive slope for HE-1, delayed convergence for HE-2 due to missing measurements, and a positive slope for HE-5. For HE-5, the hot-to-cold temperature exchange is reported to decline from about 80 °C to about 60 °C over the 255-day period.
+- The authors explicitly note random variations in estimated Rf and identify unmodelled fluid-property changes as a plausible influence. They recommend better fluid-property information to improve monitoring.
+
+### Novelty and data implications for the present study
+
+- Do not claim novelty for applying a constrained Kalman filter/smoother to monitor fouling and reconstruct missing temperatures in a real refinery preheat train.
+- Do not describe this work as a deposition/removal-kinetics model or as an optimized cleaning-schedule controller; the thesis chapter uses dRf/dt=0 and does not optimize cleaning.
+- Do not claim the 255-day time series is openly downloadable or available to this project. The thesis reports PI ProcessBook as its source but does not publish the row-level historian export.
+- Treat the dissertation and the 2023 article as a likely common case lineage, not two independent refinery datasets.
+- The remaining defensible distinction for the present paper is still evidence-aware reproduction and audit of published steady-state heat-integration cases, with explicit limitations around the acquisition of independent raw temporal historian data.
+
+### Files updated
+
+- `references/references.bib`: added the 2020 doctoral dissertation as a separate citable source.
+- `references/references.csv`: clarified the 2023 article's abstract-only status and added a full-text-reviewed dissertation record with the raw-data limitation.
+- `references/CITATION-MAP.md`: distinguished publisher article scope from dissertation technical detail and recorded the likely shared case lineage.
+- `manuscript/METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md`: added the dissertation to the working reference list.
+- `manuscript/DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md`: added method, data, assumptions, limitations and novelty-boundary analysis.
+
+### Primary source locations
+
+- Apio et al. (2023), Taylor & Francis publisher record and abstract: https://www.tandfonline.com/doi/abs/10.1080/00986445.2023.2202316
+- Apio (2020), UFRGS public doctoral dissertation, Chapter 4, pp. 53–74: https://lume.ufrgs.br/bitstream/10183/218188/1/001122209.pdf
+
+This audit does not reproduce the estimator or independently validate the refinery's process measurements.
