@@ -605,3 +605,68 @@ Primary source:
 - Bayat et al. (2012), DOI: https://doi.org/10.1016/j.enconman.2012.05.003
 - Publisher full-text indexed sections: https://www.sciencedirect.com/science/article/pii/S0196890412002099
 - Author-uploaded article text: https://www.academia.edu/13810006/CFD_modeling_of_fouling_in_crude_oil_pre_heaters
+
+
+## 31. Japanese refinery data lineage: Kansha 2022, Mei 2023 and Fukumoto 2025 — 2026-12-19
+
+### Kansha et al. (2022): primary full-text verification
+
+The full publisher PDF identifies four Japanese oil-company data providers by name: **Cosmo Oil Co., Ltd.; ENEOS Corporation; Idemitsu Kosan Co., Ltd.; and Taiyo Oil Company, Limited**. It describes four refinery plants anonymized as A–D and reports the following counts in Table 1:
+
+| Anonymous refinery | Number of data sets reported | Maximum crude-oil temperature |
+|---|---:|---:|
+| A | 14 | 565 K |
+| B | 12 | 562 K |
+| C | 3 | 533 K |
+| D | 2 | 515 K |
+| **Total** | **31** | — |
+
+Interpretation constraint: the article calls these 31 items “data sets”. They are 31 exchanger/data cases used in its analysis, not 31 independent refinery sites. The four companies correspond to four refinery cases/sites as reported by the authors. The paper does not publish plant names, exchanger tags, raw time-stamped rows, exact date spans, or sampling cadence.
+
+The authors focus correlation analysis on exchangers immediately before the furnace (the last exchangers in the crude-distillation HEN). Inputs include online exchanger variables such as inlet/outlet temperatures and flow rate, with cumulative processed crude volume since cleaning. Overall heat-transfer coefficient is calculated as U = Q/[A·LMTD]. The conventional fouling-resistance expression is R_f = 1/U − 1/U_0, but the authors explicitly modify it to R_f ≈ 1/U because the cleaned baseline U_0 and induction-period duration are difficult to determine consistently. Therefore, the target is **derived from U**, not an independent direct fouling-resistance sensor channel.
+
+Validation is not equivalent to a full raw-data release: the detailed cleaning-time validation is presented for refinery A; among its 14 data sets, seven crossed the stated threshold and were used in the error summary. The raw operational records are not publicly downloadable from the paper.
+
+### Mei et al. (2023): relationship to Kansha
+
+Mei et al. (2023) shares four authors with Kansha et al. (2022): Mei, Kiyomoto, Kato and Kansha. It also concerns data-driven soft sensing of crude-oil fouling in industrial HENs and reports use of real-world industrial data. The overlap in authors, topic and institutional research programme supports a **probable shared research/data-source lineage**. It does not establish that the exact same four refineries, exchanger tags, time windows or rows were reused. The accessible record does not permit an independent plant count or row-level provenance match. Treat Mei 2023 as a related publication within the Kansha research lineage, not as an additional independent refinery dataset, unless a full-text provenance match later demonstrates otherwise.
+
+### Fukumoto et al. (2025): anonymized Japanese case
+
+The full author-uploaded paper identifies Section 3.3 as a case supplied by one member company of the Society of Chemical Engineers, Japan Fouling Prevention Committee. It reports:
+
+- Two anonymized exchangers, labelled A and B, from one refinery.
+- Table 9 operating conditions assembled based on **one year of data**. This does not disclose exact calendar dates or prove that the full year of raw samples is reproduced in the article.
+- Inlet crude velocities: 0.31108 and 0.26069 m/s for exchangers 1 and 2.
+- Crude bulk temperatures: 482.92 and 492.27 K.
+- Shell-side bulk temperatures: 536.59 and 615.99 K.
+- Total heat-transfer coefficients: 172 and 197 (units/table context as reported in the article).
+- Asphaltene and metallic-salt mass fractions were **not measured** for this crude; the Tehran-case values 0.02 and 0.01 were assumed.
+- Reaction kinetic parameters were adjusted by trial and error to fit measured fouling resistance.
+- Figure 14 shows only a small portion of the dataset. The authors describe flow-related fluctuations and sharp drops associated with large-scale fouling-layer detachment.
+
+The provider is confirmed to be a committee member, but the company name, refinery identity, exchanger tags, exact sampling cadence, timestamp count and raw data are not disclosed. The acknowledgement and committee link do not establish that this supplier is one of the four Kansha 2022 companies; that is plausible but unverified. Fukumoto also cites Kansha 2022 and Mei 2023 as prior work, which establishes literature connection, not raw-row identity.
+
+### Cross-publication lineage decision
+
+| Publication/case | Site/provider evidence | Cases reported | Independence decision |
+|---|---|---:|---|
+| Kansha 2022 | Four named Japanese companies; four anonymous refinery plants A–D | 31 data sets across four plants | Four refinery-site cases; not 31 sites |
+| Mei 2023 | Same four core authors; industrial HEN soft-sensor work | Not independently established from accessible full text | Probable same research/data-source lineage; do not add a new site count |
+| Fukumoto 2025 Japanese Section 3.3 | One anonymous committee-member company | Two exchangers, one refinery; one-year basis | One additional *candidate* site lineage; cannot confirm whether it overlaps one of Kansha's four sites |
+| Fukumoto 2025 Tehran Section 3.2 | Directly reuses Bayat 2012 Tehran case | One case | Same Tehran lineage as Bayat 2012, not a new site |
+
+**Count policy:** Do not report five independent Japanese refinery sites by adding four Kansha sites plus one Fukumoto case. The defensible statement is four named-provider refinery cases in Kansha 2022, plus one anonymized Fukumoto refinery case whose overlap with those four is unresolved. The minimum confirmed Japanese site count across these publications is four; the maximum candidate count is five, conditional on Fukumoto's site being distinct. This is a bounded range, not a resolved independent-site count.
+
+### Sources and evidence locations
+
+- Kansha et al. (2022), publisher full-text PDF: https://www.cetjournal.it/cet/22/94/156.pdf
+  - Section 2 and Table 1: four named companies, four refinery plants, 14/12/3/2 data sets.
+  - Equations (1), (3) and (5): U calculation and derived R_f definitions.
+  - Acknowledgement: named committee member companies.
+- Fukumoto et al. (2025), author-uploaded full text: https://www.researchgate.net/publication/384920306_CFD_simulation_of_crude_oil_fouling_from_laboratory-_to_industrial-scale_heat_exchangers_using_a_weak_coupling_approach
+  - Section 3.3 and Tables 9–11: one committee-member refinery, two exchangers, one-year operating basis and assumed foulant fractions.
+  - Figure 14 discussion: only a small portion of the data is shown.
+  - References [20] and [21]: Kansha 2022 and Mei 2023 are cited as prior work.
+- Mei et al. (2023), DOI: https://doi.org/10.1109/JSEN.2023.3317936
+
