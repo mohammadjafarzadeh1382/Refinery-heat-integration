@@ -563,3 +563,21 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 - [ ] PUB-09 تعیین اینکه آیا یک منبع عمومی دیگر با داده چندمبدله و زمان‌مند قابل دریافت است؛ بدون جایگزین‌کردن داده مصنوعی به‌جای داده صنعتی.
 
 **Gate:** SOURCE-FIT REVIEW CLOSED FOR THE LISTED CANDIDATES; RAW HISTORIAN ACQUISITION AND INDEPENDENT INDUSTRIAL VALIDATION REMAIN OPEN.
+
+
+## MANUSCRIPT DEADLINE SPRINT — 2026-12-19 to 2026-12-22
+
+Target: complete, internally auditable manuscript draft by 1405-10-01 (2026-12-22). This sprint does not imply that any manuscript section or new experiment is already complete.
+
+- [ ] MS-01 Freeze eligible cases, source lineage, exclusions and claim-to-evidence matrix.
+- [ ] MS-02 Audit/regenerate all numerical results selected for the paper from committed inputs and scripts.
+- [ ] MS-03 Finalize provenance/dependency, baseline-target and source-conflict tables.
+- [ ] MS-04 Finalize only defensible sensitivity analyses and their bounds.
+- [ ] MS-05 Complete focused literature comparison; novelty remains unconfirmed until screened.
+- [ ] MS-06 Draft Methods and Results from verified outputs.
+- [ ] MS-07 Draft Introduction, Discussion, limitations and conclusions.
+- [ ] MS-08 Prepare figures, captions, references and data/code availability.
+- [ ] MS-09 Run claim-to-evidence, units, citation, reproducibility and licence audit.
+- [ ] MS-10 Deliver complete manuscript draft and unresolved-issues list by 2026-12-22.
+
+Sprint rule: do not expand scope to raw-Historian modelling, full fouling prediction, cleaning optimization or a full CDU MILP result unless the required data and reproducible evidence already exist. A deadline does not justify unsupported claims.
