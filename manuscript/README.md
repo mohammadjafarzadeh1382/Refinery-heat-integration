@@ -6,14 +6,14 @@
 
 ## Assembled master manuscript
 
-- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,454-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 42-record working bibliography is now rendered from the central BibTeX register; all 42 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
+- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,459-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 42-record working bibliography is now rendered from the central BibTeX register; all 42 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
 - `MAIN-MANUSCRIPT-DRAFT-v0.1.md` is superseded and retained as a historical pointer only.
 
 ## Draft sections
 
 | Manuscript section | File | Status |
 |---|---|---|
-| Abstract | [ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | 209-word evidence-bounded abstract; within a common 250-word ceiling, but journal-specific format remains to be confirmed |
+| Abstract | [ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | approximately 214-word evidence-bounded abstract; within a common 250-word ceiling, but journal-specific format remains to be confirmed |
 | 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with recent super-targeting, cleaning-schedule and real-time HEN monitoring prior art; author and source-page review required |
 | 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with restricted HEN formulation, corrected section order and reference placement; final citation and technical review required |
 | 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Updated 2026-12-19 with EXP-21 outcomes, sequential subsection numbering and primary-source citations; figure/table freeze and cross-check against raw outputs remain |
