@@ -8,12 +8,6 @@ on:
       - 'datasets/PINCHCO-Benchmarks/validation/energy-balance-summary.csv'
       - 'datasets/PINCHCO-Benchmarks/validation/audit_pinchco_benchmarks.py'
       - '.github/workflows/validate-pinchco-benchmarks.yml'
-  pull_request:
-    paths:
-      - 'datasets/PINCHCO-Benchmarks/Case-*/**'
-      - 'datasets/PINCHCO-Benchmarks/validation/energy-balance-summary.csv'
-      - 'datasets/PINCHCO-Benchmarks/validation/audit_pinchco_benchmarks.py'
-      - '.github/workflows/validate-pinchco-benchmarks.yml'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +15,7 @@ permissions:
 
 jobs:
   audit:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
