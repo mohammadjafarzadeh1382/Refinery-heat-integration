@@ -114,3 +114,6 @@ The page/table audit below supersedes any less precise locator wording in the wo
 | Fouling prior-art: Rijeka 61,170 rows | Ujević Andrijić & Rimac (2025), exchanger geometry Table 1, printed p. 9; data collection and Table 2, printed p. 10; Data Availability Statement, printed p. 30 | One exchanger, 5-minute sampling, 61,170 points; data on request, not public raw data. |
 
 Open locators: Rahouma (2022) original stream/target tables; Rashed (2024) exact table and cross-version row comparison; Eltnay (2026) printed page; all substantive Supplementary Material citations. See references/CITATION-MAP.md for the detailed log.
+
+
+| Fouling prior-art: 1,240-day refinery case | Lozano-Santamaria & Macchietto (2020), Section 6.1, Figs. 14–15, Appendix A Tables A2–A3 | Five exchanger units/four double-shell units represented as nine; measured inlet flow/temperature data are daily averages over 1,240 days. The closed-loop plant is simulated with the predictive model under controlled parameter mismatch. Do not equate this with a public raw Historian series or measured output trajectory for all 1,240 days. |
