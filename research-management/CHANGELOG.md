@@ -406,7 +406,7 @@
 
 ## 2026-12-19 — main manuscript compression
 
-- Reduced the assembled main manuscript from approximately 17,248 to 13,131 words (11,852 before references) by moving extended prior-art and case-lineage material into a separate 5,130-word Supplementary Material draft.
+- Reduced the assembled main manuscript from approximately 17,248 to 13,082 words (11,852 before references) by moving extended prior-art and case-lineage material into a separate 5,130-word Supplementary Material draft.
 - The main Discussion retains the key prior-art boundaries and concise source-lineage summaries with citations; detailed records remain preserved in the supplement.
 - Synchronized the modular Discussion draft and updated its claim-control checklist. The supplement and main text are linked from the manuscript workspace README and research dashboard.
 - No numerical results were removed or changed in this compression; the selected numerical text-to-output audit remains applicable to the retained Results and HEN discussion claims.
