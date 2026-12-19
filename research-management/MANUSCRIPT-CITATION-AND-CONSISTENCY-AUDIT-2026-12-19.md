@@ -670,3 +670,38 @@ The provider is confirmed to be a committee member, but the company name, refine
   - References [20] and [21]: Kansha 2022 and Mei 2023 are cited as prior work.
 - Mei et al. (2023), DOI: https://doi.org/10.1109/JSEN.2023.3317936
 
+
+
+## Ren et al. (2025) reference [39]/[40] retrieval audit — 2026-12-19
+
+### Verified from the publisher preview
+
+Ren, Chao; Han, Jie; Sun, Lin; Yang, Chunhua. “A deposition–removal-informed hybrid temporal model for online fouling estimation of industrial heat exchangers under parameter variability and nonstationarity.” *Energy* 337 (2025), 138367. DOI: https://doi.org/10.1016/j.energy.2025.138367
+
+The publisher preview explicitly states that the study evaluates three real-world heat-exchanger fouling datasets. The first two are crude-oil fouling datasets attributed to references [39] and [40]; the third is crystalline fouling data collected at an alumina plant in southwest China during sodium-aluminate-solution evaporation. The accessible preview exposes the reference list only through [32] and indicates 40 references in total. Thus the exact bibliographic identities of [39] and [40] cannot be verified from the accessible publisher preview.
+
+### Retrieval attempts and result
+
+- Publisher ScienceDirect article preview: https://www.sciencedirect.com/science/article/abs/pii/S0360544225040095
+  - Section 4 / “Simulation setup” snippet explicitly maps the two crude-oil datasets to [39] and [40].
+  - Public preview shows “References (40)” but only entries [1]–[32] are exposed in the retrieved page text; no [39]/[40] bibliographic entries are visible.
+- OUCI bibliographic record: https://ouci.dntb.gov.ua/works/96GKOpRN/
+  - Confirms the article metadata and total reference count (40); the record was not accessible for extraction of the complete reference list in this retrieval.
+- RePEc/EconPapers record: https://econpapers.repec.org/article/eeeenergy/v_3a337_3ay_3a2025_3ai_3ac_3as0360544225040095.htm
+  - Confirms bibliographic metadata and links to the publisher record; does not expose the full [39]/[40] entries in the retrieved content.
+- Search results for related Ren publications and citing papers did not establish the identities of [39] and [40]. Bibliographic entries [39]/[40] found in unrelated citing articles were not treated as references from Ren et al.; citation numbering is local to each paper and must not be conflated.
+
+### Current determination
+
+**References [39] and [40] remain unresolved.** Do not infer that either is Bayat, Kansha/Mei, Rijeka, Apio, Dologlu or any other previously reviewed case. The fact that Ren et al. call both source datasets “crude oil fouling” is not enough to identify a refinery, exchanger, dataset, or overlap.
+
+The 2026 Ren et al. multi-period cleaning-adaptation paper shares lead authors Chao Ren and Jie Han, but shared authorship does not prove that it is one of the source datasets in [39]/[40]. No site/exchanger/time-window identity match is established.
+
+### Next evidence required
+
+1. Obtain the publisher PDF/full text or a complete author manuscript for Ren et al. (2025), including references [33]–[40] and Table 1.
+2. If full text remains unavailable, request the complete reference list and dataset provenance from the corresponding author; no correspondence has been sent.
+3. Once [39]/[40] are recovered, record title, authors, DOI, site identity, exchanger count, time span, cadence, sample count, target derivation and raw-data availability before assigning lineage.
+4. Keep both Ren crude-oil datasets as **unresolved source lineages**, not independent refinery sites, until the provenance is checked.
+
+**Source review status:** publisher preview and public bibliographic indexes reviewed; full-text bibliography and underlying datasets not obtained.
