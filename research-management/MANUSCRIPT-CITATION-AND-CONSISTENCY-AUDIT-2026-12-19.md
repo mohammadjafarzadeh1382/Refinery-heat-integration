@@ -1237,3 +1237,10 @@ Abo-mousa et al. (2023), *Graphical analysis and revamping of crude distillation
 ### 41.3 Separate Egyptian refinery case: Hussein et al. (2021)
 Hussein et al. describe a Middle East Petroleum Refinery illustrative CDU with ten exchangers, crude feed entering the HEN at 25°C and 15 atm and reaching 220°C before the furnace; the article reports 96.29 MW actual versus 67.83 MW target total utilities (37.84→23.61 MW hot; 58.45→44.22 MW cold). The paper uses Aspen HYSYS 10.1 / Energy Analyzer and a Peng–Robinson fluid package. Its accessible PDF does not provide a complete machine-readable stream table or historian export. Although one author is affiliated with an institute in Suez, that does not prove that the case is SOPC or the same plant as the 2023 case. It is registered as a separate, site-unresolved Egyptian refinery case.
 
+
+### 41.4 Internal numerical discrepancies to preserve
+
+The accessible 2023 article contains small but material inconsistencies between prose, component sums and its result table:
+- Mode 1 cooling: prose components 3.5081 MW water + 22.586 MW air sum to 26.0941 MW (rounded to 26.09 MW), while Table 3 reports base-case cold utility of 25.816 MW. Do not treat these as identical; retain both source-reported values and flag the 0.2781 MW difference.
+- Mode 2 hot utility: the stated components 23.94 MW fired heater + 4.30 MW boiler sum to 28.24 MW, while the conclusion reports 28.28 MW. Preserve the discrepancy (0.04 MW) rather than silently correcting the source.
+- The article's narrative uses multiple modeling/reporting baselines (plant base, simulated base, graphical solution, Aspen solution). These must remain separate columns in any future extraction.
