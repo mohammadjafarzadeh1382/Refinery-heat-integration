@@ -110,10 +110,13 @@ The page/table audit below supersedes any less precise locator wording in the wo
 |---|---|---|
 | C-03 Shiraz stream table | Khorshidi et al. (2016), Table I, printed p. 1270 | Five hot + two cold streams. The paper says stream duties are calculated from extracted operating temperatures/flow data; they are source-calculated values, not independent measured duties. |
 | C-05 Zawiya CDU 2026 targets | Ali et al. (2026), Table 1, printed pp. 157–158; Table 2, printed p. 163 | Nine-stream input table and reported ΔTmin/utility/recovery values checked in the full publisher PDF. |
-| C-06 Zawiya publication lineage | Ali et al. (2026), Introduction, printed p. 155, explicitly links Rahouma et al. (2022) to the same crude-distillation unit; Rashed et al. (2024) journal page identifies the same Zawiya plant and shares authors with Ali et al. (2026). | Same-site lineage; exact Rashed stream-table comparison remains open. |
+| C-06 Zawiya publication lineage | Ali et al. (2026), Introduction, printed p. 155, explicitly links Rahouma et al. (2022) to the same crude-distillation unit; Rashed et al. (2024), Table 1, printed pp. 112–113, has all nine stream rows and thermal values identical to Ali et al. (2026), Table 1, printed pp. 157–158; the two publications share authors and site. | Exact 2024/2026 nine-stream table identity verified; original 2022 row-by-row comparison remains open. |
 | Fouling prior-art: Rijeka 61,170 rows | Ujević Andrijić & Rimac (2025), exchanger geometry Table 1, printed p. 9; data collection and Table 2, printed p. 10; Data Availability Statement, printed p. 30 | One exchanger, 5-minute sampling, 61,170 points; data on request, not public raw data. |
 
 Open locators: Rahouma (2022) original stream/target tables; Rashed (2024) exact table and cross-version row comparison; Eltnay (2026) printed page; all substantive Supplementary Material citations. See references/CITATION-MAP.md for the detailed log.
 
 
 | Fouling prior-art: 1,240-day refinery case | Lozano-Santamaria & Macchietto (2020), Section 6.1, Figs. 14–15, Appendix A Tables A2–A3 | Five exchanger units/four double-shell units represented as nine; measured inlet flow/temperature data are daily averages over 1,240 days. The closed-loop plant is simulated with the predictive model under controlled parameter mismatch. Do not equate this with a public raw Historian series or measured output trajectory for all 1,240 days. |
+
+
+| Zawiya CDU 2024/2026 data lineage | Rashed et al. (2024), Table 1, printed pp. 112–113; Ali et al. (2026), Table 1, printed pp. 157–158 | All nine stream rows (six hot, three cold) and Ts/Tt/CP/ΔH values match exactly in the publisher PDFs inspected. Treat as one data lineage, not two independent refinery datasets. The original 2022 Rahouma table still requires row-by-row comparison. |
