@@ -95,3 +95,10 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 | Preem Lysekil whole-refinery inventory methodology and source-quality limitations | `PreemLysekilPinchAnalysis2013` | 2013 report Sections 2.1–2.2: snapshot provenance, estimation of missing flow/physical properties, stream-duty method, uncertainty sources and aggregate energy balance. The complete workbook is held by CIT Industriell Energi; do not claim it is publicly downloadable. |
 | Selected Preem process-stream transcription | `PreemLysekilPinchAnalysisPartII2014` | 2014 report Tables 5 and 6: ICR 810 and MHC 240 stream descriptions, hot/cold classification, Tin, Ttarget and duty. These are selected unit tables, not the complete refinery inventory. |
 | Swedish refinery 212-stream constrained heat-integration case | `SwedishRefinery212Streams2020` | 2020 Energies article: 90 cold + 122 hot streams; 1,226 MW cold duty and 1,372 MW hot duty. Use as an aggregate benchmark and for published system-aggregation constraints only; no complete 212-row stream table or raw historian export was located in the reviewed full text. Do not assume it is Preem Lysekil without primary-source proof. |
+
+
+### Archived Preem transcription
+
+| Dataset path | Source / permitted use |
+|---|---|
+| `datasets/Preem-LYR-2014/selected-streams-ICR810-MHC240.csv` | 31 rows transcribed from 2014 report Tables 5–6 (19 ICR 810; 12 MHC 240). Published Tin, target temperature and duty are preserved; apparent Cp-flow is explicitly derived and is not a measured physical property. See adjacent README for exclusions and limitations. |
