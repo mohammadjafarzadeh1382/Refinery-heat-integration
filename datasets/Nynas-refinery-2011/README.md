@@ -46,3 +46,18 @@ The m·Cp·ΔT comparison is a consistency check, not independent measurement va
 This is a useful published distillation-section case for Pinch analysis, stream-classification tests, canonical-data integration and provenance-aware quality screening. It is not raw PI historian data, does not include timestamps or longitudinal variation, and is not suitable as a fouling/cleaning time series. Some rows are simulated and one specific-heat value is derived.
 
 See `SCIENTIFIC-SUITABILITY-REVIEW.md` for the detailed interpretation, period ambiguity, stream 9 conflict, provenance classes and limitations.
+
+
+## PTA full-table regression (2026-12-19)
+
+The 22-row Table 5 segment inventory is now exercised by the segmented PTA engine. The run derives heat-capacity flow from the table's published mass flow and mass-specific Cp, retains the original source Hot/Cold label, and normalizes role from temperature direction for the calculation. Stream 9 remains flagged as a source-label conflict. The 10°C ΔTmin is an explicit analysis scenario, not a source-reported optimum.
+
+Segments 5B, 10B and 11B remain finite-span high-CP HYSYS-simulated records; they are not silently reclassified as exact isothermal latent segments. The new engine's exact isothermal event support is tested separately using the NRCan BFW sensible/latent steam split.
+
+Run:
+```bash
+python -m pytest -q tests/test_nynas_pta_benchmark.py
+python scripts/run_nynas_pta_benchmark.py --dtmin 10
+```
+
+The Nynas full-table PTA is a distillation-area stream-segment analysis, not a full refinery HEN topology or raw Historian validation. The independent numerical oracle is a separate test implementation, not a third-party solver. Hosted CI verification is pending until the workflow run executes the new tests and runner successfully.
