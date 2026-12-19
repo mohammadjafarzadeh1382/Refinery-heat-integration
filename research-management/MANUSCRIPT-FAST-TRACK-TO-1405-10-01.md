@@ -1,0 +1,152 @@
+# Manuscript fast-track plan — deadline 1405-10-01
+
+**Created:** 2026-12-19  
+**Target:** complete, internally auditable manuscript draft by 1405-10-01 (2026-12-22).  
+**Repository:** `mohammadjafarzadeh1382/Refinery-heat-integration`  
+**Branch:** `feature/pta-engine-v0.1`  
+**Status:** ACTIVE — deadline-critical plan, not evidence that the manuscript is complete.
+
+## 1. Delivery definition
+
+By the deadline, deliver a complete manuscript draft with title, abstract, keywords, introduction, literature positioning, methods, results, discussion, limitations, conclusions, references, tables, figures and a reproducibility/availability statement. It must pass an internal claim-to-evidence audit. Journal-specific formatting and external peer review may remain after the deadline unless explicitly completed.
+
+No submission, acceptance, Q1 status or independent industrial validation is promised.
+
+## 2. Scope freeze — protect scientific defensibility
+
+### Core paper
+
+A provenance- and consistency-aware assessment of published refinery heat-integration evidence and its effect on reproducible Pinch targets.
+
+The paper's evidence chain is:
+
+`source lineage and field provenance → dependency/independence classification → source-preserving QA → admissible case calculations → Pinch/utility targets → bounded sensitivity → decision and claim limits`
+
+### Candidate cases and permitted use
+
+- **Shiraz distillation 2016:** seven-stream published case; duties were calculated by the source authors from operating inputs. Use for targeting and arithmetic/source-dependency analysis, not independent duty validation.
+- **Zawia reformer 2026:** seven-stream published operating-data transcription; use for targeting and the existing ΔTmin grid. Preserve the source's stated limits and table/prose discrepancies.
+- **Zawiya CDU 2026:** nine-stream published case; use for targeting and the existing source-version/printed-precision sensitivity. Treat 2022/2024/2026 publications as one lineage, not independent plants.
+- **Kaduna VDU 2021:** retain only if its current source QA and reproducible PTA output meet the same inclusion criteria; otherwise move it to supplementary/regression evidence.
+- **Preem LYR Part II:** optional secondary benchmark of 31 published rows, only if the existing normalized data and QA are ready. It is not the full refinery inventory.
+- **Swedish refinery 2020:** aggregate comparison only; never reconstruct or invent the missing 212-row table.
+- **PINCHCO Case 23 C10:** quarantine the conflicting row; use only as a labelled source-conflict example, not in the primary baseline.
+- **Fouling evidence (EORC/Esfahan, REF-X, Rijeka):** literature/context and data-readiness analysis only unless all model inputs are available and traceable. No time-series ML, pseudo-Historian, temporal holdout or refinery fouling validation claim.
+
+### Explicit exclusions from the deadline-critical core
+
+- Full CDU above-pinch MILP solution: EXP-21L/21N remains NOT_SOLVED; LP relaxation is not an integer-feasible network. Do not present it as a solved HEN design.
+- Full cleaning-schedule optimization, economic optimum, carbon optimum and hydraulic optimization unless independently executable, fully parameterized results already exist.
+- Any claim of raw refinery Historian acquisition, independent cross-refinery validation, real-time prediction or field validation.
+- Any pooled multi-plant time series or independence claim for repeated publications of one refinery.
+
+If the fouling layer cannot pass input sufficiency and validation gates immediately, it is removed from the core title, abstract, hypotheses and conclusions; it may appear as a bounded evidence-gap discussion.
+
+## 3. Evidence and result freeze gates
+
+Before writing numerical claims, freeze:
+1. exact branch commit and source file versions;
+2. eligible case list, lineage and inclusion/exclusion reasons;
+3. units, ΔTmin, CP assumptions, stream boundary and sign convention;
+4. source-reported vs transcribed vs source-calculated vs project-calculated fields;
+5. the precise distinction between independent checks and arithmetic identities;
+6. all solver classifications (FEASIBLE / INFEASIBLE / NOT_SOLVED) without reinterpretation;
+7. all sensitivity ranges and whether they are source-supported, printed-resolution or illustrative scenarios;
+8. hashes and deterministic regeneration status for every reported table/figure.
+
+A zero energy-identity residual is an arithmetic consistency check, not independent sensor validation.
+
+## 4. Three-day execution sequence
+
+### 2026-12-19 — scope and evidence freeze
+- Reconcile CURRENT-STATUS, checklist, experiment register, evidence register and changelog.
+- Freeze core cases and create a claim-to-source matrix.
+- Inventory all existing PTA outputs, sensitivity outputs, figures and CI artifacts; identify missing or conflicting results.
+- Decide whether any fouling model result meets input-sufficiency criteria. Default to exclude if not proven.
+- Produce a manuscript outline and table/figure plan.
+
+**Exit gate:** every proposed result has a source, code/output path, units, assumptions and limitation.
+
+### 2026-12-20 — numerical synthesis and methods/results
+- Regenerate eligible case results from committed scripts and frozen inputs.
+- Reconcile ΔTmin and source-version comparisons; distinguish baseline from sensitivity.
+- Produce final case-comparison tables, provenance/dependency table, data-readiness matrix and sensitivity plots.
+- Draft Data and Methods, Results, and figure captions directly from verified outputs.
+- Recheck all energy balances, numerical precision, and status labels.
+
+**Exit gate:** no number appears in the manuscript without a traceable output or source citation.
+
+### 2026-12-21 — literature, interpretation and complete draft
+- Complete a focused, transparent literature search and comparison against the closest prior studies; do not call it PRISMA/systematic unless the screening protocol and counts are actually complete.
+- Draft Introduction, related work, Discussion, limitations, conclusions and data/code availability.
+- Add a claim-to-evidence matrix and references with verified DOI/URLs.
+- Prepare abstract and keywords only after the results are fixed.
+
+**Exit gate:** full manuscript exists and all major claims have supporting evidence.
+
+### 2026-12-22 — audit and delivery
+- Run a complete source/citation/units/figure/table consistency audit.
+- Check reproducibility commands, code commit, dataset licences and repository availability.
+- Remove unsupported novelty, industrial validation, optimization and generalization claims.
+- Deliver a complete manuscript draft and a short unresolved-issues list.
+
+**Exit gate:** internally defensible complete draft delivered; unresolved limitations are explicit.
+
+## 5. Required manuscript structure
+
+1. Title
+2. Abstract
+3. Keywords
+4. Introduction and motivation
+5. Related work and contribution boundary
+6. Evidence corpus, source lineage and provenance taxonomy
+7. Methods: source QA, dependency classification, Pinch targeting and sensitivity
+8. Results: case eligibility, evidence quality, energy targets, source conflicts and sensitivity
+9. Discussion: implications for engineering decisions and data readiness
+10. Limitations and threats to validity
+11. Conclusions
+12. Data/code availability
+13. References
+14. Supplementary information: case-level source matrix, detailed QA, solver diagnostics and reproducibility instructions
+
+## 6. Mandatory tables and figures
+
+- Table 1: case lineage, source, plant/unit boundary, data class and permitted use.
+- Table 2: field-level provenance and independent/non-independent checks.
+- Table 3: baseline Pinch targets by eligible case and common ΔTmin conditions.
+- Table 4: source conflicts, quarantined records and effect on admissible calculations.
+- Table 5: sensitivity design, input ranges, target changes and interpretation.
+- Figure 1: evidence-to-decision workflow.
+- Figure 2: case/source-lineage map.
+- Figure 3: composite curves or utility-target comparison for eligible cases.
+- Figure 4: source-version/printed-precision sensitivity, only where supported.
+- Supplementary: energy-balance residuals, full parameter register, solver status and CI evidence.
+
+Do not generate a figure merely to fill the list; omit any item whose data and derivation are not verified.
+
+## 7. Immediate task order
+
+1. Update the live status dashboard to this deadline and scope.
+2. Build the manuscript claim-to-evidence matrix.
+3. Audit the current committed numerical outputs and identify the minimum missing experiment set.
+4. Freeze case eligibility and remove unvalidated model components.
+5. Generate manuscript tables/figures.
+6. Write methods/results first, then introduction/discussion, then abstract.
+7. Perform final integrity audit.
+
+## 8. Acceptance checklist
+
+- [ ] Complete manuscript draft exists in the repository.
+- [ ] Every reported value is traceable to a source or reproducible output.
+- [ ] Every source is correctly classified and cited.
+- [ ] Repeated publication lineages are not counted as independent plants.
+- [ ] Source-derived values are not presented as independent measurements.
+- [ ] Solver NOT_SOLVED results are not described as infeasible or optimal.
+- [ ] No raw Historian or independent industrial validation claim is made.
+- [ ] Figures and tables regenerate from committed inputs/scripts or are clearly source-transcribed.
+- [ ] Limitations and data gaps are explicit.
+- [ ] Internal review checklist is complete.
+
+## 9. Risk statement
+
+The three-day target is aggressive. The defensible route is a narrower, complete paper on evidence-aware refinery heat-integration assessment, not an incomplete paper claiming a fully integrated fouling-aware optimizer. If a critical result cannot be reproduced by the deadline, it is excluded or labelled unresolved rather than estimated or fabricated.
