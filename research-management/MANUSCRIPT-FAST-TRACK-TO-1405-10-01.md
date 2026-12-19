@@ -154,3 +154,23 @@ Do not generate a figure merely to fill the list; omit any item whose data and d
 ## 9. Risk statement
 
 The three-day target is aggressive. The defensible route is a narrower, complete paper on evidence-aware refinery heat-integration assessment, not an incomplete paper claiming a fully integrated fouling-aware optimizer. If a critical result cannot be reproduced by the deadline, it is excluded or labelled unresolved rather than estimated or fabricated.
+
+## Live checkpoint — 2026-12-20 (supersedes earlier checkpoint counts)
+
+- Main assembled draft: 13,504 whitespace-separated words including the 42-record working bibliography; abstract: 225 words. This is an internal review draft, not submission-ready.
+- Added two literature HEN benchmark cases from Xu et al. (2022), DOI 10.3390/pr10081459. Case 1 and Case 2 each pass their stated utility-target tolerances; both are cases from one paper and do not constitute independent refinery validation.
+- Added independent shifted-interval implementation cross-check (3 source datasets, 7 executions, max absolute difference 0 kW) and property-based tests (9 passed in CI run 50531995317). These checks use the same published/transcribed source inputs.
+- Corrected EXP-21D/EXP-21L scope: 180 total edges across above- and below-pinch regions in EXP-21D (90+90); 90 above-pinch edges in EXP-21L. These are different model scopes.
+- Claim-to-evidence matrix, citation audit, current status, manuscript README and PR description synchronized to the 20 December state.
+- Current HTML preview is stale and must be regenerated before use as a current manuscript artifact.
+- PR #3 remains Draft / Open / Unmerged. No merge or submission has occurred.
+
+### Remaining deadline-critical work
+1. Sentence-level citation-to-source verification and exact page/table pointers for numeric claims.
+2. Resolve Shiraz pagination metadata; complete NPTEL/Cornell metadata only from verifiable primary records.
+3. Clean-checkout regeneration of PTA reference cases and hash comparison.
+4. Final source-data/caption/grayscale/print-size audit of all seven SVG figures.
+5. Regenerate standalone/current HTML from the synchronized main manuscript and supplement.
+6. Independent technical review if available; otherwise disclose the single-reviewer limitation.
+
+**Submission caution:** the announced 1 Dey 1405 deadline is imminent. No verified extension has been established; conference-template compliance and submission itself remain uncompleted.
