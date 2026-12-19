@@ -1205,7 +1205,7 @@ A second Preem Lysekil source was recovered and checked: Cristina Murcia Mayo (2
 ### 39.2 Limits and lineage rules
 - The HCU appendix is a published process-stream table, not a timestamped historian export.
 - The public table does not provide the complete synchronized pressure, composition, mass-flow, Cp/enthalpy, and paired exchanger-side measurement matrix needed for independent measured energy-balance closure.
-- The 18/19-row HCU appendix and the 31-row 2014 selected ICR/MHC table are same-refinery literature records but distinct publication scopes; do not sum them into a single stream count without mapping overlaps.
+- The 19-row HCU appendix and the 31-row 2014 selected ICR/MHC table are same-refinery literature records but distinct publication scopes; do not sum them into a single stream count without mapping overlaps.
 - The 2020 Swedish refinery paper reporting 212 thermal streams (90 cold, 122 hot) is a distinct case in the current evidence register. Its full text does not establish that it is Preem Lysekil; do not label it as Preem or merge its lineage.
 - Therefore, the claim "212 Preem streams" is unsupported by the sources reviewed. The defensible wording is "a separate Swedish refinery study reports 212 streams"; site identity remains unverified.
 
