@@ -273,3 +273,9 @@ The authoritative 47-record inventory, folder-alias crosswalk, review-status cou
 - 47 pre-existing QA-named documents were reviewed; 15 standardized QA/alias reports were added, giving 62 current QA-named artifacts across 46 first-level folders. industrial-case-studies remains a container-only folder; its two child case studies have individual README files and no complete machine-readable stream tables.
 - Root README navigation is now present in all 47 first-level folders. Presence of a QA report does not mean scientific acceptance or raw-data validation; see each report's scope and disposition.
 - Scientific blockers remain: no authorized raw refinery Historian cohort, no independent cross-refinery validation, unresolved source discrepancies, and source-specific licence restrictions.
+
+## Public refinery source-fit decision — 2026-12-19
+
+- [Comparative scientific suitability review](../research-management/PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md) covers EORC/Esfahan, Preem LYR, Swedish refinery 2020, EPA ICR, Algiers refinery and synthetic FCCU/OIL-019.
+- Recommended roles: EORC for published fouling-behaviour comparison; Preem Part II (31 source-table rows) for limited HEN reproduction; Swedish 2020 for aggregate energy-targeting checks; EPA for context only; Algiers as secondary fouling evidence; OIL-019 for software tests only.
+- The EORC 1,256-day series, full Preem workbook and Swedish 212-row stream table remain unavailable as complete public row-level datasets. No raw refinery Historian dataset is claimed acquired.
