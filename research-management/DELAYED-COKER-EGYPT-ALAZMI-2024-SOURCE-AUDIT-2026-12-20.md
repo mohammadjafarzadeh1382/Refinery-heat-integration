@@ -15,18 +15,42 @@ Alazmi, R. H., Gadalla, M., Wang, B., Shahin, M., Elazab, H. A., Majozi, T., & A
 - The journal abstract reports 29 exchanger units and approximately 36 process streams.
 - The process converts vacuum residue into LPG, naphtha, light gas oil, heavy gas oil and coke.
 - Journal abstract results: 4.72 MW hot-energy savings; 4.83 MW equivalent electricity savings; annual energy-cost savings of US$3,390,388; capital investment US$321,819; annual CO2 reduction 32,184 t; relative energy and carbon reductions of 11% and 13%.
-- The SSRN preprint describes the unit as dating from 2000 and rounds the savings to 4.8 MW hot energy and 4.8 MW equivalent electricity. These are version/rounding differences for the same case, not independent observations. Use the final journal abstract values for citation, while preserving the preprint values only in provenance notes.
+- The SSRN preprint describes the unit as dating from 2000 and reports 4.8 MW hot-energy savings and 4.8 MW equivalent electricity savings. It reports the same cost, capital and CO2 values as the final journal abstract, with rounded energy values. A related 2024 Springer chapter by overlapping authors reports the same 29-unit/36-stream case size but different annual cost and CO2 savings; see the cross-publication reconciliation below. Do not treat the chapter, preprint and journal article as independent cases.
 - The publisher's indexed Results snippet identifies a proposed modification replacing hot-utility exchangers E-27, E-28 and E-29 with heat integration below the pinch using stream #11.
 - The article describes Pinch Analysis and a commercial simulation package among its methods. The introduction also describes the proposed graphical revamp procedure as not requiring commercial simulation packages. Until the full Methods section is inspected, do not characterize the simulation package's precise role.
 - Acknowledgement in the publisher record identifies Zhejiang “Pioneer” and “Leading Goose” R&D Program 2024C04049.
 
+
+## Additional publication in the same Egyptian delayed-coker research lineage
+
+A related Springer conference chapter was located and its publisher abstract inspected:
+
+Shahin, M., Elazab, H. A., Gadalla, M., Majozi, T., & Ashour, F. (2024). “Maximizing Energy Efficiency in Petroleum Refining: Case Study—Delayed Coker Unit in an Egyptian Refinery.” In *Engineering Solutions Toward Sustainable Development*, pp. 837–849. https://doi.org/10.1007/978-3-031-46491-1_53. First online 17 January 2024; proceedings of IWBBIO 2023.
+
+The chapter abstract independently reports 29 exchanger units and 36 process streams, matching the headline network size in Alazmi et al. (2024). It also reports product mass flow rates: LPG 6.6 t/h, naphtha 12.1 t/h, LGO 35.6 t/h, HGO 48.9 t/h and coke 44.1 t/h. Its reported outcomes are 4.8 MW hot-utility savings, US$3,128,854/year energy-cost savings and 13,426 t/year CO2 reduction.
+
+### Cross-publication discrepancies
+
+The chapter and journal article share the same Egyptian delayed-coker case description and exactly the same 29-unit/36-stream count, and have overlapping authors. They must be treated as one probable case/research lineage, not independent refinery observations. Exact row-level identity of their underlying input tables has not been demonstrated.
+
+The reported outcome figures differ materially:
+- Hot utility saving: chapter 4.8 MW; journal article 4.72 MW.
+- Annual energy-cost saving: chapter US$3,128,854; journal article US$3,390,388.
+- Annual CO2 reduction: chapter 13,426 t; journal article 32,184 t.
+- The journal abstract additionally reports 4.83 MW equivalent electricity savings and US$321,819 capital investment; these values are not present in the chapter abstract inspected.
+
+The preprint abstract reports 4.8 MW hot-energy savings, 4.8 MW equivalent electricity savings, US$3,390,388/year cost savings, US$321,819 capital investment and 32,184 t/year CO2 reduction. It therefore aligns with the journal abstract on cost, capital and CO2, while rounding the energy values. The chapter's cost and CO2 figures are not a simple rounding of the journal values. No explanation for these differences is available in the accessible abstracts; do not silently harmonize them or select one as a corrected value. Retain each value with its own source/version and flag the discrepancy for full-text reconciliation.
+
+The chapter is subscription-only at Springer in the accessible record. Its abstract provides production flow rates, but not the 36-row process-stream table, exchanger duties, temperatures, CP values, ΔTmin or utility-target tables. Product mass flow rates are not substitutes for HEN stream mass flow rates.
+
 ## Full-text and extraction status
 
-The publisher abstract and indexed section snippets were inspected. The 26-page SSRN preprint PDF was located but could not be retrieved for page-by-page review in this audit. Consequently, the following have **not** been verified or transcribed:
+The final journal publisher page was inspected through its abstract, indexed section snippets and visible introduction. The related Springer chapter publisher abstract and the SSRN preprint abstract were also inspected. The 26-page SSRN preprint PDF and the subscription-only Springer chapter were located but could not be retrieved for page-by-page review in this audit. Consequently, the following have **not** been verified or transcribed:
 - complete stream-level table (stream IDs, hot/cold classification, supply/target temperatures, heat-capacity flow rates and duties);
 - exact table/figure/page locators for the stream inventory and exchanger network;
 - all utility targets, pinch temperature, ΔTmin and source energy-balance tables;
 - whether the approximately 36 streams can be recovered completely and unambiguously from tables/figures;
+- full-text explanation of the Springer chapter versus journal-article cost and CO2 result discrepancies;
 - data availability statement and any supplementary workbook;
 - raw time-series, historian tags, timestamps, fouling resistance, pressure-drop histories, cleaning events or maintenance logs.
 
@@ -55,7 +79,7 @@ Keep this Egyptian refinery case separate from `datasets/NRCan-Delayed-Coker-201
 ## Required next extraction gate
 
 Before adding normalized inputs or a regression benchmark:
-1. obtain a readable complete version of the final journal article or author-posted preprint;
+1. obtain readable complete versions of the final journal article, Springer chapter and author-posted preprint; compare them as one likely case lineage;
 2. inspect every relevant table and figure at full resolution;
 3. transcribe the full stream inventory and exchanger-service table separately;
 4. preserve source units, printed page/table/figure locators and exact source version;
@@ -65,6 +89,8 @@ Before adding normalized inputs or a regression benchmark:
 8. add PTA regression tests only after the stream table and assumptions are independently cross-checked.
 
 ## Decision log
+
+- 2026-12-20 follow-up: located the earlier Springer chapter (DOI 10.1007/978-3-031-46491-1_53). Added its reported product flow rates and a version-level discrepancy register. It shares the 29-unit/36-stream Egyptian DCU description, but its cost and CO2 savings differ from the journal article; no explanation is available from abstracts alone.
 
 - 2026-12-20: accepted into the source-audit queue; not promoted to the normalized dataset registry.
 - No repository stream CSV, model input, or numerical regression result is created by this audit.
