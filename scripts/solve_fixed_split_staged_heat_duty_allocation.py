@@ -325,15 +325,18 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "case_id": case_id, "branches_per_parent_segment": branches,
         "stages": stage_count, "dtmin_C": dtmin,
         "candidate_branch_edges": ne, "status": status,
-        "model_variable_count": nvar,
-        "model_binary_variable_count": int(np.sum(integrality)),
-        "model_constraint_count": len(rows),
         "solver": ("SciPy milp / HiGHS" if solver_backend == "highs" else "PySCIPOpt / SCIP"), "solver_message": str(result.message),
         "active_matches": [], "branch_balances": [], "parent_balances": [],
         "symmetry_breaking": bool(symmetry_breaking),
         "symmetry_breaking_constraints": symmetry_constraint_count,
         **solver_metadata,
     }
+    if solver_backend == "scip":
+        output.update({
+            "model_variable_count": nvar,
+            "model_binary_variable_count": int(np.sum(integrality)),
+            "model_constraint_count": len(rows),
+        })
     if objective_mode != "feasibility" or accept_time_limit_incumbent:
         output.update({
             "objective_mode": objective_mode,
