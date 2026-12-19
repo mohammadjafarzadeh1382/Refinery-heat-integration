@@ -7,8 +7,8 @@
 
 ## 1. Bibliography register integrity
 
-- BibTeX records: **22**.
-- CSV records: **22**.
+- BibTeX records: **33**.
+- CSV records: **33**.
 - BibTeX keys absent from CSV: **0**.
 - CSV keys absent from BibTeX: **0**.
 - Citation-map keys absent from BibTeX: **0**.
@@ -1213,3 +1213,7 @@ A second Preem Lysekil source was recovered and checked: Cristina Murcia Mayo (2
 **Eligible:** source-faithful PTA benchmark, data-reconciliation algorithm test, uncertainty/estimate-flag handling, and reproducibility demonstrations.
 **Not eligible:** time-series fouling prediction, raw historian model training, refinery-wide HEN closure, or independent field validation.
 
+
+## 40. Bibliography crosswalk repair after Preem HCU addition
+
+A structural re-count of the live register found one empty CSV record and two existing CSV source keys without matching BibTeX entries: Patil et al. (2022), DOI 10.1016/j.cherd.2022.07.011, and Ujević Andrijić et al. (2022), DOI 10.1080/01457632.2021.2016149. The empty CSV record was removed, and the two corresponding BibTeX records were added. After normalization and re-count, the register contains 33 non-empty CSV records and 33 BibTeX entries. Key matching is exact in both directions (0 unmatched CSV keys; 0 unmatched BibTeX keys). This is a structural key-level check only; it does not replace full reference formatting review or claim-by-claim citation verification.
