@@ -136,7 +136,7 @@ Do not generate a figure merely to fill the list; omit any item whose data and d
 
 ## 8. Acceptance checklist
 
-**Live checkpoint — 2026-12-19:** the main manuscript has been reduced to approximately 13,121 words, with extended lineage evidence preserved in a 5,132-word supplementary draft. Final journal word-limit compliance remains unconfirmed because the target journal has not yet been selected.
+**Live checkpoint — 2026-12-19:** the main manuscript has been reduced to approximately 13,131 words, with extended lineage evidence preserved in a 5,132-word supplementary draft. Final journal word-limit compliance remains unconfirmed because the target journal has not yet been selected.
 
 **Live checkpoint — 2026-12-19:** six acceptance gates are now confirmed. The remaining open gates are full value-to-output traceability, sentence-level citation support and source classification, complete figure/table reproducibility, and final internal review.
 
