@@ -6,7 +6,7 @@
 
 ## Assembled master manuscript
 
-- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 16,934-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 38-record working bibliography is now rendered from the central BibTeX register; remove uncited entries and complete journal-style/citation verification.
+- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 17,011-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 38-record working bibliography is now rendered from the central BibTeX register; all 38 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
 - `MAIN-MANUSCRIPT-DRAFT-v0.1.md` is superseded and retained as a historical pointer only.
 
 ## Draft sections
@@ -20,7 +20,7 @@
 | 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Draft updated 2026-12-19 to correct the 2022 CDU discrepancy, remove duplicated wording and add prior-art citations; numerical, source-page and independent technical review required |
 | 6. Conclusions | [CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial evidence-bounded draft added 2026-12-19; numerical, citation and independent technical review required |
 
-## Central evidence and citation controls
+## Figure set\n\nSeven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based vertical axes after the 2026-12-19 visual-integrity pass. Figure 3 labels the 14-test count as the historical PTA baseline checkpoint, not the later full repository suite. Figures 6 and 7 show aligned composite curves at their declared ΔTmin values. Final grayscale, typography, target-journal sizing and caption checks remain open.\n\n## Central evidence and citation controls
 
 - The canonical bibliography is maintained in [../references/references.bib](../references/references.bib).
 - The machine-readable source register is maintained in [../references/references.csv](../references/references.csv).
