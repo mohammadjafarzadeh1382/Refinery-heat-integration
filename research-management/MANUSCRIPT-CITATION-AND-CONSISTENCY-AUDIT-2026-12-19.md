@@ -468,3 +468,24 @@ Important correction to prior audit language: the 2022 paper provides identifiab
 Methodological distinction: the 2022 paper derives fouling resistance from U and uses cumulative processed volume as the predictor; it is not an independent direct sensor measurement of R_f. Its validation case study is specifically refinery A, while data from A–D are used for broader correlation analysis. Report this distinction accurately.
 
 Source: publisher PDF https://www.cetjournal.it/cet/22/94/156.pdf ; DOI https://doi.org/10.3303/CET2294156.
+
+
+## 27. Dologlu 2023 technical-boundary refinement; Mei 2023 secondary method cross-check — 2026-12-19
+
+### Dologlu et al. (2023): what the indexed publisher text now establishes
+
+A further targeted retrieval of the Elsevier chapter page confirms the process configuration and selected feature descriptions more precisely. The modeled crude-oil PHT contains eight identical parallel, multi-pass shell-and-tube exchangers; fouling deposition is described on both shell and tube sides. The target used for model selection is explicitly the **overall heat-transfer rate**, not a directly measured fouling resistance. The study generates daily predictions up to 15 days ahead using processed and planned crude-oil information, online sensor data and laboratory samples. The eight selected inputs include 15-day-lagged shell-side temperature difference, 15-day-lagged overall heat-transfer rate, 15-day-lagged viscosity, rolling means of viscosity over 1, 3, 7 and 15 days, and a cumulative-sum feature whose exact variable remains truncated in the accessible indexed excerpt. Eight algorithms are compared (XGBoost, MLR, Random Forest, Extra Trees, Gradient Boosting, Decision Tree, LightGBM and MLP), with MLR reported as best.
+
+Still unavailable: refinery/site name, individual exchanger tags, exact row count and date span, cadence, whether the eight exchanger series are modeled separately or pooled, preprocessing details, exact cumulative-sum variable, numerical forecast errors, chronological split/leakage controls, and a public raw-data statement. Do not infer the refinery identity from author employment/profile material; the plant is **unidentified in the accessible article record**. Do not call the target R_f: the exposed text calls it overall heat-transfer rate and says it is calculated using a theoretical model.
+
+### Mei et al. (2023): limited secondary-source method detail
+
+The ResearchGate record confirms that the full article is not publicly available there and that the abstract reports online real-world HEN data and R² around 0.90. A later 2024 CFD paper's reference discussion cites Kansha et al. (2022) and Mei et al. (2023) consecutively and summarizes Mei's refinery shell-and-tube exchanger method as separating an induction period (t ≤ 100 days) from a crude-oil fouling period (t ≥ 100 days), with separate linear regressions for overall heat-transfer coefficient U. This is **secondary-source evidence only**, not a direct inspection of Mei's methods section; preserve that qualification. The later paper also explicitly references both Kansha 2022 and Mei 2023 as distinct publications, which supports the bibliographic sequence but does not prove that the underlying historian rows are reused.
+
+The 2022/2023 Japanese dataset relationship remains a **probable shared source lineage** because of overlapping authorship, refinery HEN subject and consecutive method development; exact case IDs, time windows and row reuse remain unknown. Do not merge the 2022 and 2023 papers into one confirmed dataset record, but do not count them as two independent site datasets either.
+
+Sources reviewed in this pass:
+- Dologlu publisher chapter page: https://www.sciencedirect.com/science/article/pii/B9780443152740501098
+- Mei ResearchGate record (full text unavailable): https://www.researchgate.net/publication/374245608_Data-driven_Soft_Sensor_for_Crude_Oil_Fouling_Monitoring_in_Heat_Exchanger_Networks
+- Fukumoto et al. (2024) accessible secondary discussion: https://www.researchgate.net/publication/384920306_CFD_simulation_of_crude_oil_fouling_from_laboratory-_to_industrial-scale_heat_exchangers_using_a_weak_coupling_approach
+
