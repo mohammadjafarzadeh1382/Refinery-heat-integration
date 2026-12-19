@@ -77,7 +77,7 @@ def test_metamorphic_uniform_temperature_translation_preserves_utilities():
     streams = _reference_network()
     baseline = _targets(streams)
     shifted = [
-        Stream(s.name, s.role, s.supply_temperature_C + 37.5,
+        Stream(s.stream_id, s.role, s.supply_temperature_C + 37.5,
                s.target_temperature_C + 37.5, s.CP_kW_per_K)
         for s in streams
     ]
@@ -95,7 +95,7 @@ def test_metamorphic_cp_scaling_scales_all_duties_linearly():
     baseline = _targets(streams)
     factor = 3.25
     scaled = [
-        Stream(s.name, s.role, s.supply_temperature_C, s.target_temperature_C,
+        Stream(s.stream_id, s.role, s.supply_temperature_C, s.target_temperature_C,
                s.CP_kW_per_K * factor)
         for s in streams
     ]
@@ -111,9 +111,9 @@ def test_metamorphic_splitting_stream_cp_preserves_targets():
     split = []
     for s in streams:
         split.extend([
-            Stream(s.name + "_A", s.role, s.supply_temperature_C,
+            Stream(s.stream_id + "_A", s.role, s.supply_temperature_C,
                    s.target_temperature_C, s.CP_kW_per_K * 0.4),
-            Stream(s.name + "_B", s.role, s.supply_temperature_C,
+            Stream(s.stream_id + "_B", s.role, s.supply_temperature_C,
                    s.target_temperature_C, s.CP_kW_per_K * 0.6),
         ])
     result = _targets(split)
