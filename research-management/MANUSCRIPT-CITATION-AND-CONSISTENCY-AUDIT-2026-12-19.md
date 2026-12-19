@@ -738,3 +738,57 @@ The project owner has confirmed that sending a request to the authors is not pos
 - Ren et al. (2026), related research-group paper: https://doi.org/10.1016/j.jtice.2025.106481
 
 **Status:** public-source retrieval exhausted for the currently accessible routes; [39]/[40] remain unresolved. Reopen this item only if a new public full-text copy, supplementary file, institutional repository deposit, or independently indexed complete bibliography becomes available.
+
+
+## 33. Dologlu et al. (2023) — expanded publisher-indexed methods and target audit — 2026-12-19
+
+### Additional primary-publisher text now retrievable
+
+The ScienceDirect indexed article record now exposes more than the abstract: the introduction, a subsection headed “Crude Oil Preheat Train”, a “Results and Discussion” excerpt and a conclusion excerpt. The publisher page itself remains an indexed/partial view; the complete six-page chapter PDF and all tables/figures were not obtained. The source status therefore remains **publisher abstract and indexed sections reviewed; complete chapter not accessible**, not full-text-reviewed.
+
+Bibliographic identity: Pelin Dologlu, Alihan Tabak, A. Eren Vedin and Gizem Kayar, “Data-driven fouling modeling in crude oil heat exchanger,” *Computer Aided Chemical Engineering*, 52 (2023), 685–690. DOI: 10.1016/B978-0-443-15274-0.50109-8.
+
+### Process and equipment evidence
+
+The publisher-indexed “Crude Oil Preheat Train” section states that the case contains **eight identical, parallel, multi-pass shell-and-tube exchangers** in a real refinery PHT, with fouling considered on both shell and tube sides. The excerpt identifies crude oil as flowing on the shell side; the sentence describing the opposing overhead-fluid stream is truncated in the available index and is not reconstructed here. The refinery name, exchanger tags and whether each exchanger receives its own model or all eight are represented in one pooled dataset are not disclosed in the accessible text.
+
+### Prediction target and model inputs
+
+The chapter repeatedly identifies the modelled target as **overall heat-transfer rate**, calculated using a theoretical model, and forecasts daily values up to 15 days ahead. Although the abstract and title frame the task as fouling monitoring/rate modelling, the exposed methods/results do not establish that the supervised target is a directly measured fouling resistance R_f or a direct fouling-rate sensor channel. The manuscript must therefore describe this as prediction of overall heat-transfer rate used as a fouling-related performance indicator, not as direct prediction of measured R_f unless the complete chapter establishes that distinction differently.
+
+The indexed Results excerpt lists eight selected predictors:
+1. 15-day-lagged shell-side temperature difference;
+2. 15-day-lagged overall heat-transfer rate;
+3. 15-day-lagged viscosity;
+4. 1-day rolling mean of viscosity;
+5. 3-day rolling mean of viscosity;
+6. 7-day rolling mean of viscosity;
+7. 15-day rolling mean of viscosity;
+8. one cumulative-sum feature, whose exact variable and construction are not visible in the indexed excerpt.
+
+The chapter compares XGBoost, Multiple Linear Regression, Random Forest, Extra Trees, Gradient Boosting, Decision Tree, LightGBM and Multilayer Perceptron. The abstract reports Multiple Linear Regression as the best-performing method. The accessible excerpts do not expose numerical error metrics, the precise train/test chronology, cross-validation design, leakage controls, missing-data treatment or uncertainty intervals.
+
+### Data provenance and reproducibility classification
+
+The abstract confirms that the modelling inputs combine processed and to-be-processed crude-oil planning, online sensor information and laboratory samples from a real refinery. However, the accessible publisher material does not identify the refinery, provide raw rows, specify the observation count, establish the date range or sampling cadence, or link to a public dataset repository. It also does not establish whether the eight exchanger streams are pooled, modelled separately, or used in another aggregation scheme.
+
+Accordingly:
+- classify this as one **reported real-refinery PHT case** containing eight parallel exchangers;
+- do not count eight exchangers as eight independent refinery sites;
+- do not count the publication as a publicly available raw historian dataset;
+- do not infer temporal validation quality or independent test-site generalization from the abstract's operational-use statement;
+- retain the chapter's complete full-text review as an outstanding limitation.
+
+### Literature and manuscript implications
+
+Dologlu et al. is prior art for data-driven forecasting of a fouling-related thermal-performance variable using crude planning, online measurements and laboratory samples, with a 15-day forecast horizon and operational cleaning-schedule use. It further rules out broad novelty claims for generic machine-learning fouling monitoring, multivariate refinery-data prediction or cleaning-support analytics.
+
+It does not, on the evidence presently accessible, establish a reusable public data source, a direct measured R_f target, a disclosed independent-site validation, or a reproducible benchmark suitable for training/testing the present repository's models. Keep it in the literature/prior-art register, not in the repository's raw-data inventory.
+
+### Source
+
+- Elsevier/ScienceDirect indexed article record: https://www.sciencedirect.com/science/article/pii/B9780443152740501098
+- DOI: https://doi.org/10.1016/B978-0-443-15274-0.50109-8
+- CoLab bibliographic cross-check: https://colab.ws/articles/10.1016%2Fb978-0-443-15274-0.50109-8
+
+**Status:** indexed-method audit expanded; complete chapter and raw data remain unobtained.
