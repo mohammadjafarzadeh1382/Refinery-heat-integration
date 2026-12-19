@@ -103,7 +103,7 @@ def run_nynas_pta(delta_T_min_C: float = 10.0, path: Path = SOURCE) -> dict[str,
         "This is a full 22-row published refinery stream-table PTA scenario, not a reconstruction of an entire exchanger network.",
         "The 10 C minimum approach is a declared test scenario, not a source-reported optimum.",
         "Stream 9 is normalized as hot by its falling temperature despite the source table's Cold label; the conflict remains explicit.",
-        "Rows 5B, 10B and 11B are source-simulated high-CP segments over finite temperature spans, not exact isothermal latent segments.",
+        "Rows 5B, 10B and 11B are source-simulated high-CP segments over finite temperature spans, are not an exact isothermal latent-heat representation.",
         "The source contains HYSYS-simulated segments and average operating data; no raw Historian time series or independent field validation is available.",
         "Calculated duties use published mass flow and Cp; they are not independent measurements.",
     ]
