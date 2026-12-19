@@ -705,3 +705,36 @@ The 2026 Ren et al. multi-period cleaning-adaptation paper shares lead authors C
 4. Keep both Ren crude-oil datasets as **unresolved source lineages**, not independent refinery sites, until the provenance is checked.
 
 **Source review status:** publisher preview and public bibliographic indexes reviewed; full-text bibliography and underlying datasets not obtained.
+
+
+
+## 32. Ren et al. (2025) public-only retrieval continuation — 2026-12-19
+
+### Constraint and correspondence status
+
+The project owner has confirmed that sending a request to the authors is not possible. Author correspondence is therefore removed from the retrieval plan. No email, contact form, or data request has been sent, and none is pending.
+
+### Additional public-source routes checked
+
+1. **ScienceDirect indexed full-text preview:** the current indexed record exposes the abstract, Introduction, selected method text, the Section 4 dataset-source statement, conclusion and only a partial rendered bibliography. It confirms that the two crude-oil datasets are attributed to [39] and [40], but does not expose those two entries. The accessible full-text endpoint remains insufficient to reconstruct the missing references.
+2. **EconPapers/RePEc article record:** confirms article metadata, DOI, abstract, and provides links labelled “View references in EconPapers” and “View complete reference list from CitEc.” Both linked reference-list endpoints returned “No information on document” in this retrieval. This is a failed public-index route, not evidence that the references do not exist.
+3. **OUCI record:** confirms title, authors, DOI and a total of 40 references. Its accessible indexed result displays only the beginning of the list; the page could not be opened for extraction of the complete bibliography.
+4. **Citation-network cross-check:** public records identify related publications by the same research group, including Ren et al. (2024), DOI 10.1016/j.energy.2024.133558, and Ren et al. (2026), DOI 10.1016/j.jtice.2025.106481. These establish research-program continuity only. They do not identify [39]/[40] and do not establish that either paper supplies one of the two crude-oil datasets.
+
+### Revised retrieval decision
+
+- The author-contact route is **not available and will not be pursued**.
+- The [39]/[40] identities remain **unresolved** after publisher-preview, OUCI, EconPapers/CitEc and citation-network checks.
+- No candidate paper is promoted to a source match without a direct bibliographic or dataset-provenance link.
+- The two crude-oil datasets remain two *reported datasets with unresolved source identities*, not two confirmed independent refinery sites.
+- The alumina-plant crystalline-fouling dataset remains outside the crude-oil refinery dataset inventory.
+
+### Evidence and links
+
+- ScienceDirect indexed article record: https://www.sciencedirect.com/science/article/pii/S0360544225040095
+- EconPapers article record: https://econpapers.repec.org/article/eeeenergy/v_3a337_3ay_3a2025_3ai_3ac_3as0360544225040095.htm
+- OUCI bibliographic record: https://ouci.dntb.gov.ua/works/96GKOpRN/
+- Ren et al. (2024), related research-group paper: https://doi.org/10.1016/j.energy.2024.133558
+- Ren et al. (2026), related research-group paper: https://doi.org/10.1016/j.jtice.2025.106481
+
+**Status:** public-source retrieval exhausted for the currently accessible routes; [39]/[40] remain unresolved. Reopen this item only if a new public full-text copy, supplementary file, institutional repository deposit, or independently indexed complete bibliography becomes available.
