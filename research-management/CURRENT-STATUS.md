@@ -17,7 +17,7 @@
 - Literature benchmark Case 1: CI run `50527925587`؛ QHmin=12,410.1 در برابر 12,410 و QCmin=10,323.3 در برابر 10,323؛ اختلاف‌ها 0.1 و 0.3 کیلووات، تلورانس ±1 کیلووات.
 - Literature benchmark Case 2 از همان مقاله Xu et al. (2022): CI run `50528173941` موفق؛ QHmin=10,956.8 در برابر 10,958 (اختلاف 1.2 کیلووات)، QCmin=0؛ تلورانس ±2 کیلووات. Artifact ID `17326075870` بررسی شد.
 - این دو Benchmark دو مورد از یک مقاله‌اند، نه دو منبع یا پالایشگاه مستقل. ورودی‌ها از مقادیر گرد‌شده جداول مقاله رونویسی شده‌اند.
-- منبع دو Benchmark در مقاله ادغام شد: Xu, Qin, Wu & Smith (2022), DOI `10.3390/pr10081459`؛ داده‌های Table 2 و Table 4 و عنوان/نویسندگان با صفحه ناشر تطبیق داده شدند. فهرست BibTeX، CSV و Citation Map اکنون 42 رکورد هم‌خوان دارند؛ متن اصلی، Abstract، Methods، Results و شکل‌های 3 و 4 به‌روزرسانی شدند.
+- منبع دو Benchmark در مقاله ادغام شد: Xu, Qin, Wu & Smith (2022), DOI `10.3390/pr10081459`؛ داده‌های Table 2 و Table 4 و عنوان/نویسندگان با صفحه ناشر تطبیق داده شدند. فهرست BibTeX، CSV و Citation Map اکنون 43 رکورد هم‌خوان دارند؛ متن اصلی، Abstract، Methods، Results و شکل‌های 3 و 4 به‌روزرسانی شدند.
 - اختلاف ظاهری 180 در برابر 90 یال HEN رفع شد: EXP-21D شامل هر دو ناحیه pinch (90+90) است؛ EXP-21L فقط ناحیه بالای pinch را مدل می‌کند (90). گزارش ممیزی عددی نیز این تفاوت دامنه را ثبت می‌کند.
 - چهار آزمون خاصیت‌محور (permutation، انتقال یکنواخت دما، مقیاس‌پذیری CP و split/merge جریان) پس از اصلاح ارجاع فیلد `stream_id` در Commit `3f328c183cf7848470bed93dad084b9cef4ff2c9` در CI run `50531995317` با موفقیت اجرا شدند. خروجی pytest: **9 passed in 0.06s**؛ شامل چهار آزمون خاصیت‌محور، آزمون‌های cross-implementation و دو benchmark. همه مراحل Job موفق و artifact ID `17327047983` تولید شد.
 - هیچ‌یک از موارد بالا اعتبارسنجی با raw Historian، داده حسگر، fouling زمانی یا آزمون میدانی نیست.
@@ -49,21 +49,21 @@
 | دیتاست‌های پالایشگاهی عمومی | ممیزی suitability و اولویت اکتساب ثبت شده | هیچ raw refinery Historian در اختیار پروژه نیست |
 | Fouling زمانی | داده خام REF-X و Rijeka در مخزن موجود نیست | مدل زمانی/ML و temporal validation ادعا نشود |
 | مرور نظام‌مند novelty | نقشه اولیه موجود؛ جست‌وجوی چندپایگاهی و غربالگری کامل نشده | novelty فقط plausible/unconfirmed |
-| نگارش مقاله | assembled master v0.2 حدود 13,504 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 42 منبع از BibTeX درج شده؛ ممیزی معنایی جمله‌به‌منبع، قالب ژورنال، کنترل نهایی شکل‌ها و بازبینی مستقل باز هستند |
+| نگارش مقاله | assembled master v0.2 حدود 13,631 واژه/توکن؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 42 منبع از BibTeX درج شده؛ ممیزی معنایی جمله‌به‌منبع، قالب ژورنال، کنترل نهایی شکل‌ها و بازبینی مستقل باز هستند |
 | اعتبارسنجی مستقل صنعتی | انجام نشده | محاسبات انرژی و CI جایگزین validation صنعتی نیستند |
 
 ## شواهد آماده‌سازی نسخه مقاله
 
-- Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 13,504 کلمه در شمارش فعلی؛ متن اصلی و منابع باید هنگام قالب‌بندی نهایی دوباره شمرده شوند.
+- Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 13,631 واژه/توکن در شمارش فعلی؛ متن اصلی و منابع باید هنگام قالب‌بندی نهایی دوباره شمرده شوند.
 - Supplementary Material: `manuscript/SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md` — حدود 5,132 کلمه جزئیات prior-art و lineage منتقل‌شده از بحث اصلی.
 - Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
 - شکل‌ها: 7 فایل SVG در manuscript/figures/؛ نمودارهای 1 و 2 با محور عمودی صفرمبنا بازطراحی شدند؛ بازبینی نهایی grayscale، ابعاد ژورنال و تطبیق کپشن/داده هنوز باز است.
-- کتابخانه منابع: 42 رکورد BibTeX در references/references.bib؛ هر 42 مدخل تطبیق اولیه نویسنده-سال در متن دارند، اما این موضوع به معنی بررسی تمام‌متن همه منابع یا تأیید معنایی تک‌تک استنادها نیست.
+- کتابخانه منابع: 43 رکورد BibTeX در references/references.bib؛ هر 42 مدخل تطبیق اولیه نویسنده-سال در متن دارند، اما این موضوع به معنی بررسی تمام‌متن همه منابع یا تأیید معنایی تک‌تک استنادها نیست.
 - ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
 - Full local suite: 73 passed, 1 skipped روی checkout همگام‌شده با commit 1a5e374؛ یک تست اختیاری SCIP به‌دلیل نصب‌نبودن PySCIPOpt skip شد. این اجرای دستی self-hosted بود، نه GitHub Actions.
 - تست جداگانه SCIP toy-network با PySCIPOpt 6.3.0 روی commit c4d192f موفق شد؛ full CDU above-pinch همچنان NOT_SOLVED در 300s است.
 - Hosted workflow run 50508740185 completed successfully and produced the artifact containing EXP-21N JSON. Follow-up runs 50519588103 and 50519603606 were cancelled before checkout; no test steps ran in those attempts, so they are not new CI passes.
-- ممیزی ارجاع نسخه اصلی: 42 رکورد BibTeX، 42 مدخل در فهرست مقاله و برای هر 42 منبع حداقل یک تطبیق اولیه نویسنده-سال در متن پیدا شد؛ تطبیق معنایی جمله‌به‌منبع هنوز نیازمند بازبینی است.
+- ممیزی ارجاع نسخه اصلی: 43 رکورد BibTeX، 43 مدخل در فهرست مقاله و برای هر 43 منبع حداقل یک تطبیق اولیه نویسنده-سال در متن پیدا شد؛ تطبیق معنایی جمله‌به‌منبع هنوز نیازمند بازبینی است.
 - ممیزی عددی انتخابی PTA/EXP-12/13/17/21 با خروجی‌های JSON/CSV انجام و در `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md` ثبت شد؛ این ممیزی هنوز تمام اعداد کل مقاله را پوشش نمی‌دهد.
 - شکل‌های 1 و 2 به محور صفرمبنا تغییر کردند؛ Figure 3 اکنون شمار 14 تست را صریحاً به‌عنوان checkpoint پایه PTA معرفی می‌کند.
 - PR #3 همچنان Draft/Open/Unmerged است. commitهای مستنداتی بعدی trigger جدیدی نداشتند.
