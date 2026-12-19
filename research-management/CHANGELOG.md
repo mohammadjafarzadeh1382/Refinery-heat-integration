@@ -433,3 +433,9 @@
 - Updated the live status, manuscript README, assembled manuscript date, abstract date and fast-track plan.
 - Marked the existing complete HTML preview as stale because it predates the 20 December benchmark and manuscript revisions.
 - Updated PR #3 description to reflect current manuscript size, benchmark/test evidence, limitations and open work. PR remains Draft, open and unmerged.
+
+## 2026-12-20 — seven-figure text and numeric audit
+
+- Checked the embedded SVG text for all seven figures and cross-matched their displayed values with the archived PTA sensitivity, source-version and aligned-composite-curve CSVs.
+- Confirmed the Figure 3 evidence-boundary labels and Figure 4 diagnostic-not-measured-error wording; confirmed Figure 5 separate-scale warning.
+- No stale FCP shorthand found. Browser/PDF rendering, grayscale, typography and print-size review remain open.
