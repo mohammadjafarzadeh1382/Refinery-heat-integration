@@ -22,7 +22,7 @@
 
 ## Supplementary material
 
-The extended prior-art and dataset-lineage review has been moved out of the main Discussion into [SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md) (approximately 5,130 words). The main manuscript retains concise evidence-bound summaries and citations.
+The extended prior-art and dataset-lineage review has been moved out of the main Discussion into [SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md) (approximately 5,132 words). The main manuscript retains concise evidence-bound summaries and citations.
 
 ## Numerical integrity cross-check
 
