@@ -47,13 +47,13 @@ These utility conditions are useful for total-site integration context, but they
 
 ## Preem LYR source-lineage cross-check (17 December 2026)
 
-The 2020 paper's references list both:
+The 2020 paper's reference list (printed p. 28) cites both:
 - Andersson et al. (2013), *Pinch Analysis at Preem LYR* (reference 44).
 - Åsblad et al. (2014), *Pinch Analysis at Preem LYR II — Modifications* (reference 45).
 
-The 2014 report explicitly says it is Part II and uses the Part I stream inventory. It publishes 19 ICR 810 rows and 12 MHC 240 rows in Tables 5 and 6. These 31 rows have now been transcribed under `datasets/Preem-LYR-2013/part-ii-2014/`.
+This identifies the refinery in the 2020 case study as the same Preem LYR site lineage, not a separate anonymous Swedish refinery. Section 2.2 (printed pp. 6–7) reports 16 process units in seven areas and 212 streams (122 hot, 90 cold). The 2014 report explicitly says it is Part II and uses the Part I stream inventory. It publishes 19 ICR 810 rows and 12 MHC 240 rows in Tables 5 and 6; these 31 rows are transcribed under `datasets/Preem-LYR-2013/part-ii-2014/`.
 
-The 2020 paper states that its 212 streams (122 hot, 90 cold) were collected mainly in 2008, while the 2014 Part II report describes Part I screenshots from 23 April 2010. The dates and counts are not identical; the public sources do not prove that the 212 rows are identical to the Part I workbook or the 31 Part II rows. Record the relation as **same refinery / cited source family; row-level identity unproven**. Do not merge or count these as independent refinery datasets until stream IDs, dates, units and process-unit coverage are crosswalked.
+A date conflict remains: the 2020 paper says most stream temperatures/loads were collected in 2008, while the cited 2013 Part I report describes process-computer screenshots dated 23 April 2010 and inventory work in November–December 2011. Site identity is established; row-level identity and time-snapshot overlap are not. Record the relation as **same refinery/site lineage; 212-row overlap and exact date basis unproven**. Do not merge the 212-stream aggregate cohort with the 31 Part II rows or count the 2020 study as an independent refinery site/campaign until a row-level crosswalk is available.
 
 
 ## Engineering QA update — 17 December 2026
