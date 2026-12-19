@@ -1,0 +1,12 @@
+check_id,reported_value,independently_recalculated_value,residual,unit,basis,interpretation
+EXISTING_HOT_UTILITY_SUM,42.66,42.66,0.00,MW,Fired heater 39.51 + 9 barg steam consumption 3.15,Reconciles to Table 4 total hot demand
+EXISTING_COLD_UTILITY_SUM,69.04,69.04,0.00,MW,Steam generation 14.27 + air cooling 38.13 + cooling water 16.64,Reconciles to Table 4 total cold demand
+STEAM_GENERATION_EXISTING,14.27,14.27,0.00,MW,E4 5.45 + E9 8.82,Reconciles to Table 4
+AIR_COOLING_EXISTING,38.13,38.13,0.00,MW,E5 8.06 + E8 2.20 + E10 4.72 + E13 10.40 + E15 3.34 + E17 3.81 + E19 5.60,Reconciles to Table 4
+COOLING_WATER_EXISTING,16.64,16.64,0.00,MW,E6 3.69 + E14 1.93 + E18 4.37 + E20 6.65,Reconciles to Table 4
+TARGET_COLD_UTILITY_SUM,65.89,65.89,0.00,MW,Steam generation 23.12 + air cooling 36.71 + cooling water 6.06,Reconciles to Table 4
+STEAM_PINCH_CROSSING_SUM,8.88,8.88,0.00,MW,E5 4.20 + E7 3.15 + E9 -0.28 + E13 0.71 + E15 1.10,Reconciles to Table 5 steam utility pinch
+AIR_COOLING_PINCH_CROSSING_SUM,10.58,10.58,0.00,MW,E6 3.69 + E8 -1.27 + E10 -0.87 + E14 1.50 + E18 2.66 + E20 4.87,Reconciles to Table 5 air-cooling pinch
+SELECTED_PROJECT_DUTY_SUM,9.57,9.57,0.00,MW,N1 4.20 + E7 retrofit 3.15 + N2 2.22,Reconciles to Table 6 selected-project duty total
+SELECTED_PROJECT_ANNUAL_CREDIT_SUM,1293000,1293000,0,CAN_per_year,554000 + 447000 + 292000,Reconciles to Table 6 selected-project credit
+SELECTED_PROJECT_CAPEX_SUM,1640000,1640000,0,CAN,874000 + 328000 + 438000,Reconciles to Table 6 selected-project investment
