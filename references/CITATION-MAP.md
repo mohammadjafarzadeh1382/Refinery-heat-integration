@@ -104,3 +104,6 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 | `datasets/Preem-LYR-2014/selected-streams-ICR810-MHC240.csv` | 31 rows transcribed from 2014 report Tables 5–6 (19 ICR 810; 12 MHC 240). Published Tin, target temperature and duty are preserved; apparent Cp-flow is explicitly derived and is not a measured physical property. See adjacent README for exclusions and limitations. |
 
 | Preem Lysekil HCU published stream table and reconciliation case | `MurciaMayo2015PreemHCUReconciliation` | Appendix 9.1, Tables 9.1–9.2: 19 stream rows (including 810-5A/5B split) and 32 temperature variables/bounds. Use for bounded PTA/reconciliation reproduction, not historian or independent validation claims. |
+
+| SOPC Suez ADU, two operating modes | `AboMousaEtAl2023SOPCSuezADU` | Actual industrial source identified as SOPC, Suez. Article references stream tables S1/S5 (T supply/target, Q, flow, Cp) but declares source data confidential; use published utility and HEN benchmark values only until supplement is obtained and verified. |
+| Middle East Petroleum Refinery illustrative CDU | `HusseinEtAl2021MiddleEastPetroleumHEN` | Ten-exchanger HEN and published aggregate utility table; site identity is not proven to be SOPC. Keep as a separate unresolved refinery lineage. |
