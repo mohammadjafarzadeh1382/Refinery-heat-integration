@@ -1190,3 +1190,26 @@ This is a source and data-availability audit, not a reconstruction of the unavai
 ### 39.6 Archived transcription artifact
 
 The selected Preem tables have now been transcribed into `datasets/Preem-LYR-2014/selected-streams-ICR810-MHC240.csv`: 19 ICR 810 rows from Table 5 and 12 MHC 240 rows from Table 6. The CSV retains the published stream label, hot/cold classification, Tin, target temperature and duty. It also contains an explicitly labelled derived `apparent_Cp_flow_MW_per_K_derived = Q/|ΔT|` field solely to support constant-CP PTA calculations; this is not a measured Cp or mass-flow value. The adjacent README documents table exclusions, source provenance and use restrictions. No corresponding 212-row Swedish CSV was created because the reviewed source does not publish the complete row-level values.
+
+
+## 39. Preem Lysekil HCU appendix: a separately recoverable 18-stream table
+
+A second Preem Lysekil source was recovered and checked: Cristina Murcia Mayo (2015), *Process Stream Data Analysis: Data Reconciliation and Gross Error Detection for Process Integration Studies*, Chalmers University of Technology, Appendix 9.1. The thesis identifies the source as a dataset supplied by Preem for the Lysekil refinery Hydrocracker Unit (HCU). Table 9.1 publishes 19 stream rows (IDs 810-1 through 810-18, with 810-5A and 810-5B as split entries). The source's prose says the full HCU contains many streams and units and that a reduced network was selected for the thesis. A faithful transcription has been added at `datasets/Preem-HCU-2015/streams.csv`.
+
+### 39.1 What is actually available
+- Table 9.1 includes stream ID/description, start and target temperatures, heat duty Q, minimum temperature difference contribution, and a field printed as FCP [MJ/Kg].
+- Table 9.2 lists 32 temperature variables with bounds. Some unavailable measurements are explicitly represented by estimates; several entries preserve multiple readings separated by slashes.
+- The thesis abstract reports a data-reconciliation result: of 32 temperature measurements, all reconciled values except two fall within specified bounds; the two outside bounds are identified as confirmed gross errors. The thesis itself calls the proposed solution preliminary and a recommendation.
+- The 2013 whole-refinery Preem report separately says the full stream-extraction workbook and background calculations are administered by CIT; its public report is not that workbook. The 2014 report publishes selected ICR 810 and MHC 240 tables (31 rows already archived in this repository). These are not interchangeable with the 2015 HCU appendix.
+
+### 39.2 Limits and lineage rules
+- The HCU appendix is a published process-stream table, not a timestamped historian export.
+- The public table does not provide the complete synchronized pressure, composition, mass-flow, Cp/enthalpy, and paired exchanger-side measurement matrix needed for independent measured energy-balance closure.
+- The 18/19-row HCU appendix and the 31-row 2014 selected ICR/MHC table are same-refinery literature records but distinct publication scopes; do not sum them into a single stream count without mapping overlaps.
+- The 2020 Swedish refinery paper reporting 212 thermal streams (90 cold, 122 hot) is a distinct case in the current evidence register. Its full text does not establish that it is Preem Lysekil; do not label it as Preem or merge its lineage.
+- Therefore, the claim "212 Preem streams" is unsupported by the sources reviewed. The defensible wording is "a separate Swedish refinery study reports 212 streams"; site identity remains unverified.
+
+### 39.3 Eligibility
+**Eligible:** source-faithful PTA benchmark, data-reconciliation algorithm test, uncertainty/estimate-flag handling, and reproducibility demonstrations.
+**Not eligible:** time-series fouling prediction, raw historian model training, refinery-wide HEN closure, or independent field validation.
+
