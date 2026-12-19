@@ -393,4 +393,4 @@
 - Added three recent works to the BibTeX and CSV registers: 2023 measurement-aided cleaning scheduling for a 26-exchanger refinery CDU HEN; 2025 real-time refinery HEN leak detection with data on request; and 2023 stream-splitting/mixing-aware super-targeting for an ethylene-oxide process.
 - Added citation-map entries, in-text citations, and claim-boundary C-15. The paper explicitly does not claim novelty for fouling monitoring, cleaning scheduling, real-time HEN monitoring or stream-splitting-aware super-targeting.
 - Current bibliography and master contain 41 records/references. All 41 have an initial author/year citation-presence match; sentence-level support remains open.
-- Assembled master now approximately 17,243 words including working references.
+- Assembled master now approximately 17,248 words including working references.
