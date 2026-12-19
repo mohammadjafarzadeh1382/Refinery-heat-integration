@@ -26,3 +26,6 @@ Use these 31 rows as a partial published-data benchmark for PTA and source-recon
 
 ## Citation
 Åsblad, A., Andersson, E., Eriksson, K., Franck, P.-Å., Svensson, E. and Harvey, S. (2014). *Pinch analysis at Preem LYR II: Modifications*. Chalmers University of Technology.
+
+## Related Preem Lysekil source
+A separate 2015 Chalmers thesis publishes an HCU appendix (19 stream records including split entries, and 32 temperature variables). It is archived separately under `datasets/Preem-HCU-2015/`; do not merge these rows with the 2014 ICR/MHC tables until overlap is mapped.
