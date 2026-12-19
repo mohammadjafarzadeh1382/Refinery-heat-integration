@@ -8,16 +8,17 @@
 
 | Manuscript section | File | Status |
 |---|---|---|
+| Abstract | [ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial evidence-bounded draft added 2026-12-19; word limit and journal style not yet selected |
 | 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial draft added 2026-12-19; author and source-page review required |
 | 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with restricted HEN formulation and solver-status protocol; final citation and technical review required |
 | 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Updated 2026-12-19 with EXP-21 restricted HEN outcomes; figure/table freeze and cross-check against raw outputs remain |
-| 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial draft added 2026-12-19; numerical, source-page and independent technical review required |
-| 6. Conclusions | Not yet drafted as a standalone section | Pending discussion and final scope lock |
+| 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Draft updated 2026-12-19 to correct the 2022 CDU source-version discrepancy; numerical, source-page and independent technical review required |
+| 6. Conclusions | [CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial evidence-bounded draft added 2026-12-19; numerical, citation and independent technical review required |
 
 ## Central evidence and citation controls
 
 - The canonical bibliography is maintained in [../references/references.bib](../references/references.bib).
-- The machine-readable source register is [../references/references.csv](../references/references.csv).
+- The machine-readable source register is maintained in [../references/references.csv](../references/references.csv).
 - Claim-to-source mapping is maintained in [../references/CITATION-MAP.md](../references/CITATION-MAP.md).
 - Research limitations, data-access status and validation gates are recorded under `research-management/`.
 
@@ -36,6 +37,6 @@
 
 1. Reconcile the Methods and Results drafts with the latest archived EXP-21A–EXP-21L outputs and current solver statuses.
 2. Freeze the case-level results tables and figure captions from committed machine-readable outputs.
-3. Draft the Discussion around reproducibility, source lineage, precision sensitivity and the targeting-to-synthesis boundary.
-4. Draft and verify the Abstract only after the Results, Discussion and Conclusions have been cross-checked.
-5. Complete an independent source-transcription/equation review and final journal-specific formatting.
+3. Complete the independent source-transcription/equation review and resolve bibliographic metadata.
+4. Cross-check all six manuscript components and adapt the Abstract, tables and figures to a selected journal's author instructions.
+5. Obtain independent technical review and author approval before submission.
