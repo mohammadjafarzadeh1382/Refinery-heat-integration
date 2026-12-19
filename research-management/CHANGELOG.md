@@ -332,3 +332,12 @@
 - Corrected the assembled article's top-level and subsection numbering; resolved the duplicate 5.13 subsection numbering in the Discussion.
 - Marked the earlier standalone `MAIN-MANUSCRIPT-DRAFT-v0.1.md` as superseded and updated `manuscript/README.md` and `research-management/CURRENT-STATUS.md` to point to v0.2.
 - The assembled draft remains internal and not submission-ready. Outstanding gates include full citation/reference rendering, source-page and figure verification, clean reproduction against the exact final commit, novelty screening, author approval and independent technical review.
+
+## 2026-12-19 — manuscript evidence and figure audit checkpoint
+
+- Verified the assembled master manuscript is present on the active branch at approximately 15,660 words and contains Abstract, Introduction, Methods, Results, Discussion, Conclusions, data/code availability and reference-control sections.
+- Confirmed seven SVG figure files are committed. The lineage figure's test-count annotation refers to the original 14-test PTA checkpoint; it is retained as a historical checkpoint rather than relabelled as the later full repository suite.
+- Confirmed the central BibTeX library contains 38 records. Record count is not equivalent to full-text review or a finalized reference list.
+- Verified the local full-suite report: 73 passed, 1 skipped on synchronized source revision 1a5e374; the skipped test was the optional SCIP toy-backend test because PySCIPOpt was not installed in that environment. This was a manual self-hosted run, not GitHub Actions.
+- Separately verified the SCIP toy-network/physical-balance test passed with PySCIPOpt 6.3.0 on commit c4d192f; the full CDU above-pinch run remains NOT_SOLVED at 300 seconds without a primal incumbent.
+- Manuscript-only commits did not trigger a new hosted CI run. PR #3 remains Draft, open and unmerged.
