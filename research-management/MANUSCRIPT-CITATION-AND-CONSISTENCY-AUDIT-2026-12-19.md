@@ -1383,3 +1383,7 @@ This is a targeted pass over the assembled master, not a claim that every senten
 4. Confirm journal-required reference formatting and full author lists at submission freeze.
 
 CI note: this change is bibliography/manuscript documentation only. No new code CI run was triggered or claimed for commit `227293fc1527357f2eb3fa8b1baec837928cf6f4`; the latest recorded code test remains run `50531995317` on the earlier code-fix commit.
+
+### Final count correction after adjacent-citation additions — 2026-12-20
+
+The assembled master received three additional adjacent-citation edits after the initial Section 48 count was recorded: the seven-execution/three-lineage summary, the Shiraz hot/cold duty difference, and the four-table primary-source transcription audit. The current exact whitespace-token count is therefore **13,631**, not 13,591. The bibliography counts remain **43/43/43** (BibTeX/CSV/numbered references), and the numbered sequence is continuous from 1 through 43.
