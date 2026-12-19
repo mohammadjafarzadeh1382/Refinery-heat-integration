@@ -1277,3 +1277,25 @@ A fresh key-level comparison was performed against the live branch files:
 This confirms key-level register coverage only. It does **not** establish that every listed source is cited, that every citation supports the exact sentence, or that all 38 records were full-text reviewed. The working reference list abbreviates long author lists and is not yet a journal-compliant final bibliography. At final freeze, remove uncited entries, expand authors as required by the target journal, verify all metadata and source passages, and run a sentence-level citation audit.
 
 The master manuscript is approximately 16,934 words after the EXP-21N update and working-bibliography formatting. It remains an internal working draft, not submission-ready.
+
+## 44. In-text citation and figure-integrity follow-up — 2026-12-19
+
+A new pass was performed on the assembled master after the initial bibliography insertion.
+
+### Citation coverage
+- The 38 BibTeX keys remain aligned with the 38 records in `references.csv`.
+- All 38 bibliography records now have at least one author/year or corporate-author/year match in the manuscript body. The missing explicit citations for the NPTEL and Cornell educational benchmarks, the Preem 2013/2014 reports, the Swedish 2020 aggregate study, the Murcia Mayo 2015 thesis, and the Hussein et al. 2021 case were added at the relevant passages.
+- This is a preliminary citation-presence audit, not a sentence-level proof that each source supports every adjacent statement. Exact page/table verification and source-to-claim review remain required.
+- The NPTEL source correctly remains `n.d.`; no publication year was invented.
+
+### Figure integrity and clarity
+- Figures 1 and 2 were regenerated with zero-based vertical axes. Their plotted values remain the five-point Zawia reformer ΔTmin grid from the committed case-summary CSV; this avoids visually exaggerating the modest target changes through truncated y-axes.
+- Figure 3 now labels its 14-test count as the historical PTA baseline checkpoint, avoiding confusion with the later 73-pass/1-skip local suite.
+- Figure 4's caption was reconciled with the actual SVG labels: E103 cold-side residual +1,028.760 kW and E104 cold-side residual −1,156.900 kW; both remain diagnostic calculated-minus-reported values, not independent measured errors.
+- The figure inventory in Results now includes all seven SVG files, including the aligned composite-curve Figures 6 and 7.
+- Historical CI wording in Methods/Results was corrected: runs 50187189655 and 50187197131 validate the implementation revision used at that time, not the current manuscript-only branch head.
+
+### Current master
+- Assembled master word count: approximately **17,011** including the 38-entry working bibliography.
+- All seven primary manuscript sections remain present.
+- The master remains an internal draft; final journal style, full source-page audit, grayscale/column-size review, and independent human review are not complete.
