@@ -7,7 +7,7 @@
 **PR:** [#3 — Draft / Open / Unmerged](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/pull/3)  
 **برنامه فشرده:** [MANUSCRIPT-FAST-TRACK-TO-1405-10-01.md](MANUSCRIPT-FAST-TRACK-TO-1405-10-01.md)  
 **ماتریس ادعا-شواهد:** [MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md](MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md)  
-**پیش‌نویس مقاله:** [MAIN-MANUSCRIPT-DRAFT-v0.1.md](../manuscript/MAIN-MANUSCRIPT-DRAFT-v0.1.md)  
+**پیش‌نویس مقاله:** [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](../manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md)  
 **Commit برنامه:** `50514d375f95671fd308e4f4f6e7c8817b32acf6`
 
 ## تصمیم اجرایی جدید
@@ -26,7 +26,7 @@
 | دیتاست‌های پالایشگاهی عمومی | ممیزی suitability و اولویت اکتساب ثبت شده | هیچ raw refinery Historian در اختیار پروژه نیست |
 | Fouling زمانی | داده خام REF-X و Rijeka در مخزن موجود نیست | مدل زمانی/ML و temporal validation ادعا نشود |
 | مرور نظام‌مند novelty | نقشه اولیه موجود؛ جست‌وجوی چندپایگاهی و غربالگری کامل نشده | novelty فقط plausible/unconfirmed |
-| نگارش مقاله | پیش‌نویس اولیه v0.1 و ماتریس ادعا-شواهد ثبت شده؛ نسخه کامل/ممیزی‌شده هنوز آماده نیست | پیش‌نویس حدود 3,243 کلمه است؛ اعداد PTA و محدودیت‌ها دارد، اما مرور ادبیات، شکل‌ها، ممیزی مراجع و بازبینی مستقل باز هستند |
+| نگارش مقاله | پیش‌نویس اولیه v0.1 و ماتریس ادعا-شواهد ثبت شده؛ نسخه کامل/ممیزی‌شده هنوز آماده نیست | نسخه assembled v0.2 حدود 15,660 کلمه و شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و تحلیل محدودیت HEN است؛ فهرست منابع نهایی، ممیزی ارجاعات/شکل‌ها و بازبینی مستقل باز هستند |
 | اعتبارسنجی مستقل صنعتی | انجام نشده | محاسبات انرژی و CI جایگزین validation صنعتی نیستند |
 
 ## برنامه روزانه تا ضرب‌الاجل
