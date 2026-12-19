@@ -93,6 +93,15 @@ The Ren et al. (2025) publisher preview confirms three evaluation datasets: two 
 
 The literature audit therefore reports a publication lineage ledger rather than a raw count of papers or datasets. Shared-case possibilities are kept explicit, and the manuscript does not claim independent industrial validation from published case descriptions alone.
 
+
+### 5.10 Ren-group dataset lineage: unresolved references and possible reuse
+
+The publisher preview for Ren et al. (2025) states that its two crude-oil datasets are sourced from references [39] and [40], but the accessible preview does not expose those final bibliography entries or the Table 1 case identifiers. A secondary IDEAS/RePEc record lists only references matched to its database; that partial list is not the complete numbered bibliography and cannot be used to identify the publisher's [39] and [40]. Their identities therefore remain unresolved.
+
+A related 2026 article by Ren, Han and co-authors reports one industrial heat-exchanger dataset and a cleaning-triggered multi-period ConvBiLSTM model. The shared lead authorship and research-group lineage make reuse of one industrial dataset plausible, but neither accessible abstract identifies the plant, exchanger, feed, or observation period sufficiently to prove overlap. These publications must be treated as potentially related case lineages, not as independent industrial validations, until the full texts or authors' dataset descriptions establish otherwise.
+
+This uncertainty reinforces the paper's evidence rule: publication count is not dataset count, and dataset count is not independent-site count. No numerical claim about the number of independent crude-oil refinery sites is made.
+
 ## Discussion claim-control checklist
 
 - [ ] Verify each numerical value against its committed JSON/CSV result and source report.
