@@ -275,7 +275,10 @@ Seven editable vector figures are maintained under `manuscript/figures/` and are
 - **Figure 4 — Shiraz exchanger-side diagnostic:** [`FIGURE-4-SHIRAZ-EXCHANGER-RESIDUALS.svg`](figures/FIGURE-4-SHIRAZ-EXCHANGER-RESIDUALS.svg). Calculated-minus-reported duties for each exchanger side; the E103 cold-side (+1,028.760 kW) and E104 cold-side (−1,156.900 kW) discrepancies remain unresolved.
 - **Figure 5 — Zawiya publication-version targets:** [`FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg`](figures/FIGURE-5-ZAWIYA-SOURCE-VERSION-TARGETS.svg). Published 2022 versus 2024/2026 targets; the 2022 values are comparison-only and not reconstructed from a self-consistent source input. The hot- and cold-utility panels use independent vertical scales; interpret the printed values and percentage annotations rather than comparing bar heights across panels.
 
-**Figure 6 — Zawia reformer aligned composite curves:** [`FIGURE-6-ZAWIA-REFORMER-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg`](figures/FIGURE-6-ZAWIA-REFORMER-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg). Shifted-temperature hot/cold composite-curve coordinates at ΔTmin = 25 °C; this is a targeting graphic, not an exchanger-network design.\n\n**Figure 7 — Zawiya CDU aligned composite curves:** [`FIGURE-7-ZAWIYA-CDU-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg`](figures/FIGURE-7-ZAWIYA-CDU-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg). Shifted-temperature hot/cold composite-curve coordinates at ΔTmin = 20 °C; the source is the published 2026 stream table.\n\nThe figures are vector SVG drafts. Before submission, review typography, journal column sizing, grayscale legibility, exact caption terminology and consistency with the final manuscript template. They do not add new empirical observations or independent validation.
+- **Figure 6 — Zawia reformer aligned composite curves:** [`FIGURE-6-ZAWIA-REFORMER-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg`](figures/FIGURE-6-ZAWIA-REFORMER-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg). Shifted-temperature hot/cold composite-curve coordinates at ΔTmin = 25 °C; this is a targeting graphic, not an exchanger-network design.
+- **Figure 7 — Zawiya CDU aligned composite curves:** [`FIGURE-7-ZAWIYA-CDU-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg`](figures/FIGURE-7-ZAWIYA-CDU-ALIGNED-COMPOSITE-CURVE-2026-12-18.svg). Shifted-temperature hot/cold composite-curve coordinates at ΔTmin = 20 °C; the source is the published 2026 stream table.
+
+The figures are vector SVG drafts. Before submission, review typography, journal column sizing, grayscale legibility, exact caption terminology and consistency with the final manuscript template. They do not add new empirical observations or independent validation.
 
 
 ### 3.8 EXP-12 — source-version and displayed-precision sensitivity
@@ -564,13 +567,15 @@ https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration
 
 The PTA reference cases are regenerated with `python scripts/run_pta_reference_cases.py`. Other experiment-specific reproduction commands and environment/solver requirements are recorded in the corresponding experiment protocols and reports. Source-specific copyright and licence restrictions remain applicable; repository availability does not imply permission to redistribute every source transcription or publisher document.
 
-The final manuscript must identify the exact commit used for the clean reproduction run, software/dependency versions, input and output hashes, and the licence conditions of every shared dataset and supplementary file.\n\nThe manuscript-wide numerical text-to-output audit is documented in `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md`; it records the selected PTA, sensitivity, composite-curve and HEN values checked against committed machine-readable outputs. This is a consistency audit, not an independent second-person scientific review.
+The final manuscript must identify the exact commit used for the clean reproduction run, software/dependency versions, input and output hashes, and the licence conditions of every shared dataset and supplementary file.
+
+The manuscript-wide numerical text-to-output audit is documented in `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md`; it records the selected PTA, sensitivity, composite-curve and HEN values checked against committed machine-readable outputs. This is a consistency audit, not an independent second-person scientific review.
 
 ---
 
 ## 7. References
 
-**Working bibliography generated from the repository's central BibTeX register (38 records).** The author lists are abbreviated for this working draft. Before submission, remove uncited records, expand author lists to the target journal's rules, verify all author/title/volume/page/DOI metadata, and apply the selected journal's reference style. Records reviewed only at abstract or metadata level must not be described as full-text reviewed.
+**Working bibliography generated from the repository's central BibTeX register (41 records).** The author lists are abbreviated for this working draft. Before submission, remove uncited records, expand author lists to the target journal's rules, verify all author/title/volume/page/DOI metadata, and apply the selected journal's reference style. Records reviewed only at abstract or metadata level must not be described as full-text reviewed.
 
 1. Apio, A., Martinelli, G. B., Trierweiler, L. F., et al. (2023). Fouling monitoring of a heat exchanger network of an actual crude oil distillation unit by constrained extended Kalman filter with smoothing. Chemical Engineering Communications, 210(12), 2229–2248. https://doi.org/10.1080/00986445.2023.2202316
 
