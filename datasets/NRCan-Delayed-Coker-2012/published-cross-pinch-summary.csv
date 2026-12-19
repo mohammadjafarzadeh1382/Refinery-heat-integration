@@ -1,0 +1,20 @@
+equipment_id,service,hot_stream,cold_stream,process_pinch_crossing_MW,steam_pinch_crossing_MW,air_pinch_crossing_MW,source_table,page,notes
+E1,HGO Pumparound/T1 Reboiler,HGO Pumparound 1,T1 Reboiler,,,,Table 5,19,
+E2,Hot Tar Preheater,HGO Pumparound 2,Hot Feed,,,,Table 5,19,
+E3,Cold Tar Preheater,HGO Product,Cold Feed,,,,Table 5,19,
+E4,HGO Pumparound/9 barg Steam Generator,HGO Pumparound 3,9 barg Steam Generator,,,,Table 5,19,
+E5,HGO Air Cooler,HGO Product,Air,,4.20,,Table 5,19,
+E6,HGO Water Cooler,HGO Product,Cooling Water,,,3.69,Table 5,19,
+E7,T2 Reboiler,9 barg Steam,T2 Reboiler,,3.15,,Table 5,19,
+E8,T2 Overhead Condenser,T2 Overhead,Air,,,-1.27,Table 5,19,Negative cross-pinch duty indicates minimum approach below selected utility deltaTmin
+E9,LGO Pumparound/9 barg Steam Generator,LGO Pumparound,9 barg Steam Generator,,-0.28,,Table 5,19,Negative cross-pinch duty indicates minimum approach below selected utility deltaTmin
+E10,T1 Overhead Condenser,T1 Overhead,Air,,,-0.87,Table 5,19,Negative cross-pinch duty indicates minimum approach below selected utility deltaTmin
+E13,T1 Bottoms Air Cooler,T1 Bottoms,Air,,0.71,,Table 5,19,
+E14,T1 Bottoms Water Cooler,T1 Bottoms,Cooling Water,,,1.50,Table 5,19,
+E15,LGO Product Cooler,LGO Product,Air,,1.10,,Table 5,19,
+E17,Combination Tower Overhead Air Cooler,Combination Tower Overhead,Air,,,,Table 5,19,
+E18,Combination Tower Overhead Air Cooler,Combination Tower Overhead,Cooling Water,,,2.66,Table 5,19,
+E19,Top Pumparound Air Cooler,Top Pumparound,Air,,,,Table 5,19,
+E20,Top Pumparound Water Cooler,Top Pumparound,Cooling Water,,,4.87,Table 5,19,
+F1,Coker Feed Heater,Fired Heater,Coker Feed,,,,Table 5,19,
+TOTAL,Published total,,,,8.88,10.58,Table 5,19,Source totals retained
