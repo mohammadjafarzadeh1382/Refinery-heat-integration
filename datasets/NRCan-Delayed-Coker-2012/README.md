@@ -65,6 +65,6 @@ The automated check reconciles utility totals, Table 5 cross-pinch totals and Ta
 
 The PTA algorithm is run on E2 as a local two-stream exchanger-pair test at ΔTmin=30°C. Effective CP values are calculated from duty divided by each published terminal temperature span. This verifies local duty/temperature consistency and the engine's cascade calculation; it is not a full network PTA reproduction and does not establish measured CP.
 
-Segmented steam accounting is checked, but direct handling of an isothermal latent-heat utility segment inside the PTA cascade remains a separate implementation task. The source case remains a four-unit composite and is not a single refinery.
+Native isothermal enthalpy-segment cascade support was added in EXP-23. The EXP-22 NRCan regression remains limited to source-table arithmetic and the local E2 pair; it does not reconstruct the complete NRCan network. The source case remains a four-unit composite and is not a single refinery.
 
 CI status note (2026-12-19): the first PTA workflow attempts for this regression (runs 50481915638 and 50481953129) failed before allocating a runner (runner_id=0; zero steps). This does not establish a code/test failure or a passing result. Hosted execution remains unverified until a runner actually executes the test steps.
