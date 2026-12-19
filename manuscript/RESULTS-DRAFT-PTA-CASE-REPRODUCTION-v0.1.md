@@ -131,23 +131,6 @@ All 81 interval heat-cascade rows were independently reconstructed from the sour
 
 No internal pinch was identified in the Shiraz transcription; its upper zero-cascade boundary is terminal and is not classified as an internal pinch. This is a mathematical result for the archived stream table, not proof that the physical refinery section lacks a pinch. EXP-16 does not establish measured operating temperatures, exchanger matches, network design, fouling behaviour or field performance.
 
-## 5. Interpretation and limits
-
-The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.
-
-The present results do not yet demonstrate that provenance screening changes a final retrofit decision, that a fouling model predicts future refinery performance, or that conclusions generalize across a statistically representative refinery population. Those claims require additional predeclared scenario comparisons, a finalized case-eligibility review, and—if temporal fouling validation is retained—an independently accessible timestamped industrial dataset with tag mapping and maintenance-event records.
-
-## 6. Required analyses before results freeze
-
-1. **Completed:** the seven-run batch JSON, summary CSV, figure-data CSVs and provenance manifest are committed and hash-verified; push and pull-request CI runs passed for the implementation/workflow revision recorded above.
-2. **Completed as draft assets:** five SVG figures have been rendered and committed from the archived result/diagnostic data. Final journal sizing, grayscale and typography checks remain.
-3. **Completed:** the Zawiya CDU source-version comparison is quantified; 2022 remains comparison-only because its published cold-stream duties conflict with its own CP×ΔT basis.
-4. **Partially completed:** EXP-14 cross-checked all four primary-source stream tables and found no numeric transcription mismatch; an independent second-person review of transcriptions, equations, case boundaries and figure labels remains open.
-5. **Open but bounded:** retain the Shiraz exchanger-side segment residuals as unresolved unless the source provides flow-split or exchanger-side basis data sufficient to reconcile them.
-6. **Open:** verify complete bibliographic metadata, finish the literature-based novelty assessment, and prepare the final journal-specific figures and manuscript template before any submission.
-
-
-
 ### 4.13 Horizontally aligned composite curves and utility-gap verification (EXP-17)
 
 The hot and cold composite curves were reconstructed for the Zawia reformer at ΔTmin = 25°C and the Zawiya CDU at ΔTmin = 20°C. Each curve was represented by cumulative enthalpy from its own lower shifted-temperature endpoint. The cold curve was then translated horizontally by QCmin so that the two curves coincide at the internal pinch. This construction reproduces the expected endpoint overhangs: QHmin at the upper end and QCmin at the lower end.
@@ -167,7 +150,7 @@ The aggregate heat-capacity-flow screens also have the expected sign. Above the 
 
 EXP-18 does not specify exchanger matches, stream splits, exchanger count, area, pressure drop, metallurgy, fouling allowance, control strategy or economics. Detailed network synthesis must still allocate matches interval by interval, close exchanger duties and terminal temperatures, and verify the no-cross-pinch constraint. The archived results are a feasibility screen only, based on the same published steady-state stream tables and constant-CP assumption.
 
-### 4.13 EXP-21 — restricted HEN allocation formulations and solver outcomes
+### 4.15 EXP-21 — restricted HEN allocation formulations and solver outcomes
 
 The HEN stage was advanced from candidate-match screening to a sequence of restricted stage-indexed allocation formulations. These experiments were designed to test whether selected pinch-region and branch structures could produce allocations satisfying the declared thermal and conservation constraints. They do not constitute an unrestricted HEN synthesis model.
 
@@ -186,3 +169,18 @@ The Zawia reformer formulation in EXP-21B/21C was reported feasible under its de
 **Interpretation.** The experiments establish that restricted formulations can produce a physically checked allocation in some declared regions, while the CDU above-pinch model remains computationally unresolved. The LP lower bound, cut strengthening and alternative solver run provide formulation diagnostics, not a complete network solution. No total CDU heat recovery, total exchanger count, capital cost, retrofit recommendation or plant-ready topology is inferred from the partial lower-pinch solution.
 
 **Reproducibility record.** The latest EXP-21L CI run is [50375143244](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50375143244), which completed successfully for the tests and SCIP diagnostic workflow. The archived EXP-21L report is `research-management/EXP-21L-CDU-ABOVE-PINCH-SCIP-ALTERNATIVE-SOLVER-2026-12-18.md`; the machine-readable result is `results/hen-screening/EXP-21L-CDU-ABOVE-PINCH-SCIP-2026-12-18.json`. A successful CI run verifies the declared software checks and artifact workflow; it does not convert the time-limited optimization into a solved model.
+
+## 5. Interpretation and limits
+
+The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.
+
+The present results do not yet demonstrate that provenance screening changes a final retrofit decision, that a fouling model predicts future refinery performance, or that conclusions generalize across a statistically representative refinery population. Those claims require additional predeclared scenario comparisons, a finalized case-eligibility review, and—if temporal fouling validation is retained—an independently accessible timestamped industrial dataset with tag mapping and maintenance-event records.
+
+## 6. Required analyses before results freeze
+
+1. **Completed:** the seven-run batch JSON, summary CSV, figure-data CSVs and provenance manifest are committed and hash-verified; push and pull-request CI runs passed for the implementation/workflow revision recorded above.
+2. **Completed as draft assets:** five SVG figures have been rendered and committed from the archived result/diagnostic data. Final journal sizing, grayscale and typography checks remain.
+3. **Completed:** the Zawiya CDU source-version comparison is quantified; 2022 remains comparison-only because its published cold-stream duties conflict with its own CP×ΔT basis.
+4. **Partially completed:** EXP-14 cross-checked all four primary-source stream tables and found no numeric transcription mismatch; an independent second-person review of transcriptions, equations, case boundaries and figure labels remains open.
+5. **Open but bounded:** retain the Shiraz exchanger-side segment residuals as unresolved unless the source provides flow-split or exchanger-side basis data sufficient to reconcile them.
+6. **Open:** verify complete bibliographic metadata, finish the literature-based novelty assessment, and prepare the final journal-specific figures and manuscript template before any submission.
