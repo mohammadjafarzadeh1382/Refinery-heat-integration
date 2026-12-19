@@ -36,10 +36,10 @@ The 2022 C-1 value is 2,011.296 kW below CP·|ΔT| (11.628% of the CP·|ΔT| val
 | ΔTmin (°C) | 20 | 20 | — |
 | QHmin (kW) | 23,831.5 | 23,457.156 | 374.344 |
 | QCmin (kW) | 10,882.8 | 10,882.814 | 0.014 |
-| QHmin + QCmin (kW) | 34,714.3 | 34,339.970 | 374.330 |
-| Table 2 total utility (kW) | 34,340 | 34,340 in 2024/2026 reporting | — |
+| QHmin + QCmin (kW; calculated from reported targets) | 34,714.3 | 34,339.970 | 374.330 |
+| Table 2 total-utility row (kW; source-reported) | 34,340 | No separate total-utility row in the 2024/2026 tables inspected | — |
 
-The 2022 Table 2 total-utility value of 34,340 kW does not equal the sum of its own reported utility targets (34,714.3 kW). The 2022 QHmin is 374.344 kW above the PTA result from the common printed CP/T inputs (23,457.156 kW), whereas QCmin differs by only 0.014 kW.
+The 2022 Table 2 total-utility value of 34,340 kW does not equal the sum of its own reported utility targets (34,714.3 kW). The 2024/2026 targets sum arithmetically to 34,339.970 kW, but those papers do not report a separate total-utility row in the tables inspected. The 2022 QHmin is 374.344 kW above the PTA result from the common printed CP/T inputs (23,457.156 kW), whereas QCmin differs by only 0.014 kW.
 
 The 2022 source-reported utility targets remain preserved as reported targets only. They are not represented as reproducible from the CP/T values in that same table. The principal PTA input remains the 2024/2026 published enthalpy version, with the original 2022 table retained as a distinct source version.
 
