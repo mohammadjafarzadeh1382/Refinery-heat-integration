@@ -26,7 +26,7 @@
 | دیتاست‌های پالایشگاهی عمومی | ممیزی suitability و اولویت اکتساب ثبت شده | هیچ raw refinery Historian در اختیار پروژه نیست |
 | Fouling زمانی | داده خام REF-X و Rijeka در مخزن موجود نیست | مدل زمانی/ML و temporal validation ادعا نشود |
 | مرور نظام‌مند novelty | نقشه اولیه موجود؛ جست‌وجوی چندپایگاهی و غربالگری کامل نشده | novelty فقط plausible/unconfirmed |
-| نگارش مقاله | assembled master v0.2 حدود 17,248 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 41 منبع از BibTeX درج شده؛ پالایش منابعِ واقعاً ارجاع‌شده، قالب ژورنال، ممیزی ارجاعات/شکل‌ها و بازبینی مستقل باز هستند |
+| نگارش مقاله | assembled master v0.2 حدود 17,248 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 41 منبع از BibTeX درج شده؛ ممیزی معنایی جمله‌به‌منبع، قالب ژورنال، کنترل نهایی شکل‌ها و بازبینی مستقل باز هستند |
 | اعتبارسنجی مستقل صنعتی | انجام نشده | محاسبات انرژی و CI جایگزین validation صنعتی نیستند |
 
 ## شواهد آماده‌سازی نسخه مقاله
@@ -34,7 +34,7 @@
 - Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 17,248 کلمه.
 - Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
 - شکل‌ها: 7 فایل SVG در manuscript/figures/؛ نمودارهای 1 و 2 با محور عمودی صفرمبنا بازطراحی شدند؛ بازبینی نهایی grayscale، ابعاد ژورنال و تطبیق کپشن/داده هنوز باز است.
-- کتابخانه منابع: 41 رکورد BibTeX در references/references.bib؛ این تعداد به معنی 41 منبع کاملاً full-text-reviewed یا 41 ارجاع کاری در مقاله درج شده است.
+- کتابخانه منابع: 41 رکورد BibTeX در references/references.bib؛ هر 41 مدخل تطبیق اولیه نویسنده-سال در متن دارند، اما این موضوع به معنی بررسی تمام‌متن همه منابع یا تأیید معنایی تک‌تک استنادها نیست.
 - ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
 - Full local suite: 73 passed, 1 skipped روی checkout همگام‌شده با commit 1a5e374؛ یک تست اختیاری SCIP به‌دلیل نصب‌نبودن PySCIPOpt skip شد. این اجرای دستی self-hosted بود، نه GitHub Actions.
 - تست جداگانه SCIP toy-network با PySCIPOpt 6.3.0 روی commit c4d192f موفق شد؛ full CDU above-pinch همچنان NOT_SOLVED در 300s است.
