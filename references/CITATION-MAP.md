@@ -7,9 +7,9 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 | Manuscript use | BibTeX key | Source location / permitted use |
 |---|---|---|
 | Shiraz distillation stream table and exchanger schedule | `KhorshidiZareKhademi2016ShirazHEN` | Table I and exchanger schedule; source transcription and diagnostic reconciliation. No raw Historian claim. |
-| Zawia naphtha reformer case and five-point ΔTmin grid | `EltnayEtAl2026ZawiaReformer` | Published seven-stream table; steady-state case, not raw timestamped Historian validation. |
-| Zawiya CDU historical version and reported 2022 targets | `RahoumaKrirAbduallah2022ZawiaHEN` | Table 1 and reported targets; preserve C-1/C-2 inconsistency, comparison-only. |
-| Zawiya CDU intermediate publication version | `RashedEtAl2024ZawiaHEN` | Nine-stream table; corroborates same lineage, not independent refinery replication. |
+| Zawia naphtha reformer case and five-point ΔTmin grid | `EltnayEtAl2026ZawiaReformer` | Table 1, printed p. 28; seven-stream steady-state case, not raw timestamped Historian validation. |
+| Zawiya CDU historical version and reported 2022 targets | `RahoumaKrirAbduallah2022ZawiaHEN` | Table 1, printed p. 6; Table 2, printed p. 13. Preserve C-1/C-2 enthalpy and total-utility inconsistencies; comparison-only. |
+| Zawiya CDU intermediate publication version | `RashedEtAl2024ZawiaHEN` | Table 1, printed p. 112; matches the 2026 nine-stream table at displayed precision; same lineage, not independent replication. |
 | Canonical Zawiya CDU PTA input and 2026 reported targets | `AliEtAl2026ZawiyaHEN` | Table 1 and Table 2; canonical 2026 stream-table reproduction. |
 
 ## PTA method and educational benchmarks
