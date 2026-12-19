@@ -151,3 +151,45 @@ The publisher full text and PDF material for *Assessment of a Dynamic Model for 
 - This audit report: full-text findings and novelty controls recorded.
 
 This review is a source-level literature audit, not an independent reproduction of the authors' simulation or optimization results.
+
+
+## 11. Full-text audit — Lozano Santamaria and Macchietto (2020) — 2026-12-19
+
+The full 33-page publisher article, *Stability of Optimal Closed-Loop Cleaning Scheduling and Control with Application to Heat Exchanger Networks under Fouling* (DOI: 10.3390/pr8121623), was reviewed. The CSV status is upgraded from abstract-reviewed to full-text-reviewed.
+
+### Scope and methods
+
+- The paper assumes a closed-loop nonlinear model predictive control (NMPC) setting in which cleaning schedules and flow-distribution controls are repeatedly re-optimized as operating information changes.
+- It develops schedule-instability measures for task allocation, task sequence and task starting times, including time-weighted measures that distinguish changes close to execution from changes farther in the future.
+- Three mitigation strategies are evaluated: a terminal-cost penalty, fixing a subset of scheduling decisions in the future horizon, and penalizing changes between consecutive schedules.
+- The paper includes an illustrative four-exchanger preheat train and a separate industrial refinery case. The industrial case includes nine shell-side exchanger units (E01A/B through E05A/B) and an operating horizon of 1,240 days; the article evaluates economic performance versus schedule instability under alternative penalty settings.
+
+### Relationship to the 2022 paper and evidence lineage
+
+The 2020 industrial case uses the same nine exchanger identifiers and 1,240-day horizon later described in the 2022 assessment as a five-unit network with four double-shell exchangers. The 2022 paper focuses on comparing dynamic model fidelity and using the simpler model for a one-year cleaning/flow-split optimization; the 2020 paper focuses on the stability of successive closed-loop schedules and the trade-off between schedule stability and operating cost. The matching equipment labels and horizon strongly indicate a shared industrial case lineage. For the project's evidence register, these publications must not be counted as two independent refinery datasets or replications.
+
+### Data-access boundary
+
+The article presents case parameters, schedules, metrics and results, but the reviewed material did not reveal a separate publicly downloadable row-level 1,240-day historian export. This is a bounded search finding, not proof that the authors cannot provide the underlying data. Do not describe the 2020/2022 lineage as an acquired raw dataset.
+
+### Novelty implications
+
+- Closed-loop cleaning schedule stability metrics and mitigation strategies are established prior art.
+- Online cleaning scheduling and flow-distribution control for refinery preheat trains are established prior art.
+- The 2020 and 2022 papers are complementary methodological contributions around what appears to be the same industrial case lineage: schedule stability (2020) and model-fidelity/optimization assessment (2022).
+- The present manuscript should not claim a new NMPC fouling-control method, a first schedule-stability framework, or two independent refinery validations from these two publications.
+
+### Source locations
+
+- Publisher full text: https://www.mdpi.com/2227-9717/8/12/1623
+- Publisher PDF: https://www.mdpi.com/2227-9717/8/12/1623/pdf?version=1607516110
+- Imperial College repository record: https://spiral.imperial.ac.uk/entities/publication/2c5fc14c-b690-404c-8738-8767ad5b91ff
+
+### Files updated
+
+- `references/references.csv`: status changed to `full_text_reviewed`, case lineage and data-access wording qualified.
+- `references/CITATION-MAP.md`: schedule-stability methods and shared-case caution added.
+- `manuscript/DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md`: novelty boundary and case-lineage caveat added to Section 5.5.
+- This audit report: full-text findings recorded.
+
+This review is a source-level literature audit, not a reproduction of the closed-loop optimization experiments.
