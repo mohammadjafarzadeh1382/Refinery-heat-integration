@@ -1,0 +1,72 @@
+# Manuscript claim-to-evidence matrix — v1
+
+**Date:** 2026-12-19  
+**Status:** WORKING MATRIX — each item must be checked against the exact cited source before final manuscript freeze.  
+**Primary method:** constant-CP sensible-heat Problem Table Algorithm (PTA), engine v0.1.0.  
+**Reproducibility command:** `python scripts/run_pta_reference_cases.py`.
+
+## 1. Central claim and boundary
+
+**Permitted central claim (provisional):** A source-preserving, provenance- and dependency-aware workflow can distinguish which published refinery stream tables are admissible for steady-state Pinch targeting, identify when arithmetic consistency is not independent measurement validation, and quantify how declared source/operating assumptions affect calculated utility targets.
+
+**Not yet established:** novelty against the full literature; improvement over a competing decision framework; refinery-wide HEN optimum; economic optimum; temporal fouling prediction; independent industrial validation.
+
+## 2. Numerical claims currently traceable to committed outputs
+
+The following values are from `results/pta/CASE-SUMMARY-2026-12-18.csv` and `results/pta/CASE-RUNS-2026-12-18.json`. They are PTA calculations from published/transcribed source tables, not new plant measurements.
+
+| Case / source | Inputs | ΔTmin | QHmin (kW) | QCmin (kW) | Heat recovery (kW) | Permitted interpretation |
+|---|---:|---:|---:|---:|---:|---|
+| Shiraz distillation 2016, Table I p.1270 | 7 streams | 22.3°C (source-reported optimum) | 0.000 | 0.273 | 25,812.816 | PTA reproduction from a published table; source authors calculated stream duties from operating inputs. |
+| Zawia reformer 2026, Table 1 | 7 streams | 10°C | 4,158.104 | 3,640.845 | 4,469.398 | Declared sensitivity-grid scenario; not the source-reported optimum. |
+| Zawia reformer 2026, Table 1 | 7 streams | 15°C | 4,255.414 | 3,738.156 | 4,372.088 | Same case, separate ΔTmin scenario. |
+| Zawia reformer 2026, Table 1 | 7 streams | 20°C | 4,352.725 | 3,835.466 | 4,274.777 | Same case, separate ΔTmin scenario. |
+| Zawia reformer 2026, Table 1 | 7 streams | 25°C | 4,450.035 | 3,932.777 | 4,177.467 | Same case, separate ΔTmin scenario. |
+| Zawia reformer 2026, Table 1 | 7 streams | 30°C | 4,547.346 | 4,030.087 | 4,080.156 | Same case, separate ΔTmin scenario. |
+| Zawiya CDU 2026, Table 1 pp.157–158 and Table 2 p.163 | 9 streams | 20°C (source-reported TAC optimum) | 23,457.156 | 10,882.814 | 47,800.391 | PTA reproduction from published CDU stream table; one Zawiya publication lineage, not independent refinery replication. |
+
+For Zawia reformer, the 10→30°C grid changes QHmin by +389.242 kW, QCmin by +389.242 kW and heat recovery by −389.242 kW. These are deterministic model responses to the declared ΔTmin grid, not confidence intervals or probabilistic uncertainty.
+
+Energy-identity residuals in the summary are approximately zero (maximum shown at floating-point scale). They demonstrate arithmetic consistency within the PTA implementation and its input representation; they do not demonstrate independent sensor accuracy, process closure from independent measurements or validation against plant historian data.
+
+## 3. Claim map
+
+| ID | Proposed manuscript statement | Evidence / exact repository path | Status | Allowed wording / limitation |
+|---|---|---|---|---|
+| C-01 | Three refinery case tables were processed through a common constant-CP PTA implementation. | `scripts/run_pta_reference_cases.py`; `results/pta/CASE-RUNS-2026-12-18.json`; `results/pta/CASE-SUMMARY-2026-12-18.csv` | Supported for the three implemented cases | Say “three published/transcribed refinery case tables”; do not say three independent plants/campaigns without lineage review. |
+| C-02 | The implementation is versioned and records source/code/output hashes. | `results/pta/PROVENANCE-MANIFEST-2026-12-18.json`; `schema/pta_output_schema.json`; `pta.py`; `tests/test_pta.py` | Supported by manifest; CI must be cited for tested commit/run | Hashes establish byte identity/integrity, not authenticity or correctness of source values. |
+| C-03 | Shiraz case has 7 streams, total hot duty 25,813.089 kW and cold duty 25,812.816 kW. | `results/pta/CASE-SUMMARY-2026-12-18.csv`; source: Khorshidi, Zare & Khademi (2016), Table I, printed p.1270; https://zenodo.org/records/1128147/files/10006068.pdf | Supported as source transcription + PTA output | Stream duties are author-calculated from operating inputs; exchanger-side residuals remain in case QA. Not independent measured-duty validation. |
+| C-04 | Zawia reformer targets vary monotonically across ΔTmin 10–30°C in the existing five-point grid. | `results/pta/CASE-SUMMARY-2026-12-18.csv`; source: Eltnay et al. (2026), Table 1; https://doi.org/10.26629/jtr.2026.03 | Supported for the five computed grid points | Explicitly label the grid as analyst-declared sensitivity, not a probability distribution or source optimum. |
+| C-05 | Zawiya CDU 2026 yields QHmin 23,457.156 kW, QCmin 10,882.814 kW and recovery 47,800.391 kW at ΔTmin 20°C. | `results/pta/CASE-SUMMARY-2026-12-18.csv`; Ali et al. (2026), Tables 1–2; https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/view/181 | Supported as a computed case result | Preserve source enthalpy changes and known source-version issues; do not imply independent measurement validation. |
+| C-06 | Repeated Zawiya publications must be treated as one lineage. | `research-management/RESEARCH-DESIGN-CHARTER-v1.md`; `research-management/PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md`; source lineage in PTA manifest | Supported as current project lineage decision | Do not count 2022/2024/2026 papers as independent refinery datasets. |
+| C-07 | Preem Part II supplies 31 published stream rows from two units, not the full refinery inventory. | `datasets/Preem-LYR-2013/part-ii-2014/QA-REPORT.md`; source PDF https://publications.lib.chalmers.se/records/fulltext/198580/198580.pdf | Supported as a secondary source-table dataset | 19 ICR 810 + 12 MHC 240 rows; Part II builds on Part I. Copyrighted report; no open redistribution licence identified. |
+| C-08 | Swedish refinery 2020 supports aggregate energy-target comparisons but not stream-level reconstruction from the accessible paper. | `datasets/Swedish-refinery-2020/QA-REPORT.md`; https://doi.org/10.3390/en13040958 | Supported | 212 streams are reported, but the complete machine-readable 212-row table is not available in the repository. Do not invent rows. |
+| C-09 | EORC/Esfahan publications report a 1,256-day E155AB operating-data analysis, but the raw row-level time series is not archived here. | `datasets/industrial-refinery-fouling/EORC-ESFAHAN/QA-REPORT.md`; `research-management/PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md` | Supported as literature-evidence statement | Do not use plotted summaries as timestamped training/holdout data; do not merge E155AB, E155X and foulant sample chemistry. |
+| C-10 | REF-X cannot support exact 1,240-day replay or independent temporal validation from current archived data. | `research-management/REFX-MODEL-INPUT-SUFFICIENCY-AUDIT-2026-12-17.md` | Supported | Published parameters may support bounded scenarios only after equation/initial-state checks; raw series and tags are absent. |
+| C-11 | No raw refinery Historian cohort or independent cross-refinery raw validation has been acquired in the audited corpus. | `research-management/PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md`; `research-management/DATA-ACCESS-BLOCKER-RESOLUTION-PLAN-2026-12-17.md`; validation protocol | Supported for current repository audit | Phrase as “not acquired in this study/repository”; do not claim no such data exist anywhere. |
+| C-12 | EXP-21N establishes an LP relaxation lower bound of 24 with 84 fractional binary variables, not a feasible integer HEN. | EXP-21N structural audit report and archived CI artifacts under `research-management/server-reports/2026-12-19/` | Supported as a diagnostic only; exact output must be re-opened before quoting in manuscript | Use only as a transparent solver limitation/diagnostic; LP optimality does not prove integer feasibility. |
+| C-13 | CDU above-pinch MILP did not produce a primal incumbent within 300 s. | EXP-21L SCIP output archived under `research-management/server-reports/2026-12-19/`; experiment register | Supported as NOT_SOLVED | Must not be called infeasible, optimal or a completed HEN design. |
+| C-14 | The proposed provenance-aware workflow is novel. | Initial prior-work map: `research-management/PROVISIONAL-NOVELTY-AND-PRIOR-WORK-MAP-v1.md` | NOT ESTABLISHED | State as a research objective/contribution candidate until multi-database search and closest-work comparison are completed. |
+
+## 4. Important source and method references
+
+- Khorshidi, Zare & Khademi (2016), Shiraz distillation, Table I, printed p.1270: https://zenodo.org/records/1128147/files/10006068.pdf
+- Eltnay et al. (2026), Zawia reformer, Table 1, DOI 10.26629/jtr.2026.03: https://doi.org/10.26629/jtr.2026.03
+- Ali et al. (2026), Zawiya CDU, Tables 1–2, DOI as displayed by journal 10.5281/bjwzfy38: https://alqalamalmoner.journalhub.ly/index.php/AlqalamAlmoner/en/article/view/181
+- Svensson et al. (2020), Swedish refinery aggregate targeting, DOI 10.3390/en13040958: https://doi.org/10.3390/en13040958
+- Andersson et al. (2013) and Åsblad et al. (2014), Preem LYR: https://research.chalmers.se/en/publication/193621 and https://research.chalmers.se/en/publication/198580
+- REF-X: https://doi.org/10.3390/pr8121623 and https://doi.org/10.1080/01457632.2021.1963537
+- EORC/Esfahan E155AB (2017): https://doi.org/10.1016/j.apenergy.2017.10.018
+
+## 5. Items that must be completed before manuscript freeze
+
+- [ ] Re-open the exact EXP-21N/21L JSON, logs and run metadata; cite exact paths and CI run/commit.
+- [ ] Verify CI run/commit associated with the PTA manifest and current branch HEAD; do not cite a nearby but different commit.
+- [ ] Re-run `python scripts/run_pta_reference_cases.py` on a clean checkout and compare generated JSON/CSV/manifest hashes.
+- [ ] Retrieve and inspect the source-version and printed-precision sensitivity CSVs before quoting their results.
+- [ ] Confirm the final primary case eligibility list and decide whether Kaduna VDU and Preem remain supplementary.
+- [ ] Complete focused literature search and DOI verification for the closest prior studies.
+- [ ] Review all figure files and ensure their input CSVs and captions match the manuscript.
+- [ ] Add exact source page/table references to every numeric row in the final manuscript.
+- [ ] Obtain an independent human technical review if available; otherwise disclose single-reviewer limitations.
+
