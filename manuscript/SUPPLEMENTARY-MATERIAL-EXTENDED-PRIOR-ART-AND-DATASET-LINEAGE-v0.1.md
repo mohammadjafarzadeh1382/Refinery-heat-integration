@@ -9,7 +9,7 @@ This supplement preserves the detailed prior-art and dataset-lineage review that
 
 ## S1. Extended discussion: relationship to fouling monitoring and data-driven refinery studies
 
-### 4.5 Relationship to fouling monitoring and data-driven refinery studies
+### S1. Extended discussion: relationship to fouling monitoring and data-driven refinery studies
 
 The literature already includes dynamic refinery preheat-train modelling and optimization under fouling (Lozano-Santamaria and Macchietto, 2022), closed-loop cleaning scheduling (Lozano Santamaria and Macchietto, 2020), constrained state estimation for monitoring an actual crude-distillation HEN (Apio et al., 2023), data-driven crude-oil exchanger fouling modelling (Dologlu et al., 2023), and neural-network or gradient-boosting fouling detection (Ujević Andrijić and Rimac, 2025). Network-level thermal and hydraulic monitoring (Patil et al., 2023), measurement-aided cleaning scheduling on a 26-exchanger CDU HEN (Trafczynski et al., 2023), real-time refinery HEN leak detection (Mohammed and Bin Shams, 2025), and deposition/removal-informed temporal estimation (Ren et al., 2025) have also been reported. The present study therefore does not claim that dynamic fouling modelling, machine-learning detection, cleaning-aware optimization or refinery HEN monitoring are novel in themselves.
 
@@ -105,7 +105,7 @@ The archived arithmetic reproduces the source totals at displayed precision: 42.
 
 ---
 
-## Supplementary evidence boundary
+## S12. Japanese refinery plant-data lineage\n\nThe Japanese plant-data literature also requires careful lineage accounting. Kansha et al. (2022) explicitly identify four provider companies—Cosmo Oil, ENEOS, Idemitsu Kosan and Taiyo Oil—and four anonymized refinery cases with 14, 12, 3 and 2 data sets, respectively. These 31 data sets are not 31 independent refinery sites. Their fouling-resistance target is calculated from overall heat-transfer coefficient, with the authors replacing the conventional baseline-corrected expression by approximately 1/U because the clean reference and induction period are uncertain. Mei et al. (2023) shares four core authors with Kansha et al. and should therefore be treated as a probable related data lineage, not automatically as a new independent site. Fukumoto et al. (2025) report two exchangers from one unnamed Japanese committee-member refinery, using operating conditions based on one year of data; its company identity is not disclosed and cannot be matched to any of the four Kansha providers. Accordingly, the evidence supports four identified Japanese provider-site cases plus one unresolved candidate case, not five confirmed independent sites. The Fukumoto Japanese case also assumes, rather than measures, its asphaltene and metallic-salt fractions.\n\n## Supplementary evidence boundary
 
 - Publication metadata, abstracts, indexed sections and full text were not all available for every source; the review status is recorded in the central reference register.
 - A paper describing industrial data does not establish that the raw data are openly downloadable or available to this project.
