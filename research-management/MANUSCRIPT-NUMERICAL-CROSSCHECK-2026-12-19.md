@@ -85,6 +85,8 @@ Source files:
 
 The separate above-pinch MILP remains NOT_SOLVED. EXP-21N does not prove integer feasibility or infeasibility. No full CDU HEN, total CDU network recovery or plant-ready topology is established.
 
+The 180 candidate edges reported for exploratory EXP-21D refer to the full two-pinch-region nine-stage model (90 above-pinch plus 90 below-pinch). The later EXP-21L SCIP experiment isolates the above-pinch region and therefore contains 90 candidate edges. The counts describe different model scopes, not a reduction within an otherwise identical candidate set.
+
 ## 6. Source-table and independent-review boundaries
 
 EXP-14 checked four primary-source tables (7 Shiraz + 7 reformer + 9 Zawiya 2022 + 9 Zawiya 2026 rows): no numeric transcription mismatch was found in the checked fields. This was a single-reviewer desk audit. It confirmed, rather than removed, the unresolved Shiraz exchanger-side residuals, the Zawiya 2022 C-1/C-2 source enthalpy conflicts and the small 2026 displayed-CP rounding differences.
