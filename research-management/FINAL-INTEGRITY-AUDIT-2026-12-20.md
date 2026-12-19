@@ -38,3 +38,14 @@ Commit checked: 9f79142aec919b1877b675bf06b9be87c909cbcd
 Retain the evidence-aware steady-state PTA/reproducibility scope. Keep EXP-21L classified as NOT_SOLVED where no incumbent was found; do not call it infeasible or optimal. Do not claim a complete CDU HEN design, temporal fouling validation, or independent industrial validation.
 
 PR #3 remains Draft/Open/Unmerged. No merge or submission was performed.
+
+## Artifact inspection completed — independent PTA run
+
+Artifact ZIP 17335422098 from run 50552249848 was downloaded and inspected. It contains four machine-readable files: independent crosscheck JSON/CSV and two external HEN benchmark JSON reports.
+
+- Independent shifted-interval implementation: 3 case lineages and 7 executions; all seven comparisons against the production PTA engine have maximum absolute difference **0.0 kW**. Input SHA-256 values are recorded per case in the artifact.
+- Xu et al. (2022), Case 1: QHmin difference 0.1 kW and QCmin difference 0.3 kW; acceptance tolerance 1.0 kW; **PASS**.
+- Xu et al. (2022), Case 2: QHmin difference 1.2 kW and QCmin difference 0.0 kW; acceptance tolerance 2.0 kW; **PASS**.
+- Both Xu cases are from the same publication and use displayed rounded stream-table values; they are numerical benchmarks, not independent refinery validation.
+- SVG static-structure check: all seven files have an SVG root and closing tag, text labels, no script, no foreignObject, and no href-linked external asset. This does not replace visual inspection at print size/grayscale.
+
