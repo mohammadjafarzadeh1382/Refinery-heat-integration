@@ -30,7 +30,7 @@ Added `nynas_pta_benchmark.py` and `scripts/run_nynas_pta_benchmark.py`. The ben
 - Original Hot/Cold labels are preserved in a row-level audit. Stream 9 remains a visible source-label conflict and is provisionally normalized hot from its falling temperature and negative signed duty.
 - Segments 5B, 10B and 11B are retained as source-simulated high-CP finite-span proxies. They are **not** silently converted into exact isothermal segments.
 - ΔTmin=10°C is a declared computational scenario, not an asserted source-reported optimum.
-- Source CSV SHA-256 is embedded in the JSON report.
+- Source CSV SHA-256 is embedded in the JSON report. A deterministic calculation from the archived 22 rows at the declared 10°C scenario gives QHmin=3,577.270 kW, QCmin=2,730.866 kW, hot enthalpy=15,426.578 kW, cold enthalpy=16,272.982 kW, and energy-identity residual approximately 0 kW. These are model outputs from published mass-flow/Cp inputs, not source-reported targets or measured plant performance.
 
 This is the complete published Table 5 stream-segment inventory for the distillation-area case, not a whole-refinery stream table, not a complete HEN topology, and not a historian time series.
 
@@ -47,7 +47,7 @@ The test oracle is an independent implementation in the repository test suite, n
 
 ## CI integration
 
-The PTA workflow path filters, compile step, full pytest step and benchmark runner now include the segmented engine and Nynas case. Run 50482562394 was created by the workflow update and is queued at report preparation time. The result must be inspected after completion; implementation is not marked CI-verified until the actual tests and benchmark command execute successfully.
+The PTA workflow path filters, compile step, full pytest step and benchmark runner now include the segmented engine and Nynas case. Run 50482562394 was created by the workflow update and is queued at report preparation time. The run was subsequently marked failed before allocating a runner; its jobs contain zero execution steps. A follow-on run 50482681206 also ended before any step executed. This is an Actions infrastructure/runner-start failure, not a test assertion result. Implementation remains NOT CI-VERIFIED.
 
 ## Scientific boundaries
 
