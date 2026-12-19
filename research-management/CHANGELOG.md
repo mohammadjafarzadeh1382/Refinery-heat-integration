@@ -439,3 +439,10 @@
 - Checked the embedded SVG text for all seven figures and cross-matched their displayed values with the archived PTA sensitivity, source-version and aligned-composite-curve CSVs.
 - Confirmed the Figure 3 evidence-boundary labels and Figure 4 diagnostic-not-measured-error wording; confirmed Figure 5 separate-scale warning.
 - No stale FCP shorthand found. Browser/PDF rendering, grayscale, typography and print-size review remain open.
+
+## 2026-12-20 — targeted citation audit
+
+- Added Linnhoff and Hindmarsh (1983) as reference 43 and synchronized BibTeX, CSV, citation map and numbered master references.
+- Added adjacent citations for the three primary refinery lineages, published-version lineage examples, standard pinch-design context, REF-X/Lozano observation claims, Rijeka observation/data-access claims, seven-execution case coverage, Shiraz duty difference and primary-source transcription audit.
+- Reconciled bibliography to 43 unique keys / 43 CSV records / 43 numbered references; current master word count is 13,631 whitespace-separated tokens including references.
+- Exact page/table source-location audit and Supplementary Material semantic citation review remain open.
