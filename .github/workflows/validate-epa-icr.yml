@@ -8,12 +8,6 @@ on:
       - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
       - 'datasets/raw-public-binaries/EPA/**'
       - '.github/workflows/validate-epa-icr.yml'
-  pull_request:
-    paths:
-      - 'datasets/EPA-2011-Refinery-ICR/**'
-      - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
-      - 'datasets/raw-public-binaries/EPA/**'
-      - '.github/workflows/validate-epa-icr.yml'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +15,7 @@ permissions:
 
 jobs:
   validate-epa-icr:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
