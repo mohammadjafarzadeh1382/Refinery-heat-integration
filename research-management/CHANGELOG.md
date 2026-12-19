@@ -302,3 +302,13 @@
 - EPA ICR is contextual facility/feed/emissions data, not HEN/fouling Historian. Algiers is a secondary narrow industrial fouling case. OIL-019 remains synthetic/test-only.
 - No copyrighted publisher PDF was mirrored. Official links, citations, existing source transcriptions and QA records are retained.
 - No raw Historian or independent cross-refinery validation is claimed acquired.
+
+
+## 2026-12-19 — manuscript deadline sprint initiated (target: 1405-10-01 / 2026-12-22)
+
+- Added `research-management/MANUSCRIPT-FAST-TRACK-TO-1405-10-01.md` defining the deliverable, scope freeze, three-day sequence, required manuscript structure, tables/figures and acceptance gates.
+- Updated `research-management/CURRENT-STATUS.md` with the live deadline, evidence-based technical status and the narrowed paper scope.
+- Core contribution is provisionally framed as a provenance- and consistency-aware evidence-to-decision workflow for published refinery heat-integration cases; novelty remains unconfirmed pending focused literature screening.
+- Fouling time-series modelling, full CDU above-pinch MILP solution, cleaning optimization and independent industrial validation are excluded from core claims unless existing evidence passes explicit sufficiency and reproducibility gates.
+- Deadline target is a complete, internally auditable manuscript draft by 2026-12-22; journal formatting/submission and external peer review are not implied.
+- No manuscript sections, new numerical results or independent validation are claimed completed by this planning commit.
