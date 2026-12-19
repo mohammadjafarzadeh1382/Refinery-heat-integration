@@ -18,7 +18,10 @@ on:
     paths:
       - 'pta.py'
       - 'scripts/independent_pta_validation.py'
+      - 'scripts/external_hen_benchmark_validation.py'
       - 'tests/test_independent_pta_validation.py'
+      - 'tests/test_external_hen_benchmark_validation.py'
+      - 'datasets/benchmarks/Tjoe-Linnhoff-modified-Case1-2022/**'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
       - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
