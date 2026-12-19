@@ -71,3 +71,32 @@ Energy-identity residuals in the summary are approximately zero (maximum shown a
 - [ ] Add exact source page/table references to every numeric row in the final manuscript.
 - [ ] Obtain an independent human technical review if available; otherwise disclose single-reviewer limitations.
 
+## 6. Superseding evidence update — 2026-12-20
+
+This section supersedes the older checklist and snapshot counts above where they conflict with the current branch state. The original matrix remains a historical record of the 2026-12-19 review.
+
+### Added numerical implementation evidence
+
+| ID | Claim | Evidence | Current status | Permitted interpretation |
+|---|---|---|---|---|
+| C-16 | Xu et al. (2022) Case Study 1 reproduces the published minimum utility targets at ΔTmin=19°C. | `research-management/EXTERNAL-HEN-BENCHMARK-VALIDATION-v1.md`; workflow run `50527925587`; DOI `10.3390/pr10081459`, Table 2. | PASS; QHmin 12,410.1 vs 12,410 kW; QCmin 10,323.3 vs 10,323 kW; differences 0.1 and 0.3 kW, within ±1 kW. | Numerical implementation verification using rounded published inputs; not independent plant validation. |
+| C-17 | Xu et al. (2022) Case Study 2 reproduces the published minimum utility targets at ΔTmin=10°C. | `research-management/EXTERNAL-HEN-BENCHMARK-CASE2-VALIDATION-v1.md`; artifact `17326075870`; workflow run `50528173941`; DOI `10.3390/pr10081459`, Table 4. | PASS; QHmin 10,956.8 vs 10,958 kW; QCmin 0 vs 0 kW; differences 1.2 and 0 kW, within ±2 kW. | Second case from the same Xu et al. publication; not a second independent source or refinery. |
+| C-18 | Independent shifted-interval implementation agrees with the production PTA engine on the archived case inputs. | `results/validation/INDEPENDENT-PTA-CROSSCHECK-v1.json`; `results/validation/INDEPENDENT-PTA-CROSSCHECK-v1.csv`; workflow run `50527364220`. | PASS; 3 source datasets, 7 executions, maximum absolute difference 0 kW. | Independent implementation, but same transcribed stream inputs; not independent source-data or field validation. |
+| C-19 | Four property-based tests cover permutation, uniform temperature translation, CP scaling and split/merge invariance. | Test files and fix commit `3f328c183cf7848470bed93dad084b9cef4ff2c9`; CI run `50531995317`. | PASS; 9 tests passed in 0.06 s. | Software-property checks only; not a substitute for external data validation. |
+| C-20 | EXP-21D and EXP-21L use different candidate-edge scopes. | `manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md`; `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md`. | Clarified: EXP-21D has 180 edges across both pinch regions (90+90); EXP-21L has 90 above-pinch edges only. | Do not describe this as a 50% reduction in the same model. |
+
+### Bibliography and manuscript synchronization
+
+- Current central bibliography snapshot: 42 BibTeX records, 42 CSV records and 42 numbered working references in the assembled master. The Xu et al. (2022) record is present in the BibTeX, CSV and citation map.
+- The 2022 Case 1 and Case 2 benchmark results are both from the same article. The manuscript abstract, Methods, Results, main text and citation map have been updated accordingly.
+- The earlier checklist items to verify the existence of the Xu benchmark cases and the four property tests are superseded by the completed checks above. Other checklist items remain open unless separately evidenced.
+
+### Still open before freeze
+
+- Sentence-by-sentence verification that each substantive manuscript claim is supported by the exact cited page/table; the 42/42 register match is only a key-level/presence check.
+- Resolve Shiraz pagination conflict against the canonical journal record; complete NPTEL and Cornell metadata only from verifiable source information.
+- Re-run the PTA reference-case command on a clean checkout and compare JSON/CSV/manifest hashes.
+- Finish the final case-eligibility decision and exact source-page/table citations for all numeric rows.
+- Review all seven SVG figures against their source CSV/JSON and complete grayscale/print-size inspection.
+- Obtain independent human technical review if available; otherwise disclose the single-reviewer limitation.
+- Regenerate `manuscript/ARTICLE-COMPLETE-HTML-FA.html`: the currently committed HTML predates the 2026-12-20 abstract/benchmark and EXP-21 edge-scope updates and is stale.
