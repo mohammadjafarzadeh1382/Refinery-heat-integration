@@ -421,3 +421,35 @@ The current evidence ledger distinguishes publication count from independent-dat
 6. **Dologlu et al. 2023:** refinery PHT case using planning, online and laboratory inputs; full chapter and data lineage remain inaccessible in this audit.
 
 The project must not sum the number of papers or datasets into a count of independent plants. An independent-data count requires at minimum plant/site identity, exchanger identity, observation period, source citation, and evidence that the underlying time series are not reused. The present evidence is insufficient to compute that count.
+
+
+## 23. Ren et al. (2025) reference-chain verification — correction and unresolved identity — 2026-12-19
+
+A targeted attempt was made to identify the two crude-oil dataset sources cited as [39] and [40] in the Energy 2025 paper. The publisher preview exposes the statement that the first two datasets are obtained from [39] and [40], but does not expose the corresponding entries in its final reference-list segment or Table 1 dataset metadata. The IDEAS/RePEc record provides only a partial list of references successfully matched to RePEc records; its list is not the complete numbered bibliography of the publisher article and must not be used to infer the identity of the publisher's references [39] and [40]. The two crude-oil dataset sources therefore remain **unidentified**, not matched to Mei, Apio, Dologlu, Rijeka or another specific case.
+
+This is an explicit correction to the scope of the prior lineage exercise: the available source material is not sufficient to map Ren's internal citation numbers [39] and [40]. Do not cite an unrelated item numbered 39 or 40 in a secondary index as if it were the same numbered entry in the Energy paper.
+
+Publisher preview: https://www.sciencedirect.com/science/article/abs/pii/S0360544225040095
+IDEAS/RePEc partial reference matching: https://ideas.repec.org/a/eee/energy/v337y2025ics0360544225040095.html
+
+## 24. Related follow-up from the Ren–Han research group — possible dataset lineage, not proven overlap — 2026-12-19
+
+A related paper was identified: Chao Ren, Jie Han, Liang Zhu, Haochuan Zhang, Chunhua Yang and Weihua Gui, *Prior knowledge-driven multi-period fouling prediction with online adaptation triggered by cleaning events in industrial heat exchangers*, Journal of the Taiwan Institute of Chemical Engineers, Volume 180 (March 2026), article 106481, DOI 10.1016/j.jtice.2025.106481.
+
+The accessible publisher abstract reports one industrial heat-exchanger dataset and a cleaning-cycle-aware parallel convolutional-BiLSTM method, with reported R² up to approximately 0.986. The paper shares Chao Ren and Jie Han with the Energy 2025 PI-HTM article and belongs to the same research group. This creates a **plausible dataset-lineage question**: the single industrial dataset in the 2026 study could overlap with one of the two crude-oil datasets used in the 2025 study, but the available abstracts do not identify the plant, exchanger, crude, time window or historian source. Overlap is therefore **possible but unverified**; it must not be stated as fact and the two publications must not be counted as independent industrial replications until the case details are compared.
+
+The 2026 study is separate prior art for multi-period fouling prediction, cleaning-triggered online adaptation, cycle-aligned windows and post-cleaning recovery. It further narrows any claim to novelty in cleaning-aware temporal learning. Full text and dataset provenance remain unaudited.
+
+Publisher record: https://www.sciencedirect.com/science/article/pii/S1876107025005322
+
+## 25. Updated lineage status
+
+- Ren Energy 2025: three datasets reported; the two crude-oil sources are cited internally as [39] and [40], but their bibliographic identities and plant lineage remain unresolved from accessible records.
+- Ren et al. JTICE 2026: one industrial exchanger dataset reported; same lead research group as the 2025 paper; overlap with either 2025 crude-oil dataset is plausible but not proven.
+- Mei 2023: real-world industrial HEN soft-sensor data; plant/time lineage unresolved.
+- Ujević Andrijić and Rimac 2025: Rijeka refinery exchanger series identified; no public row-level download.
+- Apio 2020/2023: likely shared five-exchanger case lineage; not two independent plants.
+- Dologlu 2023: real-refinery PHT predictive study; full chapter and data lineage unavailable.
+- Patil 2022/2023: one method lineage; 2023 network examples use the HEN-2 benchmark rather than a newly acquired refinery historian case.
+
+No defensible count of independent crude-oil refinery datasets can yet be calculated from the public evidence reviewed. The manuscript must report the above as publication/case lineages with explicit uncertainty, not as a count of independent sites.
