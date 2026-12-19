@@ -11,7 +11,7 @@
 | 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial draft added 2026-12-19; author and source-page review required |
 | 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with restricted HEN formulation and solver-status protocol; final citation and technical review required |
 | 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Updated 2026-12-19 with EXP-21 restricted HEN outcomes; figure/table freeze and cross-check against raw outputs remain |
-| 5. Discussion | Not yet drafted as a standalone section | Pending results freeze and literature synthesis |
+| 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial draft added 2026-12-19; numerical, source-page and independent technical review required |
 | 6. Conclusions | Not yet drafted as a standalone section | Pending discussion and final scope lock |
 
 ## Central evidence and citation controls
