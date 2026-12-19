@@ -394,3 +394,12 @@
 - Added citation-map entries, in-text citations, and claim-boundary C-15. The paper explicitly does not claim novelty for fouling monitoring, cleaning scheduling, real-time HEN monitoring or stream-splitting-aware super-targeting.
 - Current bibliography and master contain 41 records/references. All 41 have an initial author/year citation-presence match; sentence-level support remains open.
 - Assembled master now approximately 17,248 words including working references.
+
+## 2026-12-19 — modular manuscript synchronization and final consistency check
+
+- Synchronized the Introduction and Discussion modular drafts with the three recent prior-art additions.
+- Corrected historical CI wording in the Methods and Results modular drafts; removed the stale branch-head claim and synchronized the figure inventory to seven SVGs.
+- Updated the Results draft to describe the zero-based Figures 1 and 2 and the verified E103/E104 residuals.
+- Reconciled the assembled master, central BibTeX register, CSV register and working reference list at 41 entries each; the initial author/year citation-presence scan matched all 41 records.
+- Repaired the master figure inventory line breaks and corrected its bibliography count to 41.
+- Final assembled master snapshot for this checkpoint: approximately 17,248 words. PR #3 remains Draft/open/unmerged. These document-only changes did not trigger a new hosted CI run.
