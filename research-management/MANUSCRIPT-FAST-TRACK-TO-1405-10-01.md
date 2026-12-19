@@ -191,3 +191,9 @@ The three-day target is aggressive. The defensible route is a narrower, complete
 - Clean hosted independent PTA validation run 50552249848 completed SUCCESS. In full run 50552246499, the SCIP diagnostic job completed SUCCESS; the main test job was still IN_PROGRESS at EXP-21G during the latest poll, with no failed steps observed. Do not mark the full run complete until its final conclusion and artifacts are inspected.
 - PR #3 remains Draft/Open/Unmerged. No merge or submission was performed.
 - Official conference template and current submission rules remain unverified because the official conference site could not be fetched. Author approval and any external industrial data acquisition are human/external dependencies.
+
+## Artifact review checkpoint — 2026-12-20
+
+- Downloaded and inspected artifact 17335422098 from independent PTA run 50552249848. The independent interval implementation matched the production engine exactly (maximum absolute difference 0.0 kW) across 3 cases and 7 executions.
+- The two Xu et al. (2022) literature cases passed: Case 1 differences 0.1/0.3 kW against 1.0 kW tolerance; Case 2 differences 1.2/0.0 kW against 2.0 kW tolerance. Both are from one paper and are not plant validation.
+- Static SVG inspection found all seven files well-formed at a basic structural level, with text labels and no script, foreignObject or external href assets. Visual inspection remains open.
