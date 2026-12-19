@@ -7,11 +7,6 @@ on:
       - 'datasets/EPA-2011-Refinery-ICR/component2-schema/**'
       - 'datasets/raw-public-binaries/EPA/Component-2/non-cbi-all-pollutants.zip'
       - '.github/workflows/inspect-epa-component2-schema.yml'
-  pull_request:
-    paths:
-      - 'datasets/EPA-2011-Refinery-ICR/component2-schema/**'
-      - 'datasets/raw-public-binaries/EPA/Component-2/non-cbi-all-pollutants.zip'
-      - '.github/workflows/inspect-epa-component2-schema.yml'
   workflow_dispatch:
 
 permissions:
