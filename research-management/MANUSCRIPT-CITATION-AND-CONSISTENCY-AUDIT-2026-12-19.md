@@ -1319,7 +1319,7 @@ Current central bibliography and assembled manuscript counts:
 
 ## 46. Main-text compression and supplement transfer — 2026-12-19
 
-- Reduced the assembled main manuscript from approximately 17,248 to **13,204 words** (approximately **11,852 words before references**).
+- Reduced the assembled main manuscript from approximately 17,248 to **13,209 words** (approximately **11,852 words before references**).
 - Moved the extended fouling-monitoring prior-art and refinery dataset-lineage review into `manuscript/SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md` (approximately **5,130 words**).
 - The main Discussion now retains concise evidence-bound summaries and explicit citations for the prior-art and dataset lineages; detailed case-specific limitations remain preserved in the supplement.
 - The modular Discussion draft was synchronized with the condensed main Discussion, and its claim-control checklist was updated for checks already completed.
