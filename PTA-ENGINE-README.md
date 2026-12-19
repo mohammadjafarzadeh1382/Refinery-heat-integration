@@ -49,3 +49,37 @@ python scripts/run_nrcan_benchmark_regression.py
 The test reconciles published utility, cross-pinch and selected-project totals; checks segmented 9 barg steam enthalpy accounting; and exercises PTA on the local E2 exchanger pair at ΔTmin=30°C. E2 effective CP values are derived from published duty and terminal temperatures, not measured. This is not a whole-network PTA reproduction. The latent-heat segment is not yet a native PTA cascade object; only its enthalpy accounting is tested.
 
 Hosted CI note: NRCan regression runs 50481915638 and 50481953129 failed before runner allocation (runner_id=0, no steps). The implementation is not CI-verified yet.
+
+
+## Native enthalpy-segment API
+
+The companion module `pta_segments.py` is exposed through `pta.py` as `EnthalpySegment`, `SegmentInputError` and `analyze_enthalpy_segments`. It supports both finite-span sensible segments and exact isothermal enthalpy jumps. Hot latent heat is applied at the hot shifted temperature; cold latent demand is applied at the cold shifted temperature. No artificial epsilon temperature span or very large CP is used.
+
+Example:
+
+```python
+from pta import EnthalpySegment, analyze_enthalpy_segments
+
+segments = [
+    EnthalpySegment("BFW_SENSIBLE", "cold", 107, 180, 1923.0,
+                    segment_class="utility", utility_grade="9_barg_steam"),
+    EnthalpySegment("STEAM_LATENT", "cold", 180, 180, 12347.0,
+                    segment_class="utility", utility_grade="9_barg_steam"),
+]
+result = analyze_enthalpy_segments(segments, delta_T_min_C=10)
+```
+
+The example is an enthalpy-accounting test for the published 14.270 MW 9 barg steam-generation duty. Utility-class segments are preserved as part of the supplied thermodynamic boundary; callers must decide whether they belong inside the process composite before interpreting process QHmin/QCmin.
+
+## Full-table refinery regression
+
+The Nynas 2011 distillation-area benchmark runs all 22 published Table 5 segment rows through the new engine. It preserves the original source labels and flags stream 9's Hot/Cold conflict. Three short-span high-CP records (5B, 10B, 11B) remain finite-span source-simulated proxies and are not represented as exact isothermal latent segments. The 10°C approach is an explicit computational scenario, not a source-reported optimum.
+
+Run:
+
+```bash
+python -m pytest -q tests/test_pta_segments.py tests/test_nynas_pta_benchmark.py
+python scripts/run_nynas_pta_benchmark.py --dtmin 10
+```
+
+The test suite compares the new implementation with the legacy sensible-stream API and a separately coded reference cascade/event sweep. This is numerical implementation cross-checking, not third-party solver equivalence or independent field validation. See `research-management/EXP-23-NATIVE-SEGMENT-PTA-AND-NYNAS-FULL-TABLE-VALIDATION-2026-12-19.md`.
