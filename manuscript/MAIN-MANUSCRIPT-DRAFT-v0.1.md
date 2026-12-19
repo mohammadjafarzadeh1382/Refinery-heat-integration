@@ -168,15 +168,15 @@ The PTA reference cases can be regenerated with `python scripts/run_pta_referenc
 
 [1] Bergamini, R., Nguyen, T. V., & Elmegaard, B. (2019). Uncertainty and sensitivity analysis in process integration retrofit studies. *Frontiers in Energy Research*, 7, 108. https://doi.org/10.3389/fenrg.2019.00108
 
-[2] Al Ismaili, H., et al. (2019). Robust heat exchanger network cleaning schedule optimization under uncertainty. *Computers & Chemical Engineering*, 121, 409–421. https://doi.org/10.1016/j.compchemeng.2018.11.009
+[2] Al Ismaili, R., Lee, M. W., Wilson, D. I., & Vassiliadis, V. S. (2019). Optimisation of heat exchanger network cleaning schedules: Incorporating uncertainty in fouling and cleaning model parameters. *Computers & Chemical Engineering*, 121, 409–421. https://doi.org/10.1016/j.compchemeng.2018.11.009
 
-[3] Lozano Santamaria, P., & Macchietto, S. (2020). Closed-loop integration of cleaning scheduling and flow control for refinery preheat trains. *Processes*, 8(12), 1623. https://doi.org/10.3390/pr8121623
+[3] Lozano Santamaria, F., & Macchietto, S. (2020). Stability of optimal closed-loop cleaning scheduling and control with application to heat exchanger networks under fouling. *Processes*, 8(12), 1623. https://doi.org/10.3390/pr8121623
 
-[4] Dekebo, A., Oh, S. C., & Lee, J. (2023). Moving-window decision-making for multi-period refinery preheat-train cleaning scheduling. *Applied Sciences*, 13(1), 604. https://doi.org/10.3390/app13010604
+[4] Dekebo, S. B., Oh, G.-T., & Lee, M.-W. (2023). Cleaning schedule optimization of heat exchanger network using moving window decision-making algorithm. *Applied Sciences*, 13(1), 604. https://doi.org/10.3390/app13010604
 
 [5] Performance monitoring of heat exchanger networks using excess thermal and hydraulic loads (2023). *Chemical Engineering Research and Design*, 200, 225–243. https://doi.org/10.1016/j.cherd.2023.10.031
 
-[6] Dologlu, A., et al. (2023). Data-driven heat-transfer/fouling-rate modelling for a refinery crude-oil exchanger. *Computer Aided Chemical Engineering*, 52, 685–690. https://doi.org/10.1016/B978-0-443-15274-0.50109-8
+[6] Dologlu, P., Tabak, A., Vedin, A. E., & Kayar, G. (2023). Data-driven fouling modeling in crude oil heat exchanger. *Computer Aided Chemical Engineering*, 52, 685–690. https://doi.org/10.1016/B978-0-443-15274-0.50109-8
 
 [7] Khorshidi, Zare & Khademi (2016). Shiraz distillation case, Table I, printed p.1270. https://zenodo.org/records/1128147/files/10006068.pdf
 
