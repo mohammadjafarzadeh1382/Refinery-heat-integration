@@ -174,3 +174,11 @@ The three-day target is aggressive. The defensible route is a narrower, complete
 6. Independent technical review if available; otherwise disclose the single-reviewer limitation.
 
 **Submission caution:** the announced 1 Dey 1405 deadline is imminent. No verified extension has been established; conference-template compliance and submission itself remain uncompleted.
+
+## Citation pass checkpoint — 2026-12-20
+
+- Added the foundational Linnhoff & Hindmarsh (1983) pinch-design reference (DOI 10.1016/0009-2509(83)80185-7) and synchronized BibTeX, CSV, citation map and numbered master references.
+- Added adjacent citations for the three refinery case lineages, source-version examples, standard pinch/PTA context, REF-X/Lozano 1,240-day observation claim and Rijeka 61,170-observation/data-access claim.
+- Current register: 43 unique BibTeX keys, 43 CSV records, 43 numbered references. Main manuscript: 13,591 whitespace-separated tokens including references.
+- All 43 records have an author/year text match after diacritic normalization. This does not prove sentence-level source support.
+- Still open: exact source page/table locators for numeric claims; semantic verification against source PDF/HTML; supplementary-material citation audit; final journal bibliography formatting.
