@@ -563,3 +563,45 @@ Sources:
 - Bayat et al. (2012): https://doi.org/10.1016/j.enconman.2012.05.003
 - Kansha et al. (2022): https://doi.org/10.3303/CET2294156
 - Mei et al. (2023): https://doi.org/10.1109/JSEN.2023.3317936
+
+
+## 30. Bayat et al. (2012) plant-data reconstruction and reproducibility boundary — 2026-12-19
+
+### Primary-source evidence extracted
+
+The publisher's indexed full-text sections and the accessible author-uploaded article text establish the following about the Tehran CDU pre-heater case:
+
+- **Equipment/site:** one industrial shell-and-tube exchanger in the crude distillation unit pre-heat train at Tehran Oil Refinery; 618 tubes, one shell pass and 24 baffles. The CFD model did not simulate the full exchanger: it used a single 0.5 m long, 25 mm diameter tube as a reduced computational domain.
+- **Process arrangement:** crude oil flows on the tube side; a hotter iso-feed fraction flows on the shell side.
+- **Plant-data variables:** inlet and outlet temperatures on both shell and tube sides; crude tube-side volumetric flow; crude composition; cumulative operating time during the first three months after the last overhaul.
+- **Time coverage:** first three months after overhaul. The article does not disclose historian sample count, sampling cadence, exact start/end timestamps, missing-data policy or raw time-series file. A plotted/derived fouling-resistance curve is shown, but digitizing a figure would create an approximate secondary reconstruction, not original raw data.
+- **Reported average CFD operating point (Table 2):** crude inlet temperature 490 K; shell-side inlet temperature 538 K; crude velocity 0.79 m/s; shell-side heat-transfer coefficient 455 W m^-2 K^-1; assumed/modelled asphaltene mass fraction 0.02 and salt mass fraction 0.01.
+- **Thermophysical-property basis:** the petroleum density, viscosity, thermal conductivity and heat-capacity correlations in Table 1 are stated to be based on laboratory data available at Tehran refinery. Properties for asphaltene, coke and salt species are treated as typical/assumed values; viscosity values are varied as part of the fouling-layer adhesion concept.
+- **Fouling-resistance target:** the plant comparison is derived using the equation-based procedure in Figure 3 and combines the effect of fouling on both shell and tube sides. It is not a direct instrument measurement of an independently logged R_f sensor channel. The article does not provide the underlying timestamped values or a tabulated numeric R_f series.
+- **CFD calibration/validation:** reaction/diffusion parameters and pseudo-component assumptions are part of the proposed model. The paper reports reasonable agreement between the calculated plant-derived curve and CFD predictions, but the plotted curve alone is insufficient to independently reproduce the numerical validation metrics or exact pointwise errors.
+
+### Reproducibility classification
+
+| Item | Status | What can be reproduced |
+|---|---|---|
+| Equipment geometry summary | Reported | Nominal shell/tube configuration and reduced single-tube CFD domain |
+| Average operating conditions | Reported | Table 2 point values |
+| Petroleum property correlations | Partially reported | Table 1 formulas, subject to formula transcription and unit checks |
+| Time-resolved historian inputs | Not released | No original rows, timestamps, cadence or missingness metadata |
+| Time-resolved R_f target | Not released | Only a plotted/derived curve is available for approximate digitization |
+| CFD mesh and solver setup | Partially reported | 2D domain, 62,500 quadrilateral cells and selected model assumptions; full executable case files not supplied |
+| Independent pointwise validation | Not reproducible from public files | Requires raw plant inputs and numeric R_f target series |
+
+### Consequences for our evidence and modelling plan
+
+1. Bayat 2012 is a **published industrial case description with derived curve evidence**, not a downloadable raw historian dataset.
+2. Fukumoto 2025's Tehran case must be grouped with Bayat 2012; it is not a second independent plant-data acquisition.
+3. Do not claim that the Bayat case can independently validate our full time-series model. It can support a bounded literature comparison, geometry/operating-point sanity check, or a separately labelled approximate figure digitization if the graph resolution and axes permit.
+4. Any digitized R_f points must be stored as figure_digitized_estimate, with image source, axis calibration, digitization uncertainty and no claim that they are raw observations.
+5. The three-month coverage does not establish a fixed sample cadence or a known number of samples. Do not infer either from the CFD simulation time markers.
+6. For an auditable process-integration study, the missing raw data and heat-duty/utility context remain material gaps; Bayat alone cannot supply a complete refinery HEN stream table or utility balance.
+
+Primary source:
+- Bayat et al. (2012), DOI: https://doi.org/10.1016/j.enconman.2012.05.003
+- Publisher full-text indexed sections: https://www.sciencedirect.com/science/article/pii/S0196890412002099
+- Author-uploaded article text: https://www.academia.edu/13810006/CFD_modeling_of_fouling_in_crude_oil_pre_heaters
