@@ -848,3 +848,58 @@ The article's abstract/record says the approach can identify fouling degree unde
 - Smaïli et al. (2002), related HEN cleaning/scheduling paper record: https://www.sciencedirect.com/science/article/pii/S0263876202722247
 
 **Status:** publisher records and indexed abstracts/case-study/conclusion excerpts reviewed; complete Patil full texts not retrieved in this pass. The 2023 benchmark provenance is directly stated in the publisher-indexed case-study excerpt. Raw refinery historian data and independent industrial validation remain unestablished.
+
+
+## 35. Lozano-Santamaria & Macchietto (2020/2022) — measured-input versus simulated-output provenance correction — 2026-12-19
+
+### Full-text evidence rechecked
+
+The complete MDPI text for the 2020 article and the publisher full-text/indexed sections for the 2022 article were re-examined specifically to separate measured plant variables from model-generated trajectories.
+
+### Shared industrial case lineage
+
+The 2020 paper's Section 6 identifies an industrial case at the hot end of a real refinery preheat train. It comprises five exchanger units, four of which are double-shell, represented as nine shell-side exchanger units with tags E01A/B, E02A/B, E03A/B, E04, and E05A/B. It reports actual plant measurements of inlet-stream flow rates and temperatures as daily averages over 1,240 days. The paper states that the dynamic preheat-train model had previously been validated against plant data. For the present schedule-stability study, however, the plant is simulated using that predictive model, while fouling deposition constants are modified at each sampling time to introduce controlled plant/model mismatch. Thus, the 1,240-day measured input history is real plant evidence, but the simulated responses under the deliberately perturbed fouling parameters must not be mislabeled as raw measured outlet-temperature, pressure-drop, or fouling-resistance histories.
+
+The 2022 paper's industrial network case is based on the same hot-end refinery preheat train and operating conditions, and reports the same 1,240-day daily-average plant measurements. Its equipment description is consistent with five exchanger units/four double-shell units (nine shells). The matching equipment lineage and observation horizon support treating the 2020 and 2022 industrial examples as one shared refinery case lineage, not two independent refinery datasets.
+
+### Critical separation within the 2022 paper
+
+The 2022 paper also reports a separate model-comparison exercise involving 37 exchangers across eight HENs. These are not 37 refinery historian datasets. The paper explicitly describes generation of synthetic operational data by simulating the high-fidelity distributed Model A, followed by fitting and evaluating the simpler Model B. The 90/180/270/365-day estimation-horizon analysis and associated prediction horizons are therefore model-to-model comparisons against synthetic Model A trajectories, not independent validation on 37 plants.
+
+The separate industrial optimization example uses a five-unit/nine-shell refinery hot-end network and 1,240 days of measured daily-average inlet-stream data. The article's one-year optimization results compare Model B predictions against subsequent Model A simulations under the same operational decisions. The reported 0.31 K average crude inlet-to-furnace temperature difference and 1.4% operating-cost difference are model-to-model assessment results, not independently reproduced results from this repository and not direct evidence of 1.4% agreement with measured plant economics.
+
+### Data usability and reconstruction limits
+
+What is established:
+- Real refinery provenance for the industrial hot-end case.
+- Five exchanger units represented by nine shell-side units and identifiable exchanger tags.
+- Daily-average inlet-stream flow-rate and temperature measurements spanning 1,240 days.
+- Published equipment geometry, fouling parameters, cleaning specifications, selected cost/furnace parameters and HEN structure in article tables.
+- A shared 2020/2022 industrial case lineage.
+
+What is not established from the accessible publications:
+- A downloadable row-level 1,240-day raw historian file or public data repository.
+- Complete synchronized row-level measurements for all exchanger inlet/outlet temperatures, pressures, duties and fouling states.
+- Exact sampling timestamps/calendar dates and missing-data treatment.
+- Permission to reconstruct the original plant dataset from plotted figures.
+- Independent reproduction of the authors' fitted parameters, simulated plant trajectories or optimization.
+
+The published tables and figures can support a **bounded literature-based case reconstruction** (equipment topology, nominal geometry, selected operating conditions and reported trends). They do not support claiming a complete raw-data reconstruction or independent temporal fouling validation.
+
+### Consequences for the manuscript and dataset inventory
+
+- Count the 2020 and 2022 industrial examples as one refinery case lineage.
+- Count the 1,240-day measured daily-average inlet-stream history as a real but incompletely accessible plant-data source; do not call it a publicly downloadable raw historian dataset.
+- Keep the 37-exchanger/eight-HEN 2022 model-comparison set in a separate category labelled synthetic/model-generated benchmark data.
+- Do not use the 37 exchangers as 37 independent sites or replications.
+- Do not treat all 2020 simulated outputs or 2022 Model A trajectories as measured plant observations.
+- Do not report the papers' model-to-model errors as results independently reproduced by this project.
+- The lineage is valuable for process-network reconstruction and methodological benchmarking, but cannot independently satisfy the project's raw historian validation requirement without the underlying synchronized plant records.
+
+### Sources
+
+- Lozano Santamaria & Macchietto (2020), full text, especially Sections 2 and 6 and Appendix A: https://www.mdpi.com/2227-9717/8/12/1623
+- Lozano-Santamaria & Macchietto (2022), full publisher text, especially network-model description, parameter estimation, and industrial case study: https://www.tandfonline.com/doi/full/10.1080/01457632.2021.1963537
+- 2022 publisher PDF: https://www.tandfonline.com/doi/pdf/10.1080/01457632.2021.1963537
+
+**Audit status:** 2020 full text reviewed; 2022 publisher full text and indexed/PDF sections reviewed. The measured-input versus simulated-output boundary is now explicit. No raw historian file was recovered in this pass.
