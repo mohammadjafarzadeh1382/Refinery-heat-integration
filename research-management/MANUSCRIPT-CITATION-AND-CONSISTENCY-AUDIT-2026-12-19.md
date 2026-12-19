@@ -988,3 +988,98 @@ For our manuscript, Apio is strong prior art for industrial soft sensing/state e
 - Publisher record/abstract: https://www.tandfonline.com/doi/abs/10.1080/00986445.2023.2202316
 
 **Audit status:** 2020 dissertation full text reviewed; 2023 journal abstract and bibliographic record verified, but journal full text inaccessible. Shared dataset lineage is highly likely, not definitively proven. Raw PI historian series remain unavailable in the reviewed public materials.
+
+
+
+## 37. Rijeka refinery dataset and publication-lineage audit — 2026-12-19
+
+### Scope and source identity
+
+Three publications were checked as one candidate site lineage because all acknowledge INA/MOL Refinery Rijeka and the two later papers share Nikola Rimac and Željka Ujević Andrijić:
+
+1. Ujević Andrijić, Bolf, Rimac and Brzović (2022), “Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models,” *Heat Transfer Engineering*, 43(21), 1852–1866. DOI: 10.1080/01457632.2021.2016149. Publisher abstract and bibliographic record reviewed; full article text was not accessible in this audit.
+2. Rimac and Ujević Andrijić (online 8 September 2024; issue 2025), “Monitoring of heat exchangers in preheat trains using neural networks,” *Petroleum Science and Technology*, 43(19), 2609–2627. DOI: 10.1080/10916466.2024.2399738. Publisher abstract and bibliographic record reviewed; full article text was not accessible.
+3. Ujević Andrijić and Rimac (2025), “Data-Driven Fouling Detection in Refinery Preheat Train Heat Exchangers Using Neural Networks and Gradient Boosting,” *Sensors*, 25(16), 4936. DOI: 10.3390/s25164936. Full open-access article reviewed.
+
+The shared refinery acknowledgment establishes a common site lineage, not identical exchanger identity or historian rows. The 2022 paper's accessible abstract does not expose a sample count, cadence or exact exchanger tag. The 2024/2025 *Petroleum Science and Technology* paper uses continuous process measurements and laboratory crude properties but does not expose its exchanger tag, row count, cadence or observation window in the accessible record. It is therefore not defensible to assert that all three publications reuse the same 61,170-row series. Nor should they be counted as three independent refinery sites.
+
+### What the 2025 Sensors article actually documents
+
+The 2025 article identifies one industrial AES shell-and-tube exchanger, class R, with:
+- 207 m² heat-transfer area;
+- 556 tubes, each 4,877 mm long and 25.4 mm outside diameter;
+- 940 mm shell diameter;
+- one shell pass and two tube passes;
+- 13 baffles at 250 mm spacing;
+- atmospheric residue on the hot shell side and reduced crude on the cold tube side.
+
+The process history covers one year of refinery production split by an overhaul. The selected analytical period is the post-overhaul, post-cleaning operating cycle from start-up to the next shutdown: 61,170 observations at five-minute sampling, described as slightly more than seven full months. This is one exchanger time series. It is not 61,170 independent experiments, nor evidence of a complete refinery-wide HEN historian.
+
+The six process channels are exactly:
+1. hot-side inlet temperature, T_H,i;
+2. hot-side outlet temperature, T_H,o;
+3. cold-side inlet temperature, T_C,i;
+4. cold-side outlet temperature, T_C,o;
+5. hot-side mass flow, m_dot_H;
+6. cold-side mass flow, m_dot_C.
+
+The published descriptive statistics (mean ± standard deviation) are:
+- m_dot_H = 68.788 ± 24.313 kg/s;
+- m_dot_C = 434.399 ± 13.394 kg/s;
+- T_H,i = 550.762 ± 16.218 K;
+- T_H,o = 501.811 ± 17.106 K;
+- T_C,i = 459.367 ± 4.124 K;
+- T_C,o = 465.084 ± 4.575 K.
+
+The paper reports four crude-oil categories A–D during the selected period. A and B were processed in pure form; C and D were blends incorporating A. The laboratory variables explicitly listed are density, basic sediments and water (BSW), asphaltene content, nitrogen content, salt content and water content. The article discusses crude-dependent shifts in operating behavior and reports that crude B has notably high asphaltene, salt and water values. These laboratory measurements are valuable explanatory covariates, but the article's explicit list does not establish synchronized per-row heat capacity, enthalpy, viscosity, thermal conductivity, pressure or composition vectors for both exchanger streams.
+
+### Missingness and preprocessing
+
+The authors state that missing values occurred in short local segments and were replaced by local-window means; trends were visually and statistically inspected. They also distinguish genuine process excursions lasting more than ten five-minute samples (>50 minutes) from outliers. The article does not publish the raw timestamped rows, exact missing-row count, tag-quality flags, sensor calibration/uncertainty, imputation mask or the precise timestamp range. Consequently, the reported 61,170 count is a post-selected/preprocessed observation count as described by the paper, not a row-level dataset independently audited by this project.
+
+### Energy-balance reconstruction: strengths and limits
+
+Rijeka is stronger than the Apio dissertation for a single-exchanger steady/transient thermal audit in one important respect: all four terminal temperatures and both stream mass-flow rates are reported as measured process channels. Its equipment geometry and flow arrangement are also documented, allowing the LMTD correction factor to be evaluated; the paper reports mean F = 0.985.
+
+However, this does not establish independent hot-/cold-side energy-balance closure. The standard calculations require:
+Q_H = m_dot_H × Cp_H × (T_H,i − T_H,o)
+and
+Q_C = m_dot_C × Cp_C × (T_C,o − T_C,i).
+The six historian channels do not include Cp or stream enthalpy. The enumerated laboratory list does not explicitly provide Cp(T, composition) or a complete thermodynamic-property package for both hot atmospheric residue and cold reduced crude. The article's U and effectiveness calculations therefore cannot be independently reconstructed from the six listed historian channels alone without recovering the authors' property assumptions, heat-capacity data and calculation implementation. The article's simplified effectiveness expression also sets the hot-side heat-capacity rate as C_min; this assumption must be checked against both stream heat-capacity rates rather than silently adopted in an independent balance audit.
+
+The 2025 article calculates U_fouling from measured outlet temperatures and U_clean from model-predicted clean outlet temperatures; R_f is then calculated from the difference between reciprocal U values. Thus R_f is a model-derived diagnostic, not an independently measured deposit resistance or a direct laboratory label. The clean baseline is based on the first 5,000 post-cleaning samples (approximately 2.5 weeks), with the next 1,000 observations used as a blind deviation-detection segment. The first 5,000 are split 80/20 for model training/validation. The 1,000-point segment is used to detect emerging divergence, not as a conventional independent test set for generalization. The article's own reported modeling design should therefore not be represented as a leakage-resistant, cross-regime or cross-refinery validation.
+
+### Data access and project eligibility
+
+The 2025 article's Data Availability Statement says that the data are available on request from the corresponding authors. It does not provide an open row-level download. The 2022 and 2024-online/2025-issue accessible records likewise do not provide a public raw historian export. No data request has been sent and no Rijeka raw data have been acquired by this project. The project must not claim training, reproduction, independent energy-balance closure or validation using this series.
+
+### Comparative ranking for this project's purpose
+
+| Evidence dimension | Rijeka 2025 Sensors | Apio 2020 dissertation | Lozano-Santamaria/Macchietto 2020/2022 |
+|---|---|---|---|
+| Measured temperatures | Four terminal temperatures documented for one exchanger | Multi-exchanger measurements, but shell-side HE-2 temperatures unavailable and other gaps described | Daily-average inlet-stream temperatures for the industrial case |
+| Measured flows | Both stream mass flows | Flow measurements described | Daily-average inlet-stream flow rates |
+| Geometry/topology | Detailed geometry for one exchanger | Five exchangers in one of two mirrored branches; nominal datasheets | Five exchanger units represented by nine shells |
+| Time resolution | 5 min; 61,170 selected observations | 10 min; 255 days | Daily averages; 1,240 days |
+| Property support | Four crude categories and laboratory density/BSW/asphaltene/nitrogen/salt/water; no complete Cp/enthalpy vectors established | Datasheet properties held constant | Model-based thermophysical/fouling parameters; not a complete open historian/property export |
+| Public raw rows | No; on request | No | No public row-level historian export identified |
+| Best use | One-exchanger process-data structure and fouling-monitoring prior art | Network state-estimation and missing-temperature methodology | Long-horizon refinery PHT model and process-integration/cleaning optimization prior art |
+
+For a single-exchanger reconstruction of measured terminal temperatures and flow rates, Rijeka is the most completely specified of these three published cases. For network topology and exchanger-to-exchanger coupling, Apio and Lozano provide broader multi-exchanger structures, but their raw measurements and thermophysical inputs are less directly reproducible. None currently supplies this project with a downloadable, independently auditable historian dataset plus complete synchronized enthalpy/property information.
+
+### Manuscript implications
+
+- Count the 2022, 2024-online/2025-issue and 2025 Sensors publications as one identified Rijeka site lineage, with exact exchanger/time-series overlap unresolved.
+- Describe 61,170 as five-minute observations for one AES exchanger over slightly more than seven months, not as a refinery-wide or multi-exchanger dataset.
+- Describe the fouling resistance as calculated from clean-baseline and actual heat-transfer coefficients, not directly measured.
+- State that raw data are available on request, not openly downloadable and not acquired by this project.
+- Do not claim independent energy-balance closure or industrial validation from the published summary statistics.
+- The present manuscript's contribution remains source-audited steady-state process-integration reconstruction, constrained HEN/utility calculation and computational reproducibility—not a new fouling monitor or independent refinery validation.
+
+### Primary sources
+
+- Ujević Andrijić, Ž., Bolf, N., Rimac, N., & Brzović, A. (2022). DOI: https://doi.org/10.1080/01457632.2021.2016149
+- Rimac, N., & Ujević Andrijić, Ž. (2025; published online 2024). DOI: https://doi.org/10.1080/10916466.2024.2399738
+- Ujević Andrijić, Ž., & Rimac, N. (2025). DOI: https://doi.org/10.3390/s25164936. Full text: https://www.mdpi.com/1424-8220/25/16/4936
+
+**Audit status:** 2025 Sensors full text reviewed; 2022 and 2024-online/2025-issue publisher abstracts/metadata reviewed. The 61,170-row series is described in the publication but not available as an open raw download.
