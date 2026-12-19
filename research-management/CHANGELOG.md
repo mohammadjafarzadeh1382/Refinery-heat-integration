@@ -291,3 +291,14 @@
 - Dedicated Case 24 GitHub Actions run 50046880287 completed SUCCESS.
 - Updated Case 24 README, dataset index, source/acquisition trackers, master dataset register and evidence register.
 - P1-12 source re-extraction closed. P7-02 full independent HEN synthesis remains open; no global-optimality or industrial validation claim.
+
+## 2026-12-19 — public refinery dataset scientific suitability review
+
+- Reviewed primary-source evidence and existing repository QA for EORC/Esfahan (2013, 2015, 2017, 2018 and 2019 publication family), Preem LYR (2013 and 2014), Swedish refinery site-wide study (2020), EPA Refinery ICR, Algiers refinery fouling and synthetic OIL-019/FCCU.
+- Added `research-management/PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md` with evidence classes, suitability matrix, source boundaries, existing repository paths and next actions.
+- Confirmed EORC's 1,256-day E155AB record is not publicly available as complete timestamped raw rows; 2017 analysis excludes about 9% gross-error measurements and interpolates/reconciles intermittent shell-side measurements.
+- Confirmed Preem Part II contains 31 published stream rows (19 ICR 810 + 12 MHC 240), a subset of Part I; full LYR-Data workbook remains unacquired.
+- Confirmed Swedish 2020 reports 212 streams and site-level totals but not the complete machine-readable 212-row table; overlap with Preem source rows is unproven.
+- EPA ICR is contextual facility/feed/emissions data, not HEN/fouling Historian. Algiers is a secondary narrow industrial fouling case. OIL-019 remains synthetic/test-only.
+- No copyrighted publisher PDF was mirrored. Official links, citations, existing source transcriptions and QA records are retained.
+- No raw Historian or independent cross-refinery validation is claimed acquired.
