@@ -134,17 +134,17 @@ Do not generate a figure merely to fill the list; omit any item whose data and d
 6. Write methods/results first, then introduction/discussion, then abstract.
 7. Perform final integrity audit.
 
-## 8. Acceptance checklist
+## 8. Acceptance checklist\n\n**Live checkpoint — 2026-12-19:** six acceptance gates are now confirmed. The remaining open gates are full value-to-output traceability, sentence-level citation support and source classification, complete figure/table reproducibility, and final internal review.
 
-- [ ] Complete manuscript draft exists in the repository.
+- [x] Complete manuscript draft exists in the repository (assembled master v0.2; internal draft only).
 - [ ] Every reported value is traceable to a source or reproducible output.
 - [ ] Every source is correctly classified and cited.
-- [ ] Repeated publication lineages are not counted as independent plants.
-- [ ] Source-derived values are not presented as independent measurements.
-- [ ] Solver NOT_SOLVED results are not described as infeasible or optimal.
-- [ ] No raw Historian or independent industrial validation claim is made.
+- [x] Repeated publication lineages are not counted as independent plants (Zawiya 2022/2024/2026 kept as one lineage).
+- [x] Source-derived values are not presented as independent measurements.
+- [x] Solver NOT_SOLVED results are not described as infeasible or optimal.
+- [x] No raw Historian or independent industrial validation claim is made.
 - [ ] Figures and tables regenerate from committed inputs/scripts or are clearly source-transcribed.
-- [ ] Limitations and data gaps are explicit.
+- [x] Limitations and data gaps are explicit.
 - [ ] Internal review checklist is complete.
 
 ## 9. Risk statement
