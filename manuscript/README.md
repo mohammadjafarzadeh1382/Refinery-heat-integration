@@ -20,7 +20,11 @@
 | 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with recent HEN cleaning, leak-monitoring and super-targeting prior art; numerical, source-page and independent technical review required |
 | 6. Conclusions | [CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial evidence-bounded draft added 2026-12-19; numerical, citation and independent technical review required |
 
-## Supplementary material\n\nThe extended prior-art and dataset-lineage review has been moved out of the main Discussion into [SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md) (approximately 5,130 words). The main manuscript retains concise evidence-bound summaries and citations.\n\n## Numerical integrity cross-check
+## Supplementary material
+
+The extended prior-art and dataset-lineage review has been moved out of the main Discussion into [SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md) (approximately 5,130 words). The main manuscript retains concise evidence-bound summaries and citations.
+
+## Numerical integrity cross-check
 
 The selected numerical statements in the assembled master were compared against the committed PTA, source-precision, OAT, EXP-17 and HEN JSON/CSV outputs. The audit and remaining scope limits are recorded in [MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md](../research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md). This is a text-to-output consistency check, not an independent scientific review.
 
