@@ -37,5 +37,5 @@
 1. Reconcile the Methods and Results drafts with the latest archived EXP-21A–EXP-21L outputs and current solver statuses.
 2. Freeze the case-level results tables and figure captions from committed machine-readable outputs.
 3. Draft the Discussion around reproducibility, source lineage, precision sensitivity and the targeting-to-synthesis boundary.
-4. Draft Conclusions only after the Discussion and scope are stable.
+4. Draft and verify the Abstract only after the Results, Discussion and Conclusions have been cross-checked.
 5. Complete an independent source-transcription/equation review and final journal-specific formatting.
