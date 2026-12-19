@@ -410,3 +410,10 @@
 - The main Discussion retains the key prior-art boundaries and concise source-lineage summaries with citations; detailed records remain preserved in the supplement.
 - Synchronized the modular Discussion draft and updated its claim-control checklist. The supplement and main text are linked from the manuscript workspace README and research dashboard.
 - No numerical results were removed or changed in this compression; the selected numerical text-to-output audit remains applicable to the retained Results and HEN discussion claims.
+
+## 2026-12-19 — abstract tightened for journal readiness
+
+- Replaced the 251-word abstract body with a concise **202-word** version that retains the case scope, verification methods, key CDU targets, restricted below-pinch result, above-pinch NOT_SOLVED status and validation boundary.
+- Synchronized the modular Abstract draft with the assembled master.
+- Main manuscript now approximately **13,082 words** including the 41-entry working bibliography; the body before references is approximately 11,827 words.
+- Journal-specific abstract style and overall word limit remain unconfirmed until a target journal is selected.
