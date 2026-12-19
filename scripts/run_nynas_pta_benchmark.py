@@ -12,7 +12,7 @@ from nynas_pta_benchmark import run_nynas_pta
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dtmin", type=float, default=10.0)
-    parser.add_argument("--output", default="results/pta/NYNAS-2011-FULL-STREAM-TABLE.json")
+    parser.add_argument("--output", default="results/benchmarks/NYNAS-2011-FULL-STREAM-TABLE.json")
     args = parser.parse_args()
     result = run_nynas_pta(args.dtmin)
     path = Path(args.output)
