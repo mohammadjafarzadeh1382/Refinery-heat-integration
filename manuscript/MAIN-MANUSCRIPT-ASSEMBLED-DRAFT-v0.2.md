@@ -1,7 +1,7 @@
 # Evidence-aware reproducibility and heat-integration assessment of published refinery cases
 
 **Assembled manuscript:** v0.2  
-**Date:** 2026-12-19  
+**Date:** 2026-12-20  
 **Status:** Complete section assembly for internal review; NOT submission-ready.  
 **Target:** Complete, internally audited manuscript by 1405-10-01 (2026-12-22).  
 **Authors and corresponding author:** To be confirmed and approved by all contributors.  
