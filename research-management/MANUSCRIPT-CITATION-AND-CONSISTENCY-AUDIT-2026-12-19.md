@@ -1315,4 +1315,4 @@ Current central bibliography and assembled manuscript counts:
 - CSV records: **41**.
 - Master working-reference entries: **41**.
 - Preliminary author/year citation-presence scan: **41/41** records have a matching in-text author/year occurrence. This is not a sentence-level proof of claim support.
-- Assembled master: approximately **17,243 words** including the working bibliography.
+- Assembled master: approximately **17,248 words** including the working bibliography.
