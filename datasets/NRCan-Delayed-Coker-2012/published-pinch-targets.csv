@@ -1,0 +1,9 @@
+item,existing_MW,target_MW,scope_MW,saving_CAN_per_year,source_table,page,notes
+Total hot demand,42.66,39.51,3.15,,Table 4,16,Aggregate hot demand
+Total cold demand,69.04,65.89,3.15,,Table 4,16,Aggregate cold demand
+Fired Heater,39.51,39.51,0.00,0,Table 4,16,Hot utility
+9 barg Steam Consumption,3.15,0.00,3.15,447000,Table 4,16,Hot utility
+9 barg Steam Generation,14.27,23.12,-8.85,1168000,Table 4,16,Negative scope means increased duty
+Air,38.13,36.71,1.42,0,Table 4,16,Cold utility
+Cooling Water,16.64,6.06,10.58,0,Table 4,16,Cold utility
+Total,,,,1615000,Table 4,16,Total annual utility-cost saving
