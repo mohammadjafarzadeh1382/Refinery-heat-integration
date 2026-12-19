@@ -358,3 +358,10 @@
 - Added EXP-21N to the experiment register and updated the manuscript Results and Discussion drafts with the 1,830-variable matrix, 2,858/2,873 row counts, 12,132/12,942 nonzeros, 15 cover cuts, 24.000000 lower bound and 84 fractional activation variables.
 - Reassembled the master manuscript from the updated modular sections; the current master is approximately 17,016 words and includes EXP-21N without changing its LP-only interpretation.
 - Full CDU above-pinch MILP remains NOT_SOLVED; EXP-21N does not prove integer feasibility or infeasibility.
+
+## 2026-12-19 — final manuscript assembly checkpoint for this work session
+
+- Added the verified EXP-21N structural LP JSON to the repository, updated the experiment register, EXP-21N report, claim-to-evidence matrix, Results and Discussion drafts, and reassembled the master manuscript.
+- Updated the central bibliography crosswalk audit: 38 BibTeX entries and 38 CSV records; exact key match in both directions. The 38-entry bibliography in the master is still a working list, not a journal-ready final reference list.
+- Current assembled master: approximately 16,934 words, with 7 main sections and the working bibliography; it remains an internal draft.
+- PR #3 remains Draft/open/unmerged. No code change or new hosted CI run was triggered by the manuscript-only updates.
