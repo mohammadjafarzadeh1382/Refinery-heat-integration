@@ -417,3 +417,11 @@
 - Synchronized the modular Abstract draft with the assembled master.
 - Main manuscript now approximately **13,209 words** including the 41-entry working bibliography; the body before references is approximately 11,827 words.
 - Journal-specific abstract style and overall word limit remain unconfirmed until a target journal is selected.
+
+## 2026-12-19 — editorial structure and terminology pass
+
+- Added numbered captions and scope qualifiers to the three Results tables; verified the master inventory contains all seven figure captions and all relative figure/supplement links resolve in the repository.
+- Tightened the abstract to **209 words** and defined MILP and ΔTmin at first use; clarified CP, heat-capacity-flow-rate, and total annualized cost (TAC) terminology, and removed the undefined FCP shorthand from the main text.
+- Final structural snapshot: main manuscript **13,209 words** (11,954 before references), 41 references; supplementary lineage review **5,132 words**.
+- A preliminary author/year scan matches all 41 bibliography records in the main manuscript. This does not replace sentence-level source verification or full-text review.
+- No code or solver implementation was changed in this editorial pass; the manuscript/reference paths are not part of the current PTA workflow triggers, so no new CI run is claimed.
