@@ -79,3 +79,32 @@ The Results draft contains historical CI run identifiers and a branch-head SHA i
 5. At manuscript freeze, generate a single journal-style bibliography and run a final uncited-reference / missing-reference scan.
 
 **No pull request was merged.**
+
+
+## 9. Follow-up source-metadata resolution — 2026-12-19
+
+A second primary-source pass resolved the three open teaching/primary-source metadata items:
+
+### Shiraz 2016 — pagination and DOI
+
+The WASET article landing page identifies the article and explicitly displays DOI **10.5281/zenodo.1339582**. Its BibTeX export gives publisher pagination **1277–1284**. The archived PDF itself prints page labels **1269–1276**, with Table I on PDF-labelled page 1270. These are two different pagination conventions in the available records. The central bibliography now uses the publisher's bibliographic pagination (1277–1284) and DOI; the PDF page labels are retained in the note solely to locate the transcribed source table. No DOI has been guessed. The earlier statement that no DOI was recorded is superseded.
+
+### NPTEL Tutorial-02
+
+The source PDF itself identifies the title “Tutorial-02: Problem Table Analysis” and the worked Problem 1, but does not state an individual tutorial author or publication year. The associated course syllabus and course catalogue identify course code **103107094**, “Process Integration,” IIT Roorkee; the course catalogue identifies **Prof. B. Mohanty** as instructor. The record now includes this course context but deliberately retains **n.d.** and does not misattribute course authorship to the instructor.
+
+### Cornell Pinch Analysis page
+
+The live Cornell Process Design page identifies **Micah Zuckerman** as author and **2015** as the page date; Jian Gong and Fengqi You are listed as stewards. The bibliography and CSV now record the named author and year rather than treating Cornell as a corporate author with no date.
+
+### Files updated
+
+- `references/references.bib`: Shiraz DOI and publisher pagination corrected; NPTEL course context added; Cornell author/year corrected.
+- `references/references.csv`: matching metadata and source-status notes updated.
+- `research-management/MANUSCRIPT-CITATION-AND-CONSISTENCY-AUDIT-2026-12-19.md`: this addendum records source evidence and the exact decisions.
+
+### Remaining limitations
+
+- The NPTEL item remains an undated course tutorial PDF; the course instructor is not asserted to be its individual author.
+- The Cornell worked example is attributed by the page to Towler and Sinnott; verify the exact textbook edition and page before final journal formatting.
+- This resolves bibliographic metadata, not every numerical/source-content claim in the two educational benchmarks.
