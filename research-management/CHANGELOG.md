@@ -341,3 +341,11 @@
 - Verified the local full-suite report: 73 passed, 1 skipped on synchronized source revision 1a5e374; the skipped test was the optional SCIP toy-backend test because PySCIPOpt was not installed in that environment. This was a manual self-hosted run, not GitHub Actions.
 - Separately verified the SCIP toy-network/physical-balance test passed with PySCIPOpt 6.3.0 on commit c4d192f; the full CDU above-pinch run remains NOT_SOLVED at 300 seconds without a primal incumbent.
 - Manuscript-only commits did not trigger a new hosted CI run. PR #3 remains Draft, open and unmerged.
+
+
+## 2026-12-19 — working bibliography rendered into master manuscript
+
+- Rendered the 38-record central BibTeX register into the assembled master draft's working References section.
+- Master manuscript v0.2 is now approximately 16,843 words, including the working bibliography.
+- The bibliography is not yet final: remove uncited entries, verify all author/title/volume/page/DOI metadata, normalize diacritics and author separators, and apply the selected journal's reference style.
+- Updated the manuscript workspace README and live research dashboard to reflect the expanded master draft.
