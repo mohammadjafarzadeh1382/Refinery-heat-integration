@@ -288,3 +288,80 @@ The study is direct prior art for data-driven, multi-source refinery PHT predict
 Primary publisher record: https://www.sciencedirect.com/science/article/pii/B9780443152740501098
 
 This is not a full-text replication or a data acquisition record.
+
+
+## 14. Dologlu et al. (2023) — expanded retrieval attempt and evidence boundary — 2026-12-19
+
+A second targeted retrieval pass searched the publisher chapter record, indexed section excerpts, DOI/title variants, author-profile records and PDF-indexed results. The ScienceDirect record exposes the abstract and selected indexed section snippets, but no independently verifiable complete chapter PDF was obtained. The inspection status therefore remains **publisher abstract and indexed sections reviewed; full chapter not accessible**.
+
+### What can now be stated safely
+
+- The paper's explicitly described predictive target is **overall heat-transfer rate**, not a directly observed fouling-resistance time series.
+- Daily predictions are described for a horizon extending 15 days ahead. The predicted heat-transfer rate is calculated using a theoretical heat-transfer model; the accessible text does not fully expose the equations or the precise decision threshold that maps forecasts to cleaning.
+- Eight parallel, nominally identical multi-pass shell-and-tube exchangers are described, with fouling on both shell and tube sides. The accessible excerpts do not establish whether the model is trained separately per exchanger, jointly across the eight units, or through an aggregate representation.
+- The eight selected inputs include the seven identified lag/rolling viscosity and thermal features already recorded above; the eighth is a cumulative-sum feature whose complete definition is not exposed in the indexed excerpt.
+- MLR is reported as the best-performing algorithm in the abstract. No numerical error metric, confidence interval or baseline comparison value can be safely transcribed from the accessible material.
+
+### Still unresolved
+
+Exact raw-data span and row count; sample cadence; preprocessing and missing-value handling; train/validation/test construction; time-order preservation and leakage controls; exact cumulative-sum feature; numerical metrics; target-to-cleaning rule; exchanger-specific versus pooled training; and the formal data-availability statement.
+
+### Retrieval decision
+
+Do not label this source full-text-reviewed. Do not reproduce its model or compare its numerical accuracy with this project until the full chapter is obtained. The current record is sufficient to bound novelty, but not to audit reproducibility.
+
+## 15. Ujević Andrijić and Rimac (2025) — full-text refinery case audit — 2026-12-19
+
+The complete open-access *Sensors* article (25(16), 4936; DOI 10.3390/s25164936) was reviewed at the publisher site.
+
+### Plant data and preprocessing
+
+- One industrial AES-class shell-and-tube exchanger in the INA/MOL Rijeka refinery is studied; this is one exchanger/case, not a refinery-wide multi-exchanger network dataset.
+- The historian series covers one production cycle of slightly more than seven months, sampled every five minutes, with 61,170 observations.
+- Six process variables are listed: hot- and cold-side inlet/outlet temperatures and both stream mass-flow rates.
+- Four crude batches (A–D) and laboratory crude-property measurements are described, including density, BSW, asphaltenes, nitrogen, salt and water.
+- Short missing segments are locally mean-imputed; process trends are visually/statistically reviewed. The authors distinguish sustained process events from spurious outliers.
+- The early clean period is used to establish baseline models. The first 5,000 observations form the development/initiation phase: 4,000 training and 1,000 validation observations. A further 1,000 immediately following observations are used as a chronological test/deviation-detection period; the test is not used as a conventional accuracy test. The complete remaining cycle is then used for deployment/trend analysis.
+- The full data are **not openly downloadable**: the publisher data-availability statement says they are available on request from the corresponding authors.
+
+### Models and target construction
+
+LSTM and XGBoost predict outlet temperatures from clean-operation data; an epsilon-NTU method is also compared. Fouling resistance is then calculated from the difference between clean-baseline and real heat-transfer coefficients. Therefore, this is a virtual-sensing/baseline-deviation method, not a supervised model trained directly against independently measured fouling-resistance labels.
+
+### Findings and limits
+
+The publisher reports an approximately 20% effectiveness decline over the observed cycle and an end-of-period calculated fouling resistance of approximately 0.004 m² K/W (equivalent dimensional notation should be checked against the equation/table before reuse). XGBoost has limited extrapolation under process conditions outside the training range; the LSTM tracks dynamic changes more robustly in the authors' deployment analysis. These are source-reported case findings, not independent validation by this project.
+
+### Novelty boundary
+
+Generic LSTM/XGBoost virtual sensing, clean-baseline outlet-temperature prediction, calculated fouling resistance and refinery PHT monitoring are established prior art. The data are not public raw data, and the study does not by itself establish cross-refinery generalization.
+
+## 16. Patil et al. (2022, 2023) — thermal/hydraulic monitoring lineage — 2026-12-19
+
+The 2022 standalone-exchanger study and 2023 HEN extension were checked against publisher-indexed records.
+
+- Patil, Srinivasan and Srinivasan (2022), *Monitoring fouling in heat exchangers under temperature control based on excess thermal and hydraulic loads*, Chemical Engineering Research and Design 181, 41–54, DOI 10.1016/j.cherd.2022.02.032, addresses the failure of conventional heat-transfer-rate-only monitoring under feedback temperature control. It combines excess pressure-drop and thermal-load indicators and demonstrates monitoring charts on two case studies (a cooler and a heater).
+- Patil, Srinivasan and Srinivasan (2023), *Performance monitoring of heat exchanger networks using excess thermal and hydraulic loads*, Chemical Engineering Research and Design 200, 225–243, DOI 10.1016/j.cherd.2023.10.031, extends the excess thermal/hydraulic-load approach to networks and explicitly accounts for interactions between exchangers and changing inputs.
+
+The 2023 publisher record supports the network-level scope and method, but a full-text/data-access audit has not yet been completed. The two papers are a method lineage and must not be counted as two independent industrial datasets. Neither abstract establishes an openly downloadable raw historian series.
+
+## 17. Ren et al. (2025) — hybrid temporal deposition/removal prior art — 2026-12-19
+
+The Elsevier record and indexed section snippets were reviewed for *A deposition–removal-informed hybrid temporal model for online fouling estimation of industrial heat exchangers under parameter variability and nonstationarity*, Energy 337, 138367, DOI 10.1016/j.energy.2025.138367.
+
+- The proposed PI-HTM combines a physics-based deposition–removal mechanism with TCN-BiGRU temporal learning.
+- The method includes online adaptation through a state-transition algorithm, sliding-window updates and retraining triggered by cleaning events; a monotonicity constraint is also imposed.
+- The abstract reports three real-world fouling datasets (two crude-oil cases and one crystalline-fouling case) and R² values of 0.959, 0.989 and 0.957 using 15% of training data.
+- The accessible publisher preview identifies fluid temperature, flow rate and operating time as key process inputs. The first two datasets are attributed to cited prior sources, but the accessible preview does not establish whether they are the same Rijeka/other refinery case lineages already counted in this repository.
+- Full-text access, exact dataset identities and sizes, chronological split protocol, leakage controls, uncertainty, and raw-data availability remain unverified.
+
+### Novelty boundary
+
+A claim to be the first physics-informed hybrid temporal model combining deposition/removal dynamics, cleaning discontinuities and online adaptation is not defensible. The current project must distinguish its own contribution by a demonstrable process-integration/energy-balance/optimization question and independently validated data, not by generic fouling-model architecture.
+
+## 18. Updated literature synthesis and action boundary
+
+The audited literature now covers (i) dynamic refinery fouling models and cleaning/flow optimization, (ii) CEKF-based refinery PHT state estimation, (iii) crude-planning/sensor/laboratory-driven 15-day heat-transfer-rate prediction, (iv) clean-baseline virtual sensing with calculated fouling resistance on a 61,170-row Rijeka historian series, (v) excess thermal/hydraulic load monitoring at exchanger and network levels, and (vi) deposition/removal-informed hybrid temporal estimation with cleaning-aware adaptation.
+
+Consequently, broad novelty claims about refinery fouling monitoring, neural-network detection, long-horizon prediction, dynamic fouling models, hybrid temporal estimation, or cleaning scheduling must be removed. The defensible research gap must be narrowed to the exact, reproducible process-integration contribution demonstrated by the present repository, with no claim of independent industrial validation until a permitted raw historian dataset is acquired and audited.
+
