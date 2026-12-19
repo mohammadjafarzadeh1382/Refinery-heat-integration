@@ -403,3 +403,10 @@
 - Reconciled the assembled master, central BibTeX register, CSV register and working reference list at 41 entries each; the initial author/year citation-presence scan matched all 41 records.
 - Repaired the master figure inventory line breaks and corrected its bibliography count to 41.
 - Final assembled master snapshot for this checkpoint: approximately 17,248 words. PR #3 remains Draft/open/unmerged. These document-only changes did not trigger a new hosted CI run.
+
+## 2026-12-19 — main manuscript compression
+
+- Reduced the assembled main manuscript from approximately 17,248 to 13,107 words (11,852 before references) by moving extended prior-art and case-lineage material into a separate 5,130-word Supplementary Material draft.
+- The main Discussion retains the key prior-art boundaries and concise source-lineage summaries with citations; detailed records remain preserved in the supplement.
+- Synchronized the modular Discussion draft and updated its claim-control checklist. The supplement and main text are linked from the manuscript workspace README and research dashboard.
+- No numerical results were removed or changed in this compression; the selected numerical text-to-output audit remains applicable to the retained Results and HEN discussion claims.
