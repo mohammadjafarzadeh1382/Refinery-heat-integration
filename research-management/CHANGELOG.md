@@ -380,3 +380,10 @@
 - Clarified Figure 3's 14-test label as the historical PTA baseline checkpoint; reconciled Figure 4 caption with the actual E103/E104 residual values; added Figure 6/7 descriptions to the figure inventory.
 - Corrected historical CI wording in the master manuscript so older runs are not represented as testing the current manuscript revision.
 - Master manuscript now approximately 17,011 words including the 38-entry working bibliography; it remains internal-review draft, not submission-ready.
+
+## 2026-12-19 — selected numerical text-to-output audit
+
+- Added `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md`.
+- Compared the master manuscript's selected PTA baseline values, EXP-12 percentile ranges, EXP-13 OAT maxima, EXP-17 pinch/gap values, and EXP-21E/21L/21N statuses against the committed JSON/CSV outputs.
+- No discrepancy was found in the selected values at the manuscript's displayed precision. The audit explicitly does not certify every number in the full manuscript and is not an independent second-person review.
+- Linked the audit from the master Data and Code Availability section and the manuscript workspace README.
