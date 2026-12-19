@@ -1324,3 +1324,31 @@ Current central bibliography and assembled manuscript counts:
 - The main Discussion now retains concise evidence-bound summaries and explicit citations for the prior-art and dataset lineages; detailed case-specific limitations remain preserved in the supplement.
 - The modular Discussion draft was synchronized with the condensed main Discussion, and its claim-control checklist was updated for checks already completed.
 - The main manuscript still requires target-journal word-limit selection, final source-page verification, independent technical review, and final figure/table styling.
+
+## 47. Superseding register and manuscript checkpoint — 2026-12-20
+
+This dated addendum supersedes earlier bibliography counts in Sections 1 and 43–46. Those sections document historical audit snapshots and must not be read as the current register state.
+
+### Current cross-register check
+
+- BibTeX records in `references/references.bib`: **42**.
+- Data records in `references/references.csv`: **42**.
+- Numbered working-reference entries in `manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md`: **42**.
+- Xu et al. (2022), DOI `10.3390/pr10081459`, is present in all three registers and in `references/CITATION-MAP.md`.
+- The two literature HEN benchmark cases are both from Xu et al. (2022), Table 2 and Table 4. They are two cases in one publication, not two independent publications or refinery sites.
+- The assembled master now contains the two benchmark results and the corrected EXP-21D/EXP-21L candidate-edge scope distinction. The abstract draft and main manuscript abstract are synchronized at 225 words.
+- The latest recorded source-code test success remains CI run `50531995317` for fix commit `3f328c183cf7848470bed93dad084b9cef4ff2c9` (9 passed). Subsequent commit `6666ca2290da31776e58d071600a3b393fab71a5` is a figure-label/documentation revision; no separate CI run for that documentation-only head is recorded here.
+
+### Citation-quality interpretation
+
+The 42/42 cross-register result establishes bibliographic key/count alignment, not complete sentence-level source support. The earlier preliminary author/year matching checks likewise do not prove that each adjacent statement is supported by the cited source passage. Exact source-page/table verification remains open, especially for numerical claims and sources whose full text was not accessible.
+
+### Current delivery blockers
+
+1. The Shiraz pagination discrepancy, NPTEL metadata and Cornell teaching-resource metadata remain unresolved or intentionally undated.
+2. The manuscript still needs sentence-level citation verification and exact page/table pointers for numeric statements.
+3. All seven SVG figures need a final source-data, caption, grayscale and print-size review.
+4. The complete HTML artifact `manuscript/ARTICLE-COMPLETE-HTML-FA.html` is stale: it predates the 2026-12-20 benchmark and candidate-edge updates and must be regenerated before being presented as the current manuscript.
+5. The main manuscript remains an internal draft; independent technical review and journal/conference template compliance are not complete.
+
+No raw refinery historian data, independent industrial validation, complete CDU synthesis, or temporal fouling validation is established by these updates.
