@@ -76,3 +76,6 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 
 
 | Industrial fouling dataset lineage and usability audit (2026-12-19) | `research-management/INDUSTRIAL-FOULING-DATASET-LINEAGE-MATRIX-2026-12-19.md` | Cross-publication mapping of refinery/site lineages, exchanger counts, time span/cadence disclosure, target derivation, raw-data access and permitted project use. Explicitly separates publication count, dataset count and independent-site evidence. |
+
+
+| Ren et al. (2025) crude-oil fouling source datasets [39] and [40] | `RenEtAl2025DepositionRemovalTemporal` | Publisher preview confirms two crude-oil datasets are sourced from refs [39]/[40], but the accessible preview exposes only references [1]–[32] of 40. OUCI and RePEc metadata confirm article/reference count but did not expose the missing entries. Both source identities and any overlap with known refinery lineages remain unresolved; do not infer them from related Ren publications or citation numbering in other papers. |
