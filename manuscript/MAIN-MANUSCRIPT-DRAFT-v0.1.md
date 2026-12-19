@@ -217,19 +217,19 @@ All restricted optimization results are accompanied by formulation identifiers, 
 
 ## 3. Results
 
-### 4.1 Admissible cases and computational coverage
+### 3.1 Admissible cases and computational coverage
 
 The current PTA runner defines seven executions across three published refinery case lineages: one Shiraz distillation case, five ΔTmin sensitivity runs for the Zawia naphtha reformer, and one Zawiya CDU case. These seven executions do not represent seven independent plants or seven independent datasets. The five Zawia runs reuse one seven-stream source table, while the Zawiya CDU result belongs to one publication lineage whose earlier versions are separately audited.
 
 The archived summary contains all seven declared execution rows. The provenance manifest identifies the source table paths, source references, input SHA-256 values, Git blob identifiers and software artifact hashes. The committed summary reports energy-identity residuals between zero and approximately (3.64\times10^{-12}) kW. These residuals indicate numerical closure of the implemented PTA identity for the archived calculations; they do not establish the accuracy of the source measurements or the completeness of the process boundary.
 
-### 4.2 Shiraz distillation case
+### 3.2 Shiraz distillation case
 
 The Shiraz case contains seven transcribed streams (five hot and two cold) and was evaluated at the source-reported ΔTmin of 22.3 °C. The PTA returned a total hot process duty of 25,813.089 kW and a total cold process duty of 25,812.816 kW. The corresponding minimum hot utility was 0.000 kW, minimum cold utility was approximately 0.273 kW, and maximum process heat recovery was 25,812.816 kW (Khorshidi et al., 2016).
 
 The difference between the total hot and cold duties is approximately 0.273 kW, which is very small relative to the process duty scale. The near-zero utility result is therefore sensitive to the printed precision and source-duty basis. It should not be interpreted as evidence that the physical refinery section operates with no external heating requirement. Applying each published stream FCP to the terminal temperatures printed for individual exchangers does not reproduce several exchanger schedule duties. The largest absolute diagnostic residual is 1,156.9 kW on the cold side of E104; H4 hot-side residuals are +224.468 kW on E104 and −224.312 kW on E105 and largely cancel across the two segments. These discrepancies remain unresolved because the paper does not provide sufficient information on flow splitting or exchanger-side stream basis. No source value was altered. Figure 4 visualizes these calculated-minus-reported diagnostics; they are not independent measured errors. The result is a reproduction of the transcribed stream-table calculation, not an independent validation of exchanger-level duties.
 
-### 4.3 Zawia naphtha reformer: ΔTmin sensitivity
+### 3.3 Zawia naphtha reformer: ΔTmin sensitivity
 
 The seven-stream Zawia reformer table was evaluated at five declared ΔTmin values (10, 15, 20, 25 and 30 °C). These values form a sensitivity grid; except where independently stated by the source, they are not described as source-optimal design values (Eltnay et al., 2026).
 
@@ -245,19 +245,19 @@ Across the tested grid, increasing ΔTmin from 10 to 30 °C increased QHmin by a
 
 The near-equal absolute changes in hot utility, cold utility and heat recovery follow from the fixed stream duties and the heat-cascade energy identity. They are not three independent effects. The sensitivity is specific to this published stream table and cannot be generalized to other refinery units without further cases and uncertainty analysis.
 
-### 4.4 Zawiya CDU 2026 publication version
+### 3.4 Zawiya CDU 2026 publication version
 
 The Zawiya CDU case contains nine published streams (six hot and three cold) and was evaluated at the source-reported TAC optimum ΔTmin of 20 °C. The PTA returned total hot process duty of 58,683.205 kW, total cold process duty of 71,257.547 kW, QHmin of 23,457.156 kW, QCmin of 10,882.814 kW and maximum heat recovery of 47,800.391 kW (Ali et al., 2026).
 
 The heat-recovery and utility values close the stream-duty identity at the precision recorded in the summary. The source audit separately identifies a small displayed-CP versus enthalpy-change rounding difference in the 2026 table. The 2022 publication reports QHmin = 23,831.5 kW and QCmin = 10,882.8 kW, compared with 23,457.156 and 10,882.814 kW in the matching 2024/2026 lineage. Thus the reported hot-utility target differs by −374.344 kW, while the reported cold-utility target differs by only +0.014 kW. This is a descriptive comparison of published targets, not a controlled sensitivity experiment: the 2022 C-1/C-2 enthalpy changes conflict with that same paper's CP×ΔT values, and the original HINT input is unavailable. The 2022 version is therefore retained as a comparison-only source record; the 2026 table is the canonical input for this PTA run. The 2024 and 2026 tables match at displayed precision and are treated as one data lineage, not independent replications (Rahouma et al., 2022; Rashed et al., 2024; Ali et al., 2026). Figure 5 compares the published utility targets but explicitly does not treat the 2022 target as independently reproduced.
 
-### 4.5 Independent numerical implementation benchmarks
+### 3.5 Independent numerical implementation benchmarks
 
 Two educational examples with explicit stream temperatures, heat-capacity flow rates and published utility/pinch targets were added as regression benchmarks. The independent interval-cascade calculations reproduce the NPTEL Tutorial-02 Problem 1 targets (QHmin = 3,025 kW; QCmin = 3,575 kW; shifted pinch = 35 °C) and the Cornell/Towler–Sinnott example targets (QHmin = 2,900 kW; QCmin = 600 kW; shifted pinch = 90 °C). Their corresponding actual hot/cold pinch temperatures also match the published examples (NPTEL, n.d.; Cornell University Process Design, n.d.).
 
 These checks support the numerical implementation against known teaching examples. They do not validate the refinery source transcriptions, the refinery process boundaries, the physical accuracy of published data, or model performance under real plant operation.
 
-### 4.6 Reproducibility and software verification status
+### 3.6 Reproducibility and software verification status
 
 The verification checkpoint reports 14 passing tests, successful Python compilation, successful validation of all seven result objects against the repository JSON Schema, and a maximum absolute energy-identity residual of approximately (3.64\\times10^{-12}) kW. The seven-run interval-level JSON, seven-row summary CSV, two figure-data CSVs and provenance manifest are committed. The JSON SHA-256 is `9b946291ae3a8e4894acb1e647c786fb6fc8a1efc01e5e3f48c8db0a0e43f4a7`; the summary CSV SHA-256 is `5bd6e1b1ee3fdc04212d43fdd45b7f0125c873edab4b9aecca3417e27163cf7a`.
 
@@ -265,7 +265,7 @@ The interval-level batch JSON `results/pta/CASE-RUNS-2026-12-18.json` is present
 
 GitHub-hosted Actions now pass on the current workflow revision. Push run [50187189655](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187189655) completed all steps, including regeneration, schema validation, the output-commit step and artifact upload. Pull-request run [50187197131](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50187197131) independently passed tests, case reproduction and schema validation; its output-commit step was correctly skipped for a pull-request event. The CI runs above validate the PTA implementation/workflow revision used for those runs. Subsequent commits on the current branch primarily update manuscript text and SVG figures; the workflow path filters do not rerun CI for manuscript-only changes. The branch head at the latest status check is `17e29d5d4b4db05d2dd1d3c26f34f7fd3f08b75c`.
 
-### 4.7 Reproducible figure set
+### 3.7 Reproducible figure set
 
 Three editable vector figures have been added under `manuscript/figures/` and are derived from the committed PTA results and the declared case-lineage audit:
 
@@ -278,7 +278,7 @@ Three editable vector figures have been added under `manuscript/figures/` and ar
 The figures are vector SVG drafts. Before submission, review typography, journal column sizing, grayscale legibility, exact caption terminology and consistency with the final manuscript template. They do not add new empirical observations or independent validation.
 
 
-### 4.8 EXP-12 — source-version and displayed-precision sensitivity
+### 3.8 EXP-12 — source-version and displayed-precision sensitivity
 
 The archived 2022 and 2026 Zawiya CDU stream tables contain identical CP/T inputs for all nine streams at displayed precision. Running the constant-CP PTA at ΔTmin = 20 °C on both tables produced identical targets: QHmin = 23,457.156 kW, QCmin = 10,882.814 kW and heat recovery = 47,800.391 kW. Both energy-identity residuals were zero at reported floating-point precision. This is a CP/T-only arithmetic reconstruction of the 2022 input and not a reproduction of its published QHmin = 23,831.5 kW. The 2022 reported QHmin remains 374.344 kW above the PTA result from the CP/T values printed in its own table. The calculation does not identify the reason for the discrepancy.
 
@@ -298,7 +298,7 @@ The run used the canonical and historical input SHA-256 values recorded in the J
 
 
 
-### 4.9 EXP-13 — one-at-a-time printed-resolution sensitivity
+### 3.9 EXP-13 — one-at-a-time printed-resolution sensitivity
 
 The canonical nine-stream Zawiya CDU 2026 input was evaluated at ΔTmin = 20 °C using 27 one-at-a-time input perturbations (CP, supply temperature and target temperature for each of nine streams), with both low and high endpoints evaluated for each field. Thus, 54 perturbed PTA executions were completed in addition to the baseline. Integer-displayed temperatures were perturbed by ±0.5 °C. CP perturbations used half of the last displayed decimal unit separately for each source cell (e.g., H-3 CP 95.13: ±0.005 kW/K; H-1 CP 68.711: ±0.0005 kW/K). No parameter was excluded, and all perturbed streams retained their original hot/cold direction and positive CP. The maximum absolute energy-identity residual across the 54 endpoint calculations was (1.46\times10^{-11}) kW.
 
@@ -317,7 +317,7 @@ For comparison, the largest CP-only changes were 0.345 kW for QHmin (H-3), 0.460
 EXP-13 complements EXP-12 by isolating one source field at a time; it does not estimate interactions among simultaneous perturbations. These are deterministic printed-resolution sensitivity results, not empirical measurement uncertainty, confidence intervals, sensor-accuracy estimates, process variability or raw-Historian/independent industrial validation. The case remains a published steady-state stream-table reproduction under constant-CP PTA assumptions.
 
 
-### 4.10 EXP-14 — primary-source transcription cross-check
+### 3.10 EXP-14 — primary-source transcription cross-check
 
 A single-reviewer desk audit compared the four archived stream tables used by the three refinery PTA case lineages directly with their primary source PDFs: seven Shiraz rows, seven Zawia catalytic-reformer rows, nine Zawiya CDU 2022 rows and nine Zawiya CDU 2026 rows. No numeric transcription mismatch was identified in the checked stream IDs, classifications, endpoint temperatures, heat-capacity flow rates or source duty/enthalpy fields. The row-level CP×|ΔT| calculations and source-specific discrepancies are recorded in `research-management/EXP-14-PRIMARY-SOURCE-TRANSCRIPTION-CROSSCHECK-2026-12-18.md`.
 
@@ -326,7 +326,7 @@ The source cross-check confirms rather than removes the existing limitations. In
 The audit also identified a Shiraz bibliographic pagination conflict: the primary PDF's printed pages run 1269–1276, while a WASET bibliographic export lists 1277–1284. The project records the PDF pagination and retains the conflict for final metadata resolution. EXP-14 is a desk audit by one reviewer, not an independent second-person review, independent industrial validation or raw-Historian validation.
 
 
-### 4.11 EXP-15 — independent algorithmic cross-implementation verification
+### 3.11 EXP-15 — independent algorithmic cross-implementation verification
 
 A separate interval-overlap implementation recomputed the constant-CP PTA without importing the repository engine or reusing its active-stream and cascade routines. It reproduced the three canonical refinery cases and all five Zawia reformer ΔTmin sensitivity executions at displayed precision. For the canonical Shiraz, Zawia reformer at ΔTmin = 25 °C, and Zawiya CDU cases, independently calculated QHmin/QCmin/maximum heat recovery were respectively 0.000/0.273/25,812.816 kW; 4,450.035/3,932.777/4,177.467 kW; and 23,457.156/10,882.814/47,800.391 kW. The complete seven-run comparison, interval counts and residuals are archived in the EXP-15 report.
 
@@ -334,7 +334,7 @@ The independent calculation integrated each stream's overlap with every shifted-
 
 EXP-15 is an independent computational formulation, not an independent second-person review: both calculation paths use the same archived source transcriptions and modelling assumptions. It does not resolve the Shiraz exchanger-side discrepancy, the Zawiya 2022 source-duty conflict, or the absence of raw timestamped Historian and maintenance-event data. It does not constitute plant validation, exchanger-network design validation or fouling-model validation.
 
-### 4.12 EXP-16 — pinch and heat-cascade verification
+### 3.12 EXP-16 — pinch and heat-cascade verification
 
 Independent reconstruction of the shifted-temperature intervals identified no internal pinch for Shiraz, one pinch for each of the five Zawia reformer sensitivity runs, and one pinch for the Zawiya CDU case. The Zawia reformer pinch pairs were (hot/cold actual temperatures) 210/200, 215/200, 220/200, 225/200 and 230/200 °C for ΔTmin values of 10, 15, 20, 25 and 30 °C, respectively. The Zawiya CDU pair was 126/106 °C at ΔTmin = 20 °C. Each pair satisfies the declared approach-temperature difference. The reformer pinch coincides with the C3 cold-stream supply endpoint after shifting; the CDU pinch coincides with the H-6 hot-stream supply endpoint after shifting.
 
@@ -342,7 +342,7 @@ All 81 interval heat-cascade rows were independently reconstructed from the sour
 
 No internal pinch was identified in the Shiraz transcription; its upper zero-cascade boundary is terminal and is not classified as an internal pinch. This is a mathematical result for the archived stream table, not proof that the physical refinery section lacks a pinch. EXP-16 does not establish measured operating temperatures, exchanger matches, network design, fouling behaviour or field performance.
 
-### 4.13 Horizontally aligned composite curves and utility-gap verification (EXP-17)
+### 3.13 Horizontally aligned composite curves and utility-gap verification (EXP-17)
 
 The hot and cold composite curves were reconstructed for the Zawia reformer at ΔTmin = 25°C and the Zawiya CDU at ΔTmin = 20°C. Each curve was represented by cumulative enthalpy from its own lower shifted-temperature endpoint. The cold curve was then translated horizontally by QCmin so that the two curves coincide at the internal pinch. This construction reproduces the expected endpoint overhangs: QHmin at the upper end and QCmin at the lower end.
 
@@ -353,7 +353,7 @@ For the Zawiya CDU, the shifted pinch is 116°C. The corresponding hot and cold 
 Figures 6 and 7 show the aligned curves; the coordinate and target checks are archived in the EXP-17 CSV outputs. This is an independent coordinate reconstruction from the same published stream tables, not independent validation of those source data. The constant-CP assumption remains, and the figures are energy-targeting graphics rather than a heat-exchanger-network design. Shiraz is not shown as a pinch-aligned curve because it has no internal pinch; its terminal cascade zero is not a valid internal pinch anchor. EXP-17 therefore closes the aligned-curve check only for the two selected internal-pinch cases.
 
 
-### 4.14 Preliminary pinch-based HEN feasibility screen (EXP-18)
+### 3.14 Preliminary pinch-based HEN feasibility screen (EXP-18)
 
 A preliminary above-/below-pinch segmentation was completed for the Zawia reformer (ΔTmin = 25°C; shifted pinch 212.5°C) and Zawiya CDU (ΔTmin = 20°C; shifted pinch 116°C). For both cases, the difference between cold demand and hot supply above the pinch reproduces QHmin; the difference between hot supply and cold demand below the pinch reproduces QCmin.
 
@@ -361,7 +361,7 @@ The aggregate heat-capacity-flow screens also have the expected sign. Above the 
 
 EXP-18 does not specify exchanger matches, stream splits, exchanger count, area, pressure drop, metallurgy, fouling allowance, control strategy or economics. Detailed network synthesis must still allocate matches interval by interval, close exchanger duties and terminal temperatures, and verify the no-cross-pinch constraint. The archived results are a feasibility screen only, based on the same published steady-state stream tables and constant-CP assumption.
 
-### 4.15 EXP-21 — restricted HEN allocation formulations and solver outcomes
+### 3.15 EXP-21 — restricted HEN allocation formulations and solver outcomes
 
 The HEN stage was advanced from candidate-match screening to a sequence of restricted stage-indexed allocation formulations. These experiments were designed to test whether selected pinch-region and branch structures could produce allocations satisfying the declared thermal and conservation constraints. They do not constitute an unrestricted HEN synthesis model.
 
@@ -385,7 +385,7 @@ The Zawia reformer formulation in EXP-21B/21C was reported feasible under its de
 
 ## 4. Discussion
 
-### 5.1 Reproducible targeting is not equivalent to industrial validation
+### 4.1 Reproducible targeting is not equivalent to industrial validation
 
 The results show that a constant-heat-capacity Problem Table Algorithm can be implemented as a reproducible computational workflow and applied consistently to selected published refinery stream tables. The canonical Shiraz, Zawia reformer and Zawiya CDU calculations were independently recomputed using a separate interval-overlap implementation, with utility targets and heat-recovery values agreeing at the displayed precision and energy-identity residuals on the order of 10⁻¹² kW (EXP-15). The independent pinch reconstruction and interval-cascade checks provide further evidence that the implementation is internally consistent for the archived inputs (EXP-16). These checks are important because they reduce the likelihood that the reported targets arise from a coding error specific to one implementation.
 
@@ -393,7 +393,7 @@ However, both computational paths use the same archived source transcriptions, c
 
 This boundary is consistent with the broader distinction between heat-integration targeting and network synthesis. Pinch targets identify thermodynamic utility requirements under a specified stream representation, whereas a feasible exchanger network requires additional decisions about matches, stream splitting, stage structure and equipment constraints. Structural optimization of heat-recovery networks has long treated network configuration as a separate synthesis problem (Papoulias and Grossmann, 1983). The present workflow adopts that separation explicitly rather than interpreting a PTA result as a completed network.
 
-### 5.2 Source lineage and internal arithmetic consistency affect case interpretation
+### 4.2 Source lineage and internal arithmetic consistency affect case interpretation
 
 The three refinery case lineages do not provide three equally clean or independent evidence records. The Shiraz case has a near-zero calculated hot-utility target in the archived transcription, but the exchanger-side audit retains a 1,156.9 kW discrepancy for the E104 cold side. This quantity is a calculated-minus-reported diagnostic under the available transcription; it is not an independently measured error. Without the missing flow-split or exchanger-side basis, the discrepancy cannot be reconciled by assuming an undocumented allocation. The case remains useful for PTA reproduction and source-quality analysis, but its exchanger schedule should not be used as if every side duty had been independently verified.
 
@@ -403,7 +403,7 @@ The Zawiya CDU literature requires a further lineage qualification. The 2022, 20
 
 Taken together, these cases indicate that automated arithmetic checks and provenance records can reveal where a result is reproducible but its source basis remains qualified. A low residual is useful evidence of calculation closure; it is not a general certificate of data quality. Conversely, a source discrepancy should not be hidden by choosing whichever value produces the most convenient target. The appropriate response is to preserve the conflicting values, identify the affected calculation, and narrow the claim.
 
-### 5.3 Displayed-precision sensitivity should not be interpreted as process uncertainty
+### 4.3 Displayed-precision sensitivity should not be interpreted as process uncertainty
 
 The displayed-precision perturbation experiment (EXP-12) sampled 10,000 seeded perturbations consistent with the reported decimal resolution of the canonical CDU stream table. The resulting P2.5–P97.5 ranges were 2.04% for minimum hot utility, 3.86% for minimum cold utility and 0.60% for heat recovery. These ranges quantify sensitivity to the chosen representation of printed values. They are not confidence intervals, sensor-accuracy intervals, estimates of process variability or empirical uncertainty distributions.
 
@@ -411,7 +411,7 @@ The one-at-a-time parameter experiment (EXP-13) further identified which reporte
 
 These findings are useful for prioritizing source-data review: parameters with larger target sensitivity deserve particular attention when checking transcription, unit conventions and source precision. They do not identify which input is actually uncertain in the operating plant, because the perturbation magnitudes are based on displayed precision rather than instrument calibration or operating records. A future empirical uncertainty analysis would require sensor accuracy specifications, calibration histories, timestamped process data, covariance or dependence information where relevant, and a declared uncertainty-propagation model. It should not be conflated with EXP-12 or EXP-13.
 
-### 5.4 The HEN experiments expose the boundary between targeting and restricted network feasibility
+### 4.4 The HEN experiments expose the boundary between targeting and restricted network feasibility
 
 The HEN experiments provide a more qualified result than the PTA calculations. Preliminary pinch-region screens and candidate-match diagnostics establish useful necessary conditions and identify potential matches, but they do not prove that a complete exchanger topology exists. Candidate exchanger duties also cannot be summed indiscriminately where multiple candidates share a parent stream, because this can double-count the same thermal capacity. The subsequent stage-indexed models were therefore treated as explicit restricted formulations with declared branch, stage and terminal-approach constraints.
 
@@ -423,7 +423,7 @@ Most importantly, the SCIP run terminated at its 300 s time limit without a prim
 
 The contrast between the feasible lower-pinch subproblem and unresolved above-pinch subproblem also cautions against reporting one aggregate CDU HEN status. A complete design claim would require compatible solutions across the relevant pinch regions, consistent integration at the pinch boundary, parent-stream duty conservation, and equipment-level checks. The present partial allocation cannot support total CDU heat recovery, total exchanger count, capital cost, retrofit savings or a plant-ready topology.
 
-### 5.5 Relationship to fouling monitoring and data-driven refinery studies
+### 4.5 Relationship to fouling monitoring and data-driven refinery studies
 
 The literature already includes dynamic refinery preheat-train modelling and optimization under fouling (Lozano-Santamaria and Macchietto, 2022), closed-loop cleaning scheduling (Lozano Santamaria and Macchietto, 2020), constrained state estimation for monitoring an actual crude-distillation HEN (Apio et al., 2023), data-driven crude-oil exchanger fouling modelling (Dologlu et al., 2023), and neural-network or gradient-boosting fouling detection (Ujević Andrijić and Rimac, 2025). Network-level thermal and hydraulic monitoring (Patil et al., 2023) and deposition/removal-informed temporal estimation (Ren et al., 2025) have also been reported. The present study therefore does not claim that dynamic fouling modelling, machine-learning detection, cleaning-aware optimization or refinery HEN monitoring are novel in themselves.
 
@@ -439,20 +439,20 @@ The distinction between reported industrial observations and accessible raw data
 
 If such data are obtained, the validation protocol requires preservation of raw and cleaned files, immutable hashes, tag and unit checks, timestamp and missingness audits, independent hot- and cold-side energy-balance calculations, and chronological rather than random row-wise evaluation. Cleaning and overhaul events must be retained as explicit temporal boundaries. A single-site time-ordered holdout could support a carefully bounded single-site validation claim if the data pass the stated gates; cross-refinery generalization would require a second independent site. A laboratory mini-plant dataset may provide a separate robustness test but cannot substitute for refinery historian validation.
 
-### 5.6 Implications for reproducible process-integration research
+### 4.6 Implications for reproducible process-integration research
 
 The combined evidence suggests four practical implications. First, stream-table provenance and publication lineage should be treated as part of the model input, because version conflicts can materially change utility targets. Second, reproducibility should be tested at more than one level: code-level tests, independent algorithmic implementation, interval/cascade reconstruction, source arithmetic audits and explicit solver-status recording answer different questions and should not be collapsed into one generic validation label. Third, sensitivity ranges must be named according to the source of perturbation; displayed-precision sensitivity is not empirical uncertainty. Fourth, optimization outcomes should be reported with the exact formulation, solver, time limit and incumbent status so that a computational timeout is not misrepresented as physical infeasibility.
 
 The current repository workflow supports these practices through machine-readable results, source records, regression tests, schema checks and archived experiment reports. The successful continuous-integration run confirms that the declared software tests and diagnostic workflow executed successfully for the recorded revision. It does not independently verify the scientific validity of the source publications, prove a full HEN solution, or establish industrial performance. CI is evidence of software-process reproducibility, not a substitute for scientific peer review or independent plant data.
 
-### 5.7 Limitations and next research steps
+### 4.7 Limitations and next research steps
 
 Several limitations delimit the conclusions. The principal PTA cases are drawn from a small number of published case-data lineages and are not a statistically representative sample of refineries. The calculations use constant heat capacities and sensible-heat stream representations; they do not yet establish the effect of temperature-dependent properties, phase change, composition variation or pressure-dependent enthalpy. The Shiraz exchanger-side discrepancy and the Zawiya 2022 duty inconsistency remain source limitations. The HEN models use restricted stage and branch structures and omit several equipment and operational constraints needed for a retrofit design. The CDU above-pinch MILP remains computationally unresolved. Finally, no raw refinery historian dataset with verified tags and event records has been acquired for independent temporal fouling validation.
 
 The next research steps should therefore be sequenced rather than conflated: (i) complete independent source-transcription and equation review; (ii) verify bibliographic metadata and exact source-page support for every manuscript claim; (iii) decide whether the CDU above-pinch model warrants a physically justified reformulation, decomposition or alternative superstructure rather than further unstructured time-limit increases; (iv) obtain and quality-audit a permitted raw industrial dataset; and (v) only then evaluate temporal fouling models using leakage-resistant chronological tests. Until those steps are complete, the manuscript should remain framed as an evidence-aware reproducibility and bounded computational assessment of published refinery cases.
 
 
-### 5.8 Updated fouling-monitoring prior art and narrowed novelty
+### 4.8 Updated fouling-monitoring prior art and narrowed novelty
 
 Recent primary-source checks materially narrow the novelty space. Dologlu et al. (2023) already describe a real-refinery crude-oil PHT model that uses crude-planning, online sensor and laboratory data to forecast daily overall heat-transfer rate up to 15 days ahead and support cleaning scheduling. The complete chapter remains inaccessible, so its exact validation protocol and metrics cannot be compared; nevertheless, the broad combination of these data streams and forecast-informed cleaning is not a defensible first-of-kind claim.
 
@@ -463,7 +463,7 @@ Patil et al. (2022, 2023) establish excess thermal/hydraulic monitoring under fe
 Accordingly, the paper's defensible contribution must remain centered on the specific reproducible process-integration assessment actually delivered by the repository: source-audited published stream tables, transparent heat/energy-balance reconstruction, constrained HEN/utility calculations, and explicit computational-status reporting. It must not be presented as a new refinery fouling predictor, a raw-historian validation, or an industrially deployed cleaning optimizer. The Dologlu, Patil and Ren full-text/data gaps remain explicit limitations; the Rijeka series remains inaccessible to this project unless a documented request and permitted transfer are completed.
 
 
-### 5.9 Additional soft-sensor prior art and dataset independence
+### 4.9 Additional soft-sensor prior art and dataset independence
 
 Mei et al. (2023) also report a data-driven soft sensor for crude-oil fouling monitoring in a heat-exchanger network, using online industrial operating data and predicting future fouling for cleaning-schedule support (reported R² approximately 0.90). This means the paper must not claim first use of data-driven soft sensing for crude-oil HEN fouling or first use of fouling forecasts to inform cleaning. The accessible record does not identify the plant, time window, sample count or public raw-data location, so its overlap with the Rijeka, Apio, Dologlu or Ren datasets remains unresolved. A later 2024 CFD paper's secondary discussion describes Mei's method as splitting a refinery shell-and-tube exchanger history into an induction period up to 100 days and a crude-oil fouling period from 100 days onward, with separate linear regressions for overall heat-transfer coefficient U. This is secondary evidence only because Mei et al. (2023)'s full text remains unavailable here; it does not prove reuse of the Kansha dataset rows. A full-text predecessor by the same substantially overlapping author group (Kansha et al., 2022) documents historical online data from four Japanese refinery companies (Cosmo Oil, ENEOS, Idemitsu Kosan and Taiyo Oil), with 31 exchanger/data cases distributed across four refinery cases (14/12/3/2). It derives R_f from U and relates it to cumulative processed crude volume; the detailed validation is on refinery A. The 2022 and 2023 papers should therefore be treated as one probable shared Japanese refinery-data lineage, not independent datasets, unless the 2023 full text establishes distinct sites or periods. Exact row-level reuse is not yet proven, and the raw historian series are not publicly downloadable from the reviewed source.
 
@@ -472,7 +472,7 @@ The Ren et al. (2025) publisher preview confirms three evaluation datasets: two 
 The literature audit therefore reports a publication lineage ledger rather than a raw count of papers or datasets. Shared-case possibilities are kept explicit, and the manuscript does not claim independent industrial validation from published case descriptions alone.
 
 
-### 5.10 Ren-group dataset lineage: unresolved references and possible reuse
+### 4.10 Ren-group dataset lineage: unresolved references and possible reuse
 
 The publisher preview for Ren et al. (2025) states that its two crude-oil datasets are sourced from references [39] and [40], but the accessible preview does not expose those final bibliography entries or the Table 1 case identifiers. A secondary IDEAS/RePEc record lists only references matched to its database; that partial list is not the complete numbered bibliography and cannot be used to identify the publisher's [39] and [40]. Their identities therefore remain unresolved.
 
@@ -480,7 +480,7 @@ A related 2026 article by Ren, Han and co-authors reports one industrial heat-ex
 
 This uncertainty reinforces the paper's evidence rule: publication count is not dataset count, and dataset count is not independent-site count. No numerical claim about the number of independent crude-oil refinery sites is made.
 
-### 5.11 Rijeka refinery case: one site lineage, one documented exchanger series, and a balance-data boundary
+### 4.11 Rijeka refinery case: one site lineage, one documented exchanger series, and a balance-data boundary
 
 The Rijeka publications provide a useful industrial reference but must be counted by site lineage rather than by paper. Ujević Andrijić et al. (2022), Rimac and Ujević Andrijić (published online in 2024 and in a 2025 issue), and Ujević Andrijić and Rimac (2025) all acknowledge INA/MOL Refinery Rijeka. The accessible records do not establish whether the same exchanger or historian window is reused in all three studies. They therefore represent one identified refinery-site lineage, not three independent industrial validations. Only the 2025 *Sensors* article discloses a detailed data count: 61,170 five-minute observations from one AES shell-and-tube exchanger over slightly more than seven months after overhaul and cleaning. The six process channels are the hot- and cold-side inlet/outlet temperatures and the two stream mass flow rates. The article also reports four crude categories and laboratory measurements of density, BSW, asphaltene, nitrogen, salt and water. It does not publish the raw historian rows; its data statement says that the data are available on request.
 
@@ -488,12 +488,12 @@ This case is relatively well specified for one-exchanger thermal-performance ana
 
 Compared with Apio's five-exchanger branch, Rijeka provides all four terminal temperatures and both flow rates for its single documented exchanger, while Apio's case has missing shell-side temperatures around HE-2 and estimates some unmeasured states. Compared with Lozano-Santamaria and Macchietto's nine-shell refinery case, Rijeka provides finer five-minute sampling, whereas Lozano reports daily-average inlet-stream measurements over 1,240 days and uses model-generated plant responses in parts of its assessment. These cases are complementary, not interchangeable: Rijeka is strongest for single-exchanger process-channel structure; Apio and Lozano provide richer network-level model/topology context. None supplies this project with a public raw historian export and complete synchronized enthalpy/property package. The project therefore cannot claim independent reconstruction, energy-balance closure or validation using Rijeka data. Its manuscript use is bounded to industrial prior art, a source-audited data-requirement comparison and a clear statement of the remaining data-access dependency.
 
-### 5.12 Lozano refinery case: 1,240-day measured inputs are not a public historian dataset
+### 4.12 Lozano refinery case: 1,240-day measured inputs are not a public historian dataset
 
 Lozano-Santamaria and Macchietto describe a real refinery hot-end preheat train comprising five exchanger units represented by nine shells (E01A/B through E05A/B). The 2020 and 2022 papers report daily-average plant measurements of inlet-stream flow rates and temperatures over 1,240 days; matching equipment tags and horizon identify one shared industrial case lineage. The 2020 schedule-stability study subsequently uses a predictive plant model with deliberately modified fouling-deposition parameters as its simulated plant. The 2022 model-assessment study also generates synthetic operating trajectories with distributed Model A for the 37-exchanger/eight-network model comparison. Such simulated outlet responses and model-to-model errors are not raw historian observations or independent field-validation data. The 2020 Appendix A, Table A2 and the 2022 equipment/stream tables do provide valuable nominal geometry, fouling/cleaning parameters, stream conditions and physical-property specifications. The 2022 Table 3 CSV is an equipment/model specification table, not a 1,240-day process-data download. The accessible publications do not provide a synchronized row-level historian export, complete measured exchanger outlet/pressure-drop matrix, timestamp quality flags or full time-varying thermophysical-property histories. They therefore support a reproducible literature-model reconstruction and source-audited topology/equipment benchmark, but not independent measured network energy-balance closure or raw time-series training/validation. The 1,240-day case is one industrial lineage shared by the 2020 and 2022 papers, not two independent refinery datasets. The source text also contains an unresolved inlet-stream count inconsistency (five streams versus “crude oil and five recycle streams”); stream identifiers must be transcribed from the figure/table rather than inferred from that sentence.
 
 
-### 5.13 Preem and the Swedish 212-stream case: published inventories are not raw historian datasets
+### 4.13 Preem and the Swedish 212-stream case: published inventories are not raw historian datasets
 
 The Preem Lysekil inventory illustrates why the provenance of a published stream table must be retained alongside its numerical values. The 2013 report describes an inventory assembled from process-flow diagrams, process-computer screenshots, internal studies and process-engineer input. The screenshots were captured on 23 April 2010 under a stable operating situation, while the inventory work was carried out during November–December 2011. Stream duties were calculated using flow and physical-property information; the report explicitly states that flow or composition could be unavailable and that some values were estimated using nearby equipment information and engineer input. It also identifies missing instrumentation, instrument accuracy, uncertain composition/phase behaviour and instrument-location ambiguity as sources of duty mismatch. The underlying per-unit extraction workbook is administered by CIT Industriell Energi, and the complete stream sheet is referenced in a separate *Pinch Analysis at LYR-Data* document rather than supplied as a public machine-readable workbook. The 2014 companion report does publish selected ICR 810 and MHC 240 stream tables, but these are partial unit-level tables, not a complete refinery inventory. Accordingly, the present study may reproduce these published subsets with explicit table provenance; it cannot treat them as a full refinery historian dataset or claim independent stream-level energy-balance closure.
 
@@ -503,16 +503,16 @@ A separate 2020 Swedish refinery study reports an inventory of 212 thermal strea
 The selected Preem source tables were transcribed into the repository as `datasets/Preem-LYR-2014/selected-streams-ICR810-MHC240.csv` (31 rows across ICR 810 and MHC 240). For PTA reproduction, the published duty and temperature span imply an apparent heat-capacity flow, but this derived quantity is not a measured physical property. The adjacent dataset README preserves the table-specific exclusions and prevents the partial transcription from being misrepresented as a full refinery dataset.
 
 
-### 5.14 Preem HCU: a useful reconciliation benchmark, not a historian validation set
+### 4.14 Preem HCU: a useful reconciliation benchmark, not a historian validation set
 
 The 2015 Chalmers thesis provides a second, more focused Preem Lysekil source: a Hydrocracker Unit stream appendix with 19 published stream records (including the split entries 810-5A and 810-5B) and a separate table of 32 temperature variables and bounds. This makes the case useful for demonstrating source-faithful stream transcription, uncertainty handling, and data reconciliation alongside the existing 31-row ICR 810/MHC 240 transcription from the 2014 report. The thesis reports that the proposed reconciled network places all but two of the 32 temperature values within specified bounds, with two gross errors identified; however, the authors describe the result as preliminary and a recommendation. These tables are steady-state/process-data evidence, not a public timestamped historian series. The published material does not supply a complete synchronized set of pressure, composition, flow, thermophysical properties, and paired exchanger-side measurements, so independent measured energy-balance closure remains unavailable. The 2015 HCU appendix must also remain distinct from the 2014 ICR/MHC tables until stream-level overlap is explicitly mapped. Finally, the separate 2020 Swedish refinery paper reports 212 thermal streams, but its reviewed source does not establish Preem Lysekil as the site; the manuscript must not call these "212 Preem streams."
 
 
-### 5.15 SOPC Suez ADU: a valuable aggregate HEN benchmark with confidential stream data
+### 4.15 SOPC Suez ADU: a valuable aggregate HEN benchmark with confidential stream data
 
 Abo-mousa et al. (2023) identify SOPC (Suez, Egypt) as the provider of actual industrial data for an atmospheric crude-distillation unit processing more than 5,000 t/day. Two operating modes are examined. The paper states that supplementary Table S1 and Table S5 contain process-stream supply and target temperatures, heat duties, flow rates and specific heat capacities; however, its data-availability statement explicitly classifies the data used as confidential, and the accessible institutional repository copy reviewed here did not provide the supplementary workbook. We therefore retain the case as an aggregate-level HEN benchmark rather than claiming possession of the stream table. The first mode reports 23.94 MW fired-heater duty and 26.09 MW total cooling, with ΔTmin about 25°C; the second reports 28.24 MW total hot utility and 30.3941 MW total cooling, with pinch temperatures of 195°C/170°C. These reported utility targets and retrofit savings are literature-derived scenario results, not independent measurements of realized post-retrofit savings. A separate 2021 paper on a “Middle East Petroleum Refinery” reports a ten-exchanger CDU and aggregate utilities, but its site identity is not established as SOPC and it must remain a separate unresolved refinery lineage.
 
-### 5.16 Egyptian delayed-coker and CDU cases: HEN reconstruction candidates, not historian datasets
+### 4.16 Egyptian delayed-coker and CDU cases: HEN reconstruction candidates, not historian datasets
 
 Alazmi et al. (2024) describe an unnamed Egyptian delayed-coker unit with 29 exchanger units and approximately 36 process streams. Their Pinch-based graphical revamp reports 4.72 MW hot-energy savings, 4.83 MW equivalent electricity savings, and 11%/13% relative energy/CO2 reductions. These are modeled scenario outcomes, not measured post-retrofit results. The accessible publisher record supports the case scale and aggregate outcomes, but the complete stream table and supplementary-data status were not verified row by row in this audit. The case is therefore a high-priority candidate for source-faithful steady-state HEN reconstruction once the article's tables are obtained; it is not a raw historian dataset. The refinery identity is not disclosed in the accessible record and must not be equated with SOPC Suez.
 
@@ -522,7 +522,7 @@ The Egyptian literature register consequently keeps four distinct records: SOPC 
 
 The 2024 delayed-coker source also has a version-control issue: its 15 May SSRN preprint reports rounded hot-energy and equivalent electricity savings of 4.8 MW and 4.8 MW, while the final journal version reports 4.72 MW and 4.83 MW. These are two versions of one case, not independent evidence. The final journal publication is the canonical citation and its values are used here; the preprint figures are retained only in the audit ledger.
 
-### 5.17 Composite delayed-coker benchmark for deterministic Pinch verification
+### 4.17 Composite delayed-coker benchmark for deterministic Pinch verification
 
 The 2012 Natural Resources Canada/CanmetENERGY delayed-coker example supplies a transparent source for software-level Pinch verification: 18 exchanger/service records, segmented 9 barg steam utility data, existing and target utility loads, cross-pinch duties and selected retrofit economics. Its provenance must remain explicit: the report amalgamates four existing delayed-coker units and states that the composite is identical to none. The records therefore support deterministic regression and source-transcription QA, not claims about one refinery, raw historian access or independent industrial validation. The 18 rows are exchanger services rather than 18 independent streams, and the tables do not disclose the flow, Cp, composition, area, U, pressure-drop or time-series data needed for a complete measured network balance or fouling analysis.
 
