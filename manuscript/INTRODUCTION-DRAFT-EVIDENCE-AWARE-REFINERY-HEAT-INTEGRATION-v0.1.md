@@ -50,6 +50,7 @@ Section 2 describes the evidence classification, source acquisition and lineage 
 
 ## Editorial and evidence notes
 
+- Kansha et al. (2022) document historical online HEN data from four Japanese refinery companies (31 exchanger/data cases across four refinery cases); Mei et al. (2023) is treated as a probable continuation/shared-data lineage, not a confirmed independent dataset. The 2022 paper derives fouling resistance from overall heat-transfer coefficient rather than reporting a direct R_f sensor.
 - The cited literature is drawn from the repository's central bibliography. Before submission, every citation must be checked against the exact source passage supporting the associated sentence; several fouling references are currently metadata- or abstract-reviewed rather than full-text audited.
 - The Introduction intentionally avoids numerical claims about refinery energy consumption, emissions, or economic savings because no such cross-industry estimate is required for the present research questions and none has been verified in this draft.
 - The term **validation** is reserved for an independent comparison against suitable reference observations or independently specified benchmarks. Internal energy-identity closure and reproduction of published inputs are described as computational checks or reproductions.
