@@ -1,0 +1,88 @@
+# EXP-21N — Structural audit and next-solve strategy (2026-12-19)
+
+## Purpose
+
+This audit follows the successful CI run `50503238281`. It explains why EXP-21L/21M remain difficult and defines a lower-risk sequence for the next solver experiment. It does not claim a new CDU solution.
+
+## Verified baseline
+
+- GitHub Actions run `50503238281`: both `tests` and `scip_diagnostic` jobs succeeded.
+- EXP-21L's SCIP run reached its 300 s time limit with no primal solution: `NOT_SOLVED`.
+- The EXP-21L artifact reports 7 parent segments, 21 equal-CP branch segments, 90 candidate branch edges, 9 stages, 15 mandatory branch endpoints, 15 branch-cover cuts and 14 symmetry-breaking constraints.
+- The independent toy-network tests passed (4 tests in the SCIP job).
+- A time limit is not evidence of infeasibility.
+
+## Model-size reconstruction
+
+The current formulation creates:
+
+| Component | Count |
+|---|---:|
+| Branch temperature variables | 21 × (9 + 1) = 210 |
+| Edge-stage duty variables | 90 × 9 = 810 |
+| Edge-stage binary activation variables | 90 × 9 = 810 |
+| **Total variables** | **1,830** |
+| **Binary variables** | **810** |
+
+Constraint count reconstructed directly from the formulation:
+
+| Constraint family | Count |
+|---|---:|
+| Initial branch temperatures | 21 |
+| Stage-wise branch energy balances | 21 × 9 = 189 |
+| At-most-one exchanger per branch per stage | 21 × 9 = 189 |
+| Duty activation links | 90 × 9 = 810 |
+| Two terminal-approach inequalities per edge-stage | 90 × 9 × 2 = 1,620 |
+| Mandatory branch endpoint equalities | 15 |
+| Mandatory branch-cover cuts | 15 |
+| Adjacent-branch symmetry constraints | 14 |
+| **Total** | **2,873** |
+
+The dominant combinatorial block is the 810 binary edge-stage assignments. The current symmetry constraints order aggregate active counts but do not fully remove all equivalent stage/edge permutations. Feasibility emphasis alone does not reduce this model size.
+
+## Important formulation observations
+
+1. **The above-pinch CDU subproblem has an asymmetric topology.** Five hot parent segments and two cold parent segments expand to 15 hot branches and 6 cold branches. Their complete bipartite pairing creates 90 branch edges.
+2. **Nine stages multiply the binary search space.** Each candidate branch pair receives a separate binary activation variable at every stage.
+3. **The present feasibility mode is still a mixed-integer model.** A zero objective changes search guidance, not the number of binary variables or the strength of the relaxation.
+4. **The existing branch-cover cuts are necessary lower bounds, not a complete tightening strategy.** They constrain each mandatory branch's total incident activations but do not directly couple the required heat duty to the available counterpart branches across the whole network.
+5. **The model has no incumbent at 300 seconds.** Therefore post-solve physical residuals are unavailable; this must not be reported as a physical-balance failure or infeasibility.
+
+## Recommended next sequence (EXP-21N)
+
+Do not immediately increase the time limit or run several expensive full solves.
+
+### N1 — Formulation audit without optimization
+
+- Export exact variable, binary, constraint and matrix nonzero counts from the assembled model.
+- Record edge degree per branch and mandatory duty / incident-edge capacity.
+- Verify every generated edge has positive feasible capacity and that every mandatory branch has at least one incident edge.
+- Add a deterministic test that compares the exported counts with the reconstructed baseline above.
+
+### N2 — Continuous-relaxation diagnostic
+
+- Solve the identical linear model with activation variables relaxed to continuous [0,1].
+- Use a strict short time limit and record primal status, residuals and objective (zero objective for feasibility).
+- If the LP relaxation itself cannot produce a feasible point, inspect physical constraints and input data before further MILP tuning.
+- If LP is feasible quickly, the remaining difficulty is primarily integrality/search or weak relaxation; do not infer that the integer model is feasible from the LP result.
+
+### N3 — Controlled symmetry and stage sensitivity
+
+- Compare the current aggregate symmetry constraints against a stronger, mathematically valid lexicographic ordering of equivalent branches.
+- Evaluate reduced stage counts only as separate restricted-superstructure diagnostics. A feasible result at fewer stages is a valid result for that restricted network; failure at fewer stages is not proof that the nine-stage model is infeasible.
+- Preserve the original physical assumptions and report all restrictions explicitly.
+
+### N4 — Full MILP only after N1–N3
+
+Run one full CDU attempt only after the diagnostic identifies a defensible reduction. Keep a primal incumbent only after terminal-gap, branch-energy, parent-enthalpy and mandatory-duty residual checks pass.
+
+## Acceptance and reporting rules
+
+- `FEASIBLE` requires a primal solution and successful physical residual checks.
+- `INFEASIBLE` requires a solver proof.
+- A time limit without a primal solution remains `NOT_SOLVED`.
+- A feasible solution applies only to the fixed equal-CP, above-pinch, staged superstructure. It is not a complete refinery HEN design, an economic optimum, or independent industrial validation.
+
+## Current status
+
+**N1–N4 are planned; no EXP-21N solver result is claimed.** The current evidence is the successful CI validation and the EXP-21L `NOT_SOLVED` result.
