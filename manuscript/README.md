@@ -14,13 +14,21 @@
 | Manuscript section | File | Status |
 |---|---|---|
 | Abstract | [ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial evidence-bounded draft added 2026-12-19; word limit and journal style not yet selected |
-| 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial draft added 2026-12-19; author and source-page review required |
+| 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with recent super-targeting, cleaning-schedule and real-time HEN monitoring prior art; author and source-page review required |
 | 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with restricted HEN formulation, corrected section order and reference placement; final citation and technical review required |
 | 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Updated 2026-12-19 with EXP-21 outcomes, sequential subsection numbering and primary-source citations; figure/table freeze and cross-check against raw outputs remain |
-| 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Draft updated 2026-12-19 to correct the 2022 CDU discrepancy, remove duplicated wording and add prior-art citations; numerical, source-page and independent technical review required |
+| 5. Discussion | [DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with recent HEN cleaning, leak-monitoring and super-targeting prior art; numerical, source-page and independent technical review required |
 | 6. Conclusions | [CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](CONCLUSIONS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Initial evidence-bounded draft added 2026-12-19; numerical, citation and independent technical review required |
 
-## Numerical integrity cross-check\n\nThe selected numerical statements in the assembled master were compared against the committed PTA, source-precision, OAT, EXP-17 and HEN JSON/CSV outputs. The audit and remaining scope limits are recorded in [MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md](../research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md). This is a text-to-output consistency check, not an independent scientific review.\n\n## Figure set\n\nSeven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based vertical axes after the 2026-12-19 visual-integrity pass. Figure 3 labels the 14-test count as the historical PTA baseline checkpoint, not the later full repository suite. Figures 6 and 7 show aligned composite curves at their declared ΔTmin values. Final grayscale, typography, target-journal sizing and caption checks remain open.\n\n## Central evidence and citation controls
+## Numerical integrity cross-check
+
+The selected numerical statements in the assembled master were compared against the committed PTA, source-precision, OAT, EXP-17 and HEN JSON/CSV outputs. The audit and remaining scope limits are recorded in [MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md](../research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md). This is a text-to-output consistency check, not an independent scientific review.
+
+## Figure set
+
+Seven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based vertical axes after the 2026-12-19 visual-integrity pass. Figure 3 labels the 14-test count as the historical PTA baseline checkpoint, not the later full repository suite. Figures 6 and 7 show aligned composite curves at their declared ΔTmin values. Final grayscale, typography, target-journal sizing and caption checks remain open.
+
+## Central evidence and citation controls
 
 - The canonical bibliography is maintained in [../references/references.bib](../references/references.bib).
 - The machine-readable source register is maintained in [../references/references.csv](../references/references.csv).
