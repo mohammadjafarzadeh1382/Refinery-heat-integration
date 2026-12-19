@@ -39,3 +39,7 @@ This is a deterministic table-arithmetic and local exchanger-pair regression, no
 - The master dataset register and this report are updated with the verified hosted CI result.
 
 A local or hosted test failure must be diagnosed and fixed before marking EXP-22 CI-verified.
+
+## Hosted CI launch record
+
+The PTA workflow was triggered by commits b2c3a83 and 012e9d7 (runs 50481915638 and 50481953129). Both jobs were marked failed by GitHub with runner_id=0 and zero execution steps; no runner was allocated and no test command ran. This is an infrastructure/runner-start failure, not a test assertion result. EXP-22 is therefore implemented but NOT CI-VERIFIED. Retry after runner availability; do not mark PASS until the tests and regression runner actually execute.
