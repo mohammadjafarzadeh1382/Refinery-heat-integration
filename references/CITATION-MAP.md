@@ -56,3 +56,5 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 
 
 | Data-driven crude-oil HEN fouling soft sensor | `MeiEtAl2023CrudeOilHENSoftSensor` | Abstract/metadata reviewed; online real-world HEN data, fouling soft sensing and future fouling prediction for cleaning schedule; R² around 0.90 reported. Plant identity, row-level data, sample cadence and overlap with other refinery datasets remain unverified. |
+
+| Multi-period fouling prediction with cleaning-triggered online adaptation | `RenEtAl2026MultiPeriodCleaningAdaptation` | Publisher abstract/indexed sections reviewed; one industrial exchanger dataset and ConvBiLSTM-based cleaning-cycle adaptation; R² up to approximately 0.986. Same lead research group as Ren et al. 2025; dataset overlap is plausible but unverified. Do not count as an independent site without case-level matching. |
