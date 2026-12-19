@@ -9,7 +9,7 @@
 
 The 2014 report explicitly identifies itself as Part II of *Pinch analysis at Preem LYR* (2013). It states that Part II uses the stream data collected during Part I. The inventory was based on PFDs, process-information-system screenshots, internal studies and process-engineer input; the screenshots were taken on 23 April 2010 during a stable operating case. The 2014 tables are therefore a published subset of the same historical Preem LYR inventory, not an independent campaign or a new time series.
 
-The 2020 Swedish refinery paper cites the 2013 Preem LYR report as reference 44 and the 2014 Part II report as reference 45. The 2020 study also describes 212 hot/cold streams collected mainly in 2008. This establishes a strong documentary lineage connection, but does not prove that the 212-row table and the Part I workbook are identical. Do not count these publications as independent refinery datasets.
+The 2020 Swedish refinery paper cites the 2013 Preem LYR report as reference 44 and this 2014 Part II report as reference 45 (printed p. 28); this establishes that the 212-stream case is the same Preem LYR site lineage, not a separate refinery. The 2020 study describes 212 hot/cold streams collected mainly in 2008 (Section 2.2, printed p. 7), whereas Part I documents screen dumps dated 23 April 2010 and inventory work in November–December 2011. Site identity is established, but the 212-row table's identity with the Part I workbook and exact snapshot overlap are not. Do not count these publications as independent refinery sites/campaigns or merge the row sets without a stream-ID/date crosswalk.
 
 ## 2. Transcribed source tables
 
