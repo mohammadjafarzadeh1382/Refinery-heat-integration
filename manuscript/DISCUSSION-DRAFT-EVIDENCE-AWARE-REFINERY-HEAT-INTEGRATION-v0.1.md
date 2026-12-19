@@ -84,6 +84,15 @@ Patil et al. (2022, 2023) establish excess thermal/hydraulic monitoring under fe
 
 Accordingly, the paper's defensible contribution must remain centered on the specific reproducible process-integration assessment actually delivered by the repository: source-audited published stream tables, transparent heat/energy-balance reconstruction, constrained HEN/utility calculations, and explicit computational-status reporting. It must not be presented as a new refinery fouling predictor, a raw-historian validation, or an industrially deployed cleaning optimizer. The Dologlu, Patil and Ren full-text/data gaps remain explicit limitations; the Rijeka series remains inaccessible to this project unless a documented request and permitted transfer are completed.
 
+
+### 5.9 Additional soft-sensor prior art and dataset independence
+
+Mei et al. (2023) also report a data-driven soft sensor for crude-oil fouling monitoring in a heat-exchanger network, using online industrial operating data and predicting future fouling for cleaning-schedule support (reported R² approximately 0.90). This means the paper must not claim first use of data-driven soft sensing for crude-oil HEN fouling or first use of fouling forecasts to inform cleaning. The accessible record does not identify the plant, time window, sample count or public raw-data location, so its overlap with the Rijeka, Apio, Dologlu or Ren datasets remains unresolved.
+
+The Ren et al. (2025) publisher preview confirms three evaluation datasets: two crude-oil cases cited as references [39] and [40], plus a crystalline-fouling case from a sodium-aluminate evaporation process at an alumina plant in southwest China. The preview does not expose the identities of references [39] and [40] or the dataset-level sample and split details. Consequently, the three cases cannot be counted as three independent refinery sites; the alumina case is not refinery validation, and the crude-oil case lineages must be matched before any independent-site generalization claim.
+
+The literature audit therefore reports a publication lineage ledger rather than a raw count of papers or datasets. Shared-case possibilities are kept explicit, and the manuscript does not claim independent industrial validation from published case descriptions alone.
+
 ## Discussion claim-control checklist
 
 - [ ] Verify each numerical value against its committed JSON/CSV result and source report.
