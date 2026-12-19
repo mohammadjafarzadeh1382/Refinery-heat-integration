@@ -478,7 +478,7 @@ The SOPC Suez ADU paper identifies actual industrial source data and refers to s
 
 ### 4.13 Egyptian CDU and delayed-coker literature cases
 
-The unnamed Egyptian delayed-coker case (29 exchanger units and approximately 36 process streams) and the separate Egyptian 100,000 bbl/day CDU simulation remain distinct literature lineages. Their published retrofit and energy-reduction outcomes are model results, not raw historian records or independent validation data for this project (Alazmi et al., 2024; Gadalla et al., 2015).
+The unnamed Egyptian delayed-coker case (29 exchanger units and approximately 36 process streams) is reported in a related Springer conference chapter and journal article by overlapping authors; the two publications are treated as one probable case lineage, not independent refinery observations. Their reported annual cost and CO2 savings differ and remain unreconciled from accessible abstracts. The separate Egyptian 100,000 bbl/day CDU simulation remains a distinct literature lineage. These retrofit and energy-reduction outcomes are reported scenario results, not raw historian records or independent validation data for this project (Shahin et al., 2024; Alazmi et al., 2024; Gadalla et al., 2015).
 
 ### 4.14 Composite delayed-coker benchmark
 
@@ -521,7 +521,7 @@ The manuscript-wide numerical text-to-output audit is documented in `research-ma
 
 ## 7. References
 
-**Working bibliography generated from the repository's central BibTeX register (42 records).** The author lists are abbreviated for this working draft. Before submission, remove uncited records, expand author lists to the target journal's rules, verify all author/title/volume/page/DOI metadata, and apply the selected journal's reference style. Records reviewed only at abstract or metadata level must not be described as full-text reviewed.
+**Working bibliography generated from the repository's central BibTeX register (44 records).** The author lists are abbreviated for this working draft. Before submission, remove uncited records, expand author lists to the target journal's rules, verify all author/title/volume/page/DOI metadata, and apply the selected journal's reference style. Records reviewed only at abstract or metadata level must not be described as full-text reviewed.
 
 1. Apio, A., Martinelli, G. B., Trierweiler, L. F., et al. (2023). Fouling monitoring of a heat exchanger network of an actual crude oil distillation unit by constrained extended Kalman filter with smoothing. Chemical Engineering Communications, 210(12), 2229–2248. https://doi.org/10.1080/00986445.2023.2202316
 
@@ -609,3 +609,4 @@ The manuscript-wide numerical text-to-output audit is documented in `research-ma
 
 43. Linnhoff, B., & Hindmarsh, E. (1983). The pinch design method for heat exchanger networks. Chemical Engineering Science, 38(5), 745–763. https://doi.org/10.1016/0009-2509(83)80185-7
 
+44. Shahin, M., Elazab, H. A., Gadalla, M., Majozi, T., & Ashour, F. (2024). Maximizing Energy Efficiency in Petroleum Refining: Case Study—Delayed Coker Unit in an Egyptian Refinery. In *Engineering Solutions Toward Sustainable Development* (pp. 837–849). Springer. https://doi.org/10.1007/978-3-031-46491-1_53
