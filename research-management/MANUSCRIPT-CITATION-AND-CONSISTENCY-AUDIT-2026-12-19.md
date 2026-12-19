@@ -1261,3 +1261,19 @@ The 15 May 2024 SSRN preprint (26 pages) and the October 2024 journal publicatio
 The CanmetENERGY report *Energy Recovery at a Delayed Coker Unit* (2012) is a high-value deterministic Pinch regression source. It provides Table 1 with 18 exchanger/service records (17 exchanger services plus fired heater F1), Table 2 with utility data including segmented 9 barg steam generation (BFW sensible preheat 107–180°C and latent heat at 180°C), Table 4 with existing/target utility loads and annual cost savings, Table 5 with cross-pinch duties, and Table 6 with selected retrofit projects. The report describes a nominal 30,000 BPD case. Critically, it states that the simplified data are an amalgamation of four existing delayed-coker units and are identical to none. This is a composite industrial literature example, not one identified refinery and not raw operating data. The 18 Table 1 records are exchanger services, not 18 independent process streams; process streams recur across multiple services. No flow rates, Cp, composition, exchanger area, U, pressure drop, timestamps or fouling/cleaning series are supplied in the transcribed tables.
 
 The repository archives source-faithful transcriptions of Table 1, Table 2, Table 4 and Table 5, plus an arithmetic QA sheet. Recomputed utility sums agree with the source at displayed precision: existing hot demand 39.51 + 3.15 = 42.66 MW; existing cold demand 14.27 + 38.13 + 16.64 = 69.04 MW; target cold utility 23.12 + 36.71 + 6.06 = 65.89 MW. The Table 5 steam-utility and air-cooling pinch totals reconcile to 8.88 MW and 10.58 MW. Selected-project duties sum to 9.57 MW, annual credits to CAN$1.293 million and investment to CAN$1.640 million. These arithmetic checks are not a full thermodynamic or measured energy-balance closure. The selected retrofit scenario is engineering analysis, not measured post-retrofit operation. The report carries Crown copyright (2012); no open licence or blanket redistribution permission is assumed. The case is eligible as a deterministic software benchmark and source-transcription test only, not as industrial validation or a time-series fouling dataset.
+
+
+## 43. Assembled master manuscript and live bibliography crosswalk — 2026-12-19
+
+The modular Abstract, Introduction, Methods, Results, Discussion and Conclusions were consolidated into `manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md`. The assembled master includes the EXP-21N structural/LP result and a working bibliography generated from the central BibTeX register.
+
+A fresh key-level comparison was performed against the live branch files:
+- BibTeX records: **38**.
+- CSV data records: **38** (physical CSV lines after the header; the custom field parser must account for quoted commas and long limitation fields).
+- BibTeX keys absent from CSV: **0**.
+- CSV keys absent from BibTeX: **0**.
+- Working bibliography entries rendered in the master: **38**.
+
+This confirms key-level register coverage only. It does **not** establish that every listed source is cited, that every citation supports the exact sentence, or that all 38 records were full-text reviewed. The working reference list abbreviates long author lists and is not yet a journal-compliant final bibliography. At final freeze, remove uncited entries, expand authors as required by the target journal, verify all metadata and source passages, and run a sentence-level citation audit.
+
+The master manuscript is approximately 16,934 words after the EXP-21N update and working-bibliography formatting. It remains an internal working draft, not submission-ready.
