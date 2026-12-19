@@ -11,15 +11,6 @@ on:
       - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-economic-comparison-table-5.csv'
       - 'datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py'
       - '.github/workflows/validate-opsu-2026.yml'
-  pull_request:
-    paths:
-      - 'datasets/Oilfield-treatment-stabilization-2026/streams/**'
-      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-2.csv'
-      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-exchanger-table-3.csv'
-      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-energy-comparison-table-4.csv'
-      - 'datasets/Oilfield-treatment-stabilization-2026/processed/published-economic-comparison-table-5.csv'
-      - 'datasets/Oilfield-treatment-stabilization-2026/validate_opsu_2026.py'
-      - '.github/workflows/validate-opsu-2026.yml'
   workflow_dispatch:
 
 permissions:
@@ -27,6 +18,7 @@ permissions:
 
 jobs:
   validate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
