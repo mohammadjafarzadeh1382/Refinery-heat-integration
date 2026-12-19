@@ -507,6 +507,8 @@ The PTA reference cases are regenerated with `python scripts/run_pta_reference_c
 
 The final manuscript must identify the exact commit used for the clean reproduction run, software/dependency versions, input and output hashes, and the licence conditions of every shared dataset and supplementary file.
 
+The extended source-by-source prior-art and refinery dataset-lineage audit is provided in the [Supplementary Material](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md).
+
 The manuscript-wide numerical text-to-output audit is documented in `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md`; it records the selected PTA, sensitivity, composite-curve and HEN values checked against committed machine-readable outputs. This is a consistency audit, not an independent second-person scientific review.
 
 ---
