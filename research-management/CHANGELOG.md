@@ -312,3 +312,14 @@
 - Fouling time-series modelling, full CDU above-pinch MILP solution, cleaning optimization and independent industrial validation are excluded from core claims unless existing evidence passes explicit sufficiency and reproducibility gates.
 - Deadline target is a complete, internally auditable manuscript draft by 2026-12-22; journal formatting/submission and external peer review are not implied.
 - No manuscript sections, new numerical results or independent validation are claimed completed by this planning commit.
+
+
+## 2026-12-19 — first evidence-linked manuscript draft created
+
+- Added `research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md` mapping proposed claims to exact source, code, output and limitation paths.
+- Added `manuscript/MAIN-MANUSCRIPT-DRAFT-v0.1.md` (approximately 3,243 words) with provisional abstract, introduction, methods, results, discussion, limitations, conclusions and working references.
+- The draft uses only the seven archived PTA executions from three published refinery case tables and explicitly separates source-table reproduction from independent validation.
+- Quantified the Zawia reformer ΔTmin 10→30°C endpoint changes: QHmin +389.242 kW (+9.36%), QCmin +389.242 kW (+10.69%) and maximum heat recovery −389.242 kW (−8.71%).
+- Added the Zawiya CDU source-version comparison: 2022 vs 2026 QHmin difference +374.344 kW (+1.60% relative to 2026); QCmin difference −0.014 kW. The 2022 result remains a source-conflict diagnostic.
+- Corrected literature reference titles/authors for the 2019 cleaning-schedule uncertainty paper, 2020 closed-loop scheduling-stability paper, 2023 moving-window cleaning paper and 2023 data-driven refinery fouling chapter after DOI/source checks.
+- Draft remains WORKING / NOT SUBMISSION-READY. Focused literature screening, source/figure verification, clean reproduction, complete citation audit and independent review remain open.
