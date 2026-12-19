@@ -38,7 +38,8 @@
 - ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
 - Full local suite: 73 passed, 1 skipped روی checkout همگام‌شده با commit 1a5e374؛ یک تست اختیاری SCIP به‌دلیل نصب‌نبودن PySCIPOpt skip شد. این اجرای دستی self-hosted بود، نه GitHub Actions.
 - تست جداگانه SCIP toy-network با PySCIPOpt 6.3.0 روی commit c4d192f موفق شد؛ full CDU above-pinch همچنان NOT_SOLVED در 300s است.
-- PR #3 همچنان Draft/Open/Unmerged است. تغییرات مستنداتی اخیر CI جدید ایجاد نکرده‌اند.
+- - Hosted workflow run 50508740185 completed successfully and produced the artifact containing EXP-21N JSON. Follow-up runs 50519588103 and 50519603606 were cancelled before checkout; no test steps ran in those attempts, so they are not new CI passes.
+- PR #3 همچنان Draft/Open/Unmerged است. commitهای مستنداتی بعدی trigger جدیدی نداشتند.
 
 ## برنامه روزانه تا ضرب‌الاجل
 
