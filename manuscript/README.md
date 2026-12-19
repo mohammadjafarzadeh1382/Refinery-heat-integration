@@ -6,7 +6,7 @@
 
 ## Assembled master manuscript
 
-- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,121-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 41-record working bibliography is now rendered from the central BibTeX register; all 41 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
+- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,131-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 41-record working bibliography is now rendered from the central BibTeX register; all 41 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
 - `MAIN-MANUSCRIPT-DRAFT-v0.1.md` is superseded and retained as a historical pointer only.
 
 ## Draft sections
