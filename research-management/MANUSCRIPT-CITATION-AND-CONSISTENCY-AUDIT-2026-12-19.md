@@ -489,3 +489,36 @@ Sources reviewed in this pass:
 - Mei ResearchGate record (full text unavailable): https://www.researchgate.net/publication/374245608_Data-driven_Soft_Sensor_for_Crude_Oil_Fouling_Monitoring_in_Heat_Exchanger_Networks
 - Fukumoto et al. (2024) accessible secondary discussion: https://www.researchgate.net/publication/384920306_CFD_simulation_of_crude_oil_fouling_from_laboratory-_to_industrial-scale_heat_exchangers_using_a_weak_coupling_approach
 
+
+
+## 28. Rijeka case-lineage consolidation: 2022, 2024 and 2025 publications — 2026-12-19
+
+### 2025 Sensors paper: exact data description confirmed from full text
+
+The complete MDPI article was inspected, including the model-development section, Tables 1–3 and Data Availability Statement. The case is explicitly acknowledged as supported by experts from INA/MOL–Refinery Rijeka. It concerns one AES-class, horizontal shell-and-tube exchanger (207 m²; atmospheric residue on the hot side and reduced crude on the cold side; one shell pass and two tube passes). The plant history database covered one year of production, with an overhaul gap; the selected post-overhaul clean-to-next-shutdown operating cycle contains 61,170 observations at five-minute intervals, slightly more than seven months. Six process channels are tabulated (two mass flows and four inlet/outlet temperatures). Four crude batches A–D are identified, with laboratory density, asphaltenes, BSW, water, nitrogen and salt properties. Short missing segments were locally mean-imputed.
+
+The paper's method trains clean-baseline outlet-temperature models and calculates fouling resistance from the difference between actual and clean-baseline heat-transfer coefficients; R_f is therefore a derived quantity, not an independent measured label. The first 5,000 points are treated as the initiation/development region, the following 1,000 points as a blind test, and the development region is split 80/20 for LSTM training/validation. The article states the data are available **on request from the corresponding authors**, not as a public raw download. The plant is identified through the acknowledgment; no exchanger tag or exact historian date range is disclosed in the accessible text.
+
+### 2024 Petroleum Science and Technology paper: same Rijeka site lineage, data identity unresolved
+
+Rimac and Ujević Andrijić, *Monitoring of heat exchangers in preheat trains using neural networks*, DOI 10.1080/10916466.2024.2399738 (published online 8 September 2024; journal issue 2025), uses continuously measured process data and crude-oil laboratory properties, develops neural-network models for clean outlet temperatures and a moving-window neural network, and calculates fouling resistance/efficiency decline from predicted-vs-actual performance. It reports approximately 97% correlation and an approximately 20% effectiveness decline for a fouled exchanger. Its acknowledgment also explicitly thanks INA/MOL–Refinery Rijeka.
+
+The 2024 and 2025 studies therefore belong to the **same refinery/site and research-group lineage** with high confidence. Their authors overlap completely, both acknowledge the same Rijeka refinery, and both study preheat-train exchanger virtual sensing. However, the accessible 2024 record does not expose exchanger tag, historian period, sample count, sampling interval or row-level data identity. The 2025 paper's single AES exchanger may be the same equipment or a later/expanded data window, but exact exchanger/time-series reuse is **not established**. Do not count the two papers as two independent refinery sites or two proven independent datasets.
+
+### 2022 Ujević Andrijić et al. paper
+
+The earlier *Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models* (Heat Transfer Engineering 43, 1852–1866; DOI 10.1080/01457632.2021.2016149) is another paper from the same first author/research group and acknowledges experts from INA/MOL–Refinery Rijeka. It should be grouped in the same **Rijeka site lineage**. Its exact exchanger, time interval and raw-series relationship to the 2024/2025 papers remain unknown from the accessible record. Do not count it as a new independent site or assume it uses the identical 61,170-row 2025 series.
+
+### Updated case-lineage conclusions
+
+- **Rijeka lineage:** at least three publications (2022, 2024, 2025), same identified refinery site and substantially overlapping author group; exact number of unique exchangers and non-overlapping historian windows unknown. The 2025 paper alone specifies one exchanger and 61,170 five-minute rows.
+- **Apio lineage:** 2020 dissertation and 2023 journal article are likely one Brazilian refinery PHT case with five exchangers and 255 days of ten-minute PI ProcessBook data; plant name and relation to Rijeka are distinct/unmatched. Underlying row-level historian file is not publicly provided.
+- **Dologlu lineage:** one real-refinery PHT study with eight parallel exchangers, but the refinery identity and raw-data lineage remain undisclosed in accessible sources. It cannot yet be matched to Rijeka, Apio or the Japanese Kansha/Mei lineage.
+- **Japanese Kansha/Mei lineage:** four named Japanese refinery companies and 31 exchanger/data cases across A–D in the 2022 paper; Mei 2023 likely shares this research/data-source lineage, exact row reuse unverified.
+- **Rijeka and Apio should not be merged:** no evidence of common plant/site or data source; Apio is a Brazilian refinery case and Rijeka is a Croatian refinery case.
+- **Publication count is not site count:** 2022/2024/2025 Rijeka publications are one known site lineage, not three sites. The 2020/2023 Apio publications are one likely case lineage, not two. The exact independent-site count across Dologlu and Ren cases remains unresolved.
+
+Sources:
+- 2025 full text: https://www.mdpi.com/1424-8220/25/16/4936
+- 2024 publisher record: https://www.tandfonline.com/doi/full/10.1080/10916466.2024.2399738
+- 2022 publisher record: https://www.tandfonline.com/doi/abs/10.1080/01457632.2021.2016149
