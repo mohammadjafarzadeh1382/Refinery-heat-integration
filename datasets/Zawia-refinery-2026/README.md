@@ -3,7 +3,7 @@
 ## Primary source
 Eltnay et al. (2026), “Heat Exchanger Network Retrofit for Energy Savings in a Catalytic Reforming Naphtha Unit at Zawia Oil Refinery Using Pinch Technology,” *Journal of Technology Research*, 4, 24–33. DOI: https://doi.org/10.26629/jtr.2026.03.
 - Article PDF: https://jtr.cit.edu.ly/ojs/index.php/jtr/en/article/download/74/130
-- Source stream table: Table 1, printed p.27 (PDF page index 3).
+- Source stream table: Table 1, printed p.28 (Journal of Technology Research pagination).
 - CC BY-NC 4.0; see LICENSE-AND-ATTRIBUTION.txt.
 
 ## Industrial provenance and scope
@@ -37,7 +37,7 @@ Table 2 reports:
 - Area: 2,730 → 1,738.036 m².
 - Total annual cost: $1,278,247.981 → $673,438.414 per year.
 
-**Source consistency note:** the prose describes a final network of eight exchangers including one heater and three coolers, while Table 2 reports four heat exchangers, one heater and three coolers after integration. These equipment-count definitions are inconsistent in the source; the reported table and prose values are preserved separately and should be reconciled before using exchanger count as a comparison metric.
+**Equipment-count interpretation:** the prose describes eight total network units, including one heater and three coolers. Table 2 separately lists four process heat exchangers, one heater and three coolers; 4+1+3=8. The broad prose wording ('eight heat exchangers') is imprecise because utilities are separately itemized in Table 2, but the arithmetic count reconciles. Do not report this as an unresolved numerical contradiction.
 
 ## Use in this project
 This dataset is particularly useful as a refinery-specific test case with directly reported CP values, source/target temperatures, duty, pinch temperature, utility targets, area and economics. It can support algorithm reproduction and case-study comparison. It does not by itself establish generalization across refinery configurations.
