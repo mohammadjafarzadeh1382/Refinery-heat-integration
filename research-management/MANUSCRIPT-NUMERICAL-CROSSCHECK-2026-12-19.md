@@ -92,6 +92,6 @@ EXP-14 checked four primary-source tables (7 Shiraz + 7 reformer + 9 Zawiya 2022
 ## 7. Disposition
 
 - Selected numerical statements in the master were checked against their committed output files and match at the manuscript's displayed precision.
-- The report does not certify every numerical statement in the 13,082-word main manuscript; the remaining source-page and sentence-level audit is still required.
+- The report does not certify every numerical statement in the 13,188-word main manuscript; the remaining source-page and sentence-level audit is still required.
 - The manuscript must retain the distinction between source-reported, transcribed, source-calculated and project-calculated values.
 - No raw timestamped refinery Historian cohort, independent industrial validation, temporal fouling validation or complete CDU HEN is claimed.
