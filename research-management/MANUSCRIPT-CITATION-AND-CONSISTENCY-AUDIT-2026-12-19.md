@@ -522,3 +522,43 @@ Sources:
 - 2025 full text: https://www.mdpi.com/1424-8220/25/16/4936
 - 2024 publisher record: https://www.tandfonline.com/doi/full/10.1080/10916466.2024.2399738
 - 2022 publisher record: https://www.tandfonline.com/doi/abs/10.1080/01457632.2021.2016149
+
+
+## 29. Japanese committee data lineage and Ren cross-paper independence audit — 2026-12-19
+
+### Fukumoto et al. (2025): industrial CFD validation data provenance
+
+Fukumoto, Zhang, Choi, Tang, Machida and Norinaga, *CFD simulation of crude oil fouling from laboratory- to industrial-scale heat exchangers using a weak coupling approach*, Applied Thermal Engineering 258 (Part B), article 124614 (2025; DOI 10.1016/j.applthermaleng.2024.124614), develops FoulingFOAM in OpenFOAM v2006. The publisher record states that industrial-scale data from **two refineries** were used for validation, in addition to lab-scale measurements. The publisher acknowledgement explicitly credits historical data supplied by member companies of the **Society of Chemical Engineers, Japan Fouling Prevention Committee**.
+
+The accessible ResearchGate full-text excerpt further states that one industrial case used data supplied by one member company of that committee. For that simulation, the authors required crude-oil bulk velocity, tube-/shell-side temperatures, asphaltene and salt mass fractions, crude-oil physical properties and reaction-kinetics parameters; some species concentrations were not measured and were assumed using values from the Tehran oil-refinery case. The reaction parameters were fitted to measured fouling resistance. This is a hybrid simulation/parameter-fitting use of industrial data, not a row-level public historian dataset release.
+
+**Lineage implication:** Fukumoto 2025 is linked with high confidence to the same Japanese industry data-provider ecosystem acknowledged in the Kansha 2022 paper, and its literature review explicitly discusses Kansha [20] and Mei [21]. This creates a strong **shared data-source ecosystem** relationship, but it does not prove that Fukumoto used the same refinery, exchanger, time interval or raw rows as Kansha 2022 / Mei 2023. The second industrial refinery is not named in the accessible publisher excerpt. Do not count the Fukumoto paper as an additional independent refinery site until the two case identities and raw-data provenance are established.
+
+The publisher record identifies the industrial-scale validation as two refinery cases, but the available excerpt does not expose a complete case-to-site mapping, exchanger tags, sampling cadence, number of rows or time windows. A ResearchGate text excerpt mentions a Tehran refinery as the source of assumed asphaltene/salt concentration values; this is **not sufficient evidence** that the two industrial validation cases are both from Tehran or that either case is identical to another dataset in this repository. Preserve that distinction.
+
+### Ren et al. (2025) references [39] and [40]: targeted retrieval status
+
+The publisher page for Ren et al. (2025) now exposes the numbered references section and the dataset section snippet. The latter confirms that the two crude-oil datasets are attributed to references [39] and [40], while the third is an alumina-plant crystalline-fouling dataset. However, the publicly exposed reference-list rendering stops after a subset of 30 matched references even though the page reports 40 references. It does not expose numbered entries [39] and [40]. The full-text access endpoint remains restricted.
+
+The references [39] and [40] therefore remain **unidentified** after the latest targeted retrieval. Do not use the incomplete first-30 reference rendering to infer their identities. The Fukumoto/Kansha/Mei Japanese committee connection is a plausible research-data ecosystem lead, but no direct citation evidence currently links either Ren [39] or [40] to those sources.
+
+### Ren et al. (2026): possible overlap with Ren et al. (2025)
+
+The 2026 paper reports one industrial heat-exchanger dataset and is authored by Chao Ren and Jie Han, who also co-authored the 2025 PI-HTM study. Its method is a prior-knowledge-driven parallel ConvBiLSTM with cycle-aligned cumulative/windowed learning and cleaning-triggered online adaptation. The accessible publisher sections do not disclose the plant, exchanger, number of observations, time span, cadence or data source.
+
+Accordingly, overlap with one of Ren et al. (2025)'s two crude-oil datasets is **possible but unverified**. The common authors and industrial fouling topic establish research-group continuity, not dataset identity. The two Ren papers must not be counted as two independent industrial sites or independent raw datasets without equipment/site/time-window matching. The 2026 paper is important prior art against broad novelty claims for cleaning-aware multi-period temporal fouling prediction.
+
+### Updated Japanese/Ren lineage classification
+
+- **Kansha 2022 / Mei 2023:** probable shared Japanese refinery-data lineage; same key authors and domain; exact row reuse not proven.
+- **Fukumoto 2025:** confirmed use of historical industrial data supplied through the Japanese Fouling Prevention Committee member-company ecosystem; overlap with Kansha/Mei is plausible at provider-pool level, but same plant/equipment/rows are not proven.
+- **Ren 2025:** two crude-oil datasets cited to unidentified references [39] and [40], plus one alumina crystalline-fouling dataset. No confirmed mapping to the Japanese committee pool.
+- **Ren 2026:** one industrial exchanger dataset; possible continuity with Ren 2025 because of shared lead authors, but no site/equipment/time-window match.
+- **Independent-site count:** cannot be defensibly calculated from these publications alone. The count must remain a range/unknown until case-level metadata are obtained.
+
+Sources:
+- Ren 2025 publisher page and dataset snippet: https://www.sciencedirect.com/science/article/abs/pii/S0360544225040095
+- Ren 2026 publisher page: https://www.sciencedirect.com/science/article/pii/S1876107025005322
+- Fukumoto 2025 publisher page: https://www.sciencedirect.com/science/article/abs/pii/S1359431124022828
+- Fukumoto full-text excerpt: https://www.researchgate.net/publication/384920306_CFD_simulation_of_crude_oil_fouling_from_laboratory-_to_industrial-scale_heat_exchangers_using_a_weak_coupling_approach
+- Kansha 2022 publisher PDF: https://www.cetjournal.it/cet/22/94/156.pdf
