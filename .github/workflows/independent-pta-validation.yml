@@ -48,9 +48,9 @@ jobs:
       - name: Install project requirements
         run: python -m pip install -r requirements-dev.txt
       - name: Compile independent validation
-        run: python -m compileall -q pta.py scripts/independent_pta_validation.py scripts/external_hen_benchmark_validation.py scripts/external_hen_benchmark_case2_validation.py tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py tests/test_external_hen_benchmark_case2_validation.py tests/test_external_hen_benchmark_case2_validation.py
+        run: python -m compileall -q pta.py scripts/independent_pta_validation.py scripts/external_hen_benchmark_validation.py scripts/external_hen_benchmark_case2_validation.py tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py tests/test_external_hen_benchmark_case2_validation.py
       - name: Run independent cross-implementation tests
-        run: python -m pytest -q tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py
+        run: python -m pytest -q tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py tests/test_external_hen_benchmark_case2_validation.py
       - name: Generate validation report
         run: python scripts/independent_pta_validation.py
       - name: Generate external literature benchmark report
