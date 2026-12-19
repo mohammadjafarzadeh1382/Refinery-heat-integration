@@ -8,12 +8,6 @@ on:
       - 'datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb'
       - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
       - '.github/workflows/inspect-epa-component1-schema.yml'
-  pull_request:
-    paths:
-      - 'datasets/EPA-2011-Refinery-ICR/component1-schema/**'
-      - 'datasets/raw-public-binaries/EPA/Component-1/non-cbi-component1.accdb'
-      - 'datasets/raw-public-binaries/ACQUISITION-MANIFEST.csv'
-      - '.github/workflows/inspect-epa-component1-schema.yml'
   workflow_dispatch:
 
 permissions:
@@ -25,6 +19,7 @@ concurrency:
 
 jobs:
   inspect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
