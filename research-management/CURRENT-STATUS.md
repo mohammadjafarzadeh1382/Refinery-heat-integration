@@ -36,12 +36,12 @@
 | دیتاست‌های پالایشگاهی عمومی | ممیزی suitability و اولویت اکتساب ثبت شده | هیچ raw refinery Historian در اختیار پروژه نیست |
 | Fouling زمانی | داده خام REF-X و Rijeka در مخزن موجود نیست | مدل زمانی/ML و temporal validation ادعا نشود |
 | مرور نظام‌مند novelty | نقشه اولیه موجود؛ جست‌وجوی چندپایگاهی و غربالگری کامل نشده | novelty فقط plausible/unconfirmed |
-| نگارش مقاله | assembled master v0.2 حدود 13,459 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 42 منبع از BibTeX درج شده؛ ممیزی معنایی جمله‌به‌منبع، قالب ژورنال، کنترل نهایی شکل‌ها و بازبینی مستقل باز هستند |
+| نگارش مقاله | assembled master v0.2 حدود 13,504 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 42 منبع از BibTeX درج شده؛ ممیزی معنایی جمله‌به‌منبع، قالب ژورنال، کنترل نهایی شکل‌ها و بازبینی مستقل باز هستند |
 | اعتبارسنجی مستقل صنعتی | انجام نشده | محاسبات انرژی و CI جایگزین validation صنعتی نیستند |
 
 ## شواهد آماده‌سازی نسخه مقاله
 
-- Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 13,459 کلمه در شمارش فعلی؛ متن اصلی و منابع باید هنگام قالب‌بندی نهایی دوباره شمرده شوند.
+- Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 13,504 کلمه در شمارش فعلی؛ متن اصلی و منابع باید هنگام قالب‌بندی نهایی دوباره شمرده شوند.
 - Supplementary Material: `manuscript/SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md` — حدود 5,132 کلمه جزئیات prior-art و lineage منتقل‌شده از بحث اصلی.
 - Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
 - شکل‌ها: 7 فایل SVG در manuscript/figures/؛ نمودارهای 1 و 2 با محور عمودی صفرمبنا بازطراحی شدند؛ بازبینی نهایی grayscale، ابعاد ژورنال و تطبیق کپشن/داده هنوز باز است.
