@@ -1,6 +1,6 @@
 # Independent PTA cross-implementation validation — protocol v1
 
-**Status:** Implemented; dedicated GitHub Actions run pending at the time this protocol was committed. Do not report a PASS until the run completes successfully and its JSON/CSV artifact has been inspected.
+**Status:** PASS — dedicated GitHub Actions run `50527364220` completed successfully on 2026-12-19; its JSON/CSV artifact was downloaded and inspected. Commit tested: `516bc3476d6b07587051a209df3e19dc76de32e6`.
 
 ## Objective
 
@@ -48,6 +48,16 @@ Outputs:
 - `results/validation/INDEPENDENT-PTA-CROSSCHECK-v1.csv`
 
 Dedicated workflow: `.github/workflows/independent-pta-validation.yml`.
+
+## Executed result — GitHub Actions run 50527364220
+
+- Workflow: [Independent PTA validation](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50527364220); conclusion `success`.
+- Python 3.12 environment; compile step succeeded; dedicated pytest suite: **3 passed** in 0.08 s.
+- The test suite includes 100 deterministic seeded random sensible-heat networks (seed `20261219`) in addition to the three published-case tests.
+- Report generator completed with `status=PASS`, `execution_count=7`; uploaded artifact ID `17324694186` was downloaded and inspected.
+- Across all seven executions, each case status is `PASS`; maximum absolute difference across compared targets is **0.0 kW**. The report also records source-file SHA-256 fingerprints.
+- Artifact ZIP SHA-256: `64374712999514c75feecf816144bafc47a4ba45a7e3913685087b2e3f8ee5ee`.
+- This confirms reproducible software-level agreement for the stated inputs and tested environment; it does not widen the scientific claim boundary below.
 
 ## Interpretation and limitations
 
