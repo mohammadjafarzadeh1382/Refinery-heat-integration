@@ -8,7 +8,7 @@
 
 Svensson, E., Morandin, M., Harvey, S. & Papadokonstantakis, S. (2020), “Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery,” *Energies*, 13(4), 958. DOI: https://doi.org/10.3390/en13040958. The article is published under CC BY 4.0; attribute the authors and source.
 
-The paper studies an anonymous refinery on Sweden's west coast, with reported crude-processing capacity of 11.4 million tonnes/year, 16 process units and seven process areas.
+The paper describes the refinery anonymously in the body text, but its reference list (printed p. 28) explicitly cites Andersson et al. (2013), *Pinch analysis at Preem LYR* (ref. 44), and Åsblad et al. (2014), *Pinch analysis at Preem LYR II—Modifications* (ref. 45). This identifies the case as the same Preem LYR site lineage. Section 2.2 (printed pp. 6–7) reports 11.4 million tonnes/year crude-processing capacity, 16 process units and seven process areas.
 
 ## 2. Stream inventory boundary
 
@@ -45,9 +45,9 @@ The scenarios demonstrate that energy targets depend on permitted integration bo
 
 ## 5. Preem LYR source-lineage cross-check
 
-The 2020 article's reference list cites both Andersson et al. (2013), *Pinch Analysis at Preem LYR* (Part I), and Åsblad et al. (2014), *Pinch Analysis at Preem LYR II — Modifications* (Part II). The 2014 Part II report explicitly uses the Part I stream inventory and includes 19 ICR 810 rows and 12 MHC 240 rows in Tables 5 and 6. Those 31 published rows are transcribed in `datasets/Preem-LYR-2013/part-ii-2014/`. A separate crosswalk shows the 19 ICR rows are numerically the same stream set as the 2015 HCU thesis Table 9.1 (18/19 duties match at 0.1 MW precision).
+The 2020 article's reference list (printed p. 28) cites both Andersson et al. (2013), *Pinch Analysis at Preem LYR* (Part I), and Åsblad et al. (2014), *Pinch Analysis at Preem LYR II—Modifications* (Part II). This establishes the same Preem LYR site lineage. The 2014 Part II report explicitly uses the Part I stream inventory and includes 19 ICR 810 rows and 12 MHC 240 rows in Tables 5 and 6. Those 31 published rows are transcribed in `datasets/Preem-LYR-2013/part-ii-2014/`. A separate crosswalk shows the 19 ICR rows share the 2015 HCU thesis Table 9.1 lineage: all 19 IDs/temperatures align after rounding, while 18/19 duties match at 0.1 MW precision and 810-5B differs (23.3 vs 23.36435 MW).
 
-However, the Swedish 2020 paper says most of its 212 streams were collected in 2008, while the 2014 Part II account describes screenshots from the Part I process information system dated 23 April 2010. The citations establish a documented source-family relationship, not exact row-level identity. No verified crosswalk maps the 212 Swedish streams to the 2013/2014 Preem inventory. Therefore do not merge the 212-stream cohort with the 31 Preem rows or count them as independent campaigns without a row-level crosswalk. Record the relationship as **cited source family; overlap unproven**.
+However, the 2020 paper (Section 2.2, printed p. 7) says most of its 212 streams were collected in 2008, while the cited Part I report describes process-computer screenshots dated 23 April 2010 and inventory work in November–December 2011. The citations establish the same site and a connected source lineage, but do not prove that the 212-row table and the Part I workbook are identical or refer to the same snapshot. No verified crosswalk maps the 212 streams to the 2013/2014 rows. Therefore do not merge the 212-stream aggregate cohort with the 31 Part II rows or count it as a separate site/campaign. Record the relationship as **same Preem LYR site lineage; row-level/time-snapshot overlap unproven**.
 
 ## 6. Scientific suitability
 
@@ -65,4 +65,4 @@ The aggregate arithmetic checks are recorded in `validation/aggregate-reconcilia
 
 ## 8. Final classification
 
-`CLOSED_FOR_AGGREGATE_EVIDENCE_QA; 212_ROW_STREAM_TABLE_NOT_AVAILABLE; PREEM_SOURCE_FAMILY_CITED_BUT_ROW_OVERLAP_UNPROVEN; NOT_STREAM_LEVEL_HEN; NOT_RAW_HISTORIAN; NOT_FOULING_VALIDATION`.
+`CLOSED_FOR_AGGREGATE_EVIDENCE_QA; 212_ROW_STREAM_TABLE_NOT_AVAILABLE; PREEM_SITE_LINEAGE_ESTABLISHED;_212_ROW_OVERLAP_UNPROVEN; NOT_STREAM_LEVEL_HEN; NOT_RAW_HISTORIAN; NOT_FOULING_VALIDATION`.
