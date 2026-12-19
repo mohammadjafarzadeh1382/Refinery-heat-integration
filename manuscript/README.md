@@ -63,3 +63,9 @@ Seven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based verti
 The assembled master and abstract draft were updated on 20 December 2026 with two literature HEN benchmark cases from Xu et al. (2022) and the EXP-21D/EXP-21L candidate-edge scope correction. The central bibliography currently contains 42 aligned BibTeX, CSV and working-reference records. The sentence-level citation audit and independent technical review remain open.
 
 **HTML warning:** `ARTICLE-COMPLETE-HTML-FA.html` is an earlier preview and is not synchronized with the current 20 December manuscript. Do not use it as the submission copy until regenerated from the current master and supplement.
+
+## Citation update — 2026-12-20
+
+The central bibliography now contains 43 unique BibTeX records, 43 CSV rows and 43 numbered references in the assembled master. Linnhoff and Hindmarsh (1983), DOI 10.1016/0009-2509(83)80185-7, was added as a foundational pinch/HEN design reference. Targeted adjacent citations were added for the case-lineage examples, the three primary refinery cases, the PTA/pinch method, the REF-X/Lozano observation series and the Rijeka observation/data-access statement.
+
+This was a targeted citation pass, not a complete sentence-by-sentence source-page audit. Exact page/table verification for numeric claims and the supplementary material remain open. The existing HTML preview remains stale.
