@@ -18,8 +18,8 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "datasets" / "NRCan-Delayed-Coker-2012"
 
 
-def _rows(name: str) -> list[dict[str, str]]:
-    with (DATA / name).open(encoding="utf-8-sig", newline="") as handle:
+def _rows(name: str, data_dir: Path = DATA) -> list[dict[str, str]]:
+    with (data_dir / name).open(encoding="utf-8-sig", newline="") as handle:
         return list(csv.DictReader(handle))
 
 
@@ -37,15 +37,11 @@ def _close(actual: float, expected: float, label: str, tol: float = 1e-8) -> Non
 
 def run_nrcan_regression(data_dir: Path = DATA) -> dict[str, Any]:
     """Validate published table arithmetic, segmented steam, and a local PTA pair."""
-    global DATA
-    original = DATA
-    DATA = data_dir
-    try:
-        exchangers = _rows("published-exchanger-data.csv")
-        utilities = _rows("published-utility-data.csv")
-        targets = _rows("published-pinch-targets.csv")
-        cross = _rows("published-cross-pinch-summary.csv")
-        projects = _rows("published-selected-projects.csv")
+    exchangers = _rows("published-exchanger-data.csv", data_dir)
+    utilities = _rows("published-utility-data.csv", data_dir)
+    targets = _rows("published-pinch-targets.csv", data_dir)
+    cross = _rows("published-cross-pinch-summary.csv", data_dir)
+    projects = _rows("published-selected-projects.csv", data_dir)
 
         ids = [row["equipment_id"] for row in exchangers]
         if len(exchangers) != 18 or len(ids) != len(set(ids)):
@@ -174,5 +170,3 @@ def run_nrcan_regression(data_dir: Path = DATA) -> dict[str, Any]:
                 "No raw historian data or independent field validation.",
             ],
         }
-    finally:
-        DATA = original
