@@ -323,3 +323,12 @@
 - Added the Zawiya CDU source-version comparison: 2022 vs 2026 QHmin difference +374.344 kW (+1.60% relative to 2026); QCmin difference −0.014 kW. The 2022 result remains a source-conflict diagnostic.
 - Corrected literature reference titles/authors for the 2019 cleaning-schedule uncertainty paper, 2020 closed-loop scheduling-stability paper, 2023 moving-window cleaning paper and 2023 data-driven refinery fouling chapter after DOI/source checks.
 - Draft remains WORKING / NOT SUBMISSION-READY. Focused literature screening, source/figure verification, clean reproduction, complete citation audit and independent review remain open.
+
+
+## 2026-12-19 — modular manuscript assembled into master draft v0.2
+
+- Audited the PR's existing manuscript workspace before continuing; it already contained separate Abstract, Introduction, Methods, Results, Discussion and Conclusions drafts plus seven SVG figure files and a central BibTeX/citation map.
+- Consolidated the six modular section drafts into `manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md` (approximately 15,660 words), preserving the existing EXP-12/13/14/15/16/17/18/21 results and the partial CDU lower-pinch HEN allocation.
+- Corrected the assembled article's top-level and subsection numbering; resolved the duplicate 5.13 subsection numbering in the Discussion.
+- Marked the earlier standalone `MAIN-MANUSCRIPT-DRAFT-v0.1.md` as superseded and updated `manuscript/README.md` and `research-management/CURRENT-STATUS.md` to point to v0.2.
+- The assembled draft remains internal and not submission-ready. Outstanding gates include full citation/reference rendering, source-page and figure verification, clean reproduction against the exact final commit, novelty screening, author approval and independent technical review.
