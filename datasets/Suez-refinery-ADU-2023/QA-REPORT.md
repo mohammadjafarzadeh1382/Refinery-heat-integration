@@ -12,7 +12,7 @@ The study concerns the atmospheric distillation unit at Suez Oil Petroleum Compa
 
 ## 2. Data boundary
 
-The paper refers to supplementary Table S1 for hot/cold stream supply and target temperatures, heat duties, flow rates and specific heat capacities. The article's Data Availability statement says the data used are confidential. No publicly downloadable S1 file was verified in this review.
+The paper refers to supplementary Table S1 for mode 1 hot/cold stream supply and target temperatures, heat duties, flow rates and specific heat capacities (Section 3.1.1, printed p. 4), and supplementary Table S5 for the corresponding mode 2 stream data (Section 3.2.1, printed p. 7). Tables S2–S4 provide column, side-stripper and pump-around simulation inputs. The main article reports Table 3 on printed p. 4 and Table 4 on printed p. 8; its Data Availability statement on printed p. 9 says the data used are confidential. No publicly downloadable S1/S5 workbook was verified in this review.
 
 Consequently, this package contains only the visible aggregate/system results already transcribed in:
 - `processed/published-system-summary.csv`
