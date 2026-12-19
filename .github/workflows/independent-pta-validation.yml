@@ -1,5 +1,7 @@
 name: Independent PTA validation
 
+# Clean-environment verification refresh: 2026-12-20
+
 on:
   push:
     branches: [feature/pta-engine-v0.1]
