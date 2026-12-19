@@ -182,3 +182,12 @@ The three-day target is aggressive. The defensible route is a narrower, complete
 - Current register: 43 unique BibTeX keys, 43 CSV records, 43 numbered references. Main manuscript: 13,591 whitespace-separated tokens including references.
 - All 43 records have an author/year text match after diacritic normalization. This does not prove sentence-level source support.
 - Still open: exact source page/table locators for numeric claims; semantic verification against source PDF/HTML; supplementary-material citation audit; final journal bibliography formatting.
+
+## Live checkpoint — 2026-12-20: final integrity pass
+
+- Recounted current master v0.2: 13,850 whitespace-separated words; abstract 233 words; supplementary material 6,576 whitespace-separated words.
+- Reconciled the current bibliography: 44 BibTeX entries, 44 CSV records and 44 numbered references. A normalized author-surname/year presence check found all 44 represented in the main text; this is not semantic sentence-level citation verification.
+- All seven SVG figure files in manuscript/figures/ are referenced in the current master. Visual print-size/grayscale and full regeneration checks remain open.
+- Clean hosted independent PTA validation run 50552249848 completed SUCCESS. In full run 50552246499, the SCIP diagnostic job completed SUCCESS; the main test job was still IN_PROGRESS at EXP-21G during the latest poll, with no failed steps observed. Do not mark the full run complete until its final conclusion and artifacts are inspected.
+- PR #3 remains Draft/Open/Unmerged. No merge or submission was performed.
+- Official conference template and current submission rules remain unverified because the official conference site could not be fetched. Author approval and any external industrial data acquisition are human/external dependencies.
