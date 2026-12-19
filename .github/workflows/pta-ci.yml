@@ -1,5 +1,7 @@
 name: PTA engine tests
 
+# Clean-environment verification refresh: 2026-12-20
+
 concurrency:
   group: pta-ci-${{ github.ref }}
   cancel-in-progress: true
