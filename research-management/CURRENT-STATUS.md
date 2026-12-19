@@ -1853,3 +1853,8 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - **HTML هنوز stale است** و شامل Abstract/Benchmark/اصلاح دامنه یال‌های نسخه 2026-12-20 نیست؛ تا بازتولید کامل نباید به‌عنوان نسخه فعلی مقاله ارسال شود.
 - آخرین CI کدنویسی تأییدشده همچنان run `50531995317` روی commit `3f328c183cf7848470bed93dad084b9cef4ff2c9` است. commit `6666ca2290da31776e58d071600a3b393fab71a5` اصلاح مستندات/شکل بوده و CI مجزایی برای آن ثبت نشده است.
 - موارد باز: ممیزی جمله‌به‌جمله ارجاعات، رفع metadata صفحه‌بندی Shiraz، بازبینی نهایی هفت SVG، اجرای clean-checkout و تولید HTML همگام.
+
+### Figure audit update — 2026-12-20
+
+- Completed an SVG text-label and numeric cross-check for all seven figures against the archived PTA sensitivity, source-version and composite-curve CSVs and the numerical cross-check report. Figures 1/2, 5, 6/7 match at displayed precision; Figure 4 residual labels and diagnostic caveat match the audit; Figure 3 lineage/test wording is consistent.
+- No stale FCP shorthand was found in the SVG text payloads. This is not a visual-render, grayscale, typography or print-size review; those remain open.
