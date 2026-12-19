@@ -792,3 +792,59 @@ It does not, on the evidence presently accessible, establish a reusable public d
 - CoLab bibliographic cross-check: https://colab.ws/articles/10.1016%2Fb978-0-443-15274-0.50109-8
 
 **Status:** indexed-method audit expanded; complete chapter and raw data remain unobtained.
+
+
+## 34. Patil et al. (2022–2023) — excess thermal/hydraulic load lineage and evidence audit — 2026-12-19
+
+### Scope clarification: there are two distinct Patil papers in 2022
+
+The same author group (Parag Patil, Babji Srinivasan and Rajagopalan Srinivasan) published two separate 2022 papers and then a 2023 HEN extension. They must not be conflated:
+
+1. **Monitoring paper (2022):** “Monitoring fouling in heat exchangers under temperature control based on excess thermal and hydraulic loads,” *Chemical Engineering Research and Design* 181 (2022), 41–54. DOI: 10.1016/j.cherd.2022.02.032.
+2. **Characterization paper (2022):** “A simple model-based methodology to characterize foulants in heat exchangers using excess thermal and hydraulic loads,” *Chemical Engineering Research and Design* 185 (2022), 326–343. DOI: 10.1016/j.cherd.2022.07.011.
+3. **Network paper (2023):** “Performance monitoring of heat exchanger networks using excess thermal and hydraulic loads,” *Chemical Engineering Research and Design* 200 (2023), 225–243. DOI: 10.1016/j.cherd.2023.10.031.
+
+The 2022 monitoring paper is the methodological precursor to the 2023 network paper. The other 2022 paper is a related but distinct foulant-characterization contribution.
+
+### 2022 monitoring paper — supported claims and limitations
+
+The publisher record identifies the core problem: under feedback temperature control, conventional monitoring based only on overall heat-transfer rate can fail because the controlled heat-transfer rate may remain approximately constant while the controller changes operating conditions. The proposed monitoring basis combines **excess pressure drop** and **excess thermal load** relative to nominal/clean operating conditions, with monitoring charts intended to identify acceptable, alert and cleaning-relevant operating states.
+
+The abstract describes two illustrative standalone exchanger cases: a cooler with utility on the tube side and a heater with utility on the shell side. It says the method is intended to remain useful despite setpoint and flow-rate changes. The accessible publisher record does not establish that these are newly acquired refinery historian datasets. The complete full text, detailed equations, case input tables, scenario-by-scenario numerical results, uncertainty treatment and raw-data statement were not available in this retrieval. Do not describe this paper as independently validated on a refinery historian dataset.
+
+### 2022 characterization paper — separate contribution
+
+The second 2022 article proposes estimating foulant properties without laboratory tests. Its abstract/indexed publisher content describes a sequence:
+- infer foulant thickness from changes in pressure drop and mass flow relative to the clean exchanger state;
+- use the estimated thickness together with temperature measurements to estimate foulant thermal conductivity.
+
+Two illustrative configurations are reported: fouling only on the tube side, and fouling on both shell and tube sides. The publisher highlights report estimation errors below 3% across the tested scenarios. This is a reported result for the paper's cases, not a demonstrated field-validation error on independently measured refinery data. The accessible record does not establish public raw data, a refinery site identity, or an independent industrial validation campaign. The full article's assumptions and detailed equations still require full-text inspection.
+
+### 2023 HEN paper — case-study provenance
+
+The 2023 article extends the excess thermal/hydraulic load monitoring approach from standalone exchangers to networks, explicitly accounting for upstream/downstream interactions. It describes monitoring charts with normal, alert and alarm regions and applicability to networks with or without temperature controllers.
+
+The publisher-indexed case-study section explicitly identifies its network as **HEN-2 from Smaïli et al. (2002)**. The described HEN-2 contains ten exchangers, HX1–HX10. A cold crude-oil stream passes through the tube sides of the exchangers, while hot streams enter their shell sides. The case study explores multiple flow-rate and setpoint scenarios and adds **5% measurement noise** to account for uncertainty.
+
+This provenance is decisive for the dataset inventory: the 2023 case study is a **published benchmark/network simulation case**, not evidence that the authors acquired a new refinery historian time series for this study. Ten exchangers in one benchmark network are not ten independent plants or ten independent refinery datasets. The benchmark is relevant for testing network-interaction logic and monitoring-chart behaviour, but it is not independent industrial validation.
+
+The article's abstract/record says the approach can identify fouling degree under the studied scenarios. The accessible excerpts do not expose the complete scenario matrix, all equations, numerical detection metrics, sensitivity/false-alarm rates, parameter provenance, or a public raw-data repository. Therefore the exact reproducibility of its numerical results remains incomplete.
+
+### Lineage and novelty implications
+
+- Count the 2022 standalone monitoring and 2023 network paper as **one methodological lineage**, not independent datasets.
+- Keep the 2022 foulant-characterization article as a distinct method contribution by the same author group, but do not count it as a new industrial dataset.
+- The 2023 paper establishes prior art for network-aware thermal/hydraulic monitoring, including process-interaction effects and alert/alarm charts.
+- The 2022 characterization paper establishes prior art for estimating foulant thickness and conductivity from thermal/hydraulic operating measurements without laboratory tests, at least in its illustrated cases.
+- Broad novelty claims for combined thermal/hydraulic fouling monitoring, monitoring under feedback temperature control, network interaction-aware indicators, or model-based foulant thickness/conductivity estimation are not defensible.
+- The current project should not position itself as a new fouling-monitoring algorithm. Its defensible contribution remains reproducible process-integration reconstruction, source-audited stream data, explicit energy-balance closure, constrained HEN/utility assessment, and transparent computational verification.
+- None of these three Patil papers supplies a confirmed publicly downloadable row-level refinery historian dataset for independent validation in the present project.
+
+### Source records
+
+- Patil et al. (2022), monitoring: https://www.sciencedirect.com/science/article/abs/pii/S0263876222000958
+- Patil et al. (2022), characterization: https://www.sciencedirect.com/science/article/pii/S0263876222003471
+- Patil et al. (2023), HEN monitoring: https://www.sciencedirect.com/science/article/abs/pii/S0263876223006676
+- Smaïli et al. (2002), related HEN cleaning/scheduling paper record: https://www.sciencedirect.com/science/article/pii/S0263876202722247
+
+**Status:** publisher records and indexed abstracts/case-study/conclusion excerpts reviewed; complete Patil full texts not retrieved in this pass. The 2023 benchmark provenance is directly stated in the publisher-indexed case-study excerpt. Raw refinery historian data and independent industrial validation remain unestablished.
