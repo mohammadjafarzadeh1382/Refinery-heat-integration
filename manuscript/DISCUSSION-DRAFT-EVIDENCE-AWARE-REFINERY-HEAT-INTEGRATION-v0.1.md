@@ -63,7 +63,7 @@ The principal limitation is the absence of a permitted raw refinery Historian ex
 
 ### 5.8 Rijeka refinery lineage and data-access boundary
 
-The 2022, 2024 and 2025 Rijeka publications are treated as one site lineage, not independent refinery datasets. The 2025 study reports 61,170 five-minute observations for one exchanger, but the underlying data are available on request rather than as an open download; the project has not acquired those records (Ujević Andrijić et al., 2022; Ujević Andrijić et al., 2024; Ujević Andrijić and Rimac, 2025). The detailed lineage and channel limitations are documented in the Supplementary Material.
+The 2022 Rijeka study, the 2025-issue neural-monitoring article (published online in 2024), and the 2025 Sensors study are treated as one site lineage, not independent refinery datasets. The Sensors study reports 61,170 five-minute observations for one exchanger, but the underlying data are available on request rather than as an open download; the project has not acquired those records (Ujević Andrijić et al., 2022; Rimac and Ujević Andrijić, 2025; Ujević Andrijić and Rimac, 2025). The detailed lineage and channel limitations are documented in the Supplementary Material.
 
 ### 5.9 Lozano refinery case: measured inputs and model-generated trajectories
 
