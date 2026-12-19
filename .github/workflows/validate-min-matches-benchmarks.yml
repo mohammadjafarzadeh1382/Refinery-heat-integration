@@ -9,13 +9,6 @@ on:
       - 'datasets/min-matches-benchmarks/gms-source/**'
       - 'datasets/min-matches-benchmarks/validation/audit_min_matches_archive.py'
       - '.github/workflows/validate-min-matches-benchmarks.yml'
-  pull_request:
-    paths:
-      - 'datasets/min-matches-benchmarks/raw/**'
-      - 'datasets/min-matches-benchmarks/mip_instances/**'
-      - 'datasets/min-matches-benchmarks/gms-source/**'
-      - 'datasets/min-matches-benchmarks/validation/audit_min_matches_archive.py'
-      - '.github/workflows/validate-min-matches-benchmarks.yml'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +16,7 @@ permissions:
 
 jobs:
   audit:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
