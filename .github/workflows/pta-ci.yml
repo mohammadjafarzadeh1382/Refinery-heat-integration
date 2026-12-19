@@ -26,11 +26,19 @@ on:
       - 'tests/test_exp21k_cdu_above_pinch_cover_cut_milp.py'
       - 'research-management/EXP-21K-CDU-ABOVE-PINCH-COVER-CUT-MILP-2026-12-18.md'
       - 'results/hen-screening/EXP-21K-*.json'
+      - 'scripts/run_exp21n_cdu_structural_lp_audit.py'
+      - 'tests/test_exp21n_cdu_structural_lp_audit.py'
+      - 'research-management/EXP-21N-STRUCTURAL-AUDIT-AND-NEXT-SOLVE-STRATEGY-2026-12-19.md'
+      - 'results/hen-screening/EXP-21N-*.json'
       - 'scripts/solve_fixed_split_staged_heat_duty_allocation.py'
       - 'scripts/run_exp21l_cdu_above_pinch_scip.py'
       - 'tests/test_exp21l_cdu_above_pinch_scip.py'
       - 'research-management/EXP-21L-CDU-ABOVE-PINCH-SCIP-2026-12-18.md'
       - 'results/hen-screening/EXP-21L-*.json'
+      - 'scripts/run_exp21n_cdu_structural_lp_audit.py'
+      - 'tests/test_exp21n_cdu_structural_lp_audit.py'
+      - 'research-management/EXP-21N-STRUCTURAL-AUDIT-AND-NEXT-SOLVE-STRATEGY-2026-12-19.md'
+      - 'results/hen-screening/EXP-21N-*.json'
       - 'requirements-dev.txt'
       - 'tests/test_pta.py'
       - 'tests/test_hen_match_candidates.py'
@@ -210,6 +218,10 @@ jobs:
         run: python -m compileall -q pta.py pta_segments.py nynas_pta_benchmark.py tests scripts
       - name: Run unit tests
         run: python -m pytest -q
+      - name: Run EXP-21N CDU structural and root-LP audit
+        run: |
+          python scripts/run_exp21n_cdu_structural_lp_audit.py
+          git diff --exit-code -- results/hen-screening/EXP-21N-CDU-ABOVE-PINCH-STRUCTURAL-LP-AUDIT-2026-12-19.json
       - name: Run NRCan composite delayed-coker regression
         run: python scripts/run_nrcan_benchmark_regression.py
       - name: Run full Nynas refinery stream-table PTA benchmark
@@ -360,6 +372,7 @@ jobs:
             results/hen-screening/EXP-21I-*.json
             results/hen-screening/EXP-21J-*.json
             results/hen-screening/EXP-21K-*.json
+            results/hen-screening/EXP-21N-*.json
           if-no-files-found: warn
 
   scip_diagnostic:
