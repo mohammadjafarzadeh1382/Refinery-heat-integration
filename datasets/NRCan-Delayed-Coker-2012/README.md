@@ -48,3 +48,21 @@ The report states Crown copyright (Government of Canada, 2012). This repository 
 The official PDF was accessed and the relevant pages reviewed: Table 1 (printed page 12), Table 2 (page 13), Table 4 (page 16), Table 5 (page 19), and the selected-project summary (page 25). The exchanger table has 18 records, not 18 independent process streams. Utility totals and the source's own cross-pinch totals are retained as published; independent code-based reconstruction and CI validation are still pending.
 
 Independent arithmetic checks are archived in qa-arithmetic-checks.csv. The source-reported existing utility sums (42.66 MW hot; 69.04 MW cold), target cold utility (65.89 MW), cross-pinch totals (8.88 MW steam pinch; 10.58 MW air-cooling pinch), and selected-project totals (9.57 MW; CAN$1.293 million/year credit; CAN$1.640 million investment) reconcile to the displayed precision. These checks do not constitute a full thermodynamic balance because the source is a composite and Table 1 is an exchanger-service summary, not a complete stream inventory.
+- published-selected-projects.csv: Table 6 selected retrofit projects, duties, annual credits, investment and payback.
+- qa-arithmetic-checks.csv: independently summed Table 1/4/5/6 arithmetic.
+- Automated regression: nrcan_benchmark.py, tests/test_nrcan_delayed_coker_regression.py and scripts/run_nrcan_benchmark_regression.py.
+
+## Automated PTA regression scope
+
+Run from the repository root with:
+
+```bash
+python -m pytest -q tests/test_nrcan_delayed_coker_regression.py
+python scripts/run_nrcan_benchmark_regression.py
+```
+
+The automated check reconciles utility totals, Table 5 cross-pinch totals and Table 6 selected-project totals. It also decomposes the 14.27 MW steam-generation load into BFW sensible and latent portions using the published 314 and 2,015 kJ/kg enthalpy increments. The corresponding steam mass flow is back-calculated, not measured or source-reported.
+
+The PTA algorithm is run on E2 as a local two-stream exchanger-pair test at ΔTmin=30°C. Effective CP values are calculated from duty divided by each published terminal temperature span. This verifies local duty/temperature consistency and the engine's cascade calculation; it is not a full network PTA reproduction and does not establish measured CP.
+
+Segmented steam accounting is checked, but direct handling of an isothermal latent-heat utility segment inside the PTA cascade remains a separate implementation task. The source case remains a four-unit composite and is not a single refinery.
