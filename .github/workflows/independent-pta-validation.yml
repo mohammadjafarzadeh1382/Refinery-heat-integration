@@ -7,9 +7,12 @@ on:
       - 'pta.py'
       - 'scripts/independent_pta_validation.py'
       - 'scripts/external_hen_benchmark_validation.py'
+      - 'scripts/external_hen_benchmark_case2_validation.py'
       - 'tests/test_independent_pta_validation.py'
       - 'tests/test_external_hen_benchmark_validation.py'
+      - 'tests/test_external_hen_benchmark_case2_validation.py'
       - 'datasets/benchmarks/Tjoe-Linnhoff-modified-Case1-2022/**'
+      - 'datasets/benchmarks/Xu-2022-CaseStudy2/**'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
       - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
@@ -19,9 +22,12 @@ on:
       - 'pta.py'
       - 'scripts/independent_pta_validation.py'
       - 'scripts/external_hen_benchmark_validation.py'
+      - 'scripts/external_hen_benchmark_case2_validation.py'
       - 'tests/test_independent_pta_validation.py'
       - 'tests/test_external_hen_benchmark_validation.py'
+      - 'tests/test_external_hen_benchmark_case2_validation.py'
       - 'datasets/benchmarks/Tjoe-Linnhoff-modified-Case1-2022/**'
+      - 'datasets/benchmarks/Xu-2022-CaseStudy2/**'
       - 'datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv'
       - 'datasets/Zawia-refinery-2026/processed/streams.csv'
       - 'datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv'
@@ -42,13 +48,15 @@ jobs:
       - name: Install project requirements
         run: python -m pip install -r requirements-dev.txt
       - name: Compile independent validation
-        run: python -m compileall -q pta.py scripts/independent_pta_validation.py scripts/external_hen_benchmark_validation.py tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py
+        run: python -m compileall -q pta.py scripts/independent_pta_validation.py scripts/external_hen_benchmark_validation.py scripts/external_hen_benchmark_case2_validation.py tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py tests/test_external_hen_benchmark_case2_validation.py tests/test_external_hen_benchmark_case2_validation.py
       - name: Run independent cross-implementation tests
         run: python -m pytest -q tests/test_independent_pta_validation.py tests/test_external_hen_benchmark_validation.py
       - name: Generate validation report
         run: python scripts/independent_pta_validation.py
       - name: Generate external literature benchmark report
         run: python scripts/external_hen_benchmark_validation.py
+      - name: Generate external literature benchmark case 2 report
+        run: python scripts/external_hen_benchmark_case2_validation.py
       - name: Upload machine-readable validation outputs
         uses: actions/upload-artifact@v4
         with:
@@ -57,3 +65,4 @@ jobs:
             results/validation/INDEPENDENT-PTA-CROSSCHECK-v1.json
             results/validation/INDEPENDENT-PTA-CROSSCHECK-v1.csv
             results/validation/EXTERNAL-HEN-BENCHMARK-TJOE-LINNHOFF-v1.json
+            results/validation/EXTERNAL-HEN-BENCHMARK-XU-CASE2-v1.json
