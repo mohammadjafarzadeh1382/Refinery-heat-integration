@@ -7,11 +7,6 @@ on:
       - 'datasets/synthetic-refinery-data/OIL-019-XpertSystems/acquire_oil019_sample.py'
       - 'datasets/synthetic-refinery-data/OIL-019-XpertSystems/analyze_oil019_sample.py'
       - '.github/workflows/acquire-oil019-sample.yml'
-  pull_request:
-    paths:
-      - 'datasets/synthetic-refinery-data/OIL-019-XpertSystems/acquire_oil019_sample.py'
-      - 'datasets/synthetic-refinery-data/OIL-019-XpertSystems/analyze_oil019_sample.py'
-      - '.github/workflows/acquire-oil019-sample.yml'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +18,7 @@ concurrency:
 
 jobs:
   acquire:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
