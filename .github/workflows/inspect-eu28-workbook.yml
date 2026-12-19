@@ -8,12 +8,6 @@ on:
       - 'datasets/EU28-industrial-waste-heat-2020/extract_workbook.py'
       - 'datasets/EU28-industrial-waste-heat-2020/validate_eu28_workbook.py'
       - '.github/workflows/inspect-eu28-workbook.yml'
-  pull_request:
-    paths:
-      - 'datasets/recovered-public/eu28-industrial-process-waste-heat.xlsx'
-      - 'datasets/EU28-industrial-waste-heat-2020/extract_workbook.py'
-      - 'datasets/EU28-industrial-waste-heat-2020/validate_eu28_workbook.py'
-      - '.github/workflows/inspect-eu28-workbook.yml'
   workflow_dispatch:
 
 permissions:
@@ -25,6 +19,7 @@ concurrency:
 
 jobs:
   inspect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
