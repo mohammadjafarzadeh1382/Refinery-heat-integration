@@ -85,7 +85,7 @@ Run one full CDU attempt only after the diagnostic identifies a defensible reduc
 
 ## Current status
 
-**N1–N4 are planned; no EXP-21N solver result is claimed.** The current evidence is the successful CI validation and the EXP-21L `NOT_SOLVED` result.
+**N1 and N2 are completed and artifact-verified. N3 and N4 remain open.** EXP-21N solves only the continuous relaxation; it does not solve the full CDU MILP or establish integer feasibility.
 
 
 ## EXP-21N implementation checkpoint
@@ -93,4 +93,24 @@ Run one full CDU attempt only after the diagnostic identifies a defensible reduc
 - Added `scripts/run_exp21n_cdu_structural_lp_audit.py` to intercept the actual model builder before integer optimization, capture both matrix configurations, and solve only the continuous relaxation of the cover-cut model.
 - Added `tests/test_exp21n_cdu_structural_lp_audit.py` to verify 1,830 total variables, 810 binaries, 2,858 baseline rows and 2,873 rows with the 15 cover cuts.
 - Added the EXP-21N run and deterministic JSON check to `.github/workflows/pta-ci.yml`; push/PR path filters and artifact collection include the new experiment.
-- This experiment does not run the full CDU MILP and does not claim an integer-feasible network. Hosted numerical results are pending.
+- This experiment does not run the full CDU MILP and does not claim an integer-feasible network. The numerical output is archived at `results/hen-screening/EXP-21N-CDU-ABOVE-PINCH-STRUCTURAL-LP-AUDIT-2026-12-19.json` and in workflow artifact `pta-and-sensitivity-outputs-50508740185`.
+
+## EXP-21N numerical result — verified 2026-12-19
+
+The captured matrix and root-LP output were verified in the successful workflow artifact from run 50508740185. The JSON is now committed at `results/hen-screening/EXP-21N-CDU-ABOVE-PINCH-STRUCTURAL-LP-AUDIT-2026-12-19.json`.
+
+| Metric | Baseline, no cover cuts | Strengthened, 15 cover cuts |
+|---|---:|---:|
+| Total variables | 1,830 | 1,830 |
+| Binary variables | 810 | 810 |
+| Continuous variables | 1,020 | 1,020 |
+| Constraint rows | 2,858 | 2,873 |
+| Matrix nonzeros | 12,132 | 12,942 |
+| Matrix density | 0.00231963 | 0.00246158 |
+
+The 15 cover cuts add exactly 15 rows and 810 nonzero coefficients without changing the variable set. The 60-second continuous root-LP relaxation with cover cuts returned **OPTIMAL** (HiGHS status 7), with objective/lower bound 24.000000000000018 active-match units and 84 fractional activation variables.
+
+**Interpretation:** this is a continuous-relaxation lower-bound/structure diagnostic only. The 84 fractional variables show that the LP point is not an integer activation pattern. LP optimality does not prove integer feasibility, and the full CDU above-pinch MILP remains **NOT_SOLVED** after the separate 300-second SCIP run. No exchanger schedule, physical allocation, full-network recovery or infeasibility proof follows from EXP-21N.
+
+**Completed:** N1 structural matrix capture and count reconciliation; N2 continuous-relaxation diagnostic.  
+**Open:** N3 controlled symmetry/stage sensitivity; N4 any full MILP attempt, only after a justified formulation reduction.
