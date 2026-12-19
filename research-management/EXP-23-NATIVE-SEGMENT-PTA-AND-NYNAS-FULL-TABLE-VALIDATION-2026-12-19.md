@@ -47,7 +47,7 @@ The test oracle is an independent implementation in the repository test suite, n
 
 ## CI integration
 
-The PTA workflow path filters, compile step, full pytest step and benchmark runner now include the segmented engine and Nynas case. Run 50482562394 was created by the workflow update and is queued at report preparation time. The run was subsequently marked failed before allocating a runner; its jobs contain zero execution steps. A follow-on run 50482681206 also ended before any step executed. This is an Actions infrastructure/runner-start failure, not a test assertion result. Implementation remains NOT CI-VERIFIED.
+The PTA workflow path filters, compile step, full pytest step and benchmark runner now include the segmented engine and Nynas case. Run 50482562394 was created by the workflow update and is queued at report preparation time. The run was subsequently marked failed before allocating a runner; its jobs contain zero execution steps. Follow-on runs 50482681206 and 50482849404 also ended before any step executed. This is an Actions infrastructure/runner-start failure, not a test assertion result. Implementation remains NOT CI-VERIFIED.
 
 ## Scientific boundaries
 
