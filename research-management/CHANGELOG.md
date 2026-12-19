@@ -413,7 +413,7 @@
 
 ## 2026-12-19 — abstract tightened for journal readiness
 
-- Replaced the 251-word abstract body with a concise **202-word** version that retains the case scope, verification methods, key CDU targets, restricted below-pinch result, above-pinch NOT_SOLVED status and validation boundary.
+- Replaced the 251-word abstract body with a concise **211-word** version that retains the case scope, verification methods, key CDU targets, restricted below-pinch result, above-pinch NOT_SOLVED status and validation boundary.
 - Synchronized the modular Abstract draft with the assembled master.
 - Main manuscript now approximately **13,204 words** including the 41-entry working bibliography; the body before references is approximately 11,827 words.
 - Journal-specific abstract style and overall word limit remain unconfirmed until a target journal is selected.
