@@ -564,7 +564,7 @@ https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration
 
 The PTA reference cases are regenerated with `python scripts/run_pta_reference_cases.py`. Other experiment-specific reproduction commands and environment/solver requirements are recorded in the corresponding experiment protocols and reports. Source-specific copyright and licence restrictions remain applicable; repository availability does not imply permission to redistribute every source transcription or publisher document.
 
-The final manuscript must identify the exact commit used for the clean reproduction run, software/dependency versions, input and output hashes, and the licence conditions of every shared dataset and supplementary file.
+The final manuscript must identify the exact commit used for the clean reproduction run, software/dependency versions, input and output hashes, and the licence conditions of every shared dataset and supplementary file.\n\nThe manuscript-wide numerical text-to-output audit is documented in `research-management/MANUSCRIPT-NUMERICAL-CROSSCHECK-2026-12-19.md`; it records the selected PTA, sensitivity, composite-curve and HEN values checked against committed machine-readable outputs. This is a consistency audit, not an independent second-person scientific review.
 
 ---
 
