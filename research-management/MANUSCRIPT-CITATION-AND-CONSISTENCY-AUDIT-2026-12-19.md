@@ -7,8 +7,8 @@
 
 ## 1. Bibliography register integrity
 
-- BibTeX records: **21**.
-- CSV records: **21**.
+- BibTeX records: **22**.
+- CSV records: **22**.
 - BibTeX keys absent from CSV: **0**.
 - CSV keys absent from BibTeX: **0**.
 - Citation-map keys absent from BibTeX: **0**.
