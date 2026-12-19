@@ -649,9 +649,3 @@ The final manuscript must identify the exact commit used for the clean reproduct
 38. Natural Resources Canada, CanmetENERGY (2012). Energy Recovery at a Delayed Coker Unit. Natural Resources Canada. https://natural-resources.canada.ca/sites/nrcan/files/canmetenergy/files/pubs/delayed-coker-unit.pdf
 
 ---
-
----
-
-(remove before submission)
-
-This master file consolidates the modular manuscript components. The modular files remain the editable section-level sources of truth until the authors approve this assembled version. The discussion section includes additional source-family appraisals beyond the three primary PTA cases; these are context/data-readiness evidence and must not be mistaken for additional primary PTA executions. All editorial checklists and internal status notes are retained in the modular source files, not reproduced as article text here.
