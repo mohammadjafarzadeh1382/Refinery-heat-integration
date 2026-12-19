@@ -387,3 +387,10 @@
 - Compared the master manuscript's selected PTA baseline values, EXP-12 percentile ranges, EXP-13 OAT maxima, EXP-17 pinch/gap values, and EXP-21E/21L/21N statuses against the committed JSON/CSV outputs.
 - No discrepancy was found in the selected values at the manuscript's displayed precision. The audit explicitly does not certify every number in the full manuscript and is not an independent second-person review.
 - Linked the audit from the master Data and Code Availability section and the manuscript workspace README.
+
+## 2026-12-19 — recent HEN prior-art update
+
+- Added three recent works to the BibTeX and CSV registers: 2023 measurement-aided cleaning scheduling for a 26-exchanger refinery CDU HEN; 2025 real-time refinery HEN leak detection with data on request; and 2023 stream-splitting/mixing-aware super-targeting for an ethylene-oxide process.
+- Added citation-map entries, in-text citations, and claim-boundary C-15. The paper explicitly does not claim novelty for fouling monitoring, cleaning scheduling, real-time HEN monitoring or stream-splitting-aware super-targeting.
+- Current bibliography and master contain 41 records/references. All 41 have an initial author/year citation-presence match; sentence-level support remains open.
+- Assembled master now approximately 17,243 words including working references.
