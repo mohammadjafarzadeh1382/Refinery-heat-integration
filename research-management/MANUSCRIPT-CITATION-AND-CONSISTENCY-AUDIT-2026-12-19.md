@@ -365,3 +365,11 @@ The audited literature now covers (i) dynamic refinery fouling models and cleani
 
 Consequently, broad novelty claims about refinery fouling monitoring, neural-network detection, long-horizon prediction, dynamic fouling models, hybrid temporal estimation, or cleaning scheduling must be removed. The defensible research gap must be narrowed to the exact, reproducible process-integration contribution demonstrated by the present repository, with no claim of independent industrial validation until a permitted raw historian dataset is acquired and audited.
 
+
+## 19. Patil et al. (2023) — case-study provenance clarification — 2026-12-19
+
+A further publisher-indexed full-record pass exposed an important boundary not explicit in the earlier short abstract audit. The 2023 network-monitoring paper's case studies use **HEN-2 from Smaïli et al. (2002)**, a ten-exchanger network with multiple flow-rate and setpoint scenarios; the indexed case-study excerpt also states that 5% measurement noise is considered. The available record therefore supports a benchmark/network-method demonstration, not a claim that the 2023 paper validates its monitoring charts on a newly acquired refinery historian dataset. Its method accounts for upstream/downstream exchanger interactions and defines normal, alert and alarm regions, but the case-study provenance must remain explicit.
+
+This correction supersedes any loose wording that might imply the 2023 case studies are measured refinery operating data. The 2022 standalone xTH article and 2023 HEN extension remain one methodological lineage; neither is counted as a separate raw industrial dataset for this project.
+
+Publisher record: https://www.sciencedirect.com/science/article/pii/S0263876223006676
