@@ -170,6 +170,14 @@ The Zawia reformer formulation in EXP-21B/21C was reported feasible under its de
 
 **Reproducibility record.** The latest EXP-21L CI run is [50375143244](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50375143244), which completed successfully for the tests and SCIP diagnostic workflow. The archived EXP-21L report is `research-management/EXP-21L-CDU-ABOVE-PINCH-SCIP-ALTERNATIVE-SOLVER-2026-12-18.md`; the machine-readable result is `results/hen-screening/EXP-21L-CDU-ABOVE-PINCH-SCIP-2026-12-18.json`. A successful CI run verifies the declared software checks and artifact workflow; it does not convert the time-limited optimization into a solved model.
 
+### 4.16 EXP-21N — structural matrix and continuous root-LP audit
+
+EXP-21N intercepted the assembled CDU above-pinch MILP before integer optimization and captured the exact matrix with and without the 15 mandatory branch-cover cuts. The baseline model contains 1,830 variables (810 binary and 1,020 continuous), 2,858 constraint rows and 12,132 nonzero coefficients. Enabling the 15 cover cuts leaves the variable set unchanged and increases the model to 2,873 rows and 12,942 nonzeros. Thus, the cuts add exactly 15 rows and 810 nonzero coefficients; the matrix densities are 0.00231963 and 0.00246158, respectively.
+
+The 60-second continuous relaxation of the strengthened model returned OPTIMAL (HiGHS status 7), with an objective/lower bound of 24.000000 active-match units. The sum of the relaxed activation variables is the same value, but 84 of the 810 activation variables are fractional. This confirms that the optimal LP point is not an integer activation pattern. The output is archived in `results/hen-screening/EXP-21N-CDU-ABOVE-PINCH-STRUCTURAL-LP-AUDIT-2026-12-19.json` and workflow artifact `pta-and-sensitivity-outputs-50508740185`.
+
+EXP-21N does not run the full CDU MILP. It establishes a structural count reconciliation and a continuous-relaxation lower bound only; it does not prove integer feasibility, infeasibility or a physical exchanger network. The separate full above-pinch SCIP run remains **NOT_SOLVED** after 300 seconds without a primal incumbent. N1 (matrix capture/count reconciliation) and N2 (root-LP diagnostic) are complete; controlled symmetry/stage sensitivity and any further full MILP attempt remain open.
+
 ## 5. Interpretation and limits
 
 The results demonstrate that a version-controlled constant-(CP) PTA can reproduce declared utility targets from selected published refinery stream tables and quantify how the targets move over a defined ΔTmin grid. They also show why numerical closure must be interpreted alongside evidence lineage: a near-zero residual can coexist with source precision limitations, derived duties, unresolved exchanger-side discrepancies or publication-version conflicts.
