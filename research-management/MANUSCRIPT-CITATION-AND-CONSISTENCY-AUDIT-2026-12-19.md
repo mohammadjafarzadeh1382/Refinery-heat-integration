@@ -1185,3 +1185,8 @@ No independent raw historian validation or full stream-level energy-balance clos
 - Chalmers full-text copy: https://research.chalmers.se/publication/516933/file/516933_Fulltext.pdf
 
 This is a source and data-availability audit, not a reconstruction of the unavailable Preem workbook or the unreported Swedish 212-row table.
+
+
+### 39.6 Archived transcription artifact
+
+The selected Preem tables have now been transcribed into `datasets/Preem-LYR-2014/selected-streams-ICR810-MHC240.csv`: 19 ICR 810 rows from Table 5 and 12 MHC 240 rows from Table 6. The CSV retains the published stream label, hot/cold classification, Tin, target temperature and duty. It also contains an explicitly labelled derived `apparent_Cp_flow_MW_per_K_derived = Q/|ΔT|` field solely to support constant-CP PTA calculations; this is not a measured Cp or mass-flow value. The adjacent README documents table exclusions, source provenance and use restrictions. No corresponding 212-row Swedish CSV was created because the reviewed source does not publish the complete row-level values.
