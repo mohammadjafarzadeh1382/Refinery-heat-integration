@@ -75,7 +75,7 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
                accept_time_limit_incumbent: bool = False,
                symmetry_breaking: bool = False,
                mandatory_branch_cover_cuts: bool = False,
-               solver_backend: str = "highs") -> dict:
+               solver_backend: str = "highs", scip_emphasis: str = "default") -> dict:
     if stages < 1:
         raise ValueError("stages must be positive")
     if time_limit < 1:
@@ -255,13 +255,18 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
     elif solver_backend == "scip":
         try:
             import pyscipopt
-            from pyscipopt import Model, quicksum
+            from pyscipopt import Model, quicksum, SCIP_PARAMEMPHASIS
         except ImportError as exc:
             raise RuntimeError(
                 "SCIP backend requires PySCIPOpt; install the optional pyscipopt dependency"
             ) from exc
         scip = Model("fixed_split_staged_heat_duty_allocation")
+        if scip_emphasis not in {"default", "feasibility"}:
+            raise ValueError("scip_emphasis must be 'default' or 'feasibility'")
+        if scip_emphasis == "feasibility":
+            scip.setEmphasis(SCIP_PARAMEMPHASIS.FEASIBILITY)
         solver_metadata = {
+            "scip_emphasis": scip_emphasis,
             "solver_version": f"{scip.getMajorVersion()}.{scip.getMinorVersion()}.{scip.getTechVersion()}",
             "solver_interface_version": getattr(pyscipopt, "__version__", "unknown"),
         }
@@ -320,6 +325,9 @@ def solve_case(segments: list[dict], case_id: str, dtmin: float,
         "case_id": case_id, "branches_per_parent_segment": branches,
         "stages": stage_count, "dtmin_C": dtmin,
         "candidate_branch_edges": ne, "status": status,
+        "model_variable_count": nvar,
+        "model_binary_variable_count": int(np.sum(integrality)),
+        "model_constraint_count": len(rows),
         "solver": ("SciPy milp / HiGHS" if solver_backend == "highs" else "PySCIPOpt / SCIP"), "solver_message": str(result.message),
         "active_matches": [], "branch_balances": [], "parent_balances": [],
         "symmetry_breaking": bool(symmetry_breaking),
