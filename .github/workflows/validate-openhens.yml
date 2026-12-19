@@ -8,12 +8,6 @@ on:
       - 'datasets/OpenHENS-benchmarks/case-manifest.csv'
       - 'datasets/OpenHENS-benchmarks/validate_openhens_archive.py'
       - '.github/workflows/validate-openhens.yml'
-  pull_request:
-    paths:
-      - 'datasets/OpenHENS-benchmarks/raw/**'
-      - 'datasets/OpenHENS-benchmarks/case-manifest.csv'
-      - 'datasets/OpenHENS-benchmarks/validate_openhens_archive.py'
-      - '.github/workflows/validate-openhens.yml'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +15,7 @@ permissions:
 
 jobs:
   validate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
