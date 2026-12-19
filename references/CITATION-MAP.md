@@ -150,3 +150,6 @@ Version note for Alazmi et al. (2024): the 15 May 2024 SSRN preprint reports rou
 4. Extend the same page/table audit to every numeric row and all substantive citations in the Supplementary Material; this pass does not close that task.
 
 **Evidence boundary:** source-page verification establishes where a publication reports a value; it does not independently validate the underlying plant measurement, prove raw-data accessibility, or establish independent refinery replication.
+
+
+| Lozano-Santamaria & Macchietto (2020), industrial refinery preheat-train case | Section 6.1 (Case Study 2—Definition), including Figs. 14–15; Appendix A, Tables A2–A3 | Five exchanger units, four double-shell units represented as nine exchangers; measured plant inlet flow/temperature values are daily averages over 1,240 days. The paper explicitly says the actual plant in its closed-loop study is simulated using the predictive model with controlled parameter mismatch. Thus the 1,240-day measurements characterize inlet variability and parameter estimation; the closed-loop simulated plant trajectory is not a public 1,240-day raw Historian export. No row-level raw export is supplied by the article. | Section/figure/table locator verified in publisher full text; exact print-page number not recorded in this pass. |
