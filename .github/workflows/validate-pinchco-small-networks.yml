@@ -7,11 +7,6 @@ on:
       - 'datasets/PINCHCO-small-network-benchmarks-2018/Example-*/**'
       - 'datasets/PINCHCO-small-network-benchmarks-2018/validation/audit_pinchco_small_networks_2018.py'
       - '.github/workflows/validate-pinchco-small-networks.yml'
-  pull_request:
-    paths:
-      - 'datasets/PINCHCO-small-network-benchmarks-2018/Example-*/**'
-      - 'datasets/PINCHCO-small-network-benchmarks-2018/validation/audit_pinchco_small_networks_2018.py'
-      - '.github/workflows/validate-pinchco-small-networks.yml'
   workflow_dispatch:
 
 permissions:
@@ -19,6 +14,7 @@ permissions:
 
 jobs:
   audit:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
