@@ -21,12 +21,12 @@
 | بسته | وضعیت زنده در 2026-12-19 | قاعده گزارش |
 |---|---|---|
 | PTA v0.1 و محاسبات موارد منتشرشده | پیاده‌سازی و CI قبلی تأیید شده؛ نتایج فقط در محدوده ورودی‌ها و فرض‌های ثابت-CP | محاسبات منتشرشده/رونویسی‌شده، نه raw Historian |
-| EXP-21N | ممیزی LP ساختاری اجرا شده؛ relaxation بهینه با lower bound برابر 24 و 84 باینری کسری | LP relaxation، نه جواب integer-feasible |
+| EXP-21N | خروجی ساختاری و JSON اکنون commit شده؛ relaxation بهینه با lower bound برابر 24 و 84 باینری کسری | LP relaxation، نه جواب integer-feasible |
 | EXP-21L / CDU above-pinch | NOT_SOLVED در 300s بدون incumbent | نه infeasible، نه optimal، نه شبکه حل‌شده |
 | دیتاست‌های پالایشگاهی عمومی | ممیزی suitability و اولویت اکتساب ثبت شده | هیچ raw refinery Historian در اختیار پروژه نیست |
 | Fouling زمانی | داده خام REF-X و Rijeka در مخزن موجود نیست | مدل زمانی/ML و temporal validation ادعا نشود |
 | مرور نظام‌مند novelty | نقشه اولیه موجود؛ جست‌وجوی چندپایگاهی و غربالگری کامل نشده | novelty فقط plausible/unconfirmed |
-| نگارش مقاله | assembled master v0.2 حدود 16,843 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و تخصیص محدود HEN؛ فهرست کاری 38 منبع از BibTeX درج شده؛ پالایش منابعِ واقعاً ارجاع‌شده، قالب ژورنال، ممیزی ارجاعات/شکل‌ها و بازبینی مستقل باز هستند |
+| نگارش مقاله | assembled master v0.2 حدود 17,016 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و ممیزی EXP-21N، به‌همراه تخصیص محدود HEN؛ فهرست کاری 38 منبع از BibTeX درج شده؛ پالایش منابعِ واقعاً ارجاع‌شده، قالب ژورنال، ممیزی ارجاعات/شکل‌ها و بازبینی مستقل باز هستند |
 | اعتبارسنجی مستقل صنعتی | انجام نشده | محاسبات انرژی و CI جایگزین validation صنعتی نیستند |
 
 ## شواهد آماده‌سازی نسخه مقاله
@@ -38,7 +38,7 @@
 - ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
 - Full local suite: 73 passed, 1 skipped روی checkout همگام‌شده با commit 1a5e374؛ یک تست اختیاری SCIP به‌دلیل نصب‌نبودن PySCIPOpt skip شد. این اجرای دستی self-hosted بود، نه GitHub Actions.
 - تست جداگانه SCIP toy-network با PySCIPOpt 6.3.0 روی commit c4d192f موفق شد؛ full CDU above-pinch همچنان NOT_SOLVED در 300s است.
-- آخرین commit ثبت اسناد این sprint: 61b2f6601326747c4680b0af8288bf17c193520a؛ PR #3 همچنان Draft/Open/Unmerged است. تغییرات صرفاً مستنداتی اخیر CI جدید ایجاد نکرده‌اند.
+- PR #3 همچنان Draft/Open/Unmerged است. تغییرات مستنداتی اخیر CI جدید ایجاد نکرده‌اند.
 
 ## برنامه روزانه تا ضرب‌الاجل
 
