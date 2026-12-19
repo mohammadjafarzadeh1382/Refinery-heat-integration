@@ -406,14 +406,14 @@
 
 ## 2026-12-19 — main manuscript compression
 
-- Reduced the assembled main manuscript from approximately 17,248 to 13,204 words (11,852 before references) by moving extended prior-art and case-lineage material into a separate 5,130-word Supplementary Material draft.
+- Reduced the assembled main manuscript from approximately 17,248 to 13,209 words (11,852 before references) by moving extended prior-art and case-lineage material into a separate 5,130-word Supplementary Material draft.
 - The main Discussion retains the key prior-art boundaries and concise source-lineage summaries with citations; detailed records remain preserved in the supplement.
 - Synchronized the modular Discussion draft and updated its claim-control checklist. The supplement and main text are linked from the manuscript workspace README and research dashboard.
 - No numerical results were removed or changed in this compression; the selected numerical text-to-output audit remains applicable to the retained Results and HEN discussion claims.
 
 ## 2026-12-19 — abstract tightened for journal readiness
 
-- Replaced the 251-word abstract body with a concise **211-word** version that retains the case scope, verification methods, key CDU targets, restricted below-pinch result, above-pinch NOT_SOLVED status and validation boundary.
+- Replaced the 251-word abstract body with a concise **209-word** version that retains the case scope, verification methods, key CDU targets, restricted below-pinch result, above-pinch NOT_SOLVED status and validation boundary.
 - Synchronized the modular Abstract draft with the assembled master.
-- Main manuscript now approximately **13,204 words** including the 41-entry working bibliography; the body before references is approximately 11,827 words.
+- Main manuscript now approximately **13,209 words** including the 41-entry working bibliography; the body before references is approximately 11,827 words.
 - Journal-specific abstract style and overall word limit remain unconfirmed until a target journal is selected.
