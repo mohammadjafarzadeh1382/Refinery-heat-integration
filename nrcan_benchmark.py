@@ -166,7 +166,7 @@ def run_nrcan_regression(data_dir: Path = DATA) -> dict[str, Any]:
             "Table 1 is exchanger-service data, not a canonical process-stream table.",
             "No whole-network PTA result is claimed from this local E2 pair test.",
             "Derived effective CP and steam flow are calculation aids, not reported measurements.",
-            "Segmented steam utility arithmetic is checked, but isothermal latent-heat pinch handling is not yet implemented in the PTA engine.",
+            "Segmented steam utility arithmetic is checked in this NRCan regression. Native isothermal enthalpy-segment cascade support was added separately in EXP-23; this EXP-22 benchmark still does not claim a whole-network PTA reproduction.",
             "No raw historian data or independent field validation.",
         ],
     }
