@@ -43,3 +43,8 @@ A local or hosted test failure must be diagnosed and fixed before marking EXP-22
 ## Hosted CI launch record
 
 The PTA workflow was triggered by commits b2c3a83 and 012e9d7 (runs 50481915638 and 50481953129). Both jobs were marked failed by GitHub with runner_id=0 and zero execution steps; no runner was allocated and no test command ran. This is an infrastructure/runner-start failure, not a test assertion result. EXP-22 is therefore implemented but NOT CI-VERIFIED. Retry after runner availability; do not mark PASS until the tests and regression runner actually execute.
+
+
+## Superseding implementation note (EXP-23, 2026-12-19)
+
+The limitation recorded above was accurate at EXP-22 implementation time. EXP-23 subsequently added `pta_segments.py` with exact isothermal enthalpy events and a dedicated 9 barg BFW sensible/latent unit test. EXP-22 itself remains unchanged in scope: its NRCan case is not a full-network PTA reconstruction, and its hosted CI has not executed because GitHub jobs failed before runner allocation.
