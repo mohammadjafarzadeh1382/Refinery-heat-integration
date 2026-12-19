@@ -903,3 +903,88 @@ The published tables and figures can support a **bounded literature-based case r
 - 2022 publisher PDF: https://www.tandfonline.com/doi/pdf/10.1080/01457632.2021.1963537
 
 **Audit status:** 2020 full text reviewed; 2022 publisher full text and indexed/PDF sections reviewed. The measured-input versus simulated-output boundary is now explicit. No raw historian file was recovered in this pass.
+
+
+## 36. Apio refinery HEN case — detailed topology, measurement coverage and energy-balance readiness audit — 2026-12-19
+
+### Source hierarchy and case-lineage decision
+
+The 2020 UFRGS doctoral dissertation by Andressa Apio was reviewed directly in full, with Chapter 4 (pp. 53–74) providing the detailed refinery HEN case. The 2023 journal article by Apio et al. (Chemical Engineering Communications 210(12), 2229–2248; DOI 10.1080/00986445.2023.2202316) has a publisher-verified abstract describing constrained Kalman filtering with smoothing on an actual crude-distillation preheat train. The Taylor & Francis full-text endpoint was inaccessible in this retrieval, so the 2023 article is not upgraded to full-text-reviewed.
+
+The dissertation's Chapter 4 is a detailed technical source for the closely related case. The same lead author, same Brazilian refinery CDU preheat-train application, and same constrained-Kalman/smoothing approach make a shared lineage highly likely. Exact final-article dataset identity and whether any measurements were updated between thesis and journal publication cannot be confirmed without the 2023 full text. Inventory rule: count one likely industrial case lineage, not two independent refinery datasets; preserve this identity as likely rather than proven.
+
+### Plant and topology — important scope correction
+
+The case is a Brazilian oil-refinery crude-distillation unit. The CDU has two preheat batteries, one before and one after the desalter. The study examines the **second** preheat battery only. That battery has two mirrored branches with the same exchanger count and characteristics; the dissertation models only one branch. The analyzed branch contains five shell-and-tube exchangers in series, in counter-current arrangement:
+- crude oil flows through the tube sides and is heated;
+- two hot product streams leaving the distillation column (distillate A and distillate B) are cooled on the shell sides;
+- the first four exchangers are four tube passes / one shell pass;
+- the fifth is two tube passes / eight shell passes.
+
+Therefore, the case is not the complete CDU preheat train and not the entire second battery. It is one five-exchanger branch from a mirrored two-branch battery. Do not silently multiply this into ten measured exchangers: the source states that the other branch is a mirror with the same characteristics, but the study only analyzes one branch and does not provide a second independent measurement cohort.
+
+### Process-data provenance and temporal resolution
+
+- Operating data were collected from **OSIsoft PI ProcessBook**.
+- Exchanger geometry and nominal design parameters came from equipment datasheets.
+- The process data include hot- and cold-side inlet/outlet temperatures and flow rates, subject to the missing measurements listed below.
+- The stated data period is **255 days (approximately 8.5 months)**.
+- The stated sampling interval is **10 minutes**.
+- The dissertation does not publish the row-level PI historian export or a downloadable raw-data archive. A public dissertation is not equivalent to public process data.
+- The nominal interval and period imply a theoretical grid of 36,720 ten-minute intervals if coverage were complete; this is only an arithmetic expectation, not a reported or verified row count. No exact timestamp range, missing-row count, quality flags, or data-cleaning procedure is disclosed in the chapter.
+
+### Measurement gaps and network coupling
+
+The chapter explicitly states that shell-side HE-2 input/output temperatures are unavailable (with the HE-4 shell-side output also described as unavailable in the text). Consequently, the intended network connection between HE-2 and HE-4 is not fully measured. Although three possible inter-exchanger temperature connections are listed (HE-1/HE-3, HE-2/HE-4, HE-3/HE-5), only the HE-2/HE-4 connection is used in the estimator because the HE-2 shell-side inlet temperature is unavailable. The filter estimates missing temperatures rather than validating them against independent measurements.
+
+The dissertation reports 15 model equations/states, eight output measurements and 19 input measurements. Per-exchanger inputs and outputs differ: HE-2 has fewer available temperatures than the other exchangers. These counts describe the estimator formulation, not the number of raw sensor tags or verified complete records in the source PI database.
+
+### Model formulation and implications for fouling interpretation
+
+The exchanger model uses transient energy balances for tube- and shell-side fluid holdup, with heat transfer represented by an LMTD formulation and correction factor. Overall thermal conductance is assembled from internal/external convection, tube-wall conduction and combined fouling resistance:
+- the fouling term is the sum of inner- and outer-surface resistance contributions;
+- the fouling resistance is included as an augmented state/parameter;
+- its evolution equation is **dRf/dt = 0**.
+
+This is a constant-parameter state-augmentation assumption during estimation, not an Ebert–Panchal or other deposition/removal kinetic fouling law. The CEKF is followed by backward Rauch–Tung–Striebel smoothing (the chapter gives a smoothing horizon N=4). The filter estimates missing outlet temperatures and adapts Rf to absorb mismatch between the simplified model and measured operation.
+
+The physical properties of crude and distillate streams are taken from equipment datasheets and held constant. The authors explicitly note that viscosity, conductivity and heat capacity can vary with temperature and crude API gravity, but API gravity was not known. Because Rf is allowed to absorb model error while the fluid properties are fixed, the estimated Rf is not an independent direct measurement of deposit mass or a uniquely identified fouling mechanism. It can contain effects of unmodelled property changes and other model mismatch.
+
+### Reported findings — not independent validation metrics
+
+The thesis reports:
+- estimated fouling-resistance profiles for all five exchangers, with irregular variations;
+- near-zero robust-regression slopes for HE-3 and HE-4;
+- a slightly positive slope for HE-1;
+- a positive slope for HE-5;
+- for HE-5, the reported heat-exchange temperature difference falls from approximately 80 °C to 60 °C over the 255-day period;
+- the authors caution that random variations in estimated Rf may be driven by changing fluid properties and other process variables.
+
+These are results of the authors' estimator applied to the described industrial measurements and simplified model. They are not reproduced by this repository, and the estimated Rf is not compared with an independent deposit-thickness or laboratory fouling measurement in the reviewed chapter.
+
+### Suitability for this project's reconstruction and validation goals
+
+**Suitable for:**
+- a source-audited topology and equipment-geometry example for one refinery PHT branch;
+- a literature-based transient energy-balance implementation using published nominal exchanger parameters;
+- testing missing-temperature estimation and network-coupling logic;
+- a methodological benchmark for state estimation under incomplete instrumentation;
+- a carefully bounded illustration of 255-day, ten-minute industrial operating-data use.
+
+**Not sufficient for:**
+- independent raw-data model training or validation, because the PI rows are not publicly supplied;
+- full five-exchanger energy-balance closure from measured values, because HE-2 shell-side temperatures are missing and other variables are estimated;
+- a full-CDU or full-two-branch network reconstruction;
+- independent validation of a mechanistic fouling deposition/removal model;
+- treating estimated Rf as directly observed fouling resistance;
+- claims that the 2020 thesis and 2023 paper provide two independent refinery cases.
+
+For our manuscript, Apio is strong prior art for industrial soft sensing/state estimation in refinery preheat trains. It is not a public raw dataset. The case may support a bounded, table-based or model-structure reconstruction, but not independent temporal validation unless the underlying synchronized PI export and measurement-quality metadata are obtained.
+
+### References and source locations
+
+- Apio, A. (2020). *Estimação de parâmetros em tempo real através de filtro de Kalman com janela robusta suavizante e estimadores de estados não lineares*. Doctoral dissertation, Universidade Federal do Rio Grande do Sul, Chapter 4, pp. 53–74. Public full text: https://lume.ufrgs.br/bitstream/10183/218188/1/001122209.pdf
+- Apio, A., Martinelli, G. B., Trierweiler, L. F., Farenzena, M., & Trierweiler, J. O. (2023). “Fouling monitoring of a heat exchanger network of an actual crude oil distillation unit by constrained extended Kalman filter with smoothing.” *Chemical Engineering Communications*, 210(12), 2229–2248. DOI: https://doi.org/10.1080/00986445.2023.2202316
+- Publisher record/abstract: https://www.tandfonline.com/doi/abs/10.1080/00986445.2023.2202316
+
+**Audit status:** 2020 dissertation full text reviewed; 2023 journal abstract and bibliographic record verified, but journal full text inaccessible. Shared dataset lineage is highly likely, not definitively proven. Raw PI historian series remain unavailable in the reviewed public materials.
