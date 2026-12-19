@@ -28,7 +28,7 @@ Areej Masoud Ali, Rabeeah Husayn Sultan Husayn, Najib Meftah Almukhtar Omar and 
 
 ## Relationship to earlier Zawiya CDU work
 
-The paper explicitly identifies its case as the same crude-distillation unit studied by Rahouma et al. (2022). It reports a hot-utility target 374.4 kW lower than the earlier value, while the cold-utility targets are nearly identical. The authors attribute the discrepancy to differences in stream data/net heat balance and state that underlying stream data need reconciliation.
+The paper explicitly identifies its case as the same crude-distillation unit studied by Rahouma et al. (2022). The later full-text cross-version audit shows that all nine Ts/Tt/CP values are identical across the 2022, 2024 and 2026 tables at displayed precision. The 2024 and 2026 ΔH columns match; the 2022 C-1/C-2 ΔH entries are the material exception and conflict with CP·|ΔT|. Thus, the 374.344 kW hot-utility difference is consistent with the earlier enthalpy-column inconsistency and its net heat balance; it is not evidence of changed process temperatures/CP or a new operating campaign. No author correction notice was verified.
 
 Therefore:
 - This table is a second published data version for the same Zawiya CDU, not a second independent refinery or independent operating campaign.
@@ -61,7 +61,7 @@ The same Zawiya CDU stream table appears in three publications:
 - Rashed et al. (2024), *Journal of Applied Science*, Issue 13, Table 1. It reports C-1 ≈ 19,308.09 kW and C-2 ≈ 51,529.60 kW, consistent with CP·ΔT.
 - Ali et al. (2026), this source's Table 1, reproduces the same nine stream values as the 2024 table.
 
-The 2022, 2024 and 2026 publications concern the same Zawiya crude-distillation unit. Treat them as source/data versions, not three independent refineries. The 2024 and 2026 stream values match at published precision; the 2022 C-1/C-2 values remain preserved in `../Zawiya-refinery-CDU-2022-Rahouma/`. Do not replace the 2022 transcription or merge versions without a primary-source correction.
+The 2022, 2024 and 2026 publications concern the same Zawiya crude-distillation unit. Treat them as source/data versions, not three independent refineries. All nine Ts/Tt/CP values match across the three publications at displayed precision; the 2024 and 2026 ΔH values match, while the 2022 C-1/C-2 enthalpy values remain materially inconsistent with CP·|ΔT|. Do not replace the 2022 transcription or merge versions without a primary-source correction. The discrepancy does not demonstrate a changed plant operating campaign.
 
 
 ## PTA reproduction added — 18 December 2026
