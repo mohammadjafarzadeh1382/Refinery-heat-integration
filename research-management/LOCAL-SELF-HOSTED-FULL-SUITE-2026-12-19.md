@@ -56,7 +56,7 @@ These files remain on the host; they have not been uploaded as binary artifacts 
 
 ## Skip and interpretation
 
-One test was skipped. The project has an optional SCIP/PySCIPOpt-dependent test path; PySCIPOpt was not installed in this development virtual environment. The skip is not a failure and does not imply that the SCIP diagnostic workflow was run in this session.
+One test was skipped; the full-suite summary establishes that it was not a failure. **The exact skipped test name and pytest skip reason have not yet been extracted from the retained JUnit XML.** The optional SCIP/PySCIPOpt path is a plausible explanation based on the project test configuration, but it is not treated as confirmed until the XML testcase and its skip message are inspected. No SCIP diagnostic workflow execution is claimed.
 
 This run was a **manual local execution on the self-hosted host**, not a GitHub Actions run. GitHub-hosted Actions quota remains separate, and no new hosted workflow run is claimed.
 
