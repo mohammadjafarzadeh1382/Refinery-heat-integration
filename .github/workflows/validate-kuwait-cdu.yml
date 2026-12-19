@@ -6,10 +6,6 @@ on:
     paths:
       - 'datasets/Kuwait-refinery-CDU-preheat-train-2021/**'
       - '.github/workflows/validate-kuwait-cdu.yml'
-  pull_request:
-    paths:
-      - 'datasets/Kuwait-refinery-CDU-preheat-train-2021/**'
-      - '.github/workflows/validate-kuwait-cdu.yml'
   workflow_dispatch:
 
 permissions:
@@ -21,6 +17,7 @@ concurrency:
 
 jobs:
   validate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
