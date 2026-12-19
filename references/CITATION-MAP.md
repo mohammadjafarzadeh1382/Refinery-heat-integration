@@ -113,3 +113,12 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 
 Version note for Alazmi et al. (2024): the 15 May 2024 SSRN preprint reports rounded hot-energy/electricity savings of 4.8/4.8 MW, whereas the final journal record reports 4.72/4.83 MW. Use the final journal values in the manuscript and preserve the preprint values only as a version-history discrepancy.
 | NRCan composite delayed-coker Pinch benchmark (2012) | NRCan2012CompositeDelayedCokerPinch | Official CanmetENERGY report: 18 exchanger/service records, utility segments, Pinch targets and cross-pinch summary. The source explicitly amalgamates four existing DCUs and is identical to none; use for deterministic Pinch regression only, not a single-refinery dataset or historian validation. See datasets/NRCan-Delayed-Coker-2012/README.md and transcribed CSVs. |
+
+
+## Recent HEN monitoring, cleaning and super-targeting prior art (2023–2025)
+
+| Manuscript use | BibTeX key | Source boundary |
+|---|---|---|
+| Measurement-aided fouling monitoring and optimal online cleaning schedule for a real-life refinery CDU HEN | `TrafczynskiMarkowskiUrbaniec2023CleaningScheduling` | Publisher abstract reports a 26-exchanger network and three years of historical operating records. Full text and raw-data availability were not verified in this review; do not imply project access to the underlying records. |
+| Real-time refinery HEN leak monitoring using static/dynamic PCA and PLS | `MohammedBinShams2025LeakDetection` | Publisher abstract and data statement reviewed; data are available from the corresponding author on reasonable request, not as a public download. Leak detection is adjacent to, but distinct from, fouling estimation. |
+| Stream-splitting/mixing-aware super-targeting and energy-capital trade-offs | `UlyevBoldyryevKuznetsov2023SuperTargeting` | Publisher abstract/indexed sections describe an ethylene-oxide process case and a stream splitting/mixing-aware pre-design method. It is not a refinery case and establishes prior art for super-targeting and split-stream analysis. |
