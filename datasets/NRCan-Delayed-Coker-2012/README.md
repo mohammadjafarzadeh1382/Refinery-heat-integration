@@ -1,0 +1,48 @@
+# Natural Resources Canada — delayed-coker Pinch benchmark (2012)
+
+## Primary source
+Natural Resources Canada / CanmetENERGY, *Pinch Analysis: For the Efficient Use of Energy, Water & Hydrogen — Oil Refining Industry: Energy Recovery at a Delayed Coker Unit* (2012). Catalogue M154-60/3-2005E-PDF; ISBN 978-1-100-19818-7. Official PDF: https://natural-resources.canada.ca/sites/nrcan/files/canmetenergy/files/pubs/delayed-coker-unit.pdf
+
+## Critical provenance
+The report explicitly states that the simplified data are an amalgamation of four different existing delayed-coker units. The example is typical of many delayed cokers but identical to none. It describes a nominal 30,000 BPD unit and is intended as a step-by-step industrial Pinch retrofit example. It is therefore a composite literature benchmark, not a single identified refinery, not a raw historian dataset, and not an independent field-validation case.
+
+## Archived transcriptions
+- published-exchanger-data.csv: 18 Table 1 records (17 exchanger services plus fired heater F1), preserving source equipment labels, duty, hot/cold stream names, supply/target temperatures and utility/process classification.
+- published-utility-data.csv: Table 2 utility temperature and enthalpy segments and source utility-cost assumptions.
+- published-pinch-targets.csv: Table 4 existing/target utility loads, scope and annual savings.
+- published-cross-pinch-summary.csv: Table 5 cross-pinch duties and source totals.
+
+All values are source transcriptions. No unreported stream flow rates, Cp values, compositions, exchanger areas, U values, pressure drops, or time series are inferred. In particular, Table 1 is an exchanger-service summary, not a complete canonical process-stream inventory. Several process streams appear across multiple exchanger services, so do not count exchanger rows as independent streams.
+
+## Published operating and Pinch assumptions
+- Nominal case size: 30,000 BPD.
+- Process-to-process ΔTmin: 30°C.
+- Process-to-steam and process-to-cooling-water ΔTmin: 10°C.
+- Process-to-air-cooling ΔTmin: 15°C.
+- Process pinch: 323°C; steam utility pinch: 175°C; air-cooling pinch: 35°C.
+- Furnace duty: 39.51 MW, reported on target.
+- Total hot demand: 42.66 MW existing; 39.51 MW target.
+- Total cold demand: 69.04 MW existing; 65.89 MW target.
+- Total annual utility-cost savings at targeting: CAN$1,615,000.
+
+## Retrofit scenario, not measured operating results
+The selected project set includes a new HGO steam generator (4.20 MW), using HGO product after N1 to drive the T2 reboiler (3.15 MW steam saving), and a T1-bottoms BFW preheater (2.22 MW). The report states 9.57 MW combined selected project duty, CAN$1,293,000/year credit, CAN$1,640,000 investment and 1.3-year simple payback. It describes this as about 80% of target savings. These are engineering scenario calculations, not measured post-retrofit data.
+
+## Eligibility in this project
+Suitable for:
+- deterministic regression tests for heat/utility classification and Pinch target calculations;
+- source-faithful reconstruction of published exchanger-service and cross-pinch tables;
+- testing segmented steam utility handling (BFW sensible preheat plus latent heat);
+- benchmarking arithmetic and evidence/provenance handling.
+
+Not suitable for:
+- time-series fouling model training or validation;
+- independent measured energy-balance closure;
+- claiming a named refinery or one of four specific plants;
+- asserting that the composite HEN represents any one real unit exactly.
+
+## Rights
+The report states Crown copyright (Government of Canada, 2012). This repository stores attributed numerical table transcriptions for research traceability; no open licence or blanket redistribution permission is assumed. Review applicable Crown copyright and third-party material terms before public redistribution or commercial use.
+
+## Source version and transcription QA
+The official PDF was accessed and the relevant pages reviewed: Table 1 (printed page 12), Table 2 (page 13), Table 4 (page 16), Table 5 (page 19), and the selected-project summary (page 25). The exchanger table has 18 records, not 18 independent process streams. Utility totals and the source's own cross-pinch totals are retained as published; independent code-based reconstruction and CI validation are still pending.
