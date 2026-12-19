@@ -26,8 +26,19 @@
 | دیتاست‌های پالایشگاهی عمومی | ممیزی suitability و اولویت اکتساب ثبت شده | هیچ raw refinery Historian در اختیار پروژه نیست |
 | Fouling زمانی | داده خام REF-X و Rijeka در مخزن موجود نیست | مدل زمانی/ML و temporal validation ادعا نشود |
 | مرور نظام‌مند novelty | نقشه اولیه موجود؛ جست‌وجوی چندپایگاهی و غربالگری کامل نشده | novelty فقط plausible/unconfirmed |
-| نگارش مقاله | پیش‌نویس اولیه v0.1 و ماتریس ادعا-شواهد ثبت شده؛ نسخه کامل/ممیزی‌شده هنوز آماده نیست | نسخه assembled v0.2 حدود 15,660 کلمه و شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و تحلیل محدودیت HEN است؛ فهرست منابع نهایی، ممیزی ارجاعات/شکل‌ها و بازبینی مستقل باز هستند |
+| نگارش مقاله | assembled master v0.2 حدود 15,660 کلمه؛ پیش‌نویس کامل اولیه موجود، اما هنوز submission-ready نیست | شامل Abstract تا Conclusions، نتایج PTA، آزمایش‌های EXP-12/13/14/15/16/17/18/21 و تخصیص محدود HEN؛ فهرست منابع نهایی، ممیزی ارجاعات/شکل‌ها و بازبینی مستقل باز هستند |
 | اعتبارسنجی مستقل صنعتی | انجام نشده | محاسبات انرژی و CI جایگزین validation صنعتی نیستند |
+
+## شواهد آماده‌سازی نسخه مقاله
+
+- Master manuscript: manuscript/MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md — حدود 15,660 کلمه.
+- Modular section drafts: Abstract, Introduction, Methods, Results, Discussion و Conclusions در manuscript/.
+- شکل‌ها: 7 فایل SVG در manuscript/figures/؛ بازبینی بصری نهایی، grayscale، ابعاد ژورنال و تطبیق کپشن/داده هنوز باز است.
+- کتابخانه منابع: 38 رکورد BibTeX در references/references.bib؛ این تعداد به معنی 38 منبع کاملاً full-text-reviewed یا 38 ارجاع نهایی در مقاله نیست.
+- ماتریس ادعا-شواهد: research-management/MANUSCRIPT-CLAIM-TO-EVIDENCE-MATRIX-v1.md.
+- Full local suite: 73 passed, 1 skipped روی checkout همگام‌شده با commit 1a5e374؛ یک تست اختیاری SCIP به‌دلیل نصب‌نبودن PySCIPOpt skip شد. این اجرای دستی self-hosted بود، نه GitHub Actions.
+- تست جداگانه SCIP toy-network با PySCIPOpt 6.3.0 روی commit c4d192f موفق شد؛ full CDU above-pinch همچنان NOT_SOLVED در 300s است.
+- آخرین commit ثبت اسناد این sprint: 61b2f6601326747c4680b0af8288bf17c193520a؛ PR #3 همچنان Draft/Open/Unmerged است. تغییرات صرفاً مستنداتی اخیر CI جدید ایجاد نکرده‌اند.
 
 ## برنامه روزانه تا ضرب‌الاجل
 
