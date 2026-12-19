@@ -2,7 +2,7 @@
 
 **Associated manuscript:** Evidence-Aware Reproducibility and Heat-Integration Assessment of Published Refinery Cases  
 **Version:** Working supplement v0.1  
-**Date:** 2026-12-19  
+**Date:** 2026-12-20  
 **Status:** Internal draft; source-page verification and journal formatting remain open.
 
 This supplement preserves the detailed prior-art and dataset-lineage review that supports the manuscript's evidence boundary. The main text retains concise summaries and citations; this file holds extended case-specific details. References are keyed to the main manuscript's working bibliography and the repository's `references/references.bib`, `references/references.csv` and `references/CITATION-MAP.md`.
