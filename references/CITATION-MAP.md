@@ -18,6 +18,7 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 |---|---|---|
 | Educational Problem Table Analysis benchmark | `NPTELProblemTableAnalysis` | Worked academic example; software benchmark only. |
 | Pinch-analysis explanation and example | `CornellPinchAnalysis` | Educational method resource; not an industrial data source. |
+| Literature HEN numerical benchmarks (modified Tjoe–Linnhoff Case Study 1 and simplified crude-oil preheat-train Case Study 2) | `XuEtAl2022ProcessesHENBenchmarks` | Xu et al. (2022), *Processes*, 10(8), 1459, Tables 2 and 4. Case 1 is attributed to Tjoe and Linnhoff and later modified by Li and Chang; Case 2 is attributed to Akpomiemie and Smith. Both are numerical reproduction benchmarks from one paper, not independent refinery sites or raw Historian validation. |
 
 ## Fouling and network-monitoring prior art
 
