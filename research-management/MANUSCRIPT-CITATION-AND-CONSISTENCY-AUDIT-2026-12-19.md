@@ -251,3 +251,40 @@ A publicly accessible 2020 doctoral dissertation by the same lead author was exa
 - Apio (2020), UFRGS public doctoral dissertation, Chapter 4, pp. 53–74: https://lume.ufrgs.br/bitstream/10183/218188/1/001122209.pdf
 
 This audit does not reproduce the estimator or independently validate the refinery's process measurements.
+
+
+## 13. Preliminary source audit — Dologlu et al. (2023) — 2026-12-19
+
+The Elsevier/ScienceDirect chapter record and its indexed content were reviewed for *Data-driven fouling modeling in crude oil heat exchanger* (Computer Aided Chemical Engineering, 52, 685–690; DOI 10.1016/B978-0-443-15274-0.50109-8). The complete chapter PDF was not accessible in this pass; therefore the record is classified as publisher abstract and indexed-section review, not full-text review.
+
+### Confirmed from accessible publisher material
+
+- The target is daily overall heat-transfer-rate prediction for a real-refinery crude-oil preheat exchanger, with a stated forecast horizon of up to 15 days.
+- Inputs are described as processed and to-be-processed crude-oil planning data, online sensor data and laboratory-sample data.
+- The modeled PHT is described as eight identical parallel multi-pass shell-and-tube heat exchangers, with fouling deposition on both shell and tube sides.
+- The study compares XGBoost, multiple linear regression (MLR), random forest, extra trees, gradient boosting, decision tree, LightGBM and multilayer perceptron. The abstract reports MLR as the best-performing predictive model.
+- The predictions are described as being actively used to support cleaning scheduling and operating-condition improvements.
+- Indexed Results text says eight correlated features were selected, including 15-day-lagged shell-side temperature difference, 15-day-lagged overall heat-transfer rate, 15-day-lagged viscosity, rolling means of viscosity over 1, 3, 7 and 15 days, and a cumulative-sum feature. The indexed excerpt truncates the final feature definition; it must not be completed by inference.
+
+### Unresolved and prohibited extrapolations
+
+- Exact sample count, time span, missing-data handling, preprocessing, train/validation/test split, temporal leakage controls, forecast errors, baseline performance and confidence intervals are not established from the accessible excerpt.
+- No public raw dataset repository or row-level data download was identified. The chapter's use of online and laboratory data does not establish that the project can obtain those data.
+- The exact definition of the predicted overall heat-transfer-rate target and how it is translated into a fouling-rate decision must be checked in the complete chapter before reproducing the method.
+- Do not claim that the paper predicts fouling resistance directly unless the complete methods confirm that target; the accessible text explicitly describes a heat-transfer-rate prediction model.
+- Do not make numerical performance comparisons with the present work until the full protocol and metrics are verified.
+
+### Novelty implication
+
+The study is direct prior art for data-driven, multi-source refinery PHT prediction with a 15-day horizon and cleaning-schedule support. The present paper must not claim first use of crude-planning plus online sensor plus laboratory data for refinery fouling prediction, nor first use of data-driven forecasts to inform cleaning. The full chapter is required before stronger technical comparisons can be made.
+
+### Files updated in this preliminary pass
+
+- `references/references.csv`: status explicitly records publisher abstract/indexed-section review and the limits of accessible detail.
+- `references/CITATION-MAP.md`: scope and unresolved evidence fields added.
+- `manuscript/DISCUSSION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md`: novelty boundary added without inventing numerical metrics.
+- This audit report: preliminary findings and unresolved questions recorded.
+
+Primary publisher record: https://www.sciencedirect.com/science/article/pii/B9780443152740501098
+
+This is not a full-text replication or a data acquisition record.
