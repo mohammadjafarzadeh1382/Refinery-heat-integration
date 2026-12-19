@@ -92,3 +92,42 @@ No workflow was dispatched. All workflows remain on GitHub-hosted `ubuntu-latest
 - No `contents: write` workflow remains on a `pull_request` trigger.
 - No `pull_request_target`, `workflow_run`, or `issue_comment` triggers were found in the initial inventory.
 - This is a static YAML review. GitHub Actions execution, branch-protection enforcement, and third-party action implementation review remain separate checks.
+
+
+---
+
+## Corrective addendum — verified post-remediation state (2026-12-19)
+
+This addendum supersedes the earlier "Findings" and "Required remediation" descriptions wherever they conflict with the post-remediation state below. The earlier sections are retained as a historical record of the initial audit, not as the current configuration.
+
+### Current workflow inventory
+
+The branch now contains 57 workflow files, including the subsequently added `.github/workflows/dataset-pr-readonly.yml`.
+
+The post-remediation static review recorded in the repository work log found:
+
+- All 57 workflows target GitHub-hosted `ubuntu-latest`; none targets `self-hosted`.
+- No workflow with a `pull_request` trigger retains `contents: write`.
+- The 13 archival workflows listed in the remediation section have had their `pull_request` triggers removed and their jobs restricted to `github.ref == 'refs/heads/main'`.
+- `.github/workflows/inspect-epa-component2-schema.yml` has no `pull_request` trigger and its job is restricted to the main branch.
+- `.github/workflows/pta-ci.yml` uses read-only contents permission.
+- `.github/workflows/dataset-pr-readonly.yml` is the dedicated read-only PR validation workflow. It uses `contents: read`, `persist-credentials: false`, compilation and pytest; it does not commit or push.
+- The initial audit found no `pull_request_target`, `workflow_run`, or `issue_comment` triggers. The later corrective review did not report a new occurrence.
+
+### Important scope limits
+
+- These findings are static YAML/configuration checks, not a penetration test or runtime proof.
+- The PR read-only workflow compiles the core PTA modules, scripts and tests and runs pytest. It does not individually execute every dataset acquisition/archival workflow on PRs.
+- No workflow was dispatched as part of this remediation. GitHub Actions quota was exhausted at the time of the work.
+- The configured repository runner on the project server has not been assigned to any workflow and has not run GitHub Actions jobs.
+- A manual pytest run on the server (73 passed, 1 skipped, exit code 0) is separate from GitHub Actions CI.
+
+### Branch protection and runner administration remain unverified
+
+The connected GitHub integration could not read the branch-protection endpoint (HTTP 403 / insufficient administration access). Repository runner metadata and Actions administration settings were also not confirmed through that connection. Therefore this audit does not claim that branch protection, required reviews, runner group restrictions, or Actions policy settings are enabled.
+
+Before any self-hosted workflow is enabled, an administrator must verify branch protection/rulesets, repository runner scope and access controls, and the runner service account's filesystem/sudo permissions. Do not run untrusted pull-request code on this runner. Do not use `pull_request_target` to check out or execute PR code.
+
+### Current PR status
+
+PR #3 remains open, Draft, and unmerged. It must remain Draft until independent technical review and manuscript-readiness checks are complete.
