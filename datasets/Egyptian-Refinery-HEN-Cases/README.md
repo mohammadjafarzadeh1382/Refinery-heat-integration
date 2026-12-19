@@ -40,3 +40,6 @@ This folder separates published Egyptian refinery process-integration cases that
 - Published steady-state tables/targets may support literature reconstruction only to the extent that source numeric fields are actually disclosed and transcribed.
 - None of these cases currently provides this project with a verified public timestamped historian export for fouling time-series training or independent field validation.
 - Never fabricate missing stream rows, infer site identity from author affiliation, or report modeled savings as realized operating savings.
+
+### Source-version note for the 2024 delayed-coker case
+The 15 May 2024 SSRN preprint (26 pages) reports rounded hot-energy/electricity savings of 4.8/4.8 MW. The final October 2024 journal record reports 4.72/4.83 MW. These are two versions of one case, not separate datasets. Use the final journal values as canonical. The preprint PDF was discovered but not successfully downloaded or inspected page by page in this audit session; no additional stream values are transcribed from it.
