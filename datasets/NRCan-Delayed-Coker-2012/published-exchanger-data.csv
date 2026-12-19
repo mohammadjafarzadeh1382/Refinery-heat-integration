@@ -1,0 +1,19 @@
+equipment_id,duty_MW,hot_stream,hot_Ts_C,hot_Tt_C,hot_side_class,cold_stream,cold_Ts_C,cold_Tt_C,cold_side_class,source_table,page
+E1,6.54,HGO Pumparound 1,338,286,process,T1 Reboiler,199,199,process,Table 1,12
+E2,7.85,HGO Pumparound 2,338,295,process,Hot Feed,241,276,process,Table 1,12
+E3,2.70,HGO Product,295,253,process,Cold Feed,169,274,process,Table 1,12
+E4,5.45,HGO Pumparound 3,295,245,process,9 barg Steam Generator,180,180,utility_steam_generation,Table 1,12
+E5,8.06,HGO Product,253,132,process,Air,35,35,utility_air_cooling,Table 1,12
+E6,3.69,HGO Product,132,77,process,Cooling Water,18,18,utility_water_cooling,Table 1,12
+E7,3.15,9 barg Steam,180,180,utility_steam_consumption,T2 Reboiler,104,105,process,Table 1,12
+E8,2.20,T2 Overhead,52,47,process,Air,35,35,utility_air_cooling,Table 1,12
+E9,8.82,LGO Pumparound,258,188,process,9 barg Steam Generator,180,180,utility_steam_generation,Table 1,12
+E10,4.72,T1 Overhead,59,48,process,Air,35,35,utility_air_cooling,Table 1,12
+E13,10.40,T1 Bottoms,199,69,process,Air,35,35,utility_air_cooling,Table 1,12
+E14,1.93,T1 Bottoms,69,44,process,Cooling Water,18,18,utility_water_cooling,Table 1,12
+E15,3.34,LGO Product,258,51,process,Air,35,35,utility_air_cooling,Table 1,12
+E17,3.81,Combination Tower Overhead,96,69,process,Air,35,35,utility_air_cooling,Table 1,12
+E18,4.37,Combination Tower Overhead,69,38,process,Cooling Water,18,18,utility_water_cooling,Table 1,12
+E19,5.60,Top Pumparound,138,91,process,Air,35,35,utility_air_cooling,Table 1,12
+E20,6.65,Top Pumparound,91,35,process,Cooling Water,18,18,utility_water_cooling,Table 1,12
+F1,39.51,Fired Heater,540,540,utility_fired_heater,Coker Feed,363,496,process,Table 1,12
