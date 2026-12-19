@@ -1,0 +1,6 @@
+utility,temperature_segments_C,enthalpy_change_segments_kJ_per_kg,cost_CAN_per_MW_year,source_table,page,notes
+Furnace,540->540,not_applicable,178000,Table 2,13,Utility price and furnace temperature assumption
+9 barg Steam Consumption,180->180,2015,142000,Table 2,13,Condensate-recovery basis described in source
+9 barg Steam Generation,107->180;180->180,314;2015,-132000,Table 2,13,Segment 1 is BFW sensible preheat; segment 2 is latent heat at saturation; negative cost is a credit for steam generation
+Ambient Air,35->35,not_applicable,,Table 2,13,Ambient air cooling
+Cooling Water,18->18,not_applicable,,Table 2,13,Cooling-water sink
