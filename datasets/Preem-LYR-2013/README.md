@@ -41,9 +41,9 @@ A separate Chalmers Master's thesis by Cristina Murcia Mayo (2015), *Process Str
 
 ## Link to the Swedish 212-stream case (2020)
 
-Svensson et al. (2020), *Energies* 13(4), 958, explicitly cite this 2013 Preem LYR report as reference 44 and state that most of the 212 hot/cold stream temperatures and heat loads were collected in 2008 with process-engineer support. The relationship strongly suggests a shared underlying Preem LYR stream-data source, but the public paper does not prove that the 212-row set is identical to the full `Pinch Analysis at LYR-Data` workbook.
+Svensson et al. (2020), *Energies* 13(4), 958, Section 2.2 (printed pp. 6–7), explicitly cite this 2013 Preem LYR report as reference 44 and the 2014 Part II report as reference 45 (printed p. 28). This establishes that the 2020 Swedish refinery case is the same Preem LYR site lineage, not a separate refinery. The paper states that most of its 212 hot/cold stream temperatures and heat loads were collected in 2008 with process-engineer support. However, the 2013 report says its process-computer screen dumps were captured on 23 April 2010 and the inventory work was performed in November–December 2011. The site identity is established, but the 212-row set's identity with the full `Pinch Analysis at LYR-Data` workbook and its exact snapshot date remain unproven.
 
-Acquisition consequence: prioritize one request to CIT for the full workbook and its version/history, then crosswalk stream IDs, process units, dates and row counts against the 2020 paper's 212-stream case. Do not count the 2013 and 2020 publications as two independent refinery datasets until that comparison is complete.
+Acquisition consequence: prioritize one request to CIT for the full workbook and its version/history, then crosswalk stream IDs, process units, dates and row counts against the 2020 paper's 212-stream case. Do not count the 2013 and 2020 publications as independent refinery sites or merge their rows without that comparison.
 
 2020 paper: https://www.mdpi.com/1996-1073/13/4/958
 
