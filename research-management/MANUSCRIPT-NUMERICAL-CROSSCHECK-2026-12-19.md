@@ -109,3 +109,23 @@ Case 1 tolerance was ±1.0 kW and Case 2 tolerance ±2.0 kW. Case 2 energy-ident
 - The report does not certify every numerical statement in the 13,209-word main manuscript; the remaining source-page and sentence-level audit is still required.
 - The manuscript must retain the distinction between source-reported, transcribed, source-calculated and project-calculated values.
 - No raw timestamped refinery Historian cohort, independent industrial validation, temporal fouling validation or complete CDU HEN is claimed.
+
+## 8. Seven-figure textual and numeric cross-check — 2026-12-20
+
+All seven committed SVG files were fetched from the active branch and their embedded text labels were compared with the relevant archived CSV summaries and manuscript claims. This is a source/text-label check; it is **not** a rendered visual, grayscale, typography or print-size inspection.
+
+| Figure | Checks performed | Result | Remaining limitation |
+|---|---|---|---|
+| Figure 1 — Zawia utility targets | Five ΔTmin points (10, 15, 20, 25, 30°C); QHmin labels 4,158.1; 4,255.4; 4,352.7; 4,450.0; 4,547.3 kW. Compared with `FIGURE-DATA-ZAWIA-REFORMER-DTMIN-SENSITIVITY-2026-12-18.csv`. | Text labels match the archived sensitivity output to displayed precision; zero-based vertical axis is explicit. | Rendered readability and final journal column sizing remain unchecked. |
+| Figure 2 — Zawia heat recovery | Five recovery labels 4,469.4; 4,372.1; 4,274.8; 4,177.5; 4,080.2 kW. Same source CSV. | Match to displayed precision; zero-based vertical axis is explicit. | Rendered readability and final journal column sizing remain unchecked. |
+| Figure 3 — evidence lineage | Three source lineages; 7 total PTA executions; Shiraz 1, Zawia 5, Zawiya 1; historical PTA baseline 14 tests; additional checks 2 teaching + 2 HEN benchmarks; explicit no-Historian/no-independent-sensor-validation boundary. | Labels are internally consistent with the manuscript and current status; historical 14-test count is distinguished from later additional checks. | The two HEN benchmarks are from one Xu et al. (2022) publication; the figure says benchmark cases, not independent sources. |
+| Figure 4 — Shiraz exchanger residuals | All six exchanger labels and hot/cold residuals were read from SVG text. E103 cold +1,028.760 kW; E104 cold −1,156.900 kW; diagnostic subtitle states calculated residual, not measured error. | Values and claim boundary match the numerical cross-check report. | Residuals remain unresolved source-basis diagnostics, not measured exchanger errors. |
+| Figure 5 — Zawiya source versions | 2022 QHmin 23,831.5 vs 2024/2026 23,457.156 kW; QCmin 10,882.8 vs 10,882.814 kW; comparison-only wording and separate panel scales. | Values match `FIGURE-DATA-ZAWIYA-CDU-SOURCE-VERSION-COMPARISON-2026-12-18.csv`; caveat is explicit. | Different vertical scales mean bar heights must not be compared across panels; labels govern. |
+| Figure 6 — Zawia aligned composite curve | ΔTmin 25°C; pinch 212.5°C; QHmin 4,450.035 kW; QCmin 3,932.7767 kW. | Matches `EXP-17-ALIGNED-COMPOSITE-CURVE-SUMMARY-2026-12-18.csv`; top and bottom gap residuals are zero. | Rendered curve geometry and print legibility still require visual inspection. |
+| Figure 7 — Zawiya CDU aligned composite curve | ΔTmin 20°C; pinch 116°C; QHmin 23,457.156 kW; QCmin 10,882.814 kW. | Matches EXP-17 summary; top and bottom gap residuals are zero. | Rendered curve geometry and print legibility still require visual inspection. |
+
+### Cross-figure terminology scan
+
+- No stale `FCP` shorthand was found in the seven SVG text payloads.
+- Figure 4 no longer implies measured error; Figure 5 explicitly warns about separate scales; Figure 3 distinguishes historical baseline tests from later benchmark checks.
+- The numeric/text audit is complete for the current SVG payloads. A browser/PDF render check, grayscale review, font-size review and journal-specific dimension check remain open.
