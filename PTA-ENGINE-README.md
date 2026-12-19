@@ -37,3 +37,13 @@ Hot stream temperatures are shifted down by \`ΔTmin/2\`; cold streams are shift
 The initial heat cascade is zero. \`QHmin\` is the minimum non-negative correction needed to keep the cascade from going below zero; \`QCmin\` is the final corrected cascade. Pinch candidates are internal zero-cascade boundaries with both shifted composites present. A terminal zero alone is not called a pinch. A flat zero-cascade overlap is reported as a pinch zone.
 
 The engine is restricted to constant-CP sensible-heat streams. It does not infer CP from Q and ΔT, impute missing properties, or reconstruct phase-change enthalpy curves. Published case runs are algorithmic reproductions from transcribed tables, not raw historian analyses or independent sensor validations. See \`research-management/PTA-IMPLEMENTATION-AND-CASE-RUN-REPORT-2026-12-18.md\` for results and caveats.
+## NRCan delayed-coker regression
+
+The composite NRCan 2012 case has a dedicated automated table/utility regression. Run:
+
+```bash
+python -m pytest -q tests/test_nrcan_delayed_coker_regression.py
+python scripts/run_nrcan_benchmark_regression.py
+```
+
+The test reconciles published utility, cross-pinch and selected-project totals; checks segmented 9 barg steam enthalpy accounting; and exercises PTA on the local E2 exchanger pair at ΔTmin=30°C. E2 effective CP values are derived from published duty and terminal temperatures, not measured. This is not a whole-network PTA reproduction. The latent-heat segment is not yet a native PTA cascade object; only its enthalpy accounting is tested.
