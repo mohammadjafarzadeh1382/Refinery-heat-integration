@@ -1352,3 +1352,34 @@ The 42/42 cross-register result establishes bibliographic key/count alignment, n
 5. The main manuscript remains an internal draft; independent technical review and journal/conference template compliance are not complete.
 
 No raw refinery historian data, independent industrial validation, complete CDU synthesis, or temporal fouling validation is established by these updates.
+
+## 48. Targeted sentence-level citation pass — 2026-12-20
+
+This is a targeted pass over the assembled master, not a claim that every sentence has been independently peer-reviewed. The following source-dependent claims were identified as needing a closer citation immediately adjacent to the statement and were corrected:
+
+| Location | Citation action | Support boundary |
+|---|---|---|
+| Introduction, publication-version and case-lineage discussion | Added Khorshidi et al. (2016), Rahouma et al. (2022), Rashed et al. (2024), and Ali et al. (2026). | Supports the concrete examples of repeated refinery case publications and the source-lineage issue; not a universal statistical claim about all refinery literature. |
+| Introduction, three current case lineages | Added citations to the Shiraz (Khorshidi et al., 2016), Zawia reformer (Eltnay et al., 2026), and Zawiya CDU publication lineage (Rahouma et al., 2022; Rashed et al., 2024; Ali et al., 2026). | Each named case now has an adjacent source citation. |
+| Methods 2.3, primary case eligibility list | Added the relevant primary source after each of the three refinery cases. | The seven/five/nine stream counts remain project-transcribed case facts; cite the source table and repository transcription together when finalizing the source-page table. |
+| Methods 2.5, constant-CP PTA/pinch method | Added Linnhoff and Hindmarsh (1983), DOI 10.1016/0009-2509(83)80185-7, and registered it as reference 43. | Foundational pinch/HEN design context; does not establish the project's implementation or benchmark results. |
+| Methods 2.8, REF-X/Lozano refinery preheat-train record | Added Lozano-Santamaria and Macchietto (2022) immediately after the 1,240 daily-observation statement. | Supports the published case description; the project's lack of raw row-level historian access remains explicit. |
+| Methods 2.8, Rijeka time-series access | Added Ujević Andrijić and Rimac (2025) immediately after the 61,170 five-minute-observation/data-access statement. | Supports the published observation count and request-only data availability; no claim of project access. |
+
+### Bibliography and register reconciliation after this pass
+
+- BibTeX: 43 unique keys.
+- CSV: 43 data records.
+- Assembled master: 43 numbered references.
+- The new Linnhoff–Hindmarsh record is present in the BibTeX, CSV, citation map and numbered reference list.
+- A deterministic author/year presence scan found a manuscript occurrence for all 43 records after normalizing the Ujević/Andrijić diacritics. This is a presence check only, not sentence-level semantic verification.
+- The main manuscript is 13,591 whitespace-separated words including references in this revision. Word count is a whitespace-token count, not a journal-specific word count.
+
+### Remaining sentence-level/source-location work
+
+1. Build a source-page/table locator for every numeric input and source-derived claim, especially the stream counts, observation counts, data cadence, duty residuals and reported utility targets.
+2. Verify each citation against the exact cited passage/table in the accessible source PDF or publisher HTML; author/year proximity alone is insufficient.
+3. Review the Supplementary Material with the same claim-to-source standard; this pass focused on the assembled main manuscript.
+4. Confirm journal-required reference formatting and full author lists at submission freeze.
+
+CI note: this change is bibliography/manuscript documentation only. No new code CI run was triggered or claimed for commit `227293fc1527357f2eb3fa8b1baec837928cf6f4`; the latest recorded code test remains run `50531995317` on the earlier code-fix commit.
