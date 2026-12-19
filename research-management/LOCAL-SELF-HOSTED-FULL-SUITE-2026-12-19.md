@@ -114,3 +114,14 @@ This is a second **manual host execution**, not a GitHub Actions run. It confirm
 1. Decide whether SCIP-backed coverage is required; if so, assess a compatible PySCIPOpt/SCIP installation before changing the environment. Until then, retain and disclose the one explicit skip.
 2. Keep GitHub Actions status separate: hosted CI remains pending while quota is exhausted; do not describe the manual host run as a GitHub Actions result.
 3. Review workflow trigger and runner trust boundaries before assigning any public pull-request job to the self-hosted runner.
+
+
+## Optional SCIP dependency follow-up — 2026-12-19
+
+A separate optional dependency manifest was added at [`requirements-scip.txt`](../requirements-scip.txt), pinning `pyscipopt==6.3.0`. It is intentionally not included in `requirements-dev.txt`, so the default project environment remains lightweight and the optional solver is not silently imposed on every developer or CI job.
+
+A controlled installation and local validation procedure is documented in [SCIP optional dependency and local validation](SCIP-OPTIONAL-DEPENDENCY-AND-LOCAL-VALIDATION-2026-12-19.md). It requires a read-only architecture/glibc/disk/RAM preflight, binary-wheel-only installation into the existing virtual environment without dependency upgrades, runtime version verification, `pip check`, focused SCIP tests, and only then a full-suite rerun.
+
+The current host has **not** yet had PySCIPOpt installed. The latest host result remains **73 passed, 1 skipped** until the user executes the documented commands and supplies the actual output.
+
+Separate prior evidence: GitHub Actions run [50373898795](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50373898795) completed successfully, including its dedicated `scip_diagnostic` job. That job installed PySCIPOpt 6.3.0, passed the analytical toy-network test, ran the full EXP-21L CDU case, validated its classification, and uploaded artifact [17261546606](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50373898795). The committed full-case result is `NOT_SOLVED` after the 300-second limit, with no primal incumbent. This prior hosted diagnostic does not clear the local host's skipped test and must not be conflated with the latest manual full-suite run.
