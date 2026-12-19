@@ -57,3 +57,9 @@ Seven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based verti
 3. Complete the independent source-transcription/equation review and resolve bibliographic metadata.
 4. Cross-check all six manuscript components and adapt the Abstract, tables and figures to a selected journal's author instructions.
 5. Obtain independent technical review and author approval before submission.
+
+## 2026-12-20 synchronization note
+
+The assembled master and abstract draft were updated on 20 December 2026 with two literature HEN benchmark cases from Xu et al. (2022) and the EXP-21D/EXP-21L candidate-edge scope correction. The central bibliography currently contains 42 aligned BibTeX, CSV and working-reference records. The sentence-level citation audit and independent technical review remain open.
+
+**HTML warning:** `ARTICLE-COMPLETE-HTML-FA.html` is an earlier preview and is not synchronized with the current 20 December manuscript. Do not use it as the submission copy until regenerated from the current master and supplement.
