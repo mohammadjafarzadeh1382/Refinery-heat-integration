@@ -6,14 +6,14 @@
 
 ## Assembled master manuscript
 
-- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,504-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 42-record working bibliography is now rendered from the central BibTeX register; all 42 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
+- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 13,850-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. A 44-record working bibliography is now rendered from the central BibTeX register; all 44 records have an initial author-year match in the manuscript body, but sentence-level support and journal-style verification remain open.
 - `MAIN-MANUSCRIPT-DRAFT-v0.1.md` is superseded and retained as a historical pointer only.
 
 ## Draft sections
 
 | Manuscript section | File | Status |
 |---|---|---|
-| Abstract | [ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | 225-word evidence-bounded abstract; within a common 250-word ceiling, but journal-specific format remains to be confirmed |
+| Abstract | [ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](ABSTRACT-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | 233-word evidence-bounded abstract; conference/journal-specific limit and format remain unverified |
 | 1. Introduction | [INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](INTRODUCTION-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with recent super-targeting, cleaning-schedule and real-time HEN monitoring prior art; author and source-page review required |
 | 2. Materials and methods | [METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md](METHODS-DRAFT-EVIDENCE-AWARE-REFINERY-HEAT-INTEGRATION-v0.1.md) | Updated 2026-12-19 with restricted HEN formulation, corrected section order and reference placement; final citation and technical review required |
 | 3–4. Results | [RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md](RESULTS-DRAFT-PTA-CASE-REPRODUCTION-v0.1.md) | Updated 2026-12-19 with EXP-21 outcomes, sequential subsection numbering and primary-source citations; figure/table freeze and cross-check against raw outputs remain |
@@ -22,7 +22,7 @@
 
 ## Supplementary material
 
-The extended prior-art and dataset-lineage review has been moved out of the main Discussion into [SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md) (approximately 5,132 words). The main manuscript retains concise evidence-bound summaries and citations.
+The extended prior-art and dataset-lineage review has been moved out of the main Discussion into [SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md](SUPPLEMENTARY-MATERIAL-EXTENDED-PRIOR-ART-AND-DATASET-LINEAGE-v0.1.md) (approximately 6,576 words). The main manuscript retains concise evidence-bound summaries and citations.
 
 ## Numerical integrity cross-check
 
@@ -60,7 +60,7 @@ Seven SVG figures are stored in `figures/`. Figures 1 and 2 use zero-based verti
 
 ## 2026-12-20 synchronization note
 
-The assembled master and abstract draft were updated on 20 December 2026 with two literature HEN benchmark cases from Xu et al. (2022) and the EXP-21D/EXP-21L candidate-edge scope correction. The central bibliography currently contains 42 aligned BibTeX, CSV and working-reference records. The sentence-level citation audit and independent technical review remain open.
+The assembled master and abstract draft were updated on 20 December 2026 with two literature HEN benchmark cases from Xu et al. (2022) and the EXP-21D/EXP-21L candidate-edge scope correction. The central bibliography currently contains 44 aligned BibTeX, CSV and working-reference records. The sentence-level citation audit and independent technical review remain open.
 
 **HTML warning:** `ARTICLE-COMPLETE-HTML-FA.html` is an earlier preview and is not synchronized with the current 20 December manuscript. Do not use it as the submission copy until regenerated from the current master and supplement.
 
@@ -69,3 +69,8 @@ The assembled master and abstract draft were updated on 20 December 2026 with tw
 The central bibliography now contains 43 unique BibTeX records, 43 CSV rows and 43 numbered references in the assembled master. Linnhoff and Hindmarsh (1983), DOI 10.1016/0009-2509(83)80185-7, was added as a foundational pinch/HEN design reference. Targeted adjacent citations were added for the case-lineage examples, the three primary refinery cases, the PTA/pinch method, the REF-X/Lozano observation series and the Rijeka observation/data-access statement.
 
 This was a targeted citation pass, not a complete sentence-by-sentence source-page audit. Exact page/table verification for numeric claims and the supplementary material remain open. The existing HTML preview remains stale.
+
+
+## Final integrity checkpoint — 2026-12-20
+
+The assembled master was recounted at 13,850 whitespace-separated words and its abstract at 233 words. The supplementary material is 6,576 whitespace-separated words. BibTeX, CSV and numbered references are aligned at 44 records. A normalized author/year presence check found all 44 references represented in the main text; semantic sentence-level source verification remains incomplete. All seven SVGs are referenced in the master, but final print-size/grayscale and data-regeneration checks remain open. The standalone HTML preview remains stale and is not a submission artifact. Clean hosted independent PTA validation run 50552249848 passed; full run 50552246499 was still in progress at EXP-21G at the latest poll.
