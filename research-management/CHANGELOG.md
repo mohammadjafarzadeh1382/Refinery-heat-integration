@@ -371,3 +371,12 @@
 - Run 50508740185 completed successfully and its artifact 17319463024 contains the EXP-21N JSON now committed in the repository.
 - Follow-up push runs 50519588103 and 50519603606 were both cancelled before checkout; their test and SCIP steps were skipped. They are not CI passes and provide no new execution evidence.
 - The source JSON remains supported by the successful 50508740185 artifact and is byte-for-byte the payload archived from that artifact; no new code result is claimed from the cancelled runs.
+
+## 2026-12-19 — citation coverage and figure integrity pass
+
+- Added missing explicit citations for NPTEL and Cornell educational PTA benchmarks, Preem 2013/2014 reports, Swedish 2020 aggregate study, Murcia Mayo 2015 thesis and Hussein et al. 2021 case.
+- A preliminary author/year coverage scan now finds a matching in-text citation for all 38 records in the working bibliography; sentence-level source support is still open.
+- Rebuilt Figures 1 and 2 with zero-based y-axes using the same five-point ΔTmin output values; this removes the previous truncated-axis presentation.
+- Clarified Figure 3's 14-test label as the historical PTA baseline checkpoint; reconciled Figure 4 caption with the actual E103/E104 residual values; added Figure 6/7 descriptions to the figure inventory.
+- Corrected historical CI wording in the master manuscript so older runs are not represented as testing the current manuscript revision.
+- Master manuscript now approximately 17,011 words including the 38-entry working bibliography; it remains internal-review draft, not submission-ready.
