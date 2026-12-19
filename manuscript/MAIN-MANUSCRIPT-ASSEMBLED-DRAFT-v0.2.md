@@ -562,12 +562,83 @@ The final manuscript must identify the exact commit used for the clean reproduct
 
 ## 7. References
 
-The authoritative citation metadata and DOI register are maintained in:
-- `references/references.bib`
-- `references/references.csv`
-- `references/CITATION-MAP.md`
+**Working bibliography generated from the repository's central BibTeX register (38 records).** Before submission, remove uncited records, verify author/title/page metadata against the primary publisher or institutional record, and convert the list to the selected journal's reference style. Records reviewed only at abstract or metadata level must not be described as full-text reviewed.
 
-The reference list in this assembled draft is not yet rendered in the target journal style. Before submission, every in-text citation must be matched to the central BibTeX record, its source passage and the claim it supports. References reviewed only at abstract/metadata level must not be described as full-text reviewed.
+1. Apio, Andressa, Martinelli, Gustavo B., Trierweiler, Luciane F., Farenzena, Marcelo, Trierweiler, Jorge O. (2023). Fouling monitoring of a heat exchanger network of an actual crude oil distillation unit by constrained extended Kalman filter with smoothing. Chemical Engineering Communications, 210(12), 2229–2248. https://doi.org/10.1080/00986445.2023.2202316
+
+2. Ujevi\'c Andriji\'c, \vZeljka, Rimac, Nikola (2025). Data-Driven Fouling Detection in Refinery Preheat Train Heat Exchangers Using Neural Networks and Gradient Boosting. Sensors, 25(16), 4936. https://doi.org/10.3390/s25164936
+
+3. Ren, Chao, Han, Jie, Sun, Lin, Yang, Chunhua (2025). A deposition–removal-informed hybrid temporal model for online fouling estimation of industrial heat exchangers under parameter variability and nonstationarity. Energy, 337, 138367. https://doi.org/10.1016/j.energy.2025.138367
+
+4. Dologlu, Pelin, Tabak, Alihan, Vedin, A. Eren, Kayar, Gizem (2023). Data-driven fouling modeling in crude oil heat exchanger. Computer Aided Chemical Engineering, 52, 685–690. https://doi.org/10.1016/B978-0-443-15274-0.50109-8
+
+5. Patil, Parag, Srinivasan, Babji, Srinivasan, Rajagopalan (2023). Performance monitoring of heat exchanger networks using excess thermal and hydraulic loads. Chemical Engineering Research and Design, 200, 225–243. https://doi.org/10.1016/j.cherd.2023.10.031
+
+6. Rahouma, A. A., Krir, N. A. M., Abduallah, A. (2022). Optimizing Design of Heat Exchanger Network Grassroots for Crude Oil Distillation Unit at Zawia Oil Refining Plant. International Science and Technology Journal, 31. https://www.stcrs.com.ly/istj/docs/volumes/Heat%20Exchanger%20Network.pdf
+
+7. Rashed, A., Sakal, S., Ali, A., Abduallah, A. (2024). Simplified Superstructure Approach for Designing Heat Exchanger Network in Heating Systems of Distillation Crude Oil Unit: Zawiya Refinery Plant Case Study. Journal of Applied Science 109–127. https://jas.sabu.edu.ly/index.php/JS/article/view/20
+
+8. Ali, A. M., Sultan, R. H., Omar, N. M. A., Abduallah, A.-B. (2026). Heat-Exchanger Network Design for the Atmospheric Distillation Unit at Zawiya Refinery: A Comparison of Pinch Analysis and a Simplified Superstructure Approach. Alqalam Almoner Journal of Humanities and Applied Sciences, 2(2), 154–177. https://doi.org/10.5281/bjwzfy38
+
+9. Khorshidi, J., Zare, E., Khademi, A. R. (2016). Analysis of Heat Exchanger Network of Distillation Unit of Shiraz Oil Refinery. International Journal of Energy and Power Engineering, 10(9), 1277–1284. https://doi.org/10.5281/zenodo.1339582
+
+10. Eltnay, E., Alhanish, H., Alrameh, M., Alazrag, T., Almode, M. (2026). Heat Exchanger Network Retrofit for Energy Savings in a Catalytic Reforming Naphtha Unit at Zawia Oil Refinery Using Pinch Technology. Journal of Technology Research, 4(1), 24–33. https://doi.org/10.26629/jtr.2026.03
+
+11. NPTEL (n.d.). Tutorial-02: Problem Table Analysis. Process Integration course tutorial PDF, IIT Roorkee. https://archive.nptel.ac.in/content/storage2/courses/103107094/module4/lecture2/Problem%20Table%20Analysis.pdf
+
+12. Zuckerman, Micah (2015). Pinch Analysis. Cornell University Process Design, online teaching resource. https://design.cbe.cornell.edu/index.php?title=Pinch_analysis
+
+13. Lozano Santamaria, Federico, Macchietto, Sandro (2020). Stability of Optimal Closed-Loop Cleaning Scheduling and Control with Application to Heat Exchanger Networks under Fouling. Processes, 8(12), 1623. https://doi.org/10.3390/pr8121623
+
+14. Lozano-Santamaria, Federico, Macchietto, Sandro (2022). Assessment of a Dynamic Model for the Optimization of Refinery Preheat Trains under Fouling. Heat Transfer Engineering, 43(15–16), 1349–1364. https://doi.org/10.1080/01457632.2021.1963537
+
+15. Patil, Parag, Srinivasan, Babji, Srinivasan, Rajagopalan (2022). Monitoring fouling in heat exchangers under temperature control based on excess thermal and hydraulic loads. Chemical Engineering Research and Design, 181, 41–54. https://doi.org/10.1016/j.cherd.2022.02.032
+
+16. Papoulias, Soterios A., Grossmann, Ignacio E. (1983). A structural optimization approach in process synthesis–-II: Heat recovery networks. Computers & Chemical Engineering, 7(6), 707–721. https://doi.org/10.1016/0098-1354(83)85023-6
+
+17. Virtanen, Pauli, Gommers, Ralf, Oliphant, Travis E., others (2020). SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python. Nature Methods, 17(3), 261–272. https://doi.org/10.1038/s41592-019-0686-2
+
+18. Huangfu, Qi, Hall, J. A. J. (2018). Parallelizing the dual revised simplex method. Mathematical Programming Computation, 10(1), 119–142. https://doi.org/10.1007/s12532-017-0130-5
+
+19. Maher, Stephen, Miltenberger, Matthias, Pedroso, Jo\~ao Pedro, Rehfeldt, Daniel, Schwarz, Robert, Serrano, Felipe (2016). PySCIPOpt: Mathematical Programming in Python with the SCIP Optimization Suite. Mathematical Software – ICMS 2016 301–307. https://doi.org/10.1007/978-3-319-42432-3_37
+
+20. Hojny, Christopher, Besancon, Mathieu, Bestuzheva, Ksenia, Borst, Sander, Chmiela, Antonia, Dionisio, Joao, Ehls, Johannes, Eifler, Leon, Ghannam, Mohammed, Gleixner, Ambros, Goess, Adrian, Hoen, Alexander, von Holly-Ponientzietz, Jacob, van der Hulst, Rolf, Kamp, Dominik, Koch, Thorsten, Kofler, Kevin, Lentz, Jurgen, Luebbecke, Marco, Maher, Stephen J., Meinhold, Paul Matti, Mexi, Gioni, Mohr, Til, Muehmer, Erik, Patel, Krunal Kishor, Pfetsch, Marc E., Pokutta, Sebastian, Reinartz Groba, Chantal, Serrano, Felipe, Shinano, Yuji, Turner, Mark, Vigerske, Stefan, Walter, Matthias, Weninger, Dieter, Xu, Liding (2025). The SCIP Optimization Suite 10.0. Optimization Online. https://doi.org/10.48550/arXiv.2511.18580
+
+21. Apio, Andressa (2020). Estimação de parâmetros em tempo real através de filtro de Kalman com janela robusta suavizante e estimadores de estados não lineares. Universidade Federal do Rio Grande do Sul. https://lume.ufrgs.br/bitstream/10183/218188/1/001122209.pdf
+
+22. Mei, Xutao, Kiyomoto, Hikaru, Kato, Shoma, Kansha, Yasuki (2023). Data-Driven Soft Sensor for Crude Oil Fouling Monitoring in Heat Exchanger Networks. IEEE Sensors Journal, 23(21), 26336–26346. https://doi.org/10.1109/JSEN.2023.3317936
+
+23. Ren, Chao, Han, Jie, Zhu, Liang, Zhang, Haochuan, Yang, Chunhua, Gui, Weihua (2026). Prior knowledge-driven multi-period fouling prediction with online adaptation triggered by cleaning events in industrial heat exchangers. Journal of the Taiwan Institute of Chemical Engineers, 180, 106481. https://doi.org/10.1016/j.jtice.2025.106481
+
+24. Kansha, Yasuki, Horikoshi, Satoko, Kiyomoto, Hikaru, Kato, Shoma, Mei, Xutao (2022). Fouling Management in Crude Oil Heat Exchangers using Plant Data. Chemical Engineering Transactions, 94, 937–942. https://doi.org/10.3303/CET2294156
+
+25. Rimac, Nikola, Ujevi\'c Andriji\'c, \vZeljka (2025). Monitoring of heat exchangers in preheat trains using neural networks. Petroleum Science and Technology, 43(19), 2609–2627. https://doi.org/10.1080/10916466.2024.2399738
+
+26. Fukumoto, Kazui, Zhang, Wei, Choi, Cheolyong, Tang, Fei, Machida, Hiroshi, Norinaga, Koyo (2025). CFD simulation of crude oil fouling from laboratory- to industrial-scale heat exchangers using a weak coupling approach. Applied Thermal Engineering, 258(Part B), 124614. https://doi.org/10.1016/j.applthermaleng.2024.124614
+
+27. Bayat, Mahmoud, Aminian, Javad, Bazmi, Mansour, Shahhosseini, Shahrokh, Sharifi, Khashayar (2012). CFD modeling of fouling in crude oil pre-heaters. Energy Conversion and Management, 64, 344–350. https://doi.org/10.1016/j.enconman.2012.05.003
+
+28. Andersson, Eva, Franck, Per-Åke, Åsblad, Anders, Berntsson, Thore (2013). Pinch analysis at Preem LYR. Chalmers University of Technology. https://publications.lib.chalmers.se/records/fulltext/193621/193621.pdf
+
+29. Åsblad, Anders, Andersson, Eva, Eriksson, Karin, Franck, Per-Åke, Svensson, Elin, Harvey, Simon (2014). Pinch analysis at Preem LYR II: Modifications. Chalmers University of Technology. https://publications.lib.chalmers.se/records/fulltext/198580/198580.pdf
+
+30. Svensson, Elin, Morandin, Matteo, Harvey, Simon, Papadokonstantakis, Stavros (2020). Studying the Role of System Aggregation in Energy Targeting: A Case Study of a Swedish Oil Refinery. Energies, 13(4), 958. https://doi.org/10.3390/en13040958
+
+31. Murcia Mayo, Cristina (2015). Process Stream Data Analysis: Data Reconciliation and Gross Error Detection for Process Integration Studies. Chalmers University of Technology. https://upcommons.upc.edu/server/api/core/bitstreams/836b6916-707b-453f-8fed-86b033e67bb4/content
+
+32. Patil, Parag, Srinivasan, Babji, Srinivasan, Rajagopalan (2022). A simple model-based methodology to characterize foulants in heat exchangers using excess thermal and hydraulic loads. Chemical Engineering Research and Design, 185, 326–343. https://doi.org/10.1016/j.cherd.2022.07.011
+
+33. Ujević Andrijić, Željka, Bolf, Nenad, Rimac, Nikola, Brzović, Adriana (2022). Fouling Detection in Industrial Heat Exchanger Using Number of Transfer Units Method, Neural Network, and Nonlinear Finite Impulse Response Models. Heat Transfer Engineering, 43(21), 1852–1866. https://doi.org/10.1080/01457632.2021.2016149
+
+34. Abo-mousa, Amany G., Kamel, Dina A., Elazab, Hany A., Gadalla, Mamdouh A., Fouad, Mai K., El-Azab, Hany (2023). Graphical analysis and revamping of crude distillation units under variable operational scenarios. Case Studies in Chemical and Environmental Engineering, 8, 100490. https://doi.org/10.1016/j.cscee.2023.100490
+
+35. Hussein, Mohammed, Elzahid, N. M., Esmail, Ebrahim, Gadalla, Mamdouh, Ashour, Ibrahim (2021). Retrofitting design of heat exchanger networks using Aspen-HYSYS: A case study of crude oil refining process. Journal of Advanced Engineering Trends, 40(1), 15–20. https://jaet.journals.ekb.eg/article_82184_994ea42aa723f8416892f9cd4416c3ed.pdf
+
+36. Alazmi, Radhi H., Gadalla, Mamdouh, Wang, Bohong, Shahin, Mohamed, Elazab, Hany A., Majozi, Thokozani, Ashour, Fatma (2024). Graphical revamping of a delayed coker unit: A case study from an Egyptian refinery. Thermal Science and Engineering Progress, 55, 102913. https://doi.org/10.1016/j.tsep.2024.102913
+
+37. Gadalla, Mamdouh A., Abdelaziz, Omar Y., Kamel, Dina A., Ashour, Fatma H. (2015). A rigorous simulation-based procedure for retrofitting an existing Egyptian refinery distillation unit. Energy, 83, 756–765. https://doi.org/10.1016/j.energy.2015.02.085
+
+38. Natural Resources Canada, CanmetENERGY (2012). Energy Recovery at a Delayed Coker Unit. Natural Resources Canada. https://natural-resources.canada.ca/sites/nrcan/files/canmetenergy/files/pubs/delayed-coker-unit.pdf
 
 ---
 
