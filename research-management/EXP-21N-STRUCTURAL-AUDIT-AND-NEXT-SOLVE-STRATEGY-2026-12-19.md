@@ -38,7 +38,7 @@ Constraint count reconstructed directly from the formulation:
 | Adjacent-branch symmetry constraints | 14 |
 | **Total** | **2,873** |
 
-The dominant combinatorial block is the 810 binary edge-stage assignments. The current symmetry constraints order aggregate active counts but do not fully remove all equivalent stage/edge permutations. Feasibility emphasis alone does not reduce this model size.\n\n**Count reconciliation:** the earlier EXP-21I archived audit reported 2,858 rows (15 fewer). The current solver source explicitly adds one mandatory final-temperature equality for each of the 15 mandatory branches; including those rows gives 2,873. This source-level reconstruction is not yet a replacement for a fresh instrumented model export. N1 must emit the assembled matrix dimensions and reconcile the historical 2,858-row EXP-21I snapshot before any count is treated as experimentally verified.
+The dominant combinatorial block is the 810 binary edge-stage assignments. The current symmetry constraints order aggregate active counts but do not fully remove all equivalent stage/edge permutations. Feasibility emphasis alone does not reduce this model size.\n\n**Count reconciliation:** the EXP-21I archived audit reported 2,858 rows because its builder call did not enable the 15 optional branch-cover cuts. The EXP-21M call enables those cuts, giving 2,873 rows while leaving the variable count unchanged. Thus the 15-row difference is a configuration difference, not evidence of a missing mandatory-endpoint constraint. EXP-21N now instruments both configurations directly and verifies the row-count delta; the assembled matrix export is the authority.
 
 ## Important formulation observations
 
@@ -54,7 +54,7 @@ Do not immediately increase the time limit or run several expensive full solves.
 
 ### N1 — Formulation audit without optimization
 
-- Export exact variable, binary, constraint and matrix nonzero counts from the assembled model. Reconcile the current source-level 2,873-row count with the historical EXP-21I report of 2,858 rows; do not assume the two model snapshots are identical.
+- Capture both exact configurations from the assembled model: EXP-21I baseline without cover cuts and EXP-21M strengthened model with cover cuts. Verify the 15-row difference and export matrix nonzeros.
 - Record edge degree per branch and mandatory duty / incident-edge capacity.
 - Verify every generated edge has positive feasible capacity and that every mandatory branch has at least one incident edge.
 - Add a deterministic test that compares the exported counts with the reconstructed baseline above.
@@ -86,3 +86,11 @@ Run one full CDU attempt only after the diagnostic identifies a defensible reduc
 ## Current status
 
 **N1–N4 are planned; no EXP-21N solver result is claimed.** The current evidence is the successful CI validation and the EXP-21L `NOT_SOLVED` result.
+
+
+## EXP-21N implementation checkpoint
+
+- Added `scripts/run_exp21n_cdu_structural_lp_audit.py` to intercept the actual model builder before integer optimization, capture both matrix configurations, and solve only the continuous relaxation of the cover-cut model.
+- Added `tests/test_exp21n_cdu_structural_lp_audit.py` to verify 1,830 total variables, 810 binaries, 2,858 baseline rows and 2,873 rows with the 15 cover cuts.
+- Added the EXP-21N run and deterministic JSON check to `.github/workflows/pta-ci.yml`; push/PR path filters and artifact collection include the new experiment.
+- This experiment does not run the full CDU MILP and does not claim an integer-feasible network. Hosted numerical results are pending.
