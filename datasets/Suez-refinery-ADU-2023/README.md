@@ -12,11 +12,11 @@ Amany G. Abo-mousa, Dina A. Kamel, Hany A. Elazab, Mamdouh A. Gadalla and Mai K.
 The paper uses actual industrial data supplied by Suez Oil Petroleum Company (SOPC), Egypt. It concerns an atmospheric crude distillation unit processing more than 5,000 tonnes/day of crude under two operating modes: without naphtha stabilizer and with naphtha stabilizer. The authors say the HEN model was validated using actual plant data.
 
 ## Data availability – important
-The article refers to supplementary Table S1 as containing hot/cold stream supply and target temperatures, heat duties, flow rates and specific heat capacities. However, the paper's Data Availability statement explicitly says: “The data that has been used is confidential.” The supplemental Table S1 file itself was not successfully retrieved during this acquisition. Therefore:
+The article refers to supplementary Table S1 for mode 1 hot/cold stream supply and target temperatures, heat duties, flow rates and specific heat capacities (Section 3.1.1, printed p. 4), and supplementary Table S5 for mode 2 stream data (Section 3.2.1, printed p. 7). Tables S2–S4 are additional column/side-stripper/pump-around model inputs. Table 3 is printed p. 4, Table 4 p. 8, and the Data Availability statement on p. 9 explicitly says: “The data that has been used is confidential.” The reviewed UCL repository record provides the main article PDF; no downloadable S1/S5 workbook was verified during this acquisition. Therefore:
 - No hot/cold stream CSV has been created.
-- No values from the confidential Table S1 have been guessed or reconstructed.
+- No values from the confidential Tables S1/S5 have been guessed or reconstructed.
 - Only aggregate quantities and visible results from Tables 3 and 4 are transcribed in `processed/`.
-- Full stream-level data require permission/access from the corresponding authors or SOPC, and confirmation that the supplementary file may be reused.
+- Full stream-level data require permission/access from the corresponding authors or SOPC, and confirmation that supplementary files may be reused.
 
 ## Archived files
 - `processed/published-system-summary.csv`: unit-level capacity, base utility demand, exchanger count and pinch/target temperatures.
