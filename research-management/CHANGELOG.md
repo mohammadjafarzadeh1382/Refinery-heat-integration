@@ -365,3 +365,9 @@
 - Updated the central bibliography crosswalk audit: 38 BibTeX entries and 38 CSV records; exact key match in both directions. The 38-entry bibliography in the master is still a working list, not a journal-ready final reference list.
 - Current assembled master: approximately 16,934 words, with 7 main sections and the working bibliography; it remains an internal draft.
 - PR #3 remains Draft/open/unmerged. No code change or new hosted CI run was triggered by the manuscript-only updates.
+
+## 2026-12-19 — follow-up workflow status
+
+- Run 50508740185 completed successfully and its artifact 17319463024 contains the EXP-21N JSON now committed in the repository.
+- Follow-up push runs 50519588103 and 50519603606 were both cancelled before checkout; their test and SCIP steps were skipped. They are not CI passes and provide no new execution evidence.
+- The source JSON remains supported by the successful 50508740185 artifact and is byte-for-byte the payload archived from that artifact; no new code result is claimed from the cancelled runs.
