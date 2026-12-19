@@ -1331,7 +1331,7 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Detailed source/provenance QA: `datasets/Suez-refinery-ADU-2023/QA-REPORT.md`; recalculation: `validation/scenario-recalculation.csv`.
 - Mode 1 Table 3 hot saving = 13.49%; cold saving from Table 3 = 11.69%, while narrative cooler sum/target gives 12.40%. Preserve the distinct source bases.
 - Mode 2 Table 4 graphical savings = 21.13% hot and 19.68% cold. The prose/conclusion target discrepancies remain open and source-literal.
-- Confidential Table S1 was not obtained. This remains aggregate scenario evidence, not stream-level HEN or Historian data.
+- Supplementary Table S1 (mode 1) and Table S5 (mode 2) are cited for stream temperatures/duties/flows/Cp; S2–S4 are HYSYS inputs. The UCL repository copy only exposed the main PDF, no S1/S5 workbook was verified as downloaded, and the Data Availability statement on printed p.9 says the data are confidential. This remains aggregate scenario evidence, not acquired stream-level HEN or Historian data.
 
 ### Preem LYR site-wide 212-stream study (2020)
 - Detailed QA: `datasets/Swedish-refinery-2020/QA-REPORT.md`; arithmetic checks: `validation/aggregate-reconciliation.csv`.
