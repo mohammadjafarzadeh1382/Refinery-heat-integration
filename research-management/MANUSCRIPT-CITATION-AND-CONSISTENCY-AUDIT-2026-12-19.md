@@ -1299,3 +1299,20 @@ A new pass was performed on the assembled master after the initial bibliography 
 - Assembled master word count: approximately **17,011** including the 38-entry working bibliography.
 - All seven primary manuscript sections remain present.
 - The master remains an internal draft; final journal style, full source-page audit, grayscale/column-size review, and independent human review are not complete.
+
+## 45. Recent HEN prior-art expansion — 2026-12-19
+
+A focused follow-up search added three recent, directly relevant records to the central bibliography and manuscript:
+
+- **Trafczynski, Markowski and Urbaniec (2023):** publisher abstract reports measurement-aided fouling monitoring and optimal online cleaning scheduling for a real-life 26-exchanger crude-distillation HEN, using three years of historical operating records. Full text and raw-data access were not verified in this pass.
+- **Mohammed and Bin Shams (2025):** publisher abstract and data statement describe static/dynamic PCA and PLS for real-time refinery HEN leak detection; data are available from the corresponding author on reasonable request, not publicly downloadable. Leak detection is adjacent to, but distinct from, fouling estimation.
+- **Ulyev, Boldyryev and Kuznetsov (2023):** publisher abstract/indexed sections describe stream-splitting/mixing-aware super-targeting and energy-capital trade-offs for an ethylene-oxide process. This is prior art for pinch pre-design and stream splitting, not a refinery case.
+
+The additions are recorded in `references/references.bib`, `references/references.csv`, and `references/CITATION-MAP.md`, and are cited in the Introduction and Discussion. They further narrow the novelty boundary: the paper does not claim a new fouling monitor, cleaning scheduler, real-time HEN monitoring framework, or stream-splitting-aware super-targeting algorithm.
+
+Current central bibliography and assembled manuscript counts:
+- BibTeX records: **41**.
+- CSV records: **41**.
+- Master working-reference entries: **41**.
+- Preliminary author/year citation-presence scan: **41/41** records have a matching in-text author/year occurrence. This is not a sentence-level proof of claim support.
+- Assembled master: approximately **17,243 words** including the working bibliography.
