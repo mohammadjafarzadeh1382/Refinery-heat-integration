@@ -7,12 +7,13 @@
 
 ## 1. Bibliography register integrity
 
-- BibTeX records: **20**.
-- CSV records: **20**.
+- BibTeX records: **21**.
+- CSV records: **21**.
 - BibTeX keys absent from CSV: **0**.
 - CSV keys absent from BibTeX: **0**.
 - Citation-map keys absent from BibTeX: **0**.
 - The register and citation map therefore have complete key-level coverage at this revision.
+- The Apio (2020) doctoral dissertation was added as a distinct full-text-reviewed technical source; the 2023 publisher article remains abstract-reviewed because its full-text endpoint was inaccessible.
 - This check does not prove that every source is cited in the final manuscript or that every cited claim is supported by the exact source passage.
 
 ## 2. Confirmed corrections applied
