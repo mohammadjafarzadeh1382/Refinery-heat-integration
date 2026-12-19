@@ -13,3 +13,5 @@ mode_2,hot_utility_target,22.2,MW,published_pinch_target,DeltaTmin approximately
 mode_2,cold_utility_target,24.35,MW,published_pinch_target,Hot/cold pinch temperatures 195/170 C
 mode_2,hot_pinch_temperature,195,C,published_pinch_target,Hot pinch
 mode_2,cold_pinch_temperature,170,C,published_pinch_target,Cold pinch
+mode_1,table_3_base_cold_utility,25.816,MW,published_table_value,Differs from prose total 26.09 MW; do not silently harmonize
+mode_2,conclusion_total_hot_utility,28.28,MW,published_conclusion_value,Differs from component sum 28.24 MW (23.94+4.30); preserve as source discrepancy
