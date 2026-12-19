@@ -73,6 +73,17 @@ Several limitations delimit the conclusions. The principal PTA cases are drawn f
 
 The next research steps should therefore be sequenced rather than conflated: (i) complete independent source-transcription and equation review; (ii) verify bibliographic metadata and exact source-page support for every manuscript claim; (iii) decide whether the CDU above-pinch model warrants a physically justified reformulation, decomposition or alternative superstructure rather than further unstructured time-limit increases; (iv) obtain and quality-audit a permitted raw industrial dataset; and (v) only then evaluate temporal fouling models using leakage-resistant chronological tests. Until those steps are complete, the manuscript should remain framed as an evidence-aware reproducibility and bounded computational assessment of published refinery cases.
 
+
+### 5.8 Updated fouling-monitoring prior art and narrowed novelty
+
+Recent primary-source checks materially narrow the novelty space. Dologlu et al. (2023) already describe a real-refinery crude-oil PHT model that uses crude-planning, online sensor and laboratory data to forecast daily overall heat-transfer rate up to 15 days ahead and support cleaning scheduling. The complete chapter remains inaccessible, so its exact validation protocol and metrics cannot be compared; nevertheless, the broad combination of these data streams and forecast-informed cleaning is not a defensible first-of-kind claim.
+
+Ujević Andrijić and Rimac (2025) provide full-text evidence of refinery virtual sensing using clean-operation LSTM/XGBoost outlet-temperature baselines, followed by calculation of fouling resistance from clean-versus-real heat-transfer coefficients. Their single Rijeka exchanger series contains 61,170 five-minute observations over slightly more than seven months, but the publisher states that the data are available on request rather than as an open download. Their chronological development/deviation-detection design and the reported extrapolation limitation of XGBoost are relevant methodological constraints, not evidence that the present project has independently validated a refinery model.
+
+Patil et al. (2022, 2023) establish excess thermal/hydraulic monitoring under feedback control and its extension to exchanger networks with interactions. Ren et al. (2025) establish a hybrid deposition/removal plus TCN-BiGRU framework with cleaning-triggered online adaptation and monotonicity constraints. These sources rule out broad claims to be first in refinery fouling monitoring, virtual sensing, HEN thermal/hydraulic monitoring, cleaning-aware prediction, or hybrid temporal deposition/removal modelling.
+
+Accordingly, the paper's defensible contribution must remain centered on the specific reproducible process-integration assessment actually delivered by the repository: source-audited published stream tables, transparent heat/energy-balance reconstruction, constrained HEN/utility calculations, and explicit computational-status reporting. It must not be presented as a new refinery fouling predictor, a raw-historian validation, or an industrially deployed cleaning optimizer. The Dologlu, Patil and Ren full-text/data gaps remain explicit limitations; the Rijeka series remains inaccessible to this project unless a documented request and permitted transfer are completed.
+
 ## Discussion claim-control checklist
 
 - [ ] Verify each numerical value against its committed JSON/CSV result and source report.
