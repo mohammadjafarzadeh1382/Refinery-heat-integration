@@ -46,3 +46,5 @@ The report states Crown copyright (Government of Canada, 2012). This repository 
 
 ## Source version and transcription QA
 The official PDF was accessed and the relevant pages reviewed: Table 1 (printed page 12), Table 2 (page 13), Table 4 (page 16), Table 5 (page 19), and the selected-project summary (page 25). The exchanger table has 18 records, not 18 independent process streams. Utility totals and the source's own cross-pinch totals are retained as published; independent code-based reconstruction and CI validation are still pending.
+
+Independent arithmetic checks are archived in qa-arithmetic-checks.csv. The source-reported existing utility sums (42.66 MW hot; 69.04 MW cold), target cold utility (65.89 MW), cross-pinch totals (8.88 MW steam pinch; 10.58 MW air-cooling pinch), and selected-project totals (9.57 MW; CAN$1.293 million/year credit; CAN$1.640 million investment) reconcile to the displayed precision. These checks do not constitute a full thermodynamic balance because the source is a composite and Table 1 is an exchanger-service summary, not a complete stream inventory.
