@@ -83,7 +83,7 @@ Before adding normalized inputs or a regression benchmark:
 2. inspect every relevant table and figure at full resolution;
 3. transcribe the full stream inventory and exchanger-service table separately;
 4. preserve source units, printed page/table/figure locators and exact source version;
-5. independently recompute each duty as (Q=CP\,|T_s-T_t|) only where the source defines CP and the units support that identity;
+5. independently recompute each duty as $Q=CP\,|T_s-T_t|$ only where the source defines CP and the units support that identity;
 6. reconcile stream-side and exchanger-side energy totals without forcing discrepancies to zero;
 7. record all missing values as missing; do not impute CP, duty, flow or temperature;
 8. add PTA regression tests only after the stream table and assumptions are independently cross-checked.
