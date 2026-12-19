@@ -373,3 +373,51 @@ A further publisher-indexed full-record pass exposed an important boundary not e
 This correction supersedes any loose wording that might imply the 2023 case studies are measured refinery operating data. The 2022 standalone xTH article and 2023 HEN extension remain one methodological lineage; neither is counted as a separate raw industrial dataset for this project.
 
 Publisher record: https://www.sciencedirect.com/science/article/pii/S0263876223006676
+
+
+## 20. Ren et al. (2025) — dataset-lineage audit from publisher-indexed full record — 2026-12-19
+
+A further examination of the publisher page exposed the simulation-setup section, which narrows but does not resolve the dataset provenance.
+
+### Dataset facts confirmed from the accessible publisher page
+
+- The study evaluates three industrial heat-exchanger fouling datasets.
+- The first two are crude-oil fouling datasets attributed to references [39] and [40] in Ren et al.
+- The third is a crystalline-fouling dataset collected at an alumina plant in southwest China during sodium-aluminate-solution evaporation.
+- The supplied fouling-resistance values are used as targets/labels (the accessible sentence is truncated after this point, so the exact measurement or estimation origin of those labels remains unverified).
+- The method inputs explicitly identified in the publisher preview are fluid temperature, flow rate and operating time.
+- The abstract reports R² values of 0.959, 0.989 and 0.957 with 15% of the training data.
+
+### Lineage and validation questions that remain open
+
+The publisher preview does not expose the bibliographic identities of Ren et al.'s references [39] and [40], Table 1's dataset-level sample counts/time spans, the train/test chronology, whether tests are independent by site or merely by time/window, leakage controls, exact baseline scores, uncertainty intervals, or a data-availability statement. Therefore, the two crude-oil datasets cannot yet be matched reliably to the Mei (2023), Ujević Andrijić and Rimac (2025), Apio, Rijeka, or other refinery cases already in this repository. Do not count the three datasets as three independent plants or three independent refinery validations. The alumina case is a different fouling mechanism/industrial sector and should not be presented as refinery validation.
+
+### Corrected interpretation
+
+Ren et al. is confirmed prior art for a deposition–removal-informed temporal estimator with cleaning-triggered online adaptation and monotonicity constraints. Its reported three-dataset evaluation is evidence of multi-case evaluation, but not yet evidence of three independent refinery sites, open data, or cross-refinery external validation. Full-text acquisition is required before stronger claims about generalization or reproducibility.
+
+Publisher source: https://www.sciencedirect.com/science/article/abs/pii/S0360544225040095
+
+## 21. Mei et al. (2023) — additional crude-oil HEN soft-sensor prior art — 2026-12-19
+
+The bibliographic record and accessible abstract were checked for *Data-Driven Soft Sensor for Crude Oil Fouling Monitoring in Heat Exchanger Networks* (Xutao Mei, Hikaru Kiyomoto, Shoma Kato and Yasuki Kansha; IEEE Sensors Journal 23(21), 26336–26346; DOI 10.1109/JSEN.2023.3317936).
+
+- The paper describes a data-driven soft sensor using online data from real-world industrial heat-exchanger-network operations to monitor crude-oil fouling and predict future fouling development for cleaning-schedule optimization.
+- The abstract reports agreement between predicted and measured fouling levels with R² around 0.90.
+- The accessible source does not establish a public row-level download, exact sample count/cadence, plant identity, or whether the underlying historian overlaps with the refinery series used by other papers in this audit.
+- This is a separate prior-art publication and must not automatically be counted as an independent refinery dataset without source-level plant and time-window matching.
+
+This source further rules out broad novelty claims for data-driven crude-oil HEN fouling soft sensing and cleaning-schedule support. Its exact dataset lineage remains unresolved.
+
+## 22. Refined source-lineage ledger and implications
+
+The current evidence ledger distinguishes publication count from independent-data count:
+
+1. **Apio 2020 dissertation / Apio et al. 2023:** likely shared case lineage; one five-exchanger refinery case, not two independent datasets.
+2. **Patil et al. 2022 / Patil et al. 2023:** one methodological lineage; the 2023 case-study network is HEN-2 from Smaïli et al. (2002), not evidence of a newly acquired refinery historian series.
+3. **Ujević Andrijić and Rimac 2025:** one Rijeka exchanger historian series with 61,170 five-minute observations; data on request, not public download.
+4. **Mei et al. 2023:** real-world industrial HEN online-data soft sensor; plant/data overlap with other sources not established.
+5. **Ren et al. 2025:** three datasets are reported, two crude-oil sources cited as [39] and [40] and one alumina crystalline-fouling case; source identities and overlap are not established from the accessible publisher preview.
+6. **Dologlu et al. 2023:** refinery PHT case using planning, online and laboratory inputs; full chapter and data lineage remain inaccessible in this audit.
+
+The project must not sum the number of papers or datasets into a count of independent plants. An independent-data count requires at minimum plant/site identity, exchanger identity, observation period, source citation, and evidence that the underlying time series are not reused. The present evidence is insufficient to compute that count.
