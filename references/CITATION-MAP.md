@@ -54,3 +54,5 @@ This file maps manuscript claims and dataset lineages to the stable keys in `ref
 | SCIP Optimization Suite solver backend | `HojnyEtAl2025SCIP10` | Cite only if the runtime confirms SCIP 10.0; record the exact solver version in the EXP-21L output. |
 | Canonical Zawiya CDU 2026 published stream table used in EXP-21E | `AliEtAl2026ZawiyaHEN` | Table 1, printed pp. 157–158; published stream data, not raw historian observations. |
 
+
+| Data-driven crude-oil HEN fouling soft sensor | `MeiEtAl2023CrudeOilHENSoftSensor` | Abstract/metadata reviewed; online real-world HEN data, fouling soft sensing and future fouling prediction for cleaning schedule; R² around 0.90 reported. Plant identity, row-level data, sample cadence and overlap with other refinery datasets remain unverified. |
