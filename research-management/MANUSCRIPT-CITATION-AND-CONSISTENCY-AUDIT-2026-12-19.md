@@ -453,3 +453,18 @@ Publisher record: https://www.sciencedirect.com/science/article/pii/S18761070250
 - Patil 2022/2023: one method lineage; 2023 network examples use the HEN-2 benchmark rather than a newly acquired refinery historian case.
 
 No defensible count of independent crude-oil refinery datasets can yet be calculated from the public evidence reviewed. The manuscript must report the above as publication/case lineages with explicit uncertainty, not as a count of independent sites.
+
+
+## 26. Kansha et al. (2022) and Mei et al. (2023) — Japanese refinery HEN data lineage — 2026-12-19
+
+The full six-page article *Fouling Management in Crude Oil Heat Exchangers using Plant Data* (Kansha, Horikoshi, Kiyomoto, Kato and Mei, Chemical Engineering Transactions 94, 937–942, 2022; DOI 10.3303/CET2294156) was reviewed from the publisher-hosted PDF. It explicitly states that historical online operating data were supplied by four Japanese refinery companies: Cosmo Oil, ENEOS, Idemitsu Kosan and Taiyo Oil. Four refinery cases are designated A–D. The study examines shell-and-tube exchangers, focusing on the final/high-temperature exchangers before the furnace in crude-oil distillation HENs.
+
+The source reports 14, 12, 3 and 2 data sets for refineries A, B, C and D respectively (31 exchanger/data cases in total, not 31 independent refineries). It describes inputs including inlet/outlet temperatures and flow rate, and uses processed crude volume since the previous cleaning. The fouling target is derived from the overall heat-transfer coefficient: initially as a difference from a cleaned reference, then approximated as R_f ≈ 1/U to avoid uncertainty in the induction-period baseline. A linear relationship between R_f and cumulative processed flow is fitted. The paper's own acknowledgment attributes the historical dataset to member companies of the fouling prevention committee in the Society of Chemical Engineering, Japan.
+
+The 2023 IEEE Sensors Journal paper by Mei, Kiyomoto, Kato and Kansha has substantially overlapping authorship, the same crude-oil HEN subject, and a real-world online refinery-data soft-sensor objective. This establishes a **strong probable common research/data-source lineage** with the 2022 Kansha et al. paper. However, the accessible 2023 abstract and bibliographic record do not explicitly identify the four companies, exchanger IDs, observation windows or reused rows. Therefore, do not claim exact row-level reuse; classify the 2022 and 2023 papers as one probable shared Japanese refinery-data lineage pending full-text matching.
+
+Important correction to prior audit language: the 2022 paper provides identifiable site-source provenance (four Japanese refinery companies) and counts 31 exchanger/data sets across those four refinery cases. This is much stronger than the previously abstract-only status of Mei 2023. It does **not** make the raw historian series public: the article describes historical data supplied by member companies, but no public downloadable row-level data archive is identified.
+
+Methodological distinction: the 2022 paper derives fouling resistance from U and uses cumulative processed volume as the predictor; it is not an independent direct sensor measurement of R_f. Its validation case study is specifically refinery A, while data from A–D are used for broader correlation analysis. Report this distinction accurately.
+
+Source: publisher PDF https://www.cetjournal.it/cet/22/94/156.pdf ; DOI https://doi.org/10.3303/CET2294156.
