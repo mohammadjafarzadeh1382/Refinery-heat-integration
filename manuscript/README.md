@@ -2,7 +2,12 @@
 
 **Working title:** Evidence-Aware Reproducibility and Heat-Integration Assessment of Published Refinery Cases  
 **Branch:** `feature/pta-engine-v0.1`  
-**Status:** Internal working drafts; not submission-ready.
+**Status:** Assembled master draft v0.2 plus modular section drafts; internal review only, not submission-ready.
+
+## Assembled master manuscript
+
+- [MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md](MAIN-MANUSCRIPT-ASSEMBLED-DRAFT-v0.2.md) — consolidated 15,660-word working manuscript incorporating the six modular sections, restricted HEN allocation results, limitations and data/code availability. The reference list still requires journal-style rendering and claim-by-claim verification.
+- `MAIN-MANUSCRIPT-DRAFT-v0.1.md` is superseded and retained as a historical pointer only.
 
 ## Draft sections
 
