@@ -387,5 +387,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         parser.exit(2, f"PTA error: {exc}\n")
 
 
+# Public companion API for finite sensible and exact isothermal enthalpy segments.
+from pta_segments import EnthalpySegment, SegmentInputError, analyze_enthalpy_segments
+
+
 if __name__ == "__main__":
     raise SystemExit(main())
