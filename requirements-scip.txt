@@ -1,0 +1,4 @@
+# Optional solver dependency for EXP-21L only.
+# Keep this separate from requirements-dev.txt so the default test suite
+# does not require the SCIP native solver runtime.
+pyscipopt==6.3.0
