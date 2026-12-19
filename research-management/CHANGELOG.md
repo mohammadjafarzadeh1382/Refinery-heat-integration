@@ -349,3 +349,12 @@
 - Master manuscript v0.2 is now approximately 16,843 words, including the working bibliography.
 - The bibliography is not yet final: remove uncited entries, verify all author/title/volume/page/DOI metadata, normalize diacritics and author separators, and apply the selected journal's reference style.
 - Updated the manuscript workspace README and live research dashboard to reflect the expanded master draft.
+
+## 2026-12-19 — EXP-21N output committed and manuscript updated
+
+- Downloaded and inspected workflow artifact 17319463024 from run 50508740185; verified the EXP-21N JSON values directly from the artifact.
+- Committed the previously artifact-only EXP-21N JSON to `results/hen-screening/EXP-21N-CDU-ABOVE-PINCH-STRUCTURAL-LP-AUDIT-2026-12-19.json`.
+- Updated the EXP-21N report: N1 matrix capture and N2 root-LP diagnostic are complete; N3 controlled symmetry/stage sensitivity and N4 any full MILP attempt remain open.
+- Added EXP-21N to the experiment register and updated the manuscript Results and Discussion drafts with the 1,830-variable matrix, 2,858/2,873 row counts, 12,132/12,942 nonzeros, 15 cover cuts, 24.000000 lower bound and 84 fractional activation variables.
+- Reassembled the master manuscript from the updated modular sections; the current master is approximately 17,016 words and includes EXP-21N without changing its LP-only interpretation.
+- Full CDU above-pinch MILP remains NOT_SOLVED; EXP-21N does not prove integer feasibility or infeasibility.
