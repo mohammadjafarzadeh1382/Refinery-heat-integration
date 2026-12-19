@@ -14,7 +14,7 @@ The audit covered five publication tables across the three refinery PTA lineages
 | Shiraz distillation (2016) | `datasets/Shiraz-refinery-distillation-2016/processed/published-stream-table.csv` | Khorshidi et al., Table I, printed p. 1270 | 7 |
 | Zawia catalytic reformer (2026) | `datasets/Zawia-refinery-2026/processed/streams.csv` | Eltnay et al., Table 1, printed p. 28 | 7 |
 | Zawiya CDU (2022) | `datasets/Zawiya-refinery-CDU-2022-Rahouma/streams/published-stream-table.csv` | Rahouma et al., Table 1, printed p. 6; Table 2, printed p. 13 | 9 |
-| Zawiya CDU (2024) | `datasets/Zawiya-refinery-CDU-2024-Rashed/` (published Table 1 crosswalk) | Rashed et al., Table 1, printed p. 112 | 9 |
+| Zawiya CDU (2024) | `datasets/Zawiya-refinery-CDU-2022-Rahouma/validation/cross-source-stream-version-reconciliation.csv` (2024 Table 1 crosswalk) | Rashed et al., Table 1, printed p. 112 | 9 |
 | Zawiya CDU (2026) | `datasets/Zawiya-refinery-CDU-2026/streams/published-stream-table.csv` | Ali et al., Table 1, printed pp. 157–158; Table 2, printed p. 163 | 9 |
 
 Primary source links:
@@ -66,7 +66,7 @@ The source itself states that CP×|ΔT| differs from C-1 enthalpy by 0.006 kW an
 - **Source-internal arithmetic conflicts:** Shiraz exchanger-side segment duties; Zawiya CDU 2022 C-1/C-2 enthalpy values; minor Zawiya CDU 2026 cold-stream rounding residual.
 - **Bibliographic metadata conflict:** Shiraz PDF pagination versus WASET export.
 - **Zawia reformer equipment wording:** the prose's eight total units reconcile with Table 2's four process exchangers + one heater + three coolers; wording is imprecise, not a demonstrated arithmetic conflict.
-- **Raw Historian availability:** none of these four published tables supplies a raw timestamped historian export with tag mapping, measurement flags and maintenance events.
+- **Raw Historian availability:** none of these five published tables supplies a raw timestamped historian export with tag mapping, measurement flags and maintenance events.
 - **Independent review:** still required. This was a single-reviewer desk audit and must not be described as an independent second-person validation.
 
 No source data were altered in this experiment. All calculations and claims are restricted to the printed source tables and archived derived checks.
