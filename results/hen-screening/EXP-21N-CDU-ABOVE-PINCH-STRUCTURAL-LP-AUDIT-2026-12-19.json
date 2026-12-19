@@ -1,0 +1,44 @@
+{
+  "experiment_id": "EXP-21N",
+  "case_id": "ZAWIYA_CDU_2026",
+  "zone": "above",
+  "branches_per_parent_segment": 3,
+  "stages": 9,
+  "baseline_without_cover_cuts": {
+    "variables_total": 1830,
+    "variables_binary": 810,
+    "variables_continuous": 1020,
+    "constraint_rows": 2858,
+    "matrix_nonzeros": 12132,
+    "matrix_density": 0.0023196319792586815
+  },
+  "strengthened_with_cover_cuts": {
+    "variables_total": 1830,
+    "variables_binary": 810,
+    "variables_continuous": 1020,
+    "constraint_rows": 2873,
+    "matrix_nonzeros": 12942,
+    "matrix_density": 0.002461584109829789
+  },
+  "delta_from_cover_cuts": {
+    "constraint_rows": 15,
+    "matrix_nonzeros": 810
+  },
+  "root_lp_with_cover_cuts": {
+    "status": "OPTIMAL",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective_lower_bound": 24.000000000000018,
+    "active_binary_sum": 24.000000000000018,
+    "fractional_binary_count": 84,
+    "time_limit_seconds": 60,
+    "interpretation": "Continuous relaxation only; not an integer-feasible exchanger network."
+  },
+  "checks": {
+    "same_variable_count": true,
+    "same_binary_count": true,
+    "exactly_15_cover_cut_rows": true,
+    "expected_baseline_rows": true,
+    "expected_strengthened_rows": true
+  },
+  "scope": "Structural and LP-relaxation diagnostic only. No full MILP optimization is run; LP feasibility does not prove integer feasibility."
+}
