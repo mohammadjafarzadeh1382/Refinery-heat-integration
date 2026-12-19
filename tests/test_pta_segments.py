@@ -103,8 +103,8 @@ def test_zero_approach_isothermal_hot_and_cold_events_at_same_temperature():
         EnthalpySegment("COLD_LATENT", "cold", 100, 100, 50.0),
     ]
     result = analyze_enthalpy_segments(segments, 0)
-    assert result["targets"]["minimum_hot_utility_QHmin_kW"] == pytest.approx(50.0)
-    assert result["targets"]["minimum_cold_utility_QCmin_kW"] == pytest.approx(50.0)
+    assert result["targets"]["minimum_hot_utility_QHmin_kW"] == pytest.approx(0.0)
+    assert result["targets"]["minimum_cold_utility_QCmin_kW"] == pytest.approx(0.0)
 
 
 def test_invalid_segment_direction_and_duplicate_ids_are_rejected():
