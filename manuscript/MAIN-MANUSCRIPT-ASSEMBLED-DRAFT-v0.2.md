@@ -568,6 +568,8 @@ The final manuscript must identify the exact commit used for the clean reproduct
 
 ---
 
+## 7. References
+
 **Working bibliography generated from the repository's central BibTeX register (38 records).** Before submission, remove uncited records, verify author/title/page metadata against the primary publisher or institutional record, and convert the list to the selected journal's reference style. Records reviewed only at abstract or metadata level must not be described as full-text reviewed.
 
 1. Apio, Andressa, Martinelli, Gustavo B., Trierweiler, Luciane F., Farenzena, Marcelo, Trierweiler, Jorge O. (2023). Fouling monitoring of a heat exchanger network of an actual crude oil distillation unit by constrained extended Kalman filter with smoothing. Chemical Engineering Communications, 210(12), 2229–2248. https://doi.org/10.1080/00986445.2023.2202316
