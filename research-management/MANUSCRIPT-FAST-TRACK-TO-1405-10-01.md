@@ -134,7 +134,11 @@ Do not generate a figure merely to fill the list; omit any item whose data and d
 6. Write methods/results first, then introduction/discussion, then abstract.
 7. Perform final integrity audit.
 
-## 8. Acceptance checklist\n\n**Live checkpoint — 2026-12-19:** six acceptance gates are now confirmed. The remaining open gates are full value-to-output traceability, sentence-level citation support and source classification, complete figure/table reproducibility, and final internal review.
+## 8. Acceptance checklist
+
+**Live checkpoint — 2026-12-19:** the main manuscript has been reduced to approximately 13,107 words, with extended lineage evidence preserved in a 5,130-word supplementary draft. Final journal word-limit compliance remains unconfirmed because the target journal has not yet been selected.
+
+**Live checkpoint — 2026-12-19:** six acceptance gates are now confirmed. The remaining open gates are full value-to-output traceability, sentence-level citation support and source classification, complete figure/table reproducibility, and final internal review.
 
 - [x] Complete manuscript draft exists in the repository (assembled master v0.2; internal draft only).
 - [ ] Every reported value is traceable to a source or reproducible output.
