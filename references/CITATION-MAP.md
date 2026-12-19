@@ -123,3 +123,9 @@ Version note for Alazmi et al. (2024): the 15 May 2024 SSRN preprint reports rou
 | Measurement-aided fouling monitoring and optimal online cleaning schedule for a real-life refinery CDU HEN | `TrafczynskiMarkowskiUrbaniec2023CleaningScheduling` | Publisher abstract reports a 26-exchanger network and three years of historical operating records. Full text and raw-data availability were not verified in this review; do not imply project access to the underlying records. |
 | Real-time refinery HEN leak monitoring using static/dynamic PCA and PLS | `MohammedBinShams2025LeakDetection` | Publisher abstract and data statement reviewed; data are available from the corresponding author on reasonable request, not as a public download. Leak detection is adjacent to, but distinct from, fouling estimation. |
 | Stream-splitting/mixing-aware super-targeting and energy-capital trade-offs | `UlyevBoldyryevKuznetsov2023SuperTargeting` | Publisher abstract/indexed sections describe an ethylene-oxide process case and a stream splitting/mixing-aware pre-design method. It is not a refinery case and establishes prior art for super-targeting and split-stream analysis. |
+
+## Classical pinch-design method
+
+| Manuscript use | BibTeX key | Source location / permitted use |
+|---|---|---|
+| Established pinch-based HEN design context and distinction between thermodynamic targeting and network design | `LinnhoffHindmarsh1983PinchDesignMethod` | Linnhoff and Hindmarsh (1983), *Chemical Engineering Science*, 38(5), 745–763, DOI 10.1016/0009-2509(83)80185-7. Supports the established pinch/HEN design context; not a source for the project's own code implementation or results. |
