@@ -53,9 +53,18 @@ No `pull_request_target`, `workflow_run`, or `issue_comment` trigger was found i
 6. Only after remediation, add a narrowly scoped self-hosted workflow for trusted branch pushes. Do not execute fork or otherwise untrusted PR code on the personal server. Do not use `pull_request_target` to check out or execute PR code.
 7. Keep the runner repository-scoped, run it as the dedicated non-root account, and use protected-branch/review controls for any workflow allowed to access it.
 
+## Remediation completed after the initial audit
+
+Two targeted changes were made on this branch and re-read from GitHub to verify the resulting file contents:
+
+1. `.github/workflows/pta-ci.yml`: changed top-level token permission from `contents: write` to `contents: read`. Its tests and artifact uploads do not require repository write access.
+2. `.github/workflows/inspect-epa-component2-schema.yml`: removed the `pull_request` trigger. This workflow performs archival commits and pushes to `main`; it now runs only for trusted `push` events on `main` or an authorized manual dispatch. This prevents PR code from reaching the write-capable archival job.
+
+The original inventory counts above describe the state at the time of the audit. After these changes, the count of PR-triggered workflows declaring `contents: write` is reduced from 15 to 13, and the identified EPA Component 2 PR-to-main write path is closed.
+
 ## Current decision
 
-No workflow was changed and no workflow was dispatched as part of this audit. The self-hosted runner remains unused by GitHub Actions. PR #3 remains Draft and unmerged.
+No workflow was dispatched. The self-hosted runner remains unused by GitHub Actions. The remaining 13 write-enabled PR workflows still require hardening before any self-hosted runner migration. PR #3 remains Draft and unmerged.
 
 ## Verification notes
 
