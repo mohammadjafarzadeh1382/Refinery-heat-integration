@@ -549,3 +549,17 @@ Gate 9: بسته ارسال کامل و قابل دفاع باشد.
 
 - [x] P1-12: بازاستخراج و QA داده‌های منتشرشده Case 24 تکمیل شد. این تیک فقط source re-extraction و عددی/حسابداری را پوشش می‌دهد.
 - [ ] P7-02: بازتولید کامل شبکه HEN و match-level synthesis هنوز باز است؛ CI ترنسکریپشن جایگزین بازتولید شبکه نیست.
+
+## بررسی تناسب علمی منابع عمومی پالایشگاهی — 2026-12-19
+
+- [x] PUB-01 ممیزی تناسب EORC/Esfahan با تفکیک 2013/2015/2017/2018/2019 و مرزبندی E155AB، E155X و نمونه‌های شیمیایی.
+- [x] PUB-02 ممیزی Preem LYR Part I/II و ثبت 31 ردیف منتشرشده ICR/MHC به‌عنوان subset، نه دیتاست مستقل.
+- [x] PUB-03 ممیزی Swedish refinery 2020 و تفکیک 212 stream reported از جدول aggregate قابل دسترس.
+- [x] PUB-04 تعیین نقش EPA ICR به‌عنوان داده زمینه‌ای و نه HEN/Historian.
+- [x] PUB-05 طبقه‌بندی Algiers به‌عنوان شاهد fouling مکمل و OIL-019/FCCU به‌عنوان synthetic/test-only.
+- [x] PUB-06 ثبت ماتریس تناسب، مجوزها، محدودیت‌ها و مسیرهای موجود در گزارش مقایسه‌ای.
+- [ ] PUB-07 بازبینی مستقل CSVهای EORC و 31 ردیف Preem در برابر جدول‌های منبع و ثبت residual/flagها.
+- [ ] PUB-08 تکمیل دریافت عمومی EPA Component 1 و شناسایی/دریافت فایل دقیق Component 3؛ بررسی مجوز و schema پیش از commit باینری.
+- [ ] PUB-09 تعیین اینکه آیا یک منبع عمومی دیگر با داده چندمبدله و زمان‌مند قابل دریافت است؛ بدون جایگزین‌کردن داده مصنوعی به‌جای داده صنعتی.
+
+**Gate:** SOURCE-FIT REVIEW CLOSED FOR THE LISTED CANDIDATES; RAW HISTORIAN ACQUISITION AND INDEPENDENT INDUSTRIAL VALIDATION REMAIN OPEN.
