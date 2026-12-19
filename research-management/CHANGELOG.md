@@ -425,3 +425,11 @@
 - Final structural snapshot: main manuscript **13,209 words** (11,954 before references), 41 references; supplementary lineage review **5,132 words**.
 - A preliminary author/year scan matches all 41 bibliography records in the main manuscript. This does not replace sentence-level source verification or full-text review.
 - No code or solver implementation was changed in this editorial pass; the manuscript/reference paths are not part of the current PTA workflow triggers, so no new CI run is claimed.
+
+## 2026-12-20 — manuscript synchronization and evidence register
+
+- Added the Xu et al. (2022) Case 1/Case 2 benchmark evidence and the corrected EXP-21D versus EXP-21L candidate-edge scope to the claim-to-evidence matrix.
+- Appended a superseding 42-record bibliography/citation audit checkpoint; older 33/38/41 counts are retained as historical snapshots only.
+- Updated the live status, manuscript README, assembled manuscript date, abstract date and fast-track plan.
+- Marked the existing complete HTML preview as stale because it predates the 20 December benchmark and manuscript revisions.
+- Updated PR #3 description to reflect current manuscript size, benchmark/test evidence, limitations and open work. PR remains Draft, open and unmerged.
