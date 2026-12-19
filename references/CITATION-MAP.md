@@ -129,3 +129,24 @@ Version note for Alazmi et al. (2024): the 15 May 2024 SSRN preprint reports rou
 | Manuscript use | BibTeX key | Source location / permitted use |
 |---|---|---|
 | Established pinch-based HEN design context and distinction between thermodynamic targeting and network design | `LinnhoffHindmarsh1983PinchDesignMethod` | Linnhoff and Hindmarsh (1983), *Chemical Engineering Science*, 38(5), 745–763, DOI 10.1016/0009-2509(83)80185-7. Supports the established pinch/HEN design context; not a source for the project's own code implementation or results. |
+
+
+## Verified source-page locator audit — 2026-12-20
+
+| Source / claim family | Exact locator checked | Evidence and boundary | Audit status |
+|---|---|---|---|
+| Khorshidi, Zare & Khademi (2016), Shiraz distillation | **Table I, printed p. 1270**; printed p. 1269 identifies article and case context | Table I contains five hot and two cold streams with supply/target temperatures, FCP, tabulated Q and h. The text immediately before the table states that operating temperature/flow data were extracted and each stream duty was calculated. Treat Q as source-calculated from operating inputs, not an independently measured duty. | Locator verified in publisher-hosted PDF. |
+| Ali et al. (2026), Zawiya CDU | **Table 1, printed pp. 157–158**; **Table 2, printed p. 163** | Table 1 supplies six hot and three cold stream data; Table 2 reports ΔTmin=20°C, QHmin=23,457.156 kW, QCmin=10,882.814 kW and maximum process heat recovery=47,800.391 kW. The article explicitly compares its result with Rahouma et al. (2022) for the same unit and attributes the hot-utility difference to stream-data/net-heat-balance differences. | Locator and reported values verified in full publisher PDF. |
+| Rashed et al. (2024), Zawiya CDU | Journal article page gives publication pagination **pp. 109–127** and the same Zawiya plant; exact stream-table page/table locator not yet independently checked against the PDF | Overlapping authorship with Ali et al. (2026), same refinery case; treat as a version within one Zawiya lineage, not independent site validation. | Lineage supported; exact table locator still open. |
+| Rahouma et al. (2022), Zawiya CDU | 2026 Ali et al. paper Introduction, printed p. 155, explicitly identifies Rahouma et al. as studying the **same crude-distillation unit** and reports its 20°C targets | Preserve the 2022/2024/2026 values as publication-version differences. Do not mix the 2022 utility targets with the 2026 stream table as though they are one source version. | Same-unit linkage verified through the 2026 primary paper; original 2022 table locator remains open. |
+| Ujević Andrijić & Rimac (2025), Rijeka fouling monitoring | **Table 1, printed p. 9** (exchanger geometry); **process-data description and Table 2, printed p. 10** | One AES exchanger; one year of refinery production context, selected clean-to-shutdown interval; 5-minute sampling and 61,170 data points. Data Availability Statement: available on request from corresponding authors. Acknowledgment names INA/MOL-Refinery Rijeka. Not a public raw download. | Locator, sampling statement and access boundary verified in full open-access PDF. |
+| Eltnay et al. (2026), Zawia reformer | Table 1 | Seven-stream input source used in PTA. The exact printed page number and full PDF line-level locator are not confirmed in this pass. | Partial; do not mark page-level audit complete. |
+
+### Explicit unresolved locator tasks
+
+1. Retrieve the primary 2022 Rahouma PDF and record exact stream-table and target-table page numbers; retain source-version separation.
+2. Retrieve the 2024 Rashed PDF and verify the exact nine-stream table location and whether its rows are identical/modified relative to the 2022 and 2026 publications.
+3. Verify the Zawia reformer 2026 Table 1 printed page and the five-point ΔTmin data against the final publisher PDF.
+4. Extend the same page/table audit to every numeric row and all substantive citations in the Supplementary Material; this pass does not close that task.
+
+**Evidence boundary:** source-page verification establishes where a publication reports a value; it does not independently validate the underlying plant measurement, prove raw-data accessibility, or establish independent refinery replication.
