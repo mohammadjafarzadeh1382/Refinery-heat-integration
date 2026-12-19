@@ -1,6 +1,6 @@
 # External HEN benchmark validation — Tjoe–Linnhoff modified Case 1
 
-**Status:** Implemented; automated test passed in GitHub Actions run 50527818962 (4 passed), but the report-generation step in that run failed because the standalone runner did not add the repository root to `sys.path`. The import was corrected in commit `e7216a30164d4ed1b64e27d54b5cc3a41c8e80f1`; follow-up run 50527925587 is pending. Do not mark the complete workflow PASS until the report step and artifact upload succeed.
+**Status:** PASS — GitHub Actions run `50527925587` completed successfully on 2026-12-19; all tests, both report generators and artifact upload succeeded. The JSON artifact was downloaded and inspected.
 
 ## Benchmark provenance
 
@@ -15,7 +15,7 @@ The independently implemented shifted-interval method, using the displayed CP an
 
 Both are within the predeclared ±1.0 kW tolerance, appropriate because source duties are rounded to integer kW while CP and temperatures are displayed at limited precision. The data are not silently adjusted to force exact agreement.
 
-The benchmark-specific automated test passed as part of the 4-test run. The report runner was subsequently corrected for direct script execution; its end-to-end CI confirmation is pending run 50527925587.
+The benchmark-specific automated test passed as part of the 4-test run. The standalone runner import was corrected, then end-to-end CI run `50527925587` completed successfully. Artifact ID: `17325667435`; artifact SHA-256: `1436d465704f40ab0b02fa77532395a77505ab3e0c92e72f0cfa25d96acf3713`. The downloaded report confirms `status=PASS`, source input SHA-256 `0423a32cf0011ee072382b071051ba2ce3272de0d343c9f109857c889e44bdbb`, and the numerical values above.
 
 ## Scope
 
