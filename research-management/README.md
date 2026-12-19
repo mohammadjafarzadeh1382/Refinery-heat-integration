@@ -83,3 +83,13 @@ Conflicts between records must be logged and reconciled, never silently overwrit
 - Current status: CURRENT-STATUS.md
 - Evidence IDs EV-075–EV-079 record matrix, register, energy-balance, aggregate and source-evidence checks.
 - Repository-side structural and available-source checks are closed for the audited scope; raw historian acquisition, source permissions, independent reviewer, source discrepancies, independent refinery validation and successful Actions execution remain open.
+
+## Public refinery dataset suitability review — 2026-12-19
+
+- Comparative source-fit decision: [PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md](PUBLIC-REFINERY-DATASET-SUITABILITY-REVIEW-2026-12-19.md).
+- EORC/Esfahan is accepted as published industrial fouling evidence, not raw Historian.
+- Preem Part II's 31 published stream rows are accepted as a limited HEN source-table benchmark; the full-site workbook remains unacquired.
+- Swedish 2020 is accepted for aggregate energy targeting only; the 212-row stream table is not publicly available in machine-readable form.
+- EPA ICR is contextual facility/feed/emissions evidence, not exchanger-level HEN/fouling data.
+- Algiers is a secondary published fouling case; OIL-019 is synthetic and test-only.
+- No raw refinery Historian cohort or independent cross-refinery raw validation has been acquired.
