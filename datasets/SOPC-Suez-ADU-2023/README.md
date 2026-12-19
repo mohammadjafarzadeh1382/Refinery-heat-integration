@@ -19,3 +19,8 @@ Useful now for aggregate-level HEN/pinch/utility benchmarking and mode-to-mode c
 
 ## Critical lineage note
 Do not merge with Hussein et al. (2021), *Retrofitting design of heat exchanger networks using Aspen-HYSYS*, which describes a “Middle East Petroleum Refinery” with ten exchangers. The 2021 article does not prove that its plant is SOPC.
+
+## Source-internal numeric discrepancies
+- Mode 1 cooling: prose components sum to 26.0941 MW (reported as 26.09 MW), but Table 3 reports 25.816 MW for base-case cold utility. Both are archived as separate source values.
+- Mode 2 hot utility: components 23.94 + 4.30 MW = 28.24 MW, while the conclusion states 28.28 MW. The 0.04 MW discrepancy is retained.
+- Do not merge plant base, simulated base, graphical solution and Aspen solution into one baseline.
