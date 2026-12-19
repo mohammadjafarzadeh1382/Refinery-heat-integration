@@ -59,6 +59,10 @@ Dedicated workflow: `.github/workflows/independent-pta-validation.yml`.
 - Artifact ZIP SHA-256: `64374712999514c75feecf816144bafc47a4ba45a7e3913685087b2e3f8ee5ee`.
 - This confirms reproducible software-level agreement for the stated inputs and tested environment; it does not widen the scientific claim boundary below.
 
+## Additional external literature benchmark
+
+A separate external benchmark, not used in the initial three-refinery cross-implementation set, has now been added: modified Tjoe–Linnhoff Case 1 from Xu et al. (2022), *Processes* 10(8), 1459, DOI `10.3390/pr10081459`. At ΔTmin = 19 °C, the independent calculation reproduced QHmin = 12,410.1 kW and QCmin = 10,323.3 kW against published rounded targets of 12,410 and 10,323 kW, respectively; both differences are within the predeclared ±1 kW tolerance. The benchmark test and report generation passed in workflow run `50527925587`; the detailed provenance and precision note is in `research-management/EXTERNAL-HEN-BENCHMARK-VALIDATION-v1.md`.
+
 ## Interpretation and limitations
 
 A PASS establishes agreement between two implementations on the same transcribed stream inputs. It does **not** establish that the source tables are correct, that measurements are independently accurate, or that the results represent raw plant historian data. It is not field validation, sensor-level energy-balance validation, temporal fouling validation, or independent cross-refinery validation.
