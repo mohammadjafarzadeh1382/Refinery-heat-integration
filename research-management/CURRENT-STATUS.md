@@ -1967,3 +1967,10 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Prior `pta.py` provenance discrepancy is resolved in the regenerated manifest: declared Git blob SHA `ff14a45d834947342eee2df22341faef9169e5d7` matches the file blob at HEAD.
 - Limits remain: no raw refinery Historian dataset or independent field validation; EXP-21G/21K remain NOT_SOLVED; EXP-21N is an LP relaxation, not an integer-feasible network; EXP-21E above-pinch remains NOT_SOLVED. Do not claim complete CDU HEN feasibility or global infeasibility.
 - PR #3 remains Draft/Open/Unmerged.
+
+
+## Manuscript editorial closeout — 2026-12-20
+
+The assembled master Section 3.6 now reports the clean validation target `d975ceb6a0759e34d2cde41ba90eabb44174bfd1` and successful runs 50611325605 / 50611325609. The code-validation result is not attributed to the later documentation-only branch head. The central bibliography remains 44/44/44 across BibTeX, CSV and numbered references; this confirms register alignment and initial in-text presence, not semantic source support for every claim. The HEN-2 attribution in the supplement now cites Patil et al. (2023) as the inspected secondary source, with the original 2002 paper explicitly marked not independently inspected. Supplementary numbering now ends at S13.
+
+The remaining hard gates are venue-specific formatting (no target venue selected), rendered figure proofing at publication size/grayscale, independent human technical review, author/co-author approvals and acquisition/validation of raw refinery Historian records. The manuscript remains an internal review draft, not submission-ready.
