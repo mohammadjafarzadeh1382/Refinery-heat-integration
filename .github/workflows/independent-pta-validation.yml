@@ -1,6 +1,7 @@
 name: Independent PTA validation
 
 # Clean-environment verification refresh: 2026-12-20
+# Re-run on the documentation-audited branch head.
 
 on:
   push:

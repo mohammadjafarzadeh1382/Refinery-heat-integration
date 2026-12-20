@@ -1,6 +1,7 @@
 name: PTA engine tests
 
 # Clean-environment verification refresh: 2026-12-20
+# Re-run on the documentation-audited branch head.
 
 concurrency:
   group: pta-ci-${{ github.ref }}
