@@ -125,3 +125,10 @@ Open task: complete page/table and semantic citation audit of every substantive 
 
 
 | Zawia catalytic reformer source locator | Eltnay et al. (2026), Table 1, printed p.28 | Seven source rows (3 hot, 4 cold); all row-wise CP·|ΔT| checks pass to displayed precision. Source reports QHmin/QCmin 4,450.09/3,932.73 kW at ΔTmin=25°C; repository PTA gives 4,450.035/3,932.777 kW. No raw historian is published. |
+
+
+## Citation-control addendum — 2026-12-20
+
+The central register and assembled manuscript are aligned at 44 BibTeX keys, 44 CSV records and 44 numbered references (1–44). Automated first-author/year presence was found for all registered references across the main manuscript and supplement; this is not semantic claim verification. Exact numeric/source locators for the three primary refinery cases are recorded in the existing source audit and citation map; supplementary-material claims still require expert sentence-level review.
+
+The HEN-2 discussion now cites Patil et al. (2023) as the inspected source and labels the attribution to Smaïli et al. (2002) as secondary. The original 2002 paper was not independently inspected in this audit, so it is not presented as a directly verified primary source.
