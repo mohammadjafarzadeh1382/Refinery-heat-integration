@@ -88,3 +88,10 @@ This addendum supersedes the earlier open-item list where noted.
 ### Final disposition
 
 The computational engine and its declared literature benchmarks have passed their recorded automated checks. The manuscript is a complete internal draft with aligned references and an updated reproducibility record. It is **not submission-ready** until venue-specific formatting, visual proofing, independent human review and author approvals are complete. No PR merge or submission was performed.
+
+
+## Post-rebuild count and HTML correction — 2026-12-20
+
+The final editorial changes increased the assembled master to 13,908 whitespace-separated words and supplementary material to 6,624 words; the abstract remains 233 words. These supersede the 13,850 / 6,576 counts in the initial audit table above. The refreshed HTML now displays all seven SVGs through relative paths under `manuscript/figures/`, with no CDN or runtime script. It is not a single-file bundle and must remain beside the figures folder.
+
+See [MANUSCRIPT-EDITORIAL-CLOSEOUT-2026-12-20.md](MANUSCRIPT-EDITORIAL-CLOSEOUT-2026-12-20.md) for the final disposition and non-self-certifiable gates.
