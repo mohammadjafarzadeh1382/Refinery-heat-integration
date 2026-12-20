@@ -1387,3 +1387,12 @@ CI note: this change is bibliography/manuscript documentation only. No new code 
 ### Final count correction after adjacent-citation additions — 2026-12-20
 
 The assembled master received three additional adjacent-citation edits after the initial Section 48 count was recorded: the seven-execution/three-lineage summary, the Shiraz hot/cold duty difference, and the four-table primary-source transcription audit. The current exact whitespace-token count is therefore **13,631**, not 13,591. The bibliography counts remain **43/43/43** (BibTeX/CSV/numbered references), and the numbered sequence is continuous from 1 through 43.
+
+
+## Final citation/register pass — 2026-12-20
+
+The current assembled master and supplementary file were checked against the central register. The repository has 44 BibTeX entries, 44 CSV data records and 44 numbered references (continuous 1–44). A first-author/year presence scan found all 44 BibTeX entries represented in the main text or supplement; this is only an automated presence test and does not prove sentence-level semantic support. Existing source-locator records cover the primary Shiraz, Zawia reformer and Zawiya CDU numerical inputs, while detailed supplementary numeric claims still require expert source-by-source review.
+
+One secondary-source citation was normalized: Patil et al. (2023) are now cited as the accessible inspected source for the ten-exchanger HEN-2 description and for the attribution to Smaïli et al. (2002). The original 2002 source was not independently inspected and is not represented as a directly verified bibliography entry. This avoids implying a first-hand review that did not occur.
+
+The remaining bibliography limitation is not count alignment; it is source-level coverage. Several relevant prior-art records are intentionally marked abstract-/indexed-section-reviewed or not full-text-accessible in `references.csv`. Claims based on those sources remain bounded to the accessible evidence, and no full-text review is claimed where the record says otherwise.
