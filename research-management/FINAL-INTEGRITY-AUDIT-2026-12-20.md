@@ -62,3 +62,29 @@ Artifact ZIP 17335422098 from run 50552249848 was downloaded and inspected. It c
 - Scientific interpretation limits remain: EXP-21G/21K are `NOT_SOLVED` without incumbents; EXP-21N is an LP relaxation only (lower bound 24; 84 fractional binaries); EXP-21E is feasible below pinch but `NOT_SOLVED` above pinch. None establishes a complete CDU HEN or global infeasibility.
 - Validation is computational/reproducibility and literature-benchmark validation only. Raw refinery Historian time series, temporal fouling validation, and independent field/plant validation remain unavailable. This audit must not be described as industrial field validation.
 - PR #3 remains Draft/Open/Unmerged; no merge was performed.
+
+
+## Final editorial closeout — 2026-12-20
+
+This addendum supersedes the earlier open-item list where noted.
+
+### Completed in this pass
+
+- Updated assembled-manuscript Section 3.6 to the clean computational validation target `d975ceb6a0759e34d2cde41ba90eabb44174bfd1`, with main workflow 50611325605 and independent PTA workflow 50611325609. The tests job completed 41/41 steps and SCIP diagnostics 12/12 steps. The independent interval implementation matched over 3 case lineages and 7 executions with a maximum absolute difference of 0.0 kW.
+- Inspected artifact 17362185671: 41 files, 17 JSON and 24 CSV; JSON parsing and CSV row-width checks passed; seven PTA runs were present; maximum energy-identity residual was approximately 3.64e-12 kW.
+- Reconciled the current central bibliography counts: 44 BibTeX entries, 44 CSV records and 44 sequential numbered references (1–44). Every BibTeX first-author/year pair has a presence match in the main manuscript or supplement, including NPTEL's undated entry by its author label. This is not semantic sentence-by-sentence validation.
+- Corrected the only explicit secondary-source citation detected without a corresponding primary bibliography record: the HEN-2 passage now cites Patil et al. (2023) as the inspected source, identifies Smaïli et al. (2002) as that paper's attribution, and discloses that the original 2002 paper was not independently inspected.
+- Corrected supplementary heading duplication: S1 subheading is now S1.1; the Egyptian delayed-coker cross-publication note is S13, after the Japanese refinery lineage section S12.
+- Inspected the seven SVG source files structurally. All have SVG roots, declared canvas dimensions and readable text labels; none contains a script, foreignObject or external href asset. The main and supplementary text refer to the full seven-figure set.
+
+### Remaining limitations (not tasks that can be honestly self-certified)
+
+1. **Target-specific format:** no target journal/conference has been selected in the repository. Without a named venue and its current official author instructions, font, margins, reference style, abstract/word limits, file structure and submission checks cannot be completed or truthfully marked compliant.
+2. **Visual proofing:** structural SVG inspection is complete, but this pass did not establish rendered print-size legibility, grayscale contrast, font substitution or final two-column journal sizing. These require a visual proof in the intended page layout.
+3. **Independent scientific review:** no external domain expert's review is recorded. An AI-authored self-audit is not a substitute for an independent reviewer.
+4. **Author approval:** co-author order, affiliations, corresponding-author details, conflicts/funding declarations and written approval must be confirmed by the authors.
+5. **Industrial validation:** raw refinery Historian series, verified tag dictionary, operating-mode metadata, maintenance/cleaning events and an independent time-based holdout remain unavailable. This cannot be completed by editing the manuscript. No raw-data, temporal-fouling or field-validation claim is permitted.
+
+### Final disposition
+
+The computational engine and its declared literature benchmarks have passed their recorded automated checks. The manuscript is a complete internal draft with aligned references and an updated reproducibility record. It is **not submission-ready** until venue-specific formatting, visual proofing, independent human review and author approvals are complete. No PR merge or submission was performed.
