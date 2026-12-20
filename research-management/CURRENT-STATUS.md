@@ -1947,3 +1947,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - Artifact اعتبارسنجی مستقل PTA با شناسه 17335422098 دانلود و بررسی شد: 3 case و 7 اجرای cross-implementation، در همه اجراها اختلاف بیشینه با موتور اصلی 0.0 kW.
 - Benchmark اول Xu et al. (2022): اختلاف QHmin=0.1 و QCmin=0.3 kW، تلورانس 1.0 kW؛ PASS. Benchmark دوم: اختلاف QHmin=1.2 و QCmin=0.0 kW، تلورانس 2.0 kW؛ PASS. هر دو متعلق به یک مقاله‌اند و اعتبارسنجی صنعتی نیستند.
 - بررسی ساختاری SVGها: هفت فایل دارای ریشه/پایان SVG و متن هستند و script، foreignObject یا href خارجی ندارند؛ بررسی بصری چاپ و grayscale همچنان باز است.
+
+
+## نتیجه نهایی اجرای جامع PTA و ممیزی Artifact — 2026-12-20
+
+- اجرای جامع `50552246499` اکنون **SUCCESS** است؛ هر دو Job یعنی `tests` و `scip_diagnostic` موفق و بدون step شکست‌خورده‌اند.
+- Artifact اصلی `17337051826` دریافت و 41 فایل آن بررسی شد؛ گزارش جزئیات: [COMPREHENSIVE-PTA-CI-ARTIFACT-AUDIT-2026-12-20.md](COMPREHENSIVE-PTA-CI-ARTIFACT-AUDIT-2026-12-20.md).
+- محدودیت علمی مهم: اجرای run روی SHA `f047269963fe381b77a148c8e4f81ef8e6567c9c` بوده، نه HEAD فعلی شاخه. بنابراین موفقیت این run را به HEAD فعلی تعمیم ندهید؛ این commit صرفاً گزارش و ممیزی مستنداتی را ثبت می‌کند.
+- EXP-21G و EXP-21K هر دو `NOT_SOLVED` و بدون incumbent هستند؛ EXP-21N فقط LP relaxation با lower bound=24 و 84 باینری کسری است. EXP-21E برای below-pinch feasible و برای above-pinch NOT_SOLVED است. این موارد جواب کامل HEN نیستند.
+- EXP-21B فقط در superstructure محدودشده بدون split برای reformer feasible و برای CDU infeasible شده است؛ این نتیجه به همه ساختارهای ممکن تعمیم‌پذیر نیست.
+- PR #3 همچنان Draft/Open/Unmerged است. اجرای CI روی HEAD جدید و بازتولید deterministic خروجی‌ها همچنان باز است.
