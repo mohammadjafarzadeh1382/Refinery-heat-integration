@@ -136,20 +136,33 @@ Do not generate a figure merely to fill the list; omit any item whose data and d
 
 ## 8. Acceptance checklist
 
-**Live checkpoint — 2026-12-19:** the main manuscript has been reduced to approximately 13,504 words, with extended lineage evidence preserved in a 5,132-word supplementary draft. Final journal word-limit compliance remains unconfirmed because the target journal has not yet been selected.
+**Final repository checkpoint — 2026-12-20:** the assembled master contains 13,908 whitespace-separated words including 44 references; the abstract is 233 words; supplementary material is 6,624 words. These are repository word counts, not venue-specific counts. The target journal/conference is not selected.
 
-**Live checkpoint — 2026-12-19:** six acceptance gates are now confirmed. The remaining open gates are full value-to-output traceability, sentence-level citation support and source classification, complete figure/table reproducibility, and final internal review.
-
-- [x] Complete manuscript draft exists in the repository (assembled master v0.2; internal draft only).
-- [ ] Every reported value is traceable to a source or reproducible output.
-- [ ] Every source is correctly classified and cited.
-- [x] Repeated publication lineages are not counted as independent plants (Zawiya 2022/2024/2026 kept as one lineage).
-- [x] Source-derived values are not presented as independent measurements.
-- [x] Solver NOT_SOLVED results are not described as infeasible or optimal.
+- [x] Complete manuscript draft exists in the repository (assembled master v0.2; internal review draft).
+- [ ] Every reported value is traceable to a committed output or exact source locator. Primary case tables and selected numerical outputs have been audited; a complete row-/sentence-level audit of every numerical statement, particularly in the supplement, is not complete.
+- [ ] Every source is correctly classified and semantically supports every cited sentence. The 44-record BibTeX/CSV/numbered-reference register is aligned and all records have an automated author/year presence match; semantic citation review is still incomplete.
+- [x] Repeated publication lineages are not counted as independent plants (Zawiya 2022/2024/2026 kept as one lineage; other shared site/research lineages are qualified in the evidence matrix).
+- [x] Source-derived and project-calculated values are not presented as independent plant measurements.
+- [x] Solver `NOT_SOLVED` results are not described as infeasible or optimal.
 - [x] No raw Historian or independent industrial validation claim is made.
-- [ ] Figures and tables regenerate from committed inputs/scripts or are clearly source-transcribed.
-- [x] Limitations and data gaps are explicit.
-- [ ] Internal review checklist is complete.
+- [ ] Figures and tables have a final publication-size visual proof and confirmed regeneration from committed inputs/scripts. Seven SVGs were structurally inspected and the HTML now renders them, but print-size/grayscale and complete source-to-figure regeneration checks remain open.
+- [x] Limitations and data gaps are explicit in the main manuscript and supplementary material.
+- [ ] Independent internal/external technical review is complete. A qualified human reviewer has not yet been recorded.
+
+### Delivery status
+
+- [x] Freeze eligible cases, source lineage, exclusions and claim-to-evidence matrix.
+- [x] Produce complete Methods, Results, Introduction, Discussion, limitations and Conclusions sections in the assembled draft.
+- [x] Include the verified selected PTA benchmarks, sensitivity outputs, source-conflict discussion and bounded solver outcomes.
+- [x] Prepare the seven-figure source set, references and data/code availability text; rebuild the HTML review preview.
+- [ ] Complete the final sentence-level semantic citation and supplementary numeric-claim audit.
+- [ ] Apply a named journal/conference template and verify current official author instructions.
+- [ ] Complete publication-size/grayscale proof, independent human technical review and written author approvals.
+- [ ] Acquire and validate raw refinery Historian data if the intended paper is to claim temporal fouling or industrial field validation; otherwise retain the current exclusion/limitation.
+
+### Final delivery definition
+
+A complete internal review draft has been delivered. It is not a submission-ready manuscript. The remaining items above require source-level review, a selected publication venue, human author/reviewer actions or new industrial data and cannot be self-certified by repository edits alone.
 
 ## 9. Risk statement
 
@@ -197,3 +210,9 @@ The three-day target is aggressive. The defensible route is a narrower, complete
 - Downloaded and inspected artifact 17335422098 from independent PTA run 50552249848. The independent interval implementation matched the production engine exactly (maximum absolute difference 0.0 kW) across 3 cases and 7 executions.
 - The two Xu et al. (2022) literature cases passed: Case 1 differences 0.1/0.3 kW against 1.0 kW tolerance; Case 2 differences 1.2/0.0 kW against 2.0 kW tolerance. Both are from one paper and are not plant validation.
 - Static SVG inspection found all seven files well-formed at a basic structural level, with text labels and no script, foreignObject or external href assets. Visual inspection remains open.
+
+
+## Final editorial completion — 2026-12-20
+
+See [MANUSCRIPT-EDITORIAL-CLOSEOUT-2026-12-20.md](MANUSCRIPT-EDITORIAL-CLOSEOUT-2026-12-20.md) for the itemized completion record. Clean PTA validation runs 50611325605 and 50611325609 supersede the earlier checkpoint run identifiers in this plan. Main manuscript Section 3.6, the current status dashboard, final integrity audit, README, HTML preview and PR #3 description are synchronized to this clean code-validation record. PR #3 remains Draft/Open/Unmerged.
+
