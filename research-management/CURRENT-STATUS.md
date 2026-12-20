@@ -1974,3 +1974,12 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 The assembled master Section 3.6 now reports the clean validation target `d975ceb6a0759e34d2cde41ba90eabb44174bfd1` and successful runs 50611325605 / 50611325609. The code-validation result is not attributed to the later documentation-only branch head. The central bibliography remains 44/44/44 across BibTeX, CSV and numbered references; this confirms register alignment and initial in-text presence, not semantic source support for every claim. The HEN-2 attribution in the supplement now cites Patil et al. (2023) as the inspected secondary source, with the original 2002 paper explicitly marked not independently inspected. Supplementary numbering now ends at S13.
 
 The remaining hard gates are venue-specific formatting (no target venue selected), rendered figure proofing at publication size/grayscale, independent human technical review, author/co-author approvals and acquisition/validation of raw refinery Historian records. The manuscript remains an internal review draft, not submission-ready.
+
+
+## HTML and manuscript count finalization — 2026-12-20
+
+- Main manuscript: 13,908 whitespace-separated words including references; abstract 233 words.
+- Supplementary material: 6,624 whitespace-separated words.
+- HTML preview `manuscript/ARTICLE-COMPLETE-HTML-FA.html` rebuilt from these current sources; all seven SVGs are included as repository-relative image paths. No CDN or runtime script is loaded.
+- PR #3 description and closeout report are synchronized to the final editorial state: Draft/Open/Unmerged.
+- Print-size/grayscale visual proof, venue-specific template, independent human review, author approval and raw refinery Historian validation remain open.
