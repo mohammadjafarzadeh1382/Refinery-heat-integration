@@ -74,3 +74,14 @@ This was a targeted citation pass, not a complete sentence-by-sentence source-pa
 ## Final integrity checkpoint — 2026-12-20
 
 The assembled master was recounted at 13,850 whitespace-separated words and its abstract at 233 words. The supplementary material is 6,576 whitespace-separated words. BibTeX, CSV and numbered references are aligned at 44 records. A normalized author/year presence check found all 44 references represented in the main text; semantic sentence-level source verification remains incomplete. All seven SVGs are referenced in the master, but final print-size/grayscale and data-regeneration checks remain open. The standalone HTML preview remains stale and is not a submission artifact. Clean hosted independent PTA validation run 50552249848 passed; full run 50552246499 was still in progress at EXP-21G at the latest poll.
+
+
+## Editorial closeout — 2026-12-20
+
+The assembled master remains 13,850 whitespace-separated words including its 44 numbered references; the abstract is 233 words and the supplementary material is 6,576 whitespace-separated words. The 44 BibTeX keys, 44 CSV records and 44 numbered references are aligned. A first-author/year presence check finds each registered source represented in the main manuscript or supplement; this is a bibliographic-presence check, not semantic proof for every sentence.
+
+The reproducibility section has been updated to the clean code-validation target `d975ceb6a0759e34d2cde41ba90eabb44174bfd1` and runs 50611325605 / 50611325609. The earlier 14-test checkpoint is now explicitly historical. The supplementary HEN-2 discussion has been corrected to cite Patil et al. (2023) as the inspected secondary source and to disclose that the original Smaïli et al. (2002) paper was not independently inspected. Supplementary section numbering is now continuous through S13.
+
+**HTML status:** the standalone HTML is being regenerated from the current assembled manuscript and supplementary file with all seven SVGs embedded, without a remote Markdown renderer or CDN dependency. This does not constitute journal-template formatting or print-size/grayscale sign-off.
+
+Still external/unresolved: target journal or conference and its official instructions have not been identified; no independent human technical reviewer or written co-author approval is recorded; raw refinery Historian data and independent field validation remain unavailable. The manuscript therefore remains an internal review draft, not submission-ready.
