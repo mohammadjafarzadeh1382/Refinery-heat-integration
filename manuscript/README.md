@@ -73,7 +73,7 @@ This was a targeted citation pass, not a complete sentence-by-sentence source-pa
 
 ## Final integrity checkpoint — 2026-12-20
 
-The assembled master was recounted at 13,850 whitespace-separated words and its abstract at 233 words. The supplementary material is 6,576 whitespace-separated words. BibTeX, CSV and numbered references are aligned at 44 records. A normalized author/year presence check found all 44 references represented in the main text; semantic sentence-level source verification remains incomplete. All seven SVGs are referenced in the master, but final print-size/grayscale and data-regeneration checks remain open. The standalone HTML preview remains stale and is not a submission artifact. Clean hosted independent PTA validation run 50552249848 passed; full run 50552246499 was still in progress at EXP-21G at the latest poll.
+The assembled master was recounted at 13,850 whitespace-separated words and its abstract at 233 words. The supplementary material is 6,576 whitespace-separated words. BibTeX, CSV and numbered references are aligned at 44 records. A normalized author/year presence check found all 44 references represented in the main text; semantic sentence-level source verification remains incomplete. All seven SVGs are referenced in the master, but final print-size/grayscale and data-regeneration checks remain open. The standalone HTML preview has been rebuilt from the current main manuscript and supplement; it references all seven SVG files via local relative paths and has no CDN/script dependency. It remains a review preview, not a venue-formatted submission artifact. Clean hosted independent PTA validation run 50552249848 passed; full run 50552246499 was still in progress at EXP-21G at the latest poll.
 
 
 ## Editorial closeout — 2026-12-20
@@ -85,3 +85,8 @@ The reproducibility section has been updated to the clean code-validation target
 **HTML status:** the standalone HTML is being regenerated from the current assembled manuscript and supplementary file with all seven SVGs embedded, without a remote Markdown renderer or CDN dependency. This does not constitute journal-template formatting or print-size/grayscale sign-off.
 
 Still external/unresolved: target journal or conference and its official instructions have not been identified; no independent human technical reviewer or written co-author approval is recorded; raw refinery Historian data and independent field validation remain unavailable. The manuscript therefore remains an internal review draft, not submission-ready.
+
+
+## HTML rebuild confirmation — 2026-12-20
+
+`ARTICLE-COMPLETE-HTML-FA.html` was regenerated from the current assembled master and supplementary source. The seven SVGs are included as image elements with repository-relative `figures/...` paths; the page has no script, CDN, or remote Markdown renderer. The file is designed to be viewed within the repository structure, with `manuscript/figures/` preserved beside the HTML. This does not constitute visual proofing at target journal print size or venue-specific formatting.
