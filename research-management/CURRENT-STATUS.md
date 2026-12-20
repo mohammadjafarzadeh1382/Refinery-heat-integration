@@ -1957,3 +1957,13 @@ The open-data-2022-plus collection has now passed acquisition-integrity QA; it c
 - EXP-21G و EXP-21K هر دو `NOT_SOLVED` و بدون incumbent هستند؛ EXP-21N فقط LP relaxation با lower bound=24 و 84 باینری کسری است. EXP-21E برای below-pinch feasible و برای above-pinch NOT_SOLVED است. این موارد جواب کامل HEN نیستند.
 - EXP-21B فقط در superstructure محدودشده بدون split برای reformer feasible و برای CDU infeasible شده است؛ این نتیجه به همه ساختارهای ممکن تعمیم‌پذیر نیست.
 - PR #3 همچنان Draft/Open/Unmerged است. اجرای CI روی HEAD جدید و بازتولید deterministic خروجی‌ها همچنان باز است.
+
+
+## HEAD validation update — 2026-12-20
+
+- HEAD `d975ceb6a0759e34d2cde41ba90eabb44174bfd1`: main PTA workflow 50611325605 **SUCCESS** (tests 41/41 steps; SCIP diagnostic 12/12 steps); independent validation workflow 50611325609 **SUCCESS**.
+- Independent cross-check: 3 case lineages, 7 executions, maximum implementation difference 0.0 kW. Xu et al. (2022) Cases 1 and 2 reproduced within declared 1.0 and 2.0 kW tolerances, respectively; this is literature benchmark reproduction, not field validation.
+- Fresh main artifact 17362185671: 41 files; 17 JSON parsed; 24 CSVs had consistent row widths; 7 archived PTA executions; maximum energy identity residual 3.64e-12 kW.
+- Prior `pta.py` provenance discrepancy is resolved in the regenerated manifest: declared Git blob SHA `ff14a45d834947342eee2df22341faef9169e5d7` matches the file blob at HEAD.
+- Limits remain: no raw refinery Historian dataset or independent field validation; EXP-21G/21K remain NOT_SOLVED; EXP-21N is an LP relaxation, not an integer-feasible network; EXP-21E above-pinch remains NOT_SOLVED. Do not claim complete CDU HEN feasibility or global infeasibility.
+- PR #3 remains Draft/Open/Unmerged.
