@@ -71,18 +71,18 @@ The central bibliography now contains 43 unique BibTeX records, 43 CSV rows and 
 This was a targeted citation pass, not a complete sentence-by-sentence source-page audit. Exact page/table verification for numeric claims and the supplementary material remain open. The existing HTML preview remains stale.
 
 
-## Final integrity checkpoint — 2026-12-20
+## Historical integrity checkpoint — 2026-12-20 (superseded)
 
-The assembled master was recounted at 13,850 whitespace-separated words and its abstract at 233 words. The supplementary material is 6,576 whitespace-separated words. BibTeX, CSV and numbered references are aligned at 44 records. A normalized author/year presence check found all 44 references represented in the main text; semantic sentence-level source verification remains incomplete. All seven SVGs are referenced in the master, but final print-size/grayscale and data-regeneration checks remain open. The standalone HTML preview has been rebuilt from the current main manuscript and supplement; it references all seven SVG files via local relative paths and has no CDN/script dependency. It remains a review preview, not a venue-formatted submission artifact. Clean hosted independent PTA validation run 50552249848 passed; full run 50552246499 was still in progress at EXP-21G at the latest poll.
+This earlier checkpoint recorded the previous 13,850-word main manuscript, 6,576-word supplement and older CI poll. It is retained for audit history only. The current counts, validation runs, HTML rebuild and open submission gates are recorded in the later **Editorial closeout** and **HTML rebuild confirmation** sections below.
 
 
 ## Editorial closeout — 2026-12-20
 
-The assembled master remains 13,850 whitespace-separated words including its 44 numbered references; the abstract is 233 words and the supplementary material is 6,576 whitespace-separated words. The 44 BibTeX keys, 44 CSV records and 44 numbered references are aligned. A first-author/year presence check finds each registered source represented in the main manuscript or supplement; this is a bibliographic-presence check, not semantic proof for every sentence.
+The assembled master is 13,908 whitespace-separated words including its 44 numbered references; the abstract is 233 words and the supplementary material is 6,624 whitespace-separated words. The 44 BibTeX keys, 44 CSV records and 44 numbered references are aligned. A first-author/year presence check finds each registered source represented in the main manuscript or supplement; this is a bibliographic-presence check, not semantic proof for every sentence.
 
 The reproducibility section has been updated to the clean code-validation target `d975ceb6a0759e34d2cde41ba90eabb44174bfd1` and runs 50611325605 / 50611325609. The earlier 14-test checkpoint is now explicitly historical. The supplementary HEN-2 discussion has been corrected to cite Patil et al. (2023) as the inspected secondary source and to disclose that the original Smaïli et al. (2002) paper was not independently inspected. Supplementary section numbering is now continuous through S13.
 
-**HTML status:** the standalone HTML is being regenerated from the current assembled manuscript and supplementary file with all seven SVGs embedded, without a remote Markdown renderer or CDN dependency. This does not constitute journal-template formatting or print-size/grayscale sign-off.
+**HTML status:** the standalone HTML has been rebuilt from the current assembled manuscript and supplementary file. It renders all seven SVGs using repository-relative `figures/` image paths, without a remote Markdown renderer, CDN or runtime script. The adjacent `manuscript/figures/` directory must be preserved; this is not a single-file portable package or venue-formatted submission copy. Visual print-size/grayscale sign-off remains open.
 
 Still external/unresolved: target journal or conference and its official instructions have not been identified; no independent human technical reviewer or written co-author approval is recorded; raw refinery Historian data and independent field validation remain unavailable. The manuscript therefore remains an internal review draft, not submission-ready.
 
@@ -90,3 +90,6 @@ Still external/unresolved: target journal or conference and its official instruc
 ## HTML rebuild confirmation — 2026-12-20
 
 `ARTICLE-COMPLETE-HTML-FA.html` was regenerated from the current assembled master and supplementary source. The seven SVGs are included as image elements with repository-relative `figures/...` paths; the page has no script, CDN, or remote Markdown renderer. The file is designed to be viewed within the repository structure, with `manuscript/figures/` preserved beside the HTML. This does not constitute visual proofing at target journal print size or venue-specific formatting.
+
+
+Closeout report: [MANUSCRIPT-EDITORIAL-CLOSEOUT-2026-12-20.md](../research-management/MANUSCRIPT-EDITORIAL-CLOSEOUT-2026-12-20.md).
