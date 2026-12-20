@@ -49,3 +49,16 @@ Artifact ZIP 17335422098 from run 50552249848 was downloaded and inspected. It c
 - Both Xu cases are from the same publication and use displayed rounded stream-table values; they are numerical benchmarks, not independent refinery validation.
 - SVG static-structure check: all seven files have an SVG root and closing tag, text labels, no script, no foreignObject, and no href-linked external asset. This does not replace visual inspection at print size/grayscale.
 
+
+
+## Clean HEAD validation closeout — 2026-12-20
+
+- Validation target: `feature/pta-engine-v0.1`, commit `d975ceb6a0759e34d2cde41ba90eabb44174bfd1`.
+- Main PTA workflow [50611325605](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50611325605): **SUCCESS**. The `tests` job completed 41/41 steps; `scip_diagnostic` completed 12/12 steps. No failed steps.
+- Independent validation workflow [50611325609](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50611325609): **SUCCESS**. Cross-implementation checks cover 3 case lineages and 7 executions; the maximum reported difference between production PTA and independent shifted-interval midpoint integration is 0.0 kW.
+- Literature reproduction: Xu et al. (2022), Case 1 differences are 0.1 kW (QHmin) and 0.3 kW (QCmin), within 1.0 kW tolerance; Case 2 differences are 1.2 kW and 0.0 kW, within 2.0 kW tolerance. These are rounded-input literature benchmarks, not field validation.
+- Main artifact [17362185671](https://github.com/mohammadjafarzadeh1382/Refinery-heat-integration/actions/runs/50611325605) was downloaded and inspected: 41 files, 17 JSON and 24 CSV. All JSON files parsed; CSV row widths were consistent. The archived PTA batch declares and contains 7 runs; maximum energy-identity residual is approximately `3.64e-12 kW`.
+- **Provenance discrepancy resolved by the regenerated artifact:** the manifest now records `pta.py` Git blob SHA-1 `ff14a45d834947342eee2df22341faef9169e5d7`, which exactly matches the GitHub blob SHA at the validated HEAD. The previously observed mismatch is not present in the clean HEAD artifact. No manual hash patch was made.
+- Scientific interpretation limits remain: EXP-21G/21K are `NOT_SOLVED` without incumbents; EXP-21N is an LP relaxation only (lower bound 24; 84 fractional binaries); EXP-21E is feasible below pinch but `NOT_SOLVED` above pinch. None establishes a complete CDU HEN or global infeasibility.
+- Validation is computational/reproducibility and literature-benchmark validation only. Raw refinery Historian time series, temporal fouling validation, and independent field/plant validation remain unavailable. This audit must not be described as industrial field validation.
+- PR #3 remains Draft/Open/Unmerged; no merge was performed.
